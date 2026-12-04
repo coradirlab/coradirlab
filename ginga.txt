@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 13:31:08
+ACTUALIZADO|2026-12-04 13:35:37
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El INTA cumple 70 años: los 10 hitos que transformaron para siempre el agro argentino
-DETALLE1|Desde el primer mapa de suelos de la región pampeana hasta la secuenciación genómica de plagas y la exportación de genética local, un recorrido por las innovaciones del organismo que cumple 70 años
+NOTICIA1|Marta Sánchez, 60 años: “Antes de dormir me tomo unas cucharadas de miel con unos granos de ...
+DETALLE1|La cantante española reveló los pilares de su bienestar diario; enfatizó la importancia de la productividad, el descanso y una alimentación equilibrada para mantener su vigencia artística
 FUENTE1|La Nacion
-NOTICIA2|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
-DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|Cómo usar la IA para hacer el balance personal del año: la guía paso a paso que ya están usa...
+DETALLE2|La IA puede ayudar a ordenar recuerdos, reconocer avances y planificar objetivos para el próximo año
 FUENTE2|La Nacion
-NOTICIA3|Son policías del interior de Buenos Aires, se cansaron de la ciberdelincuencia y crearon una...
-DETALLE3|En un momento en que las estafas virtuales crecen, unos argentinos crearon una aplicación que puede verificar la identidad de los contactos
+NOTICIA3|El duro discurso de Lula da Silva sobre el futuro del Mercosur, con citas a Raúl Alfonsín y ...
+DETALLE3|El presidente de Brasil dijo que el acuerdo individual que firmó la Argentina con EE.UU. “viola el espíritu” del bloque regional y confirmó que negociará de manera unilateral con otros países
 FUENTE3|La Nacion
-NOTICIA4|Plazo fijo: cuál es la tasa de interés banco por banco este viernes 4 de diciembre
-DETALLE4|El Banco Central de la República Argentina (BCRA) les permite a los ahorristas conocer el rendimiento de estos instrumentos de inversión en pesos con una tabla comparativa de tasas
+NOTICIA4|Qué se sabe del incendio de gran magnitud en una fábrica de productos químicos en Malvinas A...
+DETALLE4|Defensa Civil bonaerense confirmó que los servicios de emergencia desplegaron un operativo en la zona; más de diez dotaciones de bomberos trabajan en el lugar; se investigan las causas del fuego y hasta el momento no se reportaron víctimas; colapso de tránsito en la Panamericana
 FUENTE4|La Nacion
-NOTICIA5|Qué se sabe del incendio de gran magnitud en una fábrica de productos químicos en Malvinas A...
-DETALLE5|Defensa Civil bonaerense confirmó que los servicios de emergencia desplegaron un operativo en la zona; más de diez dotaciones de bomberos trabajan en el lugar; se investigan las causas del fuego y hasta el momento no se reportaron víctimas; colapso de tránsito en la Panamericana
+NOTICIA5|El INTA cumple 70 años: los 10 hitos que transformaron para siempre el agro argentino
+DETALLE5|Desde el primer mapa de suelos de la región pampeana hasta la secuenciación genómica de plagas y la exportación de genética local, un recorrido por las innovaciones del organismo que cumple 70 años
 FUENTE5|La Nacion
-NOTICIA6|A qué hora se corre la qualy del GP de Abu Dhabi de la Fórmula 1 2026 que cierra la temporada
-DETALLE6|La prueba que se corre en el Circuito de Yas Marina es la última del calendario y estará marcada por el intenso calor de Medio Oriente; toda la actividad se puede ver por TV y streaming
+NOTICIA6|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
+DETALLE6|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|Incendio en una fábrica de productos químicos de Malvinas Argentinas
-DETALLE7|Defensa Civil de la provincia de Buenos Aires confirmó que el personal de emergencias desplegó un operativo en la zona
+NOTICIA7|Son policías del interior de Buenos Aires, se cansaron de la ciberdelincuencia y crearon una...
+DETALLE7|En un momento en que las estafas virtuales crecen, unos argentinos crearon una aplicación que puede verificar la identidad de los contactos
 FUENTE7|La Nacion
-NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE8|La divisa oficial se comercializa a $1645 para la venta; por su parte, el dólar informal se ubica en los $1665 para la misma operación
+NOTICIA8|Plazo fijo: cuál es la tasa de interés banco por banco este viernes 4 de diciembre
+DETALLE8|El Banco Central de la República Argentina (BCRA) les permite a los ahorristas conocer el rendimiento de estos instrumentos de inversión en pesos con una tabla comparativa de tasas
 FUENTE8|La Nacion
-NOTICIA9|Estalla la polémica en Chile por la propuesta de un senador de condicionar el respaldo al re...
-DETALLE9|Rodolfo Carter pidió que el gobierno de Milei derogue un decreto sobre el estrecho de Magallanes y revise su posición sobre la plataforma continental; el vicepresidente del Senado llamó a la prudencia
+NOTICIA9|A qué hora se corre la qualy del GP de Abu Dhabi de la Fórmula 1 2026 que cierra la temporada
+DETALLE9|La prueba que se corre en el Circuito de Yas Marina es la última del calendario y estará marcada por el intenso calor de Medio Oriente; toda la actividad se puede ver por TV y streaming
 FUENTE9|La Nacion
-NOTICIA10|4 cosas que tenés que saber sobre el nuevo Signature 27 de Motorola
-DETALLE10|Probamos el smartphone más reciente de la compañía, que ya se vende en el país
+NOTICIA10|Incendio en una fábrica de productos químicos de Malvinas Argentinas
+DETALLE10|Defensa Civil de la provincia de Buenos Aires confirmó que el personal de emergencias desplegó un operativo en la zona
 FUENTE10|La Nacion
-NOTICIA11|Se retira de la Argentina: la multinacional inglesa Finlays vendió su exportadora de té a un...
-DETALLE11|Browns Investment pagó 15 millones de dólares y tomó posesión de establecimientos y más de 2000 hectáreas de plantaciones
+NOTICIA11|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE11|La divisa oficial se comercializa a $1645 para la venta; por su parte, el dólar informal se ubica en los $1665 para la misma operación
 FUENTE11|La Nacion
-NOTICIA12|Empezó con 12 gallinas y es un imperio: el segundo mayor grupo avícola del país compró la em...
-DETALLE12|Las Camelias adquirió Fepasa, la firma entrerriana que estaba en manos de la familia de Marcos Ligato; con la operación pasa a representar casi el 13% de la faena nacional
+NOTICIA12|Estalla la polémica en Chile por la propuesta de un senador de condicionar el respaldo al re...
+DETALLE12|Rodolfo Carter pidió que el gobierno de Milei derogue un decreto sobre el estrecho de Magallanes y revise su posición sobre la plataforma continental; el vicepresidente del Senado llamó a la prudencia
 FUENTE12|La Nacion
-NOTICIA13|Anuncian valores extremos de índice UV en gran parte del país: las zonas más afectadas por u...
-DETALLE13|El pronóstico para este viernes muestra niveles elevados de radiación ultravioleta en amplias regiones; qué diferencias hay entre los mapas y por qué pocos minutos de exposición sin protección pueden provocar enrojecimiento
+NOTICIA13|4 cosas que tenés que saber sobre el nuevo Signature 27 de Motorola
+DETALLE13|Probamos el smartphone más reciente de la compañía, que ya se vende en el país
 FUENTE13|La Nacion
-NOTICIA14|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
-DETALLE14|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA14|Se retira de la Argentina: la multinacional inglesa Finlays vendió su exportadora de té a un...
+DETALLE14|Browns Investment pagó 15 millones de dólares y tomó posesión de establecimientos y más de 2000 hectáreas de plantaciones
 FUENTE14|La Nacion
-NOTICIA15|Se viene de nuevo el calor agobiante: qué día llegará a 33°C la temperatura máxima y cuándo ...
-DETALLE15|El pronóstico anticipa un ascenso térmico desde el viernes y jornadas calurosas durante el fin de semana largo; las posibilidades de precipitaciones serán muy bajas en el período informado
+NOTICIA15|Empezó con 12 gallinas y es un imperio: el segundo mayor grupo avícola del país compró la em...
+DETALLE15|Las Camelias adquirió Fepasa, la firma entrerriana que estaba en manos de la familia de Marcos Ligato; con la operación pasa a representar casi el 13% de la faena nacional
 FUENTE15|La Nacion
-NOTICIA16|Super Niño 2026: qué se espera en la Argentina (y el mundo) del fenómeno que la ONU calificó...
-DETALLE16|Los últimos pronósticos anticipan la llegada de un calor agobiante y lluvias intensas en distintas regiones del país; las autoridades alertaron: “Ya está haciendo daño”
+NOTICIA16|Anuncian valores extremos de índice UV en gran parte del país: las zonas más afectadas por u...
+DETALLE16|El pronóstico para este viernes muestra niveles elevados de radiación ultravioleta en amplias regiones; qué diferencias hay entre los mapas y por qué pocos minutos de exposición sin protección pueden provocar enrojecimiento
 FUENTE16|La Nacion
-NOTICIA17|Conrado Estol explicó cuándo la ansiedad puede convertirse en una señal de alerta
-DETALLE17|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
+NOTICIA17|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
+DETALLE17|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
 FUENTE17|La Nacion
-NOTICIA18|Pilar Sordo explicó por qué salir de la zona de confort es clave para crecer
-DETALLE18|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
+NOTICIA18|Se viene de nuevo el calor agobiante: qué día llegará a 33°C la temperatura máxima y cuándo ...
+DETALLE18|El pronóstico anticipa un ascenso térmico desde el viernes y jornadas calurosas durante el fin de semana largo; las posibilidades de precipitaciones serán muy bajas en el período informado
 FUENTE18|La Nacion
-NOTICIA19|Joseph Pilates y una advertencia sobre la salud: cuáles son los malos hábitos que pueden pro...
-DETALLE19|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+NOTICIA19|Super Niño 2026: qué se espera en la Argentina (y el mundo) del fenómeno que la ONU calificó...
+DETALLE19|Los últimos pronósticos anticipan la llegada de un calor agobiante y lluvias intensas en distintas regiones del país; las autoridades alertaron: “Ya está haciendo daño”
 FUENTE19|La Nacion
-NOTICIA20|La frase de Séneca que invita a repensar el significado de la suerte
-DETALLE20|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
+NOTICIA20|Conrado Estol explicó cuándo la ansiedad puede convertirse en una señal de alerta
+DETALLE20|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
