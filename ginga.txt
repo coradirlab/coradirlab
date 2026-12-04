@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 04:10:48
+ACTUALIZADO|2026-12-04 04:14:51
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Pilar Sordo explicó por qué salir de la zona de confort es clave para crecer
@@ -57,11 +57,11 @@ FUENTE17|La Nacion
 NOTICIA18|Polémica en Francia por una diputada que instó a chantajear a los abuelos para que voten a M...
 DETALLE18|Mathilde Panot, presidente del bloque de legisladores de La Francia Insumisa (LFI), puede haber incurrido en el delito de coacción electoral, con su llamado a la extorsión afectiva hacia los adultos mayores
 FUENTE18|Infobae Mundo
-NOTICIA19|La frase de Séneca que invita a repensar el significado de la suerte
-DETALLE19|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
+NOTICIA19|Qué dijo Gabriel Rolón sobre los momentos de la vida que son irrepetibles
+DETALLE19|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
 FUENTE19|La Nacion
-NOTICIA20|Qué dijo Gabriel Rolón sobre los momentos de la vida que son irrepetibles
-DETALLE20|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+NOTICIA20|La frase de Séneca que invita a repensar el significado de la suerte
+DETALLE20|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
