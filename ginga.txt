@@ -1,28 +1,28 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 20:25:36
+ACTUALIZADO|2026-12-04 20:31:03
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
-DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|La otra cara de El Niño: las lluvias no fueron las esperadas y en la principal zona producti...
+DETALLE1|Según la Bolsa de Comercio de Rosario, el 90% de la región núcleo tiene reservas de agua entre regulares y escasas; productores bonaerenses advierten sobre los primeros síntomas de estrés hídrico y atrasos en la implantación de soja de segunda
 FUENTE1|La Nacion
-NOTICIA2|Del cabezazo al Taty Castellanos a la increíble ocasión que erró Nahuel Molina en la primera...
-DETALLE2|El delantero de West Ham recibió un cabezazo de un rival en la Championship, que fue expulsado tras una curiosa secuencia; el equipo de Gasperini perdió el invicto en la Serie A ante Bologna
+NOTICIA2|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
+DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Una engrapadora y 78 puñaladas: condenan a un joven de 20 años por matar a una mujer recrean...
-DETALLE3|Benjamin Day asesinó a Maria Saceanu en un Airbnb en Reino Unido. Ahora, un tribunal británico lo sentenció a casi 25 años tras conocer los detalles de una premeditación que dejó sin palabras a investigadores experimentados
-FUENTE3|Infobae Mundo
-NOTICIA4|Joe Louis Barrow ya no debe impuestos: tardío reconocimiento a un héroe americano
-DETALLE4|El presidente Trump reconoce al boxeador: limpia su honor a 41 años de su muerte
-FUENTE4|La Nacion
-NOTICIA5|Pronóstico para la Argentina: la OCDE bajó a 0,8% la proyección de crecimiento para 2026
-DETALLE5|A contramano de la mejora global, el organismo recortó su previsión en 1,8 puntos respecto de la estimación previa; también redujo su expectativa para el año que viene; esperan además una inflación más elevada
+NOTICIA3|Del cabezazo al Taty Castellanos a la increíble ocasión que erró Nahuel Molina en la primera...
+DETALLE3|El delantero de West Ham recibió un cabezazo de un rival en la Championship, que fue expulsado tras una curiosa secuencia; el equipo de Gasperini perdió el invicto en la Serie A ante Bologna
+FUENTE3|La Nacion
+NOTICIA4|Una engrapadora y 78 puñaladas: condenan a un joven de 20 años por matar a una mujer recrean...
+DETALLE4|Benjamin Day asesinó a Maria Saceanu en un Airbnb en Reino Unido. Ahora, un tribunal británico lo sentenció a casi 25 años tras conocer los detalles de una premeditación que dejó sin palabras a investigadores experimentados
+FUENTE4|Infobae Mundo
+NOTICIA5|Joe Louis Barrow ya no debe impuestos: tardío reconocimiento a un héroe americano
+DETALLE5|El presidente Trump reconoce al boxeador: limpia su honor a 41 años de su muerte
 FUENTE5|La Nacion
-NOTICIA6|Anuncian valores extremos de índice UV en gran parte del país: las zonas más afectadas por u...
-DETALLE6|El pronóstico para este viernes muestra niveles elevados de radiación ultravioleta en amplias regiones; qué diferencias hay entre los mapas y por qué pocos minutos de exposición sin protección pueden provocar enrojecimiento
+NOTICIA6|Pronóstico para la Argentina: la OCDE bajó a 0,8% la proyección de crecimiento para 2026
+DETALLE6|A contramano de la mejora global, el organismo recortó su previsión en 1,8 puntos respecto de la estimación previa; también redujo su expectativa para el año que viene; esperan además una inflación más elevada
 FUENTE6|La Nacion
-NOTICIA7|La otra cara de El Niño: el agua escasea en la principal zona productiva y se demoran siembras
-DETALLE7|Según la Bolsa de Comercio de Rosario, el 90% de la región núcleo tiene reservas de agua entre regulares y escasas; productores bonaerenses advierten sobre los primeros síntomas de estrés hídrico y atrasos en la implantación de soja de segunda
+NOTICIA7|Anuncian valores extremos de índice UV en gran parte del país: las zonas más afectadas por u...
+DETALLE7|El pronóstico para este viernes muestra niveles elevados de radiación ultravioleta en amplias regiones; qué diferencias hay entre los mapas y por qué pocos minutos de exposición sin protección pueden provocar enrojecimiento
 FUENTE7|La Nacion
 NOTICIA8|La Libertad Avanza competirá sin alianzas en Neuquén, pero aún no anuncia sus candidatos
 DETALLE8|El partido de Milei mantiene el hermetismo, en medio de rumores sobre un posible acuerdo con el oficialismo provincial para las elecciones del 14 de febrero; el gobernador Figueroa evalúa postularse para la reelección y el PJ no presentará candidatos
