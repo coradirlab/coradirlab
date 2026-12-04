@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 16:50:48
+ACTUALIZADO|2026-12-04 16:55:36
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE1|La divisa oficial se comercializa a $1645 para la venta; por su parte, el dólar informal se ubica en los $1660 para la misma operación
+NOTICIA1|Detuvieron a Jaime Pressly, la actriz de My Name Is Earl, en Los Ángeles por conducir ebria
+DETALLE1|La protagonista de No es otra tonta película americana conducía bajo los efectos del alcohol y terminó estrellando su auto contra un muro
 FUENTE1|La Nacion
-NOTICIA2|El Gobierno activó una campaña para relativizar el informe de pobreza de la UCA por un “erro...
-DETALLE2|Agustín Salvia admitió una falla de comunicación en la ficha técnica que no cambia el resultado del estudio; Milei y sus ministros tomaron su frase para decir que el ínidce de 43,4% es incorrecto
-FUENTE2|La Nacion
-NOTICIA3|Israel: Eisenkot rechaza una oferta de unidad de Netanyahu y acelera las negociaciones para ...
-DETALLE3|El líder opositor busca construir una coalición amplia que permita desplazar al actual primer ministro; tiene plazo hasta el domingo para presentar una alianza o pedir una extensión de dos semanas
+NOTICIA2|Andy Burnham y Emmanuel Macron exigieron a Rusia poner fin a sus "amenazas nucleares imprude...
+DETALLE2|Ambos dirigentes calificaron de desinformación la transcripción atribuida a su diálogo y exigieron a Moscú un alto el fuego inmediato, el fin de la invasión rusa y el cese de la escalada europea
+FUENTE2|Infobae Mundo
+NOTICIA3|La Justicia rechazó la reapertura de la causa sobre el presunto complot para hacer caer a De...
+DETALLE3|La investigación fue cerrada en 2014, pero en febrero de este año el fiscal Stornelli solicitó que se reabriera; hoy, la Cámara Federal desestimó el pedido
 FUENTE3|La Nacion
-NOTICIA4|Gabriel Batistuta será parte de la despedida de Tevez en la Bombonera
-DETALLE4|El histórico exdelantero se sumó a la exclusiva lista de invitados que jugará el próximo 19 de diciembre en el encuentro homenaje al ‘Apache’
+NOTICIA4|El fiscal pidió a la AFA que explique las transferencias millonarias al jefe de los árbitros...
+DETALLE4|González acelera la búsqueda del patrimonio del dirigente, cercano a Claudio “Chiqui” Tapia
 FUENTE4|La Nacion
-NOTICIA5|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
-DETALLE5|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA5|El cansancio de fin de año y el desafío de dejar la presión de lado
+DETALLE5|Son tiempos en los que el verdadero progreso pasa por recuperar el valor cultural de las siestas sin culpas y el vivir sin presiones y pendientes perpetuos
 FUENTE5|La Nacion
-NOTICIA6|Boom del turismo chino en la Argentina: se duplican los vuelos entre ambos países
-DETALLE6|Llegaron más de 67.000 visitantes del gigante asiático en lo que va del año; se trata de un 42,1% más que en igual período de 2025; a un año de su desembarco, China Eastern pasará de dos a cuatro frecuencias semanales
+NOTICIA6|Apuesta en alza: la colza ya supera las 130.000 hectáreas y gana terreno como negocio
+DETALLE6|En RAGT Semillas sostienen que el cultivo tendrá un “gran dinanismo” en las próximas siembras
 FUENTE6|La Nacion
-NOTICIA7|Desconcierto en La Habana por una avioneta que sobrevoló la ciudad y arrojó panfletos con un...
-DETALLE7|Una aeronave de color verde oliva voló a baja altura mientras vecinos se congregaban para observarla; en redes sociales afirmaron que arrojó panfletos con críticas al gobierno
+NOTICIA7|El Mercosur quedó al borde de la ruptura después de una cumbre cargada de tensión
+DETALLE7|Con intereses diferentes, Milei y Lula expusieron sus diferencias y no hay visos de una posible reconciliación
 FUENTE7|La Nacion
-NOTICIA8|Cristiano Ronaldo volvió a convertir para el Al Nassr y cada vez está más cerca de los 1.000...
-DETALLE8|El atacante portugués de 41 años se sigue superando y anotó en el triunfo del Al Nassr.Fue para el 1-0 sobre Al-Qadisiya en la Saudi Pro League.
-FUENTE8|Clarin
-NOTICIA9|Milei compartió la carta que recibió del papa León XIV tras su visita a la Argentina: “Tierr...
-DETALLE9|El Sumo Pontífice agradeció al mandatario por el recibimiento y pidió que el país siga “brindando la bienvenida a todos desde el respeto”
+NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE8|La divisa oficial se comercializa a $1645 para la venta; por su parte, el dólar informal se ubica en los $1660 para la misma operación
+FUENTE8|La Nacion
+NOTICIA9|El Gobierno activó una campaña para relativizar el informe de pobreza de la UCA por un “erro...
+DETALLE9|Agustín Salvia admitió una falla de comunicación en la ficha técnica que no cambia el resultado del estudio; Milei y sus ministros tomaron su frase para decir que el ínidce de 43,4% es incorrecto
 FUENTE9|La Nacion
-NOTICIA10|Francia y el Reino Unido lideran un acuerdo de 40 países para frenar a la "flota fantasma" rusa
-DETALLE10|La red, creada tras la invasión de Ucrania, transporta cerca del 80% del crudo que Rusia exporta, mediante embarcaciones antiguas y pabellones de terceros países que dificultan su identificación
-FUENTE10|Infobae Mundo
-NOTICIA11|EN DEFENSA DE LA VERDAD, EL HONOR Y LA TRAYECTORIA EMPRESARIA
-DETALLE11|
-FUENTE11|Clarin
-NOTICIA12|La Academia Nacional de Periodismo repudió el video hecho con IA de Milei en el que golpea a...
-DETALLE12|La entidad cuestionó al Presidente por compartir las imágenes generadas con inteligencia artificial en las que aparece agrediendo a periodistas.Advirtió sobre una posible escalada de la violencia y convocó a dirigentes políticos, empresarios y gremios a defender la libertad de expresión.
-FUENTE12|Clarin
-NOTICIA13|Fin de semana largo: cómo funcionarán los servicios públicos, el transporte y los bancos
-DETALLE13|Entre el sábado 5 y el martes 8 de diciembre habrá cuatro días consecutivos de descanso por el día no laborable con fines turísticos y el Día de la Inmaculada Concepción; el tren Mitre estará interrumpido por obras
+NOTICIA10|Israel: Eisenkot rechaza una oferta de unidad de Netanyahu y acelera las negociaciones para ...
+DETALLE10|El líder opositor busca construir una coalición amplia que permita desplazar al actual primer ministro; tiene plazo hasta el domingo para presentar una alianza o pedir una extensión de dos semanas
+FUENTE10|La Nacion
+NOTICIA11|Gabriel Batistuta será parte de la despedida de Tevez en la Bombonera
+DETALLE11|El histórico exdelantero se sumó a la exclusiva lista de invitados que jugará el próximo 19 de diciembre en el encuentro homenaje al ‘Apache’
+FUENTE11|La Nacion
+NOTICIA12|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
+DETALLE12|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE12|La Nacion
+NOTICIA13|Boom del turismo chino en la Argentina: se duplican los vuelos entre ambos países
+DETALLE13|Llegaron más de 67.000 visitantes del gigante asiático en lo que va del año; se trata de un 42,1% más que en igual período de 2025; a un año de su desembarco, China Eastern pasará de dos a cuatro frecuencias semanales
 FUENTE13|La Nacion
-NOTICIA14|La industria automotriz produjo menos autos en noviembre y las exportaciones profundizaron s...
-DETALLE14|El sector atraviesa un escenario de retracción, marcado por una menor actividad en las plantas y una demanda externa más débil
+NOTICIA14|Desconcierto en La Habana por una avioneta que sobrevoló la ciudad y arrojó panfletos con un...
+DETALLE14|Una aeronave de color verde oliva voló a baja altura mientras vecinos se congregaban para observarla; en redes sociales afirmaron que arrojó panfletos con críticas al gobierno
 FUENTE14|La Nacion
-NOTICIA15|Caminos y Sabores 2027, con un espacio para alfajores: cuándo y dónde es y cuánto cuestan lo...
-DETALLE15|La feria gastronómica regresará a BA Ferial del 8 al 11 de julio; habrá espacios más pequeños para las pymes, una distribución renovada y nuevas alternativas para los productores
-FUENTE15|La Nacion
-NOTICIA16|Las acciones argentinas rebotan hasta casi 9% en Wall Street y el riesgo país se aleja de lo...
-DETALLE16|Los bonos soberanos vuelven a subir y el indicador elaborado por JP Morgan cae casi 50 unidades; el Merval avanza 2,4% tras tres ruedas de pérdidas
+NOTICIA15|Cristiano Ronaldo volvió a convertir para el Al Nassr y cada vez está más cerca de los 1.000...
+DETALLE15|El atacante portugués de 41 años se sigue superando y anotó en el triunfo del Al Nassr.Fue para el 1-0 sobre Al-Qadisiya en la Saudi Pro League.
+FUENTE15|Clarin
+NOTICIA16|Milei compartió la carta que recibió del papa León XIV tras su visita a la Argentina: “Tierr...
+DETALLE16|El Sumo Pontífice agradeció al mandatario por el recibimiento y pidió que el país siga “brindando la bienvenida a todos desde el respeto”
 FUENTE16|La Nacion
-NOTICIA17|Soledad Pastorutti lanza su versión de “Alma Misionera” y donará todas las regalías a dos in...
-DETALLE17|La cantante entonó el tradicional tema religioso durante la visita de León XIV junto a su hermana Natalia y su actuación generó gran repercusión
-FUENTE17|La Nacion
-NOTICIA18|Adiós pasaporte para deudores: la medida del Departamento de Estado de EE.UU. para personas ...
-DETALLE18|EE.UU. revoca pasaportes por deudas de manutención de US$10.000 o más desde el 30 de noviembre: cómo se notifica, qué hacer y cuánto demora el trámite
-FUENTE18|La Nacion
-NOTICIA19|Brexit, tensiones separatistas y Malvinas: los primeros cuatro meses de Andy Burnham al fren...
-DETALLE19|El exalcalde del Gran Manchester busca trasladar a todo el país la popularidad que conquistó en el norte de Inglaterra
-FUENTE19|La Nacion
-NOTICIA20|Estrés crónico: qué es, cómo afecta al cuerpo y por qué puede pasar inadvertido
-DETALLE20|El especialista advirtió en LN+ sobre el impacto del estrés sostenido en el organismo, explicó cómo afecta al corazón y señaló que puede duplicar el riesgo de infarto
+NOTICIA17|Francia y el Reino Unido lideran un acuerdo de 40 países para frenar a la "flota fantasma" rusa
+DETALLE17|La red, creada tras la invasión de Ucrania, transporta cerca del 80% del crudo que Rusia exporta, mediante embarcaciones antiguas y pabellones de terceros países que dificultan su identificación
+FUENTE17|Infobae Mundo
+NOTICIA18|EN DEFENSA DE LA VERDAD, EL HONOR Y LA TRAYECTORIA EMPRESARIA
+DETALLE18|
+FUENTE18|Clarin
+NOTICIA19|La Academia Nacional de Periodismo repudió el video hecho con IA de Milei en el que golpea a...
+DETALLE19|La entidad cuestionó al Presidente por compartir las imágenes generadas con inteligencia artificial en las que aparece agrediendo a periodistas.Advirtió sobre una posible escalada de la violencia y convocó a dirigentes políticos, empresarios y gremios a defender la libertad de expresión.
+FUENTE19|Clarin
+NOTICIA20|Fin de semana largo: cómo funcionarán los servicios públicos, el transporte y los bancos
+DETALLE20|Entre el sábado 5 y el martes 8 de diciembre habrá cuatro días consecutivos de descanso por el día no laborable con fines turísticos y el Día de la Inmaculada Concepción; el tren Mitre estará interrumpido por obras
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
