@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 09:55:35
+ACTUALIZADO|2026-12-04 10:01:22
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Annemarie Heinrich, el nombre de una una leyenda que se mantiene viva en manos de sus hijos
-DETALLE1|Alicia y Ricardo Sanguinetti, fotógrafos los dos, conservan y custodian el legado de una mujer clave para las artes visuales del siglo XX; ahora, reeditan “El ballet en la Argentina”, un libro que seis décadas después de su publicación se había convertido en una “figurita difícil”
+NOTICIA1|El bitcoin rozó los US$50.000 mientras aumenta la cotización de las cripto poscuánticas
+DETALLE1|En su punto más bajo en 2 años, se recuperó apenas en la mañana del viernes a US$52.000, mientras la industria cripto evalúa la gravedad de las advertencias de la Agencia de Seguridad Nacional de EE.UU.
 FUENTE1|La Nacion
-NOTICIA2|Ricardo Darín fue homenajeado en la Embajada de Francia: Susana Giménez, Diego Peretti y su ...
-DETALLE2|La ceremonia se llevó a cabo en el Palacio Ortiz Basualdo y fue presidida por el embajador Romain Nadal
+NOTICIA2|Annemarie Heinrich, el nombre de una una leyenda que se mantiene viva en manos de sus hijos
+DETALLE2|Alicia y Ricardo Sanguinetti, fotógrafos los dos, conservan y custodian el legado de una mujer clave para las artes visuales del siglo XX; ahora, reeditan “El ballet en la Argentina”, un libro que seis décadas después de su publicación se había convertido en una “figurita difícil”
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: continúa la discusión por el presupuesto universitario ...
-DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Ricardo Darín fue homenajeado en la Embajada de Francia: Susana Giménez, Diego Peretti y su ...
+DETALLE3|La ceremonia se llevó a cabo en el Palacio Ortiz Basualdo y fue presidida por el embajador Romain Nadal
 FUENTE3|La Nacion
-NOTICIA4|Mariano Zegarelli: el diagnóstico de su hijo lo llevó de la adversidad al legado colectivo
-DETALLE4|
+NOTICIA4|Javier Milei y sus medidas, en vivo: continúa la discusión por el presupuesto universitario ...
+DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Bailando con las estrellas: qué se sabe del nuevo ciclo de Santiago del Moro y qué piensa de...
-DETALLE5|El ex conductor de Gran Hermano llevará adelante el nuevo desafío; los nombres fuertes que suenan, las comparaciones con Marcelo Tinelli y el rol de Xuxa
+NOTICIA5|Mariano Zegarelli: el diagnóstico de su hijo lo llevó de la adversidad al legado colectivo
+DETALLE5|
 FUENTE5|La Nacion
-NOTICIA6|La tristeza de Karina La Princesita por la situación que la obligó a cancelar su show: “No e...
-DETALLE6|La cantante tenía previsto presentarse este viernes en Uruguay, pero una serie de problemas con sus vuelos modificaron por completo su agenda
+NOTICIA6|Bailando con las estrellas: qué se sabe del nuevo ciclo de Santiago del Moro y qué piensa de...
+DETALLE6|El ex conductor de Gran Hermano llevará adelante el nuevo desafío; los nombres fuertes que suenan, las comparaciones con Marcelo Tinelli y el rol de Xuxa
 FUENTE6|La Nacion
-NOTICIA7|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE7|La divisa oficial se comercializa a $1645 para la venta; por su parte, el dólar informal se ubica en los $1665 para la misma operación
+NOTICIA7|La tristeza de Karina La Princesita por la situación que la obligó a cancelar su show: “No e...
+DETALLE7|La cantante tenía previsto presentarse este viernes en Uruguay, pero una serie de problemas con sus vuelos modificaron por completo su agenda
 FUENTE7|La Nacion
-NOTICIA8|Incendio en Sarov, el corazón atómico de Rusia: cómo es la ciudad secreta donde la URSS cons...
-DETALLE8|No figuraba en los mapas soviéticos, sólo se podía entrar con permiso especial y allí nació en 1946 el laboratorio que diseñó la primera arma nuclear rusa. Ahora, un siniestro dejó cinco muertos y Moscú asegura que no hay fuga radiactiva
-FUENTE8|Infobae Mundo
-NOTICIA9|Boca juntó cuatro virtudes que lo hicieron único: el manual del campeón que no se mareó con ...
-DETALLE9|El Xeneize sostiene la ambición pese a haber ganado tres títulos en apenas 25 días
-FUENTE9|La Nacion
-NOTICIA10|Un estudiante de arqueología buscaba información en Google y descubrió por accidente una ant...
-DETALLE10|El investigador encontró un estudio de monitoreo ambiental que reveló miles de estructuras ocultas bajo la vegetación. El hallazgo permitió identificar un asentamiento desconocido para la comunidad arqueológica.
-FUENTE10|Clarin
-NOTICIA11|El secuestro de Toos van der Valk: la historia real detrás del thriller neerlandés que arras...
-DETALLE11|Con seis episodios, la miniserie reconstruye el rapto ocurrido en 1982 contra la heredera del mayor imperio hotelero del país, un episodio que exigió un rescate récord; los detalles en la nota
-FUENTE11|La Nacion
-NOTICIA12|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
-DETALLE12|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE8|La divisa oficial se comercializa a $1645 para la venta; por su parte, el dólar informal se ubica en los $1665 para la misma operación
+FUENTE8|La Nacion
+NOTICIA9|Incendio en Sarov, el corazón atómico de Rusia: cómo es la ciudad secreta donde la URSS cons...
+DETALLE9|No figuraba en los mapas soviéticos, sólo se podía entrar con permiso especial y allí nació en 1946 el laboratorio que diseñó la primera arma nuclear rusa. Ahora, un siniestro dejó cinco muertos y Moscú asegura que no hay fuga radiactiva
+FUENTE9|Infobae Mundo
+NOTICIA10|Boca juntó cuatro virtudes que lo hicieron único: el manual del campeón que no se mareó con ...
+DETALLE10|El Xeneize sostiene la ambición pese a haber ganado tres títulos en apenas 25 días
+FUENTE10|La Nacion
+NOTICIA11|Un estudiante de arqueología buscaba información en Google y descubrió por accidente una ant...
+DETALLE11|El investigador encontró un estudio de monitoreo ambiental que reveló miles de estructuras ocultas bajo la vegetación. El hallazgo permitió identificar un asentamiento desconocido para la comunidad arqueológica.
+FUENTE11|Clarin
+NOTICIA12|El secuestro de Toos van der Valk: la historia real detrás del thriller neerlandés que arras...
+DETALLE12|Con seis episodios, la miniserie reconstruye el rapto ocurrido en 1982 contra la heredera del mayor imperio hotelero del país, un episodio que exigió un rescate récord; los detalles en la nota
 FUENTE12|La Nacion
-NOTICIA13|Se viene de nuevo el calor agobiante: qué día llegará a 35°C la temperatura máxima y cuándo ...
-DETALLE13|El pronóstico anticipa un ascenso térmico desde el viernes y jornadas calurosas durante el fin de semana largo; las posibilidades de precipitaciones serán muy bajas en el período informado
+NOTICIA13|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
+DETALLE13|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
 FUENTE13|La Nacion
-NOTICIA14|Super Niño 2026: qué se espera en la Argentina (y el mundo) del fenómeno que la ONU calificó...
-DETALLE14|Los últimos pronósticos anticipan la llegada de un calor agobiante y lluvias intensas en distintas regiones del país; las autoridades alertaron: “Ya está haciendo daño”
+NOTICIA14|Se viene de nuevo el calor agobiante: qué día llegará a 35°C la temperatura máxima y cuándo ...
+DETALLE14|El pronóstico anticipa un ascenso térmico desde el viernes y jornadas calurosas durante el fin de semana largo; las posibilidades de precipitaciones serán muy bajas en el período informado
 FUENTE14|La Nacion
-NOTICIA15|Conrado Estol explicó cuándo la ansiedad puede convertirse en una señal de alerta
-DETALLE15|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
+NOTICIA15|Super Niño 2026: qué se espera en la Argentina (y el mundo) del fenómeno que la ONU calificó...
+DETALLE15|Los últimos pronósticos anticipan la llegada de un calor agobiante y lluvias intensas en distintas regiones del país; las autoridades alertaron: “Ya está haciendo daño”
 FUENTE15|La Nacion
-NOTICIA16|Pilar Sordo explicó por qué salir de la zona de confort es clave para crecer
-DETALLE16|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
+NOTICIA16|Conrado Estol explicó cuándo la ansiedad puede convertirse en una señal de alerta
+DETALLE16|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
 FUENTE16|La Nacion
-NOTICIA17|Joseph Pilates y una advertencia sobre la salud: cuáles son los malos hábitos que pueden pro...
-DETALLE17|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+NOTICIA17|Pilar Sordo explicó por qué salir de la zona de confort es clave para crecer
+DETALLE17|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
 FUENTE17|La Nacion
-NOTICIA18|La frase de Séneca que invita a repensar el significado de la suerte
-DETALLE18|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
+NOTICIA18|Joseph Pilates y una advertencia sobre la salud: cuáles son los malos hábitos que pueden pro...
+DETALLE18|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
 FUENTE18|La Nacion
-NOTICIA19|Qué dijo Gabriel Rolón sobre los momentos de la vida que son irrepetibles
-DETALLE19|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+NOTICIA19|La frase de Séneca que invita a repensar el significado de la suerte
+DETALLE19|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
 FUENTE19|La Nacion
-NOTICIA20|Efemérides del 4 de diciembre: ¿qué pasó un día como hoy?
-DETALLE20|La jornada incluye el Día de la Publicidad en la Argentina, así como otros aniversarios y eventos asociados a la fecha
+NOTICIA20|Qué dijo Gabriel Rolón sobre los momentos de la vida que son irrepetibles
+DETALLE20|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
