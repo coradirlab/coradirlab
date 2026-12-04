@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 20:15:46
+ACTUALIZADO|2026-12-04 20:20:47
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
@@ -16,7 +16,7 @@ NOTICIA4|Joe Louis Barrow ya no debe impuestos: tardío reconocimiento a un hér
 DETALLE4|El presidente Trump reconoce al boxeador: limpia su honor a 41 años de su muerte
 FUENTE4|La Nacion
 NOTICIA5|Pronóstico para la Argentina: la OCDE bajó a 0,8% la proyección de crecimiento para 2026
-DETALLE5|A contramano de la mejora global, el organismo recortó su previsión en 1,8 puntos respecto de la estimación previa; también redujo su expectativa para el año que viene
+DETALLE5|A contramano de la mejora global, el organismo recortó su previsión en 1,8 puntos respecto de la estimación previa; también redujo su expectativa para el año que viene; esperan además una inflación más elevada
 FUENTE5|La Nacion
 NOTICIA6|Anuncian valores extremos de índice UV en gran parte del país: las zonas más afectadas por u...
 DETALLE6|El pronóstico para este viernes muestra niveles elevados de radiación ultravioleta en amplias regiones; qué diferencias hay entre los mapas y por qué pocos minutos de exposición sin protección pueden provocar enrojecimiento
