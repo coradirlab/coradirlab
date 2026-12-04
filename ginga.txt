@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 17:51:05
+ACTUALIZADO|2026-12-04 17:55:34
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Condenaron a seis meses de prisión a John Bolton, el exasesor que se convirtió en uno de los...
-DETALLE1|El exfuncionario admitió haber retenido información clasificada en un diario que compartió con su esposa y su hija, y el presidente celebró el fallo
+NOTICIA1|Conrado Estol explicó cuándo la ansiedad puede convertirse en una señal de alerta
+DETALLE1|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
 FUENTE1|La Nacion
-NOTICIA2|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
-DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|Pilar Sordo explicó por qué salir de la zona de confort es clave para crecer
+DETALLE2|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
 FUENTE2|La Nacion
-NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE3|La divisa oficial se comercializa a $1645 para la venta; por su parte, el dólar informal se ubica en los $1660 para la misma operación
+NOTICIA3|La Corte Suprema de Justicia tomó la causa para decidir sobre una eventual reelección de Jal...
+DETALLE3|Le dio diez días hábiles a la provincia para contestar la demanda que impulsa la oposición; se apartó así de lo dictaminado por la Procuración
 FUENTE3|La Nacion
-NOTICIA4|Tasaron la quinta de Pilar vinculada a la AFA a pesar de la oposición de quienes aparecen co...
-DETALLE4|La Cámara Federal rechazó un pedido para impedir la inspección de los peritos tasadores del predio en el barrio La Lonja
+NOTICIA4|Joseph Pilates y una advertencia sobre la salud: cuáles son los malos hábitos que pueden pro...
+DETALLE4|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
 FUENTE4|La Nacion
-NOTICIA5|Les dio un bono de $1,5 millones a sus empleados y planea llevarlos de viaje al Caribe con s...
-DETALLE5|Fabián Macías, dueño de una empresa agropecuaria familiar en Córdoba, entrega premios económicos a sus trabajadores desde hace más de una década; en 2017 incorporó los viajes al exterior con todos los gastos pagos y ahora evalúa una estadía en Aruba; desde 2023 es intendente por el oficialismo provincial
+NOTICIA5|La frase de Séneca que invita a repensar el significado de la suerte
+DETALLE5|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
 FUENTE5|La Nacion
-NOTICIA6|Ucrania advirtió que Rusia podría culparlos por la explosión en el centro de investigación n...
-DETALLE6|La posibilidad surgió tras los ataques reivindicados por Volodímir Zelensky contra objetivos del país vecino en las últimas horas, aunque las fuerzas armadas no incluyeron el centro nuclear entre los blancos reportados
-FUENTE6|Infobae Mundo
-NOTICIA7|La Patagonia que pocos conocen: un nuevo circuito de 500 kilómetros entre lagos, montañas y ...
-DETALLE7|Se llama Patagonia 41 y recorre algunos de los paisajes más remotos de Santa Cruz. Dos alternativas para disfrutar de una ruta escénica al pie de la cordillera.
-FUENTE7|Clarin
-NOTICIA8|Gabriel Batistuta será parte de la despedida de Tevez en la Bombonera
-DETALLE8|El histórico exdelantero se sumó a la exclusiva lista de invitados que jugará el próximo 19 de diciembre en el encuentro homenaje al ‘Apache’
+NOTICIA6|Qué dijo Gabriel Rolón sobre los momentos de la vida que son irrepetibles
+DETALLE6|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+FUENTE6|La Nacion
+NOTICIA7|Café: cuáles son los riesgos de su consumo y cómo puede afectar la salud cardiovascular
+DETALLE7|Jorge Tartaglione explicó en LN+ cómo se relaciona el consumo de esta bebida con las arritmias y las enfermedades cardíacas; qué cantidad aconsejó y por qué destacó la importancia del filtrado
+FUENTE7|La Nacion
+NOTICIA8|Condenaron a seis meses de prisión a John Bolton, el exasesor que se convirtió en uno de los...
+DETALLE8|El exfuncionario admitió haber retenido información clasificada en un diario que compartió con su esposa y su hija, y el presidente celebró el fallo
 FUENTE8|La Nacion
-NOTICIA9|De Guillermo Francella a Marley: todos los famosos que celebraron la apertura de Baires Gril...
-DETALLE9|La cadena de restaurantes fundada en Miami desembarcó con su primer local en Buenos Aires. El exclusivo evento reunió a 200 invitados, entre celebridades, empresarios y referentes del mundo de la moda.
-FUENTE9|Clarin
-NOTICIA10|Cómo el Kremlin usa un diálogo falso entre Macron y Burnham para dejar a Europa fuera de la ...
-DETALLE10|En apenas cuatro días, dos capturas anónimas pasaron de un blog japonés a las redes sudafricanas y desataron una crisis diplomática que llevó a la Cancillería rusa a convocar a los embajadores francés y británico
+NOTICIA9|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
+DETALLE9|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE9|La Nacion
+NOTICIA10|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE10|La divisa oficial se comercializa a $1645 para la venta; por su parte, el dólar informal se ubica en los $1660 para la misma operación
 FUENTE10|La Nacion
-NOTICIA11|Íconos porteños: la ciudad distinguió a 12 pastelerías “emblemáticas”
-DETALLE11|El nuevo registro busca preservar la tradición y los oficios del rubro
+NOTICIA11|Tasaron la quinta de Pilar vinculada a la AFA a pesar de la oposición de quienes aparecen co...
+DETALLE11|La Cámara Federal rechazó un pedido para impedir la inspección de los peritos tasadores del predio en el barrio La Lonja
 FUENTE11|La Nacion
-NOTICIA12|Qué se sabe del incendio de gran magnitud en una fábrica de productos químicos en Malvinas A...
-DETALLE12|Defensa Civil bonaerense confirmó que los servicios de emergencia desplegaron un operativo en la zona; más de diez dotaciones de bomberos trabajan en el lugar; se investigan las causas del fuego y hasta el momento no se reportaron víctimas
+NOTICIA12|Les dio un bono de $1,5 millones a sus empleados y planea llevarlos de viaje al Caribe con s...
+DETALLE12|Fabián Macías, dueño de una empresa agropecuaria familiar en Córdoba, entrega premios económicos a sus trabajadores desde hace más de una década; en 2017 incorporó los viajes al exterior con todos los gastos pagos y ahora evalúa una estadía en Aruba; desde 2023 es intendente por el oficialismo provincial
 FUENTE12|La Nacion
-NOTICIA13|Cande Ruggeri espera su segundo bebé: así lo anunció Oscar Ruggeri sin el permiso de su hija
-DETALLE13|Al igual que en 2022 con la llegada de Vita, el exfutbolista se adelantó a los planes de la influencer y dio la primicia en vivo; el divertido cruce al aire con ella y su yerno tras la indiscreción
-FUENTE13|La Nacion
-NOTICIA14|Francia restituye los restos de personas de pueblos originarios que se exhibían en “zoológic...
-DETALLE14|“Es un acto de justicia”, dijo el presidente Emmanuel Macron; cientos de indígenas sudamericanos fueron exhibidos en el Jardín de Aclimatación, en París, entre 1877 y 1931
-FUENTE14|La Nacion
-NOTICIA15|Referentes de bitcoin buscan reforzar su seguridad ante la amenaza de la computación cuántica
-DETALLE15|Indicaron que la intención es elaborar propuestas antes de fines de 2027 para “realizar transacciones de forma segura”
+NOTICIA13|Ucrania advirtió que Rusia podría culparlos por la explosión en el centro de investigación n...
+DETALLE13|La posibilidad surgió tras los ataques reivindicados por Volodímir Zelensky contra objetivos del país vecino en las últimas horas, aunque las fuerzas armadas no incluyeron el centro nuclear entre los blancos reportados
+FUENTE13|Infobae Mundo
+NOTICIA14|La Patagonia que pocos conocen: un nuevo circuito de 500 kilómetros entre lagos, montañas y ...
+DETALLE14|Se llama Patagonia 41 y recorre algunos de los paisajes más remotos de Santa Cruz. Dos alternativas para disfrutar de una ruta escénica al pie de la cordillera.
+FUENTE14|Clarin
+NOTICIA15|Gabriel Batistuta será parte de la despedida de Tevez en la Bombonera
+DETALLE15|El histórico exdelantero se sumó a la exclusiva lista de invitados que jugará el próximo 19 de diciembre en el encuentro homenaje al ‘Apache’
 FUENTE15|La Nacion
-NOTICIA16|Está a menos de 20 km de Mar del Plata y es el destino ideal para los que buscan un poco más...
-DETALLE16|Esta localidad combina playas amplias, pesca, buena mesa y una rutina pensada para el descanso familiar
-FUENTE16|La Nacion
-NOTICIA17|Wall Street empieza a operar 23 horas: cómo impacta en la Argentina
-DETALLE17|A partir del domingo 6 de diciembre algunas bolsas de Estados Unidos sumarán sesiones nocturnas; no afecta el horario de negociación del mercado local
+NOTICIA16|De Guillermo Francella a Marley: todos los famosos que celebraron la apertura de Baires Gril...
+DETALLE16|La cadena de restaurantes fundada en Miami desembarcó con su primer local en Buenos Aires. El exclusivo evento reunió a 200 invitados, entre celebridades, empresarios y referentes del mundo de la moda.
+FUENTE16|Clarin
+NOTICIA17|Cómo el Kremlin usa un diálogo falso entre Macron y Burnham para dejar a Europa fuera de la ...
+DETALLE17|En apenas cuatro días, dos capturas anónimas pasaron de un blog japonés a las redes sudafricanas y desataron una crisis diplomática que llevó a la Cancillería rusa a convocar a los embajadores francés y británico
 FUENTE17|La Nacion
-NOTICIA18|Los Ángeles tuvo su peor año de mosquitos en esta década: cómo hacer un repelente casero efe...
-DETALLE18|Las lluvias, las altas temperaturas y la expansión de especies invasoras favorecieron la proliferación de estos insectos.
-FUENTE18|Clarin
-NOTICIA19|Javier Milei llamó "delincuente" al jefe del Observatorio de la UCA por la medición de pobre...
-DETALLE19|El Presidente dijo que Agustín Salvia "se disfrazaba de serio para poder operar".El director del Observatorio admitió un "error de información", pero aclaró que no hubo equivocaciones con los datos.
-FUENTE19|Clarin
-NOTICIA20|Cierre de semana con altibajos en el Mercado Agroganadero de Cañuelas
-DETALLE20|Con una entrada de 6015 vacunos, se pagó $4300 por novillos; el Índice Novillo del Mercado Agroganadero quedó en $3837,454
+NOTICIA18|Íconos porteños: la ciudad distinguió a 12 pastelerías “emblemáticas”
+DETALLE18|El nuevo registro busca preservar la tradición y los oficios del rubro
+FUENTE18|La Nacion
+NOTICIA19|Qué se sabe del incendio de gran magnitud en una fábrica de productos químicos en Malvinas A...
+DETALLE19|Defensa Civil bonaerense confirmó que los servicios de emergencia desplegaron un operativo en la zona; más de diez dotaciones de bomberos trabajan en el lugar; se investigan las causas del fuego y hasta el momento no se reportaron víctimas
+FUENTE19|La Nacion
+NOTICIA20|Cande Ruggeri espera su segundo bebé: así lo anunció Oscar Ruggeri sin el permiso de su hija
+DETALLE20|Al igual que en 2022 con la llegada de Vita, el exfutbolista se adelantó a los planes de la influencer y dio la primicia en vivo; el divertido cruce al aire con ella y su yerno tras la indiscreción
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
