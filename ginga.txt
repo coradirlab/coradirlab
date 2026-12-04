@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 08:25:35
+ACTUALIZADO|2026-12-04 08:30:01
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Tensión entre Europa y Rusia: París acusó al ex presidente Dmitri Medvédev de montar una ope...
-DETALLE1|El jefe de la diplomacia francesa calificó de “inaceptable” la convocatoria de los embajadores y anunció que le transmitirá su condena al encargado de negocios ruso
-FUENTE1|Infobae Mundo
-NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE2|Ayer la divisa oficial cerró a $1645 para la venta; por su parte, el dólar informal se ubicó en los $1665 para la misma operación
+NOTICIA1|Cargar el celular en modo avión: cuánto acelera el proceso y qué factores hay que tener en c...
+DETALLE1|El uso de esta configuración permite reducir el tiempo de carga al minimizar el consumo energético en segundo plano; qué dicen los expertos
+FUENTE1|La Nacion
+NOTICIA2|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
+DETALLE2|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
 FUENTE2|La Nacion
-NOTICIA3|Cargar el celular en modo avión: cuánto acelera el proceso y qué factores hay que tener en c...
-DETALLE3|El uso de esta configuración permite reducir el tiempo de carga al minimizar el consumo energético en segundo plano; qué dicen los expertos
+NOTICIA3|El papa León XIV agradeció a la Iglesia argentina por la organización de su visita al país
+DETALLE3|Tras su visita a la Argentina, el Pontífice envió una carta de agradecimiento a la Conferencia Episcopal Argentina
 FUENTE3|La Nacion
-NOTICIA4|Javier Milei y sus medidas, en vivo: continúa la discusión por el presupuesto universitario ...
-DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE4|La Nacion
-NOTICIA5|Colapinto quedó 15º en la primera práctica libre del Gran Premio de Abu Dhabi, la última fec...
-DETALLE5|Max Verstappen lideró el podio en el circuito de Yas Marina
+NOTICIA4|Tensión entre Europa y Rusia: París acusó al ex presidente Dmitri Medvédev de montar una ope...
+DETALLE4|El jefe de la diplomacia francesa calificó de “inaceptable” la convocatoria de los embajadores y anunció que le transmitirá su condena al encargado de negocios ruso
+FUENTE4|Infobae Mundo
+NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE5|Ayer la divisa oficial cerró a $1645 para la venta; por su parte, el dólar informal se ubicó en los $1665 para la misma operación
 FUENTE5|La Nacion
-NOTICIA6|El proyecto de Brad Pitt en África: creó un refugio de siete hectáreas que hoy resguarda a e...
-DETALLE6|El actor respaldó la iniciativa mediante su fundación y permitió ampliar las instalaciones destinadas a la protección de felinos en Namibia
+NOTICIA6|Javier Milei y sus medidas, en vivo: continúa la discusión por el presupuesto universitario ...
+DETALLE6|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|La ley de EE.UU. que permite el paro de las Grandes Ligas de Beisbol por no llegar a un acue...
-DETALLE7|Las Grandes Ligas de Béisbol (MLB, por sus siglas en inglés) quedaron paralizadas a las 12.01 a.m. del miércoles 2 de diciembre, hora del Este, por un cierre patronal.
+NOTICIA7|Colapinto quedó 15º en la primera práctica libre del Gran Premio de Abu Dhabi, la última fec...
+DETALLE7|Max Verstappen lideró el podio en el circuito de Yas Marina
 FUENTE7|La Nacion
-NOTICIA8|Se retira de la Argentina: la multinacional inglesa Finlays vendió su exportadora de té a un...
-DETALLE8|Browns Investment pagó 15 millones de dólares y tomó posesión de establecimientos y más de 2000 hectáreas de plantaciones
+NOTICIA8|El proyecto de Brad Pitt en África: creó un refugio de siete hectáreas que hoy resguarda a e...
+DETALLE8|El actor respaldó la iniciativa mediante su fundación y permitió ampliar las instalaciones destinadas a la protección de felinos en Namibia
 FUENTE8|La Nacion
-NOTICIA9|La generación que no logra comprarse una casa: por qué a la Argentina le falta un millón de ...
-DETALLE9|Los adultos de entre 30 y 45 años fueron los más afectados por el deterioro en el acceso a la vivienda propia entre 2010 y 2022
+NOTICIA9|La ley de EE.UU. que permite el paro de las Grandes Ligas de Beisbol por no llegar a un acue...
+DETALLE9|Las Grandes Ligas de Béisbol (MLB, por sus siglas en inglés) quedaron paralizadas a las 12.01 a.m. del miércoles 2 de diciembre, hora del Este, por un cierre patronal.
 FUENTE9|La Nacion
-NOTICIA10|Hay alerta amarilla por tormentas, vientos y calor extremo para este viernes 4 de diciembre:...
-DETALLE10|El SMN informó que se esperan importantes precipitaciones para la región cuyana; en el AMBA la máxima será de 30°C
+NOTICIA10|Se retira de la Argentina: la multinacional inglesa Finlays vendió su exportadora de té a un...
+DETALLE10|Browns Investment pagó 15 millones de dólares y tomó posesión de establecimientos y más de 2000 hectáreas de plantaciones
 FUENTE10|La Nacion
-NOTICIA11|Empezó con 12 gallinas y es un imperio: el segundo mayor grupo avícola del país compró la em...
-DETALLE11|Las Camelias adquirió Fepasa, la firma entrerriana que estaba en manos de la familia de Marcos Ligato; con la operación pasa a representar casi el 13% de la faena nacional
+NOTICIA11|La generación que no logra comprarse una casa: por qué a la Argentina le falta un millón de ...
+DETALLE11|Los adultos de entre 30 y 45 años fueron los más afectados por el deterioro en el acceso a la vivienda propia entre 2010 y 2022
 FUENTE11|La Nacion
-NOTICIA12|La nueva cosecha de trigo será la de mayor ingreso de dólares de la historia
-DETALLE12|La Bolsa de Cereales de Buenos Aires, que espera una producción de 25 millones de toneladas, aguarda ventas al exterior del ciclo 2026/2027 por US$4686 millones
+NOTICIA12|Hay alerta amarilla por tormentas, vientos y calor extremo para este viernes 4 de diciembre:...
+DETALLE12|El SMN informó que se esperan importantes precipitaciones para la región cuyana; en el AMBA la máxima será de 30°C
 FUENTE12|La Nacion
-NOTICIA13|Incendio en Sarov, el corazón atómico de Rusia: cómo es la ciudad secreta donde la URSS cons...
-DETALLE13|No figuraba en los mapas soviéticos, sólo se podía entrar con permiso especial y allí nació en 1946 el laboratorio que diseñó la primera arma nuclear rusa. Ahora, un siniestro dejó cinco muertos y Moscú asegura que no hay fuga radiactiva
-FUENTE13|Infobae Mundo
-NOTICIA14|El extraño caso del agricultor que en los últimos dos años compró más de 1000 balas por día
-DETALLE14|El misionero Claudio Roberto E. fue procesado sin prisión preventiva por entregar armas a personas sin las autorizaciones correspondientes
+NOTICIA13|Empezó con 12 gallinas y es un imperio: el segundo mayor grupo avícola del país compró la em...
+DETALLE13|Las Camelias adquirió Fepasa, la firma entrerriana que estaba en manos de la familia de Marcos Ligato; con la operación pasa a representar casi el 13% de la faena nacional
+FUENTE13|La Nacion
+NOTICIA14|La nueva cosecha de trigo será la de mayor ingreso de dólares de la historia
+DETALLE14|La Bolsa de Cereales de Buenos Aires, que espera una producción de 25 millones de toneladas, aguarda ventas al exterior del ciclo 2026/2027 por US$4686 millones
 FUENTE14|La Nacion
-NOTICIA15|Emergencia e incendio en el principal centro de investigación nuclear de Rusia: cinco muertos
-DETALLE15|El gobierno de Vladimir Putin aseguró que “no había peligro para las personas ni para el medio ambiente”; Sarov es una ciudad restringida al público y allí se desarrollaron armas nucleares durante la Guerra Fría
-FUENTE15|La Nacion
-NOTICIA16|Un incendio en el principal centro de investigación de armas nucleares de Rusia dejó al meno...
-DETALLE16|El episodio ocurrió el jueves en Sarov, una ciudad cerrada de la región de Nizhni Nóvgorod, a 370 kilómetros de Moscú, que recién lo informó hoy. Anteriormente conocida como Arzamás-16, constituye uno de los principales centros para investigación y desarrollo de armamento atómico
-FUENTE16|Infobae Mundo
-NOTICIA17|Crean un barrio con calles, patios, callejones y plazas pensados para quienes ya no pueden r...
-DETALLE17|Cerca de Ámsterdam, 188 personas con Alzheimer o demencia avanzada viven en 27 casas; se trata de un pueblo que convierte el diseño urbano en herramienta terapéutica
+NOTICIA15|Incendio en Sarov, el corazón atómico de Rusia: cómo es la ciudad secreta donde la URSS cons...
+DETALLE15|No figuraba en los mapas soviéticos, sólo se podía entrar con permiso especial y allí nació en 1946 el laboratorio que diseñó la primera arma nuclear rusa. Ahora, un siniestro dejó cinco muertos y Moscú asegura que no hay fuga radiactiva
+FUENTE15|Infobae Mundo
+NOTICIA16|El extraño caso del agricultor que en los últimos dos años compró más de 1000 balas por día
+DETALLE16|El misionero Claudio Roberto E. fue procesado sin prisión preventiva por entregar armas a personas sin las autorizaciones correspondientes
+FUENTE16|La Nacion
+NOTICIA17|Emergencia e incendio en el principal centro de investigación nuclear de Rusia: cinco muertos
+DETALLE17|El gobierno de Vladimir Putin aseguró que “no había peligro para las personas ni para el medio ambiente”; Sarov es una ciudad restringida al público y allí se desarrollaron armas nucleares durante la Guerra Fría
 FUENTE17|La Nacion
-NOTICIA18|Después de más de 10 años, IRSA abre un nuevo shopping y revive un ícono de los 90 en Buenos...
-DETALLE18|El grupo liderado por Eduardo Elsztain recuperó un histórico centro comercial y lo reconvirtió en un outlet con 50 locales, 14 salas de cine y una fuerte apuesta por el entretenimiento
-FUENTE18|La Nacion
-NOTICIA19|Leandro Paredes le dedicó un emotivo mensaje a su hija Victoria por sus 13 años: “Mi princes...
-DETALLE19|El capitán de Boca Juniors compartió una tierna postal junto a su hija mayor por el día de su cumpleaños; los detalles en la nota
+NOTICIA18|Un incendio en el principal centro de investigación de armas nucleares de Rusia dejó al meno...
+DETALLE18|El episodio ocurrió el jueves en Sarov, una ciudad cerrada de la región de Nizhni Nóvgorod, a 370 kilómetros de Moscú, que recién lo informó hoy. Anteriormente conocida como Arzamás-16, constituye uno de los principales centros para investigación y desarrollo de armamento atómico
+FUENTE18|Infobae Mundo
+NOTICIA19|Crean un barrio con calles, patios, callejones y plazas pensados para quienes ya no pueden r...
+DETALLE19|Cerca de Ámsterdam, 188 personas con Alzheimer o demencia avanzada viven en 27 casas; se trata de un pueblo que convierte el diseño urbano en herramienta terapéutica
 FUENTE19|La Nacion
-NOTICIA20|Facundo Arana habló de los rumores de romance con una fotógrafa uruguaya y fue contundente
-DETALLE20|El actor, que esta semana fue vinculado sentimentalmente con Drea León, rompió el silencio con un firme descargo
+NOTICIA20|Después de más de 10 años, IRSA abre un nuevo shopping y revive un ícono de los 90 en Buenos...
+DETALLE20|El grupo liderado por Eduardo Elsztain recuperó un histórico centro comercial y lo reconvirtió en un outlet con 50 locales, 14 salas de cine y una fuerte apuesta por el entretenimiento
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
