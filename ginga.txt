@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 18:31:06
+ACTUALIZADO|2026-12-04 18:35:38
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Roban de un parque público francés una escultura de bronce de 400 kilos valuada en 400.000 e...
@@ -9,59 +9,59 @@ FUENTE1|Infobae Mundo
 NOTICIA2|Récord histórico: hay más de 3.000 multimillonarios en el mundo y su riqueza duplicó la de h...
 DETALLE2|El banco suizo UBS documentó que el patrimonio colectivo del grupo rozó los USD 19,7 billones en 2026, con la inteligencia artificial como principal motor de las ganancias
 FUENTE2|Infobae Mundo
-NOTICIA3|Buenas noticias para migrantes: la pregunta del IRS que pasaría a ser opcional en las declar...
-DETALLE3|Pregunta de ciudadanía del IRS en las declaraciones de impuestos de 2027: podría ser opcional, según Politico, pero no es definitivo; qué se sabe
+NOTICIA3|Airbag estrenó cuatro canciones inéditas antes de su sexto estadio River
+DETALLE3|Los hermanos Sardelli amplían el universo de El club de la pelea II con nuevos lanzamientos a días de volver al Monumental
 FUENTE3|La Nacion
-NOTICIA4|Mauricio Pochettino promete triunfos en Manchester United: “Los resultados serán muy positivos”
-DETALLE4|Penúltimos en la Premier League, los Diablos Rojos atraviesas unos crisis que por ahora no apunta al DT; este sábado, vs. Coventry City
+NOTICIA4|Buenas noticias para migrantes: la pregunta del IRS que pasaría a ser opcional en las declar...
+DETALLE4|Pregunta de ciudadanía del IRS en las declaraciones de impuestos de 2027: podría ser opcional, según Politico, pero no es definitivo; qué se sabe
 FUENTE4|La Nacion
-NOTICIA5|La noche en que la AFA de Tapia eligió al mejor dirigente de Primera: también se llama Tapia
-DETALLE5|Matías, hijo de Claudio y titular de Barracas Central, recibió el Premio Alumni como directivo destacado de la Liga Profesional
+NOTICIA5|Mauricio Pochettino promete triunfos en Manchester United: “Los resultados serán muy positivos”
+DETALLE5|Penúltimos en la Premier League, los Diablos Rojos atraviesas unos crisis que por ahora no apunta al DT; este sábado, vs. Coventry City
 FUENTE5|La Nacion
-NOTICIA6|Los sobrevivientes del terremoto en Venezuela ven señales del fin del chavismo y un nombre d...
-DETALLE6|Los habitantes del Estado de Vargas luchan para reconstruir lo que la naturaleza les quitó
+NOTICIA6|La noche en que la AFA de Tapia eligió al mejor dirigente de Primera: también se llama Tapia
+DETALLE6|Matías, hijo de Claudio y titular de Barracas Central, recibió el Premio Alumni como directivo destacado de la Liga Profesional
 FUENTE6|La Nacion
-NOTICIA7|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
-DETALLE7|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA7|Los sobrevivientes del terremoto en Venezuela ven señales del fin del chavismo y un nombre d...
+DETALLE7|Los habitantes del Estado de Vargas luchan para reconstruir lo que la naturaleza les quitó
 FUENTE7|La Nacion
-NOTICIA8|Tras el fallo del Tribunal del Mar, el Reino Unido confirma más explotaciones de hidrocarbur...
-DETALLE8|Un consorcio de empresas petroleras de capitales israelíes, británicos y canadienses anunció avances para la exploración de hidrocarburos en las cuencas norte y sur de las islas; se suman a las operaciones en Sea Lion
+NOTICIA8|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
+DETALLE8|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE8|La Nacion
-NOTICIA9|Discrecionalidad en la Justicia: el eterno atajo contra el orden de mérito
-DETALLE9|La Nación no logra resolver un punto ciego de los concursos, como sí lo han hecho muchos distritos del país
+NOTICIA9|Tras el fallo del Tribunal del Mar, el Reino Unido confirma más explotaciones de hidrocarbur...
+DETALLE9|Un consorcio de empresas petroleras de capitales israelíes, británicos y canadienses anunció avances para la exploración de hidrocarburos en las cuencas norte y sur de las islas; se suman a las operaciones en Sea Lion
 FUENTE9|La Nacion
-NOTICIA10|El crédito en pesos rebotó, pero sigue estancado en dólares
-DETALLE10|En moneda local estuvo traccionado por los adelantos de cuenta corriente con acuerdos pactados con empresas; el financiamiento al consumo se mantuvo apagado
+NOTICIA10|Discrecionalidad en la Justicia: el eterno atajo contra el orden de mérito
+DETALLE10|La Nación no logra resolver un punto ciego de los concursos, como sí lo han hecho muchos distritos del país
 FUENTE10|La Nacion
-NOTICIA11|De las playas de California en los 70 a Buenos Aires, cómo aprender a bailar sobre patines: ...
-DETALLE11|Popularizado en las playas de California durante los años 70, el roller dance resurgió en la Argentina durante la pandemia; quiénes impulsan la disciplina, cómo se practica con patines tradicionales y en línea y dónde se ofrecen clases gratuitas al aire libre
+NOTICIA11|El crédito en pesos rebotó, pero sigue estancado en dólares
+DETALLE11|En moneda local estuvo traccionado por los adelantos de cuenta corriente con acuerdos pactados con empresas; el financiamiento al consumo se mantuvo apagado
 FUENTE11|La Nacion
-NOTICIA12|Matera: el destino que pasó de ser la “vergüenza de Italia” a convertirse en una joya de fam...
-DETALLE12|En el sur de la península, la ciudad de Basilicata se puso en el mapa turístico hace 20 años con la puesta en valor de los Sassi, además, el impulso de los viajes a las raíces con el programa “Turismo delle Origini”, destinado a los descendientes de italianos
+NOTICIA12|De las playas de California en los 70 a Buenos Aires, cómo aprender a bailar sobre patines: ...
+DETALLE12|Popularizado en las playas de California durante los años 70, el roller dance resurgió en la Argentina durante la pandemia; quiénes impulsan la disciplina, cómo se practica con patines tradicionales y en línea y dónde se ofrecen clases gratuitas al aire libre
 FUENTE12|La Nacion
-NOTICIA13|Ensayo militar sin precedente: China intentó interceptar un misil con un arma disparada desd...
-DETALLE13|Intentó derribar un misil desde un satélite en octubre; la prueba militar alarma a EE.UU.
+NOTICIA13|Matera: el destino que pasó de ser la “vergüenza de Italia” a convertirse en una joya de fam...
+DETALLE13|En el sur de la península, la ciudad de Basilicata se puso en el mapa turístico hace 20 años con la puesta en valor de los Sassi, además, el impulso de los viajes a las raíces con el programa “Turismo delle Origini”, destinado a los descendientes de italianos
 FUENTE13|La Nacion
-NOTICIA14|La nueva cosecha de trigo será la de mayor ingreso de dólares de la historia
-DETALLE14|La Bolsa de Cereales de Buenos Aires, que espera una producción de 25 millones de toneladas, aguarda ventas al exterior del ciclo 2026/2027 por US$4686 millones
+NOTICIA14|Ensayo militar sin precedente: China intentó interceptar un misil con un arma disparada desd...
+DETALLE14|Intentó derribar un misil desde un satélite en octubre; la prueba militar alarma a EE.UU.
 FUENTE14|La Nacion
-NOTICIA15|Tony Robbins y una reflexión sobre la mente: por qué solemos concentrarnos en los problemas
-DETALLE15|El conferencista analizó cómo el ego y la atención centrada en uno mismo impactan en la salud emocional; propuso la gratitud como herramienta inmediata
+NOTICIA15|La nueva cosecha de trigo será la de mayor ingreso de dólares de la historia
+DETALLE15|La Bolsa de Cereales de Buenos Aires, que espera una producción de 25 millones de toneladas, aguarda ventas al exterior del ciclo 2026/2027 por US$4686 millones
 FUENTE15|La Nacion
-NOTICIA16|Estrés crónico: qué es, cómo afecta al cuerpo y por qué puede pasar inadvertido
-DETALLE16|El especialista advirtió en LN+ sobre el impacto del estrés sostenido en el organismo, explicó cómo afecta al corazón y señaló que puede duplicar el riesgo de infarto
+NOTICIA16|Tony Robbins y una reflexión sobre la mente: por qué solemos concentrarnos en los problemas
+DETALLE16|El conferencista analizó cómo el ego y la atención centrada en uno mismo impactan en la salud emocional; propuso la gratitud como herramienta inmediata
 FUENTE16|La Nacion
-NOTICIA17|Anuncian valores extremos de índice UV en gran parte del país: las zonas más afectadas por u...
-DETALLE17|El pronóstico para este viernes muestra niveles elevados de radiación ultravioleta en amplias regiones; qué diferencias hay entre los mapas y por qué pocos minutos de exposición sin protección pueden provocar enrojecimiento
+NOTICIA17|Estrés crónico: qué es, cómo afecta al cuerpo y por qué puede pasar inadvertido
+DETALLE17|El especialista advirtió en LN+ sobre el impacto del estrés sostenido en el organismo, explicó cómo afecta al corazón y señaló que puede duplicar el riesgo de infarto
 FUENTE17|La Nacion
-NOTICIA18|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
-DETALLE18|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA18|Anuncian valores extremos de índice UV en gran parte del país: las zonas más afectadas por u...
+DETALLE18|El pronóstico para este viernes muestra niveles elevados de radiación ultravioleta en amplias regiones; qué diferencias hay entre los mapas y por qué pocos minutos de exposición sin protección pueden provocar enrojecimiento
 FUENTE18|La Nacion
-NOTICIA19|Se viene de nuevo el calor agobiante: qué día llegará a 33°C la temperatura máxima y cuándo ...
-DETALLE19|El pronóstico anticipa un ascenso térmico desde el viernes y jornadas calurosas durante el fin de semana largo; las posibilidades de precipitaciones serán muy bajas en el período informado
+NOTICIA19|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
+DETALLE19|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
 FUENTE19|La Nacion
-NOTICIA20|Lula recibió el premio Pepe Mujica y dijo: “Vamos a derrotar a la extrema derecha en América...
-DETALLE20|El presidente de Brasil fue homenajeado tras el cierre de la cumbre del Mercosur; lo acompañó su par uruguayo, Yamandú Orsi; Kicillof viajó a Montevideo para ver al líder brasileño
+NOTICIA20|Se viene de nuevo el calor agobiante: qué día llegará a 33°C la temperatura máxima y cuándo ...
+DETALLE20|El pronóstico anticipa un ascenso térmico desde el viernes y jornadas calurosas durante el fin de semana largo; las posibilidades de precipitaciones serán muy bajas en el período informado
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
