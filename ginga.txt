@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 12:25:35
+ACTUALIZADO|2026-12-04 12:31:07
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Jorge Gumier Maier: memorias de un artista, curador y activista audaz
-DETALLE1|La muestra “La diferencia” repasa sus variadas facetas en Colección Amalita; fallecido en 2021, fue un faro para su generación y las que siguieron
+NOTICIA1|Se casan Esteban Lamothe y Débora Nishimoto: dónde será y cómo nació su historia de amor
+DETALLE1|Se conocieron durante el rodaje de Envidiosa, pero empezaron a salir cuando estaban por terminar las grabaciones; “Somos muy felices y queremos estar toda la vida juntos”, aseguró él a LA NACION
 FUENTE1|La Nacion
 NOTICIA2|Cumbre del Mercosur: Milei dijo que la Argentina no tolerará vetos al acuerdo con EE.UU. y c...
 DETALLE2|En Montevideo, la Argentina asume la presidencia pro tempore del bloque regional en medio de las rispideces diplomáticas con Brasil; no hubo saludo durante la foto oficial
 FUENTE2|La Nacion
-NOTICIA3|Explosión en Rusia: qué es Sarov, la ciudad secreta donde se desarrolló la primera bomba ató...
-DETALLE3|Ubicada a unos 400 kilómetros de Moscú, es el corazón del programa de armamento nuclear ruso; un incendio en un centro de investigación dejó cinco muertos
+NOTICIA3|Qué se sabe del incendio de gran magnitud en una fábrica de alcohol en el parque industrial ...
+DETALLE3|Defensa Civil de la provincia de Buenos Aires confirmó que el personal de emergencias desplegó un operativo en la zona; trabajan más de diez dotaciones en el lugar; se investigan las causas que desencadenaron el episodio
 FUENTE3|La Nacion
-NOTICIA4|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
-DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA4|Un fiscal federal denunció a dos jóvenes libertarios por el video en el que se llevan a un h...
+DETALLE4|Adolfo Villate, titular de una unidad de la Procuración para la investigación de los crímenes de la dictadura, pidió que se investigue a Franco Namor y Eugenia Rolón, la novia del influencer mileísta Iñaki Gutiérrez
 FUENTE4|La Nacion
-NOTICIA5|Baja de patentes en la Ciudad de Buenos Aires de hasta el 50%: uno por uno, todos los casos ...
-DETALLE5|El nuevo régimen también modifica los criterios de antigüedad y mantiene los incentivos fiscales para vehículos electrificados
+NOTICIA5|Incendio en una fábrica de alcohol dentro del parque industrial de Garín
+DETALLE5|Defensa Civil de la provincia de Buenos Aires confirmó que el personal de emergencias desplegó un operativo en la zona
 FUENTE5|La Nacion
-NOTICIA6|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE6|La divisa oficial se comercializa a $1645 para la venta; por su parte, el dólar informal se ubica en los $1665 para la misma operación
+NOTICIA6|Anuncian valores extremos de índice UV en gran parte del país: las zonas más afectadas por u...
+DETALLE6|El pronóstico para este viernes muestra niveles elevados de radiación ultravioleta en amplias regiones; qué diferencias hay entre los mapas y por qué pocos minutos de exposición sin protección pueden provocar enrojecimiento
 FUENTE6|La Nacion
-NOTICIA7|Qué se sabe del incendio de gran magnitud en el Parque Industrial de Garín
-DETALLE7|
+NOTICIA7|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
+DETALLE7|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
 FUENTE7|La Nacion
-NOTICIA8|El año se encamina a cerrar con una fuerte pérdida de recursos para las provincias
-DETALLE8|Hubo una caída de casi el 60% interanual de las transferencias no automáticas y se distribuyó apenas el 17,7% de los ATN
+NOTICIA8|Se viene de nuevo el calor agobiante: qué día llegará a 33°C la temperatura máxima y cuándo ...
+DETALLE8|El pronóstico anticipa un ascenso térmico desde el viernes y jornadas calurosas durante el fin de semana largo; las posibilidades de precipitaciones serán muy bajas en el período informado
 FUENTE8|La Nacion
-NOTICIA9|Incendio en una planta del parque industrial de Garín
-DETALLE9|Defensa Civil de la provincia de Buenos Aires confirmó que el personal de emergencias desplegó un operativo en la zona
+NOTICIA9|Super Niño 2026: qué se espera en la Argentina (y el mundo) del fenómeno que la ONU calificó...
+DETALLE9|Los últimos pronósticos anticipan la llegada de un calor agobiante y lluvias intensas en distintas regiones del país; las autoridades alertaron: “Ya está haciendo daño”
 FUENTE9|La Nacion
-NOTICIA10|Por qué recomiendan tirar vinagre por las rejillas del hogar
-DETALLE10|El uso frecuente de este producto natural elimina bacterias y residuos acumulados; los especialistas detallan la eficacia del ácido acético en las cañerías
+NOTICIA10|Conrado Estol explicó cuándo la ansiedad puede convertirse en una señal de alerta
+DETALLE10|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
 FUENTE10|La Nacion
-NOTICIA11|Anuncian valores extremos de índice UV en gran parte del país: las zonas más afectadas por u...
-DETALLE11|El pronóstico para este viernes muestra niveles elevados de radiación ultravioleta en amplias regiones; qué diferencias hay entre los mapas y por qué pocos minutos de exposición sin protección pueden provocar enrojecimiento
+NOTICIA11|Pilar Sordo explicó por qué salir de la zona de confort es clave para crecer
+DETALLE11|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
 FUENTE11|La Nacion
-NOTICIA12|La historia secreta del lazo de sangre que se reveló discutiendo el acuerdo que puede cambia...
-DETALLE12|María se fue a la Argentina y su hermana Anna se quedó en Italia, por lo que nunca volvieron a verse; ocho décadas después, sus bisnietos, Horacio Marín y Guido Brusco, dos reconocidos petroleros, descubrieron que eran familia mientras negociaban un proyecto de casi US$51.000 millones para exportar gas de Vaca Muerta
+NOTICIA12|Joseph Pilates y una advertencia sobre la salud: cuáles son los malos hábitos que pueden pro...
+DETALLE12|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
 FUENTE12|La Nacion
-NOTICIA13|El presupuesto porteño para 2027 contempla una reducción en las patentes y en el ABL
-DETALLE13|Las medidas quedaron incluidas en la ley que aprobó este jueves la Legislatura; la mitad de los dueños de vehículos pagarán una tasa menor a la actual, 40% abonará lo mismo y 10% dejará de pagar
+NOTICIA13|La frase de Séneca que invita a repensar el significado de la suerte
+DETALLE13|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
 FUENTE13|La Nacion
-NOTICIA14|Point of Law, el caballo que vendió el Rey Carlos III y tres meses después ganó la carrera m...
-DETALLE14|En la última Melbourne Cup, el potrillo logró un gran éxito con el jinete que tres años antes quería retirarse tras un grave accidente
+NOTICIA14|Qué dijo Gabriel Rolón sobre los momentos de la vida que son irrepetibles
+DETALLE14|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
 FUENTE14|La Nacion
-NOTICIA15|Así fue el cumpleaños de Cami Homs: look total white, decoración campestre y fiesta al aire ...
-DETALLE15|La influencer organizó un íntimo festejo al estilo “La Dolce Vita” para celebrar sus 31 y estuvo acompañada por su pareja, sus tres hijos y sus amigos
+NOTICIA15|Jorge Gumier Maier: memorias de un artista, curador y activista audaz
+DETALLE15|La muestra “La diferencia” repasa sus variadas facetas en Colección Amalita; fallecido en 2021, fue un faro para su generación y las que siguieron
 FUENTE15|La Nacion
-NOTICIA16|Rosario Central vs. Boca, por las semifinales del Torneo Clausura 2026: día, horario, TV y c...
-DETALLE16|El encuentro está programado para este domingo a las 22 en el Gigante de Arroyito, con arbitraje de Facundo Tello y televisación de ESPN Premium y TNT Sports
+NOTICIA16|Explosión en Rusia: qué es Sarov, la ciudad secreta donde se desarrolló la primera bomba ató...
+DETALLE16|Ubicada a unos 400 kilómetros de Moscú, es el corazón del programa de armamento nuclear ruso; un incendio en un centro de investigación dejó cinco muertos
 FUENTE16|La Nacion
-NOTICIA17|Desbarataron una banda que robaba camionetas 4x4 y las cruzaba a Paraguay con documentación ...
-DETALLE17|La Policía de la Ciudad detuvo a 12 sospechosos, entre ellos a una mujer que trabajaba en la Dirección Nacional de Migraciones
+NOTICIA17|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
+DETALLE17|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE17|La Nacion
-NOTICIA18|Luis Miguel estrenó “Mi gran amor”, su primera canción inédita en nueve años: a quién está d...
-DETALLE18|La nueva balada del cantante despertó especulaciones sobre Paloma Cuevas y anticipa su gira mundial de 2027
+NOTICIA18|Baja de patentes en la Ciudad de Buenos Aires de hasta el 50%: uno por uno, todos los casos ...
+DETALLE18|El nuevo régimen también modifica los criterios de antigüedad y mantiene los incentivos fiscales para vehículos electrificados
 FUENTE18|La Nacion
-NOTICIA19|Argentina, entre los más vulnerables: descubren que las sequías en el mundo no solo aumentan...
-DETALLE19|Un relevamiento internacional que analizó cuatro décadas de registros climáticos encontró que el 51% de las sequías mundiales están sincronizadas entre sí; nuestra región es una de las más críticas
+NOTICIA19|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE19|La divisa oficial se comercializa a $1645 para la venta; por su parte, el dólar informal se ubica en los $1665 para la misma operación
 FUENTE19|La Nacion
-NOTICIA20|La fiesta completa de los Cambiaso: las hijas de Adolfito, a la final del Abierto de Palermo...
-DETALLE20|Mía y Myla lucharán por el título del Argentino de mujeres, mientras su hermano y su padre quieren llegar a otra final con La Natividad La Dolfina
+NOTICIA20|El año se encamina a cerrar con una fuerte pérdida de recursos para las provincias
+DETALLE20|Hubo una caída de casi el 60% interanual de las transferencias no automáticas y se distribuyó apenas el 17,7% de los ATN
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
