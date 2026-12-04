@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 08:15:46
+ACTUALIZADO|2026-12-04 08:20:48
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
 DETALLE1|Ayer la divisa oficial cerró a $1645 para la venta; por su parte, el dólar informal se ubicó en los $1665 para la misma operación
 FUENTE1|La Nacion
-NOTICIA2|Se retira de la Argentina: la multinacional inglesa Finlays vendió su exportadora de té a un...
-DETALLE2|Browns Investment pagó 15 millones de dólares y tomó posesión de establecimientos y más de 2000 hectáreas de plantaciones
+NOTICIA2|Cargar el celular en modo avión: cuánto acelera el proceso y qué factores hay que tener en c...
+DETALLE2|El uso de esta configuración permite reducir el tiempo de carga al minimizar el consumo energético en segundo plano; qué dicen los expertos
 FUENTE2|La Nacion
-NOTICIA3|La generación que no logra comprarse una casa: por qué a la Argentina le falta un millón de ...
-DETALLE3|Los adultos de entre 30 y 45 años fueron los más afectados por el deterioro en el acceso a la vivienda propia entre 2010 y 2022
+NOTICIA3|Javier Milei y sus medidas, en vivo: continúa la discusión por el presupuesto universitario ...
+DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Hay alerta amarilla por tormentas, vientos y calor extremo para este viernes 4 de diciembre:...
-DETALLE4|El SMN informó que se esperan importantes precipitaciones para la región cuyana; en el AMBA la máxima será de 30°C
+NOTICIA4|Colapinto quedó 15º en la primera práctica libre del Gran Premio de Abu Dhabi, la última fec...
+DETALLE4|Max Verstappen lideró el podio en el circuito de Yas Marina
 FUENTE4|La Nacion
-NOTICIA5|Empezó con 12 gallinas y es un imperio: el segundo mayor grupo avícola del país compró la em...
-DETALLE5|Las Camelias adquirió Fepasa, la firma entrerriana que estaba en manos de la familia de Marcos Ligato; con la operación pasa a representar casi el 13% de la faena nacional
+NOTICIA5|El proyecto de Brad Pitt en África: creó un refugio de siete hectáreas que hoy resguarda a e...
+DETALLE5|El actor respaldó la iniciativa mediante su fundación y permitió ampliar las instalaciones destinadas a la protección de felinos en Namibia
 FUENTE5|La Nacion
-NOTICIA6|La nueva cosecha de trigo será la de mayor ingreso de dólares de la historia
-DETALLE6|La Bolsa de Cereales de Buenos Aires, que espera una producción de 25 millones de toneladas, aguarda ventas al exterior del ciclo 2026/2027 por US$4686 millones
+NOTICIA6|La ley de EE.UU. que permite el paro de las Grandes Ligas de Beisbol por no llegar a un acue...
+DETALLE6|Las Grandes Ligas de Béisbol (MLB, por sus siglas en inglés) quedaron paralizadas a las 12.01 a.m. del miércoles 2 de diciembre, hora del Este, por un cierre patronal.
 FUENTE6|La Nacion
-NOTICIA7|Colapinto quedó 15º en la primera práctica libre del Gran Premio de Abu Dhabi, la última fec...
-DETALLE7|Max Verstappen lideró el podio en el circuito de Yas Marina
+NOTICIA7|Se retira de la Argentina: la multinacional inglesa Finlays vendió su exportadora de té a un...
+DETALLE7|Browns Investment pagó 15 millones de dólares y tomó posesión de establecimientos y más de 2000 hectáreas de plantaciones
 FUENTE7|La Nacion
-NOTICIA8|Incendio en Sarov, el corazón atómico de Rusia: cómo es la ciudad secreta donde la URSS cons...
-DETALLE8|No figuraba en los mapas soviéticos, sólo se podía entrar con permiso especial y allí nació en 1946 el laboratorio que diseñó la primera arma nuclear rusa. Ahora, un siniestro dejó cinco muertos y Moscú asegura que no hay fuga radiactiva
-FUENTE8|Infobae Mundo
-NOTICIA9|El proyecto de Brad Pitt en África: creó un refugio de siete hectáreas que hoy resguarda a e...
-DETALLE9|El actor respaldó la iniciativa mediante su fundación y permitió ampliar las instalaciones destinadas a la protección de felinos en Namibia
+NOTICIA8|La generación que no logra comprarse una casa: por qué a la Argentina le falta un millón de ...
+DETALLE8|Los adultos de entre 30 y 45 años fueron los más afectados por el deterioro en el acceso a la vivienda propia entre 2010 y 2022
+FUENTE8|La Nacion
+NOTICIA9|Hay alerta amarilla por tormentas, vientos y calor extremo para este viernes 4 de diciembre:...
+DETALLE9|El SMN informó que se esperan importantes precipitaciones para la región cuyana; en el AMBA la máxima será de 30°C
 FUENTE9|La Nacion
-NOTICIA10|El extraño caso del agricultor que en los últimos dos años compró más de 1000 balas por día
-DETALLE10|El misionero Claudio Roberto E. fue procesado sin prisión preventiva por entregar armas a personas sin las autorizaciones correspondientes
+NOTICIA10|Empezó con 12 gallinas y es un imperio: el segundo mayor grupo avícola del país compró la em...
+DETALLE10|Las Camelias adquirió Fepasa, la firma entrerriana que estaba en manos de la familia de Marcos Ligato; con la operación pasa a representar casi el 13% de la faena nacional
 FUENTE10|La Nacion
-NOTICIA11|Emergencia e incendio en el principal centro de investigación nuclear de Rusia: cinco muertos
-DETALLE11|El gobierno de Vladimir Putin aseguró que “no había peligro para las personas ni para el medio ambiente”; Sarov es una ciudad restringida al público y allí se desarrollaron armas nucleares durante la Guerra Fría
+NOTICIA11|La nueva cosecha de trigo será la de mayor ingreso de dólares de la historia
+DETALLE11|La Bolsa de Cereales de Buenos Aires, que espera una producción de 25 millones de toneladas, aguarda ventas al exterior del ciclo 2026/2027 por US$4686 millones
 FUENTE11|La Nacion
-NOTICIA12|Un incendio en el principal centro de investigación de armas nucleares de Rusia dejó al meno...
-DETALLE12|El episodio ocurrió el jueves en Sarov, una ciudad cerrada de la región de Nizhni Nóvgorod, a 370 kilómetros de Moscú, que recién lo informó hoy. Anteriormente conocida como Arzamás-16, constituye uno de los principales centros para investigación y desarrollo de armamento atómico
+NOTICIA12|Incendio en Sarov, el corazón atómico de Rusia: cómo es la ciudad secreta donde la URSS cons...
+DETALLE12|No figuraba en los mapas soviéticos, sólo se podía entrar con permiso especial y allí nació en 1946 el laboratorio que diseñó la primera arma nuclear rusa. Ahora, un siniestro dejó cinco muertos y Moscú asegura que no hay fuga radiactiva
 FUENTE12|Infobae Mundo
-NOTICIA13|Crean un barrio con calles, patios, callejones y plazas pensados para quienes ya no pueden r...
-DETALLE13|Cerca de Ámsterdam, 188 personas con Alzheimer o demencia avanzada viven en 27 casas; se trata de un pueblo que convierte el diseño urbano en herramienta terapéutica
+NOTICIA13|El extraño caso del agricultor que en los últimos dos años compró más de 1000 balas por día
+DETALLE13|El misionero Claudio Roberto E. fue procesado sin prisión preventiva por entregar armas a personas sin las autorizaciones correspondientes
 FUENTE13|La Nacion
-NOTICIA14|Después de más de 10 años, IRSA abre un nuevo shopping y revive un ícono de los 90 en Buenos...
-DETALLE14|El grupo liderado por Eduardo Elsztain recuperó un histórico centro comercial y lo reconvirtió en un outlet con 50 locales, 14 salas de cine y una fuerte apuesta por el entretenimiento
+NOTICIA14|Emergencia e incendio en el principal centro de investigación nuclear de Rusia: cinco muertos
+DETALLE14|El gobierno de Vladimir Putin aseguró que “no había peligro para las personas ni para el medio ambiente”; Sarov es una ciudad restringida al público y allí se desarrollaron armas nucleares durante la Guerra Fría
 FUENTE14|La Nacion
-NOTICIA15|Javier Milei y sus medidas, en vivo: continúa la discusión por el presupuesto universitario ...
-DETALLE15|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE15|La Nacion
-NOTICIA16|Leandro Paredes le dedicó un emotivo mensaje a su hija Victoria por sus 13 años: “Mi princes...
-DETALLE16|El capitán de Boca Juniors compartió una tierna postal junto a su hija mayor por el día de su cumpleaños; los detalles en la nota
+NOTICIA15|Un incendio en el principal centro de investigación de armas nucleares de Rusia dejó al meno...
+DETALLE15|El episodio ocurrió el jueves en Sarov, una ciudad cerrada de la región de Nizhni Nóvgorod, a 370 kilómetros de Moscú, que recién lo informó hoy. Anteriormente conocida como Arzamás-16, constituye uno de los principales centros para investigación y desarrollo de armamento atómico
+FUENTE15|Infobae Mundo
+NOTICIA16|Crean un barrio con calles, patios, callejones y plazas pensados para quienes ya no pueden r...
+DETALLE16|Cerca de Ámsterdam, 188 personas con Alzheimer o demencia avanzada viven en 27 casas; se trata de un pueblo que convierte el diseño urbano en herramienta terapéutica
 FUENTE16|La Nacion
-NOTICIA17|Facundo Arana habló de los rumores de romance con una fotógrafa uruguaya y fue contundente
-DETALLE17|El actor, que esta semana fue vinculado sentimentalmente con Drea León, rompió el silencio con un firme descargo
+NOTICIA17|Después de más de 10 años, IRSA abre un nuevo shopping y revive un ícono de los 90 en Buenos...
+DETALLE17|El grupo liderado por Eduardo Elsztain recuperó un histórico centro comercial y lo reconvirtió en un outlet con 50 locales, 14 salas de cine y una fuerte apuesta por el entretenimiento
 FUENTE17|La Nacion
-NOTICIA18|Dólar tarjeta hoy: a cuánto cotiza este viernes 04 de diciembre
-DETALLE18|Mirá la cotización para la compra y venta del dólar tarjeta hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
-FUENTE18|Clarin
-NOTICIA19|Dólar CCL hoy: a cuánto cotiza este viernes 04 de diciembre
-DETALLE19|Mirá la cotización para la compra y venta del dólar CCL hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
-FUENTE19|Clarin
-NOTICIA20|Huesos fuertes: qué hábitos ayudan a prevenir la pérdida de masa ósea
-DETALLE20|Con los años empiezan a perder densidad, por eso es importante priorizar un estilo de vida saludable, con actividad física y una alimentación que incluya calcio.
+NOTICIA18|Leandro Paredes le dedicó un emotivo mensaje a su hija Victoria por sus 13 años: “Mi princes...
+DETALLE18|El capitán de Boca Juniors compartió una tierna postal junto a su hija mayor por el día de su cumpleaños; los detalles en la nota
+FUENTE18|La Nacion
+NOTICIA19|Facundo Arana habló de los rumores de romance con una fotógrafa uruguaya y fue contundente
+DETALLE19|El actor, que esta semana fue vinculado sentimentalmente con Drea León, rompió el silencio con un firme descargo
+FUENTE19|La Nacion
+NOTICIA20|Dólar tarjeta hoy: a cuánto cotiza este viernes 04 de diciembre
+DETALLE20|Mirá la cotización para la compra y venta del dólar tarjeta hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
