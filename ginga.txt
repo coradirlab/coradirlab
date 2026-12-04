@@ -1,66 +1,66 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 01:15:36
+ACTUALIZADO|2026-12-04 02:40:13
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Tres limpiavidrios asesinaron a un vendedor ambulante tras una pelea en un semáforo de Gonzá...
-DETALLE1|El crimen sucedió en el cruce de la avenida Leopardi y la Ruta 3 la víctima, identificada como Luis Adolfo Zamudio, vendía pendrives a los automovilistas; los agresores quedaron detenidos por homicidio
+NOTICIA1|Javier Milei y sus medidas, en vivo: continúa la discusión por el presupuesto universitario ...
+DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Ricardo Darín fue homenajeado en la Embajada de Francia: Susana Giménez, Diego Peretti y su ...
-DETALLE2|La ceremonia se llevó a cabo en el Palacio Ortiz Basualdo y fue presidida por el embajador Romain Nadal
+NOTICIA2|Edmundo González Urrutia volvió a Venezuela tras dos años de exilio en España y fue recibido...
+DETALLE2|El dirigente antichavista, vencedor de las elecciones presidenciales de 2024, fue recibido por una multitud en el aeropuerto internacional Simón Bolívar de Maiquetía
 FUENTE2|La Nacion
-NOTICIA3|El adiós al último hablante de chaná: cómo sobrevive su lengua y la huella del Paraná
-DETALLE3|La muerte del Blas Jaime, el último hablante nativo de chaná vuelve en la lente del fotógrafo Sebastián López Brach y las reflexiones de Mario Castells. Jaime murió en Paraná, a los 92 años, cerca del río.
-FUENTE3|Clarin
-NOTICIA4|La ciudad de las diagonales combina joyas culturales, verde y una gastronomía renovada
-DETALLE4|A 50 minutos del Obelisco, la capital bonaerense invita a descubrir su mística universitaria y arquitectónica con una renovada escena gastronómica e importantes íconos de la ciudad
+NOTICIA3|Polémica en Francia por una diputada que instó a chantajear a los abuelos para que voten a M...
+DETALLE3|Mathilde Panot, presidente del bloque de legisladores de La Francia Insumisa (LFI), puede haber incurrido en el delito de coacción electoral, con su llamado a la extorsión afectiva hacia los adultos mayores
+FUENTE3|Infobae Mundo
+NOTICIA4|Qué dijo Gabriel Rolón sobre los momentos de la vida que son irrepetibles
+DETALLE4|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
 FUENTE4|La Nacion
-NOTICIA5|Sorpresa en Entre Ríos: un toro entró al predio de una escuela y tuvieron que suspender las ...
-DETALLE5|Ocurrió en la Escuela Primaria Nº 1.139 Pedro Miguel Romano Ahumada, ubicada en el departamento de Victoria. El colegio se encuentra en una isla y el animal habría quedado atrapado en medio de la crecida del Río Paraná.
-FUENTE5|Clarin
-NOTICIA6|Carlota Casiraghi habla de su infancia junto a Carolina de Mónaco y Grace Kelly: "Crecí en u...
-DETALLE6|En la televisión italiana, la hija de Stefano Casiraghi presentó "La Fêlure", su primer libro, y habló de su abuela, su padre y Karl Lagerfeld.Aseguró que durante años la redujeron a una imagen idealizada y que pasó mucho tiempo leyendo y estudiando.
-FUENTE6|Clarin
-NOTICIA7|El megaproyecto de YPF para exportar gas de Vaca Muerta
-DETALLE7|Acaba de ponerse en marcha una de las mayores apuestas de inversión de nuestro país, cuyos efectos se derramarán en la industria, el comercio y los servicios
+NOTICIA5|La frase de Séneca que invita a repensar el significado de la suerte
+DETALLE5|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
+FUENTE5|La Nacion
+NOTICIA6|Mutabilis, la rosa que cambia de color con el paso de los días
+DETALLE6|Un estudio reciente ayuda a entender el fenómeno que convierte a este antiguo rosal chino en uno de los más admirados por jardineros y paisajistas
+FUENTE6|La Nacion
+NOTICIA7|Los hijos de Raúl Alfonsín donaron la casa del expresidente a la ciudad de Chascomús
+DETALLE7|La primera visita abierta estará disponible a partir del 10 de diciembre, en conmemoración de los 43 años de la recuperación de la democracia; en 2027 se convertirá en museo
 FUENTE7|La Nacion
-NOTICIA8|Alquiler temporario en la costa: la trampa y qué tiene que decir el contrato antes de pagar ...
-DETALLE8|Crecen las consultas para alquilar casas y departamentos en la Costa Atlántica, pero también las advertencias por posibles estafas
+NOTICIA8|Tres limpiavidrios asesinaron a un vendedor ambulante tras una pelea en un semáforo de Gonzá...
+DETALLE8|El crimen sucedió en el cruce de la avenida Leopardi y la Ruta 3 la víctima, identificada como Luis Adolfo Zamudio, vendía pendrives a los automovilistas; los agresores quedaron detenidos por homicidio
 FUENTE8|La Nacion
-NOTICIA9|La estabilización no siempre da resultado en las urnas
-DETALLE9|Mientras se discute si el país está en recesión técnica, la incógnita es si el electorado responderá favorablemente al gobierno en 2028 si el crecimiento sigue demorándose
+NOTICIA9|Ricardo Darín fue homenajeado en la Embajada de Francia: Susana Giménez, Diego Peretti y su ...
+DETALLE9|La ceremonia se llevó a cabo en el Palacio Ortiz Basualdo y fue presidida por el embajador Romain Nadal
 FUENTE9|La Nacion
-NOTICIA10|Cartas de lectores: Eliminen las PASO, relaciones con Brasil, desmemoria
-DETALLE10|
-FUENTE10|La Nacion
-NOTICIA11|Milei excluye a los réprobos mientras el peronismo suma incógnitas
-DETALLE11|Diana Mondino y Nicolás Posse, excomulgados por Milei de los leales con los que competirá por la reelección. La crisis del peronismo bonaerense por la ley del juego hace competir a Kicillof y Sergio Massa por la reelección indefinida de los intendentes
-FUENTE11|La Nacion
-NOTICIA12|Proteger la figura de Roca
-DETALLE12|
+NOTICIA10|Edmundo González Urrutia volvió a Venezuela tras más de dos años de exilio y lo recibió Marí...
+DETALLE10|El excandidato presidencial regresó al país en un vuelo comercial procedente de Madrid y pudo ingresar sin ser retenido por las autoridades. El reencuentro con la líder opositora se produjo en el aeropuerto de Maiquetía, donde cientos de simpatizantes lo recibieron con banderas, cánticos y pedidos de libertad.
+FUENTE10|Clarin
+NOTICIA11|El adiós al último hablante de chaná: cómo sobrevive su lengua y la huella del Paraná
+DETALLE11|La muerte del Blas Jaime, el último hablante nativo de chaná vuelve en la lente del fotógrafo Sebastián López Brach y las reflexiones de Mario Castells. Jaime murió en Paraná, a los 92 años, cerca del río.
+FUENTE11|Clarin
+NOTICIA12|La ciudad de las diagonales combina joyas culturales, verde y una gastronomía renovada
+DETALLE12|A 50 minutos del Obelisco, la capital bonaerense invita a descubrir su mística universitaria y arquitectónica con una renovada escena gastronómica e importantes íconos de la ciudad
 FUENTE12|La Nacion
-NOTICIA13|En San Isidro: la parrilla que abrió en los 90, sobrevivió a un incendio y hoy es un clásico
-DETALLE13|Guillermo Garat y su hermano, que trajo la famosa cadena norteamericana de hamburguesas al país, crearon este restaurante familiar
-FUENTE13|La Nacion
-NOTICIA14|Comparativo de precios entre Punta del Este, Pinamar, Mar del Plata, Brasil y Chile para est...
-DETALLE14|El fenómeno del “dólar barato” y la devaluación del real modifican el escenario de cara a la temporada 2027; los productos con mayor brecha y la estrategia en la costa atlántica
-FUENTE14|La Nacion
-NOTICIA15|“Políticos que privilegiaron sus intereses a los de la República”
-DETALLE15|
-FUENTE15|Clarin
-NOTICIA16|¿Cuál es su secreto? Las 1001 caras del vino argentino que no para de ganar premios de la cr...
-DETALLE16|Hoy se celebra el Día del Cabernet Franc, variedad que no para de sumar hectáreas en la Argentina
+NOTICIA13|Sorpresa en Entre Ríos: un toro entró al predio de una escuela y tuvieron que suspender las ...
+DETALLE13|Ocurrió en la Escuela Primaria Nº 1.139 Pedro Miguel Romano Ahumada, ubicada en el departamento de Victoria. El colegio se encuentra en una isla y el animal habría quedado atrapado en medio de la crecida del Río Paraná.
+FUENTE13|Clarin
+NOTICIA14|Carlota Casiraghi habla de su infancia junto a Carolina de Mónaco y Grace Kelly: "Crecí en u...
+DETALLE14|En la televisión italiana, la hija de Stefano Casiraghi presentó "La Fêlure", su primer libro, y habló de su abuela, su padre y Karl Lagerfeld.Aseguró que durante años la redujeron a una imagen idealizada y que pasó mucho tiempo leyendo y estudiando.
+FUENTE14|Clarin
+NOTICIA15|El megaproyecto de YPF para exportar gas de Vaca Muerta
+DETALLE15|Acaba de ponerse en marcha una de las mayores apuestas de inversión de nuestro país, cuyos efectos se derramarán en la industria, el comercio y los servicios
+FUENTE15|La Nacion
+NOTICIA16|Alquiler temporario en la costa: la trampa y qué tiene que decir el contrato antes de pagar ...
+DETALLE16|Crecen las consultas para alquilar casas y departamentos en la Costa Atlántica, pero también las advertencias por posibles estafas
 FUENTE16|La Nacion
-NOTICIA17|Mercedes Benz lanzó en la Argentina un SUV deportivo con 449 caballos de potencia
-DETALLE17|El AMG GLC 53 llega con dirección en ambos ejes y un modo de conducción para pista; cuánto cuesta en sus dos carrocerías
+NOTICIA17|La estabilización no siempre da resultado en las urnas
+DETALLE17|Mientras se discute si el país está en recesión técnica, la incógnita es si el electorado responderá favorablemente al gobierno en 2028 si el crecimiento sigue demorándose
 FUENTE17|La Nacion
-NOTICIA18|Volkswagen confirmó que traerá un nuevo SUV híbrido a la Argentina
-DETALLE18|El T-Roc llegará hacia fines de 2027 y compartirá plataforma con su homónimo europeo; se suma a un calendario que incluye dos pickups y una versión deportiva del Nivus
+NOTICIA18|Cartas de lectores: Eliminen las PASO, relaciones con Brasil, desmemoria
+DETALLE18|
 FUENTE18|La Nacion
-NOTICIA19|Una casa en las afueras de Murcia sorprende con un techo de ladrillo abovedado
-DETALLE19|Esta casa en las afueras de Murcia se inspiró tanto en su entorno de montes y huertos como en la memoria emotiva de sus dueños
+NOTICIA19|Milei excluye a los réprobos mientras el peronismo suma incógnitas
+DETALLE19|Diana Mondino y Nicolás Posse, excomulgados por Milei de los leales con los que competirá por la reelección. La crisis del peronismo bonaerense por la ley del juego hace competir a Kicillof y Sergio Massa por la reelección indefinida de los intendentes
 FUENTE19|La Nacion
-NOTICIA20|Mariano Zegarelli: el diagnóstico de su hijo lo llevó de la adversidad al legado colectivo
+NOTICIA20|Proteger la figura de Roca
 DETALLE20|
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
