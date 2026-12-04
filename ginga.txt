@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 16:10:48
+ACTUALIZADO|2026-12-04 16:15:46
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|¿Cuál es su secreto? Las 1001 caras del vino argentino que no para de ganar premios de la cr...
-DETALLE1|Hoy se celebra el Día del Cabernet Franc, variedad que sigue sumando hectáreas en la Argentina
+NOTICIA1|Qué se sabe del incendio de gran magnitud en una fábrica de productos químicos en Malvinas A...
+DETALLE1|Defensa Civil bonaerense confirmó que los servicios de emergencia desplegaron un operativo en la zona; más de diez dotaciones de bomberos trabajan en el lugar; se investigan las causas del fuego y hasta el momento no se reportaron víctimas; colapso de tránsito en la Panamericana
 FUENTE1|La Nacion
-NOTICIA2|Qué se sabe del incendio de gran magnitud en una fábrica de productos químicos en Malvinas A...
-DETALLE2|Defensa Civil bonaerense confirmó que los servicios de emergencia desplegaron un operativo en la zona; más de diez dotaciones de bomberos trabajan en el lugar; se investigan las causas del fuego y hasta el momento no se reportaron víctimas; colapso de tránsito en la Panamericana
+NOTICIA2|Incendio en el principal centro de investigación de armas nucleares de Rusia: cinco muertos
+DETALLE2|Un incendio en una “instalación industrial no nuclear” provocó la tragedia; aseguran que no hay peligro para la población
 FUENTE2|La Nacion
-NOTICIA3|En qué canal pasan a la selección argentina femenina vs. Uruguay, por un amistoso de fecha FIFA
-DETALLE3|El encuentro entre argentinas y uruguayas está programado para este viernes a las 19 en el estadio Claudio ‘Chiqui’ Tapia, la casa de Barracas Central
+NOTICIA3|Adiós pasaporte para deudores: la medida del Departamento de Estado de EE.UU. para personas ...
+DETALLE3|EE.UU. revoca pasaportes por deudas de manutención de US$10.000 o más desde el 30 de noviembre: cómo se notifica, qué hacer y cuánto demora el trámite
 FUENTE3|La Nacion
-NOTICIA4|La noche en que la AFA de Tapia eligió al mejor dirigente de Primera: también se llama Tapia
-DETALLE4|Matías, hijo de Claudio y titular de Barracas Central, recibió el Premio Alumni como directivo destacado de la Liga Profesional
+NOTICIA4|Es argentino, participa en el hackaton de la NASA y creó una app para monitorear el Salar de...
+DETALLE4|Matías Perco lidera el proyecto Salar in Motion; el equipo avanzó a la tercera instancia de la competencia y está a un paso de competir en la final
 FUENTE4|La Nacion
-NOTICIA5|Así quedó el cuadro de cuartos de final del Mundial Sub 17 2026, con la selección argentina
-DETALLE5|El seleccionado albiceleste es uno de los ocho mejores de esta edición de la Copa del Mundo juvenil junto a España, Malí, Senegal, Japón, Francia, Italia y Brasil
+NOTICIA5|EY Argentina incorporará 500 empleados en 2027 por una mayor demanda en energía, minería y agro
+DETALLE5|La firma de servicios profesionales también invertirá en tecnología, IA y centros especializados por industria; destacan un mayor interés de multinacionales, fondos e inversores locales con mirada de largo plazo
 FUENTE5|La Nacion
-NOTICIA6|Un vecino avisó a la comisaría que presos se habían fugado por el techo sin que los uniforma...
-DETALLE6|Los tres evadidos estaban tras las rejas por delitos de robos, hurtos y violencia de género
+NOTICIA6|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
+DETALLE6|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|Vladimir Putin no asistirá al G20 de en Estados Unidos: delegó la representación en Serguéi ...
-DETALLE7|La reunión prevista para el 14 y 15 de diciembre en Doral se celebrará sin el mandatario ruso, después de que el Kremlin encargara a su canciller conducir la comitiva nacional durante el encuentro
-FUENTE7|Infobae Mundo
-NOTICIA8|Estrés crónico: qué es, cómo afecta al cuerpo y por qué puede pasar inadvertido
-DETALLE8|El especialista advirtió en LN+ sobre el impacto del estrés sostenido en el organismo, explicó cómo afecta al corazón y señaló que puede duplicar el riesgo de infarto
+NOTICIA7|¿Cuál es su secreto? Las 1001 caras del vino argentino que no para de ganar premios de la cr...
+DETALLE7|Hoy se celebra el Día del Cabernet Franc, variedad que sigue sumando hectáreas en la Argentina
+FUENTE7|La Nacion
+NOTICIA8|En qué canal pasan a la selección argentina femenina vs. Uruguay, por un amistoso de fecha FIFA
+DETALLE8|El encuentro entre argentinas y uruguayas está programado para este viernes a las 19 en el estadio Claudio ‘Chiqui’ Tapia, la casa de Barracas Central
 FUENTE8|La Nacion
-NOTICIA9|El duro discurso de Lula da Silva sobre el futuro del Mercosur, con citas a Raúl Alfonsín y ...
-DETALLE9|El presidente de Brasil dijo que el acuerdo individual que firmó la Argentina con EE.UU. “viola el espíritu” del bloque regional y confirmó que negociará de manera unilateral con otros países
+NOTICIA9|La noche en que la AFA de Tapia eligió al mejor dirigente de Primera: también se llama Tapia
+DETALLE9|Matías, hijo de Claudio y titular de Barracas Central, recibió el Premio Alumni como directivo destacado de la Liga Profesional
 FUENTE9|La Nacion
-NOTICIA10|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE10|La divisa oficial se comercializa a $1645 para la venta; por su parte, el dólar informal se ubica en los $1660 para la misma operación
+NOTICIA10|Así quedó el cuadro de cuartos de final del Mundial Sub 17 2026, con la selección argentina
+DETALLE10|El seleccionado albiceleste es uno de los ocho mejores de esta edición de la Copa del Mundo juvenil junto a España, Malí, Senegal, Japón, Francia, Italia y Brasil
 FUENTE10|La Nacion
-NOTICIA11|Cine bajo las estrellas, festival de cocina italiana y música en vivo: los mejores planes pa...
-DETALLE11|La Ciudad ofrecerá una amplia agenda de actividades culturales, gastronómicas y recreativas entre el 4 y el 8 de diciembre; cuáles son las propuestas imperdibles
+NOTICIA11|Un vecino avisó a la comisaría que presos se habían fugado por el techo sin que los uniforma...
+DETALLE11|Los tres evadidos estaban tras las rejas por delitos de robos, hurtos y violencia de género
 FUENTE11|La Nacion
-NOTICIA12|Maneja 7000 hectáreas: les dio un bono de $1,5 millones a sus empleados y planea llevarlos d...
-DETALLE12|Fabián Macías, dueño de una empresa agropecuaria familiar en Córdoba, entrega premios económicos a sus trabajadores desde hace más de una década; en 2017 incorporó los viajes al exterior con todos los gastos pagos y ahora evalúa una estadía en Aruba; desde 2023 es intendente por el oficialismo provincial
-FUENTE12|La Nacion
-NOTICIA13|Google le pone fecha de vencimiento al “candadito” actual de internet para migrar migrar al ...
-DETALLE13|El navegador Chrome dejará de confiar en ciertos certificados HTTPS clave a partir de marzo de 2027. La aceleración responde a la amenaza de la computación cuántica y a recientes hallazgos en inteligencia artificial que pusieron en alerta a los principales organismos de ciberseguridad
+NOTICIA12|Vladimir Putin no asistirá al G20 de en Estados Unidos: delegó la representación en Serguéi ...
+DETALLE12|La reunión prevista para el 14 y 15 de diciembre en Doral se celebrará sin el mandatario ruso, después de que el Kremlin encargara a su canciller conducir la comitiva nacional durante el encuentro
+FUENTE12|Infobae Mundo
+NOTICIA13|Estrés crónico: qué es, cómo afecta al cuerpo y por qué puede pasar inadvertido
+DETALLE13|El especialista advirtió en LN+ sobre el impacto del estrés sostenido en el organismo, explicó cómo afecta al corazón y señaló que puede duplicar el riesgo de infarto
 FUENTE13|La Nacion
-NOTICIA14|Qué veo en Netflix: las mejores series y películas para ver este fin de semana XL
-DETALLE14|La plataforma ya tiene listo el ranking del contenido más visto por los suscriptores de Argentina para que elegir qué ver no se convierta en un dolor de cabeza
+NOTICIA14|El duro discurso de Lula da Silva sobre el futuro del Mercosur, con citas a Raúl Alfonsín y ...
+DETALLE14|El presidente de Brasil dijo que el acuerdo individual que firmó la Argentina con EE.UU. “viola el espíritu” del bloque regional y confirmó que negociará de manera unilateral con otros países
 FUENTE14|La Nacion
-NOTICIA15|Sasha y John Digweed tocan en la Patagonia: cuándo y dónde es el festival con golf, polo y c...
-DETALLE15|La novena edición de Walüng se realizará el 29 y 30 de enero; habrá experiencias astronómicas y actividades en el lago Lácar; todo lo recaudado por el estacionamiento será donado a los Bomberos Voluntarios de San Martín de los Andes
+NOTICIA15|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE15|La divisa oficial se comercializa a $1645 para la venta; por su parte, el dólar informal se ubica en los $1660 para la misma operación
 FUENTE15|La Nacion
-NOTICIA16|Milei compartió la carta que recibió del papa León XIV tras su visita a la Argentina: “Tierr...
-DETALLE16|El Sumo Pontífice agradeció al mandatario por el recibimiento y pidió que el país siga “brindando la bienvenida a todos desde el respeto”
+NOTICIA16|Cine bajo las estrellas, festival de cocina italiana y música en vivo: los mejores planes pa...
+DETALLE16|La Ciudad ofrecerá una amplia agenda de actividades culturales, gastronómicas y recreativas entre el 4 y el 8 de diciembre; cuáles son las propuestas imperdibles
 FUENTE16|La Nacion
-NOTICIA17|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
-DETALLE17|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA17|Maneja 7000 hectáreas: les dio un bono de $1,5 millones a sus empleados y planea llevarlos d...
+DETALLE17|Fabián Macías, dueño de una empresa agropecuaria familiar en Córdoba, entrega premios económicos a sus trabajadores desde hace más de una década; en 2017 incorporó los viajes al exterior con todos los gastos pagos y ahora evalúa una estadía en Aruba; desde 2023 es intendente por el oficialismo provincial
 FUENTE17|La Nacion
-NOTICIA18|Clara Darín compartió un tierno video de Dante, el hijo de su hermano y Úrsula Corberó
-DETALLE18|La artista publicó en Instagram una escena cotidiana con su sobrino de nueve meses, que juega con sus autitos mientras ella lo acaricia
+NOTICIA18|Google le pone fecha de vencimiento al “candadito” actual de internet para migrar migrar al ...
+DETALLE18|El navegador Chrome dejará de confiar en ciertos certificados HTTPS clave a partir de marzo de 2027. La aceleración responde a la amenaza de la computación cuántica y a recientes hallazgos en inteligencia artificial que pusieron en alerta a los principales organismos de ciberseguridad
 FUENTE18|La Nacion
-NOTICIA19|Un fiscal federal denunció a dos jóvenes libertarios por el video en el que se llevan a un h...
-DETALLE19|Adolfo Villate, titular de una unidad de la Procuración para la investigación de los crímenes de la dictadura, pidió que se investigue a Franco Namor y Eugenia Rolón, la novia del influencer mileísta Iñaki Gutiérrez
+NOTICIA19|Qué veo en Netflix: las mejores series y películas para ver este fin de semana XL
+DETALLE19|La plataforma ya tiene listo el ranking del contenido más visto por los suscriptores de Argentina para que elegir qué ver no se convierta en un dolor de cabeza
 FUENTE19|La Nacion
-NOTICIA20|Quien era Luis ‘Chaco’ Zamudio, el vendedor ambulante que fue asesinado por tres limpiavidri...
-DETALLE20|El hombre estaba jubilado y vendía pendrives y CD’s a los automovilistas; los agresores quedaron detenidos por el homicidio
+NOTICIA20|Sasha y John Digweed tocan en la Patagonia: cuándo y dónde es el festival con golf, polo y c...
+DETALLE20|La novena edición de Walüng se realizará el 29 y 30 de enero; habrá experiencias astronómicas y actividades en el lago Lácar; todo lo recaudado por el estacionamiento será donado a los Bomberos Voluntarios de San Martín de los Andes
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
