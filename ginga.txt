@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 15:40:48
+ACTUALIZADO|2026-12-04 15:45:51
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Feriados: qué pasa con el lunes 7 y el martes 8 de diciembre
-DETALLE1|Las jornadas tienen distinta denominación; qué implica cada día y cómo se paga a quienes deban trabajar
+NOTICIA1|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
+DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Quien era Luis ‘Chaco’ Zamudio, el vendedor ambulante que fue asesinado por tres limpiavidri...
-DETALLE2|El hombre estaba jubilado y vendía pendrives y CD’s a los automovilistas; los agresores quedaron detenidos por el homicidio
+NOTICIA2|Milei compartió la carta que recibió del papa León XIV tras su visita a la Argentina: “Tierr...
+DETALLE2|El Sumo Pontífice le agradeció por el recibimiento y pidió que la Argentina siga siendo un país que “brinda la bienvenida a todos desde el respeto”
 FUENTE2|La Nacion
-NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE3|La divisa oficial se comercializa a $1645 para la venta; por su parte, el dólar informal se ubica en los $1665 para la misma operación
+NOTICIA3|Clara Darín compartió un tierno video de Dante, el hijo de su hermano y Úrsula Corberó
+DETALLE3|La artista publicó en Instagram una escena cotidiana con su sobrino de nueve meses, que juega con sus autitos mientras ella lo acaricia
 FUENTE3|La Nacion
-NOTICIA4|Qué se sabe del incendio de gran magnitud en una fábrica de productos químicos en Malvinas A...
-DETALLE4|Defensa Civil bonaerense confirmó que los servicios de emergencia desplegaron un operativo en la zona; más de diez dotaciones de bomberos trabajan en el lugar; se investigan las causas del fuego y hasta el momento no se reportaron víctimas; colapso de tránsito en la Panamericana
+NOTICIA4|Un fiscal federal denunció a dos jóvenes libertarios por el video en el que se llevan a un h...
+DETALLE4|Adolfo Villate, titular de una unidad de la Procuración para la investigación de los crímenes de la dictadura, pidió que se investigue a Franco Namor y Eugenia Rolón, la novia del influencer mileísta Iñaki Gutiérrez
 FUENTE4|La Nacion
-NOTICIA5|Anuncian valores extremos de índice UV en gran parte del país: las zonas más afectadas por u...
-DETALLE5|El pronóstico para este viernes muestra niveles elevados de radiación ultravioleta en amplias regiones; qué diferencias hay entre los mapas y por qué pocos minutos de exposición sin protección pueden provocar enrojecimiento
+NOTICIA5|Quien era Luis ‘Chaco’ Zamudio, el vendedor ambulante que fue asesinado por tres limpiavidri...
+DETALLE5|El hombre estaba jubilado y vendía pendrives y CD’s a los automovilistas; los agresores quedaron detenidos por el homicidio
 FUENTE5|La Nacion
-NOTICIA6|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
-DETALLE6|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA6|Feriados: qué pasa con el lunes 7 y el martes 8 de diciembre
+DETALLE6|Las jornadas tienen distinta denominación; qué implica cada día y cómo se paga a quienes deban trabajar
 FUENTE6|La Nacion
-NOTICIA7|Se viene de nuevo el calor agobiante: qué día llegará a 33°C la temperatura máxima y cuándo ...
-DETALLE7|El pronóstico anticipa un ascenso térmico desde el viernes y jornadas calurosas durante el fin de semana largo; las posibilidades de precipitaciones serán muy bajas en el período informado
+NOTICIA7|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE7|La divisa oficial se comercializa a $1645 para la venta; por su parte, el dólar informal se ubica en los $1665 para la misma operación
 FUENTE7|La Nacion
-NOTICIA8|Super Niño 2026: qué se espera en la Argentina (y el mundo) del fenómeno que la ONU calificó...
-DETALLE8|Los últimos pronósticos anticipan la llegada de un calor agobiante y lluvias intensas en distintas regiones del país; las autoridades alertaron: “Ya está haciendo daño”
+NOTICIA8|Qué se sabe del incendio de gran magnitud en una fábrica de productos químicos en Malvinas A...
+DETALLE8|Defensa Civil bonaerense confirmó que los servicios de emergencia desplegaron un operativo en la zona; más de diez dotaciones de bomberos trabajan en el lugar; se investigan las causas del fuego y hasta el momento no se reportaron víctimas; colapso de tránsito en la Panamericana
 FUENTE8|La Nacion
-NOTICIA9|Conrado Estol explicó cuándo la ansiedad puede convertirse en una señal de alerta
-DETALLE9|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
+NOTICIA9|Anuncian valores extremos de índice UV en gran parte del país: las zonas más afectadas por u...
+DETALLE9|El pronóstico para este viernes muestra niveles elevados de radiación ultravioleta en amplias regiones; qué diferencias hay entre los mapas y por qué pocos minutos de exposición sin protección pueden provocar enrojecimiento
 FUENTE9|La Nacion
-NOTICIA10|Pilar Sordo explicó por qué salir de la zona de confort es clave para crecer
-DETALLE10|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
+NOTICIA10|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
+DETALLE10|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
 FUENTE10|La Nacion
-NOTICIA11|Joseph Pilates y una advertencia sobre la salud: cuáles son los malos hábitos que pueden pro...
-DETALLE11|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+NOTICIA11|Se viene de nuevo el calor agobiante: qué día llegará a 33°C la temperatura máxima y cuándo ...
+DETALLE11|El pronóstico anticipa un ascenso térmico desde el viernes y jornadas calurosas durante el fin de semana largo; las posibilidades de precipitaciones serán muy bajas en el período informado
 FUENTE11|La Nacion
-NOTICIA12|La frase de Séneca que invita a repensar el significado de la suerte
-DETALLE12|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
+NOTICIA12|Super Niño 2026: qué se espera en la Argentina (y el mundo) del fenómeno que la ONU calificó...
+DETALLE12|Los últimos pronósticos anticipan la llegada de un calor agobiante y lluvias intensas en distintas regiones del país; las autoridades alertaron: “Ya está haciendo daño”
 FUENTE12|La Nacion
-NOTICIA13|Qué dijo Gabriel Rolón sobre los momentos de la vida que son irrepetibles
-DETALLE13|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+NOTICIA13|Conrado Estol explicó cuándo la ansiedad puede convertirse en una señal de alerta
+DETALLE13|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
 FUENTE13|La Nacion
-NOTICIA14|El jefe del DHS ordena revocar miles de licencias de conducir a inmigrantes de California, I...
-DETALLE14|Licencias de conducir comerciales: el DHS afirma que 5188 personas salieron de las rutas y pide a estados santuario revocarlas; qué se sabe de la cifra
+NOTICIA14|Pilar Sordo explicó por qué salir de la zona de confort es clave para crecer
+DETALLE14|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
 FUENTE14|La Nacion
-NOTICIA15|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
-DETALLE15|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA15|Joseph Pilates y una advertencia sobre la salud: cuáles son los malos hábitos que pueden pro...
+DETALLE15|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
 FUENTE15|La Nacion
-NOTICIA16|Mario Pergolini llamó en vivo a Andy Kusnetzoff: una propuesta insólita y una inesperada con...
-DETALLE16|El conductor se comunicó con su excompañero de Caiga quien caiga para ofrecerle participar en Párense de Manos
+NOTICIA16|La frase de Séneca que invita a repensar el significado de la suerte
+DETALLE16|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
 FUENTE16|La Nacion
-NOTICIA17|El duro discurso de Lula da Silva sobre el futuro del Mercosur, con citas a Raúl Alfonsín y ...
-DETALLE17|El presidente de Brasil dijo que el acuerdo individual que firmó la Argentina con EE.UU. “viola el espíritu” del bloque regional y confirmó que negociará de manera unilateral con otros países
+NOTICIA17|Qué dijo Gabriel Rolón sobre los momentos de la vida que son irrepetibles
+DETALLE17|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
 FUENTE17|La Nacion
-NOTICIA18|Del intento de ataque a Chris Hemsworth a la aparición sorpresa de Robert Downey Jr. en Brasil
-DETALLE18|Los actores de Avengers: Doomsday acapararon los titulares durante la gira de prensa de la nueva película de Marvel
+NOTICIA18|El jefe del DHS ordena revocar miles de licencias de conducir a inmigrantes de California, I...
+DETALLE18|Licencias de conducir comerciales: el DHS afirma que 5188 personas salieron de las rutas y pide a estados santuario revocarlas; qué se sabe de la cifra
 FUENTE18|La Nacion
-NOTICIA19|Café: cuáles son los riesgos de su consumo y cómo puede afectar la salud cardiovascular
-DETALLE19|Jorge Tartaglione explicó en LN+ cómo se relaciona el consumo de esta bebida con las arritmias y las enfermedades cardíacas; qué cantidad aconsejó y por qué destacó la importancia del filtrado
+NOTICIA19|Mario Pergolini llamó en vivo a Andy Kusnetzoff: una propuesta insólita y una inesperada con...
+DETALLE19|El conductor se comunicó con su excompañero de Caiga quien caiga para ofrecerle participar en Párense de Manos
 FUENTE19|La Nacion
-NOTICIA20|El nombre de niño de origen irlandés que se volvió viral en la Argentina y cada vez más padr...
-DETALLE20|Son muchos los papás que no solo buscan un nombre bonito, sino que le dan suma importancia al significado que esconden detrás, por lo que esta es una buena opción para ellos
+NOTICIA20|El duro discurso de Lula da Silva sobre el futuro del Mercosur, con citas a Raúl Alfonsín y ...
+DETALLE20|El presidente de Brasil dijo que el acuerdo individual que firmó la Argentina con EE.UU. “viola el espíritu” del bloque regional y confirmó que negociará de manera unilateral con otros países
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
