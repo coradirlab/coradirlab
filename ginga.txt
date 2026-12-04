@@ -1,16 +1,16 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 04:25:36
+ACTUALIZADO|2026-12-04 04:31:06
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Pilar Sordo explicó por qué salir de la zona de confort es clave para crecer
-DETALLE1|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
+NOTICIA1|Javier Milei y sus medidas, en vivo: continúa la discusión por el presupuesto universitario ...
+DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Alemania convocó al embajador ruso tras el “provocador” ataque de Rusia cerca de su embajada...
-DETALLE2|Mientras el conflicto bélico recrudece, el país teutón anunció el suministro de material militar a territorio ucraniano mientras advierte a Moscú por sus acciones
+NOTICIA2|Pilar Sordo explicó por qué salir de la zona de confort es clave para crecer
+DETALLE2|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: continúa la discusión por el presupuesto universitario ...
-DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Alemania convocó al embajador ruso tras el “provocador” ataque de Rusia cerca de su embajada...
+DETALLE3|Mientras el conflicto bélico recrudece, el país teutón anunció el suministro de material militar a territorio ucraniano mientras advierte a Moscú por sus acciones
 FUENTE3|La Nacion
 NOTICIA4|MasterChef Celebrity: a Pablo Migliore no le “perdonan” su paso por el “Macho Bus”
 DETALLE4|Los participantes se midieron en un nuevo desafío y solo cuatro de ellos lograron pasar a la noche de beneficios
@@ -57,11 +57,11 @@ FUENTE17|La Nacion
 NOTICIA18|Polémica en Francia por una diputada que instó a chantajear a los abuelos para que voten a M...
 DETALLE18|Mathilde Panot, presidente del bloque de legisladores de La Francia Insumisa (LFI), puede haber incurrido en el delito de coacción electoral, con su llamado a la extorsión afectiva hacia los adultos mayores
 FUENTE18|Infobae Mundo
-NOTICIA19|La frase de Séneca que invita a repensar el significado de la suerte
-DETALLE19|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
+NOTICIA19|Qué dijo Gabriel Rolón sobre los momentos de la vida que son irrepetibles
+DETALLE19|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
 FUENTE19|La Nacion
-NOTICIA20|Qué dijo Gabriel Rolón sobre los momentos de la vida que son irrepetibles
-DETALLE20|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+NOTICIA20|La frase de Séneca que invita a repensar el significado de la suerte
+DETALLE20|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
