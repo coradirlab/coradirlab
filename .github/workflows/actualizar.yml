@@ -1,9 +1,8 @@
-
 name: Actualizacion automatica Ginga
 
 on:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '*/30 * * * *'
   workflow_dispatch:
 
 permissions:
