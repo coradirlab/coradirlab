@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 16:45:48
+ACTUALIZADO|2026-12-04 16:50:48
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
@@ -24,44 +24,44 @@ FUENTE6|La Nacion
 NOTICIA7|Desconcierto en La Habana por una avioneta que sobrevoló la ciudad y arrojó panfletos con un...
 DETALLE7|Una aeronave de color verde oliva voló a baja altura mientras vecinos se congregaban para observarla; en redes sociales afirmaron que arrojó panfletos con críticas al gobierno
 FUENTE7|La Nacion
-NOTICIA8|Milei compartió la carta que recibió del papa León XIV tras su visita a la Argentina: “Tierr...
-DETALLE8|El Sumo Pontífice agradeció al mandatario por el recibimiento y pidió que el país siga “brindando la bienvenida a todos desde el respeto”
-FUENTE8|La Nacion
-NOTICIA9|Francia y el Reino Unido lideran un acuerdo de 40 países para frenar a la "flota fantasma" rusa
-DETALLE9|La red, creada tras la invasión de Ucrania, transporta cerca del 80% del crudo que Rusia exporta, mediante embarcaciones antiguas y pabellones de terceros países que dificultan su identificación
-FUENTE9|Infobae Mundo
-NOTICIA10|Fin de semana largo: cómo funcionarán los servicios públicos, el transporte y los bancos
-DETALLE10|Entre el sábado 5 y el martes 8 de diciembre habrá cuatro días consecutivos de descanso por el día no laborable con fines turísticos y el Día de la Inmaculada Concepción; el tren Mitre estará interrumpido por obras
-FUENTE10|La Nacion
-NOTICIA11|La industria automotriz produjo menos autos en noviembre y las exportaciones profundizaron s...
-DETALLE11|El sector atraviesa un escenario de retracción, marcado por una menor actividad en las plantas y una demanda externa más débil
-FUENTE11|La Nacion
-NOTICIA12|Caminos y Sabores 2027, con un espacio para alfajores: cuándo y dónde es y cuánto cuestan lo...
-DETALLE12|La feria gastronómica regresará a BA Ferial del 8 al 11 de julio; habrá espacios más pequeños para las pymes, una distribución renovada y nuevas alternativas para los productores
-FUENTE12|La Nacion
-NOTICIA13|Las acciones argentinas rebotan hasta casi 9% en Wall Street y el riesgo país se aleja de lo...
-DETALLE13|Los bonos soberanos vuelven a subir y el indicador elaborado por JP Morgan cae casi 50 unidades; el Merval avanza 2,4% tras tres ruedas de pérdidas
+NOTICIA8|Cristiano Ronaldo volvió a convertir para el Al Nassr y cada vez está más cerca de los 1.000...
+DETALLE8|El atacante portugués de 41 años se sigue superando y anotó en el triunfo del Al Nassr.Fue para el 1-0 sobre Al-Qadisiya en la Saudi Pro League.
+FUENTE8|Clarin
+NOTICIA9|Milei compartió la carta que recibió del papa León XIV tras su visita a la Argentina: “Tierr...
+DETALLE9|El Sumo Pontífice agradeció al mandatario por el recibimiento y pidió que el país siga “brindando la bienvenida a todos desde el respeto”
+FUENTE9|La Nacion
+NOTICIA10|Francia y el Reino Unido lideran un acuerdo de 40 países para frenar a la "flota fantasma" rusa
+DETALLE10|La red, creada tras la invasión de Ucrania, transporta cerca del 80% del crudo que Rusia exporta, mediante embarcaciones antiguas y pabellones de terceros países que dificultan su identificación
+FUENTE10|Infobae Mundo
+NOTICIA11|EN DEFENSA DE LA VERDAD, EL HONOR Y LA TRAYECTORIA EMPRESARIA
+DETALLE11|
+FUENTE11|Clarin
+NOTICIA12|La Academia Nacional de Periodismo repudió el video hecho con IA de Milei en el que golpea a...
+DETALLE12|La entidad cuestionó al Presidente por compartir las imágenes generadas con inteligencia artificial en las que aparece agrediendo a periodistas.Advirtió sobre una posible escalada de la violencia y convocó a dirigentes políticos, empresarios y gremios a defender la libertad de expresión.
+FUENTE12|Clarin
+NOTICIA13|Fin de semana largo: cómo funcionarán los servicios públicos, el transporte y los bancos
+DETALLE13|Entre el sábado 5 y el martes 8 de diciembre habrá cuatro días consecutivos de descanso por el día no laborable con fines turísticos y el Día de la Inmaculada Concepción; el tren Mitre estará interrumpido por obras
 FUENTE13|La Nacion
-NOTICIA14|Soledad Pastorutti lanza su versión de “Alma Misionera” y donará todas las regalías a dos in...
-DETALLE14|La cantante entonó el tradicional tema religioso durante la visita de León XIV junto a su hermana Natalia y su actuación generó gran repercusión
+NOTICIA14|La industria automotriz produjo menos autos en noviembre y las exportaciones profundizaron s...
+DETALLE14|El sector atraviesa un escenario de retracción, marcado por una menor actividad en las plantas y una demanda externa más débil
 FUENTE14|La Nacion
-NOTICIA15|Adiós pasaporte para deudores: la medida del Departamento de Estado de EE.UU. para personas ...
-DETALLE15|EE.UU. revoca pasaportes por deudas de manutención de US$10.000 o más desde el 30 de noviembre: cómo se notifica, qué hacer y cuánto demora el trámite
+NOTICIA15|Caminos y Sabores 2027, con un espacio para alfajores: cuándo y dónde es y cuánto cuestan lo...
+DETALLE15|La feria gastronómica regresará a BA Ferial del 8 al 11 de julio; habrá espacios más pequeños para las pymes, una distribución renovada y nuevas alternativas para los productores
 FUENTE15|La Nacion
-NOTICIA16|Brexit, tensiones separatistas y Malvinas: los primeros cuatro meses de Andy Burnham al fren...
-DETALLE16|El exalcalde del Gran Manchester busca trasladar a todo el país la popularidad que conquistó en el norte de Inglaterra
+NOTICIA16|Las acciones argentinas rebotan hasta casi 9% en Wall Street y el riesgo país se aleja de lo...
+DETALLE16|Los bonos soberanos vuelven a subir y el indicador elaborado por JP Morgan cae casi 50 unidades; el Merval avanza 2,4% tras tres ruedas de pérdidas
 FUENTE16|La Nacion
-NOTICIA17|Estrés crónico: qué es, cómo afecta al cuerpo y por qué puede pasar inadvertido
-DETALLE17|El especialista advirtió en LN+ sobre el impacto del estrés sostenido en el organismo, explicó cómo afecta al corazón y señaló que puede duplicar el riesgo de infarto
+NOTICIA17|Soledad Pastorutti lanza su versión de “Alma Misionera” y donará todas las regalías a dos in...
+DETALLE17|La cantante entonó el tradicional tema religioso durante la visita de León XIV junto a su hermana Natalia y su actuación generó gran repercusión
 FUENTE17|La Nacion
-NOTICIA18|Anuncian valores extremos de índice UV en gran parte del país: las zonas más afectadas por u...
-DETALLE18|El pronóstico para este viernes muestra niveles elevados de radiación ultravioleta en amplias regiones; qué diferencias hay entre los mapas y por qué pocos minutos de exposición sin protección pueden provocar enrojecimiento
+NOTICIA18|Adiós pasaporte para deudores: la medida del Departamento de Estado de EE.UU. para personas ...
+DETALLE18|EE.UU. revoca pasaportes por deudas de manutención de US$10.000 o más desde el 30 de noviembre: cómo se notifica, qué hacer y cuánto demora el trámite
 FUENTE18|La Nacion
-NOTICIA19|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
-DETALLE19|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA19|Brexit, tensiones separatistas y Malvinas: los primeros cuatro meses de Andy Burnham al fren...
+DETALLE19|El exalcalde del Gran Manchester busca trasladar a todo el país la popularidad que conquistó en el norte de Inglaterra
 FUENTE19|La Nacion
-NOTICIA20|Se viene de nuevo el calor agobiante: qué día llegará a 33°C la temperatura máxima y cuándo ...
-DETALLE20|El pronóstico anticipa un ascenso térmico desde el viernes y jornadas calurosas durante el fin de semana largo; las posibilidades de precipitaciones serán muy bajas en el período informado
+NOTICIA20|Estrés crónico: qué es, cómo afecta al cuerpo y por qué puede pasar inadvertido
+DETALLE20|El especialista advirtió en LN+ sobre el impacto del estrés sostenido en el organismo, explicó cómo afecta al corazón y señaló que puede duplicar el riesgo de infarto
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
