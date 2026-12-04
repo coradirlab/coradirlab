@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 16:31:06
+ACTUALIZADO|2026-12-04 16:35:37
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Fin de semana largo: cómo funcionarán los servicios públicos, el transporte y los bancos
-DETALLE1|Entre el sábado 5 y el martes 8 de diciembre habrá cuatro días consecutivos de descanso por el día no laborable con fines turísticos y el Día de la Inmaculada Concepción; el tren Mitre estará interrumpido por obras
+NOTICIA1|Milei compartió la carta que recibió del papa León XIV tras su visita a la Argentina: “Tierr...
+DETALLE1|El Sumo Pontífice agradeció al mandatario por el recibimiento y pidió que el país siga “brindando la bienvenida a todos desde el respeto”
 FUENTE1|La Nacion
-NOTICIA2|La industria automotriz produjo menos autos en noviembre y las exportaciones profundizaron s...
-DETALLE2|El sector atraviesa un escenario de retracción, marcado por una menor actividad en las plantas y una demanda externa más débil
-FUENTE2|La Nacion
-NOTICIA3|Caminos y Sabores 2027, con un espacio para alfajores: cuándo es, dónde se hace y cuánto cue...
-DETALLE3|La feria gastronómica regresará a BA Ferial del 8 al 11 de julio; habrá espacios más pequeños para las pymes, una distribución renovada y nuevas alternativas para los productores
+NOTICIA2|Francia y el Reino Unido lideran un acuerdo de 40 países para frenar a la "flota fantasma" rusa
+DETALLE2|La red, creada tras la invasión de Ucrania, transporta cerca del 80% del crudo que Rusia exporta, mediante embarcaciones antiguas y pabellones de terceros países que dificultan su identificación
+FUENTE2|Infobae Mundo
+NOTICIA3|Desconcierto en La Habana por una avioneta que sobrevoló la ciudad y arrojó panfletos con un...
+DETALLE3|Una aeronave de color verde oliva voló a baja altura mientras vecinos se congregaban para observarla; en redes sociales afirmaron que arrojó panfletos con críticas al gobierno
 FUENTE3|La Nacion
-NOTICIA4|Milei compartió la carta que recibió del papa León XIV tras su visita a la Argentina: “Tierr...
-DETALLE4|El Sumo Pontífice agradeció al mandatario por el recibimiento y pidió que el país siga “brindando la bienvenida a todos desde el respeto”
+NOTICIA4|Gabriel Batistuta será parte de la despedida de Tevez en la Bombonera
+DETALLE4|El histórico exdelantero se sumó a la exclusiva lista de invitados que jugará el próximo 19 de diciembre en el encuentro homenaje al ‘Apache’
 FUENTE4|La Nacion
-NOTICIA5|Las acciones argentinas rebotan hasta casi 9% en Wall Street y el riesgo país se aleja de lo...
-DETALLE5|Los bonos soberanos vuelven a subir y el indicador elaborado por JP Morgan cae casi 50 unidades; el Merval sube 2,4% tras tres ruedas de pérdidas
+NOTICIA5|Fin de semana largo: cómo funcionarán los servicios públicos, el transporte y los bancos
+DETALLE5|Entre el sábado 5 y el martes 8 de diciembre habrá cuatro días consecutivos de descanso por el día no laborable con fines turísticos y el Día de la Inmaculada Concepción; el tren Mitre estará interrumpido por obras
 FUENTE5|La Nacion
-NOTICIA6|Soledad Pastorutti lanza su versión de “Alma Misionera” y donará todas las regalías a dos in...
-DETALLE6|La cantante entonó el tradicional tema religioso durante la visita de León XIV junto a su hermana Natalia y su actuación generó gran repercusión
+NOTICIA6|La industria automotriz produjo menos autos en noviembre y las exportaciones profundizaron s...
+DETALLE6|El sector atraviesa un escenario de retracción, marcado por una menor actividad en las plantas y una demanda externa más débil
 FUENTE6|La Nacion
-NOTICIA7|Adiós pasaporte para deudores: la medida del Departamento de Estado de EE.UU. para personas ...
-DETALLE7|EE.UU. revoca pasaportes por deudas de manutención de US$10.000 o más desde el 30 de noviembre: cómo se notifica, qué hacer y cuánto demora el trámite
+NOTICIA7|Caminos y Sabores 2027, con un espacio para alfajores: cuándo y dónde es y cuánto cuestan lo...
+DETALLE7|La feria gastronómica regresará a BA Ferial del 8 al 11 de julio; habrá espacios más pequeños para las pymes, una distribución renovada y nuevas alternativas para los productores
 FUENTE7|La Nacion
-NOTICIA8|Brexit, tensiones separatistas y Malvinas: los primeros cuatro meses de Andy Burnham al fren...
-DETALLE8|El exalcalde del Gran Manchester busca trasladar a todo el país la popularidad que conquistó en el norte de Inglaterra
+NOTICIA8|Las acciones argentinas rebotan hasta casi 9% en Wall Street y el riesgo país se aleja de lo...
+DETALLE8|Los bonos soberanos vuelven a subir y el indicador elaborado por JP Morgan cae casi 50 unidades; el Merval sube 2,4% tras tres ruedas de pérdidas
 FUENTE8|La Nacion
-NOTICIA9|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE9|La divisa oficial se comercializa a $1645 para la venta; por su parte, el dólar informal se ubica en los $1660 para la misma operación
+NOTICIA9|Soledad Pastorutti lanza su versión de “Alma Misionera” y donará todas las regalías a dos in...
+DETALLE9|La cantante entonó el tradicional tema religioso durante la visita de León XIV junto a su hermana Natalia y su actuación generó gran repercusión
 FUENTE9|La Nacion
-NOTICIA10|Estrés crónico: qué es, cómo afecta al cuerpo y por qué puede pasar inadvertido
-DETALLE10|El especialista advirtió en LN+ sobre el impacto del estrés sostenido en el organismo, explicó cómo afecta al corazón y señaló que puede duplicar el riesgo de infarto
+NOTICIA10|Adiós pasaporte para deudores: la medida del Departamento de Estado de EE.UU. para personas ...
+DETALLE10|EE.UU. revoca pasaportes por deudas de manutención de US$10.000 o más desde el 30 de noviembre: cómo se notifica, qué hacer y cuánto demora el trámite
 FUENTE10|La Nacion
-NOTICIA11|Anuncian valores extremos de índice UV en gran parte del país: las zonas más afectadas por u...
-DETALLE11|El pronóstico para este viernes muestra niveles elevados de radiación ultravioleta en amplias regiones; qué diferencias hay entre los mapas y por qué pocos minutos de exposición sin protección pueden provocar enrojecimiento
+NOTICIA11|Brexit, tensiones separatistas y Malvinas: los primeros cuatro meses de Andy Burnham al fren...
+DETALLE11|El exalcalde del Gran Manchester busca trasladar a todo el país la popularidad que conquistó en el norte de Inglaterra
 FUENTE11|La Nacion
-NOTICIA12|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
-DETALLE12|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA12|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE12|La divisa oficial se comercializa a $1645 para la venta; por su parte, el dólar informal se ubica en los $1660 para la misma operación
 FUENTE12|La Nacion
-NOTICIA13|Se viene de nuevo el calor agobiante: qué día llegará a 33°C la temperatura máxima y cuándo ...
-DETALLE13|El pronóstico anticipa un ascenso térmico desde el viernes y jornadas calurosas durante el fin de semana largo; las posibilidades de precipitaciones serán muy bajas en el período informado
+NOTICIA13|Estrés crónico: qué es, cómo afecta al cuerpo y por qué puede pasar inadvertido
+DETALLE13|El especialista advirtió en LN+ sobre el impacto del estrés sostenido en el organismo, explicó cómo afecta al corazón y señaló que puede duplicar el riesgo de infarto
 FUENTE13|La Nacion
-NOTICIA14|Super Niño 2026: qué se espera en la Argentina (y el mundo) del fenómeno que la ONU calificó...
-DETALLE14|Los últimos pronósticos anticipan la llegada de un calor agobiante y lluvias intensas en distintas regiones del país; las autoridades alertaron: “Ya está haciendo daño”
+NOTICIA14|Anuncian valores extremos de índice UV en gran parte del país: las zonas más afectadas por u...
+DETALLE14|El pronóstico para este viernes muestra niveles elevados de radiación ultravioleta en amplias regiones; qué diferencias hay entre los mapas y por qué pocos minutos de exposición sin protección pueden provocar enrojecimiento
 FUENTE14|La Nacion
-NOTICIA15|Conrado Estol explicó cuándo la ansiedad puede convertirse en una señal de alerta
-DETALLE15|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
+NOTICIA15|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
+DETALLE15|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
 FUENTE15|La Nacion
-NOTICIA16|Pilar Sordo explicó por qué salir de la zona de confort es clave para crecer
-DETALLE16|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
+NOTICIA16|Se viene de nuevo el calor agobiante: qué día llegará a 33°C la temperatura máxima y cuándo ...
+DETALLE16|El pronóstico anticipa un ascenso térmico desde el viernes y jornadas calurosas durante el fin de semana largo; las posibilidades de precipitaciones serán muy bajas en el período informado
 FUENTE16|La Nacion
-NOTICIA17|Empezó con 12 gallinas y es un imperio: el segundo mayor grupo avícola del país compró la em...
-DETALLE17|Las Camelias adquirió Fepasa, la firma entrerriana que estaba en manos de la familia de Marcos Ligato; con la operación pasa a representar casi el 13% de la faena nacional
+NOTICIA17|Super Niño 2026: qué se espera en la Argentina (y el mundo) del fenómeno que la ONU calificó...
+DETALLE17|Los últimos pronósticos anticipan la llegada de un calor agobiante y lluvias intensas en distintas regiones del país; las autoridades alertaron: “Ya está haciendo daño”
 FUENTE17|La Nacion
-NOTICIA18|Joseph Pilates y una advertencia sobre la salud: cuáles son los malos hábitos que pueden pro...
-DETALLE18|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+NOTICIA18|Conrado Estol explicó cuándo la ansiedad puede convertirse en una señal de alerta
+DETALLE18|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
 FUENTE18|La Nacion
-NOTICIA19|La frase de Séneca que invita a repensar el significado de la suerte
-DETALLE19|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
+NOTICIA19|Pilar Sordo explicó por qué salir de la zona de confort es clave para crecer
+DETALLE19|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
 FUENTE19|La Nacion
-NOTICIA20|Qué dijo Gabriel Rolón sobre los momentos de la vida que son irrepetibles
-DETALLE20|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+NOTICIA20|Empezó con 12 gallinas y es un imperio: el segundo mayor grupo avícola del país compró la em...
+DETALLE20|Las Camelias adquirió Fepasa, la firma entrerriana que estaba en manos de la familia de Marcos Ligato; con la operación pasa a representar casi el 13% de la faena nacional
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
