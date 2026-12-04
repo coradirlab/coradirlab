@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 11:10:48
+ACTUALIZADO|2026-12-04 11:15:47
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
-DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Franco Colapinto terminó en el puesto 12 la segunda práctica en Abu Dhabi: tres puestos por ...
+DETALLE1|El argentino mejoró en relación al primer ensayo, y mostró un gran ritmo de carrera con tanques llenos
 FUENTE1|La Nacion
-NOTICIA2|Franco Colapinto en la Fórmula 1, en vivo
-DETALLE2|El argentino vuelve a salir a la pista con su Alpine de cara a la última competencia de la temporada
+NOTICIA2|Condenaron a prisión perpetua al policía que mató al docente que también trabajaba como chof...
+DETALLE2|Matías Vizgarra asesinó de cinco balazos a Cristian Pereyra con su arma reglamentaria y abandonó el vehículo cerca de la dependencia en la que trabajaba
 FUENTE2|La Nacion
-NOTICIA3|Descubrieron piedras de 25.000 kilos que fueron trasladadas por más de 18 kilómetros hace 40...
-DETALLE3|Científicos determinaron el origen geológico exacto de las Flechas del Diablo en Inglaterra; los constructores prehistóricos seleccionaron el material en un terreno distante debido a su valor cultural
+NOTICIA3|El cansancio de fin de año y el desafío de dejar la presión de lado
+DETALLE3|Son tiempos en los que el verdadero progreso pasa por recuperar el valor cultural de las siestas sin culpas y el vivir sin presiones y pendientes perpetuos
 FUENTE3|La Nacion
-NOTICIA4|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
-DETALLE4|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA4|El presupuesto porteño para 2027 contempla una reducción en las patentes y en el ABL
+DETALLE4|Las medidas quedaron incluidas en la ley que aprobó este jueves la Legislatura; la mitad de los dueños de vehículos pagarán una tasa menor a la actual, 40% abonará lo mismo y 10% dejará de pagar
 FUENTE4|La Nacion
-NOTICIA5|Se viene de nuevo el calor agobiante: qué día llegará a 35°C la temperatura máxima y cuándo ...
-DETALLE5|El pronóstico anticipa un ascenso térmico desde el viernes y jornadas calurosas durante el fin de semana largo; las posibilidades de precipitaciones serán muy bajas en el período informado
+NOTICIA5|Anuncian valores extremos de índice UV en gran parte del país: las zonas más afectadas por u...
+DETALLE5|El pronóstico para este viernes muestra niveles elevados de radiación ultravioleta en amplias regiones; qué diferencias hay entre los mapas y por qué pocos minutos de exposición sin protección pueden provocar enrojecimiento
 FUENTE5|La Nacion
-NOTICIA6|Super Niño 2026: qué se espera en la Argentina (y el mundo) del fenómeno que la ONU calificó...
-DETALLE6|Los últimos pronósticos anticipan la llegada de un calor agobiante y lluvias intensas en distintas regiones del país; las autoridades alertaron: “Ya está haciendo daño”
+NOTICIA6|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
+DETALLE6|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|Conrado Estol explicó cuándo la ansiedad puede convertirse en una señal de alerta
-DETALLE7|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
+NOTICIA7|Descubrieron piedras de 25.000 kilos que fueron trasladadas por más de 18 kilómetros hace 40...
+DETALLE7|Científicos determinaron el origen geológico exacto de las Flechas del Diablo en Inglaterra; los constructores prehistóricos seleccionaron el material en un terreno distante debido a su valor cultural
 FUENTE7|La Nacion
-NOTICIA8|Pilar Sordo explicó por qué salir de la zona de confort es clave para crecer
-DETALLE8|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
+NOTICIA8|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
+DETALLE8|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
 FUENTE8|La Nacion
-NOTICIA9|Joseph Pilates y una advertencia sobre la salud: cuáles son los malos hábitos que pueden pro...
-DETALLE9|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+NOTICIA9|Se viene de nuevo el calor agobiante: qué día llegará a 35°C la temperatura máxima y cuándo ...
+DETALLE9|El pronóstico anticipa un ascenso térmico desde el viernes y jornadas calurosas durante el fin de semana largo; las posibilidades de precipitaciones serán muy bajas en el período informado
 FUENTE9|La Nacion
-NOTICIA10|Medio siglo después, identificaron los restos de René Salamanca, el dirigente obrero que des...
-DETALLE10|Fue secuestrado el mismo día del golpe de Estado de 1976; su historia está ligada al Cordobazo
+NOTICIA10|Super Niño 2026: qué se espera en la Argentina (y el mundo) del fenómeno que la ONU calificó...
+DETALLE10|Los últimos pronósticos anticipan la llegada de un calor agobiante y lluvias intensas en distintas regiones del país; las autoridades alertaron: “Ya está haciendo daño”
 FUENTE10|La Nacion
-NOTICIA11|La frase de Séneca que invita a repensar el significado de la suerte
-DETALLE11|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
+NOTICIA11|Conrado Estol explicó cuándo la ansiedad puede convertirse en una señal de alerta
+DETALLE11|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
 FUENTE11|La Nacion
-NOTICIA12|Qué dijo Gabriel Rolón sobre los momentos de la vida que son irrepetibles
-DETALLE12|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+NOTICIA12|Pilar Sordo explicó por qué salir de la zona de confort es clave para crecer
+DETALLE12|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
 FUENTE12|La Nacion
-NOTICIA13|Bukele anuncia que sus fuerzas recuperaron un barrio de Haití controlado por las pandillas: ...
-DETALLE13|El presidente salvadoreño mostró imágenes del operativo que representó el primer gran avance territorial tras el despliegue de sus tropas en el país caribeño
+NOTICIA13|Joseph Pilates y una advertencia sobre la salud: cuáles son los malos hábitos que pueden pro...
+DETALLE13|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
 FUENTE13|La Nacion
-NOTICIA14|El presupuesto porteño para 2027 contempla una reducción en las patentes y en el ABL
-DETALLE14|Las medidas quedaron incluidas en la ley que aprobó este jueves la Legislatura; la mitad de los dueños de vehículos pagarán una tasa menor a la actual, 40% abonará lo mismo y 10% dejará de pagar
+NOTICIA14|Medio siglo después, identificaron los restos de René Salamanca, el dirigente obrero que des...
+DETALLE14|Fue secuestrado el mismo día del golpe de Estado de 1976; su historia está ligada al Cordobazo
 FUENTE14|La Nacion
-NOTICIA15|El cansancio de fin de año y el desafío de dejar la presión de lado
-DETALLE15|Son tiempos en los que el verdadero progreso pasa por recuperar el valor cultural de las siestas sin culpas y el vivir sin presiones y pendientes perpetuos
+NOTICIA15|La frase de Séneca que invita a repensar el significado de la suerte
+DETALLE15|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
 FUENTE15|La Nacion
-NOTICIA16|Lollapalooza Argentina 2027 anunció sus sideshows: cuándo y dónde tocan Lola Young, Geese, T...
-DETALLE16|Los conciertos se realizarán entre el 10 y el 16 de marzo en Niceto Club, Teatro Vorterix y C Art Media; habrá preventas desde el 2 de diciembre y venta general a partir del jueves 3
+NOTICIA16|Qué dijo Gabriel Rolón sobre los momentos de la vida que son irrepetibles
+DETALLE16|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
 FUENTE16|La Nacion
-NOTICIA17|Abrió una cantina para rendirle homenaje a su abuelo y se convirtió en un clásico de Mar del...
-DETALLE17|En 2011, Lisandro Ciarlotti y sus primos crearon Lo de Tata, unidos por el legado familiar; hoy, celebran 15 años de éxito en la costa atlántica
+NOTICIA17|Bukele anuncia que sus fuerzas recuperaron un barrio de Haití controlado por las pandillas: ...
+DETALLE17|El presidente salvadoreño mostró imágenes del operativo que representó el primer gran avance territorial tras el despliegue de sus tropas en el país caribeño
 FUENTE17|La Nacion
-NOTICIA18|Todos porteños. Cuáles son los siete argentinos en el ranking de los 50 Mejores Restaurantes...
-DETALLE18|Esta noche se conoció la edición 2026 de uno de los premios más relevantes de la gastronomía
+NOTICIA18|Lollapalooza Argentina 2027 anunció sus sideshows: cuándo y dónde tocan Lola Young, Geese, T...
+DETALLE18|Los conciertos se realizarán entre el 10 y el 16 de marzo en Niceto Club, Teatro Vorterix y C Art Media; habrá preventas desde el 2 de diciembre y venta general a partir del jueves 3
 FUENTE18|La Nacion
-NOTICIA19|Cómo es ver funcionar una locomotora del siglo XIX: “Escuchar sus sonidos y observar el vapo...
-DETALLE19|A metros de la General Paz, en Sáenz Peña, los voluntarios del Ferroclub Argentino trabajan en la recuperación del patrimonio ferroviario; los sábados ofrecen visitas guiadas por un predio que reúne coches históricos, vagones de pasajeros y un museo
+NOTICIA19|Abrió una cantina para rendirle homenaje a su abuelo y se convirtió en un clásico de Mar del...
+DETALLE19|En 2011, Lisandro Ciarlotti y sus primos crearon Lo de Tata, unidos por el legado familiar; hoy, celebran 15 años de éxito en la costa atlántica
 FUENTE19|La Nacion
-NOTICIA20|Cencosud renueva Makro y lanza un nuevo formato de supermercados mayoristas
-DETALLE20|El grupo chileno presentó Makro GIGA, un modelo que amplía la oferta de productos y renueva los salones de venta; comenzará a funcionar en las sucursales de Olivos y San Martín
+NOTICIA20|Todos porteños. Cuáles son los siete argentinos en el ranking de los 50 Mejores Restaurantes...
+DETALLE20|Esta noche se conoció la edición 2026 de uno de los premios más relevantes de la gastronomía
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
