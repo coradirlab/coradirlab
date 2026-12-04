@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 05:01:20
+ACTUALIZADO|2026-12-04 05:05:38
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|“Actué por instinto”: llegaba tarde a una cobertura y tomó una foto que recorrió el mundo y ...
-DETALLE1|Hace 25 años, Javier Brusco trabajaba para el diario Hoy, de La Plata, cuando fue testigo de una tragedia; con la imagen ganó un premio y generó cuestionamientos
+NOTICIA1|Conrado Estol explicó cuándo la ansiedad puede convertirse en una señal de alerta
+DETALLE1|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
 FUENTE1|La Nacion
-NOTICIA2|Javier Milei y sus medidas, en vivo: continúa la discusión por el presupuesto universitario ...
-DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|“Actué por instinto”: llegaba tarde a una cobertura y tomó una foto que recorrió el mundo y ...
+DETALLE2|Hace 25 años, Javier Brusco trabajaba para el diario Hoy, de La Plata, cuando fue testigo de una tragedia; con la imagen ganó un premio y generó cuestionamientos
 FUENTE2|La Nacion
-NOTICIA3|F1 GP de Abu Dhabi con Franco Colapinto, EN VIVO: a qué hora es la FP1 y FP2 y cómo ver la F...
-DETALLE3|El piloto argentino viene de ser 13° en Qatar. Busca quedar 11° en el campeonato de pilotos. Está a tres puntos de Arvid Lindblad, que no sumó en las últimas seis carreras.
-FUENTE3|Clarin
-NOTICIA4|Dólar blue hoy: a cuánto cotiza este viernes 04 de diciembre
-DETALLE4|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
+NOTICIA3|Javier Milei y sus medidas, en vivo: continúa la discusión por el presupuesto universitario ...
+DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE3|La Nacion
+NOTICIA4|F1 GP de Abu Dhabi con Franco Colapinto, EN VIVO: a qué hora es la FP1 y FP2 y cómo ver la F...
+DETALLE4|El piloto argentino viene de ser 13° en Qatar. Busca quedar 11° en el campeonato de pilotos. Está a tres puntos de Arvid Lindblad, que no sumó en las últimas seis carreras.
 FUENTE4|Clarin
-NOTICIA5|Pilar Sordo explicó por qué salir de la zona de confort es clave para crecer
-DETALLE5|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
-FUENTE5|La Nacion
-NOTICIA6|Alemania convocó al embajador ruso tras el “provocador” ataque de Rusia cerca de su embajada...
-DETALLE6|Mientras el conflicto bélico recrudece, el país teutón anunció el suministro de material militar a territorio ucraniano mientras advierte a Moscú por sus acciones
+NOTICIA5|Dólar blue hoy: a cuánto cotiza este viernes 04 de diciembre
+DETALLE5|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
+FUENTE5|Clarin
+NOTICIA6|Pilar Sordo explicó por qué salir de la zona de confort es clave para crecer
+DETALLE6|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
 FUENTE6|La Nacion
-NOTICIA7|Pocos lo saben: cómo preparar un abono casero para que la lengua de suegra crezca fuerte y s...
-DETALLE7|Algunos residuos orgánicos de la cocina pueden aprovecharse para nutrir esta planta de interior. Cómo preparar un fertilizante natural y cuándo conviene aplicarlo.
-FUENTE7|Clarin
-NOTICIA8|MasterChef Celebrity: a Pablo Migliore no le “perdonan” su paso por el “Macho Bus”
-DETALLE8|Los participantes se midieron en un nuevo desafío y solo cuatro de ellos lograron pasar a la noche de beneficios
-FUENTE8|La Nacion
-NOTICIA9|Bullrich criticó el video hecho con inteligencia artificial en el que Milei golpea a periodi...
-DETALLE9|La titular de la bancada libertaria en el Senado consideró que el poder debe “bancarse” la libertad de expresión y adelantó que se reunirá con el jefe de Estado para discutir sus ataques a la prensa
+NOTICIA7|Alemania convocó al embajador ruso tras el “provocador” ataque de Rusia cerca de su embajada...
+DETALLE7|Mientras el conflicto bélico recrudece, el país teutón anunció el suministro de material militar a territorio ucraniano mientras advierte a Moscú por sus acciones
+FUENTE7|La Nacion
+NOTICIA8|Pocos lo saben: cómo preparar un abono casero para que la lengua de suegra crezca fuerte y s...
+DETALLE8|Algunos residuos orgánicos de la cocina pueden aprovecharse para nutrir esta planta de interior. Cómo preparar un fertilizante natural y cuándo conviene aplicarlo.
+FUENTE8|Clarin
+NOTICIA9|MasterChef Celebrity: a Pablo Migliore no le “perdonan” su paso por el “Macho Bus”
+DETALLE9|Los participantes se midieron en un nuevo desafío y solo cuatro de ellos lograron pasar a la noche de beneficios
 FUENTE9|La Nacion
-NOTICIA10|El Gobierno reglamentó cómo podrán regularizarse armas de fuego no registradas
-DETALLE10|La medida fue establecida a través de la Resolución 79/2026 del Registro Nacional de Armas (RENAR), publicada este viernes en el Boletín Oficial. La norma incorpora verificaciones técnicas obligatorias y controles sobre armas robadas o adulteradas, y habilita la participación de mecánicos armeros en el proceso de re...
-FUENTE10|Clarin
-NOTICIA11|Tiene 3 hijos y camina 40 kilómetros al día para convertirse en maestra: "Quiero darles un f...
-DETALLE11|Pricila Mishel Kirsch vive en una zona rural y combina sus estudios con las tareas del campo.Su historia se volvió viral tras atravesar un arroyo desbordado en canoa para asistir a clases.
+NOTICIA10|Bullrich criticó el video hecho con inteligencia artificial en el que Milei golpea a periodi...
+DETALLE10|La titular de la bancada libertaria en el Senado consideró que el poder debe “bancarse” la libertad de expresión y adelantó que se reunirá con el jefe de Estado para discutir sus ataques a la prensa
+FUENTE10|La Nacion
+NOTICIA11|El Gobierno reglamentó cómo podrán regularizarse armas de fuego no registradas
+DETALLE11|La medida fue establecida a través de la Resolución 79/2026 del Registro Nacional de Armas (RENAR), publicada este viernes en el Boletín Oficial. La norma incorpora verificaciones técnicas obligatorias y controles sobre armas robadas o adulteradas, y habilita la participación de mecánicos armeros en el proceso de re...
 FUENTE11|Clarin
-NOTICIA12|Blaise Pascal, filósofo del siglo XVII, ya advertía sobre uno de los problemas de la era de ...
-DETALLE12|El filósofo y matemático francés escribió la frase en sus Pensamientos.Pascal es conocido, entre otras cosas, por haber diseñado una de las primeras calculadoras mecánicas.
+NOTICIA12|Tiene 3 hijos y camina 40 kilómetros al día para convertirse en maestra: "Quiero darles un f...
+DETALLE12|Pricila Mishel Kirsch vive en una zona rural y combina sus estudios con las tareas del campo.Su historia se volvió viral tras atravesar un arroyo desbordado en canoa para asistir a clases.
 FUENTE12|Clarin
-NOTICIA13|"Compré mi primera propiedad de alquiler a los 23 años. Ahora soy dueño de 12 casas y gano s...
-DETALLE13|La historia de Ryan Chaw permite ver qué tan importante es arriesgar y esforzarse.Igualmente, aseguró que contó con ayuda de sus padres para poder lograr el imperio que tiene.
+NOTICIA13|Blaise Pascal, filósofo del siglo XVII, ya advertía sobre uno de los problemas de la era de ...
+DETALLE13|El filósofo y matemático francés escribió la frase en sus Pensamientos.Pascal es conocido, entre otras cosas, por haber diseñado una de las primeras calculadoras mecánicas.
 FUENTE13|Clarin
-NOTICIA14|Hay alerta amarilla por tormentas, vientos y calor extremo para este viernes 4 de diciembre:...
-DETALLE14|El SMN informó que se esperan importantes precipitaciones para la región cuyana; en el AMBA la máxima será de 30 grados
-FUENTE14|La Nacion
-NOTICIA15|Joseph Pilates y una advertencia sobre la salud: cuáles son los malos hábitos que pueden pro...
-DETALLE15|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+NOTICIA14|"Compré mi primera propiedad de alquiler a los 23 años. Ahora soy dueño de 12 casas y gano s...
+DETALLE14|La historia de Ryan Chaw permite ver qué tan importante es arriesgar y esforzarse.Igualmente, aseguró que contó con ayuda de sus padres para poder lograr el imperio que tiene.
+FUENTE14|Clarin
+NOTICIA15|Hay alerta amarilla por tormentas, vientos y calor extremo para este viernes 4 de diciembre:...
+DETALLE15|El SMN informó que se esperan importantes precipitaciones para la región cuyana; en el AMBA la máxima será de 30 grados
 FUENTE15|La Nacion
-NOTICIA16|Una historia de amor que empezó en vacaciones y se consolidó en ocho meses: “Fue todo una lo...
-DETALLE16|A pesar de que familia y amigos les decían que fueran con más calma, ellos no escucharon y vivieron su historia de amor a su modo
+NOTICIA16|Joseph Pilates y una advertencia sobre la salud: cuáles son los malos hábitos que pueden pro...
+DETALLE16|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
 FUENTE16|La Nacion
-NOTICIA17|El nuevo Agente 007: quién es la real “chica Bond” que enamoró a Robert Pattinson fuera de l...
-DETALLE17|Elegido para suceder a Daniel Craig como James Bond, logró cosechar gran prestigio en el cine y está felizmente enamorado desde hace ocho años
+NOTICIA17|Una historia de amor que empezó en vacaciones y se consolidó en ocho meses: “Fue todo una lo...
+DETALLE17|A pesar de que familia y amigos les decían que fueran con más calma, ellos no escucharon y vivieron su historia de amor a su modo
 FUENTE17|La Nacion
-NOTICIA18|“Una vida muy excitante”. Alcanzó la fama después de que su marido la traicionara, posó para...
-DETALLE18|Linda Evans, la consagrada actriz de Dinastía que se retiró de Hollywood en el pico de su gloria, se convirtió en estrella mundial por su sed de venganza
+NOTICIA18|El nuevo Agente 007: quién es la real “chica Bond” que enamoró a Robert Pattinson fuera de l...
+DETALLE18|Elegido para suceder a Daniel Craig como James Bond, logró cosechar gran prestigio en el cine y está felizmente enamorado desde hace ocho años
 FUENTE18|La Nacion
-NOTICIA19|Ni correr ni caminar: el entrenamiento que ayuda a bajar la presión arterial y mejorar la sa...
-DETALLE19|Los ejercicios isométricos permiten fortalecer los músculos sin realizar movimientos repetitivos. Qué dice la evidencia científica sobre sus beneficios cardiovasculares.
-FUENTE19|Clarin
-NOTICIA20|Francia y Reino Unido reúnen a 40 países para coordinar nuevas medidas contra la flota fanta...
-DETALLE20|París y Londres impulsarán una mayor coordinación internacional para frenar los buques que Moscú utiliza para eludir las sanciones sobre sus exportaciones de crudo. La UE incluyó en su lista negra a unos 670 barcos
-FUENTE20|Infobae Mundo
+NOTICIA19|“Una vida muy excitante”. Alcanzó la fama después de que su marido la traicionara, posó para...
+DETALLE19|Linda Evans, la consagrada actriz de Dinastía que se retiró de Hollywood en el pico de su gloria, se convirtió en estrella mundial por su sed de venganza
+FUENTE19|La Nacion
+NOTICIA20|Ni correr ni caminar: el entrenamiento que ayuda a bajar la presión arterial y mejorar la sa...
+DETALLE20|Los ejercicios isométricos permiten fortalecer los músculos sin realizar movimientos repetitivos. Qué dice la evidencia científica sobre sus beneficios cardiovasculares.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
