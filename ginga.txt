@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 12:45:47
+ACTUALIZADO|2026-12-04 12:50:46
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Incendio en una fábrica de alcohol de Malvinas Argentinas
+NOTICIA1|Incendio en una fábrica de productos químicos de Malvinas Argentinas
 DETALLE1|Defensa Civil de la provincia de Buenos Aires confirmó que el personal de emergencias desplegó un operativo en la zona
 FUENTE1|La Nacion
-NOTICIA2|Qué se sabe del incendio de gran magnitud en una fábrica de alcohol en Malvinas Argentinas
-DETALLE2|Defensa Civil bonaerense confirmó que los servicios de emergencia desplegaron un operativo en la zona; más de diez dotaciones de bomberos trabajan en el lugar; se investigan las causas del fuego y hasta el momento no se reportaron víctimas
+NOTICIA2|Fuerte mejora: las exportaciones agroindustriales a la Unión Europea crecieron un 23% y apor...
+DETALLE2|Entre enero y octubre, la Argentina embarcó 7 millones de toneladas, un 10% más que en el mismo período de 2025; el olivo, las frutas de carozo y el girasol encabezaron las subas en términos porcentuales
 FUENTE2|La Nacion
-NOTICIA3|River vs. Independiente, por las semifinales del Torneo Clausura 2026: día, horario, TV y có...
-DETALLE3|El encuentro está programado para este domingo a las 19 en el estadio Monumental, con arbitraje de Hernán Mastrángelo y televisación de ESPN Premium y TNT Sports
+NOTICIA3|“Estrés económico”: cuál es el fenómeno que afecta a uno de cada dos argentinos, según la UCA
+DETALLE3|Los datos surgen de la Encuesta de la Deuda Social Argentina de la UCA; solo una de cada 10 personas dice que tiene capacidad de ahorro
 FUENTE3|La Nacion
-NOTICIA4|Las imágenes de cómo detuvieron en Tigre al cómplice del piloto de carreras muerto tras una ...
-DETALLE4|Nicolás Federico Lalli fue detenido por la policía bonaerense cuando intentaba ocultarse en un zanjón
+NOTICIA4|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
+DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Cómo Toyota pasó de una deuda de US$3000 millones a la mayor inversión automotriz de la hist...
-DETALLE5|Gustavo Salinas contó cómo la automotriz sostuvo la producción en 2023 mientras se acumulaban los pagos pendientes al exterior; todos los detalles de su nuevo plan industrial en el país
+NOTICIA5|Qué se sabe del incendio de gran magnitud en una fábrica de alcohol en Malvinas Argentinas
+DETALLE5|Defensa Civil bonaerense confirmó que los servicios de emergencia desplegaron un operativo en la zona; más de diez dotaciones de bomberos trabajan en el lugar; se investigan las causas del fuego y hasta el momento no se reportaron víctimas
 FUENTE5|La Nacion
-NOTICIA6|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE6|La divisa oficial se comercializa a $1645 para la venta; por su parte, el dólar informal se ubica en los $1665 para la misma operación
+NOTICIA6|De qué murió Chi McBride: las dudas detrás de la misteriosa muerte del actor de “Hawaii Five...
+DETALLE6|Chi McBride, actor de Hawaii Five-0 y Boston Public, murió a los 65 años en Los Ángeles. Su familia aguarda detalles sobre las causas del fallecimiento, que fue catalogado como inesperado. Conocé los hitos de su carrera televisiva y cinematográfica en este informe de LA NACION.
 FUENTE6|La Nacion
-NOTICIA7|Cumbre del Mercosur: Milei dijo que la Argentina no tolerará vetos al acuerdo con EE.UU. y c...
-DETALLE7|En Montevideo, la Argentina asume la presidencia pro tempore del bloque regional en medio de las rispideces diplomáticas con Brasil; no hubo saludo durante la foto oficial
+NOTICIA7|River vs. Independiente, por las semifinales del Torneo Clausura 2026: día, horario, TV y có...
+DETALLE7|El encuentro está programado para este domingo a las 19 en el estadio Monumental, con arbitraje de Hernán Mastrángelo y televisación de ESPN Premium y TNT Sports
 FUENTE7|La Nacion
-NOTICIA8|Estalla la polémica en Chile por la propuesta de un senador de condicionar el respaldo al re...
-DETALLE8|Rodolfo Carter pidió que el gobierno de Milei derogue un decreto sobre el estrecho de Magallanes y revise su posición sobre la plataforma continental; el vicepresidente del Senado llamó a la prudencia
+NOTICIA8|Las imágenes de cómo detuvieron en Tigre al cómplice del piloto de carreras muerto tras una ...
+DETALLE8|Nicolás Federico Lalli fue detenido por la policía bonaerense cuando intentaba ocultarse en un zanjón
 FUENTE8|La Nacion
-NOTICIA9|Rosario Central vs. Boca, por las semifinales del Torneo Clausura 2026: día, horario, TV y c...
-DETALLE9|El encuentro está programado para este domingo a las 22 en el Gigante de Arroyito, con arbitraje de Facundo Tello y televisación de ESPN Premium y TNT Sports
+NOTICIA9|Cómo Toyota pasó de una deuda de US$3000 millones a la mayor inversión automotriz de la hist...
+DETALLE9|Gustavo Salinas contó cómo la automotriz sostuvo la producción en 2023 mientras se acumulaban los pagos pendientes al exterior; todos los detalles de su nuevo plan industrial en el país
 FUENTE9|La Nacion
-NOTICIA10|Se casan Esteban Lamothe y Débora Nishimoto: dónde será y cómo nació su historia de amor
-DETALLE10|Se conocieron durante el rodaje de Envidiosa, pero empezaron a salir cuando estaban por terminar las grabaciones; “Somos muy felices y queremos estar toda la vida juntos”, aseguró él a LA NACION
+NOTICIA10|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE10|La divisa oficial se comercializa a $1645 para la venta; por su parte, el dólar informal se ubica en los $1665 para la misma operación
 FUENTE10|La Nacion
-NOTICIA11|Un fiscal federal denunció a dos jóvenes libertarios por el video en el que se llevan a un h...
-DETALLE11|Adolfo Villate, titular de una unidad de la Procuración para la investigación de los crímenes de la dictadura, pidió que se investigue a Franco Namor y Eugenia Rolón, la novia del influencer mileísta Iñaki Gutiérrez
+NOTICIA11|Cumbre del Mercosur: Milei dijo que la Argentina no tolerará vetos al acuerdo con EE.UU. y c...
+DETALLE11|En Montevideo, la Argentina asume la presidencia pro tempore del bloque regional en medio de las rispideces diplomáticas con Brasil; no hubo saludo durante la foto oficial
 FUENTE11|La Nacion
-NOTICIA12|Anuncian valores extremos de índice UV en gran parte del país: las zonas más afectadas por u...
-DETALLE12|El pronóstico para este viernes muestra niveles elevados de radiación ultravioleta en amplias regiones; qué diferencias hay entre los mapas y por qué pocos minutos de exposición sin protección pueden provocar enrojecimiento
+NOTICIA12|Estalla la polémica en Chile por la propuesta de un senador de condicionar el respaldo al re...
+DETALLE12|Rodolfo Carter pidió que el gobierno de Milei derogue un decreto sobre el estrecho de Magallanes y revise su posición sobre la plataforma continental; el vicepresidente del Senado llamó a la prudencia
 FUENTE12|La Nacion
-NOTICIA13|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
-DETALLE13|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA13|Rosario Central vs. Boca, por las semifinales del Torneo Clausura 2026: día, horario, TV y c...
+DETALLE13|El encuentro está programado para este domingo a las 22 en el Gigante de Arroyito, con arbitraje de Facundo Tello y televisación de ESPN Premium y TNT Sports
 FUENTE13|La Nacion
-NOTICIA14|Se viene de nuevo el calor agobiante: qué día llegará a 33°C la temperatura máxima y cuándo ...
-DETALLE14|El pronóstico anticipa un ascenso térmico desde el viernes y jornadas calurosas durante el fin de semana largo; las posibilidades de precipitaciones serán muy bajas en el período informado
+NOTICIA14|Se casan Esteban Lamothe y Débora Nishimoto: dónde será y cómo nació su historia de amor
+DETALLE14|Se conocieron durante el rodaje de Envidiosa, pero empezaron a salir cuando estaban por terminar las grabaciones; “Somos muy felices y queremos estar toda la vida juntos”, aseguró él a LA NACION
 FUENTE14|La Nacion
-NOTICIA15|Super Niño 2026: qué se espera en la Argentina (y el mundo) del fenómeno que la ONU calificó...
-DETALLE15|Los últimos pronósticos anticipan la llegada de un calor agobiante y lluvias intensas en distintas regiones del país; las autoridades alertaron: “Ya está haciendo daño”
+NOTICIA15|Un fiscal federal denunció a dos jóvenes libertarios por el video en el que se llevan a un h...
+DETALLE15|Adolfo Villate, titular de una unidad de la Procuración para la investigación de los crímenes de la dictadura, pidió que se investigue a Franco Namor y Eugenia Rolón, la novia del influencer mileísta Iñaki Gutiérrez
 FUENTE15|La Nacion
-NOTICIA16|Conrado Estol explicó cuándo la ansiedad puede convertirse en una señal de alerta
-DETALLE16|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
+NOTICIA16|Anuncian valores extremos de índice UV en gran parte del país: las zonas más afectadas por u...
+DETALLE16|El pronóstico para este viernes muestra niveles elevados de radiación ultravioleta en amplias regiones; qué diferencias hay entre los mapas y por qué pocos minutos de exposición sin protección pueden provocar enrojecimiento
 FUENTE16|La Nacion
-NOTICIA17|Pilar Sordo explicó por qué salir de la zona de confort es clave para crecer
-DETALLE17|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
+NOTICIA17|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
+DETALLE17|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
 FUENTE17|La Nacion
-NOTICIA18|Joseph Pilates y una advertencia sobre la salud: cuáles son los malos hábitos que pueden pro...
-DETALLE18|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+NOTICIA18|Se viene de nuevo el calor agobiante: qué día llegará a 33°C la temperatura máxima y cuándo ...
+DETALLE18|El pronóstico anticipa un ascenso térmico desde el viernes y jornadas calurosas durante el fin de semana largo; las posibilidades de precipitaciones serán muy bajas en el período informado
 FUENTE18|La Nacion
-NOTICIA19|La frase de Séneca que invita a repensar el significado de la suerte
-DETALLE19|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
+NOTICIA19|Super Niño 2026: qué se espera en la Argentina (y el mundo) del fenómeno que la ONU calificó...
+DETALLE19|Los últimos pronósticos anticipan la llegada de un calor agobiante y lluvias intensas en distintas regiones del país; las autoridades alertaron: “Ya está haciendo daño”
 FUENTE19|La Nacion
-NOTICIA20|Qué dijo Gabriel Rolón sobre los momentos de la vida que son irrepetibles
-DETALLE20|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+NOTICIA20|Conrado Estol explicó cuándo la ansiedad puede convertirse en una señal de alerta
+DETALLE20|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
