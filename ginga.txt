@@ -1,13 +1,13 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 07:31:05
+ACTUALIZADO|2026-12-04 07:35:35
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, en vivo: continúa la discusión por el presupuesto universitario ...
-DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Emergencia e incendio en el principal centro de investigación nuclear de Rusia: cinco muertos
+DETALLE1|El gobierno de Vladimir Putin aseguró que “no había peligro para las personas ni para el medio ambiente”; Sarov es una ciudad restringida al público y allí se desarrollaron armas nucleares durante la Guerra Fría
 FUENTE1|La Nacion
-NOTICIA2|Emergencia e incendio en el principal centro de investigación nuclear de Rusia: cinco muertos
-DETALLE2|El gobierno de Vladimir Putin aseguró que “no había peligro para las personas ni para el medio ambiente”; Sarov es una ciudad restringida para el estudio nuclear
+NOTICIA2|Javier Milei y sus medidas, en vivo: continúa la discusión por el presupuesto universitario ...
+DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
 NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
 DETALLE3|Ayer la divisa oficial cerró a $1645 para la venta; por su parte, el dólar informal se ubicó en los $1665 para la misma operación
