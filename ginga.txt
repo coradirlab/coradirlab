@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 08:40:48
+ACTUALIZADO|2026-12-04 08:45:48
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Desde la CGT indicaron que el paro de 4 horas es “estrategia” y dieron detalles de cómo será
-DETALLE1|La central obrera resolvió un cese de tareas en los lugares de trabajo para el 21 de diciembre; qué pasará con el transporte público
+NOTICIA1|“No hay apuro con el tiempo”: cierra 2026 sin una nueva ley de semillas en el Congreso
+DETALLE1|Tras meses de trabajo con las entidades rurales y los semilleros, el Ejecutivo busca mostrar su propuesta este mes; la expectativa en el sector es que la discusión legislativa quede para marzo, salvo que el Gobierno incluya el tema en extraordinarias de febrero
 FUENTE1|La Nacion
-NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE2|Ayer la divisa oficial cerró a $1645 para la venta; por su parte, el dólar informal se ubicó en los $1665 para la misma operación
+NOTICIA2|Javier Milei y sus medidas, en vivo: continúa la discusión por el presupuesto universitario ...
+DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Colapinto quedó 15º en la primera práctica libre del Gran Premio de Abu Dhabi, la última fec...
-DETALLE3|Max Verstappen lideró el podio en el circuito de Yas Marina; lo siguieron Charles Leclerc y Lewis Hamilton; Gasly quedó 10º
+NOTICIA3|El papa León XIV agradeció a la Iglesia argentina por la organización de su visita al país
+DETALLE3|Tras su visita a la Argentina, el Pontífice envió una carta de agradecimiento a la Conferencia Episcopal Argentina
 FUENTE3|La Nacion
-NOTICIA4|El español de 22 años que permanece detenido por el ICE tras ayudar a un amigo en su mudanza...
-DETALLE4|Un español de 22 años sigue detenido por el ICE tras ayudar a un amigo en una mudanza. Su defensa asegura que no tiene antecedentes y cuestiona las acusaciones de hurto
+NOTICIA4|Colapinto quedó 15º en la primera práctica libre del Gran Premio de Abu Dhabi, la última fec...
+DETALLE4|Max Verstappen lideró el podio en el circuito de Yas Marina; lo siguieron Charles Leclerc y Lewis Hamilton; Gasly quedó 10º
 FUENTE4|La Nacion
-NOTICIA5|Cargar el celular en modo avión: cuánto acelera el proceso y qué factores hay que tener en c...
-DETALLE5|El uso de esta configuración permite reducir el tiempo de carga al minimizar el consumo energético en segundo plano; qué dicen los expertos
+NOTICIA5|Misterioso incidente en el principal centro de investigación de armas nucleares de Rusia: ci...
+DETALLE5|Un incendio en una “instalación industrial no nuclear” provocó la tragedia; aseguran que no hay peligro para la población
 FUENTE5|La Nacion
-NOTICIA6|La OCDE indicó que la economía mundial soporta el choque energético pero advirtió que la res...
-DETALLE6|El organismo elevó sus proyecciones de expansión global al 3,2% para 2026, pero advirtió que los “amortiguadores” que sostuvieron el crecimiento se están agotando
-FUENTE6|Infobae Mundo
-NOTICIA7|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
-DETALLE7|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA6|Argentina asume la presidencia del Mercosur; avanza la iniciativa para detallar los impuesto...
+DETALLE6|Además, el Gobierno anunció que sancionará a otras cuatro empresas en Malvinas; Edmundo González Urrutia volvió a Venezuela; ya comenzó el Gran Premio de Abu Dhabi. Estas son las noticias de la mañana del 4 de diciembre de 2026
+FUENTE6|La Nacion
+NOTICIA7|Desde la CGT indicaron que el paro de 4 horas es “estrategia” y dieron detalles de cómo será
+DETALLE7|La central obrera resolvió un cese de tareas en los lugares de trabajo para el 21 de diciembre; qué pasará con el transporte público
 FUENTE7|La Nacion
-NOTICIA8|El papa León XIV agradeció a la Iglesia argentina por la organización de su visita al país
-DETALLE8|Tras su visita a la Argentina, el Pontífice envió una carta de agradecimiento a la Conferencia Episcopal Argentina
+NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE8|Ayer la divisa oficial cerró a $1645 para la venta; por su parte, el dólar informal se ubicó en los $1665 para la misma operación
 FUENTE8|La Nacion
-NOTICIA9|Tensión entre Europa y Rusia: París acusó al ex presidente Dmitri Medvédev de montar una ope...
-DETALLE9|El jefe de la diplomacia francesa calificó de “inaceptable” la convocatoria de los embajadores y anunció que le transmitirá su condena al encargado de negocios ruso
-FUENTE9|Infobae Mundo
-NOTICIA10|Javier Milei y sus medidas, en vivo: continúa la discusión por el presupuesto universitario ...
-DETALLE10|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA9|El español de 22 años que permanece detenido por el ICE tras ayudar a un amigo en su mudanza...
+DETALLE9|Un español de 22 años sigue detenido por el ICE tras ayudar a un amigo en una mudanza. Su defensa asegura que no tiene antecedentes y cuestiona las acusaciones de hurto
+FUENTE9|La Nacion
+NOTICIA10|Cargar el celular en modo avión: cuánto acelera el proceso y qué factores hay que tener en c...
+DETALLE10|El uso de esta configuración permite reducir el tiempo de carga al minimizar el consumo energético en segundo plano; qué dicen los expertos
 FUENTE10|La Nacion
-NOTICIA11|El proyecto de Brad Pitt en África: creó un refugio de siete hectáreas que hoy resguarda a e...
-DETALLE11|El actor respaldó la iniciativa mediante su fundación y permitió ampliar las instalaciones destinadas a la protección de felinos en Namibia
-FUENTE11|La Nacion
-NOTICIA12|La ley de EE.UU. que permite el paro de las Grandes Ligas de Beisbol por no llegar a un acue...
-DETALLE12|Las Grandes Ligas de Béisbol (MLB, por sus siglas en inglés) quedaron paralizadas a las 12.01 a.m. del miércoles 2 de diciembre, hora del Este, por un cierre patronal.
+NOTICIA11|La OCDE indicó que la economía mundial soporta el choque energético pero advirtió que la res...
+DETALLE11|El organismo elevó sus proyecciones de expansión global al 3,2% para 2026, pero advirtió que los “amortiguadores” que sostuvieron el crecimiento se están agotando
+FUENTE11|Infobae Mundo
+NOTICIA12|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
+DETALLE12|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
 FUENTE12|La Nacion
-NOTICIA13|Se retira de la Argentina: la multinacional inglesa Finlays vendió su exportadora de té a un...
-DETALLE13|Browns Investment pagó 15 millones de dólares y tomó posesión de establecimientos y más de 2000 hectáreas de plantaciones
-FUENTE13|La Nacion
-NOTICIA14|La generación que no logra comprarse una casa: por qué a la Argentina le falta un millón de ...
-DETALLE14|Los adultos de entre 30 y 45 años fueron los más afectados por el deterioro en el acceso a la vivienda propia entre 2010 y 2022
+NOTICIA13|Tensión entre Europa y Rusia: París acusó al ex presidente Dmitri Medvédev de montar una ope...
+DETALLE13|El jefe de la diplomacia francesa calificó de “inaceptable” la convocatoria de los embajadores y anunció que le transmitirá su condena al encargado de negocios ruso
+FUENTE13|Infobae Mundo
+NOTICIA14|El proyecto de Brad Pitt en África: creó un refugio de siete hectáreas que hoy resguarda a e...
+DETALLE14|El actor respaldó la iniciativa mediante su fundación y permitió ampliar las instalaciones destinadas a la protección de felinos en Namibia
 FUENTE14|La Nacion
-NOTICIA15|Hay alerta amarilla por tormentas, vientos y calor extremo para este viernes 4 de diciembre:...
-DETALLE15|El SMN informó que se esperan importantes precipitaciones para la región cuyana; en el AMBA la máxima será de 30°C
+NOTICIA15|La ley de EE.UU. que permite el paro de las Grandes Ligas de Beisbol por no llegar a un acue...
+DETALLE15|Las Grandes Ligas de Béisbol (MLB, por sus siglas en inglés) quedaron paralizadas a las 12.01 a.m. del miércoles 2 de diciembre, hora del Este, por un cierre patronal.
 FUENTE15|La Nacion
-NOTICIA16|Empezó con 12 gallinas y es un imperio: el segundo mayor grupo avícola del país compró la em...
-DETALLE16|Las Camelias adquirió Fepasa, la firma entrerriana que estaba en manos de la familia de Marcos Ligato; con la operación pasa a representar casi el 13% de la faena nacional
+NOTICIA16|Se retira de la Argentina: la multinacional inglesa Finlays vendió su exportadora de té a un...
+DETALLE16|Browns Investment pagó 15 millones de dólares y tomó posesión de establecimientos y más de 2000 hectáreas de plantaciones
 FUENTE16|La Nacion
-NOTICIA17|La nueva cosecha de trigo será la de mayor ingreso de dólares de la historia
-DETALLE17|La Bolsa de Cereales de Buenos Aires, que espera una producción de 25 millones de toneladas, aguarda ventas al exterior del ciclo 2026/2027 por US$4686 millones
+NOTICIA17|La generación que no logra comprarse una casa: por qué a la Argentina le falta un millón de ...
+DETALLE17|Los adultos de entre 30 y 45 años fueron los más afectados por el deterioro en el acceso a la vivienda propia entre 2010 y 2022
 FUENTE17|La Nacion
-NOTICIA18|Incendio en Sarov, el corazón atómico de Rusia: cómo es la ciudad secreta donde la URSS cons...
-DETALLE18|No figuraba en los mapas soviéticos, sólo se podía entrar con permiso especial y allí nació en 1946 el laboratorio que diseñó la primera arma nuclear rusa. Ahora, un siniestro dejó cinco muertos y Moscú asegura que no hay fuga radiactiva
-FUENTE18|Infobae Mundo
-NOTICIA19|El extraño caso del agricultor que en los últimos dos años compró más de 1000 balas por día
-DETALLE19|El misionero Claudio Roberto E. fue procesado sin prisión preventiva por entregar armas a personas sin las autorizaciones correspondientes
+NOTICIA18|Hay alerta amarilla por tormentas, vientos y calor extremo para este viernes 4 de diciembre:...
+DETALLE18|El SMN informó que se esperan importantes precipitaciones para la región cuyana; en el AMBA la máxima será de 30°C
+FUENTE18|La Nacion
+NOTICIA19|Empezó con 12 gallinas y es un imperio: el segundo mayor grupo avícola del país compró la em...
+DETALLE19|Las Camelias adquirió Fepasa, la firma entrerriana que estaba en manos de la familia de Marcos Ligato; con la operación pasa a representar casi el 13% de la faena nacional
 FUENTE19|La Nacion
-NOTICIA20|Emergencia e incendio en el principal centro de investigación nuclear de Rusia: cinco muertos
-DETALLE20|El gobierno de Vladimir Putin aseguró que “no había peligro para las personas ni para el medio ambiente”; Sarov es una ciudad restringida al público y allí se desarrollaron armas nucleares durante la Guerra Fría
+NOTICIA20|La nueva cosecha de trigo será la de mayor ingreso de dólares de la historia
+DETALLE20|La Bolsa de Cereales de Buenos Aires, que espera una producción de 25 millones de toneladas, aguarda ventas al exterior del ciclo 2026/2027 por US$4686 millones
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
