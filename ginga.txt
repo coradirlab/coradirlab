@@ -1,43 +1,43 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 17:35:36
+ACTUALIZADO|2026-12-04 17:40:48
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Tasaron la quinta de Pilar vinculada a la AFA a pesar de la oposición de quienes aparecen co...
-DETALLE1|La Cámara Federal rechazó un pedido para impedir la inspección de los peritos tasadores del predio en el barrio La Lonja
+NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE1|La divisa oficial se comercializa a $1645 para la venta; por su parte, el dólar informal se ubica en los $1660 para la misma operación
 FUENTE1|La Nacion
-NOTICIA2|Les dio un bono de $1,5 millones a sus empleados y planea llevarlos de viaje al Caribe con s...
-DETALLE2|Fabián Macías, dueño de una empresa agropecuaria familiar en Córdoba, entrega premios económicos a sus trabajadores desde hace más de una década; en 2017 incorporó los viajes al exterior con todos los gastos pagos y ahora evalúa una estadía en Aruba; desde 2023 es intendente por el oficialismo provincial
+NOTICIA2|Tasaron la quinta de Pilar vinculada a la AFA a pesar de la oposición de quienes aparecen co...
+DETALLE2|La Cámara Federal rechazó un pedido para impedir la inspección de los peritos tasadores del predio en el barrio La Lonja
 FUENTE2|La Nacion
-NOTICIA3|Ucrania advirtió que Rusia podría culparlos por la explosión en el centro de investigación n...
-DETALLE3|La posibilidad surgió tras los ataques reivindicados por Volodímir Zelensky contra objetivos del país vecino en las últimas horas, aunque las fuerzas armadas no incluyeron el centro nuclear entre los blancos reportados
-FUENTE3|Infobae Mundo
-NOTICIA4|Gabriel Batistuta será parte de la despedida de Tevez en la Bombonera
-DETALLE4|El histórico exdelantero se sumó a la exclusiva lista de invitados que jugará el próximo 19 de diciembre en el encuentro homenaje al ‘Apache’
-FUENTE4|La Nacion
-NOTICIA5|Cómo el Kremlin usa un diálogo falso entre Macron y Burnham para dejar a Europa fuera de la ...
-DETALLE5|En apenas cuatro días, dos capturas anónimas pasaron de un blog japonés a las redes sudafricanas y desataron una crisis diplomática que llevó a la Cancillería rusa a convocar a los embajadores francés y británico
+NOTICIA3|Les dio un bono de $1,5 millones a sus empleados y planea llevarlos de viaje al Caribe con s...
+DETALLE3|Fabián Macías, dueño de una empresa agropecuaria familiar en Córdoba, entrega premios económicos a sus trabajadores desde hace más de una década; en 2017 incorporó los viajes al exterior con todos los gastos pagos y ahora evalúa una estadía en Aruba; desde 2023 es intendente por el oficialismo provincial
+FUENTE3|La Nacion
+NOTICIA4|Ucrania advirtió que Rusia podría culparlos por la explosión en el centro de investigación n...
+DETALLE4|La posibilidad surgió tras los ataques reivindicados por Volodímir Zelensky contra objetivos del país vecino en las últimas horas, aunque las fuerzas armadas no incluyeron el centro nuclear entre los blancos reportados
+FUENTE4|Infobae Mundo
+NOTICIA5|Gabriel Batistuta será parte de la despedida de Tevez en la Bombonera
+DETALLE5|El histórico exdelantero se sumó a la exclusiva lista de invitados que jugará el próximo 19 de diciembre en el encuentro homenaje al ‘Apache’
 FUENTE5|La Nacion
-NOTICIA6|Íconos porteños: la ciudad distinguió a 12 pastelerías “emblemáticas”
-DETALLE6|El nuevo registro busca preservar la tradición y los oficios del rubro
+NOTICIA6|Cómo el Kremlin usa un diálogo falso entre Macron y Burnham para dejar a Europa fuera de la ...
+DETALLE6|En apenas cuatro días, dos capturas anónimas pasaron de un blog japonés a las redes sudafricanas y desataron una crisis diplomática que llevó a la Cancillería rusa a convocar a los embajadores francés y británico
 FUENTE6|La Nacion
-NOTICIA7|Qué se sabe del incendio de gran magnitud en una fábrica de productos químicos en Malvinas A...
-DETALLE7|Defensa Civil bonaerense confirmó que los servicios de emergencia desplegaron un operativo en la zona; más de diez dotaciones de bomberos trabajan en el lugar; se investigan las causas del fuego y hasta el momento no se reportaron víctimas
+NOTICIA7|Íconos porteños: la ciudad distinguió a 12 pastelerías “emblemáticas”
+DETALLE7|El nuevo registro busca preservar la tradición y los oficios del rubro
 FUENTE7|La Nacion
-NOTICIA8|Cande Ruggeri espera su segundo bebé: así lo anunció Oscar Ruggeri sin el permiso de su hija
-DETALLE8|Al igual que en 2022 con la llegada de Vita, el exfutbolista se adelantó a los planes de la influencer y dio la primicia en vivo; el divertido cruce al aire con ella y su yerno tras la indiscreción
+NOTICIA8|Qué se sabe del incendio de gran magnitud en una fábrica de productos químicos en Malvinas A...
+DETALLE8|Defensa Civil bonaerense confirmó que los servicios de emergencia desplegaron un operativo en la zona; más de diez dotaciones de bomberos trabajan en el lugar; se investigan las causas del fuego y hasta el momento no se reportaron víctimas
 FUENTE8|La Nacion
-NOTICIA9|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
-DETALLE9|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA9|Cande Ruggeri espera su segundo bebé: así lo anunció Oscar Ruggeri sin el permiso de su hija
+DETALLE9|Al igual que en 2022 con la llegada de Vita, el exfutbolista se adelantó a los planes de la influencer y dio la primicia en vivo; el divertido cruce al aire con ella y su yerno tras la indiscreción
 FUENTE9|La Nacion
-NOTICIA10|Francia restituye los restos de personas de pueblos originarios que se exhibían en “zoológic...
-DETALLE10|“Es un acto de justicia”, dijo el presidente Emmanuel Macron; cientos de indígenas sudamericanos fueron exhibidos en el Jardín de Aclimatación, en París, entre 1877 y 1931
+NOTICIA10|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
+DETALLE10|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE10|La Nacion
-NOTICIA11|Referentes de bitcoin buscan reforzar su seguridad ante la amenaza de la computación cuántica
-DETALLE11|Indicaron que la intención es elaborar propuestas antes de fines de 2027 para “realizar transacciones de forma segura”
+NOTICIA11|Francia restituye los restos de personas de pueblos originarios que se exhibían en “zoológic...
+DETALLE11|“Es un acto de justicia”, dijo el presidente Emmanuel Macron; cientos de indígenas sudamericanos fueron exhibidos en el Jardín de Aclimatación, en París, entre 1877 y 1931
 FUENTE11|La Nacion
-NOTICIA12|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE12|La divisa oficial se comercializa a $1645 para la venta; por su parte, el dólar informal se ubica en los $1660 para la misma operación
+NOTICIA12|Referentes de bitcoin buscan reforzar su seguridad ante la amenaza de la computación cuántica
+DETALLE12|Indicaron que la intención es elaborar propuestas antes de fines de 2027 para “realizar transacciones de forma segura”
 FUENTE12|La Nacion
 NOTICIA13|Está a menos de 20 km de Mar del Plata y es el destino ideal para los que buscan un poco más...
 DETALLE13|Esta localidad combina playas amplias, pesca, buena mesa y una rutina pensada para el descanso familiar
