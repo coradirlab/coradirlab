@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 08:45:48
+ACTUALIZADO|2026-12-04 08:50:49
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|“No hay apuro con el tiempo”: cierra 2026 sin una nueva ley de semillas en el Congreso
-DETALLE1|Tras meses de trabajo con las entidades rurales y los semilleros, el Ejecutivo busca mostrar su propuesta este mes; la expectativa en el sector es que la discusión legislativa quede para marzo, salvo que el Gobierno incluya el tema en extraordinarias de febrero
+NOTICIA1|Misterioso incidente en el principal centro de investigación de armas nucleares de Rusia: ci...
+DETALLE1|Un incendio en una “instalación industrial no nuclear” provocó la tragedia; aseguran que no hay peligro para la población
 FUENTE1|La Nacion
-NOTICIA2|Javier Milei y sus medidas, en vivo: continúa la discusión por el presupuesto universitario ...
-DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|Las famosas argentinas que viajaron con Tini Stoessel a su despedida de soltera
+DETALLE2|En la previa de su boda con Rodrigo De Paul, la cantante celebró en las playas de Brasil rodeada de su círculo más íntimo y mostró la intimidad del viaje en sus redes sociales
 FUENTE2|La Nacion
-NOTICIA3|El papa León XIV agradeció a la Iglesia argentina por la organización de su visita al país
-DETALLE3|Tras su visita a la Argentina, el Pontífice envió una carta de agradecimiento a la Conferencia Episcopal Argentina
+NOTICIA3|Presupuesto 2027: los aliados le exigieron a Bullrich y Santilli el aval de los rectores par...
+DETALLE3|El jefe de Gabinete se comprometió a dar una respuesta a los senadores antes del próximo jueves, cuando el oficialismo buscará dictaminar; los bloques dialoguistas reclaman garantías de que el Ejecutivo cumpla lo acordado
 FUENTE3|La Nacion
-NOTICIA4|Colapinto quedó 15º en la primera práctica libre del Gran Premio de Abu Dhabi, la última fec...
-DETALLE4|Max Verstappen lideró el podio en el circuito de Yas Marina; lo siguieron Charles Leclerc y Lewis Hamilton; Gasly quedó 10º
+NOTICIA4|“No hay apuro con el tiempo”: cierra 2026 sin una nueva ley de semillas en el Congreso
+DETALLE4|Tras meses de trabajo con las entidades rurales y los semilleros, el Ejecutivo busca mostrar su propuesta este mes; la expectativa en el sector es que la discusión legislativa quede para marzo, salvo que el Gobierno incluya el tema en extraordinarias de febrero
 FUENTE4|La Nacion
-NOTICIA5|Misterioso incidente en el principal centro de investigación de armas nucleares de Rusia: ci...
-DETALLE5|Un incendio en una “instalación industrial no nuclear” provocó la tragedia; aseguran que no hay peligro para la población
+NOTICIA5|Javier Milei y sus medidas, en vivo: continúa la discusión por el presupuesto universitario ...
+DETALLE5|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE5|La Nacion
-NOTICIA6|Argentina asume la presidencia del Mercosur; avanza la iniciativa para detallar los impuesto...
-DETALLE6|Además, el Gobierno anunció que sancionará a otras cuatro empresas en Malvinas; Edmundo González Urrutia volvió a Venezuela; ya comenzó el Gran Premio de Abu Dhabi. Estas son las noticias de la mañana del 4 de diciembre de 2026
+NOTICIA6|El papa León XIV agradeció a la Iglesia argentina por la organización de su visita al país
+DETALLE6|Tras su visita a la Argentina, el Pontífice envió una carta de agradecimiento a la Conferencia Episcopal Argentina
 FUENTE6|La Nacion
-NOTICIA7|Desde la CGT indicaron que el paro de 4 horas es “estrategia” y dieron detalles de cómo será
-DETALLE7|La central obrera resolvió un cese de tareas en los lugares de trabajo para el 21 de diciembre; qué pasará con el transporte público
+NOTICIA7|Colapinto quedó 15º en la primera práctica libre del Gran Premio de Abu Dhabi, la última fec...
+DETALLE7|Max Verstappen lideró el podio en el circuito de Yas Marina; lo siguieron Charles Leclerc y Lewis Hamilton; Gasly quedó 10º
 FUENTE7|La Nacion
-NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE8|Ayer la divisa oficial cerró a $1645 para la venta; por su parte, el dólar informal se ubicó en los $1665 para la misma operación
+NOTICIA8|Argentina asume la presidencia del Mercosur; avanza la iniciativa para detallar los impuesto...
+DETALLE8|Además, el Gobierno anunció que sancionará a otras cuatro empresas en Malvinas; Edmundo González Urrutia volvió a Venezuela; ya comenzó el Gran Premio de Abu Dhabi. Estas son las noticias de la mañana del 4 de diciembre de 2026
 FUENTE8|La Nacion
-NOTICIA9|El español de 22 años que permanece detenido por el ICE tras ayudar a un amigo en su mudanza...
-DETALLE9|Un español de 22 años sigue detenido por el ICE tras ayudar a un amigo en una mudanza. Su defensa asegura que no tiene antecedentes y cuestiona las acusaciones de hurto
+NOTICIA9|Desde la CGT indicaron que el paro de 4 horas es “estrategia” y dieron detalles de cómo será
+DETALLE9|La central obrera resolvió un cese de tareas en los lugares de trabajo para el 21 de diciembre; qué pasará con el transporte público
 FUENTE9|La Nacion
-NOTICIA10|Cargar el celular en modo avión: cuánto acelera el proceso y qué factores hay que tener en c...
-DETALLE10|El uso de esta configuración permite reducir el tiempo de carga al minimizar el consumo energético en segundo plano; qué dicen los expertos
+NOTICIA10|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE10|Ayer la divisa oficial cerró a $1645 para la venta; por su parte, el dólar informal se ubicó en los $1665 para la misma operación
 FUENTE10|La Nacion
-NOTICIA11|La OCDE indicó que la economía mundial soporta el choque energético pero advirtió que la res...
-DETALLE11|El organismo elevó sus proyecciones de expansión global al 3,2% para 2026, pero advirtió que los “amortiguadores” que sostuvieron el crecimiento se están agotando
-FUENTE11|Infobae Mundo
-NOTICIA12|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
-DETALLE12|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA11|El español de 22 años que permanece detenido por el ICE tras ayudar a un amigo en su mudanza...
+DETALLE11|Un español de 22 años sigue detenido por el ICE tras ayudar a un amigo en una mudanza. Su defensa asegura que no tiene antecedentes y cuestiona las acusaciones de hurto
+FUENTE11|La Nacion
+NOTICIA12|Cargar el celular en modo avión: cuánto acelera el proceso y qué factores hay que tener en c...
+DETALLE12|El uso de esta configuración permite reducir el tiempo de carga al minimizar el consumo energético en segundo plano; qué dicen los expertos
 FUENTE12|La Nacion
-NOTICIA13|Tensión entre Europa y Rusia: París acusó al ex presidente Dmitri Medvédev de montar una ope...
-DETALLE13|El jefe de la diplomacia francesa calificó de “inaceptable” la convocatoria de los embajadores y anunció que le transmitirá su condena al encargado de negocios ruso
+NOTICIA13|La OCDE indicó que la economía mundial soporta el choque energético pero advirtió que la res...
+DETALLE13|El organismo elevó sus proyecciones de expansión global al 3,2% para 2026, pero advirtió que los “amortiguadores” que sostuvieron el crecimiento se están agotando
 FUENTE13|Infobae Mundo
-NOTICIA14|El proyecto de Brad Pitt en África: creó un refugio de siete hectáreas que hoy resguarda a e...
-DETALLE14|El actor respaldó la iniciativa mediante su fundación y permitió ampliar las instalaciones destinadas a la protección de felinos en Namibia
-FUENTE14|La Nacion
-NOTICIA15|La ley de EE.UU. que permite el paro de las Grandes Ligas de Beisbol por no llegar a un acue...
-DETALLE15|Las Grandes Ligas de Béisbol (MLB, por sus siglas en inglés) quedaron paralizadas a las 12.01 a.m. del miércoles 2 de diciembre, hora del Este, por un cierre patronal.
+NOTICIA14|Ley de Cabotaje: exportadores de granos y derivados celebraron el dictamen en el Senado
+DETALLE14|Ciara-CEC apoyó la decisión de las comisiones de Intereses Marítimos, Fluviales y Pesqueros, Transportes, y Presupuesto y Hacienda de elevar el proyecto de modificación de la ley para su tratamiento en el recinto.La propuesta ya tiene media sanción en Diputados.
+FUENTE14|Clarin
+NOTICIA15|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
+DETALLE15|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
 FUENTE15|La Nacion
-NOTICIA16|Se retira de la Argentina: la multinacional inglesa Finlays vendió su exportadora de té a un...
-DETALLE16|Browns Investment pagó 15 millones de dólares y tomó posesión de establecimientos y más de 2000 hectáreas de plantaciones
-FUENTE16|La Nacion
-NOTICIA17|La generación que no logra comprarse una casa: por qué a la Argentina le falta un millón de ...
-DETALLE17|Los adultos de entre 30 y 45 años fueron los más afectados por el deterioro en el acceso a la vivienda propia entre 2010 y 2022
-FUENTE17|La Nacion
-NOTICIA18|Hay alerta amarilla por tormentas, vientos y calor extremo para este viernes 4 de diciembre:...
-DETALLE18|El SMN informó que se esperan importantes precipitaciones para la región cuyana; en el AMBA la máxima será de 30°C
+NOTICIA16|Súper Niño en Argentina, EN VIVO: cuándo llegará el pico de las lluvias y cuáles serán las p...
+DETALLE16|La situación por la crecida del Río Paraná aún es muy preocupante en Santa Fe y Rosario. Mientras que el Servicio Meteorológico anticipa una jornada ventosa y con fuerte ascenso térmico para este viernes en el AMBA.
+FUENTE16|Clarin
+NOTICIA17|Tensión entre Europa y Rusia: París acusó al ex presidente Dmitri Medvédev de montar una ope...
+DETALLE17|El jefe de la diplomacia francesa calificó de “inaceptable” la convocatoria de los embajadores y anunció que le transmitirá su condena al encargado de negocios ruso
+FUENTE17|Infobae Mundo
+NOTICIA18|El proyecto de Brad Pitt en África: creó un refugio de siete hectáreas que hoy resguarda a e...
+DETALLE18|El actor respaldó la iniciativa mediante su fundación y permitió ampliar las instalaciones destinadas a la protección de felinos en Namibia
 FUENTE18|La Nacion
-NOTICIA19|Empezó con 12 gallinas y es un imperio: el segundo mayor grupo avícola del país compró la em...
-DETALLE19|Las Camelias adquirió Fepasa, la firma entrerriana que estaba en manos de la familia de Marcos Ligato; con la operación pasa a representar casi el 13% de la faena nacional
-FUENTE19|La Nacion
-NOTICIA20|La nueva cosecha de trigo será la de mayor ingreso de dólares de la historia
-DETALLE20|La Bolsa de Cereales de Buenos Aires, que espera una producción de 25 millones de toneladas, aguarda ventas al exterior del ciclo 2026/2027 por US$4686 millones
+NOTICIA19|Tiene 18 años y obtuvo dos títulos universitarios antes de terminar la secundaria: el desafí...
+DETALLE19|Su trayectoria académica desafió los tiempos tradicionales del sistema educativo. Sin embargo, avanzar más rápido que sus compañeros también tuvo consecuencias en su vida social.
+FUENTE19|Clarin
+NOTICIA20|La ley de EE.UU. que permite el paro de las Grandes Ligas de Beisbol por no llegar a un acue...
+DETALLE20|Las Grandes Ligas de Béisbol (MLB, por sus siglas en inglés) quedaron paralizadas a las 12.01 a.m. del miércoles 2 de diciembre, hora del Este, por un cierre patronal.
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
