@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 18:05:38
+ACTUALIZADO|2026-12-04 18:10:48
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Ensayo militar sin precedente: China intentó interceptar un misil con un arma disparada desd...
-DETALLE1|Intentó derribar un misil desde un satélite en octubre; la prueba militar alarma a EE.UU.
+NOTICIA1|Tras el fallo del Tribunal del Mar, el Reino Unido confirma más explotaciones de hidrocarbur...
+DETALLE1|Un consorcio de empresas petroleras de capitales israelíes, británicos y canadienses anunció avances para la exploración de hidrocarburos en las cuencas norte y sur de las islas; se suman a las operaciones en Sea Lion
 FUENTE1|La Nacion
-NOTICIA2|La nueva cosecha de trigo será la de mayor ingreso de dólares de la historia
-DETALLE2|La Bolsa de Cereales de Buenos Aires, que espera una producción de 25 millones de toneladas, aguarda ventas al exterior del ciclo 2026/2027 por US$4686 millones
+NOTICIA2|Discrecionalidad en la Justicia: el eterno atajo contra el orden de mérito
+DETALLE2|La Nación no logra resolver un punto ciego de los concursos, como sí lo han hecho muchos distritos del país
 FUENTE2|La Nacion
-NOTICIA3|Tony Robbins y una reflexión sobre la mente: por qué solemos concentrarnos en los problemas
-DETALLE3|El conferencista analizó cómo el ego y la atención centrada en uno mismo impactan en la salud emocional; propuso la gratitud como herramienta inmediata
+NOTICIA3|El crédito en pesos rebotó, pero sigue estancado en dólares
+DETALLE3|En moneda local estuvo traccionado por los adelantos de cuenta corriente con acuerdos pactados con empresas; el financiamiento al consumo se mantuvo apagado
 FUENTE3|La Nacion
 NOTICIA4|De las playas de California en los 70 a Buenos Aires, cómo aprender a bailar sobre patines: ...
 DETALLE4|Popularizado en las playas de California durante los años 70, el roller dance resurgió en la Argentina durante la pandemia; quiénes impulsan la disciplina, cómo se practica con patines tradicionales y en línea y dónde se ofrecen clases gratuitas al aire libre
 FUENTE4|La Nacion
-NOTICIA5|Estrés crónico: qué es, cómo afecta al cuerpo y por qué puede pasar inadvertido
-DETALLE5|El especialista advirtió en LN+ sobre el impacto del estrés sostenido en el organismo, explicó cómo afecta al corazón y señaló que puede duplicar el riesgo de infarto
+NOTICIA5|Matera: el destino que pasó de ser la “vergüenza de Italia” a convertirse en una joya de fam...
+DETALLE5|En el sur de la península, la ciudad de Basilicata se puso en el mapa turístico hace 20 años con la puesta en valor de los Sassi, además, el impulso de los viajes a las raíces con el programa “Turismo delle Origini”, destinado a los descendientes de italianos
 FUENTE5|La Nacion
-NOTICIA6|Anuncian valores extremos de índice UV en gran parte del país: las zonas más afectadas por u...
-DETALLE6|El pronóstico para este viernes muestra niveles elevados de radiación ultravioleta en amplias regiones; qué diferencias hay entre los mapas y por qué pocos minutos de exposición sin protección pueden provocar enrojecimiento
+NOTICIA6|Ensayo militar sin precedente: China intentó interceptar un misil con un arma disparada desd...
+DETALLE6|Intentó derribar un misil desde un satélite en octubre; la prueba militar alarma a EE.UU.
 FUENTE6|La Nacion
-NOTICIA7|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
-DETALLE7|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA7|La nueva cosecha de trigo será la de mayor ingreso de dólares de la historia
+DETALLE7|La Bolsa de Cereales de Buenos Aires, que espera una producción de 25 millones de toneladas, aguarda ventas al exterior del ciclo 2026/2027 por US$4686 millones
 FUENTE7|La Nacion
-NOTICIA8|Se viene de nuevo el calor agobiante: qué día llegará a 33°C la temperatura máxima y cuándo ...
-DETALLE8|El pronóstico anticipa un ascenso térmico desde el viernes y jornadas calurosas durante el fin de semana largo; las posibilidades de precipitaciones serán muy bajas en el período informado
+NOTICIA8|Tony Robbins y una reflexión sobre la mente: por qué solemos concentrarnos en los problemas
+DETALLE8|El conferencista analizó cómo el ego y la atención centrada en uno mismo impactan en la salud emocional; propuso la gratitud como herramienta inmediata
 FUENTE8|La Nacion
-NOTICIA9|Lula recibió el premio Pepe Mujica y dijo: “Vamos a derrotar a la extrema derecha en América...
-DETALLE9|El presidente de Brasil fue homenajeado tras el cierre de la cumbre del Mercosur; lo acompañó su par uruguayo, Yamandú Orsi; Kicillof viajó a Montevideo para ver al líder brasileño
+NOTICIA9|Estrés crónico: qué es, cómo afecta al cuerpo y por qué puede pasar inadvertido
+DETALLE9|El especialista advirtió en LN+ sobre el impacto del estrés sostenido en el organismo, explicó cómo afecta al corazón y señaló que puede duplicar el riesgo de infarto
 FUENTE9|La Nacion
-NOTICIA10|Super Niño 2026: qué se espera en la Argentina (y el mundo) del fenómeno que la ONU calificó...
-DETALLE10|Los últimos pronósticos anticipan la llegada de un calor agobiante y lluvias intensas en distintas regiones del país; las autoridades alertaron: “Ya está haciendo daño”
+NOTICIA10|Anuncian valores extremos de índice UV en gran parte del país: las zonas más afectadas por u...
+DETALLE10|El pronóstico para este viernes muestra niveles elevados de radiación ultravioleta en amplias regiones; qué diferencias hay entre los mapas y por qué pocos minutos de exposición sin protección pueden provocar enrojecimiento
 FUENTE10|La Nacion
-NOTICIA11|Conrado Estol explicó cuándo la ansiedad puede convertirse en una señal de alerta
-DETALLE11|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
+NOTICIA11|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
+DETALLE11|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
 FUENTE11|La Nacion
-NOTICIA12|Pilar Sordo explicó por qué salir de la zona de confort es clave para crecer
-DETALLE12|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
+NOTICIA12|Se viene de nuevo el calor agobiante: qué día llegará a 33°C la temperatura máxima y cuándo ...
+DETALLE12|El pronóstico anticipa un ascenso térmico desde el viernes y jornadas calurosas durante el fin de semana largo; las posibilidades de precipitaciones serán muy bajas en el período informado
 FUENTE12|La Nacion
-NOTICIA13|La Corte Suprema de Justicia tomó la causa para decidir sobre una eventual reelección de Jal...
-DETALLE13|Le dio diez días hábiles a la provincia para contestar la demanda que impulsa la oposición; se apartó así de lo dictaminado por la Procuración
+NOTICIA13|Lula recibió el premio Pepe Mujica y dijo: “Vamos a derrotar a la extrema derecha en América...
+DETALLE13|El presidente de Brasil fue homenajeado tras el cierre de la cumbre del Mercosur; lo acompañó su par uruguayo, Yamandú Orsi; Kicillof viajó a Montevideo para ver al líder brasileño
 FUENTE13|La Nacion
-NOTICIA14|Joseph Pilates y una advertencia sobre la salud: cuáles son los malos hábitos que pueden pro...
-DETALLE14|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+NOTICIA14|Super Niño 2026: qué se espera en la Argentina (y el mundo) del fenómeno que la ONU calificó...
+DETALLE14|Los últimos pronósticos anticipan la llegada de un calor agobiante y lluvias intensas en distintas regiones del país; las autoridades alertaron: “Ya está haciendo daño”
 FUENTE14|La Nacion
-NOTICIA15|La frase de Séneca que invita a repensar el significado de la suerte
-DETALLE15|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
+NOTICIA15|Conrado Estol explicó cuándo la ansiedad puede convertirse en una señal de alerta
+DETALLE15|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
 FUENTE15|La Nacion
-NOTICIA16|Qué dijo Gabriel Rolón sobre los momentos de la vida que son irrepetibles
-DETALLE16|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+NOTICIA16|Pilar Sordo explicó por qué salir de la zona de confort es clave para crecer
+DETALLE16|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
 FUENTE16|La Nacion
-NOTICIA17|Café: cuáles son los riesgos de su consumo y cómo puede afectar la salud cardiovascular
-DETALLE17|Jorge Tartaglione explicó en LN+ cómo se relaciona el consumo de esta bebida con las arritmias y las enfermedades cardíacas; qué cantidad aconsejó y por qué destacó la importancia del filtrado
+NOTICIA17|La Corte Suprema de Justicia tomó la causa para decidir sobre una eventual reelección de Jal...
+DETALLE17|Le dio diez días hábiles a la provincia para contestar la demanda que impulsa la oposición; se apartó así de lo dictaminado por la Procuración
 FUENTE17|La Nacion
-NOTICIA18|Condenaron a seis meses de prisión a John Bolton, el exasesor que se convirtió en uno de los...
-DETALLE18|El exfuncionario admitió haber retenido información clasificada en un diario que compartió con su esposa y su hija, y el presidente celebró el fallo
+NOTICIA18|Joseph Pilates y una advertencia sobre la salud: cuáles son los malos hábitos que pueden pro...
+DETALLE18|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
 FUENTE18|La Nacion
-NOTICIA19|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
-DETALLE19|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA19|La frase de Séneca que invita a repensar el significado de la suerte
+DETALLE19|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
 FUENTE19|La Nacion
-NOTICIA20|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE20|La divisa oficial se comercializa a $1645 para la venta; por su parte, el dólar informal se ubica en los $1660 para la misma operación
+NOTICIA20|Qué dijo Gabriel Rolón sobre los momentos de la vida que son irrepetibles
+DETALLE20|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
