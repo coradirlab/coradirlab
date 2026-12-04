@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 19:05:35
+ACTUALIZADO|2026-12-04 19:10:46
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Francia y los países bálticos firmaron un acuerdo contra las injerencias de Rusia
-DETALLE1|La declaración plantea compartir datos, detectar maniobras hostiles y determinar a los responsables, ante el incremento de campañas de desinformación, espionaje y sabotaje que las autoridades europeas relacionan con Moscú desde la guerra en Ucrania
-FUENTE1|Infobae Mundo
-NOTICIA2|Sueño: dormir sin luz puede ayudar a mejorar el descanso
-DETALLE2|En diálogo con LA NACION, Pablo Ferrero, neurólogo, detalló los aspectos clave para optimizar el descanso, desde la elección del equipamiento hasta los hábitos nocturnos necesarios
-FUENTE2|La Nacion
-NOTICIA3|Pilar Sordo explicó por qué salir de la zona de confort es clave para crecer
-DETALLE3|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
+NOTICIA1|Un hombre salvó de milagro a un motociclista que estaba a punto de ser arrollado por un tren...
+DETALLE1|La víctima, identificada como Nguyen Dinh Dinh, chocó con la barrera y perdió el conocimiento; la secuencia quedó grabada por cámaras de seguridad
+FUENTE1|La Nacion
+NOTICIA2|Francia y los países bálticos firmaron un acuerdo contra las injerencias de Rusia
+DETALLE2|La declaración plantea compartir datos, detectar maniobras hostiles y determinar a los responsables, ante el incremento de campañas de desinformación, espionaje y sabotaje que las autoridades europeas relacionan con Moscú desde la guerra en Ucrania
+FUENTE2|Infobae Mundo
+NOTICIA3|Sueño: dormir sin luz puede ayudar a mejorar el descanso
+DETALLE3|En diálogo con LA NACION, Pablo Ferrero, neurólogo, detalló los aspectos clave para optimizar el descanso, desde la elección del equipamiento hasta los hábitos nocturnos necesarios
 FUENTE3|La Nacion
-NOTICIA4|La crisis de los churros: la decisión de regular la venta ambulante desata un conflicto come...
-DETALLE4|El municipio de Pinamar dividió el frente de costa en cinco segmento y quiere asignar un único operador por zona; tres empresas del rubro cuestionan la medida
+NOTICIA4|Pilar Sordo explicó por qué salir de la zona de confort es clave para crecer
+DETALLE4|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
 FUENTE4|La Nacion
-NOTICIA5|Se vienen las Fiestas: prevén que la carne siga estable y haya ofertas en algunos cortes
-DETALLE5|Según los expertos, si hay incrementos no serán de gran magnitud
+NOTICIA5|La crisis de los churros: la decisión de regular la venta ambulante desata un conflicto come...
+DETALLE5|El municipio de Pinamar dividió el frente de costa en cinco segmento y quiere asignar un único operador por zona; tres empresas del rubro cuestionan la medida
 FUENTE5|La Nacion
-NOTICIA6|Siete de cada diez empresas necesitaron crédito, pero la mitad no pudo acceder
-DETALLE6|En un contexto de caída de expectativas para 2027, el freno al financiamiento agravó la morosidad empresaria; la falta de ventas es la principal preocupación del sector
+NOTICIA6|Se vienen las Fiestas: prevén que la carne siga estable y haya ofertas en algunos cortes
+DETALLE6|Según los expertos, si hay incrementos no serán de gran magnitud
 FUENTE6|La Nacion
-NOTICIA7|Agenda de TV y streaming del sábado: Colapinto, Pumas 7s, Abierto de Palermo y ligas europeas
-DETALLE7|Fórmula 1, Seven de Ciudad del Cabo, polo, argentinos en el fútbol del Viejo Continente y rugby francés en el menú deportivo del día
+NOTICIA7|Siete de cada diez empresas necesitaron crédito, pero la mitad no pudo acceder
+DETALLE7|En un contexto de caída de expectativas para 2027, el freno al financiamiento agravó la morosidad empresaria; la falta de ventas es la principal preocupación del sector
 FUENTE7|La Nacion
-NOTICIA8|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
-DETALLE8|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA8|Agenda de TV y streaming del sábado: Colapinto, Pumas 7s, Abierto de Palermo y ligas europeas
+DETALLE8|Fórmula 1, Seven de Ciudad del Cabo, polo, argentinos en el fútbol del Viejo Continente y rugby francés en el menú deportivo del día
 FUENTE8|La Nacion
-NOTICIA9|Les dio un bono de $1,5 millones a sus empleados y planea llevarlos de viaje al Caribe con s...
-DETALLE9|Fabián Macías, dueño de una empresa agropecuaria familiar en Córdoba, entrega premios económicos a sus trabajadores desde hace más de una década; en 2017 incorporó los viajes al exterior con todos los gastos pagos y ahora evalúa una estadía en Aruba; desde 2023 es intendente por el oficialismo provincial
+NOTICIA9|Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la pres...
+DETALLE9|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE9|La Nacion
-NOTICIA10|Fuerzas israelíes mataron a hombres armados durante una operación en el sur de Siria
-DETALLE10|El despliegue, que incorporó aeronaves no tripuladas, helicópteros, tanques y artillería, se produjo después de que los sospechosos derribaran un dron y abrieran fuego contra un helicóptero de ataque militar
-FUENTE10|Infobae Mundo
-NOTICIA11|Roban de un parque público francés una escultura de bronce de 400 kilos valuada en 400.000 e...
-DETALLE11|La pieza, titulada "Orfeo" y creada por el escultor Ossip Zadkine en 1948, estaba instalada desde hace más de tres décadas en el Parque Albert-Michallon y pertenece a las colecciones del Museo Nacional de Arte Moderno de Francia
+NOTICIA10|Les dio un bono de $1,5 millones a sus empleados y planea llevarlos de viaje al Caribe con s...
+DETALLE10|Fabián Macías, dueño de una empresa agropecuaria familiar en Córdoba, entrega premios económicos a sus trabajadores desde hace más de una década; en 2017 incorporó los viajes al exterior con todos los gastos pagos y ahora evalúa una estadía en Aruba; desde 2023 es intendente por el oficialismo provincial
+FUENTE10|La Nacion
+NOTICIA11|Fuerzas israelíes mataron a hombres armados durante una operación en el sur de Siria
+DETALLE11|El despliegue, que incorporó aeronaves no tripuladas, helicópteros, tanques y artillería, se produjo después de que los sospechosos derribaran un dron y abrieran fuego contra un helicóptero de ataque militar
 FUENTE11|Infobae Mundo
-NOTICIA12|Récord histórico: hay más de 3.000 multimillonarios en el mundo y su riqueza duplicó la de h...
-DETALLE12|El banco suizo UBS documentó que el patrimonio colectivo del grupo rozó los USD 19,7 billones en 2026, con la inteligencia artificial como principal motor de las ganancias
+NOTICIA12|Roban de un parque público francés una escultura de bronce de 400 kilos valuada en 400.000 e...
+DETALLE12|La pieza, titulada "Orfeo" y creada por el escultor Ossip Zadkine en 1948, estaba instalada desde hace más de tres décadas en el Parque Albert-Michallon y pertenece a las colecciones del Museo Nacional de Arte Moderno de Francia
 FUENTE12|Infobae Mundo
-NOTICIA13|Airbag estrenó cuatro canciones inéditas antes de su sexto estadio River
-DETALLE13|Los hermanos Sardelli amplían el universo de El club de la pelea II con nuevos lanzamientos a días de volver al Monumental
-FUENTE13|La Nacion
-NOTICIA14|Sofi Martínez defendió a Diego Leuco tras las acusaciones de violencia por un video viral: “...
-DETALLE14|La periodista explicó lo ocurrido durante la gala de los Personajes del Año de Revista Gente.Además, cuestionó las críticas que recibió en las redes sociales.
-FUENTE14|Clarin
-NOTICIA15|Revés para Milei: la Corte dejó firme la cautelar que frena las Sociedades Anónimas Deportivas
-DETALLE15|El máximo tribunal rechazó los recursos del Gobierno nacional contra las medidas judiciales que suspendieron los artículos del DNU que habilitaban las SAD. Es uno de los principales ejes del enfrentamiento entre el Presidente y el titular de la AFA, Claudio “Chiqui” Tapia.
+NOTICIA13|Récord histórico: hay más de 3.000 multimillonarios en el mundo y su riqueza duplicó la de h...
+DETALLE13|El banco suizo UBS documentó que el patrimonio colectivo del grupo rozó los USD 19,7 billones en 2026, con la inteligencia artificial como principal motor de las ganancias
+FUENTE13|Infobae Mundo
+NOTICIA14|Airbag estrenó cuatro canciones inéditas antes de su sexto estadio River
+DETALLE14|Los hermanos Sardelli amplían el universo de El club de la pelea II con nuevos lanzamientos a días de volver al Monumental
+FUENTE14|La Nacion
+NOTICIA15|Sofi Martínez defendió a Diego Leuco tras las acusaciones de violencia por un video viral: “...
+DETALLE15|La periodista explicó lo ocurrido durante la gala de los Personajes del Año de Revista Gente.Además, cuestionó las críticas que recibió en las redes sociales.
 FUENTE15|Clarin
-NOTICIA16|Le pondrán "Fiscal Alberto Nisman" a una calle lateral de los tribunales de Comodoro Py
-DETALLE16|La calle Combate de Costa Brava, entre Letonia y Comodoro Py, en Retiro, cambiará de nombre.La Legislatura porteña le dio sanción definitiva al proyecto.
+NOTICIA16|Revés para Milei: la Corte dejó firme la cautelar que frena las Sociedades Anónimas Deportivas
+DETALLE16|El máximo tribunal rechazó los recursos del Gobierno nacional contra las medidas judiciales que suspendieron los artículos del DNU que habilitaban las SAD. Es uno de los principales ejes del enfrentamiento entre el Presidente y el titular de la AFA, Claudio “Chiqui” Tapia.
 FUENTE16|Clarin
-NOTICIA17|Las formas movedizas del maestro argentino Lido Iacopetti, un imán en los pasillos de Art Ba...
-DETALLE17|El pintor tiene en la feria su primera exposición fuera de la Argentina, y la galería porteña De Sousa su debut en la principal feria de los Estados Unidos. Jorge Pérez sumó una pieza destacada a su colección, y llueven las consultas, desde particulares hasta El Museo del Barrio de Nueva York.
+NOTICIA17|Le pondrán "Fiscal Alberto Nisman" a una calle lateral de los tribunales de Comodoro Py
+DETALLE17|La calle Combate de Costa Brava, entre Letonia y Comodoro Py, en Retiro, cambiará de nombre.La Legislatura porteña le dio sanción definitiva al proyecto.
 FUENTE17|Clarin
-NOTICIA18|Banfield apela a los ídolos, pero no como refuerzos: Civelli será director deportivo y puso ...
-DETALLE18|Asumió en el cargo aunque tiene un juicio pendiente con el club.También se sumó Cvitanich como "embajador institucional", aunque seguirá representando jugadores.El presidente Mariotto y su estrategia para mantenerse en la Liga Profesional.
+NOTICIA18|Las formas movedizas del maestro argentino Lido Iacopetti, un imán en los pasillos de Art Ba...
+DETALLE18|El pintor tiene en la feria su primera exposición fuera de la Argentina, y la galería porteña De Sousa su debut en la principal feria de los Estados Unidos. Jorge Pérez sumó una pieza destacada a su colección, y llueven las consultas, desde particulares hasta El Museo del Barrio de Nueva York.
 FUENTE18|Clarin
-NOTICIA19|Buenas noticias para migrantes: la pregunta del IRS que pasaría a ser opcional en las declar...
-DETALLE19|Pregunta de ciudadanía del IRS en las declaraciones de impuestos de 2027: podría ser opcional, según Politico, pero no es definitivo; qué se sabe
-FUENTE19|La Nacion
-NOTICIA20|Una de las mayores productoras de litio de la Argentina volvió al mercado local y colocó US$...
-DETALLE20|EXAR, que produce carbonato de litio en Jujuy, emitió bonos a tres años al 8% anual, la misma tasa que obtuvo en 2024.Usará los fondos para comprar insumos, pagar a proveedores y contratistas y cubrir gastos de producción y venta.
-FUENTE20|Clarin
+NOTICIA19|Banfield apela a los ídolos, pero no como refuerzos: Civelli será director deportivo y puso ...
+DETALLE19|Asumió en el cargo aunque tiene un juicio pendiente con el club.También se sumó Cvitanich como "embajador institucional", aunque seguirá representando jugadores.El presidente Mariotto y su estrategia para mantenerse en la Liga Profesional.
+FUENTE19|Clarin
+NOTICIA20|Buenas noticias para migrantes: la pregunta del IRS que pasaría a ser opcional en las declar...
+DETALLE20|Pregunta de ciudadanía del IRS en las declaraciones de impuestos de 2027: podría ser opcional, según Politico, pero no es definitivo; qué se sabe
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
