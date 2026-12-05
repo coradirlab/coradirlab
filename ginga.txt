@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 06:40:47
+ACTUALIZADO|2026-12-05 06:45:43
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Más respuestas, menos conexión humana
-DETALLE1|En el ámbito laboral, la nueva tecnología ofrece respuestas inmediatas y sin juicios, pero su uso creciente como fuente de apoyo también puede debilitar los vínculos laborales
+NOTICIA1|Los “dibujitos” que sostienen a Hollywood
+DETALLE1|Mientras varias superproducciones de acción real acumulan pérdidas, la animación encadena éxitos de taquilla, domina el streaming y multiplica ingresos con licencias, juguetes y parques. El fenómeno ya no depende solo de Disney: China, Japón y Netflix impulsan una nueva edad de oro del género.
 FUENTE1|La Nacion
-NOTICIA2|Buscan prohibir las franquicias inmobiliarias en la provincia de Buenos Aires
-DETALLE2|El proyecto de ley ya obtuvo media sanción en la Cámara de Diputados bonaerense y deberá ser tratado por el Senado
+NOTICIA2|Más respuestas, menos conexión humana
+DETALLE2|En el ámbito laboral, la nueva tecnología ofrece respuestas inmediatas y sin juicios, pero su uso creciente como fuente de apoyo también puede debilitar los vínculos laborales
 FUENTE2|La Nacion
-NOTICIA3|La consagración del usuario: cuando los gustos se vuelven una credencial pública
-DETALLE3|Los balances personalizados de Spotify, YouTube y Apple Music transformaron los gustos en una señal de identidad; el fenómeno refleja el peso creciente de los algoritmos y la economía de la personalización
+NOTICIA3|Buscan prohibir las franquicias inmobiliarias en la provincia de Buenos Aires
+DETALLE3|El proyecto de ley ya obtuvo media sanción en la Cámara de Diputados bonaerense y deberá ser tratado por el Senado
 FUENTE3|La Nacion
-NOTICIA4|La historia detrás de este típico chalet de los 90 que no querían demoler y lo transformaron...
-DETALLE4|Dos hermanos arquitectos transformaron la casa que construyó su madre en un edificio de cuatro unidades
+NOTICIA4|La consagración del usuario: cuando los gustos se vuelven una credencial pública
+DETALLE4|Los balances personalizados de Spotify, YouTube y Apple Music transformaron los gustos en una señal de identidad; el fenómeno refleja el peso creciente de los algoritmos y la economía de la personalización
 FUENTE4|La Nacion
-NOTICIA5|A cien años de la muerte de Monet, un paseo en Buenos Aires por dos de sus paisajes impresio...
-DETALLE5|“Le Pont d’Argenteuil” (1875) y “La Berge de la Seine” (1880) integran la colección del Bellas Artes; cómo surgió el término “Impresionismo” y cómo llegaron las obras al principal museo nacional
+NOTICIA5|La historia detrás de este típico chalet de los 90 que no querían demoler y lo transformaron...
+DETALLE5|Dos hermanos arquitectos transformaron la casa que construyó su madre en un edificio de cuatro unidades
 FUENTE5|La Nacion
-NOTICIA6|Andrés Hatum: “Descubrí una faceta propia, la de buscar la humanidad en los personajes”
-DETALLE6|Especialista en management, el autor explora en su segunda novela, “El festín de las moscas”, la intimidad de un matrimonio y las diferencias que atraviesa a lo largo de los años
+NOTICIA6|A cien años de la muerte de Monet, un paseo en Buenos Aires por dos de sus paisajes impresio...
+DETALLE6|“Le Pont d’Argenteuil” (1875) y “La Berge de la Seine” (1880) integran la colección del Bellas Artes; cómo surgió el término “Impresionismo” y cómo llegaron las obras al principal museo nacional
 FUENTE6|La Nacion
-NOTICIA7|Calendario escolar 2027: siete jurisdicciones publicaron sus fechas y el resto sigue pendiente
-DETALLE7|La mayoría de los distritos que definieron el cronograma prevén comenzar las clases el 1° de marzo; otras tres adelantaron la fecha; compromiso de 190 días
+NOTICIA7|Andrés Hatum: “Descubrí una faceta propia, la de buscar la humanidad en los personajes”
+DETALLE7|Especialista en management, el autor explora en su segunda novela, “El festín de las moscas”, la intimidad de un matrimonio y las diferencias que atraviesa a lo largo de los años
 FUENTE7|La Nacion
-NOTICIA8|La difícil tarea de construir la competitividad metro a metro en la agroindustria
-DETALLE8|El avance de los proyectos de ley sobre biocombustibles y cabotaje pone en primer plano la necesidad de impulsar el desarrollo de los mercdos y bajar costos a la producción
+NOTICIA8|Calendario escolar 2027: siete jurisdicciones publicaron sus fechas y el resto sigue pendiente
+DETALLE8|La mayoría de los distritos que definieron el cronograma prevén comenzar las clases el 1° de marzo; otras tres adelantaron la fecha; compromiso de 190 días
 FUENTE8|La Nacion
-NOTICIA9|Goodwill vuelve a California con una nueva tienda: cómo funciona el negocio de las donacione...
-DETALLE9|La organización combina la comercialización de artículos usados con programas de formación y acceso al empleo. La nueva sucursal se instalará en un antiguo comercio de California y en una ubicación que ya había ocupado años atrás.
-FUENTE9|Clarin
-NOTICIA10|Comienza a afianzarse un nuevo modelo para la ganadería argentina
-DETALLE10|El consultor Víctor Tonelli sostiene que hay un ciclo de crecimiento de la demanda “como nunca vimos”
-FUENTE10|La Nacion
-NOTICIA11|La planificación tributaría ya es una herramienta estratégica
-DETALLE11|Entre el RIMI y la nueva ley laboral más otros proyectos en marcha como el RIIR, el escenario tributario obliga a poner el foco en los temas fiscales con una visión ofensiva
+NOTICIA9|La difícil tarea de construir la competitividad metro a metro en la agroindustria
+DETALLE9|El avance de los proyectos de ley sobre biocombustibles y cabotaje pone en primer plano la necesidad de impulsar el desarrollo de los mercdos y bajar costos a la producción
+FUENTE9|La Nacion
+NOTICIA10|Goodwill vuelve a California con una nueva tienda: cómo funciona el negocio de las donacione...
+DETALLE10|La organización combina la comercialización de artículos usados con programas de formación y acceso al empleo. La nueva sucursal se instalará en un antiguo comercio de California y en una ubicación que ya había ocupado años atrás.
+FUENTE10|Clarin
+NOTICIA11|Comienza a afianzarse un nuevo modelo para la ganadería argentina
+DETALLE11|El consultor Víctor Tonelli sostiene que hay un ciclo de crecimiento de la demanda “como nunca vimos”
 FUENTE11|La Nacion
-NOTICIA12|Día Mundial del Suelo: se pierden 4,5 millones de hectáreas por año a raíz de la degradación
-DETALLE12|El 33% de la tierra productiva a escala global se encuentra degradada, según las estimaciones de la FAO
+NOTICIA12|La planificación tributaría ya es una herramienta estratégica
+DETALLE12|Entre el RIMI y la nueva ley laboral más otros proyectos en marcha como el RIIR, el escenario tributario obliga a poner el foco en los temas fiscales con una visión ofensiva
 FUENTE12|La Nacion
-NOTICIA13|La soja y el trigo tienen ventajas para ponderar
-DETALLE13|La geopolítica global, el avance de la campaña agrícola en Brasil y las discusiones por el Mercosur son factores que pueden influir en los precios
+NOTICIA13|Día Mundial del Suelo: se pierden 4,5 millones de hectáreas por año a raíz de la degradación
+DETALLE13|El 33% de la tierra productiva a escala global se encuentra degradada, según las estimaciones de la FAO
 FUENTE13|La Nacion
-NOTICIA14|Un grupo de insurgentes atacó una mina de oro y cobre en Pakistán: al menos cinco muertos y ...
-DETALLE14|El primer ministro, Shehbaz Sharif, condenó este sábado la ofensiva de integrantes del Frente de Liberación de Baluchistán y prometió que los responsables del asalto responderán ante la Justicia
-FUENTE14|Infobae Mundo
-NOTICIA15|Las flores que conviene plantar para llenar de perfume el jardín y disfrutar de sus aromas n...
-DETALLE15|Algunas especies se destacan por la intensidad de sus fragancias y su capacidad de atraer insectos polinizadores. Cuáles elegir y qué cuidados necesitan para florecer.
-FUENTE15|Clarin
-NOTICIA16|Artesanos, costumbres y mitos de una tradición que nació entre el fuego y el acero
-DETALLE16|La cuchillería argentina conserva un legado de forjadores, artesanos y coleccionistas que mantienen vigente una de las expresiones más características de la cultura gaucha
-FUENTE16|La Nacion
-NOTICIA17|“La alegría está ahí si se sabe buscarla”: cinco hábitos simples para encontrarla en cada et...
-DETALLE17|Una psicóloga explica por qué la alegría y la felicidad no son lo mismo.Cómo aprender a disfrutar de las pequeñas cosas, incluso en los momentos difíciles.
-FUENTE17|Clarin
-NOTICIA18|F1 GP de Abu Dhabi con Franco Colapinto, EN VIVO: horarios de la FP3 y la clasificación y có...
-DETALLE18|El piloto argentino fue de menor a mayor el viernes: 15° y 12° en las prácticas libres. Busca dar un paso en la qualy para meterse en Q3. Está a tres puntos de Lindblad en el campeonato de pilotos.
+NOTICIA14|La soja y el trigo tienen ventajas para ponderar
+DETALLE14|La geopolítica global, el avance de la campaña agrícola en Brasil y las discusiones por el Mercosur son factores que pueden influir en los precios
+FUENTE14|La Nacion
+NOTICIA15|Un grupo de insurgentes atacó una mina de oro y cobre en Pakistán: al menos cinco muertos y ...
+DETALLE15|El primer ministro, Shehbaz Sharif, condenó este sábado la ofensiva de integrantes del Frente de Liberación de Baluchistán y prometió que los responsables del asalto responderán ante la Justicia
+FUENTE15|Infobae Mundo
+NOTICIA16|Las flores que conviene plantar para llenar de perfume el jardín y disfrutar de sus aromas n...
+DETALLE16|Algunas especies se destacan por la intensidad de sus fragancias y su capacidad de atraer insectos polinizadores. Cuáles elegir y qué cuidados necesitan para florecer.
+FUENTE16|Clarin
+NOTICIA17|Artesanos, costumbres y mitos de una tradición que nació entre el fuego y el acero
+DETALLE17|La cuchillería argentina conserva un legado de forjadores, artesanos y coleccionistas que mantienen vigente una de las expresiones más características de la cultura gaucha
+FUENTE17|La Nacion
+NOTICIA18|“La alegría está ahí si se sabe buscarla”: cinco hábitos simples para encontrarla en cada et...
+DETALLE18|Una psicóloga explica por qué la alegría y la felicidad no son lo mismo.Cómo aprender a disfrutar de las pequeñas cosas, incluso en los momentos difíciles.
 FUENTE18|Clarin
-NOTICIA19|Construyeron un motorhome de lujo con piscina, gimnasio y terraza para cumplir un sueño: rec...
-DETALLE19|Una pareja brasileña convirtió un colectivo en casa rodante de lujo con piscina y terraza.Dejaron todo hace cinco años y hoy tienen la Antártida en el horizonte.
+NOTICIA19|F1 GP de Abu Dhabi con Franco Colapinto, EN VIVO: horarios de la FP3 y la clasificación y có...
+DETALLE19|El piloto argentino fue de menor a mayor el viernes: 15° y 12° en las prácticas libres. Busca dar un paso en la qualy para meterse en Q3. Está a tres puntos de Lindblad en el campeonato de pilotos.
 FUENTE19|Clarin
-NOTICIA20|Horóscopo del amor 2027: cuáles serán los tránsitos planetarios clave
-DETALLE20|La astróloga Lourdes Ferro explica qué nos deparará el próximo año en materia de amor y relaciones de pareja.Por qué la libertad, la creatividad y el placer serán protagonistas de 2027.
+NOTICIA20|Construyeron un motorhome de lujo con piscina, gimnasio y terraza para cumplir un sueño: rec...
+DETALLE20|Una pareja brasileña convirtió un colectivo en casa rodante de lujo con piscina y terraza.Dejaron todo hace cinco años y hoy tienen la Antártida en el horizonte.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
