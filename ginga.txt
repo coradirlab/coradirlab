@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 00:10:44
+ACTUALIZADO|2026-12-05 00:15:43
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Milei, el peronismo y el Sísifo argentino
-DETALLE1|Pese a las críticas de la oposición y a que la desaprobación al Gobierno permanece en niveles altos, hay una parte importante de la sociedad en la que parece primar la idea de que no se debe desperdiciar el sacrificio realizado en los últimos tres años y comenzar todo de nuevo, como el personaje de la mitología griega
+NOTICIA1|La vacía avenida del medio
+DETALLE1|
 FUENTE1|La Nacion
-NOTICIA2|Agroquímicos y el costo de restricciones sin sustento
-DETALLE2|
+NOTICIA2|Victoria Ocampo, participante activa, exigente y hasta polémica en el debate cultural global
+DETALLE2|Notable escritora, mujer comprometida con la libertad, su incansable iniciativa llevó a la Argentina a ser parte ​​​​​​​de la conversación intelectual del mundo
 FUENTE2|La Nacion
-NOTICIA3|La deuda moral de quienes promovieron las apuestas
-DETALLE3|
+NOTICIA3|Eduardo Álvarez Tuñón: “La literatura está llamada a hacer sublime lo cotidiano”
+DETALLE3|La permanencia de lo efímero solo puede darla el arte, dice el escritor, que acaba de publicar sus “Cuentos completos” en una cuidada edición
 FUENTE3|La Nacion
-NOTICIA4|Javi, superhéroe, ahora va por la UCA y el Papa
-DETALLE4|
+NOTICIA4|Negar la finitud. El mercado de la longevidad extrema
+DETALLE4|Del deseo de prolongar la vida a cualquier costo al transhumanismo de Silicon Valley, la época parece empeñada en darle la espalda a la muerte
 FUENTE4|La Nacion
-NOTICIA5|Lecturas. ¿Cómo queremos vivir? La pregunta que (casi) nadie se hace frente a la IA
-DETALLE5|Ante la aceleración de avances tecnológicos que impactan en lo político y lo cultural, la investigación social reclama un lugar para pensar más allá del vértigo
+NOTICIA5|Vacunatorio VIP: a confesión de parte…
+DETALLE5|La declaración del periodista Verbitsky confirma la escandalosa asignación de dosis a amigos del poder durante el gobierno de Alberto Fernández
 FUENTE5|La Nacion
-NOTICIA6|Arturo Pérez-Reverte: “Estamos llegando al final de Occidente”
-DETALLE6|
+NOTICIA6|Milei, el peronismo y el Sísifo argentino
+DETALLE6|Pese a las críticas de la oposición y a que la desaprobación al Gobierno permanece en niveles altos, hay una parte importante de la sociedad en la que parece primar la idea de que no se debe desperdiciar el sacrificio realizado en los últimos tres años y comenzar todo de nuevo, como el personaje de la mitología griega
 FUENTE6|La Nacion
-NOTICIA7|Elizabeth Márquez cuenta cómo fue ser madre a los 47 y habla de su actual amor a distancia: ...
-DETALLE7|La exmodelo y emprendedora explica por qué hoy solo se preocupa por disfrutar del presente
+NOTICIA7|Cartas sábado: Mirar para adelante, costo, diagnósticos de VIH
+DETALLE7|
 FUENTE7|La Nacion
-NOTICIA8|Katya Gorchinskaya: “La transformación mediante IA no es un problema tecnológico, sino de li...
-DETALLE8|La creadora de J·Index, que reúne miles de casos de inteligencia artificial en medios de todo el mundo, advierte sobre el desplazamiento laboral, los riesgos de perder habilidades periodísticas y las dificultades para transformar los modelos de negocio
+NOTICIA8|Agroquímicos y el costo de restricciones sin sustento
+DETALLE8|
 FUENTE8|La Nacion
-NOTICIA9|Radios: con una maratón musical de 24 horas, FM Milenium 106.7 celebra el Día Beatle
-DETALLE9|Además, el homenaje en la Legislatura a La Red; y cambios en las emisoras
+NOTICIA9|La deuda moral de quienes promovieron las apuestas
+DETALLE9|
 FUENTE9|La Nacion
-NOTICIA10|Reseña. El ensayismo sociológico de los años sesenta, de Carlos Cámpora
-DETALLE10|Sebreli y Jauretche, dos pensamientos en pugna
+NOTICIA10|Los últimos enemigos de Sir Ranulph Fiennes
+DETALLE10|
 FUENTE10|La Nacion
-NOTICIA11|¿Por qué cada vez más gente pinta el techo de color?
-DETALLE11|El blanco fue la respuesta automática para los techos, pero esa regla no escrita hoy perdió vigencia. Oscuros, claros, intensos o apenas insinuados, los techos de color modifican la percepción del espacio, destacan la arquitectura y aportan personalidad
+NOTICIA11|Javi, superhéroe, ahora va por la UCA y el Papa
+DETALLE11|
 FUENTE11|La Nacion
-NOTICIA12|Reseña. El amor inventado, de Paula Klein
-DETALLE12|Una inquietante pregunta por la verdad
+NOTICIA12|Lecturas. ¿Cómo queremos vivir? La pregunta que (casi) nadie se hace frente a la IA
+DETALLE12|Ante la aceleración de avances tecnológicos que impactan en lo político y lo cultural, la investigación social reclama un lugar para pensar más allá del vértigo
 FUENTE12|La Nacion
-NOTICIA13|Reseña. Todo sobre Dios, de José Eduardo Agualusa
-DETALLE13|El oficio de soñar entre las ruinas
+NOTICIA13|Arturo Pérez-Reverte: “Estamos llegando al final de Occidente”
+DETALLE13|
 FUENTE13|La Nacion
-NOTICIA14|Reseña. La muñeca, de Vernon Lee
-DETALLE14|Relatos de una sutileza sobrenatural
+NOTICIA14|Elizabeth Márquez cuenta cómo fue ser madre a los 47 y habla de su actual amor a distancia: ...
+DETALLE14|La exmodelo y emprendedora explica por qué hoy solo se preocupa por disfrutar del presente
 FUENTE14|La Nacion
-NOTICIA15|Julio Le Parc: el visionario que transformó la manera de entender el arte falleció este año ...
-DETALLE15|
+NOTICIA15|Radios: con una maratón musical de 24 horas, FM Milenium 106.7 celebra el Día Beatle
+DETALLE15|Además, el homenaje en la Legislatura a La Red; y cambios en las emisoras
 FUENTE15|La Nacion
-NOTICIA16|Joseph Pilates y una advertencia sobre la salud: cuáles son los malos hábitos que pueden pro...
-DETALLE16|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+NOTICIA16|Katya Gorchinskaya: “La transformación mediante IA no es un problema tecnológico, sino de li...
+DETALLE16|La creadora de J·Index, que reúne miles de casos de inteligencia artificial en medios de todo el mundo, advierte sobre el desplazamiento laboral, los riesgos de perder habilidades periodísticas y las dificultades para transformar los modelos de negocio
 FUENTE16|La Nacion
-NOTICIA17|Dos cazas polacos interceptaron un avión de reconocimiento ruso que infringió normas de segu...
-DETALLE17|El ministro de Defensa de Polonia afirmó que la aeronave volaba sin transpondedor ni plan de vuelo La operación se produjo a unos 40 kilómetros al norte de Jaroslawiec y no implicó una incursión en el país europeo
-FUENTE17|Infobae Mundo
-NOTICIA18|Javier Milei sostuvo que no tolerará “vetos” a su acuerdo comercial con Donald Trump
-DETALLE18|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA17|Reseña. El ensayismo sociológico de los años sesenta, de Carlos Cámpora
+DETALLE17|Sebreli y Jauretche, dos pensamientos en pugna
+FUENTE17|La Nacion
+NOTICIA18|¿Por qué cada vez más gente pinta el techo de color?
+DETALLE18|El blanco fue la respuesta automática para los techos, pero esa regla no escrita hoy perdió vigencia. Oscuros, claros, intensos o apenas insinuados, los techos de color modifican la percepción del espacio, destacan la arquitectura y aportan personalidad
 FUENTE18|La Nacion
-NOTICIA19|Estrés crónico: qué es, cómo afecta al cuerpo y por qué puede pasar inadvertido
-DETALLE19|El especialista advirtió en LN+ sobre el impacto del estrés sostenido en el organismo, explicó cómo afecta al corazón y señaló que puede duplicar el riesgo de infarto
+NOTICIA19|Reseña. El amor inventado, de Paula Klein
+DETALLE19|Una inquietante pregunta por la verdad
 FUENTE19|La Nacion
-NOTICIA20|La frase de Séneca que invita a repensar el significado de la suerte
-DETALLE20|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
+NOTICIA20|Reseña. Todo sobre Dios, de José Eduardo Agualusa
+DETALLE20|El oficio de soñar entre las ruinas
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
