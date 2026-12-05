@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 01:50:47
+ACTUALIZADO|2026-12-05 01:55:35
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Ocho árboles que aportan belleza y sombra sin levantar pisos
-DETALLE1|El secreto no pasa solo por la especie, sino también por el espacio disponible. Estas alternativas son una buena opción para quienes buscan minimizar riesgos
+NOTICIA1|China habría hackeado a varias agencias de seguridad de Estados Unidos con ayuda de la intel...
+DETALLE1|Según funcionarios citados por The New York Times, el país norteamericano habría sufrido infiltraciones chinas que buscan recopilar información sensible de la CIA y el FBI
 FUENTE1|La Nacion
-NOTICIA2|La suculenta que parece una pieza de diseño y tiene obsesionados a los coleccionistas
-DETALLE2|Es un agave que combina hojas carnosas, espinas singulares y una silueta escultórica; qué lo hace tan especial y cómo cultivarlo
+NOTICIA2|Ocho árboles que aportan belleza y sombra sin levantar pisos
+DETALLE2|El secreto no pasa solo por la especie, sino también por el espacio disponible. Estas alternativas son una buena opción para quienes buscan minimizar riesgos
 FUENTE2|La Nacion
-NOTICIA3|Cómo proteger tus plantas de los hongos del Súper Niño
-DETALLE3|La humedad persistente favorece la aparición de enfermedades capaces de debilitar rápidamente el follaje y acelerar la caída de hojas
+NOTICIA3|La suculenta que parece una pieza de diseño y tiene obsesionados a los coleccionistas
+DETALLE3|Es un agave que combina hojas carnosas, espinas singulares y una silueta escultórica; qué lo hace tan especial y cómo cultivarlo
 FUENTE3|La Nacion
-NOTICIA4|Se consolida la alianza entre Trump y Silicon Valley en un boom económico provocado por la IA
-DETALLE4|La economía crece a una tasa récord de 6% anual y casi dos terceras partes es por la IA que ya ha transformado más de 70% de la economía estadounidense y a aspira a hacerlo con el 100% antes de 2030.
-FUENTE4|Clarin
-NOTICIA5|Rating: cuánto midió el repechaje de Masterchef Junior
-DETALLE5|La etapa clave del reality culinario juvenil fue seguida en AMBA por más de 450.000 televidentes, según la medidora Ibope
-FUENTE5|La Nacion
-NOTICIA6|El pato, el deporte nacional argentino que viajó a Medio Oriente y promete quedarse en Arabi...
-DETALLE6|Una delegación nacional se presentó en el Festival Cultural Etnodeportes, en que 18 países exhibieron disciplinas tradicionales
+NOTICIA4|Cómo proteger tus plantas de los hongos del Súper Niño
+DETALLE4|La humedad persistente favorece la aparición de enfermedades capaces de debilitar rápidamente el follaje y acelerar la caída de hojas
+FUENTE4|La Nacion
+NOTICIA5|Se consolida la alianza entre Trump y Silicon Valley en un boom económico provocado por la IA
+DETALLE5|La economía crece a una tasa récord de 6% anual y casi dos terceras partes es por la IA que ya ha transformado más de 70% de la economía estadounidense y a aspira a hacerlo con el 100% antes de 2030.
+FUENTE5|Clarin
+NOTICIA6|Rating: cuánto midió el repechaje de Masterchef Junior
+DETALLE6|La etapa clave del reality culinario juvenil fue seguida en AMBA por más de 450.000 televidentes, según la medidora Ibope
 FUENTE6|La Nacion
-NOTICIA7|Rusia lanzó un misil contra un centro comercial en Kiev: al menos cuatro personas murieron y...
-DETALLE7|Las cámaras de seguridad del shopping Oasis registraron el momento del impacto; se trata del tercer día consecutivo de ataques de Moscú sobre Ucrania
+NOTICIA7|El pato, el deporte nacional argentino que viajó a Medio Oriente y promete quedarse en Arabi...
+DETALLE7|Una delegación nacional se presentó en el Festival Cultural Etnodeportes, en que 18 países exhibieron disciplinas tradicionales
 FUENTE7|La Nacion
-NOTICIA8|Dulce de maní con dos ingredientes: una receta sin lácteos ni azúcar refinada
-DETALLE8|Una preparación sencilla, de textura cremosa y con un toque crocante que se puede resolver en pocos minutos. El secreto está en la elección de los ingredientes y en un paso clave antes de servir.
-FUENTE8|Clarin
-NOTICIA9|Esteban Lamothe se casó con Débora Nishimoto: todas las fotos y la lista de invitados
-DETALLE9|Los actores realizaron una celebración en el Círculo Italiano.Asistieron más de 150 invitados, entre ellos muchos famosos.
+NOTICIA8|Rusia lanzó un misil contra un centro comercial en Kiev: al menos cuatro personas murieron y...
+DETALLE8|Las cámaras de seguridad del shopping Oasis registraron el momento del impacto; se trata del tercer día consecutivo de ataques de Moscú sobre Ucrania
+FUENTE8|La Nacion
+NOTICIA9|Dulce de maní con dos ingredientes: una receta sin lácteos ni azúcar refinada
+DETALLE9|Una preparación sencilla, de textura cremosa y con un toque crocante que se puede resolver en pocos minutos. El secreto está en la elección de los ingredientes y en un paso clave antes de servir.
 FUENTE9|Clarin
-NOTICIA10|Aumenta el Seguro Social en Nueva York: confirman el pago que se aplicará a los jubilados de...
-DETALLE10|Aumenta el Seguro Social en Nueva York: los jubilados recibirán desde enero de 2027 un ajuste por costo de vida del 3,6%, que elevará el beneficio promedio mensual
-FUENTE10|La Nacion
-NOTICIA11|2027: el año de cambiar las estructuras, no solo las herramientas
-DETALLE11|La misma tecnología puede producir distintos resultados según cómo se implemente; decidir cómo modifica el trabajo depende de cada uno
+NOTICIA10|Esteban Lamothe se casó con Débora Nishimoto: todas las fotos y la lista de invitados
+DETALLE10|Los actores realizaron una celebración en el Círculo Italiano.Asistieron más de 150 invitados, entre ellos muchos famosos.
+FUENTE10|Clarin
+NOTICIA11|Aumenta el Seguro Social en Nueva York: confirman el pago que se aplicará a los jubilados de...
+DETALLE11|Aumenta el Seguro Social en Nueva York: los jubilados recibirán desde enero de 2027 un ajuste por costo de vida del 3,6%, que elevará el beneficio promedio mensual
 FUENTE11|La Nacion
-NOTICIA12|Una vieja casona transformada en posada boutique que celebra el arte y la buena vida
-DETALLE12|Cinco hermanos recuperaron una antigua propiedad en Chacras de Coria y la transformaron en una posada de doce habitaciones entre viñedos y jardines
+NOTICIA12|2027: el año de cambiar las estructuras, no solo las herramientas
+DETALLE12|La misma tecnología puede producir distintos resultados según cómo se implemente; decidir cómo modifica el trabajo depende de cada uno
 FUENTE12|La Nacion
-NOTICIA13|Cuatro almacenes de campo para visitar el fin de semana largo
-DETALLE13|Un camionero, una abogada, una pareja que dejó Palermo y la última pulpera de la provincia, detrás de cuatro mostradores del norte bonaerense.
+NOTICIA13|Una vieja casona transformada en posada boutique que celebra el arte y la buena vida
+DETALLE13|Cinco hermanos recuperaron una antigua propiedad en Chacras de Coria y la transformaron en una posada de doce habitaciones entre viñedos y jardines
 FUENTE13|La Nacion
-NOTICIA14|Los jóvenes tienen necesidad de mensajes y líderes creíbles
-DETALLE14|La falta de horizontes y el aislamiento pueden provocar depresiones graves
+NOTICIA14|Cuatro almacenes de campo para visitar el fin de semana largo
+DETALLE14|Un camionero, una abogada, una pareja que dejó Palermo y la última pulpera de la provincia, detrás de cuatro mostradores del norte bonaerense.
 FUENTE14|La Nacion
-NOTICIA15|Perdió todo en la inundación y sueña con volver a empezar: “Quiero estar aquí, tener mi casa”
-DETALLE15|
+NOTICIA15|Los jóvenes tienen necesidad de mensajes y líderes creíbles
+DETALLE15|La falta de horizontes y el aislamiento pueden provocar depresiones graves
 FUENTE15|La Nacion
-NOTICIA16|¿Por qué la Argentina, un país rico, ha vivido entre la inflación y la pobreza?
-DETALLE16|En “Alberdi contra el Estado”, Emilio Ocampo rescata las reflexiones económicas del autor de las “Bases”
+NOTICIA16|Perdió todo en la inundación y sueña con volver a empezar: “Quiero estar aquí, tener mi casa”
+DETALLE16|
 FUENTE16|La Nacion
-NOTICIA17|La vacía avenida del medio
-DETALLE17|
+NOTICIA17|¿Por qué la Argentina, un país rico, ha vivido entre la inflación y la pobreza?
+DETALLE17|En “Alberdi contra el Estado”, Emilio Ocampo rescata las reflexiones económicas del autor de las “Bases”
 FUENTE17|La Nacion
-NOTICIA18|Victoria Ocampo, participante activa, exigente y hasta polémica en el debate cultural global
-DETALLE18|Notable escritora, mujer comprometida con la libertad, su incansable iniciativa llevó a la Argentina a ser parte ​​​​​​​de la conversación intelectual del mundo
+NOTICIA18|La vacía avenida del medio
+DETALLE18|
 FUENTE18|La Nacion
-NOTICIA19|Eduardo Álvarez Tuñón: “La literatura está llamada a hacer sublime lo cotidiano”
-DETALLE19|La permanencia de lo efímero solo puede darla el arte, dice el escritor, que acaba de publicar sus “Cuentos completos” en una cuidada edición
+NOTICIA19|Victoria Ocampo, participante activa, exigente y hasta polémica en el debate cultural global
+DETALLE19|Notable escritora, mujer comprometida con la libertad, su incansable iniciativa llevó a la Argentina a ser parte ​​​​​​​de la conversación intelectual del mundo
 FUENTE19|La Nacion
-NOTICIA20|Negar la finitud. El mercado de la longevidad extrema
-DETALLE20|Del deseo de prolongar la vida a cualquier costo al transhumanismo de Silicon Valley, la época parece empeñada en darle la espalda a la muerte
+NOTICIA20|Eduardo Álvarez Tuñón: “La literatura está llamada a hacer sublime lo cotidiano”
+DETALLE20|La permanencia de lo efímero solo puede darla el arte, dice el escritor, que acaba de publicar sus “Cuentos completos” en una cuidada edición
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
