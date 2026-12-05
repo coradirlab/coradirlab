@@ -1,55 +1,55 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 20:05:35
+ACTUALIZADO|2026-12-05 20:10:46
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Murió el exministro de Ciencia y Tecnología Roberto Salvarezza a los 74 años
-DETALLE1|El investigador y exdiputado nacional se desempeñó como titular de esa cartera desde 2019 hasta 2021; hondo pesar en la comunidad científica
+NOTICIA1|Abierto de Palermo: La Ensenada superó con un gol de oro a Don Ercole y se queda en la Tripl...
+DETALLE1|En un año en el que se esperaba que luchara más arriba, el conjunto de Luján terminó sufriendo para retener su lugar en los tres torneos
 FUENTE1|La Nacion
-NOTICIA2|Milei va a Rosario para un acto con la juventud de LLA cruzado por dos polémicos videos y un...
-DETALLE2|El Presidente participará este sábado del congreso nacional de un sector de la juventud que responde a su hermana; Eugenia Rolón, una de las referentes, fue denunciada penalmente por “apología del crimen”
+NOTICIA2|Murió el exministro de Ciencia y Tecnología Roberto Salvarezza a los 74 años
+DETALLE2|El investigador y exdiputado nacional se desempeñó como titular de esa cartera desde 2019 hasta 2021; hondo pesar en la comunidad científica
 FUENTE2|La Nacion
-NOTICIA3|Enzo Fernández respondió con su talento a los abucheos en el agónico empate de Manchester Ci...
-DETALLE3|El argentino volvió a ser titular tras los elogios de Enzo Maresca; Erling Haaland abrió el marcador de penal, pero una desafortunada acción defensiva derivó en el 1-1
+NOTICIA3|Milei está en Rosario para un acto con la juventud de LLA
+DETALLE3|El Presidente participará este sábado del congreso nacional de un sector de la juventud que responde a su hermana; Eugenia Rolón, una de las referentes, fue denunciada penalmente por “apología del crimen”
 FUENTE3|La Nacion
-NOTICIA4|El pueblo escondido de las Sierras de Córdoba con playas desoladas y menos de mil habitantes
-DETALLE4|Las Rabonas ofrece un refugio de paz entre sierras y espejos de agua; el destino combina naturaleza con propuestas de ocio activo para el verano
+NOTICIA4|Enzo Fernández respondió con su talento a los abucheos en el agónico empate de Manchester Ci...
+DETALLE4|El argentino volvió a ser titular tras los elogios de Enzo Maresca; Erling Haaland abrió el marcador de penal, pero una desafortunada acción defensiva derivó en el 1-1
 FUENTE4|La Nacion
-NOTICIA5|Abierto de Palermo: La Natividad-La Dolfina venció a La Hache y jugará la final contra La Ze...
-DETALLE5|El dream team estuvo 4-7 y recibió varios golazos, pero su calidad individual lo sacó a flote y con un 18-16 pasó al encuentro decisivo
+NOTICIA5|El pueblo escondido de las Sierras de Córdoba con playas desoladas y menos de mil habitantes
+DETALLE5|Las Rabonas ofrece un refugio de paz entre sierras y espejos de agua; el destino combina naturaleza con propuestas de ocio activo para el verano
 FUENTE5|La Nacion
-NOTICIA6|Tras el abrazo entre Macri y Karina Milei, Pro y La Libertad Avanza se encaminan a sellar un...
-DETALLE6|La comunicación entre el expresidente y la secretaria general es muestra de una mayor sintonía entre las dos fuerzas; la mesa de los referentes sigue por vías informales y las definiciones concretas se postergan
+NOTICIA6|Abierto de Palermo: La Natividad-La Dolfina venció a La Hache y jugará la final contra La Ze...
+DETALLE6|El dream team estuvo 4-7 y recibió varios golazos, pero su calidad individual lo sacó a flote y con un 18-16 pasó al encuentro decisivo
 FUENTE6|La Nacion
-NOTICIA7|La aritmética que conspira contra Milei
-DETALLE7|El Presidente hace cálculos que muchas veces las estadísticas contradicen. Pasa con la inflación, la pobreza y la actividad económica. Decidió dar un giro de cara al 2027. Anuncia inversiones millonarias. Garantiza la reelección y promete un 2028 venturoso.
-FUENTE7|Clarin
-NOTICIA8|Quiebra de un franquiciado de KFC en EE.UU.: qué restaurantes están afectados por los cierres
-DETALLE8|La quiebra alcanza a un operador de la cadena.El expediente judicial menciona decenas de locales y deja abierta la posibilidad de una venta.
+NOTICIA7|Tras el abrazo entre Macri y Karina Milei, Pro y La Libertad Avanza se encaminan a sellar un...
+DETALLE7|La comunicación entre el expresidente y la secretaria general es muestra de una mayor sintonía entre las dos fuerzas; la mesa de los referentes sigue por vías informales y las definiciones concretas se postergan
+FUENTE7|La Nacion
+NOTICIA8|La aritmética que conspira contra Milei
+DETALLE8|El Presidente hace cálculos que muchas veces las estadísticas contradicen. Pasa con la inflación, la pobreza y la actividad económica. Decidió dar un giro de cara al 2027. Anuncia inversiones millonarias. Garantiza la reelección y promete un 2028 venturoso.
 FUENTE8|Clarin
-NOTICIA9|Bombones navideños de coco y chocolate con “corazón sorpresa” en cinco pasos
-DETALLE9|Olvidate de las preparaciones complejas; estos bocados se hacen en minutos, no requieren cocción y tienen una textura irresistible
-FUENTE9|La Nacion
-NOTICIA10|Inter perdía 4-1 con Frosinone cuando podía ser puntero, pero armó un show ante los ojos de ...
-DETALLE10|El técnico argentino realiza una gira por Italia viendo partidos de la Serie A; Lautaro fue titular y aportó una asistencia
+NOTICIA9|Quiebra de un franquiciado de KFC en EE.UU.: qué restaurantes están afectados por los cierres
+DETALLE9|La quiebra alcanza a un operador de la cadena.El expediente judicial menciona decenas de locales y deja abierta la posibilidad de una venta.
+FUENTE9|Clarin
+NOTICIA10|Bombones navideños de coco y chocolate con “corazón sorpresa” en cinco pasos
+DETALLE10|Olvidate de las preparaciones complejas; estos bocados se hacen en minutos, no requieren cocción y tienen una textura irresistible
 FUENTE10|La Nacion
-NOTICIA11|Breve informe para inversores nerviosos
-DETALLE11|Contrariamente a lo que dice el gobierno, la crisis externa nos favorece porque distrae al mundo y evita que se enteren de las locuras que hacen nuestros cracks.
-FUENTE11|Clarin
-NOTICIA12|Abierto de Palermo: La Ensenada superó con un gol de oro a Don Ercole y se queda en la Tripl...
-DETALLE12|En un año en el que se esperaba que luchara más arriba, el conjunto de Luján terminó sufriendo para retener su lugar en los tres torneos
-FUENTE12|La Nacion
+NOTICIA11|Inter perdía 4-1 con Frosinone cuando podía ser puntero, pero armó un show ante los ojos de ...
+DETALLE11|El técnico argentino realiza una gira por Italia viendo partidos de la Serie A; Lautaro fue titular y aportó una asistencia
+FUENTE11|La Nacion
+NOTICIA12|Breve informe para inversores nerviosos
+DETALLE12|Contrariamente a lo que dice el gobierno, la crisis externa nos favorece porque distrae al mundo y evita que se enteren de las locuras que hacen nuestros cracks.
+FUENTE12|Clarin
 NOTICIA13|El gobierno francés reducirá a la mitad los visados turísticos para rusos en 2027
 DETALLE13|El ministro de Exteriores Jean-Noël Barrot comunicó la medida durante una visita a la ciudad estonia de Narva, ubicada en la frontera con Rusia, como parte de una gira que también lo llevará por Letonia y Lituania y que está centrada en la seguridad regional
 FUENTE13|Infobae Mundo
 NOTICIA14|Cuándo juegan Boca vs. Rosario Central por la semifinal: horario, cómo ver en vivo y posible...
 DETALLE14|El Xeneize y el Canalla se enfrentan en el Gigante de Arroyito por un lugar en la final del Torneo Clausura 2026. A qué hora es el partido y todo lo que hay que saber del encuentro.
 FUENTE14|Clarin
-NOTICIA15|Beneficencia: ¿con tu plata o con la de los consumidores?
-DETALLE15|¿Qué forma de mercado genera los beneficios con los cuales los dueños de las empresas hacen beneficencia?
+NOTICIA15|Por qué el bienestar del cuerpo puede influir en la felicidad
+DETALLE15|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”; la técnica y sus beneficios
 FUENTE15|La Nacion
-NOTICIA16|Por qué el bienestar del cuerpo puede influir en la felicidad
-DETALLE16|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”; la técnica y sus beneficios
+NOTICIA16|Beneficencia: ¿con tu plata o con la de los consumidores?
+DETALLE16|¿Qué forma de mercado genera los beneficios con los cuales los dueños de las empresas hacen beneficencia?
 FUENTE16|La Nacion
 NOTICIA17|Juventud: ¿divino tesoro?
 DETALLE17|El ex canciller y ex embajador argentino en Chile Rafael Bielsa escribe sobre un escándalo en el Comité Noruego del Nobel.
