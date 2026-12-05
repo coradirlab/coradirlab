@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 16:45:48
+ACTUALIZADO|2026-12-05 16:50:46
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Manchester United goleó tras la protesta de los hinchas en la previa y Mauricio Pochettino l...
@@ -30,38 +30,38 @@ FUENTE8|Infobae Mundo
 NOTICIA9|Los hinchas del Manchester United bloquearon la salida del plantel y Mauricio Pochettino int...
 DETALLE9|Los incidentes en el centro de entrenamiento de Manchester obligaron a retrasar el partido ante Coventry City por la Premier League, que terminó en victoria 3-1 para los Red Devils
 FUENTE9|La Nacion
-NOTICIA10|Reid Wiseman, astronauta de Artemis II: “Es absolutamente surrealista, no hay palabras para ...
-DETALLE10|El astronauta de la NASA encabezó el primer vuelo tripulado en torno a la Luna en más de cinco décadas y relató el impacto de observar la cara oculta del satélite y la Tierra desde el espacio profundo
-FUENTE10|La Nacion
-NOTICIA11|Diego Simeone se defendió tras la polémica por sus declaraciones luego de perder con Barcelona
-DETALLE11|El entrenador se enfoca en el partido del domingo con Betis por la Liga de España; el miércoles había generado revuelo al referirse a la diferencia con el plantel culé
-FUENTE11|La Nacion
-NOTICIA12|Los Pumas 7s aplastaron a Australia y siguen en carrera por el título en Ciudad del Cabo
-DETALLE12|La selección argentina se impuso por 40-12 en el duelo que llevaría al ganador a las semifinales
+NOTICIA10|EE.UU. fusilará hoy a Nidal Hasan, el expsiquiatra que mató a 13 militares en una base de Te...
+DETALLE10|El expsiquiatra del Ejército estadounidense además hirió a otros 31 soldados en un ataque inspirado por Al Qaeda en Fort Hood, desde donde partían tropas hacia Afganistán.Fue condenado a muerte en 2013, aunque el presidente Donald Trump autorizó su ejecución en octubre de este año.
+FUENTE10|Clarin
+NOTICIA11|Economía busca destrabar el Presupuesto tras el choque entre el Gobierno y las universidades
+DETALLE11|El vicerrector de la UBA, Emiliano Yacobitti, jugó fuerte para que se cayera la negociación en Diputados. El secretario de Hacienda, Bullrich y Santilli son las espadas del oficialismo.
+FUENTE11|Clarin
+NOTICIA12|Reid Wiseman, astronauta de Artemis II: “Es absolutamente surrealista, no hay palabras para ...
+DETALLE12|El astronauta de la NASA encabezó el primer vuelo tripulado en torno a la Luna en más de cinco décadas y relató el impacto de observar la cara oculta del satélite y la Tierra desde el espacio profundo
 FUENTE12|La Nacion
-NOTICIA13|Un joven fue asesinado de 10 puñaladas en Bariloche a la salida de una reunión familiar
-DETALLE13|El episodio ocurrió por la noche en el barrio 2 de Abril; el agresor fue identificado, cuenta con antecedentes y es intensamente buscado
+NOTICIA13|Diego Simeone se defendió tras la polémica por sus declaraciones luego de perder con Barcelona
+DETALLE13|El entrenador se enfoca en el partido del domingo con Betis por la Liga de España; el miércoles había generado revuelo al referirse a la diferencia con el plantel culé
 FUENTE13|La Nacion
-NOTICIA14|Una banda con base en Dubái, un narco albanés, 105 kilos de cocaína y otros secretos del Ope...
-DETALLE14|Tras seis meses de investigación, el juez federal Adrián González Charvay y detectives de la Policía Federal Argentina (PFA) detuvieron a seis sospechosos
-FUENTE14|La Nacion
-NOTICIA15|Un grupo separatista asaltó una mina de oro y asesinó a ocho trabajadores que mantenía secue...
-DETALLE15|El Gobierno paquistaní confirmó que entre las víctimas había un australiano, dos sudafricanos y cinco nacionales
-FUENTE15|Infobae Mundo
-NOTICIA16|Es un prodigio académico, fue detenida por el ICE y Princeton le pagó el abogado, ahora un j...
-DETALLE16|Eva Yi Xie, doctoranda de Princeton detenida por el ICE, debe ser liberada por orden del juez Anthony Trenga: qué dijo el fallo y qué sostiene el DHS
+NOTICIA14|Cuándo juegan River vs. Independiente por la semifinal: horario, cómo ver en vivo y posibles...
+DETALLE14|El Millonario y el Rojo se enfrentan en el Monumental por un lugar en la final del Torneo Clausura 2026. Todo lo que hay que saber sobre el clásico.
+FUENTE14|Clarin
+NOTICIA15|Los Pumas 7s aplastaron a Australia y siguen en carrera por el título en Ciudad del Cabo
+DETALLE15|La selección argentina se impuso por 40-12 en el duelo que llevaría al ganador a las semifinales
+FUENTE15|La Nacion
+NOTICIA16|Un joven fue asesinado de 10 puñaladas en Bariloche a la salida de una reunión familiar
+DETALLE16|El episodio ocurrió por la noche en el barrio 2 de Abril; el agresor fue identificado, cuenta con antecedentes y es intensamente buscado
 FUENTE16|La Nacion
-NOTICIA17|El truco del maquillador Roberto Siguero para después de los 60: “Evitaría los acabados en p...
-DETALLE17|El maquillador oficial de Lancôme España explicó qué texturas conviene elegir y qué errores evitar alrededor de los labios para no marcar las líneas de expresión
-FUENTE17|La Nacion
-NOTICIA18|Teto Medina: la enfermedad que lo sacudió, su pasado de modelo y su nueva oportunidad en el ...
-DETALLE18|En una charla con LA NACION, el conductor cuenta cómo recibió su diagnóstico de cáncer y habla sobre su otra profesión, operador socioterapeútico
+NOTICIA17|Inter y una remontada de película ante Frosinone: con una asistencia de Lautaro Martínez, pa...
+DETALLE17|El delantero argentino fue titular y participó del segundo gol del equipo milanés.Los Nerazzurri perdían por dos tantos de diferencia a los 90 minutos y rescataron un empate impensado con dos goles en apenas un minuto.
+FUENTE17|Clarin
+NOTICIA18|Una banda con base en Dubái, un narco albanés, 105 kilos de cocaína y otros secretos del Ope...
+DETALLE18|Tras seis meses de investigación, el juez federal Adrián González Charvay y detectives de la Policía Federal Argentina (PFA) detuvieron a seis sospechosos
 FUENTE18|La Nacion
-NOTICIA19|River busca la final y Ponzio necesita de los 9: se juega su gran carta en la última cita en...
-DETALLE19|La despedida de su casa de este doloroso y crítico 2026 marcará su destino; este domingo, ante Independiente, las semifinales del Clausura
-FUENTE19|La Nacion
-NOTICIA20|Faustino Oro, imparable, le ganó a Mareco y lleva cinco sobre cinco: veo en su juego a un fu...
-DETALLE20|En la partida de la quinta ronda del campeonato argentino que se está desarrollando en La Plata, este sábado se podía tomar un descanso, pero en su personalidad sólo existe ganar
+NOTICIA19|Un grupo separatista asaltó una mina de oro y asesinó a ocho trabajadores que mantenía secue...
+DETALLE19|El Gobierno paquistaní confirmó que entre las víctimas había un australiano, dos sudafricanos y cinco nacionales
+FUENTE19|Infobae Mundo
+NOTICIA20|Es un prodigio académico, fue detenida por el ICE y Princeton le pagó el abogado, ahora un j...
+DETALLE20|Eva Yi Xie, doctoranda de Princeton detenida por el ICE, debe ser liberada por orden del juez Anthony Trenga: qué dijo el fallo y qué sostiene el DHS
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
