@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 06:45:43
+ACTUALIZADO|2026-12-05 06:50:44
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Los “dibujitos” que sostienen a Hollywood
-DETALLE1|Mientras varias superproducciones de acción real acumulan pérdidas, la animación encadena éxitos de taquilla, domina el streaming y multiplica ingresos con licencias, juguetes y parques. El fenómeno ya no depende solo de Disney: China, Japón y Netflix impulsan una nueva edad de oro del género.
+NOTICIA1|Comienza a afianzarse un nuevo modelo para la ganadería argentina
+DETALLE1|El consultor Víctor Tonelli sostiene que hay un ciclo de crecimiento de la demanda “como nunca vimos”
 FUENTE1|La Nacion
-NOTICIA2|Más respuestas, menos conexión humana
-DETALLE2|En el ámbito laboral, la nueva tecnología ofrece respuestas inmediatas y sin juicios, pero su uso creciente como fuente de apoyo también puede debilitar los vínculos laborales
+NOTICIA2|Los “dibujitos” que sostienen a Hollywood
+DETALLE2|Mientras varias superproducciones de acción real acumulan pérdidas, la animación encadena éxitos de taquilla, domina el streaming y multiplica ingresos con licencias, juguetes y parques. El fenómeno ya no depende solo de Disney: China, Japón y Netflix impulsan una nueva edad de oro del género.
 FUENTE2|La Nacion
-NOTICIA3|Buscan prohibir las franquicias inmobiliarias en la provincia de Buenos Aires
-DETALLE3|El proyecto de ley ya obtuvo media sanción en la Cámara de Diputados bonaerense y deberá ser tratado por el Senado
-FUENTE3|La Nacion
-NOTICIA4|La consagración del usuario: cuando los gustos se vuelven una credencial pública
-DETALLE4|Los balances personalizados de Spotify, YouTube y Apple Music transformaron los gustos en una señal de identidad; el fenómeno refleja el peso creciente de los algoritmos y la economía de la personalización
+NOTICIA3|Las finanzas perdieron dos colosos en 2026: Alan Greenspan y Warrent Buffet
+DETALLE3|Economía de No Ficción. Fueron dos sabios de la economía y las finanzas. Ambos sentían curiosidad por los datos, su procesamiento y sus análisis. No siempre acertaron y lo aceptaban.
+FUENTE3|Clarin
+NOTICIA4|Más respuestas, menos conexión humana
+DETALLE4|En el ámbito laboral, la nueva tecnología ofrece respuestas inmediatas y sin juicios, pero su uso creciente como fuente de apoyo también puede debilitar los vínculos laborales
 FUENTE4|La Nacion
-NOTICIA5|La historia detrás de este típico chalet de los 90 que no querían demoler y lo transformaron...
-DETALLE5|Dos hermanos arquitectos transformaron la casa que construyó su madre en un edificio de cuatro unidades
+NOTICIA5|Buscan prohibir las franquicias inmobiliarias en la provincia de Buenos Aires
+DETALLE5|El proyecto de ley ya obtuvo media sanción en la Cámara de Diputados bonaerense y deberá ser tratado por el Senado
 FUENTE5|La Nacion
-NOTICIA6|A cien años de la muerte de Monet, un paseo en Buenos Aires por dos de sus paisajes impresio...
-DETALLE6|“Le Pont d’Argenteuil” (1875) y “La Berge de la Seine” (1880) integran la colección del Bellas Artes; cómo surgió el término “Impresionismo” y cómo llegaron las obras al principal museo nacional
-FUENTE6|La Nacion
-NOTICIA7|Andrés Hatum: “Descubrí una faceta propia, la de buscar la humanidad en los personajes”
-DETALLE7|Especialista en management, el autor explora en su segunda novela, “El festín de las moscas”, la intimidad de un matrimonio y las diferencias que atraviesa a lo largo de los años
+NOTICIA6|Adiós a la corona tradicional: las alternativas para decorar la puerta de casa esta Navidad
+DETALLE6|Las ramas naturales, los lazos de gran tamaño y los arreglos minimalistas ofrecen nuevas posibilidades para renovar la decoración navideña de la entrada del hogar.
+FUENTE6|Clarin
+NOTICIA7|La consagración del usuario: cuando los gustos se vuelven una credencial pública
+DETALLE7|Los balances personalizados de Spotify, YouTube y Apple Music transformaron los gustos en una señal de identidad; el fenómeno refleja el peso creciente de los algoritmos y la economía de la personalización
 FUENTE7|La Nacion
-NOTICIA8|Calendario escolar 2027: siete jurisdicciones publicaron sus fechas y el resto sigue pendiente
-DETALLE8|La mayoría de los distritos que definieron el cronograma prevén comenzar las clases el 1° de marzo; otras tres adelantaron la fecha; compromiso de 190 días
-FUENTE8|La Nacion
-NOTICIA9|La difícil tarea de construir la competitividad metro a metro en la agroindustria
-DETALLE9|El avance de los proyectos de ley sobre biocombustibles y cabotaje pone en primer plano la necesidad de impulsar el desarrollo de los mercdos y bajar costos a la producción
-FUENTE9|La Nacion
-NOTICIA10|Goodwill vuelve a California con una nueva tienda: cómo funciona el negocio de las donacione...
-DETALLE10|La organización combina la comercialización de artículos usados con programas de formación y acceso al empleo. La nueva sucursal se instalará en un antiguo comercio de California y en una ubicación que ya había ocupado años atrás.
+NOTICIA8|Una sola calle, la escuela para una única alumna y apenas una policía: así se vive en el lug...
+DETALLE8|Es Pichi Mahuida, en el norte de Río Negro.El Censo 2022 registró a nueve habitantes y doce viviendas: es el pueblo más chico con código postal.Clarín habló con sus vecinos y durmió en la localidad.
+FUENTE8|Clarin
+NOTICIA9|Fue ejecutivo de una multinacional, vivió en Estados Unidos en dos períodos y ahora maneja s...
+DETALLE9|A los 71 años, Rolando Meninato combina el asesoramiento a empresas agrícolas con la conducción de una bodega en Maipú, Mendoza.Trabajó casi 40 años en Dow.Fue distinguido como Emprendedor Agroindustrial en los Testimonios Clarín Rural 2026.
+FUENTE9|Clarin
+NOTICIA10|Nicoya: el paraíso de Costa Rica y los secretos para una larga vida
+DETALLE10|Además de la belleza, se hizo famoso por los habitantes que alcanzaron los 100 años.Es una de las 5 “zonas azules” o longevas del mundo.Pueblo chico, ritmo tranquilo, alimentos naturales y otras claves que estudia la ciencia.
 FUENTE10|Clarin
-NOTICIA11|Comienza a afianzarse un nuevo modelo para la ganadería argentina
-DETALLE11|El consultor Víctor Tonelli sostiene que hay un ciclo de crecimiento de la demanda “como nunca vimos”
-FUENTE11|La Nacion
-NOTICIA12|La planificación tributaría ya es una herramienta estratégica
-DETALLE12|Entre el RIMI y la nueva ley laboral más otros proyectos en marcha como el RIIR, el escenario tributario obliga a poner el foco en los temas fiscales con una visión ofensiva
-FUENTE12|La Nacion
-NOTICIA13|Día Mundial del Suelo: se pierden 4,5 millones de hectáreas por año a raíz de la degradación
-DETALLE13|El 33% de la tierra productiva a escala global se encuentra degradada, según las estimaciones de la FAO
-FUENTE13|La Nacion
-NOTICIA14|La soja y el trigo tienen ventajas para ponderar
-DETALLE14|La geopolítica global, el avance de la campaña agrícola en Brasil y las discusiones por el Mercosur son factores que pueden influir en los precios
-FUENTE14|La Nacion
-NOTICIA15|Un grupo de insurgentes atacó una mina de oro y cobre en Pakistán: al menos cinco muertos y ...
-DETALLE15|El primer ministro, Shehbaz Sharif, condenó este sábado la ofensiva de integrantes del Frente de Liberación de Baluchistán y prometió que los responsables del asalto responderán ante la Justicia
-FUENTE15|Infobae Mundo
-NOTICIA16|Las flores que conviene plantar para llenar de perfume el jardín y disfrutar de sus aromas n...
-DETALLE16|Algunas especies se destacan por la intensidad de sus fragancias y su capacidad de atraer insectos polinizadores. Cuáles elegir y qué cuidados necesitan para florecer.
-FUENTE16|Clarin
-NOTICIA17|Artesanos, costumbres y mitos de una tradición que nació entre el fuego y el acero
-DETALLE17|La cuchillería argentina conserva un legado de forjadores, artesanos y coleccionistas que mantienen vigente una de las expresiones más características de la cultura gaucha
+NOTICIA11|Radioaficionados: la onda +50 que nunca se corta
+DETALLE11|En la era digital, cada vez más personas que se comunican con el mundo sin electricidad.Cuentan que los une la curiosidad, el estudio y las ganas de ayudar.El envión de la actividad post pandemia y cómo pueden colaborar ante el Súper Niño.
+FUENTE11|Clarin
+NOTICIA12|Copi vuelve al centro de la literatura argentina con cinco libros sobre su vida y su obra
+DETALLE12|Cinco publicaciones coinciden este año para devolverle protagonismo a Copi, el escritor y artista argentino.Entre los rescates editoriales aparecen textos autobiográficos, una novela sobre el universo del diario Crítica y una biografía.
+FUENTE12|Clarin
+NOTICIA13|Rita Terranova: el casting internacional que ganó en el peor momento de su vida y el día que...
+DETALLE13|En más de medio siglo de actuación, la hija de Osvaldo Terranova vivió sinsabores y éxitos descomunales.El amor cuando menos lo esperaba y las aventuras impensadas en la televisión.
+FUENTE13|Clarin
+NOTICIA14|Camila Fabbri, escritora: “Es mi primera novela que toma un conflicto social y político”
+DETALLE14|La escritora cuenta en esta entrevista cómo nació El año de la serpiente, su nueva novela. La historia parte de una escena inquietante en un edificio porteño y de noticias policiales reales. El libro indaga en la violencia de género, las relaciones de poder y el individualismo contemporáneo.
+FUENTE14|Clarin
+NOTICIA15|Chris Columbus, el director de Mi pobre angelito: estrella en el Paseo de la Fama, a 25 años...
+DETALLE15|Nadie quería comprarle el guion de la primera "Gremlins", hasta que lo leyó Spielberg. También escribió el guion de "Los Goonies" y dirigió "Papá por siempre" y "Rent".
+FUENTE15|Clarin
+NOTICIA16|La historia detrás de este típico chalet de los 90 que no querían demoler y lo transformaron...
+DETALLE16|Dos hermanos arquitectos transformaron la casa que construyó su madre en un edificio de cuatro unidades
+FUENTE16|La Nacion
+NOTICIA17|A cien años de la muerte de Monet, un paseo en Buenos Aires por dos de sus paisajes impresio...
+DETALLE17|“Le Pont d’Argenteuil” (1875) y “La Berge de la Seine” (1880) integran la colección del Bellas Artes; cómo surgió el término “Impresionismo” y cómo llegaron las obras al principal museo nacional
 FUENTE17|La Nacion
-NOTICIA18|“La alegría está ahí si se sabe buscarla”: cinco hábitos simples para encontrarla en cada et...
-DETALLE18|Una psicóloga explica por qué la alegría y la felicidad no son lo mismo.Cómo aprender a disfrutar de las pequeñas cosas, incluso en los momentos difíciles.
-FUENTE18|Clarin
-NOTICIA19|F1 GP de Abu Dhabi con Franco Colapinto, EN VIVO: horarios de la FP3 y la clasificación y có...
-DETALLE19|El piloto argentino fue de menor a mayor el viernes: 15° y 12° en las prácticas libres. Busca dar un paso en la qualy para meterse en Q3. Está a tres puntos de Lindblad en el campeonato de pilotos.
-FUENTE19|Clarin
-NOTICIA20|Construyeron un motorhome de lujo con piscina, gimnasio y terraza para cumplir un sueño: rec...
-DETALLE20|Una pareja brasileña convirtió un colectivo en casa rodante de lujo con piscina y terraza.Dejaron todo hace cinco años y hoy tienen la Antártida en el horizonte.
-FUENTE20|Clarin
+NOTICIA18|Andrés Hatum: “Descubrí una faceta propia, la de buscar la humanidad en los personajes”
+DETALLE18|Especialista en management, el autor explora en su segunda novela, “El festín de las moscas”, la intimidad de un matrimonio y las diferencias que atraviesa a lo largo de los años
+FUENTE18|La Nacion
+NOTICIA19|Calendario escolar 2027: siete jurisdicciones publicaron sus fechas y el resto sigue pendiente
+DETALLE19|La mayoría de los distritos que definieron el cronograma prevén comenzar las clases el 1° de marzo; otras tres adelantaron la fecha; compromiso de 190 días
+FUENTE19|La Nacion
+NOTICIA20|La difícil tarea de construir la competitividad metro a metro en la agroindustria
+DETALLE20|El avance de los proyectos de ley sobre biocombustibles y cabotaje pone en primer plano la necesidad de impulsar el desarrollo de los mercdos y bajar costos a la producción
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
