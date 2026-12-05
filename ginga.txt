@@ -1,34 +1,34 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 14:25:34
+ACTUALIZADO|2026-12-05 14:31:04
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Volar un dron en la Argentina: qué permisos pide la ANAC, dónde está prohibido y de cuánto s...
-DETALLE1|La normativa distingue tres categorías de operación según el riesgo y las características del vuelo
+NOTICIA1|Un hombre y su hija de 14 años murieron tras un choque entre dos autos en Santiago del Estero
+DETALLE1|Ocurrió en el kilómetro 1035 de la ruta nacional 157; ambos vehículos impactaron de frente
 FUENTE1|La Nacion
-NOTICIA2|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE2|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+NOTICIA2|Volar un dron en la Argentina: qué permisos pide la ANAC, dónde está prohibido y de cuánto s...
+DETALLE2|La normativa distingue tres categorías de operación según el riesgo y las características del vuelo
 FUENTE2|La Nacion
-NOTICIA3|Qué ver en Netflix: las mejores series y películas para ver este fin de semana XL
-DETALLE3|La plataforma ya tiene listo el ranking del contenido más visto por los suscriptores de Argentina para que elegir qué ver no se convierta en un dolor de cabeza
+NOTICIA3|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE3|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE3|La Nacion
-NOTICIA4|La central de Zaporizhzhia recuperó el suministro externo tras una tregua entre Rusia y Ucra...
-DETALLE4|La instalación volvió a conectarse a la red luego de que técnicos repararan la línea Ferosplavna-1, dañada en la zona de combate, bajo supervisión del organismo nuclear de Naciones Unidas
-FUENTE4|Infobae Mundo
-NOTICIA5|Tres recetas frescas y originales para la mesa de Navidad: entrada, plato principal y postre
-DETALLE5|Desde un pionono de jamón y queso hasta una versión navideña del tiramisú, el paso a paso de cada preparación para sorprender a los invitados
-FUENTE5|La Nacion
-NOTICIA6|Tensión en Líbano: el jefe terrorista de Hezbollah amenazó al Gobierno con mantener las prot...
-DETALLE6|Naim Qassem afirmó que el movimiento mantendrá sentadas, marchas y otras acciones hasta que Beirut revoque la derivación judicial de la causa por el cargamento de explosivos interceptado en Dahr el Baydar
-FUENTE6|Infobae Mundo
-NOTICIA7|Argentina Sub 17 vs. España Sub 17, por el Mundial 2026: día, horario, TV y cómo ver online
-DETALLE7|El encuentro de cuartos de final está programado para este lunes a las 13 (horario argentino) en la cancha 2 del complejo Aspire Zone de Doha
-FUENTE7|La Nacion
-NOTICIA8|“El sentido de la vida”. Capital Humano autorizó la transferencia de fondos y se hará en Tuc...
-DETALLE8|Fuentes oficiales y el rector de Universidad Nacional de Tucumán confirmaron que el evento se realizará el 10 y el 11 en Horco Molle; el dinero llegaría la semana próxima
+NOTICIA4|Qué ver en Netflix: las mejores series y películas para ver este fin de semana XL
+DETALLE4|La plataforma ya tiene listo el ranking del contenido más visto por los suscriptores de Argentina para que elegir qué ver no se convierta en un dolor de cabeza
+FUENTE4|La Nacion
+NOTICIA5|La central de Zaporizhzhia recuperó el suministro externo tras una tregua entre Rusia y Ucra...
+DETALLE5|La instalación volvió a conectarse a la red luego de que técnicos repararan la línea Ferosplavna-1, dañada en la zona de combate, bajo supervisión del organismo nuclear de Naciones Unidas
+FUENTE5|Infobae Mundo
+NOTICIA6|Tres recetas frescas y originales para la mesa de Navidad: entrada, plato principal y postre
+DETALLE6|Desde un pionono de jamón y queso hasta una versión navideña del tiramisú, el paso a paso de cada preparación para sorprender a los invitados
+FUENTE6|La Nacion
+NOTICIA7|Tensión en Líbano: el jefe terrorista de Hezbollah amenazó al Gobierno con mantener las prot...
+DETALLE7|Naim Qassem afirmó que el movimiento mantendrá sentadas, marchas y otras acciones hasta que Beirut revoque la derivación judicial de la causa por el cargamento de explosivos interceptado en Dahr el Baydar
+FUENTE7|Infobae Mundo
+NOTICIA8|Argentina Sub 17 vs. España Sub 17, por el Mundial 2026: día, horario, TV y cómo ver online
+DETALLE8|El encuentro de cuartos de final está programado para este lunes a las 13 (horario argentino) en la cancha 2 del complejo Aspire Zone de Doha
 FUENTE8|La Nacion
-NOTICIA9|Un hombre y su hija de 14 años murieron tras un choque entre dos autos en Santiago del Estero
-DETALLE9|Ocurrió en el kilómetro 1035 de la ruta nacional 157; ambos vehículos impactaron de frente
+NOTICIA9|“El sentido de la vida”. Capital Humano autorizó la transferencia de fondos y se hará en Tuc...
+DETALLE9|Fuentes oficiales y el rector de Universidad Nacional de Tucumán confirmaron que el evento se realizará el 10 y el 11 en Horco Molle; el dinero llegaría la semana próxima
 FUENTE9|La Nacion
 NOTICIA10|Los hinchas del Manchester United bloquearon la salida del plantel y Mauricio Pochettino int...
 DETALLE10|Los incidentes en el centro de entrenamiento de Manchester obligaron a retrasar el partido ante Coventry City por la Premier League
