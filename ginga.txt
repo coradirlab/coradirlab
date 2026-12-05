@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 16:31:04
+ACTUALIZADO|2026-12-05 16:35:35
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE1|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+NOTICIA1|El Ejército de Estados Unidos ejecutó por fusilamiento a Nidal Hasan, el autor de la masacre...
+DETALLE1|Fue condenado a muerte en 2013 por asesinar a 13 personas en un ataque contra soldados que se preparaban para desplegarse en Afganistán; la ejecución se realizó ante familiares de las víctimas y sobrevivientes del tiroteo
 FUENTE1|La Nacion
-NOTICIA2|Quién es Paloma Cuevas, la mujer que inspiró el nuevo tema de Luis Miguel
-DETALLE2|La empresaria española ocupa el centro de la escena tras el lanzamiento de la balada “Mi Gran Amor”; su vínculo con el cantante trasciende décadas de historia compartida
+NOTICIA2|Manchester United goleó tras la protesta de los hinchas en la previa y Mauricio Pochettino l...
+DETALLE2|El equipo del entrenador argentino se impuso por 3-1 en Old Trafford, en una jornada que comenzó con incidentes y obligó a retrasar 95 minutos el inicio del partido
 FUENTE2|La Nacion
-NOTICIA3|El picante comentario de Verstappen a Colapinto por su presencia en la despedida de Tévez: “...
-DETALLE3|El piloto argentino de la Fórmula 1 bromeó sobre su participación en el partido que se llevará adelante en la Bombonera
-FUENTE3|La Nacion
-NOTICIA4|El canciller iraní reconoció que en su país “existe un debate” sobre si hay que cambiar la d...
-DETALLE4|Abbas Araqchi reconoció en el Foro de Doha que pertenecer al Tratado de No Proliferación no protegió las instalaciones atómicas iraníes, por lo que Teherán evalúa si su política nuclear sigue respondiendo a sus necesidades de seguridad
-FUENTE4|Infobae Mundo
-NOTICIA5|Los hinchas del Manchester United bloquearon la salida del plantel y Mauricio Pochettino int...
-DETALLE5|Los incidentes en el centro de entrenamiento de Manchester obligaron a retrasar el partido ante Coventry City por la Premier League, que terminó en victoria 3-1 para los Red Devils
+NOTICIA3|Inglaterra propone excluir tres clásicos de la literatura de sus exámenes escolares
+DETALLE3|La reforma educativa establece 1960 como nueva fecha de referencia y busca ampliar la diversidad de autores, tras años de predominio de unas pocas obras
+FUENTE3|Infobae Mundo
+NOTICIA4|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE4|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+FUENTE4|La Nacion
+NOTICIA5|Quién es Paloma Cuevas, la mujer que inspiró el nuevo tema de Luis Miguel
+DETALLE5|La empresaria española ocupa el centro de la escena tras el lanzamiento de la balada “Mi Gran Amor”; su vínculo con el cantante trasciende décadas de historia compartida
 FUENTE5|La Nacion
-NOTICIA6|Manchester United goleó tras la protesta de los hinchas en la previa y Pochettino logró su p...
-DETALLE6|El equipo del entrenador argentino se impuso por 3-1 en Old Trafford, en una jornada que comenzó con incidentes y obligó a retrasar 95 minutos el inicio del partido
+NOTICIA6|El picante comentario de Verstappen a Colapinto por su presencia en la despedida de Tévez: “...
+DETALLE6|El piloto argentino de la Fórmula 1 bromeó sobre su participación en el partido que se llevará adelante en la Bombonera
 FUENTE6|La Nacion
-NOTICIA7|Reid Wiseman, astronauta de Artemis II: “Es absolutamente surrealista, no hay palabras para ...
-DETALLE7|El astronauta de la NASA encabezó el primer vuelo tripulado en torno a la Luna en más de cinco décadas y relató el impacto de observar la cara oculta del satélite y la Tierra desde el espacio profundo
-FUENTE7|La Nacion
-NOTICIA8|Diego Simeone se defendió tras la polémica por sus declaraciones luego de perder con Barcelona
-DETALLE8|El entrenador se enfoca en el partido del domingo con Betis por la Liga de España; el miércoles había generado revuelo al referirse a la diferencia con el plantel culé
+NOTICIA7|El canciller iraní reconoció que en su país “existe un debate” sobre si hay que cambiar la d...
+DETALLE7|Abbas Araqchi reconoció en el Foro de Doha que pertenecer al Tratado de No Proliferación no protegió las instalaciones atómicas iraníes, por lo que Teherán evalúa si su política nuclear sigue respondiendo a sus necesidades de seguridad
+FUENTE7|Infobae Mundo
+NOTICIA8|Los hinchas del Manchester United bloquearon la salida del plantel y Mauricio Pochettino int...
+DETALLE8|Los incidentes en el centro de entrenamiento de Manchester obligaron a retrasar el partido ante Coventry City por la Premier League, que terminó en victoria 3-1 para los Red Devils
 FUENTE8|La Nacion
-NOTICIA9|Los Pumas 7s aplastaron a Australia y siguen en carrera por el título en Ciudad del Cabo
-DETALLE9|La selección argentina se impuso por 40-12 en el duelo que llevaría al ganador a las semifinales
+NOTICIA9|Reid Wiseman, astronauta de Artemis II: “Es absolutamente surrealista, no hay palabras para ...
+DETALLE9|El astronauta de la NASA encabezó el primer vuelo tripulado en torno a la Luna en más de cinco décadas y relató el impacto de observar la cara oculta del satélite y la Tierra desde el espacio profundo
 FUENTE9|La Nacion
-NOTICIA10|Un joven fue asesinado de 10 puñaladas en Bariloche a la salida de una reunión familiar
-DETALLE10|El episodio ocurrió por la noche en el barrio 2 de Abril; el agresor fue identificado, cuenta con antecedentes y es intensamente buscado
+NOTICIA10|Diego Simeone se defendió tras la polémica por sus declaraciones luego de perder con Barcelona
+DETALLE10|El entrenador se enfoca en el partido del domingo con Betis por la Liga de España; el miércoles había generado revuelo al referirse a la diferencia con el plantel culé
 FUENTE10|La Nacion
-NOTICIA11|Una banda con base en Dubái, un narco albanés, 105 kilos de cocaína y otros secretos del Ope...
-DETALLE11|Tras seis meses de investigación, el juez federal Adrián González Charvay y detectives de la Policía Federal Argentina (PFA) detuvieron a seis sospechosos
+NOTICIA11|Los Pumas 7s aplastaron a Australia y siguen en carrera por el título en Ciudad del Cabo
+DETALLE11|La selección argentina se impuso por 40-12 en el duelo que llevaría al ganador a las semifinales
 FUENTE11|La Nacion
-NOTICIA12|Un grupo separatista asaltó una mina de oro y asesinó a ocho trabajadores que mantenía secue...
-DETALLE12|El Gobierno paquistaní confirmó que entre las víctimas había un australiano, dos sudafricanos y cinco nacionales
-FUENTE12|Infobae Mundo
-NOTICIA13|Es un prodigio académico, fue detenida por el ICE y Princeton le pagó el abogado, ahora un j...
-DETALLE13|Eva Yi Xie, doctoranda de Princeton detenida por el ICE, debe ser liberada por orden del juez Anthony Trenga: qué dijo el fallo y qué sostiene el DHS
+NOTICIA12|Un joven fue asesinado de 10 puñaladas en Bariloche a la salida de una reunión familiar
+DETALLE12|El episodio ocurrió por la noche en el barrio 2 de Abril; el agresor fue identificado, cuenta con antecedentes y es intensamente buscado
+FUENTE12|La Nacion
+NOTICIA13|Una banda con base en Dubái, un narco albanés, 105 kilos de cocaína y otros secretos del Ope...
+DETALLE13|Tras seis meses de investigación, el juez federal Adrián González Charvay y detectives de la Policía Federal Argentina (PFA) detuvieron a seis sospechosos
 FUENTE13|La Nacion
-NOTICIA14|El truco del maquillador Roberto Siguero para después de los 60: “Evitaría los acabados en p...
-DETALLE14|El maquillador oficial de Lancôme España explicó qué texturas conviene elegir y qué errores evitar alrededor de los labios para no marcar las líneas de expresión
-FUENTE14|La Nacion
-NOTICIA15|Teto Medina: la enfermedad que lo sacudió, su pasado de modelo y su nueva oportunidad en el ...
-DETALLE15|En una charla con LA NACION, el conductor cuenta cómo recibió su diagnóstico de cáncer y habla sobre su otra profesión, operador socioterapeútico
+NOTICIA14|Un grupo separatista asaltó una mina de oro y asesinó a ocho trabajadores que mantenía secue...
+DETALLE14|El Gobierno paquistaní confirmó que entre las víctimas había un australiano, dos sudafricanos y cinco nacionales
+FUENTE14|Infobae Mundo
+NOTICIA15|Es un prodigio académico, fue detenida por el ICE y Princeton le pagó el abogado, ahora un j...
+DETALLE15|Eva Yi Xie, doctoranda de Princeton detenida por el ICE, debe ser liberada por orden del juez Anthony Trenga: qué dijo el fallo y qué sostiene el DHS
 FUENTE15|La Nacion
-NOTICIA16|River busca la final y Ponzio necesita de los 9: se juega su gran carta en la última cita en...
-DETALLE16|La despedida de su casa de este doloroso y crítico 2026 marcará su destino; este domingo, ante Independiente, las semifinales del Clausura
+NOTICIA16|El truco del maquillador Roberto Siguero para después de los 60: “Evitaría los acabados en p...
+DETALLE16|El maquillador oficial de Lancôme España explicó qué texturas conviene elegir y qué errores evitar alrededor de los labios para no marcar las líneas de expresión
 FUENTE16|La Nacion
-NOTICIA17|Faustino Oro, imparable, le ganó a Mareco y lleva cinco sobre cinco: veo en su juego a un fu...
-DETALLE17|En la partida de la quinta ronda del campeonato argentino que se está desarrollando en La Plata, este sábado se podía tomar un descanso, pero en su personalidad sólo existe ganar
+NOTICIA17|Teto Medina: la enfermedad que lo sacudió, su pasado de modelo y su nueva oportunidad en el ...
+DETALLE17|En una charla con LA NACION, el conductor cuenta cómo recibió su diagnóstico de cáncer y habla sobre su otra profesión, operador socioterapeútico
 FUENTE17|La Nacion
-NOTICIA18|Barcelona vs Celta de Vigo, por la Liga de España EN VIVO: a qué hora juegan, formaciones y ...
-DETALLE18|Juegan en el Camp Nou desde las 17 por la fecha 15 del campeonato español. Lamine Yamal no estará en el equipo de Flick por una lesión. Por ESPN.
-FUENTE18|Clarin
-NOTICIA19|Fórmula 1: Isack Hadjar, el volcánico francés que bajó dos cambios en la vida para acelerar ...
-DETALLE19|El novato piloto de Red Bull marcó la pole en Abu Dabi, derrotando al multicampeón Max Verstappen (4º) y a los dos Mercedes de Antonelli y Russell en la clasificación para el GP de Abu Dhabi, el último del año
+NOTICIA18|River busca la final y Ponzio necesita de los 9: se juega su gran carta en la última cita en...
+DETALLE18|La despedida de su casa de este doloroso y crítico 2026 marcará su destino; este domingo, ante Independiente, las semifinales del Clausura
+FUENTE18|La Nacion
+NOTICIA19|Faustino Oro, imparable, le ganó a Mareco y lleva cinco sobre cinco: veo en su juego a un fu...
+DETALLE19|En la partida de la quinta ronda del campeonato argentino que se está desarrollando en La Plata, este sábado se podía tomar un descanso, pero en su personalidad sólo existe ganar
 FUENTE19|La Nacion
-NOTICIA20|El paseo familiar de Alexis Mac Allister y Ailén Cova por Chesire: “Alguien no siguió el dre...
-DETALLE20|El futbolista y su pareja disfrutaron de un momento distendido en su residencia inglesa; la diseñadora de indumentaria compartió una divertida observación sobre el vestuario de la pequeña Alaia
-FUENTE20|La Nacion
+NOTICIA20|Barcelona vs Celta de Vigo, por la Liga de España EN VIVO: a qué hora juegan, formaciones y ...
+DETALLE20|Juegan en el Camp Nou desde las 17 por la fecha 15 del campeonato español. Lamine Yamal no estará en el equipo de Flick por una lesión. Por ESPN.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
