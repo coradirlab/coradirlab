@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 00:45:44
+ACTUALIZADO|2026-12-05 00:50:44
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Aumenta el Seguro Social en Nueva York: confirman el pago que se aplicará a los jubilados de...
@@ -39,13 +39,13 @@ FUENTE11|La Nacion
 NOTICIA12|Vacunatorio VIP: a confesión de parte…
 DETALLE12|La declaración del periodista Verbitsky confirma la escandalosa asignación de dosis a amigos del poder durante el gobierno de Alberto Fernández
 FUENTE12|La Nacion
-NOTICIA13|Agroquímicos y el costo de restricciones sin sustento
-DETALLE13|
+NOTICIA13|Milei, el peronismo y el Sísifo argentino
+DETALLE13|Pese a las críticas de la oposición y a que la desaprobación al Gobierno permanece en niveles altos, hay una parte importante de la sociedad en la que parece primar la idea de que no se debe desperdiciar el sacrificio realizado en los últimos tres años y comenzar todo de nuevo, como el personaje de la mitología griega
 FUENTE13|La Nacion
-NOTICIA14|Milei, el peronismo y el Sísifo argentino
-DETALLE14|Pese a las críticas de la oposición y a que la desaprobación al Gobierno permanece en niveles altos, hay una parte importante de la sociedad en la que parece primar la idea de que no se debe desperdiciar el sacrificio realizado en los últimos tres años y comenzar todo de nuevo, como el personaje de la mitología griega
+NOTICIA14|Cartas sábado: Mirar para adelante, costo, diagnósticos de VIH
+DETALLE14|
 FUENTE14|La Nacion
-NOTICIA15|Cartas sábado: Mirar para adelante, costo, diagnósticos de VIH
+NOTICIA15|Agroquímicos y el costo de restricciones sin sustento
 DETALLE15|
 FUENTE15|La Nacion
 NOTICIA16|La deuda moral de quienes promovieron las apuestas
