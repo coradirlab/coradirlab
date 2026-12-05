@@ -1,22 +1,22 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 23:05:34
+ACTUALIZADO|2026-12-04 23:10:45
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Estrés crónico: qué es, cómo afecta al cuerpo y por qué puede pasar inadvertido
-DETALLE1|El especialista advirtió en LN+ sobre el impacto del estrés sostenido en el organismo, explicó cómo afecta al corazón y señaló que puede duplicar el riesgo de infarto
+NOTICIA1|Javier Milei sostuvo que no tolerará “vetos” a su acuerdo comercial con Donald Trump
+DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|La frase de Séneca que invita a repensar el significado de la suerte
-DETALLE2|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
+NOTICIA2|Estrés crónico: qué es, cómo afecta al cuerpo y por qué puede pasar inadvertido
+DETALLE2|El especialista advirtió en LN+ sobre el impacto del estrés sostenido en el organismo, explicó cómo afecta al corazón y señaló que puede duplicar el riesgo de infarto
 FUENTE2|La Nacion
-NOTICIA3|Esteban Lamothe y Débora Nishimoto se casaron: quiénes estuvieron en la boda y la imagen del...
-DETALLE3|El actor y la actriz, que se conocieron en las grabaciones de Envidiosa, fueron los protagonistas de una romántica noche
+NOTICIA3|La frase de Séneca que invita a repensar el significado de la suerte
+DETALLE3|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
 FUENTE3|La Nacion
-NOTICIA4|Bill Gates publicó una carta con siete medidas para usar la inteligencia artificial de maner...
-DETALLE4|El cofundador de Microsoft hizo la presentación ante el Congreso de Estados Unidos; “pongámosla al servicio de las personas y protejamos a los niños”, alentó el magnate norteamericano
+NOTICIA4|Esteban Lamothe y Débora Nishimoto se casaron: quiénes estuvieron en la boda y la imagen del...
+DETALLE4|El actor y la actriz, que se conocieron en las grabaciones de Envidiosa, fueron los protagonistas de una romántica noche
 FUENTE4|La Nacion
-NOTICIA5|Javier Milei y sus medidas, en vivo: el mandatario sostuvo que no tolerará “vetos” a su acue...
-DETALLE5|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA5|Bill Gates publicó una carta con siete medidas para usar la inteligencia artificial de maner...
+DETALLE5|El cofundador de Microsoft hizo la presentación ante el Congreso de Estados Unidos; “pongámosla al servicio de las personas y protejamos a los niños”, alentó el magnate norteamericano
 FUENTE5|La Nacion
 NOTICIA6|Operación Metro Surge: el modus operandi del ICE con los migrantes que terminó en deportació...
 DETALLE6|Operación Metro Surge: una investigación revela cómo el ICE aisló a los inmigrantes detenidos en Minnesota y, según testimonios, los presionó para irse
