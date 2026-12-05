@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 09:25:34
+ACTUALIZADO|2026-12-05 09:31:05
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La UE condenó la nueva ola de ataques rusos contra civiles ucranianos y advirtió que podrían...
-DETALLE1|La alta representante Kaja Kallas calificó la ofensiva de indiscriminada y deliberada, y afirmó que Moscú “busca aterrorizar a la población”, cortar servicios esenciales y generar una crisis humanitaria durante el invierno
-FUENTE1|Infobae Mundo
-NOTICIA2|Colapinto quedó 13º en la última práctica libre del Gran Premio de Abu Dhabi y se prepara pa...
-DETALLE2|El argentino realizó la tercera práctica en la última fecha de la temporada 2026 de la Fórmula 1; a las 11, la clasificación
+NOTICIA1|A un mes de la cinematográfica fuga, buscan al exterrorista italiano Leonardo Bertulazzi en ...
+DETALLE1|Detectives de la Policía Federal Argentina (PFA) hicieron un allanamiento en un complejo turístico en procura de pistas sobre el prófugo
+FUENTE1|La Nacion
+NOTICIA2|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE2|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE2|La Nacion
-NOTICIA3|En medio de la crisis económica, el régimen de Irán dijo que no cederá ante la presión de EE...
-DETALLE3|El mandatario rechazó los reportes sobre la falta de recursos, pese a que el índice interanual llegó al 91% en noviembre, según datos oficiales
-FUENTE3|Infobae Mundo
-NOTICIA4|Irán apunta a EE.UU. tras el choque del caza F-16 en el estrecho de Ormuz y dice que se debi...
-DETALLE4|Un portavoz del Ejército afirmó que el incidente fue un error operativo y a una identificación errónea por parte del Centcom
+NOTICIA3|Agostina Hein, descomunal en el Mundial de Beijing: ganó la medalla de bronce en 400 combina...
+DETALLE3|La nadadora de Campana se subió al podio y le dio a la Argentina el primer podio en esta competencia tras 20 años
+FUENTE3|La Nacion
+NOTICIA4|Colapinto quedó 13º en la última práctica libre del Gran Premio de Abu Dhabi y se prepara pa...
+DETALLE4|El argentino realizó la tercera práctica en la última fecha de la temporada 2026 de la Fórmula 1; a las 11, la clasificación
 FUENTE4|La Nacion
-NOTICIA5|Cuánto cuesta el pan dulce de Artiaga, uno de los más emblemáticos de Buenos Aires
-DETALLE5|La panadería porteña ofrece a la venta sus productos tradicionales para la Navidad con diferentes precios y sabores; en diálogo con LA NACION su dueño dio detalles al respecto
-FUENTE5|La Nacion
-NOTICIA6|Hay alerta amarilla por tormentas, vientos y calor extremo para este sábado 5 de diciembre: ...
-DETALLE6|El SMN informó que se esperan importantes lluvias en el norte del país; en el AMBA, la máxima será de 30°C
-FUENTE6|La Nacion
-NOTICIA7|El jefe del DHS ordena revocar miles de licencias de conducir a inmigrantes de California, I...
-DETALLE7|Licencias de conducir comerciales: el DHS afirma que 5188 personas salieron de las rutas y pide a estados santuario revocarlas; qué se sabe de la cifra
+NOTICIA5|La UE condenó la nueva ola de ataques rusos contra civiles ucranianos y advirtió que podrían...
+DETALLE5|La alta representante Kaja Kallas calificó la ofensiva de indiscriminada y deliberada, y afirmó que Moscú “busca aterrorizar a la población”, cortar servicios esenciales y generar una crisis humanitaria durante el invierno
+FUENTE5|Infobae Mundo
+NOTICIA6|En medio de la crisis económica, el régimen de Irán dijo que no cederá ante la presión de EE...
+DETALLE6|El mandatario rechazó los reportes sobre la falta de recursos, pese a que el índice interanual llegó al 91% en noviembre, según datos oficiales
+FUENTE6|Infobae Mundo
+NOTICIA7|Irán apunta a EE.UU. tras el choque del caza F-16 en el estrecho de Ormuz y dice que se debi...
+DETALLE7|Un portavoz del Ejército afirmó que el incidente fue un error operativo y a una identificación errónea por parte del Centcom
 FUENTE7|La Nacion
-NOTICIA8|Quién es el piloto que lanzó panfletos desde una avioneta en La Habana con mensajes políticos
-DETALLE8|Se llama Steven Edwin Mylrea, tiene 37 y que llevaba consigo un pasaporte canadiense; a bordo iba su perro
+NOTICIA8|Cuánto cuesta el pan dulce de Artiaga, uno de los más emblemáticos de Buenos Aires
+DETALLE8|La panadería porteña ofrece a la venta sus productos tradicionales para la Navidad con diferentes precios y sabores; en diálogo con LA NACION su dueño dio detalles al respecto
 FUENTE8|La Nacion
-NOTICIA9|Giuliano Simeone: “Soy muy terco y persigo paredes hasta tirarlas abajo”
-DETALLE9|El singular trabajo físico y mental del jugador de Atlético de Madrid para trascender al apellido Simeone; la final del Mundial 2026 desde otra óptica y el impacto de Messi en su vida
+NOTICIA9|Hay alerta amarilla por tormentas, vientos y calor extremo para este sábado 5 de diciembre: ...
+DETALLE9|El SMN informó que se esperan importantes lluvias en el norte del país; en el AMBA, la máxima será de 30°C
 FUENTE9|La Nacion
-NOTICIA10|Un segundo buque cisterna sufrió el impacto de un proyectil en plena escalada de ataques cer...
-DETALLE10|La UKMTO señaló que las llamas fueron extinguidas y pidió a los navegantes elevar la vigilancia mientras indaga el origen del misil
-FUENTE10|Infobae Mundo
-NOTICIA11|Las tropas de Putin lanzaron un nuevo ataque masivo contra la población ucraniana: al menos ...
-DETALLE11|El presidente Zelensky afirmó que las defensas derribaron todos los proyectiles de crucero y la mayoría de las aeronaves no tripuladas, pero señaló que las armas más sofisticadas siguen siendo difíciles de contrarrestar
-FUENTE11|Infobae Mundo
-NOTICIA12|A un mes de la cinematográfica fuga, buscan al exterrorista italiano Leonardo Bertulazzi en ...
-DETALLE12|Detectives de la Policía Federal Argentina (PFA) hicieron un allanamiento en un complejo turístico en procura de pistas sobre el prófugo
+NOTICIA10|El jefe del DHS ordena revocar miles de licencias de conducir a inmigrantes de California, I...
+DETALLE10|Licencias de conducir comerciales: el DHS afirma que 5188 personas salieron de las rutas y pide a estados santuario revocarlas; qué se sabe de la cifra
+FUENTE10|La Nacion
+NOTICIA11|Quién es el piloto que lanzó panfletos desde una avioneta en La Habana con mensajes políticos
+DETALLE11|Se llama Steven Edwin Mylrea, tiene 37 y que llevaba consigo un pasaporte canadiense; a bordo iba su perro
+FUENTE11|La Nacion
+NOTICIA12|Giuliano Simeone: “Soy muy terco y persigo paredes hasta tirarlas abajo”
+DETALLE12|El singular trabajo físico y mental del jugador de Atlético de Madrid para trascender al apellido Simeone; la final del Mundial 2026 desde otra óptica y el impacto de Messi en su vida
 FUENTE12|La Nacion
-NOTICIA13|El dólar tiene poco margen para seguir subiendo este año y seguiría calmo en el arranque de ...
-DETALLE13|Sorpresivamente, la estimación del mercado ve un valor menor al que ya alcanzó el billete; la inflación seguiría en los niveles actuales y a la actividad le costará repuntar: 0,6% en 2026
-FUENTE13|La Nacion
-NOTICIA14|El Niño, a medias: las lluvias en la principal zona productiva no fueron las esperadas y hay...
-DETALLE14|Según la Bolsa de Comercio de Rosario, el 90% de la región núcleo tiene reservas de agua entre regulares y escasas; productores bonaerenses advierten sobre los primeros síntomas de estrés hídrico y atrasos en la implantación de soja de segunda
-FUENTE14|La Nacion
-NOTICIA15|Día Mundial del Suelo: se pierden 4,5 millones de hectáreas por año a raíz de la degradación
-DETALLE15|El 33% de la tierra productiva a escala global se encuentra degradada, según las estimaciones de la FAO
+NOTICIA13|Un segundo buque cisterna sufrió el impacto de un proyectil en plena escalada de ataques cer...
+DETALLE13|La UKMTO señaló que las llamas fueron extinguidas y pidió a los navegantes elevar la vigilancia mientras indaga el origen del misil
+FUENTE13|Infobae Mundo
+NOTICIA14|Las tropas de Putin lanzaron un nuevo ataque masivo contra la población ucraniana: al menos ...
+DETALLE14|El presidente Zelensky afirmó que las defensas derribaron todos los proyectiles de crucero y la mayoría de las aeronaves no tripuladas, pero señaló que las armas más sofisticadas siguen siendo difíciles de contrarrestar
+FUENTE14|Infobae Mundo
+NOTICIA15|El dólar tiene poco margen para seguir subiendo este año y seguiría calmo en el arranque de ...
+DETALLE15|Sorpresivamente, la estimación del mercado ve un valor menor al que ya alcanzó el billete; la inflación seguiría en los niveles actuales y a la actividad le costará repuntar: 0,6% en 2026
 FUENTE15|La Nacion
-NOTICIA16|Efemérides del 5 de diciembre: ¿qué pasó un día como hoy?
-DETALLE16|En la jornada se recuerda un nuevo aniversario de la muerte de Nelson Mandela, entre otros eventos asociados a la fecha
+NOTICIA16|El Niño, a medias: las lluvias en la principal zona productiva no fueron las esperadas y hay...
+DETALLE16|Según la Bolsa de Comercio de Rosario, el 90% de la región núcleo tiene reservas de agua entre regulares y escasas; productores bonaerenses advierten sobre los primeros síntomas de estrés hídrico y atrasos en la implantación de soja de segunda
 FUENTE16|La Nacion
-NOTICIA17|Dólar CCL hoy: a cuánto cotiza este sábado 05 de diciembre
-DETALLE17|Mirá la cotización para la compra y venta del dólar CCL hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
-FUENTE17|Clarin
-NOTICIA18|Dólar tarjeta hoy: a cuánto cotiza este sábado 05 de diciembre
-DETALLE18|Mirá la cotización para la compra y venta del dólar tarjeta hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
-FUENTE18|Clarin
-NOTICIA19|Dólar MEP hoy: a cuánto cotiza este sábado 05 de diciembre
-DETALLE19|Mirá la cotización para la compra y venta del dólar MEP hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
+NOTICIA17|Día Mundial del Suelo: se pierden 4,5 millones de hectáreas por año a raíz de la degradación
+DETALLE17|El 33% de la tierra productiva a escala global se encuentra degradada, según las estimaciones de la FAO
+FUENTE17|La Nacion
+NOTICIA18|Efemérides del 5 de diciembre: ¿qué pasó un día como hoy?
+DETALLE18|En la jornada se recuerda un nuevo aniversario de la muerte de Nelson Mandela, entre otros eventos asociados a la fecha
+FUENTE18|La Nacion
+NOTICIA19|Dólar CCL hoy: a cuánto cotiza este sábado 05 de diciembre
+DETALLE19|Mirá la cotización para la compra y venta del dólar CCL hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
 FUENTE19|Clarin
-NOTICIA20|Les dio un bono de $1,5 millones a sus empleados y planea llevarlos al Caribe con sus familias
-DETALLE20|Fabián Macías, dueño de una empresa agropecuaria familiar en Córdoba, entrega premios económicos a sus trabajadores desde hace más de una década; en 2017 incorporó los viajes al exterior con todos los gastos pagos y ahora evalúa una estadía en Aruba; desde 2023 es intendente por el oficialismo provincial
-FUENTE20|La Nacion
+NOTICIA20|Dólar tarjeta hoy: a cuánto cotiza este sábado 05 de diciembre
+DETALLE20|Mirá la cotización para la compra y venta del dólar tarjeta hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
