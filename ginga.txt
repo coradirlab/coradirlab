@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 07:15:50
+ACTUALIZADO|2026-12-05 07:20:46
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Les dio un bono de $1,5 millones a sus empleados y planea llevarlos al Caribe con sus familias
-DETALLE1|Fabián Macías, dueño de una empresa agropecuaria familiar en Córdoba, entrega premios económicos a sus trabajadores desde hace más de una década; en 2017 incorporó los viajes al exterior con todos los gastos pagos y ahora evalúa una estadía en Aruba; desde 2023 es intendente por el oficialismo provincial
+NOTICIA1|Cuánto cuesta el pan dulce de Artiaga, uno de los más emblemáticos de Buenos Aires
+DETALLE1|La panadería porteña ofrece a la venta sus productos tradicionales para la Navidad con diferentes precios y sabores; en diálogo con LA NACION su dueño dio detalles al respecto
 FUENTE1|La Nacion
-NOTICIA2|Se retira de la Argentina: la multinacional inglesa Finlays vendió su exportadora de té a un...
-DETALLE2|Browns Investment pagó 15 millones de dólares y tomó posesión de establecimientos y más de 2000 hectáreas de plantaciones
+NOTICIA2|Efemérides del 5 de diciembre: ¿qué pasó un día como hoy?
+DETALLE2|En la jornada se recuerda un nuevo aniversario de la muerte de Nelson Mandela, entre otros eventos asociados a la fecha
 FUENTE2|La Nacion
-NOTICIA3|Empezó con 12 gallinas y es un imperio: el segundo mayor grupo avícola del país compró la em...
-DETALLE3|Las Camelias adquirió Fepasa, la firma entrerriana que estaba en manos de la familia de Marcos Ligato; con la operación pasa a representar casi el 13% de la faena nacional
+NOTICIA3|Les dio un bono de $1,5 millones a sus empleados y planea llevarlos al Caribe con sus familias
+DETALLE3|Fabián Macías, dueño de una empresa agropecuaria familiar en Córdoba, entrega premios económicos a sus trabajadores desde hace más de una década; en 2017 incorporó los viajes al exterior con todos los gastos pagos y ahora evalúa una estadía en Aruba; desde 2023 es intendente por el oficialismo provincial
 FUENTE3|La Nacion
-NOTICIA4|Dólar hoy y dólar blue hoy: a cuánto cotiza este sábado 5 de diciembre
-DETALLE4|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
+NOTICIA4|Se retira de la Argentina: la multinacional inglesa Finlays vendió su exportadora de té a un...
+DETALLE4|Browns Investment pagó 15 millones de dólares y tomó posesión de establecimientos y más de 2000 hectáreas de plantaciones
 FUENTE4|La Nacion
-NOTICIA5|Comienza a afianzarse un nuevo modelo para la ganadería argentina
-DETALLE5|El consultor Víctor Tonelli sostiene que hay un ciclo de crecimiento de la demanda “como nunca vimos”
+NOTICIA5|Empezó con 12 gallinas y es un imperio: el segundo mayor grupo avícola del país compró la em...
+DETALLE5|Las Camelias adquirió Fepasa, la firma entrerriana que estaba en manos de la familia de Marcos Ligato; con la operación pasa a representar casi el 13% de la faena nacional
 FUENTE5|La Nacion
-NOTICIA6|Los “dibujitos” que sostienen a Hollywood
-DETALLE6|Mientras varias superproducciones de acción real acumulan pérdidas, la animación encadena éxitos de taquilla, domina el streaming y multiplica ingresos con licencias, juguetes y parques. El fenómeno ya no depende solo de Disney: China, Japón y Netflix impulsan una nueva edad de oro del género.
+NOTICIA6|Dólar hoy y dólar blue hoy: a cuánto cotiza este sábado 5 de diciembre
+DETALLE6|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
 FUENTE6|La Nacion
-NOTICIA7|Las finanzas perdieron dos colosos en 2026: Alan Greenspan y Warrent Buffet
-DETALLE7|Economía de No Ficción. Fueron dos sabios de la economía y las finanzas. Ambos sentían curiosidad por los datos, su procesamiento y sus análisis. No siempre acertaron y lo aceptaban.
-FUENTE7|Clarin
-NOTICIA8|Más respuestas, menos conexión humana
-DETALLE8|En el ámbito laboral, la nueva tecnología ofrece respuestas inmediatas y sin juicios, pero su uso creciente como fuente de apoyo también puede debilitar los vínculos laborales
+NOTICIA7|Comienza a afianzarse un nuevo modelo para la ganadería argentina
+DETALLE7|El consultor Víctor Tonelli sostiene que hay un ciclo de crecimiento de la demanda “como nunca vimos”
+FUENTE7|La Nacion
+NOTICIA8|Los “dibujitos” que sostienen a Hollywood
+DETALLE8|Mientras varias superproducciones de acción real acumulan pérdidas, la animación encadena éxitos de taquilla, domina el streaming y multiplica ingresos con licencias, juguetes y parques. El fenómeno ya no depende solo de Disney: China, Japón y Netflix impulsan una nueva edad de oro del género.
 FUENTE8|La Nacion
-NOTICIA9|Buscan prohibir las franquicias inmobiliarias en la provincia de Buenos Aires
-DETALLE9|El proyecto de ley ya obtuvo media sanción en la Cámara de Diputados bonaerense y deberá ser tratado por el Senado
-FUENTE9|La Nacion
-NOTICIA10|Adiós a la corona tradicional: las alternativas para decorar la puerta de casa esta Navidad
-DETALLE10|Las ramas naturales, los lazos de gran tamaño y los arreglos minimalistas ofrecen nuevas posibilidades para renovar la decoración navideña de la entrada del hogar.
-FUENTE10|Clarin
-NOTICIA11|La consagración del usuario: cuando los gustos se vuelven una credencial pública
-DETALLE11|Los balances personalizados de Spotify, YouTube y Apple Music transformaron los gustos en una señal de identidad; el fenómeno refleja el peso creciente de los algoritmos y la economía de la personalización
+NOTICIA9|Las finanzas perdieron dos colosos en 2026: Alan Greenspan y Warrent Buffet
+DETALLE9|Economía de No Ficción. Fueron dos sabios de la economía y las finanzas. Ambos sentían curiosidad por los datos, su procesamiento y sus análisis. No siempre acertaron y lo aceptaban.
+FUENTE9|Clarin
+NOTICIA10|Más respuestas, menos conexión humana
+DETALLE10|En el ámbito laboral, la nueva tecnología ofrece respuestas inmediatas y sin juicios, pero su uso creciente como fuente de apoyo también puede debilitar los vínculos laborales
+FUENTE10|La Nacion
+NOTICIA11|Buscan prohibir las franquicias inmobiliarias en la provincia de Buenos Aires
+DETALLE11|El proyecto de ley ya obtuvo media sanción en la Cámara de Diputados bonaerense y deberá ser tratado por el Senado
 FUENTE11|La Nacion
-NOTICIA12|Una sola calle, la escuela para una única alumna y apenas una policía: así se vive en el lug...
-DETALLE12|Es Pichi Mahuida, en el norte de Río Negro.El Censo 2022 registró a nueve habitantes y doce viviendas: es el pueblo más chico con código postal.Clarín habló con sus vecinos y durmió en la localidad.
+NOTICIA12|Adiós a la corona tradicional: las alternativas para decorar la puerta de casa esta Navidad
+DETALLE12|Las ramas naturales, los lazos de gran tamaño y los arreglos minimalistas ofrecen nuevas posibilidades para renovar la decoración navideña de la entrada del hogar.
 FUENTE12|Clarin
-NOTICIA13|Fue ejecutivo de una multinacional, vivió en Estados Unidos en dos períodos y ahora maneja s...
-DETALLE13|A los 71 años, Rolando Meninato combina el asesoramiento a empresas agrícolas con la conducción de una bodega en Maipú, Mendoza.Trabajó casi 40 años en Dow.Fue distinguido como Emprendedor Agroindustrial en los Testimonios Clarín Rural 2026.
-FUENTE13|Clarin
-NOTICIA14|Nicoya: el paraíso de Costa Rica y los secretos para una larga vida
-DETALLE14|Además de la belleza, se hizo famoso por los habitantes que alcanzaron los 100 años.Es una de las 5 “zonas azules” o longevas del mundo.Pueblo chico, ritmo tranquilo, alimentos naturales y otras claves que estudia la ciencia.
+NOTICIA13|La consagración del usuario: cuando los gustos se vuelven una credencial pública
+DETALLE13|Los balances personalizados de Spotify, YouTube y Apple Music transformaron los gustos en una señal de identidad; el fenómeno refleja el peso creciente de los algoritmos y la economía de la personalización
+FUENTE13|La Nacion
+NOTICIA14|Una sola calle, la escuela para una única alumna y apenas una policía: así se vive en el lug...
+DETALLE14|Es Pichi Mahuida, en el norte de Río Negro.El Censo 2022 registró a nueve habitantes y doce viviendas: es el pueblo más chico con código postal.Clarín habló con sus vecinos y durmió en la localidad.
 FUENTE14|Clarin
-NOTICIA15|Radioaficionados: la onda +50 que nunca se corta
-DETALLE15|En la era digital, cada vez más personas que se comunican con el mundo sin electricidad.Cuentan que los une la curiosidad, el estudio y las ganas de ayudar.El envión de la actividad post pandemia y cómo pueden colaborar ante el Súper Niño.
+NOTICIA15|Fue ejecutivo de una multinacional, vivió en Estados Unidos en dos períodos y ahora maneja s...
+DETALLE15|A los 71 años, Rolando Meninato combina el asesoramiento a empresas agrícolas con la conducción de una bodega en Maipú, Mendoza.Trabajó casi 40 años en Dow.Fue distinguido como Emprendedor Agroindustrial en los Testimonios Clarín Rural 2026.
 FUENTE15|Clarin
-NOTICIA16|Copi vuelve al centro de la literatura argentina con cinco libros sobre su vida y su obra
-DETALLE16|Cinco publicaciones coinciden este año para devolverle protagonismo a Copi, el escritor y artista argentino.Entre los rescates editoriales aparecen textos autobiográficos, una novela sobre el universo del diario Crítica y una biografía.
+NOTICIA16|Nicoya: el paraíso de Costa Rica y los secretos para una larga vida
+DETALLE16|Además de la belleza, se hizo famoso por los habitantes que alcanzaron los 100 años.Es una de las 5 “zonas azules” o longevas del mundo.Pueblo chico, ritmo tranquilo, alimentos naturales y otras claves que estudia la ciencia.
 FUENTE16|Clarin
-NOTICIA17|Rita Terranova: el casting internacional que ganó en el peor momento de su vida y el día que...
-DETALLE17|En más de medio siglo de actuación, la hija de Osvaldo Terranova vivió sinsabores y éxitos descomunales.El amor cuando menos lo esperaba y las aventuras impensadas en la televisión.
+NOTICIA17|Radioaficionados: la onda +50 que nunca se corta
+DETALLE17|En la era digital, cada vez más personas que se comunican con el mundo sin electricidad.Cuentan que los une la curiosidad, el estudio y las ganas de ayudar.El envión de la actividad post pandemia y cómo pueden colaborar ante el Súper Niño.
 FUENTE17|Clarin
-NOTICIA18|Camila Fabbri, escritora: “Es mi primera novela que toma un conflicto social y político”
-DETALLE18|La escritora cuenta en esta entrevista cómo nació El año de la serpiente, su nueva novela. La historia parte de una escena inquietante en un edificio porteño y de noticias policiales reales. El libro indaga en la violencia de género, las relaciones de poder y el individualismo contemporáneo.
+NOTICIA18|Copi vuelve al centro de la literatura argentina con cinco libros sobre su vida y su obra
+DETALLE18|Cinco publicaciones coinciden este año para devolverle protagonismo a Copi, el escritor y artista argentino.Entre los rescates editoriales aparecen textos autobiográficos, una novela sobre el universo del diario Crítica y una biografía.
 FUENTE18|Clarin
-NOTICIA19|Chris Columbus, el director de Mi pobre angelito: estrella en el Paseo de la Fama, a 25 años...
-DETALLE19|Nadie quería comprarle el guion de la primera "Gremlins", hasta que lo leyó Spielberg. También escribió el guion de "Los Goonies" y dirigió "Papá por siempre" y "Rent".
+NOTICIA19|Rita Terranova: el casting internacional que ganó en el peor momento de su vida y el día que...
+DETALLE19|En más de medio siglo de actuación, la hija de Osvaldo Terranova vivió sinsabores y éxitos descomunales.El amor cuando menos lo esperaba y las aventuras impensadas en la televisión.
 FUENTE19|Clarin
-NOTICIA20|La historia detrás de este típico chalet de los 90 que no querían demoler y lo transformaron...
-DETALLE20|Dos hermanos arquitectos transformaron la casa que construyó su madre en un edificio de cuatro unidades
-FUENTE20|La Nacion
+NOTICIA20|Camila Fabbri, escritora: “Es mi primera novela que toma un conflicto social y político”
+DETALLE20|La escritora cuenta en esta entrevista cómo nació El año de la serpiente, su nueva novela. La historia parte de una escena inquietante en un edificio porteño y de noticias policiales reales. El libro indaga en la violencia de género, las relaciones de poder y el individualismo contemporáneo.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
