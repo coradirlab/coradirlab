@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 18:01:16
+ACTUALIZADO|2026-12-05 18:05:36
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|En el peronismo ya evalúan alternativas para definir el candidato sin PASO, pero están lejos...
-DETALLE1|Frente a la posible suspensión de las primarias en 2027, los dirigentes discuten la chance de organizar una interna partidaria cerrada o una elección abierta; reparos sobre el costo y la capacidad de logística
+NOTICIA1|Despedida tumbera. Disparos al aire y una moto quemada como homenaje a un delincuente que fu...
+DETALLE1|El vecino que fue rodeado y amenazado por varios motochorros está preso, acusado de homicidio en exceso de la legítima defensa
 FUENTE1|La Nacion
-NOTICIA2|Encontraron más de 100 cadáveres de 1500 años dentro de una pirámide maya
-DETALLE2|Arqueólogos descubrieron restos humanos en un pozo de cremación en Guatemala; el hallazgo desafía teorías sobre la relación entre los antiguos mayas y la civilización de Teotihuacán
+NOTICIA2|Gabriel Rolón y el secreto para cuidar la relación de pareja y mantenerla
+DETALLE2|En una entrevista exclusiva para LN+, el psicoanalista y escritor propuso una mirada cruda sobre el amor, la muerte y el cómo el deseo produce incomodidad
 FUENTE2|La Nacion
-NOTICIA3|Uno de los institutos para discapacitados más grandes de la provincia denuncia que está al b...
-DETALLE3|Se trata del IDANI, que atiende a 217 personas; tiene un hogar, dos centros médicos y dos escuelas
+NOTICIA3|Los mandatos que seguimos sin darnos cuenta: la reflexión de Gabriel Rolón sobre nuestras de...
+DETALLE3|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
 FUENTE3|La Nacion
-NOTICIA4|Operación Metro Surge: un informe revela el modus operandi del ICE con migrantes que terminó...
-DETALLE4|Operación Metro Surge: una investigación revela cómo el ICE aisló a los inmigrantes detenidos en Minnesota y, según testimonios, los presionó para irse
+NOTICIA4|Ed Sheeran compró tierras agrícolas, construyó un estanque y plantó más de 14.000 árboles pa...
+DETALLE4|En el condado de Suffolk, el músico británico reconvirtió campos linderos a su propiedad en un proyecto de reasilvestramiento con lagunas y praderas nativas para recuperar la biodiversidad y compensar su daño al medio ambiente
 FUENTE4|La Nacion
-NOTICIA5|Luigi Mangione dijo que no es un “héroe” y se disculpó con la familia del empresario que ase...
-DETALLE5|El joven mostró su arrepentimiento por el homicidio de Brian Thompson y señaló que no merece admiración por lo que hizo: la fiscalía pedirá cadena perpetua
+NOTICIA5|En el peronismo ya evalúan alternativas para definir el candidato sin PASO, pero están lejos...
+DETALLE5|Frente a la posible suspensión de las primarias en 2027, los jefes partidarios discuten la chance de organizar una interna cerrada o una elección abierta; reparos sobre el costo y la capacidad de logística
 FUENTE5|La Nacion
-NOTICIA6|Yanina Welp: “Las democracias son más resilientes cuando tienen capacidad de procesar con éx...
-DETALLE6|La polarización extrema posiciones y reduce el pluralismo. Sin embargo, cada vez hay más personas que se alejan de los extremos porque se agotan de esa dinámica, sostiene esta politóloga e investigadora argentina.
-FUENTE6|Clarin
-NOTICIA7|Manchester United goleó tras la protesta de los hinchas en la previa y Mauricio Pochettino l...
-DETALLE7|El equipo del entrenador argentino se impuso por 3-1 en Old Trafford, en una jornada que comenzó con incidentes y obligó a retrasar 95 minutos el inicio del partido
+NOTICIA6|Encontraron más de 100 cadáveres de 1500 años dentro de una pirámide maya
+DETALLE6|Arqueólogos descubrieron restos humanos en un pozo de cremación en Guatemala; el hallazgo desafía teorías sobre la relación entre los antiguos mayas y la civilización de Teotihuacán
+FUENTE6|La Nacion
+NOTICIA7|Uno de los institutos para discapacitados más grandes de la provincia denuncia que está al b...
+DETALLE7|Se trata del IDANI, que atiende a 217 personas; tiene un hogar, dos centros médicos y dos escuelas
 FUENTE7|La Nacion
-NOTICIA8|Con tiros al aire y una moto incendiada: así fue la despedida "tumbera" a un ladrón de 18 añ...
-DETALLE8|Ocurrió este viernes en Tolosa, donde se congregaron decenas de motos y se reportaron al menos siete disparos.Fue la despedida de Alex Agüero (18), quien había recuperado su libertad tras ser detenido por un delito automotor y el miércoles fue baleado por un hombre que se resistió a un asalto.
-FUENTE8|Clarin
-NOTICIA9|Macri y Bullrich comparten un diagnóstico parecido sobre Milei, miran a los gobernadores y d...
-DETALLE9|Ambos están preocupados por la economía. El ex presidente no descarta que un mandatario provincial deba ser el candidato presidencial. La ex ministra sigue apostando a la diferenciación y busca el apoyo de ejecutivos locales.
-FUENTE9|Clarin
-NOTICIA10|El fracaso de la Patria Grande
-DETALLE10|En los temas centrales de las agendas regional e internacional, cada país latinoamericano sigue manejando sus asuntos por su cuenta, sin mayor atención a los compromisos multilaterales.
+NOTICIA8|Operación Metro Surge: un informe revela el modus operandi del ICE con migrantes que terminó...
+DETALLE8|Operación Metro Surge: una investigación revela cómo el ICE aisló a los inmigrantes detenidos en Minnesota y, según testimonios, los presionó para irse
+FUENTE8|La Nacion
+NOTICIA9|Luigi Mangione dijo que no es un “héroe” y se disculpó con la familia del empresario que ase...
+DETALLE9|El joven mostró su arrepentimiento por el homicidio de Brian Thompson y señaló que no merece admiración por lo que hizo: la fiscalía pedirá cadena perpetua
+FUENTE9|La Nacion
+NOTICIA10|Yanina Welp: “Las democracias son más resilientes cuando tienen capacidad de procesar con éx...
+DETALLE10|La polarización extrema posiciones y reduce el pluralismo. Sin embargo, cada vez hay más personas que se alejan de los extremos porque se agotan de esa dinámica, sostiene esta politóloga e investigadora argentina.
 FUENTE10|Clarin
-NOTICIA11|OpenAI y Anthropic aseguran que hallaron una serie de vulnerabilidades en la criptografía qu...
-DETALLE11|Ambas empresas, líderes a nivel global en el desarrollo de la inteligencia artificial, emitieron un comunicado conjunto alertando sobre sus descubrimientos, aunque sin dar mayores precisiones.Las compañías creadoras de ChatGPT y Claude insistieron en la necesidad de adoptar seguridad poscuántica.
-FUENTE11|Clarin
-NOTICIA12|Cayó una banda tenía base en Dubai y desde Argentina enviaba cocaína a Europa en barco
-DETALLE12|Secuestraron más de 105 kilos de cocaína en un container en el puerto de Dock Sud.La organización era dirigida desde Buenos Aires por un joven albanés de 24 años.
+NOTICIA11|Manchester United goleó tras la protesta de los hinchas en la previa y Mauricio Pochettino l...
+DETALLE11|El equipo del entrenador argentino se impuso por 3-1 en Old Trafford, en una jornada que comenzó con incidentes y obligó a retrasar 95 minutos el inicio del partido
+FUENTE11|La Nacion
+NOTICIA12|Con tiros al aire y una moto incendiada: así fue la despedida "tumbera" a un ladrón de 18 añ...
+DETALLE12|Ocurrió este viernes en Tolosa, donde se congregaron decenas de motos y se reportaron al menos siete disparos.Fue la despedida de Alex Agüero (18), quien había recuperado su libertad tras ser detenido por un delito automotor y el miércoles fue baleado por un hombre que se resistió a un asalto.
 FUENTE12|Clarin
-NOTICIA13|Nidal Hasan fue ejecutado: autoridades del Ejército en Fort Hood confirman su muerte por pel...
-DETALLE13|El exmayor del Ejército de Estados Unidos Nidal Malik Hasan fue ejecutado por pelotón de fusilamiento en Fort Hood, Texas, el sábado 5 de diciembre de 2026, y fue declarado muerto a la 1:17 p. m. CST (2:17 p. m. EST), confirmó el Ejército estadounidense. Llevada a cabo por un pelotón de fusilamiento de 14 soldados f...
+NOTICIA13|Macri y Bullrich comparten un diagnóstico parecido sobre Milei, miran a los gobernadores y d...
+DETALLE13|Ambos están preocupados por la economía. El ex presidente no descarta que un mandatario provincial deba ser el candidato presidencial. La ex ministra sigue apostando a la diferenciación y busca el apoyo de ejecutivos locales.
 FUENTE13|Clarin
-NOTICIA14|Riesgo de recesión, internas y diferencias con Milei: los múltiples frentes de un impopular ...
-DETALLE14|Con el desempleo en el 10% y una recesión en el horizonte, el presidente destituyó a su ministro más popular y enfrenta presiones de la derecha chilena para que se plante ante Milei por el tránsito hacia las Malvinas
-FUENTE14|La Nacion
-NOTICIA15|El Ejército de Estados Unidos ejecutó por fusilamiento a Nidal Hasan, el autor de la masacre...
-DETALLE15|Fue condenado a muerte en 2013 por asesinar a 13 personas en un ataque contra soldados que se preparaban para desplegarse en Afganistán; la ejecución se realizó ante familiares de las víctimas y sobrevivientes del tiroteo
-FUENTE15|La Nacion
-NOTICIA16|Inglaterra propone excluir tres clásicos de la literatura de sus exámenes escolares
-DETALLE16|La reforma educativa establece 1960 como nueva fecha de referencia y busca ampliar la diversidad de autores, tras años de predominio de unas pocas obras
-FUENTE16|Infobae Mundo
-NOTICIA17|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE17|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
-FUENTE17|La Nacion
-NOTICIA18|Quién es Paloma Cuevas, la mujer que inspiró el nuevo tema de Luis Miguel
-DETALLE18|La empresaria española ocupa el centro de la escena tras el lanzamiento de la balada “Mi Gran Amor”; su vínculo con el cantante trasciende décadas de historia compartida
+NOTICIA14|El fracaso de la Patria Grande
+DETALLE14|En los temas centrales de las agendas regional e internacional, cada país latinoamericano sigue manejando sus asuntos por su cuenta, sin mayor atención a los compromisos multilaterales.
+FUENTE14|Clarin
+NOTICIA15|OpenAI y Anthropic aseguran que hallaron una serie de vulnerabilidades en la criptografía qu...
+DETALLE15|Ambas empresas, líderes a nivel global en el desarrollo de la inteligencia artificial, emitieron un comunicado conjunto alertando sobre sus descubrimientos, aunque sin dar mayores precisiones.Las compañías creadoras de ChatGPT y Claude insistieron en la necesidad de adoptar seguridad poscuántica.
+FUENTE15|Clarin
+NOTICIA16|Cayó una banda tenía base en Dubai y desde Argentina enviaba cocaína a Europa en barco
+DETALLE16|Secuestraron más de 105 kilos de cocaína en un container en el puerto de Dock Sud.La organización era dirigida desde Buenos Aires por un joven albanés de 24 años.
+FUENTE16|Clarin
+NOTICIA17|Nidal Hasan fue ejecutado: autoridades del Ejército en Fort Hood confirman su muerte por pel...
+DETALLE17|El exmayor del Ejército de Estados Unidos Nidal Malik Hasan fue ejecutado por pelotón de fusilamiento en Fort Hood, Texas, el sábado 5 de diciembre de 2026, y fue declarado muerto a la 1:17 p. m. CST (2:17 p. m. EST), confirmó el Ejército estadounidense. Llevada a cabo por un pelotón de fusilamiento de 14 soldados f...
+FUENTE17|Clarin
+NOTICIA18|Riesgo de recesión, internas y diferencias con Milei: los múltiples frentes de un impopular ...
+DETALLE18|Con el desempleo en el 10% y una recesión en el horizonte, el presidente destituyó a su ministro más popular y enfrenta presiones de la derecha chilena para que se plante ante Milei por el tránsito hacia las Malvinas
 FUENTE18|La Nacion
-NOTICIA19|El picante comentario de Verstappen a Colapinto por su presencia en la despedida de Tévez: “...
-DETALLE19|El piloto argentino de la Fórmula 1 bromeó sobre su participación en el partido que se llevará adelante en la Bombonera
+NOTICIA19|El Ejército de Estados Unidos ejecutó por fusilamiento a Nidal Hasan, el autor de la masacre...
+DETALLE19|Fue condenado a muerte en 2013 por asesinar a 13 personas en un ataque contra soldados que se preparaban para desplegarse en Afganistán; la ejecución se realizó ante familiares de las víctimas y sobrevivientes del tiroteo
 FUENTE19|La Nacion
-NOTICIA20|El canciller iraní reconoció que en su país “existe un debate” sobre si hay que cambiar la d...
-DETALLE20|Abbas Araqchi reconoció en el Foro de Doha que pertenecer al Tratado de No Proliferación no protegió las instalaciones atómicas iraníes, por lo que Teherán evalúa si su política nuclear sigue respondiendo a sus necesidades de seguridad
+NOTICIA20|Inglaterra propone excluir tres clásicos de la literatura de sus exámenes escolares
+DETALLE20|La reforma educativa establece 1960 como nueva fecha de referencia y busca ampliar la diversidad de autores, tras años de predominio de unas pocas obras
 FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
