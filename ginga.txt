@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 11:10:45
+ACTUALIZADO|2026-12-05 11:15:45
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Agostina Hein, descomunal en el Mundial de Beijing: ganó la medalla de bronce en 400 combina...
-DETALLE1|La nadadora de Campana se subió al podio y le dio a la Argentina el primero en esta competencia tras 20 años
+NOTICIA1|Noche sevillana: todos los invitados a la fiesta de Amigos del Fernández Blanco en el Palaci...
+DETALLE1|Amigos del Museo Fernández Blanco celebró su tradicional fiesta anual, esta vez inspirada en Sevilla y con el patrocinio de la Embajada de España
 FUENTE1|La Nacion
-NOTICIA2|Máxima Zorreguieta y sus hijas estrenaron sus nuevos retratos oficiales y sorprendieron con ...
-DETALLE2|La monarca y sus herederas lucieron elegantes en la producción realizada en el Palacio Noordeinde y cada una reflejó su estilo y personalidad a la hora de vestirse y pararse frente a la cámara
+NOTICIA2|Agostina Hein, descomunal en el Mundial de Beijing: ganó la medalla de bronce en 400 combina...
+DETALLE2|La nadadora de Campana se subió al podio y le dio a la Argentina el primero en esta competencia tras 20 años
 FUENTE2|La Nacion
-NOTICIA3|Evangelina Anderson mostró la graduación de Bastian Demichelis en River y sorprendió con lo ...
-DETALLE3|El adolescente de 17 años finalizó el secundario y la modelo compartió las mejores postales de la ceremonia que se realizó en el estadio de Núñez
+NOTICIA3|Franco Colapinto, en vivo, en la clasificación del Gran Premio de Abu Dhabi
+DETALLE3|El piloto argentino participa del último fin de semana de actividad de la temporada en la categoría
 FUENTE3|La Nacion
-NOTICIA4|Íconos porteños: cuáles son las 12 pastelerías “emblemáticas” que distinguió la Ciudad
-DETALLE4|El nuevo registro busca preservar la tradición y los oficios del rubro
+NOTICIA4|Malbec mendocino: por primera vez, un vino argentino es N°1 del ranking Top 100 Wines de Win...
+DETALLE4|En parelelo a este logro, la bodega Zuccardi tuvo también un N°1 en otra revista especializada (Vinous), pero con un vino blanco
 FUENTE4|La Nacion
-NOTICIA5|Franco Colapinto, en vivo, en la clasificación del Gran Premio de Abu Dhabi
-DETALLE5|El piloto argentino participa del último fin de semana de actividad de la temporada en la categoría
+NOTICIA5|Máxima Zorreguieta y sus hijas estrenaron sus nuevos retratos oficiales y sorprendieron con ...
+DETALLE5|La monarca y sus herederas lucieron elegantes en la producción realizada en el Palacio Noordeinde y cada una reflejó su estilo y personalidad a la hora de vestirse y pararse frente a la cámara
 FUENTE5|La Nacion
-NOTICIA6|Caminos y Sabores 2027, con un espacio para alfajores: cuándo y dónde es y cuánto cuestan lo...
-DETALLE6|La feria gastronómica regresará a BA Ferial del 8 al 11 de julio; habrá espacios más pequeños para las pymes, una distribución renovada y nuevas alternativas para los productores
+NOTICIA6|Íconos porteños: cuáles son las 12 pastelerías “emblemáticas” que distinguió la Ciudad
+DETALLE6|El nuevo registro busca preservar la tradición y los oficios del rubro
 FUENTE6|La Nacion
-NOTICIA7|Irán apunta a EE.UU. tras el choque del caza F-16 en el estrecho de Ormuz y dice que se debi...
-DETALLE7|Un portavoz del Ejército afirmó que el incidente fue un error operativo y a una identificación errónea por parte del Centcom
+NOTICIA7|Evangelina Anderson mostró la graduación de Bastian Demichelis en River y sorprendió con lo ...
+DETALLE7|El adolescente de 17 años finalizó el secundario y la modelo compartió las mejores postales de la ceremonia que se realizó en el estadio de Núñez
 FUENTE7|La Nacion
-NOTICIA8|Horario del partido Rosario Central vs. Boca por las semifinales del Torneo Clausura 2026
-DETALLE8|El encuentro entre el Canalla y el xeneize se disputa este domingo en el Gigante de Arroyito; el ganador avanzará a la final y se enfrentará a River o Independiente
+NOTICIA8|Caminos y Sabores 2027, con un espacio para alfajores: cuándo y dónde es y cuánto cuestan lo...
+DETALLE8|La feria gastronómica regresará a BA Ferial del 8 al 11 de julio; habrá espacios más pequeños para las pymes, una distribución renovada y nuevas alternativas para los productores
 FUENTE8|La Nacion
-NOTICIA9|¿Puede Doral terminar su cooperación con el ICE y blindarse a favor de los inmigrantes?
-DETALLE9|Doral podría debatir el 9 de diciembre su acuerdo 287(g) con el ICE, mientras la Fiscalía de Florida advierte sobre los riesgos legales de rescindirlo
+NOTICIA9|Irán apunta a EE.UU. tras el choque del caza F-16 en el estrecho de Ormuz y dice que se debi...
+DETALLE9|Un portavoz del Ejército afirmó que el incidente fue un error operativo y a una identificación errónea por parte del Centcom
 FUENTE9|La Nacion
-NOTICIA10|Una joven fue asesinada por su exnovio en Tucumán cuando volvía del trabajo
-DETALLE10|Constanza Navarro tenía 22 años y salía de la municipalidad de Burruyacú cuando fue abordada por Juan Manuel Ponce
+NOTICIA10|Horario del partido Rosario Central vs. Boca por las semifinales del Torneo Clausura 2026
+DETALLE10|El encuentro entre el Canalla y el xeneize se disputa este domingo en el Gigante de Arroyito; el ganador avanzará a la final y se enfrentará a River o Independiente
 FUENTE10|La Nacion
-NOTICIA11|En medio de la crisis económica, el régimen de Irán dijo que no cederá ante la presión de EE...
-DETALLE11|El presidente Masoud Pezeshkian afirmó que Teherán dispone de recursos frente al bloqueo naval y las sanciones de Washington: “Somos un país poderoso y con recursos, y con un pueblo valiente y firme”
-FUENTE11|Infobae Mundo
-NOTICIA12|Un hispano de 22 años que permanece detenido por el ICE tras ayudar a un amigo en su mudanza...
-DETALLE12|Un español de 22 años sigue detenido por el ICE tras ayudar a un amigo en una mudanza. Su defensa asegura que no tiene antecedentes y cuestiona las acusaciones de hurto
+NOTICIA11|¿Puede Doral terminar su cooperación con el ICE y blindarse a favor de los inmigrantes?
+DETALLE11|Doral podría debatir el 9 de diciembre su acuerdo 287(g) con el ICE, mientras la Fiscalía de Florida advierte sobre los riesgos legales de rescindirlo
+FUENTE11|La Nacion
+NOTICIA12|Una joven fue asesinada por su exnovio en Tucumán cuando volvía del trabajo
+DETALLE12|Constanza Navarro tenía 22 años y salía de la municipalidad de Burruyacú cuando fue abordada por Juan Manuel Ponce
 FUENTE12|La Nacion
-NOTICIA13|Cómo estará el clima este fin de semana largo en el AMBA y la costa atlántica
-DETALLE13|El receso, que se extiende hasta el martes 8 de diciembre, tendrá temperaturas cálidas y cielo nublado
-FUENTE13|La Nacion
-NOTICIA14|La China Suárez mostró el método que implementó para que su hijo Amancio comience a ganar in...
-DETALLE14|La actriz compartió en Instagram el armado de la valija del niño de 5 años que está próximo a irse de viaje y evidenció cómo organizó sus pertenencias
+NOTICIA13|En medio de la crisis económica, el régimen de Irán dijo que no cederá ante la presión de EE...
+DETALLE13|El presidente Masoud Pezeshkian afirmó que Teherán dispone de recursos frente al bloqueo naval y las sanciones de Washington: “Somos un país poderoso y con recursos, y con un pueblo valiente y firme”
+FUENTE13|Infobae Mundo
+NOTICIA14|Un hispano de 22 años que permanece detenido por el ICE tras ayudar a un amigo en su mudanza...
+DETALLE14|Un español de 22 años sigue detenido por el ICE tras ayudar a un amigo en una mudanza. Su defensa asegura que no tiene antecedentes y cuestiona las acusaciones de hurto
 FUENTE14|La Nacion
-NOTICIA15|Federico Bal inauguró la temporada de pileta con un video de Evelyn Botto: “Las curvas del v...
-DETALLE15|El actor compartió en sus redes sociales una grabación de su novia disfrutando de una tarde de sol y sorprendió con un pícaro comentario; descubrí los detalles
+NOTICIA15|Cómo estará el clima este fin de semana largo en el AMBA y la costa atlántica
+DETALLE15|El receso, que se extiende hasta el martes 8 de diciembre, tendrá temperaturas cálidas y cielo nublado
 FUENTE15|La Nacion
-NOTICIA16|El proyecto de Brad Pitt en África: creó un refugio de siete hectáreas que hoy resguarda a e...
-DETALLE16|El actor respaldó la iniciativa mediante su fundación y permitió ampliar las instalaciones destinadas a la protección de felinos en Namibia
+NOTICIA16|La China Suárez mostró el método que implementó para que su hijo Amancio comience a ganar in...
+DETALLE16|La actriz compartió en Instagram el armado de la valija del niño de 5 años que está próximo a irse de viaje y evidenció cómo organizó sus pertenencias
 FUENTE16|La Nacion
-NOTICIA17|Qué ver en Netflix: las mejores series y películas para ver este fin de semana XL
-DETALLE17|La plataforma ya tiene listo el ranking del contenido más visto por los suscriptores de Argentina para que elegir qué ver no se convierta en un dolor de cabeza
+NOTICIA17|Federico Bal inauguró la temporada de pileta con un video de Evelyn Botto: “Las curvas del v...
+DETALLE17|El actor compartió en sus redes sociales una grabación de su novia disfrutando de una tarde de sol y sorprendió con un pícaro comentario; descubrí los detalles
 FUENTE17|La Nacion
-NOTICIA18|Así fue el cumpleaños de Cami Homs: look total white, decoración campestre y fiesta al aire ...
-DETALLE18|La influencer organizó un íntimo festejo al estilo “La Dolce Vita” para celebrar sus 31 y estuvo acompañada por su pareja, sus tres hijos y sus amigos
+NOTICIA18|El proyecto de Brad Pitt en África: creó un refugio de siete hectáreas que hoy resguarda a e...
+DETALLE18|El actor respaldó la iniciativa mediante su fundación y permitió ampliar las instalaciones destinadas a la protección de felinos en Namibia
 FUENTE18|La Nacion
-NOTICIA19|La jefa del MI6 alertó sobre los “riesgos catastróficos” de la IA y del uso de la guerra cog...
-DETALLE19|Durante el Foro de Doha, Blaise Metreweli pidió controles externos y exigió que las decisiones con consecuencias graves mantengan supervisión humana, ante amenazas de ciberataques, sabotaje y desarrollo de armas químicas o biológicas
-FUENTE19|Infobae Mundo
-NOTICIA20|Débora Nishimoto compartió una sola foto de su casamiento con Esteban Lamothe y un detalle s...
-DETALLE20|Los actores dieron el sí este viernes tras dos años de noviazgo; celebraron su unión rodeados de familiares y amigos en Recoleta
+NOTICIA19|Qué ver en Netflix: las mejores series y películas para ver este fin de semana XL
+DETALLE19|La plataforma ya tiene listo el ranking del contenido más visto por los suscriptores de Argentina para que elegir qué ver no se convierta en un dolor de cabeza
+FUENTE19|La Nacion
+NOTICIA20|Así fue el cumpleaños de Cami Homs: look total white, decoración campestre y fiesta al aire ...
+DETALLE20|La influencer organizó un íntimo festejo al estilo “La Dolce Vita” para celebrar sus 31 y estuvo acompañada por su pareja, sus tres hijos y sus amigos
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
