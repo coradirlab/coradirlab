@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 08:15:47
+ACTUALIZADO|2026-12-05 08:20:51
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Las tropas de Putin lanzaron un nuevo ataque masivo contra la población ucraniana: al menos ...
-DETALLE1|El presidente Zelensky afirmó que las defensas derribaron todos los proyectiles de crucero y la mayoría de las aeronaves no tripuladas, pero señaló que las armas más sofisticadas siguen siendo difíciles de contrarrestar
+NOTICIA1|Un segundo buque cisterna sufrió el impacto de un proyectil en plena escalada de ataques cer...
+DETALLE1|La UKMTO señaló que las llamas fueron extinguidas y pidió a los navegantes elevar la vigilancia mientras indaga el origen del misil
 FUENTE1|Infobae Mundo
-NOTICIA2|A un mes de la cinematográfica fuga, buscan al exterrorista italiano Leonardo Bertulazzi en ...
-DETALLE2|Detectives de la Policía Federal Argentina (PFA) hicieron un allanamiento en un complejo turístico en procura de pistas sobre el prófugo
-FUENTE2|La Nacion
-NOTICIA3|El dólar tiene poco margen para seguir subiendo este año y seguiría calmo en el arranque de ...
-DETALLE3|Sorpresivamente, la estimación del mercado ve un valor menor al que ya alcanzó el billete; la inflación seguiría en los niveles actuales y a la actividad le costará repuntar: 0,6% en 2026
+NOTICIA2|Las tropas de Putin lanzaron un nuevo ataque masivo contra la población ucraniana: al menos ...
+DETALLE2|El presidente Zelensky afirmó que las defensas derribaron todos los proyectiles de crucero y la mayoría de las aeronaves no tripuladas, pero señaló que las armas más sofisticadas siguen siendo difíciles de contrarrestar
+FUENTE2|Infobae Mundo
+NOTICIA3|A un mes de la cinematográfica fuga, buscan al exterrorista italiano Leonardo Bertulazzi en ...
+DETALLE3|Detectives de la Policía Federal Argentina (PFA) hicieron un allanamiento en un complejo turístico en procura de pistas sobre el prófugo
 FUENTE3|La Nacion
-NOTICIA4|Florence Pugh explica cómo aprendió a poner límites en Hollywood desde el inicio de su carre...
-DETALLE4|La actriz británica contó que una mentora le enseñó a decidir cuándo descansar, tomarse vacaciones y proteger su vida personal frente a las exigencias de la industria.
-FUENTE4|Clarin
-NOTICIA5|Regresan los auriculares clásicos de Sony Walkman con conexión USB-C: los cambios a tener en...
-DETALLE5|La conexión inalámbrica desplazó durante años a los modelos tradicionales.Ahora, una versión renovada recupera la estética de los años 70 y suma una característica que la adapta a los dispositivos actuales.
+NOTICIA4|El dólar tiene poco margen para seguir subiendo este año y seguiría calmo en el arranque de ...
+DETALLE4|Sorpresivamente, la estimación del mercado ve un valor menor al que ya alcanzó el billete; la inflación seguiría en los niveles actuales y a la actividad le costará repuntar: 0,6% en 2026
+FUENTE4|La Nacion
+NOTICIA5|Florence Pugh explica cómo aprendió a poner límites en Hollywood desde el inicio de su carre...
+DETALLE5|La actriz británica contó que una mentora le enseñó a decidir cuándo descansar, tomarse vacaciones y proteger su vida personal frente a las exigencias de la industria.
 FUENTE5|Clarin
-NOTICIA6|Raúl Cardaba, frutero y creador de contenido, y su consejo viral: "No se te va a volver a po...
-DETALLE6|El español comparte en sus redes sociales recomendaciones para conservar frutas y verduras.Su método busca reducir la humedad que acelera el deterioro de estos alimentos.
+NOTICIA6|Regresan los auriculares clásicos de Sony Walkman con conexión USB-C: los cambios a tener en...
+DETALLE6|La conexión inalámbrica desplazó durante años a los modelos tradicionales.Ahora, una versión renovada recupera la estética de los años 70 y suma una característica que la adapta a los dispositivos actuales.
 FUENTE6|Clarin
-NOTICIA7|Javier Milei y sus medidas, EN VIVO: el Presidente viaja a Rosario para el cerrar el encuent...
-DETALLE7|Tras regresar de Montevideo, donde participó de la Cumbre del Mercosur, el mandatario estará en el Parque de España junto a Karina Milei para cerrar el congreso partidario.
+NOTICIA7|Raúl Cardaba, frutero y creador de contenido, y su consejo viral: "No se te va a volver a po...
+DETALLE7|El español comparte en sus redes sociales recomendaciones para conservar frutas y verduras.Su método busca reducir la humedad que acelera el deterioro de estos alimentos.
 FUENTE7|Clarin
-NOTICIA8|El Niño, a medias: las lluvias en la principal zona productiva no fueron las esperadas y hay...
-DETALLE8|Según la Bolsa de Comercio de Rosario, el 90% de la región núcleo tiene reservas de agua entre regulares y escasas; productores bonaerenses advierten sobre los primeros síntomas de estrés hídrico y atrasos en la implantación de soja de segunda
-FUENTE8|La Nacion
-NOTICIA9|Día Mundial del Suelo: se pierden 4,5 millones de hectáreas por año a raíz de la degradación
-DETALLE9|El 33% de la tierra productiva a escala global se encuentra degradada, según las estimaciones de la FAO
+NOTICIA8|Javier Milei y sus medidas, EN VIVO: el Presidente viaja a Rosario para el cerrar el encuent...
+DETALLE8|Tras regresar de Montevideo, donde participó de la Cumbre del Mercosur, el mandatario estará en el Parque de España junto a Karina Milei para cerrar el congreso partidario.
+FUENTE8|Clarin
+NOTICIA9|El Niño, a medias: las lluvias en la principal zona productiva no fueron las esperadas y hay...
+DETALLE9|Según la Bolsa de Comercio de Rosario, el 90% de la región núcleo tiene reservas de agua entre regulares y escasas; productores bonaerenses advierten sobre los primeros síntomas de estrés hídrico y atrasos en la implantación de soja de segunda
 FUENTE9|La Nacion
-NOTICIA10|Cuánto cuesta el pan dulce de Artiaga, uno de los más emblemáticos de Buenos Aires
-DETALLE10|La panadería porteña ofrece a la venta sus productos tradicionales para la Navidad con diferentes precios y sabores; en diálogo con LA NACION su dueño dio detalles al respecto
+NOTICIA10|Día Mundial del Suelo: se pierden 4,5 millones de hectáreas por año a raíz de la degradación
+DETALLE10|El 33% de la tierra productiva a escala global se encuentra degradada, según las estimaciones de la FAO
 FUENTE10|La Nacion
-NOTICIA11|Efemérides del 5 de diciembre: ¿qué pasó un día como hoy?
-DETALLE11|En la jornada se recuerda un nuevo aniversario de la muerte de Nelson Mandela, entre otros eventos asociados a la fecha
+NOTICIA11|Cuánto cuesta el pan dulce de Artiaga, uno de los más emblemáticos de Buenos Aires
+DETALLE11|La panadería porteña ofrece a la venta sus productos tradicionales para la Navidad con diferentes precios y sabores; en diálogo con LA NACION su dueño dio detalles al respecto
 FUENTE11|La Nacion
-NOTICIA12|Dólar CCL hoy: a cuánto cotiza este sábado 05 de diciembre
-DETALLE12|Mirá la cotización para la compra y venta del dólar CCL hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
-FUENTE12|Clarin
-NOTICIA13|Dólar tarjeta hoy: a cuánto cotiza este sábado 05 de diciembre
-DETALLE13|Mirá la cotización para la compra y venta del dólar tarjeta hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
+NOTICIA12|Efemérides del 5 de diciembre: ¿qué pasó un día como hoy?
+DETALLE12|En la jornada se recuerda un nuevo aniversario de la muerte de Nelson Mandela, entre otros eventos asociados a la fecha
+FUENTE12|La Nacion
+NOTICIA13|Dólar CCL hoy: a cuánto cotiza este sábado 05 de diciembre
+DETALLE13|Mirá la cotización para la compra y venta del dólar CCL hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
 FUENTE13|Clarin
-NOTICIA14|Dólar MEP hoy: a cuánto cotiza este sábado 05 de diciembre
-DETALLE14|Mirá la cotización para la compra y venta del dólar MEP hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
+NOTICIA14|Dólar tarjeta hoy: a cuánto cotiza este sábado 05 de diciembre
+DETALLE14|Mirá la cotización para la compra y venta del dólar tarjeta hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
 FUENTE14|Clarin
-NOTICIA15|Les dio un bono de $1,5 millones a sus empleados y planea llevarlos al Caribe con sus familias
-DETALLE15|Fabián Macías, dueño de una empresa agropecuaria familiar en Córdoba, entrega premios económicos a sus trabajadores desde hace más de una década; en 2017 incorporó los viajes al exterior con todos los gastos pagos y ahora evalúa una estadía en Aruba; desde 2023 es intendente por el oficialismo provincial
-FUENTE15|La Nacion
-NOTICIA16|Se retira de la Argentina: la multinacional inglesa Finlays vendió su exportadora de té a un...
-DETALLE16|Browns Investment pagó 15 millones de dólares y tomó posesión de establecimientos y más de 2000 hectáreas de plantaciones
+NOTICIA15|Dólar MEP hoy: a cuánto cotiza este sábado 05 de diciembre
+DETALLE15|Mirá la cotización para la compra y venta del dólar MEP hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
+FUENTE15|Clarin
+NOTICIA16|Les dio un bono de $1,5 millones a sus empleados y planea llevarlos al Caribe con sus familias
+DETALLE16|Fabián Macías, dueño de una empresa agropecuaria familiar en Córdoba, entrega premios económicos a sus trabajadores desde hace más de una década; en 2017 incorporó los viajes al exterior con todos los gastos pagos y ahora evalúa una estadía en Aruba; desde 2023 es intendente por el oficialismo provincial
 FUENTE16|La Nacion
-NOTICIA17|Empezó con 12 gallinas y es un imperio: el segundo mayor grupo avícola del país compró la em...
-DETALLE17|Las Camelias adquirió Fepasa, la firma entrerriana que estaba en manos de la familia de Marcos Ligato; con la operación pasa a representar casi el 13% de la faena nacional
+NOTICIA17|Se retira de la Argentina: la multinacional inglesa Finlays vendió su exportadora de té a un...
+DETALLE17|Browns Investment pagó 15 millones de dólares y tomó posesión de establecimientos y más de 2000 hectáreas de plantaciones
 FUENTE17|La Nacion
-NOTICIA18|Cristina López, médico y nutricionista, explica qué ocurre con nuestro apetito cuando llega ...
-DETALLE18|El frío despierta más apetito, pero no siempre más necesidad calórica.Una nutricionista explica por qué el otoño no es excusa para comer de más.
-FUENTE18|Clarin
-NOTICIA19|Dólar hoy y dólar blue hoy: a cuánto cotiza este sábado 5 de diciembre
-DETALLE19|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
-FUENTE19|La Nacion
-NOTICIA20|Qué dice la psicología sobre bostezar sin tener sueño
-DETALLE20|Este comportamiento involuntario no siempre está relacionado con el cansancio. Diferentes investigaciones lo vinculan con la regulación de la actividad cerebral, los cambios en el estado de alerta y determinados estímulos sociales.
-FUENTE20|Clarin
+NOTICIA18|Empezó con 12 gallinas y es un imperio: el segundo mayor grupo avícola del país compró la em...
+DETALLE18|Las Camelias adquirió Fepasa, la firma entrerriana que estaba en manos de la familia de Marcos Ligato; con la operación pasa a representar casi el 13% de la faena nacional
+FUENTE18|La Nacion
+NOTICIA19|Cristina López, médico y nutricionista, explica qué ocurre con nuestro apetito cuando llega ...
+DETALLE19|El frío despierta más apetito, pero no siempre más necesidad calórica.Una nutricionista explica por qué el otoño no es excusa para comer de más.
+FUENTE19|Clarin
+NOTICIA20|Dólar hoy y dólar blue hoy: a cuánto cotiza este sábado 5 de diciembre
+DETALLE20|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
