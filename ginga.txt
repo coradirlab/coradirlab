@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 02:04:14
+ACTUALIZADO|2026-12-05 02:05:32
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|China habría hackeado a varias agencias de seguridad de Estados Unidos con ayuda de la intel...
-DETALLE1|Según funcionarios citados por The New York Times, el país norteamericano habría sufrido infiltraciones chinas que buscan recopilar información sensible de la CIA y el FBI
+NOTICIA1|Cómo se reparten los US$50.000 millones de Argentina LNG
+DETALLE1|El proyecto que lidera YPF abre una oportunidad para transformar la balanza energética y potenciar el desarrollo de la Patagonia Norte, con inversiones millonarias, socios internacionales y nuevas oportunidades de negocios, empleo e infraestructura
 FUENTE1|La Nacion
-NOTICIA2|Ocho árboles que aportan belleza y sombra sin levantar pisos
-DETALLE2|El secreto no pasa solo por la especie, sino también por el espacio disponible. Estas alternativas son una buena opción para quienes buscan minimizar riesgos
+NOTICIA2|China habría hackeado a varias agencias de seguridad de Estados Unidos con ayuda de la intel...
+DETALLE2|Según funcionarios citados por The New York Times, el país norteamericano habría sufrido infiltraciones chinas que buscaban recopilar información sensible de la CIA y el FBI
 FUENTE2|La Nacion
-NOTICIA3|La suculenta que parece una pieza de diseño y tiene obsesionados a los coleccionistas
-DETALLE3|Es un agave que combina hojas carnosas, espinas singulares y una silueta escultórica; qué lo hace tan especial y cómo cultivarlo
+NOTICIA3|Ocho árboles que aportan belleza y sombra sin levantar pisos
+DETALLE3|El secreto no pasa solo por la especie, sino también por el espacio disponible. Estas alternativas son una buena opción para quienes buscan minimizar riesgos
 FUENTE3|La Nacion
-NOTICIA4|Cómo proteger tus plantas de los hongos del Súper Niño
-DETALLE4|La humedad persistente favorece la aparición de enfermedades capaces de debilitar rápidamente el follaje y acelerar la caída de hojas
+NOTICIA4|La suculenta que parece una pieza de diseño y tiene obsesionados a los coleccionistas
+DETALLE4|Es un agave que combina hojas carnosas, espinas singulares y una silueta escultórica; qué lo hace tan especial y cómo cultivarlo
 FUENTE4|La Nacion
-NOTICIA5|Se consolida la alianza entre Trump y Silicon Valley en un boom económico provocado por la IA
-DETALLE5|La economía crece a una tasa récord de 6% anual y casi dos terceras partes es por la IA que ya ha transformado más de 70% de la economía estadounidense y a aspira a hacerlo con el 100% antes de 2030.
-FUENTE5|Clarin
-NOTICIA6|Rating: cuánto midió el repechaje de Masterchef Junior
-DETALLE6|La etapa clave del reality culinario juvenil fue seguida en AMBA por más de 450.000 televidentes, según la medidora Ibope
-FUENTE6|La Nacion
-NOTICIA7|El pato, el deporte nacional argentino que viajó a Medio Oriente y promete quedarse en Arabi...
-DETALLE7|Una delegación nacional se presentó en el Festival Cultural Etnodeportes, en que 18 países exhibieron disciplinas tradicionales
+NOTICIA5|Cómo proteger tus plantas de los hongos del Súper Niño
+DETALLE5|La humedad persistente favorece la aparición de enfermedades capaces de debilitar rápidamente el follaje y acelerar la caída de hojas
+FUENTE5|La Nacion
+NOTICIA6|Se consolida la alianza entre Trump y Silicon Valley en un boom económico provocado por la IA
+DETALLE6|La economía crece a una tasa récord de 6% anual y casi dos terceras partes es por la IA que ya ha transformado más de 70% de la economía estadounidense y a aspira a hacerlo con el 100% antes de 2030.
+FUENTE6|Clarin
+NOTICIA7|Rating: cuánto midió el repechaje de Masterchef Junior
+DETALLE7|La etapa clave del reality culinario juvenil fue seguida en AMBA por más de 450.000 televidentes, según la medidora Ibope
 FUENTE7|La Nacion
-NOTICIA8|Rusia lanzó un misil contra un centro comercial en Kiev: al menos cuatro personas murieron y...
-DETALLE8|Las cámaras de seguridad del shopping Oasis registraron el momento del impacto; se trata del tercer día consecutivo de ataques de Moscú sobre Ucrania
+NOTICIA8|El pato, el deporte nacional argentino que viajó a Medio Oriente y promete quedarse en Arabi...
+DETALLE8|Una delegación nacional se presentó en el Festival Cultural Etnodeportes, en que 18 países exhibieron disciplinas tradicionales
 FUENTE8|La Nacion
-NOTICIA9|Dulce de maní con dos ingredientes: una receta sin lácteos ni azúcar refinada
-DETALLE9|Una preparación sencilla, de textura cremosa y con un toque crocante que se puede resolver en pocos minutos. El secreto está en la elección de los ingredientes y en un paso clave antes de servir.
-FUENTE9|Clarin
-NOTICIA10|Esteban Lamothe se casó con Débora Nishimoto: todas las fotos y la lista de invitados
-DETALLE10|Los actores realizaron una celebración en el Círculo Italiano.Asistieron más de 150 invitados, entre ellos muchos famosos.
+NOTICIA9|Rusia lanzó un misil contra un centro comercial en Kiev: al menos cuatro personas murieron y...
+DETALLE9|Las cámaras de seguridad del shopping Oasis registraron el momento del impacto; se trata del tercer día consecutivo de ataques de Moscú sobre Ucrania
+FUENTE9|La Nacion
+NOTICIA10|Dulce de maní con dos ingredientes: una receta sin lácteos ni azúcar refinada
+DETALLE10|Una preparación sencilla, de textura cremosa y con un toque crocante que se puede resolver en pocos minutos. El secreto está en la elección de los ingredientes y en un paso clave antes de servir.
 FUENTE10|Clarin
-NOTICIA11|Aumenta el Seguro Social en Nueva York: confirman el pago que se aplicará a los jubilados de...
-DETALLE11|Aumenta el Seguro Social en Nueva York: los jubilados recibirán desde enero de 2027 un ajuste por costo de vida del 3,6%, que elevará el beneficio promedio mensual
-FUENTE11|La Nacion
-NOTICIA12|2027: el año de cambiar las estructuras, no solo las herramientas
-DETALLE12|La misma tecnología puede producir distintos resultados según cómo se implemente; decidir cómo modifica el trabajo depende de cada uno
+NOTICIA11|Esteban Lamothe se casó con Débora Nishimoto: todas las fotos y la lista de invitados
+DETALLE11|Los actores realizaron una celebración en el Círculo Italiano.Asistieron más de 150 invitados, entre ellos muchos famosos.
+FUENTE11|Clarin
+NOTICIA12|Aumenta el Seguro Social en Nueva York: confirman el pago que se aplicará a los jubilados de...
+DETALLE12|Aumenta el Seguro Social en Nueva York: los jubilados recibirán desde enero de 2027 un ajuste por costo de vida del 3,6%, que elevará el beneficio promedio mensual
 FUENTE12|La Nacion
-NOTICIA13|Una vieja casona transformada en posada boutique que celebra el arte y la buena vida
-DETALLE13|Cinco hermanos recuperaron una antigua propiedad en Chacras de Coria y la transformaron en una posada de doce habitaciones entre viñedos y jardines
+NOTICIA13|2027: el año de cambiar las estructuras, no solo las herramientas
+DETALLE13|La misma tecnología puede producir distintos resultados según cómo se implemente; decidir cómo modifica el trabajo depende de cada uno
 FUENTE13|La Nacion
-NOTICIA14|Cuatro almacenes de campo para visitar el fin de semana largo
-DETALLE14|Un camionero, una abogada, una pareja que dejó Palermo y la última pulpera de la provincia, detrás de cuatro mostradores del norte bonaerense.
+NOTICIA14|Una vieja casona transformada en posada boutique que celebra el arte y la buena vida
+DETALLE14|Cinco hermanos recuperaron una antigua propiedad en Chacras de Coria y la transformaron en una posada de doce habitaciones entre viñedos y jardines
 FUENTE14|La Nacion
-NOTICIA15|Los jóvenes tienen necesidad de mensajes y líderes creíbles
-DETALLE15|La falta de horizontes y el aislamiento pueden provocar depresiones graves
+NOTICIA15|Cuatro almacenes de campo para visitar el fin de semana largo
+DETALLE15|Un camionero, una abogada, una pareja que dejó Palermo y la última pulpera de la provincia, detrás de cuatro mostradores del norte bonaerense.
 FUENTE15|La Nacion
-NOTICIA16|Perdió todo en la inundación y sueña con volver a empezar: “Quiero estar aquí, tener mi casa”
-DETALLE16|
+NOTICIA16|Los jóvenes tienen necesidad de mensajes y líderes creíbles
+DETALLE16|La falta de horizontes y el aislamiento pueden provocar depresiones graves
 FUENTE16|La Nacion
-NOTICIA17|¿Por qué la Argentina, un país rico, ha vivido entre la inflación y la pobreza?
-DETALLE17|En “Alberdi contra el Estado”, Emilio Ocampo rescata las reflexiones económicas del autor de las “Bases”
+NOTICIA17|Perdió todo en la inundación y sueña con volver a empezar: “Quiero estar aquí, tener mi casa”
+DETALLE17|
 FUENTE17|La Nacion
-NOTICIA18|La vacía avenida del medio
-DETALLE18|
+NOTICIA18|¿Por qué la Argentina, un país rico, ha vivido entre la inflación y la pobreza?
+DETALLE18|En “Alberdi contra el Estado”, Emilio Ocampo rescata las reflexiones económicas del autor de las “Bases”
 FUENTE18|La Nacion
-NOTICIA19|Victoria Ocampo, participante activa, exigente y hasta polémica en el debate cultural global
-DETALLE19|Notable escritora, mujer comprometida con la libertad, su incansable iniciativa llevó a la Argentina a ser parte ​​​​​​​de la conversación intelectual del mundo
+NOTICIA19|La vacía avenida del medio
+DETALLE19|
 FUENTE19|La Nacion
-NOTICIA20|Eduardo Álvarez Tuñón: “La literatura está llamada a hacer sublime lo cotidiano”
-DETALLE20|La permanencia de lo efímero solo puede darla el arte, dice el escritor, que acaba de publicar sus “Cuentos completos” en una cuidada edición
+NOTICIA20|Victoria Ocampo, participante activa, exigente y hasta polémica en el debate cultural global
+DETALLE20|Notable escritora, mujer comprometida con la libertad, su incansable iniciativa llevó a la Argentina a ser parte ​​​​​​​de la conversación intelectual del mundo
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
