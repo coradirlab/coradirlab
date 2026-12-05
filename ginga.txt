@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 00:20:44
+ACTUALIZADO|2026-12-05 00:25:34
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Una vieja casona transformada en posada boutique que celebra el arte y la buena vida
-DETALLE1|Cinco hermanos recuperaron una antigua propiedad en Chacras de Coria y la transformaron en una posada de doce habitaciones entre viñedos y jardines
+NOTICIA1|2027: el año de cambiar las estructuras, no solo las herramientas
+DETALLE1|La misma tecnología puede producir distintos resultados según cómo se implemente; decidir cómo modifica el trabajo depende de cada uno
 FUENTE1|La Nacion
-NOTICIA2|Cuatro almacenes de campo para visitar el fin de semana largo
-DETALLE2|Un camionero, una abogada, una pareja que dejó Palermo y la última pulpera de la provincia, detrás de cuatro mostradores del norte bonaerense.
+NOTICIA2|Una vieja casona transformada en posada boutique que celebra el arte y la buena vida
+DETALLE2|Cinco hermanos recuperaron una antigua propiedad en Chacras de Coria y la transformaron en una posada de doce habitaciones entre viñedos y jardines
 FUENTE2|La Nacion
-NOTICIA3|Los jóvenes tienen necesidad de mensajes y líderes creíbles
-DETALLE3|La falta de horizontes y el aislamiento pueden provocar depresiones graves
+NOTICIA3|Cuatro almacenes de campo para visitar el fin de semana largo
+DETALLE3|Un camionero, una abogada, una pareja que dejó Palermo y la última pulpera de la provincia, detrás de cuatro mostradores del norte bonaerense.
 FUENTE3|La Nacion
-NOTICIA4|Perdió todo en la inundación y sueña con volver a empezar: “Quiero estar aquí, tener mi casa”
-DETALLE4|
+NOTICIA4|Los jóvenes tienen necesidad de mensajes y líderes creíbles
+DETALLE4|La falta de horizontes y el aislamiento pueden provocar depresiones graves
 FUENTE4|La Nacion
-NOTICIA5|¿Por qué la Argentina, un país rico, ha vivido entre la inflación y la pobreza?
-DETALLE5|En “Alberdi contra el Estado”, Emilio Ocampo rescata las reflexiones económicas del autor de las “Bases”
+NOTICIA5|Perdió todo en la inundación y sueña con volver a empezar: “Quiero estar aquí, tener mi casa”
+DETALLE5|
 FUENTE5|La Nacion
-NOTICIA6|La vacía avenida del medio
-DETALLE6|
+NOTICIA6|¿Por qué la Argentina, un país rico, ha vivido entre la inflación y la pobreza?
+DETALLE6|En “Alberdi contra el Estado”, Emilio Ocampo rescata las reflexiones económicas del autor de las “Bases”
 FUENTE6|La Nacion
-NOTICIA7|Victoria Ocampo, participante activa, exigente y hasta polémica en el debate cultural global
-DETALLE7|Notable escritora, mujer comprometida con la libertad, su incansable iniciativa llevó a la Argentina a ser parte ​​​​​​​de la conversación intelectual del mundo
+NOTICIA7|La vacía avenida del medio
+DETALLE7|
 FUENTE7|La Nacion
-NOTICIA8|Eduardo Álvarez Tuñón: “La literatura está llamada a hacer sublime lo cotidiano”
-DETALLE8|La permanencia de lo efímero solo puede darla el arte, dice el escritor, que acaba de publicar sus “Cuentos completos” en una cuidada edición
+NOTICIA8|Victoria Ocampo, participante activa, exigente y hasta polémica en el debate cultural global
+DETALLE8|Notable escritora, mujer comprometida con la libertad, su incansable iniciativa llevó a la Argentina a ser parte ​​​​​​​de la conversación intelectual del mundo
 FUENTE8|La Nacion
-NOTICIA9|Negar la finitud. El mercado de la longevidad extrema
-DETALLE9|Del deseo de prolongar la vida a cualquier costo al transhumanismo de Silicon Valley, la época parece empeñada en darle la espalda a la muerte
+NOTICIA9|Eduardo Álvarez Tuñón: “La literatura está llamada a hacer sublime lo cotidiano”
+DETALLE9|La permanencia de lo efímero solo puede darla el arte, dice el escritor, que acaba de publicar sus “Cuentos completos” en una cuidada edición
 FUENTE9|La Nacion
-NOTICIA10|Vacunatorio VIP: a confesión de parte…
-DETALLE10|La declaración del periodista Verbitsky confirma la escandalosa asignación de dosis a amigos del poder durante el gobierno de Alberto Fernández
+NOTICIA10|Negar la finitud. El mercado de la longevidad extrema
+DETALLE10|Del deseo de prolongar la vida a cualquier costo al transhumanismo de Silicon Valley, la época parece empeñada en darle la espalda a la muerte
 FUENTE10|La Nacion
-NOTICIA11|Milei, el peronismo y el Sísifo argentino
-DETALLE11|Pese a las críticas de la oposición y a que la desaprobación al Gobierno permanece en niveles altos, hay una parte importante de la sociedad en la que parece primar la idea de que no se debe desperdiciar el sacrificio realizado en los últimos tres años y comenzar todo de nuevo, como el personaje de la mitología griega
+NOTICIA11|Vacunatorio VIP: a confesión de parte…
+DETALLE11|La declaración del periodista Verbitsky confirma la escandalosa asignación de dosis a amigos del poder durante el gobierno de Alberto Fernández
 FUENTE11|La Nacion
-NOTICIA12|Agroquímicos y el costo de restricciones sin sustento
-DETALLE12|
+NOTICIA12|Milei, el peronismo y el Sísifo argentino
+DETALLE12|Pese a las críticas de la oposición y a que la desaprobación al Gobierno permanece en niveles altos, hay una parte importante de la sociedad en la que parece primar la idea de que no se debe desperdiciar el sacrificio realizado en los últimos tres años y comenzar todo de nuevo, como el personaje de la mitología griega
 FUENTE12|La Nacion
-NOTICIA13|Cartas sábado: Mirar para adelante, costo, diagnósticos de VIH
+NOTICIA13|Agroquímicos y el costo de restricciones sin sustento
 DETALLE13|
 FUENTE13|La Nacion
-NOTICIA14|La deuda moral de quienes promovieron las apuestas
+NOTICIA14|Cartas sábado: Mirar para adelante, costo, diagnósticos de VIH
 DETALLE14|
 FUENTE14|La Nacion
-NOTICIA15|Los últimos enemigos de Sir Ranulph Fiennes
+NOTICIA15|La deuda moral de quienes promovieron las apuestas
 DETALLE15|
 FUENTE15|La Nacion
-NOTICIA16|Javi, superhéroe, ahora va por la UCA y el Papa
+NOTICIA16|Los últimos enemigos de Sir Ranulph Fiennes
 DETALLE16|
 FUENTE16|La Nacion
-NOTICIA17|Lecturas. ¿Cómo queremos vivir? La pregunta que (casi) nadie se hace frente a la IA
-DETALLE17|Ante la aceleración de avances tecnológicos que impactan en lo político y lo cultural, la investigación social reclama un lugar para pensar más allá del vértigo
+NOTICIA17|Javi, superhéroe, ahora va por la UCA y el Papa
+DETALLE17|
 FUENTE17|La Nacion
-NOTICIA18|Arturo Pérez-Reverte: “Estamos llegando al final de Occidente”
-DETALLE18|
+NOTICIA18|Lecturas. ¿Cómo queremos vivir? La pregunta que (casi) nadie se hace frente a la IA
+DETALLE18|Ante la aceleración de avances tecnológicos que impactan en lo político y lo cultural, la investigación social reclama un lugar para pensar más allá del vértigo
 FUENTE18|La Nacion
-NOTICIA19|Elizabeth Márquez cuenta cómo fue ser madre a los 47 y habla de su actual amor a distancia: ...
-DETALLE19|La exmodelo y emprendedora explica por qué hoy solo se preocupa por disfrutar del presente
+NOTICIA19|Arturo Pérez-Reverte: “Estamos llegando al final de Occidente”
+DETALLE19|
 FUENTE19|La Nacion
-NOTICIA20|Katya Gorchinskaya: “La transformación mediante IA no es un problema tecnológico, sino de li...
-DETALLE20|La creadora de J·Index, que reúne miles de casos de inteligencia artificial en medios de todo el mundo, advierte sobre el desplazamiento laboral, los riesgos de perder habilidades periodísticas y las dificultades para transformar los modelos de negocio
+NOTICIA20|Elizabeth Márquez cuenta cómo fue ser madre a los 47 y habla de su actual amor a distancia: ...
+DETALLE20|La exmodelo y emprendedora explica por qué hoy solo se preocupa por disfrutar del presente
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
