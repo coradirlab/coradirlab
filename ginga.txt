@@ -1,43 +1,43 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 21:50:45
+ACTUALIZADO|2026-12-04 21:55:34
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Pakistán renueva su oferta de mediación y propone Islamabad para las negociaciones entre Irá...
 DETALLE1|Shehbaz Sharif formuló la oferta ante Masud Pezeshkian durante la cumbre de la ECO en Teherán, mientras el conflicto cumple nueve meses y persiste el bloqueo naval estadounidense contra los puertos iraníes
 FUENTE1|Infobae Mundo
-NOTICIA2|Rusia amplía su infraestructura militar cerca de Finlandia en medio de la tensión con Europa
-DETALLE2|Imágenes satelitales muestran avances en cinco puntos que van de Leningrado al Ártico, en medio de acusaciones cruzadas entre Moscú y el bloque europeo por la guerra en Ucrania
-FUENTE2|Infobae Mundo
-NOTICIA3|Ajedrez: Faustino Oro ganó el duelo de líderes y quedó solo al frente del Campeonato Argenti...
-DETALLE3|En La Plata, el chico de 13 años superó a Fernando Peralta y lleva cuatro triunfos en cuatro partidas; Diego Flores está a medio punto
-FUENTE3|La Nacion
-NOTICIA4|Por qué el calendario de Adviento y las 4 semanas litúrgicas no siempre coinciden en el tiempo
-DETALLE4|Ambas tradiciones comparten un origen religioso común, pero el conteo popular que arranca el 1 de diciembre sigue una lógica distinta a la de los domingos marcados por el encendido de velas en la corona cristiana
-FUENTE4|Infobae Mundo
-NOTICIA5|Beltrán sigue en River: la selección, las cargadas, un reproche y los reflejos en el “arco m...
-DETALLE5|De 22 años, renovó el contrato con la entidad millonaria hasta diciembre de 2029; explosión, dudas y consolidación de un arquero con destino en el exterior
-FUENTE5|La Nacion
-NOTICIA6|Eisenkot rechazó la oferta de Netanyahu para formar un Gobierno de unidad y no descartó conv...
-DETALLE6|La formación Yashar acusó al primer ministro de actuar de forma histérica tras proponer una rotación en el cargo y congelar la reforma judicial, junto con una investigación estatal sobre los fallos de seguridad
-FUENTE6|Infobae Mundo
-NOTICIA7|El cuerpo hallado bajo concreto en una estación de servicio abandonada sería de un hombre de...
-DETALLE7|La fiscalía espera el resultado de pruebas de ADN para confirmar la identificación de la víctima; se comparará con muestras de un caso de 2022
-FUENTE7|La Nacion
-NOTICIA8|Cómo construir crédito en Estados Unidos siendo inmigrante y qué cambió en 2026 para quienes...
-DETALLE8|Una orden ejecutiva abrió una revisión de las reglas sobre identificación bancaria, aunque no estableció la prohibición inmediata de operar con ese número.
-FUENTE8|Clarin
-NOTICIA9|Ya tiene fecha confirmada el primer Festival Lumière de cine clásico y restaurado en Buenos ...
-DETALLE9|Se realizará entre el 17 y el 21 de febrero, inspirado en la muestra francesa que dirige el responsable artístico de Cannes; la programación se conocerá a mediados de enero
-FUENTE9|La Nacion
-NOTICIA10|Una carpa precaria y temperaturas bajo cero: Nueva York demanda a ICE para frenar un centro ...
-DETALLE10|El centro, con capacidad para albergar 100 mujeres, está en sus etapas finales de construcción. La gobernadora del estado de Nueva York y la Fiscal General Letitia James dijeron que el ICE no ha respondido a sus preguntas sobre cómo proveerán los servicios básicos.
-FUENTE10|Clarin
-NOTICIA11|Un caza F-16 de EE.UU. es estrelló en el estrecho de Ormuz y un dron naval rescató al piloto
-DETALLE11|Trump afirmó que todavía no está claro si el avión fue derribado o sufrió un desperfecto mecánico
-FUENTE11|La Nacion
-NOTICIA12|Javier Milei y sus medidas, en vivo: el mandatario sostuvo que no tolerará “vetos” a su acue...
-DETALLE12|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|Javier Milei y sus medidas, en vivo: el mandatario sostuvo que no tolerará “vetos” a su acue...
+DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE2|La Nacion
+NOTICIA3|Rusia amplía su infraestructura militar cerca de Finlandia en medio de la tensión con Europa
+DETALLE3|Imágenes satelitales muestran avances en cinco puntos que van de Leningrado al Ártico, en medio de acusaciones cruzadas entre Moscú y el bloque europeo por la guerra en Ucrania
+FUENTE3|Infobae Mundo
+NOTICIA4|Ajedrez: Faustino Oro ganó el duelo de líderes y quedó solo al frente del Campeonato Argenti...
+DETALLE4|En La Plata, el chico de 13 años superó a Fernando Peralta y lleva cuatro triunfos en cuatro partidas; Diego Flores está a medio punto
+FUENTE4|La Nacion
+NOTICIA5|Por qué el calendario de Adviento y las 4 semanas litúrgicas no siempre coinciden en el tiempo
+DETALLE5|Ambas tradiciones comparten un origen religioso común, pero el conteo popular que arranca el 1 de diciembre sigue una lógica distinta a la de los domingos marcados por el encendido de velas en la corona cristiana
+FUENTE5|Infobae Mundo
+NOTICIA6|Beltrán sigue en River: la selección, las cargadas, un reproche y los reflejos en el “arco m...
+DETALLE6|De 22 años, renovó el contrato con la entidad millonaria hasta diciembre de 2029; explosión, dudas y consolidación de un arquero con destino en el exterior
+FUENTE6|La Nacion
+NOTICIA7|Eisenkot rechazó la oferta de Netanyahu para formar un Gobierno de unidad y no descartó conv...
+DETALLE7|La formación Yashar acusó al primer ministro de actuar de forma histérica tras proponer una rotación en el cargo y congelar la reforma judicial, junto con una investigación estatal sobre los fallos de seguridad
+FUENTE7|Infobae Mundo
+NOTICIA8|El cuerpo hallado bajo concreto en una estación de servicio abandonada sería de un hombre de...
+DETALLE8|La fiscalía espera el resultado de pruebas de ADN para confirmar la identificación de la víctima; se comparará con muestras de un caso de 2022
+FUENTE8|La Nacion
+NOTICIA9|Cómo construir crédito en Estados Unidos siendo inmigrante y qué cambió en 2026 para quienes...
+DETALLE9|Una orden ejecutiva abrió una revisión de las reglas sobre identificación bancaria, aunque no estableció la prohibición inmediata de operar con ese número.
+FUENTE9|Clarin
+NOTICIA10|Ya tiene fecha confirmada el primer Festival Lumière de cine clásico y restaurado en Buenos ...
+DETALLE10|Se realizará entre el 17 y el 21 de febrero, inspirado en la muestra francesa que dirige el responsable artístico de Cannes; la programación se conocerá a mediados de enero
+FUENTE10|La Nacion
+NOTICIA11|Una carpa precaria y temperaturas bajo cero: Nueva York demanda a ICE para frenar un centro ...
+DETALLE11|El centro, con capacidad para albergar 100 mujeres, está en sus etapas finales de construcción. La gobernadora del estado de Nueva York y la Fiscal General Letitia James dijeron que el ICE no ha respondido a sus preguntas sobre cómo proveerán los servicios básicos.
+FUENTE11|Clarin
+NOTICIA12|Un caza F-16 de EE.UU. es estrelló en el estrecho de Ormuz y un dron naval rescató al piloto
+DETALLE12|Trump afirmó que todavía no está claro si el avión fue derribado o sufrió un desperfecto mecánico
 FUENTE12|La Nacion
 NOTICIA13|Diseño de baños: qué alternativas a la ducha abierta están incorporando los profesionales
 DETALLE13|Buscan conservar la amplitud de los baños modernos y resolver algunos inconvenientes de las duchas sin cerramiento.
