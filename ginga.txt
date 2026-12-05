@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 18:25:39
+ACTUALIZADO|2026-12-05 18:31:02
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Abierto de Palermo: La Ensenada superó con un gol de oro a Don Ercole y se queda en la Tripl...
-DETALLE1|En un año en el que se esperaba que luchara más arriba, el conjunto de Luján terminó sufriendo para retener su lugar en los tres torneos
+NOTICIA1|Quién es Jon Echeverría, la cara joven del PP que desafía a la izquierda en el País Vasco y ...
+DETALLE1|Con 22 años, se convirtió en una de las revelaciones de la política española y recibió el respaldo de Alberto Núñez Feijóo durante la campaña electoral
 FUENTE1|La Nacion
-NOTICIA2|Las razones por las que Warren Buffett vivió casi 70 años en la misma casa
-DETALLE2|Pese a ser uno de los hombres más ricos del mundo, el empresario mantuvo un bajo perfil en el mercado inmobiliario
+NOTICIA2|Fue detenido un importante jefe policial luego de una acusación de abuso sexual
+DETALLE2|La denuncia fue presentada por una subordinada de Claudio César Cuñé, que hasta el arresto estaba a cargo de varios cuerpos especiales
 FUENTE2|La Nacion
-NOTICIA3|Despedida tumbera. Disparos al aire y una moto quemada como homenaje a un delincuente que fu...
-DETALLE3|El vecino que fue rodeado y amenazado por varios motochorros está preso, acusado de homicidio en exceso de la legítima defensa
+NOTICIA3|Abierto de Palermo: La Ensenada superó con un gol de oro a Don Ercole y se queda en la Tripl...
+DETALLE3|En un año en el que se esperaba que luchara más arriba, el conjunto de Luján terminó sufriendo para retener su lugar en los tres torneos
 FUENTE3|La Nacion
-NOTICIA4|Gabriel Rolón y el secreto para cuidar la relación de pareja y mantenerla
-DETALLE4|En una entrevista exclusiva para LN+, el psicoanalista y escritor propuso una mirada cruda sobre el amor, la muerte y el cómo el deseo produce incomodidad
+NOTICIA4|Las razones por las que Warren Buffett vivió casi 70 años en la misma casa
+DETALLE4|Pese a ser uno de los hombres más ricos del mundo, el empresario mantuvo un bajo perfil en el mercado inmobiliario
 FUENTE4|La Nacion
-NOTICIA5|Los mandatos que seguimos sin darnos cuenta: la reflexión de Gabriel Rolón sobre nuestras de...
-DETALLE5|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
+NOTICIA5|Despedida tumbera. Disparos al aire y una moto quemada como homenaje a un delincuente que fu...
+DETALLE5|El vecino que fue rodeado y amenazado por varios motochorros está preso, acusado de homicidio en exceso de la legítima defensa
 FUENTE5|La Nacion
-NOTICIA6|Ed Sheeran compró tierras agrícolas, construyó un estanque y plantó más de 14.000 árboles pa...
-DETALLE6|En el condado de Suffolk, el músico británico reconvirtió campos linderos a su propiedad en un proyecto de reasilvestramiento con lagunas y praderas nativas para recuperar la biodiversidad y compensar su daño al medio ambiente
+NOTICIA6|Gabriel Rolón y el secreto para cuidar la relación de pareja y mantenerla
+DETALLE6|En una entrevista exclusiva para LN+, el psicoanalista y escritor propuso una mirada cruda sobre el amor, la muerte y el cómo el deseo produce incomodidad
 FUENTE6|La Nacion
-NOTICIA7|En el peronismo ya evalúan alternativas para definir el candidato sin PASO, pero están lejos...
-DETALLE7|Frente a la posible suspensión de las primarias en 2027, los jefes partidarios discuten la chance de organizar una interna cerrada o una elección abierta; reparos sobre el costo y la capacidad de logística
+NOTICIA7|Los mandatos que seguimos sin darnos cuenta: la reflexión de Gabriel Rolón sobre nuestras de...
+DETALLE7|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
 FUENTE7|La Nacion
-NOTICIA8|Encontraron más de 100 cadáveres de 1500 años dentro de una pirámide maya
-DETALLE8|Arqueólogos descubrieron restos humanos en un pozo de cremación en Guatemala; el hallazgo desafía teorías sobre la relación entre los antiguos mayas y la civilización de Teotihuacán
+NOTICIA8|Ed Sheeran compró tierras agrícolas, construyó un estanque y plantó más de 14.000 árboles pa...
+DETALLE8|En el condado de Suffolk, el músico británico reconvirtió campos linderos a su propiedad en un proyecto de reasilvestramiento con lagunas y praderas nativas para recuperar la biodiversidad y compensar su daño al medio ambiente
 FUENTE8|La Nacion
-NOTICIA9|Uno de los institutos para discapacitados más grandes de la provincia denuncia que está al b...
-DETALLE9|Se trata del IDANI, que atiende a 217 personas; tiene un hogar, dos centros médicos y dos escuelas
+NOTICIA9|En el peronismo ya evalúan alternativas para definir el candidato sin PASO, pero están lejos...
+DETALLE9|Frente a la posible suspensión de las primarias en 2027, los jefes partidarios discuten la chance de organizar una interna cerrada o una elección abierta; reparos sobre el costo y la capacidad de logística
 FUENTE9|La Nacion
-NOTICIA10|Operación Metro Surge: un informe revela el modus operandi del ICE con migrantes que terminó...
-DETALLE10|Operación Metro Surge: una investigación revela cómo el ICE aisló a los inmigrantes detenidos en Minnesota y, según testimonios, los presionó para irse
+NOTICIA10|Encontraron más de 100 cadáveres de 1500 años dentro de una pirámide maya
+DETALLE10|Arqueólogos descubrieron restos humanos en un pozo de cremación en Guatemala; el hallazgo desafía teorías sobre la relación entre los antiguos mayas y la civilización de Teotihuacán
 FUENTE10|La Nacion
-NOTICIA11|Luigi Mangione dijo que no es un “héroe” y se disculpó con la familia del empresario que ase...
-DETALLE11|El joven mostró su arrepentimiento por el homicidio de Brian Thompson y señaló que no merece admiración por lo que hizo: la fiscalía pedirá cadena perpetua
+NOTICIA11|Uno de los institutos para discapacitados más grandes de la provincia denuncia que está al b...
+DETALLE11|Se trata del IDANI, que atiende a 217 personas; tiene un hogar, dos centros médicos y dos escuelas
 FUENTE11|La Nacion
-NOTICIA12|Yanina Welp: “Las democracias son más resilientes cuando tienen capacidad de procesar con éx...
-DETALLE12|La polarización extrema posiciones y reduce el pluralismo. Sin embargo, cada vez hay más personas que se alejan de los extremos porque se agotan de esa dinámica, sostiene esta politóloga e investigadora argentina.
-FUENTE12|Clarin
-NOTICIA13|Manchester United goleó tras la protesta de los hinchas en la previa y Mauricio Pochettino l...
-DETALLE13|El equipo del entrenador argentino se impuso por 3-1 en Old Trafford, en una jornada que comenzó con incidentes y obligó a retrasar 95 minutos el inicio del partido
+NOTICIA12|Operación Metro Surge: un informe revela el modus operandi del ICE con migrantes que terminó...
+DETALLE12|Operación Metro Surge: una investigación revela cómo el ICE aisló a los inmigrantes detenidos en Minnesota y, según testimonios, los presionó para irse
+FUENTE12|La Nacion
+NOTICIA13|Luigi Mangione dijo que no es un “héroe” y se disculpó con la familia del empresario que ase...
+DETALLE13|El joven mostró su arrepentimiento por el homicidio de Brian Thompson y señaló que no merece admiración por lo que hizo: la fiscalía pedirá cadena perpetua
 FUENTE13|La Nacion
-NOTICIA14|Con tiros al aire y una moto incendiada: así fue la despedida "tumbera" a un ladrón de 18 añ...
-DETALLE14|Ocurrió este viernes en Tolosa, donde se congregaron decenas de motos y se reportaron al menos siete disparos.Fue la despedida de Alex Agüero (18), quien había recuperado su libertad tras ser detenido por un delito automotor y el miércoles fue baleado por un hombre que se resistió a un asalto.
+NOTICIA14|Yanina Welp: “Las democracias son más resilientes cuando tienen capacidad de procesar con éx...
+DETALLE14|La polarización extrema posiciones y reduce el pluralismo. Sin embargo, cada vez hay más personas que se alejan de los extremos porque se agotan de esa dinámica, sostiene esta politóloga e investigadora argentina.
 FUENTE14|Clarin
-NOTICIA15|Macri y Bullrich comparten un diagnóstico parecido sobre Milei, miran a los gobernadores y d...
-DETALLE15|Ambos están preocupados por la economía. El ex presidente no descarta que un mandatario provincial deba ser el candidato presidencial. La ex ministra sigue apostando a la diferenciación y busca el apoyo de ejecutivos locales.
-FUENTE15|Clarin
-NOTICIA16|El fracaso de la Patria Grande
-DETALLE16|En los temas centrales de las agendas regional e internacional, cada país latinoamericano sigue manejando sus asuntos por su cuenta, sin mayor atención a los compromisos multilaterales.
+NOTICIA15|Manchester United goleó tras la protesta de los hinchas en la previa y Mauricio Pochettino l...
+DETALLE15|El equipo del entrenador argentino se impuso por 3-1 en Old Trafford, en una jornada que comenzó con incidentes y obligó a retrasar 95 minutos el inicio del partido
+FUENTE15|La Nacion
+NOTICIA16|Con tiros al aire y una moto incendiada: así fue la despedida "tumbera" a un ladrón de 18 añ...
+DETALLE16|Ocurrió este viernes en Tolosa, donde se congregaron decenas de motos y se reportaron al menos siete disparos.Fue la despedida de Alex Agüero (18), quien había recuperado su libertad tras ser detenido por un delito automotor y el miércoles fue baleado por un hombre que se resistió a un asalto.
 FUENTE16|Clarin
-NOTICIA17|OpenAI y Anthropic aseguran que hallaron una serie de vulnerabilidades en la criptografía qu...
-DETALLE17|Ambas empresas, líderes a nivel global en el desarrollo de la inteligencia artificial, emitieron un comunicado conjunto alertando sobre sus descubrimientos, aunque sin dar mayores precisiones.Las compañías creadoras de ChatGPT y Claude insistieron en la necesidad de adoptar seguridad poscuántica.
+NOTICIA17|Macri y Bullrich comparten un diagnóstico parecido sobre Milei, miran a los gobernadores y d...
+DETALLE17|Ambos están preocupados por la economía. El ex presidente no descarta que un mandatario provincial deba ser el candidato presidencial. La ex ministra sigue apostando a la diferenciación y busca el apoyo de ejecutivos locales.
 FUENTE17|Clarin
-NOTICIA18|Cayó una banda tenía base en Dubai y desde Argentina enviaba cocaína a Europa en barco
-DETALLE18|Secuestraron más de 105 kilos de cocaína en un container en el puerto de Dock Sud.La organización era dirigida desde Buenos Aires por un joven albanés de 24 años.
+NOTICIA18|El fracaso de la Patria Grande
+DETALLE18|En los temas centrales de las agendas regional e internacional, cada país latinoamericano sigue manejando sus asuntos por su cuenta, sin mayor atención a los compromisos multilaterales.
 FUENTE18|Clarin
-NOTICIA19|Nidal Hasan fue ejecutado: autoridades del Ejército en Fort Hood confirman su muerte por pel...
-DETALLE19|El exmayor del Ejército de Estados Unidos Nidal Malik Hasan fue ejecutado por pelotón de fusilamiento en Fort Hood, Texas, el sábado 5 de diciembre de 2026, y fue declarado muerto a la 1:17 p. m. CST (2:17 p. m. EST), confirmó el Ejército estadounidense. Llevada a cabo por un pelotón de fusilamiento de 14 soldados f...
+NOTICIA19|OpenAI y Anthropic aseguran que hallaron una serie de vulnerabilidades en la criptografía qu...
+DETALLE19|Ambas empresas, líderes a nivel global en el desarrollo de la inteligencia artificial, emitieron un comunicado conjunto alertando sobre sus descubrimientos, aunque sin dar mayores precisiones.Las compañías creadoras de ChatGPT y Claude insistieron en la necesidad de adoptar seguridad poscuántica.
 FUENTE19|Clarin
-NOTICIA20|Riesgo de recesión, internas y diferencias con Milei: los múltiples frentes de un impopular ...
-DETALLE20|Con el desempleo en el 10% y una recesión en el horizonte, el presidente destituyó a su ministro más popular y enfrenta presiones de la derecha chilena para que se plante ante Milei por el tránsito hacia las Malvinas
-FUENTE20|La Nacion
+NOTICIA20|Cayó una banda tenía base en Dubai y desde Argentina enviaba cocaína a Europa en barco
+DETALLE20|Secuestraron más de 105 kilos de cocaína en un container en el puerto de Dock Sud.La organización era dirigida desde Buenos Aires por un joven albanés de 24 años.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
