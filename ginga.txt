@@ -1,19 +1,19 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 09:15:46
+ACTUALIZADO|2026-12-05 09:20:47
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|En medio de la crisis económica, el régimen de Irán dijo que no cederá ante la presión de EE...
-DETALLE1|El mandatario rechazó los reportes sobre la falta de recursos, pese a que el índice interanual llegó al 91% en noviembre, según datos oficiales
-FUENTE1|Infobae Mundo
-NOTICIA2|Irán apunta a EE.UU. tras el choque del caza F-16 en el estrecho de Ormuz y dice que se debi...
-DETALLE2|Un portavoz del Ejército afirmó que el incidente fue un error operativo y a una identificación errónea por parte del Centcom
-FUENTE2|La Nacion
-NOTICIA3|Cuánto cuesta el pan dulce de Artiaga, uno de los más emblemáticos de Buenos Aires
-DETALLE3|La panadería porteña ofrece a la venta sus productos tradicionales para la Navidad con diferentes precios y sabores; en diálogo con LA NACION su dueño dio detalles al respecto
+NOTICIA1|Colapinto quedó 13º en la última práctica libre del Gran Premio de Abu Dhabi y se prepara pa...
+DETALLE1|El argentino realizó la tercera práctica en la última fecha de la temporada 2026 de la Fórmula 1; a las 11, la clasificación
+FUENTE1|La Nacion
+NOTICIA2|En medio de la crisis económica, el régimen de Irán dijo que no cederá ante la presión de EE...
+DETALLE2|El mandatario rechazó los reportes sobre la falta de recursos, pese a que el índice interanual llegó al 91% en noviembre, según datos oficiales
+FUENTE2|Infobae Mundo
+NOTICIA3|Irán apunta a EE.UU. tras el choque del caza F-16 en el estrecho de Ormuz y dice que se debi...
+DETALLE3|Un portavoz del Ejército afirmó que el incidente fue un error operativo y a una identificación errónea por parte del Centcom
 FUENTE3|La Nacion
-NOTICIA4|Colapinto quedó 13º en la última práctica libre del Gran Premio de Abu Dhabi y se prepara pa...
-DETALLE4|El argentino realizó la tercera práctica en la última fecha de la temporada 2026 de la Fórmula 1; a las 11, la clasificación
+NOTICIA4|Cuánto cuesta el pan dulce de Artiaga, uno de los más emblemáticos de Buenos Aires
+DETALLE4|La panadería porteña ofrece a la venta sus productos tradicionales para la Navidad con diferentes precios y sabores; en diálogo con LA NACION su dueño dio detalles al respecto
 FUENTE4|La Nacion
 NOTICIA5|Hay alerta amarilla por tormentas, vientos y calor extremo para este sábado 5 de diciembre: ...
 DETALLE5|El SMN informó que se esperan importantes lluvias en el norte del país; en el AMBA, la máxima será de 30°C
