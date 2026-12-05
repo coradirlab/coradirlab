@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-04 21:35:33
+ACTUALIZADO|2026-12-04 21:40:46
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Por qué el calendario de Adviento y las 4 semanas litúrgicas no siempre coinciden en el tiempo
-DETALLE1|Ambas tradiciones comparten un origen religioso común, pero el conteo popular que arranca el 1 de diciembre sigue una lógica distinta a la de los domingos marcados por el encendido de velas en la corona cristiana
-FUENTE1|Infobae Mundo
-NOTICIA2|Beltrán sigue en River: la selección, las cargadas, un reproche y los reflejos en el “arco m...
-DETALLE2|De 22 años, renovó el contrato con la entidad millonaria hasta diciembre de 2029; explosión, dudas y consolidación de un arquero con destino en el exterior
-FUENTE2|La Nacion
-NOTICIA3|Eisenkot rechazó la oferta de Netanyahu para formar un Gobierno de unidad y no descartó conv...
-DETALLE3|La formación Yashar acusó al primer ministro de actuar de forma histérica tras proponer una rotación en el cargo y congelar la reforma judicial, junto con una investigación estatal sobre los fallos de seguridad
-FUENTE3|Infobae Mundo
-NOTICIA4|El cuerpo hallado bajo concreto en una estación de servicio abandonada sería de un hombre de...
-DETALLE4|La fiscalía espera el resultado de pruebas de ADN para confirmar la identificación de la víctima; se comparará con muestras de un caso de 2022
-FUENTE4|La Nacion
-NOTICIA5|Ya tiene fecha confirmada el primer Festival Lumière de cine clásico y restaurado en Buenos ...
-DETALLE5|Se realizará entre el 17 y el 21 de febrero, inspirado en la muestra francesa que dirige el responsable artístico de Cannes; la programación se conocerá a mediados de enero
+NOTICIA1|Ajedrez: Faustino Oro ganó el duelo de líderes y quedó solo al frente del Campeonato Argenti...
+DETALLE1|En La Plata, el chico de 13 años superó a Fernando Peralta y lleva cuatro triunfos en cuatro partidas; Diego Flores está a medio punto
+FUENTE1|La Nacion
+NOTICIA2|Por qué el calendario de Adviento y las 4 semanas litúrgicas no siempre coinciden en el tiempo
+DETALLE2|Ambas tradiciones comparten un origen religioso común, pero el conteo popular que arranca el 1 de diciembre sigue una lógica distinta a la de los domingos marcados por el encendido de velas en la corona cristiana
+FUENTE2|Infobae Mundo
+NOTICIA3|Beltrán sigue en River: la selección, las cargadas, un reproche y los reflejos en el “arco m...
+DETALLE3|De 22 años, renovó el contrato con la entidad millonaria hasta diciembre de 2029; explosión, dudas y consolidación de un arquero con destino en el exterior
+FUENTE3|La Nacion
+NOTICIA4|Eisenkot rechazó la oferta de Netanyahu para formar un Gobierno de unidad y no descartó conv...
+DETALLE4|La formación Yashar acusó al primer ministro de actuar de forma histérica tras proponer una rotación en el cargo y congelar la reforma judicial, junto con una investigación estatal sobre los fallos de seguridad
+FUENTE4|Infobae Mundo
+NOTICIA5|El cuerpo hallado bajo concreto en una estación de servicio abandonada sería de un hombre de...
+DETALLE5|La fiscalía espera el resultado de pruebas de ADN para confirmar la identificación de la víctima; se comparará con muestras de un caso de 2022
 FUENTE5|La Nacion
-NOTICIA6|Un caza F-16 de EE.UU. es estrelló en el estrecho de Ormuz y un dron naval rescató al piloto
-DETALLE6|Trump afirmó que todavía no está claro si el avión fue derribado o sufrió un desperfecto mecánico
+NOTICIA6|Ya tiene fecha confirmada el primer Festival Lumière de cine clásico y restaurado en Buenos ...
+DETALLE6|Se realizará entre el 17 y el 21 de febrero, inspirado en la muestra francesa que dirige el responsable artístico de Cannes; la programación se conocerá a mediados de enero
 FUENTE6|La Nacion
-NOTICIA7|Javier Milei y sus medidas, en vivo: el mandatario sostuvo que no tolerará “vetos” a su acue...
-DETALLE7|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA7|Un caza F-16 de EE.UU. es estrelló en el estrecho de Ormuz y un dron naval rescató al piloto
+DETALLE7|Trump afirmó que todavía no está claro si el avión fue derribado o sufrió un desperfecto mecánico
 FUENTE7|La Nacion
-NOTICIA8|Qué ver en Netflix: las mejores series y películas para ver este fin de semana XL
-DETALLE8|La plataforma ya tiene listo el ranking del contenido más visto por los suscriptores de Argentina para que elegir qué ver no se convierta en un dolor de cabeza
+NOTICIA8|Javier Milei y sus medidas, en vivo: el mandatario sostuvo que no tolerará “vetos” a su acue...
+DETALLE8|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE8|La Nacion
-NOTICIA9|Gabriel Rolón dio detalles del impacto de desear aquello que no tenemos
-DETALLE9|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
+NOTICIA9|Qué ver en Netflix: las mejores series y películas para ver este fin de semana XL
+DETALLE9|La plataforma ya tiene listo el ranking del contenido más visto por los suscriptores de Argentina para que elegir qué ver no se convierta en un dolor de cabeza
 FUENTE9|La Nacion
-NOTICIA10|De Palermo a Boedo, de Villa Ortúzar a Parque Patricios: un día con las librerías independie...
-DETALLE10|Este sábado, la cámara que agrupa al circuito librero barrial organiza una jornada gratuita con feria de libros, charlas con autores, lecturas y música al aire libre; hay también actividades creativas para chicos
+NOTICIA10|Gabriel Rolón dio detalles del impacto de desear aquello que no tenemos
+DETALLE10|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
 FUENTE10|La Nacion
-NOTICIA11|Rusia sufre pérdidas militares récord mientras Ucrania recupera terreno
-DETALLE11|Casi 70.000 soldados rusos murieron o sufrieron heridas graves en noviembre, según una evaluación de un gobierno occidental
-FUENTE11|Infobae Mundo
-NOTICIA12|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
-DETALLE12|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
-FUENTE12|La Nacion
-NOTICIA13|Yanina Latorre cruzó a la China Suárez tras su revés en la Justicia
-DETALLE13|Luego de que la actriz celebrara en redes el embargo por más de dos millones de pesos dictado por la Justicia, la conductora redobló la apuesta
+NOTICIA11|De Palermo a Boedo, de Villa Ortúzar a Parque Patricios: un día con las librerías independie...
+DETALLE11|Este sábado, la cámara que agrupa al circuito librero barrial organiza una jornada gratuita con feria de libros, charlas con autores, lecturas y música al aire libre; hay también actividades creativas para chicos
+FUENTE11|La Nacion
+NOTICIA12|Rusia sufre pérdidas militares récord mientras Ucrania recupera terreno
+DETALLE12|Casi 70.000 soldados rusos murieron o sufrieron heridas graves en noviembre, según una evaluación de un gobierno occidental
+FUENTE12|Infobae Mundo
+NOTICIA13|Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos l...
+DETALLE13|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
 FUENTE13|La Nacion
-NOTICIA14|Conrado Estol explicó cuándo la ansiedad puede convertirse en una señal de alerta
-DETALLE14|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
+NOTICIA14|Yanina Latorre cruzó a la China Suárez tras su revés en la Justicia
+DETALLE14|Luego de que la actriz celebrara en redes el embargo por más de dos millones de pesos dictado por la Justicia, la conductora redobló la apuesta
 FUENTE14|La Nacion
-NOTICIA15|Café: cuáles son los riesgos de su consumo y cómo puede afectar la salud cardiovascular
-DETALLE15|Jorge Tartaglione explicó en LN+ cómo se relaciona el consumo de esta bebida con las arritmias y las enfermedades cardíacas; qué cantidad aconsejó y por qué destacó la importancia del filtrado
+NOTICIA15|Conrado Estol explicó cuándo la ansiedad puede convertirse en una señal de alerta
+DETALLE15|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
 FUENTE15|La Nacion
-NOTICIA16|Emmanuel Macron inaugurará 6 vidrieras diseñadas por la artista Claire Tabouret en la catedr...
-DETALLE16|Las composiciones contemporáneas, fabricadas en un taller de Reims con más de tres siglos de historia, reemplazan a las piezas originales de Eugène-Emmanuel Viollet-le-Duc e ilustran un versículo bíblico sobre Pentecostés elegido por la autoridad eclesiástica local
-FUENTE16|Infobae Mundo
-NOTICIA17|Por qué recomiendan tirar vinagre por las rejillas del hogar
-DETALLE17|El uso frecuente de este producto natural elimina bacterias y residuos acumulados; los especialistas detallan la eficacia del ácido acético en las cañerías
-FUENTE17|La Nacion
-NOTICIA18|Así fue el cumpleaños de Cami Homs: look total white, decoración campestre y fiesta al aire ...
-DETALLE18|La influencer organizó un íntimo festejo al estilo “La Dolce Vita” para celebrar sus 31 y estuvo acompañada por su pareja, sus tres hijos y sus amigos
+NOTICIA16|Café: cuáles son los riesgos de su consumo y cómo puede afectar la salud cardiovascular
+DETALLE16|Jorge Tartaglione explicó en LN+ cómo se relaciona el consumo de esta bebida con las arritmias y las enfermedades cardíacas; qué cantidad aconsejó y por qué destacó la importancia del filtrado
+FUENTE16|La Nacion
+NOTICIA17|Emmanuel Macron inaugurará 6 vidrieras diseñadas por la artista Claire Tabouret en la catedr...
+DETALLE17|Las composiciones contemporáneas, fabricadas en un taller de Reims con más de tres siglos de historia, reemplazan a las piezas originales de Eugène-Emmanuel Viollet-le-Duc e ilustran un versículo bíblico sobre Pentecostés elegido por la autoridad eclesiástica local
+FUENTE17|Infobae Mundo
+NOTICIA18|Por qué recomiendan tirar vinagre por las rejillas del hogar
+DETALLE18|El uso frecuente de este producto natural elimina bacterias y residuos acumulados; los especialistas detallan la eficacia del ácido acético en las cañerías
 FUENTE18|La Nacion
-NOTICIA19|Descubrieron piedras de 25.000 kilos que fueron trasladadas por más de 18 kilómetros hace 40...
-DETALLE19|Científicos determinaron el origen geológico exacto de las Flechas del Diablo en Inglaterra; los constructores prehistóricos seleccionaron el material en un terreno distante debido a su valor cultural
+NOTICIA19|Así fue el cumpleaños de Cami Homs: look total white, decoración campestre y fiesta al aire ...
+DETALLE19|La influencer organizó un íntimo festejo al estilo “La Dolce Vita” para celebrar sus 31 y estuvo acompañada por su pareja, sus tres hijos y sus amigos
 FUENTE19|La Nacion
-NOTICIA20|Escucharon llantos en una alcantarilla tapada con una piedra y lo que descubrieron las dejó ...
-DETALLE20|El episodio ocurrió durante una jornada de rescate animal en Brasil; la intervención de los bomberos fue fundamental para salvarles la vida a dos cachorros
+NOTICIA20|Descubrieron piedras de 25.000 kilos que fueron trasladadas por más de 18 kilómetros hace 40...
+DETALLE20|Científicos determinaron el origen geológico exacto de las Flechas del Diablo en Inglaterra; los constructores prehistóricos seleccionaron el material en un terreno distante debido a su valor cultural
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
