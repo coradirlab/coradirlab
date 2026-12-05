@@ -1,19 +1,19 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 09:01:17
+ACTUALIZADO|2026-12-05 09:05:35
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Cuánto cuesta el pan dulce de Artiaga, uno de los más emblemáticos de Buenos Aires
-DETALLE1|La panadería porteña ofrece a la venta sus productos tradicionales para la Navidad con diferentes precios y sabores; en diálogo con LA NACION su dueño dio detalles al respecto
+NOTICIA1|Irán apunta a EE.UU. tras el choque del caza F-16 en el estrecho de Ormuz y dice que se debi...
+DETALLE1|Un portavoz del Ejército afirmó que el incidente fue un error operativo y a una identificación errónea por parte del Centcom
 FUENTE1|La Nacion
-NOTICIA2|Colapinto quedó 13º en la última práctica libre del Gran Premio de Abu Dhabi y se prepara pa...
-DETALLE2|El argentino realizó la tercera práctica en la última fecha de la temporada 2026 de la Fórmula 1; a las 11, la clasificación
+NOTICIA2|Cuánto cuesta el pan dulce de Artiaga, uno de los más emblemáticos de Buenos Aires
+DETALLE2|La panadería porteña ofrece a la venta sus productos tradicionales para la Navidad con diferentes precios y sabores; en diálogo con LA NACION su dueño dio detalles al respecto
 FUENTE2|La Nacion
-NOTICIA3|Hay alerta amarilla por tormentas, vientos y calor extremo para este sábado 5 de diciembre: ...
-DETALLE3|El SMN informó que se esperan importantes lluvias en el norte del país; en el AMBA, la máxima será de 30°C
+NOTICIA3|Colapinto quedó 13º en la última práctica libre del Gran Premio de Abu Dhabi y se prepara pa...
+DETALLE3|El argentino realizó la tercera práctica en la última fecha de la temporada 2026 de la Fórmula 1; a las 11, la clasificación
 FUENTE3|La Nacion
-NOTICIA4|Irán apunta a EE.UU. tras el choque del caza F-16 en el estrecho de Ormuz y dice que se debi...
-DETALLE4|Un portavoz del Ejército afirmó que el incidente fue un error operativo y a una identificación errónea por parte del Centcom
+NOTICIA4|Hay alerta amarilla por tormentas, vientos y calor extremo para este sábado 5 de diciembre: ...
+DETALLE4|El SMN informó que se esperan importantes lluvias en el norte del país; en el AMBA, la máxima será de 30°C
 FUENTE4|La Nacion
 NOTICIA5|El jefe del DHS ordena revocar miles de licencias de conducir a inmigrantes de California, I...
 DETALLE5|Licencias de conducir comerciales: el DHS afirma que 5188 personas salieron de las rutas y pide a estados santuario revocarlas; qué se sabe de la cifra
