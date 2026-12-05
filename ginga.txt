@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 06:20:44
+ACTUALIZADO|2026-12-05 06:25:34
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Más respuestas, menos conexión humana
@@ -18,11 +18,11 @@ FUENTE4|La Nacion
 NOTICIA5|A cien años de la muerte de Monet, un paseo en Buenos Aires por dos de sus paisajes impresio...
 DETALLE5|“Le Pont d’Argenteuil” (1875) y “La Berge de la Seine” (1880) integran la colección del Bellas Artes; cómo surgió el término “Impresionismo” y cómo llegaron las obras al principal museo nacional
 FUENTE5|La Nacion
-NOTICIA6|Calendario escolar 2027: siete jurisdicciones publicaron sus fechas y el resto sigue pendiente
-DETALLE6|La mayoría de los distritos que definieron el cronograma prevén comenzar las clases el 1° de marzo; otras tres adelantaron la fecha; compromiso de 190 días
+NOTICIA6|Andrés Hatum: “Descubrí una faceta propia, la de buscar la humanidad en los personajes”
+DETALLE6|Especialista en management, el autor explora en su segunda novela, “El festín de las moscas”, la intimidad de un matrimonio y las diferencias que atraviesa a lo largo de los años
 FUENTE6|La Nacion
-NOTICIA7|Andrés Hatum: “Descubrí una faceta propia, la de buscar la humanidad en los personajes”
-DETALLE7|Especialista en management, el autor explora en su segunda novela, “El festín de las moscas”, la intimidad de un matrimonio y las diferencias que atraviesa a lo largo de los años
+NOTICIA7|Calendario escolar 2027: siete jurisdicciones publicaron sus fechas y el resto sigue pendiente
+DETALLE7|La mayoría de los distritos que definieron el cronograma prevén comenzar las clases el 1° de marzo; otras tres adelantaron la fecha; compromiso de 190 días
 FUENTE7|La Nacion
 NOTICIA8|La difícil tarea de construir la competitividad metro a metro en la agroindustria
 DETALLE8|El avance de los proyectos de ley sobre biocombustibles y cabotaje pone en primer plano la necesidad de impulsar el desarrollo de los mercdos y bajar costos a la producción
