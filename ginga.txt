@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 00:25:34
+ACTUALIZADO|2026-12-05 00:31:00
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|2027: el año de cambiar las estructuras, no solo las herramientas
@@ -36,11 +36,11 @@ FUENTE10|La Nacion
 NOTICIA11|Vacunatorio VIP: a confesión de parte…
 DETALLE11|La declaración del periodista Verbitsky confirma la escandalosa asignación de dosis a amigos del poder durante el gobierno de Alberto Fernández
 FUENTE11|La Nacion
-NOTICIA12|Milei, el peronismo y el Sísifo argentino
-DETALLE12|Pese a las críticas de la oposición y a que la desaprobación al Gobierno permanece en niveles altos, hay una parte importante de la sociedad en la que parece primar la idea de que no se debe desperdiciar el sacrificio realizado en los últimos tres años y comenzar todo de nuevo, como el personaje de la mitología griega
+NOTICIA12|Agroquímicos y el costo de restricciones sin sustento
+DETALLE12|
 FUENTE12|La Nacion
-NOTICIA13|Agroquímicos y el costo de restricciones sin sustento
-DETALLE13|
+NOTICIA13|Milei, el peronismo y el Sísifo argentino
+DETALLE13|Pese a las críticas de la oposición y a que la desaprobación al Gobierno permanece en niveles altos, hay una parte importante de la sociedad en la que parece primar la idea de que no se debe desperdiciar el sacrificio realizado en los últimos tres años y comenzar todo de nuevo, como el personaje de la mitología griega
 FUENTE13|La Nacion
 NOTICIA14|Cartas sábado: Mirar para adelante, costo, diagnósticos de VIH
 DETALLE14|
