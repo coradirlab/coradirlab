@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 09:45:46
+ACTUALIZADO|2026-12-05 09:50:46
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|F1 hoy: a qué hora se corre la clasificación del GP de Abu Dhabi 2026
-DETALLE1|La última fecha de esta temporada en el Gran Circo se disputa en el Circuito de Yas Marina; Franco Colapinto quiere volver a sumar puntos para escalar en la tabla de posiciones
+NOTICIA1|Cómo estará el clima este fin de semana largo en el AMBA y la costa atlántica
+DETALLE1|El receso, que se extiende hasta el martes 8 de diciembre, tendrá temperaturas cálidas y cielo nublado
 FUENTE1|La Nacion
-NOTICIA2|Evangelina Anderson mostró la graduación de Bastian Demichelis en River y sorprendió con lo ...
-DETALLE2|El adolescente de 17 años finalizó el secundario y la modelo compartió las mejores postales de la ceremonia que se realizó en el estadio de Núñez
+NOTICIA2|Operación Metro Surge: el modus operandi del ICE con los migrantes que terminó en deportació...
+DETALLE2|Operación Metro Surge: una investigación revela cómo el ICE aisló a los inmigrantes detenidos en Minnesota y, según testimonios, los presionó para irse
 FUENTE2|La Nacion
-NOTICIA3|A un mes de la cinematográfica fuga, buscan al exterrorista italiano Leonardo Bertulazzi en ...
-DETALLE3|Detectives de la Policía Federal Argentina (PFA) hicieron un allanamiento en un complejo turístico en procura de pistas sobre el prófugo
+NOTICIA3|Agostina Hein, descomunal en el Mundial de Beijing: ganó la medalla de bronce en 400 combina...
+DETALLE3|La nadadora de Campana se subió al podio y le dio a la Argentina el primero en esta competencia tras 20 años
 FUENTE3|La Nacion
-NOTICIA4|Olivos: a los gritos interrumpió una fiesta de casamiento y amenazó a la novia con un palo d...
-DETALLE4|El agresor es vecino de la pareja que celebraba su matrimonio; en los próximos días será indagado
+NOTICIA4|Los Pumas 7s golearon a España en el debut en Ciudad del Cabo y siguen enchufados
+DETALLE4|Con dos tries del potente riojano y una sólida actuación colectiva, la selección argentina debutó con una victoria por 26-0 ante España, una semana después de iniciar la temporada con el subcampeonato en Dubái
 FUENTE4|La Nacion
-NOTICIA5|Débora Nishimoto compartió una sola foto de su casamiento con Esteban Lamothe y un detalle s...
-DETALLE5|Los actores dieron el sí este viernes tras dos años de noviazgo; celebraron su unión rodeados de familiares y amigos en Recoleta
+NOTICIA5|F1 hoy: a qué hora se corre la clasificación del GP de Abu Dhabi 2026
+DETALLE5|La última fecha de esta temporada en el Gran Circo se disputa en el Circuito de Yas Marina; Franco Colapinto quiere volver a sumar puntos para escalar en la tabla de posiciones
 FUENTE5|La Nacion
-NOTICIA6|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE6|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+NOTICIA6|Evangelina Anderson mostró la graduación de Bastian Demichelis en River y sorprendió con lo ...
+DETALLE6|El adolescente de 17 años finalizó el secundario y la modelo compartió las mejores postales de la ceremonia que se realizó en el estadio de Núñez
 FUENTE6|La Nacion
-NOTICIA7|Agostina Hein, descomunal en el Mundial de Beijing: ganó la medalla de bronce en 400 combina...
-DETALLE7|La nadadora de Campana se subió al podio y le dio a la Argentina el primer podio en esta competencia tras 20 años
+NOTICIA7|A un mes de la cinematográfica fuga, buscan al exterrorista italiano Leonardo Bertulazzi en ...
+DETALLE7|Detectives de la Policía Federal Argentina (PFA) hicieron un allanamiento en un complejo turístico en procura de pistas sobre el prófugo
 FUENTE7|La Nacion
-NOTICIA8|Colapinto quedó 13º en la última práctica libre del Gran Premio de Abu Dhabi y se prepara pa...
-DETALLE8|El argentino realizó la tercera práctica en la última fecha de la temporada 2026 de la Fórmula 1; a las 11, la clasificación
+NOTICIA8|Olivos: a los gritos interrumpió una fiesta de casamiento y amenazó a la novia con un palo d...
+DETALLE8|El agresor es vecino de la pareja que celebraba su matrimonio; en los próximos días será indagado
 FUENTE8|La Nacion
-NOTICIA9|La UE condenó la nueva ola de ataques rusos contra civiles ucranianos y advirtió que podrían...
-DETALLE9|La alta representante Kaja Kallas calificó la ofensiva de indiscriminada y deliberada, y afirmó que Moscú “busca aterrorizar a la población”, cortar servicios esenciales y generar una crisis humanitaria durante el invierno
-FUENTE9|Infobae Mundo
-NOTICIA10|En medio de la crisis económica, el régimen de Irán dijo que no cederá ante la presión de EE...
-DETALLE10|El mandatario rechazó los reportes sobre la falta de recursos, pese a que el índice interanual llegó al 91% en noviembre, según datos oficiales
-FUENTE10|Infobae Mundo
-NOTICIA11|Irán apunta a EE.UU. tras el choque del caza F-16 en el estrecho de Ormuz y dice que se debi...
-DETALLE11|Un portavoz del Ejército afirmó que el incidente fue un error operativo y a una identificación errónea por parte del Centcom
+NOTICIA9|Débora Nishimoto compartió una sola foto de su casamiento con Esteban Lamothe y un detalle s...
+DETALLE9|Los actores dieron el sí este viernes tras dos años de noviazgo; celebraron su unión rodeados de familiares y amigos en Recoleta
+FUENTE9|La Nacion
+NOTICIA10|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE10|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+FUENTE10|La Nacion
+NOTICIA11|Colapinto quedó 13º en la última práctica libre del Gran Premio de Abu Dhabi y se prepara pa...
+DETALLE11|El argentino realizó la tercera práctica en la última fecha de la temporada 2026 de la Fórmula 1; a las 11, la clasificación
 FUENTE11|La Nacion
-NOTICIA12|Cuánto cuesta el pan dulce de Artiaga, uno de los más emblemáticos de Buenos Aires
-DETALLE12|La panadería porteña ofrece a la venta sus productos tradicionales para la Navidad con diferentes precios y sabores; en diálogo con LA NACION su dueño dio detalles al respecto
-FUENTE12|La Nacion
-NOTICIA13|Hay alerta amarilla por tormentas, vientos y calor extremo para este sábado 5 de diciembre: ...
-DETALLE13|El SMN informó que se esperan importantes lluvias en el norte del país; en el AMBA, la máxima será de 30°C
-FUENTE13|La Nacion
-NOTICIA14|El jefe del DHS ordena revocar miles de licencias de conducir a inmigrantes de California, I...
-DETALLE14|Licencias de conducir comerciales: el DHS afirma que 5188 personas salieron de las rutas y pide a estados santuario revocarlas; qué se sabe de la cifra
+NOTICIA12|La UE condenó la nueva ola de ataques rusos contra civiles ucranianos y advirtió que podrían...
+DETALLE12|La alta representante Kaja Kallas calificó la ofensiva de indiscriminada y deliberada, y afirmó que Moscú “busca aterrorizar a la población”, cortar servicios esenciales y generar una crisis humanitaria durante el invierno
+FUENTE12|Infobae Mundo
+NOTICIA13|En medio de la crisis económica, el régimen de Irán dijo que no cederá ante la presión de EE...
+DETALLE13|El mandatario rechazó los reportes sobre la falta de recursos, pese a que el índice interanual llegó al 91% en noviembre, según datos oficiales
+FUENTE13|Infobae Mundo
+NOTICIA14|Irán apunta a EE.UU. tras el choque del caza F-16 en el estrecho de Ormuz y dice que se debi...
+DETALLE14|Un portavoz del Ejército afirmó que el incidente fue un error operativo y a una identificación errónea por parte del Centcom
 FUENTE14|La Nacion
-NOTICIA15|Quién es el piloto que lanzó panfletos desde una avioneta en La Habana con mensajes políticos
-DETALLE15|Se llama Steven Edwin Mylrea, tiene 37 y que llevaba consigo un pasaporte canadiense; a bordo iba su perro
+NOTICIA15|Cuánto cuesta el pan dulce de Artiaga, uno de los más emblemáticos de Buenos Aires
+DETALLE15|La panadería porteña ofrece a la venta sus productos tradicionales para la Navidad con diferentes precios y sabores; en diálogo con LA NACION su dueño dio detalles al respecto
 FUENTE15|La Nacion
-NOTICIA16|Giuliano Simeone: “Soy muy terco y persigo paredes hasta tirarlas abajo”
-DETALLE16|El singular trabajo físico y mental del jugador de Atlético de Madrid para trascender al apellido Simeone; la final del Mundial 2026 desde otra óptica y el impacto de Messi en su vida
+NOTICIA16|Hay alerta amarilla por tormentas, vientos y calor extremo para este sábado 5 de diciembre: ...
+DETALLE16|El SMN informó que se esperan importantes lluvias en el norte del país; en el AMBA, la máxima será de 30°C
 FUENTE16|La Nacion
-NOTICIA17|Un segundo buque cisterna sufrió el impacto de un proyectil en plena escalada de ataques cer...
-DETALLE17|La UKMTO señaló que las llamas fueron extinguidas y pidió a los navegantes elevar la vigilancia mientras indaga el origen del misil
-FUENTE17|Infobae Mundo
-NOTICIA18|Las tropas de Putin lanzaron un nuevo ataque masivo contra la población ucraniana: al menos ...
-DETALLE18|El presidente Zelensky afirmó que las defensas derribaron todos los proyectiles de crucero y la mayoría de las aeronaves no tripuladas, pero señaló que las armas más sofisticadas siguen siendo difíciles de contrarrestar
-FUENTE18|Infobae Mundo
-NOTICIA19|El dólar tiene poco margen para seguir subiendo este año y seguiría calmo en el arranque de ...
-DETALLE19|Sorpresivamente, la estimación del mercado ve un valor menor al que ya alcanzó el billete; la inflación seguiría en los niveles actuales y a la actividad le costará repuntar: 0,6% en 2026
+NOTICIA17|Oregón: nace un armadillo de tres bandas en el zoológico y aporta esperanza a una especie am...
+DETALLE17|Es el tercero que una pareja de armadillos tiene en cautiverio desde 2019.Originaria de Sudamérica, la especie es presa fácil de los cazadores furtivos.
+FUENTE17|Clarin
+NOTICIA18|El jefe del DHS ordena revocar miles de licencias de conducir a inmigrantes de California, I...
+DETALLE18|Licencias de conducir comerciales: el DHS afirma que 5188 personas salieron de las rutas y pide a estados santuario revocarlas; qué se sabe de la cifra
+FUENTE18|La Nacion
+NOTICIA19|Quién es el piloto que lanzó panfletos desde una avioneta en La Habana con mensajes políticos
+DETALLE19|Se llama Steven Edwin Mylrea, tiene 37 y que llevaba consigo un pasaporte canadiense; a bordo iba su perro
 FUENTE19|La Nacion
-NOTICIA20|El Niño, a medias: las lluvias en la principal zona productiva no fueron las esperadas y hay...
-DETALLE20|Según la Bolsa de Comercio de Rosario, el 90% de la región núcleo tiene reservas de agua entre regulares y escasas; productores bonaerenses advierten sobre los primeros síntomas de estrés hídrico y atrasos en la implantación de soja de segunda
-FUENTE20|La Nacion
+NOTICIA20|Los libros elegidos de 2026 en Ñ. Votan escritores, periodistas y libreros
+DETALLE20|Este año, en la encuesta de Revista Ñ consultamos a 100 personalidades del ámbito de la cultura.Acá, la opinión de 12 escritores, periodistas y libreros.Los libros más votados fueron Una casa sola de Selva Almada, Borges de Adolfo Bioy Casares y Koljós de Emmanuel Carrère.Todos los resultados en el número de diciemb...
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
