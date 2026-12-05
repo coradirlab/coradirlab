@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 16:20:46
+ACTUALIZADO|2026-12-05 16:25:35
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Los hinchas del Manchester United bloquearon la salida del plantel y Mauricio Pochettino int...
-DETALLE1|Los incidentes en el centro de entrenamiento de Manchester obligaron a retrasar el partido ante Coventry City por la Premier League, que terminó en victoria 3-1 para los Red Devils
-FUENTE1|La Nacion
-NOTICIA2|Manchester United goleó tras la protesta de los hinchas en la previa y Pochettino logró su p...
-DETALLE2|El equipo del entrenador argentino se impuso por 3-1 en Old Trafford, en una jornada que comenzó con incidentes y obligó a retrasar 95 minutos el inicio del partido
+NOTICIA1|El canciller iraní reconoció que en su país “existe un debate” sobre si hay que cambiar la d...
+DETALLE1|Abbas Araqchi reconoció en el Foro de Doha que pertenecer al Tratado de No Proliferación no protegió las instalaciones atómicas iraníes, por lo que Teherán evalúa si su política nuclear sigue respondiendo a sus necesidades de seguridad
+FUENTE1|Infobae Mundo
+NOTICIA2|Los hinchas del Manchester United bloquearon la salida del plantel y Mauricio Pochettino int...
+DETALLE2|Los incidentes en el centro de entrenamiento de Manchester obligaron a retrasar el partido ante Coventry City por la Premier League, que terminó en victoria 3-1 para los Red Devils
 FUENTE2|La Nacion
-NOTICIA3|El picante comentario de Verstappen a Colapinto por su presencia en la despedida de Tévez: “...
-DETALLE3|El piloto argentino de la Fórmula 1 bromeó sobre su participación en el partido que se llevará adelante en la Bombonera
+NOTICIA3|Manchester United goleó tras la protesta de los hinchas en la previa y Pochettino logró su p...
+DETALLE3|El equipo del entrenador argentino se impuso por 3-1 en Old Trafford, en una jornada que comenzó con incidentes y obligó a retrasar 95 minutos el inicio del partido
 FUENTE3|La Nacion
-NOTICIA4|Reid Wiseman, astronauta de Artemis II: “Es absolutamente surrealista, no hay palabras para ...
-DETALLE4|El astronauta de la NASA encabezó el primer vuelo tripulado en torno a la Luna en más de cinco décadas y relató el impacto de observar la cara oculta del satélite y la Tierra desde el espacio profundo
+NOTICIA4|El picante comentario de Verstappen a Colapinto por su presencia en la despedida de Tévez: “...
+DETALLE4|El piloto argentino de la Fórmula 1 bromeó sobre su participación en el partido que se llevará adelante en la Bombonera
 FUENTE4|La Nacion
-NOTICIA5|Diego Simeone se defendió tras la polémica por sus declaraciones luego de perder con Barcelona
-DETALLE5|El entrenador se enfoca en el partido del domingo con Betis por la Liga de España; el miércoles había generado revuelo al referirse a la diferencia con el plantel culé
+NOTICIA5|Reid Wiseman, astronauta de Artemis II: “Es absolutamente surrealista, no hay palabras para ...
+DETALLE5|El astronauta de la NASA encabezó el primer vuelo tripulado en torno a la Luna en más de cinco décadas y relató el impacto de observar la cara oculta del satélite y la Tierra desde el espacio profundo
 FUENTE5|La Nacion
-NOTICIA6|Los Pumas 7s aplastaron a Australia y siguen en carrera por el título en Ciudad del Cabo
-DETALLE6|La selección argentina se impuso por 40-12 en el duelo que llevaría al ganador a las semifinales
+NOTICIA6|Diego Simeone se defendió tras la polémica por sus declaraciones luego de perder con Barcelona
+DETALLE6|El entrenador se enfoca en el partido del domingo con Betis por la Liga de España; el miércoles había generado revuelo al referirse a la diferencia con el plantel culé
 FUENTE6|La Nacion
-NOTICIA7|Un joven fue asesinado de 10 puñaladas en Bariloche a la salida de una reunión familiar
-DETALLE7|El episodio ocurrió por la noche en el barrio 2 de Abril; el agresor fue identificado, cuenta con antecedentes y es intensamente buscado
+NOTICIA7|Los Pumas 7s aplastaron a Australia y siguen en carrera por el título en Ciudad del Cabo
+DETALLE7|La selección argentina se impuso por 40-12 en el duelo que llevaría al ganador a las semifinales
 FUENTE7|La Nacion
-NOTICIA8|Una banda con base en Dubái, un narco albanés, 105 kilos de cocaína y otros secretos del Ope...
-DETALLE8|Tras seis meses de investigación, el juez federal Adrián González Charvay y detectives de la Policía Federal Argentina (PFA) detuvieron a seis sospechosos
+NOTICIA8|Un joven fue asesinado de 10 puñaladas en Bariloche a la salida de una reunión familiar
+DETALLE8|El episodio ocurrió por la noche en el barrio 2 de Abril; el agresor fue identificado, cuenta con antecedentes y es intensamente buscado
 FUENTE8|La Nacion
-NOTICIA9|Un grupo separatista asaltó una mina de oro y asesinó a ocho trabajadores que mantenía secue...
-DETALLE9|El Gobierno paquistaní confirmó que entre las víctimas había un australiano, dos sudafricanos y cinco nacionales
-FUENTE9|Infobae Mundo
-NOTICIA10|Es un prodigio académico, fue detenida por el ICE y Princeton le pagó el abogado, ahora un j...
-DETALLE10|Eva Yi Xie, doctoranda de Princeton detenida por el ICE, debe ser liberada por orden del juez Anthony Trenga: qué dijo el fallo y qué sostiene el DHS
-FUENTE10|La Nacion
-NOTICIA11|El truco del maquillador Roberto Siguero para después de los 60: “Evitaría los acabados en p...
-DETALLE11|El maquillador oficial de Lancôme España explicó qué texturas conviene elegir y qué errores evitar alrededor de los labios para no marcar las líneas de expresión
+NOTICIA9|Una banda con base en Dubái, un narco albanés, 105 kilos de cocaína y otros secretos del Ope...
+DETALLE9|Tras seis meses de investigación, el juez federal Adrián González Charvay y detectives de la Policía Federal Argentina (PFA) detuvieron a seis sospechosos
+FUENTE9|La Nacion
+NOTICIA10|Un grupo separatista asaltó una mina de oro y asesinó a ocho trabajadores que mantenía secue...
+DETALLE10|El Gobierno paquistaní confirmó que entre las víctimas había un australiano, dos sudafricanos y cinco nacionales
+FUENTE10|Infobae Mundo
+NOTICIA11|Es un prodigio académico, fue detenida por el ICE y Princeton le pagó el abogado, ahora un j...
+DETALLE11|Eva Yi Xie, doctoranda de Princeton detenida por el ICE, debe ser liberada por orden del juez Anthony Trenga: qué dijo el fallo y qué sostiene el DHS
 FUENTE11|La Nacion
-NOTICIA12|Teto Medina: la enfermedad que lo sacudió, su pasado de modelo y su nueva oportunidad en el ...
-DETALLE12|En una charla con LA NACION, el conductor cuenta cómo recibió su diagnóstico de cáncer y habla sobre su otra profesión, operador socioterapeútico
+NOTICIA12|El truco del maquillador Roberto Siguero para después de los 60: “Evitaría los acabados en p...
+DETALLE12|El maquillador oficial de Lancôme España explicó qué texturas conviene elegir y qué errores evitar alrededor de los labios para no marcar las líneas de expresión
 FUENTE12|La Nacion
-NOTICIA13|River busca la final y Ponzio necesita de los 9: se juega su gran carta en la última cita en...
-DETALLE13|La despedida de su casa de este doloroso y crítico 2026 marcará su destino; este domingo, ante Independiente, las semifinales del Clausura
+NOTICIA13|Teto Medina: la enfermedad que lo sacudió, su pasado de modelo y su nueva oportunidad en el ...
+DETALLE13|En una charla con LA NACION, el conductor cuenta cómo recibió su diagnóstico de cáncer y habla sobre su otra profesión, operador socioterapeútico
 FUENTE13|La Nacion
-NOTICIA14|Faustino Oro, imparable, le ganó a Mareco y lleva cinco sobre cinco: veo en su juego a un fu...
-DETALLE14|En la partida de la quinta ronda del campeonato argentino que se está desarrollando en La Plata, este sábado se podía tomar un descanso, pero en su personalidad sólo existe ganar
+NOTICIA14|River busca la final y Ponzio necesita de los 9: se juega su gran carta en la última cita en...
+DETALLE14|La despedida de su casa de este doloroso y crítico 2026 marcará su destino; este domingo, ante Independiente, las semifinales del Clausura
 FUENTE14|La Nacion
-NOTICIA15|Barcelona vs Celta de Vigo, por la Liga de España EN VIVO: a qué hora juegan, formaciones y ...
-DETALLE15|Juegan en el Camp Nou desde las 17 por la fecha 15 del campeonato español. Lamine Yamal no estará en el equipo de Flick por una lesión. Por ESPN.
-FUENTE15|Clarin
-NOTICIA16|Fórmula 1: Isack Hadjar, el volcánico francés que bajó dos cambios en la vida para acelerar ...
-DETALLE16|El novato piloto de Red Bull marcó la pole en Abu Dabi, derrotando al multicampeón Max Verstappen (4º) y a los dos Mercedes de Antonelli y Russell en la clasificación para el GP de Abu Dhabi, el último del año
-FUENTE16|La Nacion
-NOTICIA17|El paseo familiar de Alexis Mac Allister y Ailén Cova por Chesire: “Alguien no siguió el dre...
-DETALLE17|El futbolista y su pareja disfrutaron de un momento distendido en su residencia inglesa; la diseñadora de indumentaria compartió una divertida observación sobre el vestuario de la pequeña Alaia
+NOTICIA15|Faustino Oro, imparable, le ganó a Mareco y lleva cinco sobre cinco: veo en su juego a un fu...
+DETALLE15|En la partida de la quinta ronda del campeonato argentino que se está desarrollando en La Plata, este sábado se podía tomar un descanso, pero en su personalidad sólo existe ganar
+FUENTE15|La Nacion
+NOTICIA16|Barcelona vs Celta de Vigo, por la Liga de España EN VIVO: a qué hora juegan, formaciones y ...
+DETALLE16|Juegan en el Camp Nou desde las 17 por la fecha 15 del campeonato español. Lamine Yamal no estará en el equipo de Flick por una lesión. Por ESPN.
+FUENTE16|Clarin
+NOTICIA17|Fórmula 1: Isack Hadjar, el volcánico francés que bajó dos cambios en la vida para acelerar ...
+DETALLE17|El novato piloto de Red Bull marcó la pole en Abu Dabi, derrotando al multicampeón Max Verstappen (4º) y a los dos Mercedes de Antonelli y Russell en la clasificación para el GP de Abu Dhabi, el último del año
 FUENTE17|La Nacion
-NOTICIA18|Brentford vs Manchester City, por la Premier League, EN VIVO: a qué hora juegan, formaciones...
-DETALLE18|Juegan desde las 17 en el Gtech Community Stadium por la fecha 14 de la liga de Inglaterra. Enzo Fernández será titular en el equipo de Enzo Maresca. Por Disney+.
-FUENTE18|Clarin
-NOTICIA19|Rosales: cuándo podarlos y cómo proteger las plantas hasta la primavera
-DETALLE19|Las heladas y los vientos pueden dañar estas plantas durante el invierno, como ocurre ahora en Estados Unidos..Algunos cuidados ayudan a protegerlas y prepararlas para la próxima floración.
+NOTICIA18|El paseo familiar de Alexis Mac Allister y Ailén Cova por Chesire: “Alguien no siguió el dre...
+DETALLE18|El futbolista y su pareja disfrutaron de un momento distendido en su residencia inglesa; la diseñadora de indumentaria compartió una divertida observación sobre el vestuario de la pequeña Alaia
+FUENTE18|La Nacion
+NOTICIA19|Brentford vs Manchester City, por la Premier League, EN VIVO: a qué hora juegan, formaciones...
+DETALLE19|Juegan desde las 17 en el Gtech Community Stadium por la fecha 14 de la liga de Inglaterra. Enzo Fernández será titular en el equipo de Enzo Maresca. Por Disney+.
 FUENTE19|Clarin
-NOTICIA20|Minimizar riesgos: qué drástica decisión tomó Parques Nacionales para proteger los bosques d...
-DETALLE20|Desde ayer y hasta el 30 de abril próximo, en la Patagonia estará prohibido hacer fuego en las reservas nacionales; severas multas para quienes no respeten las normas
-FUENTE20|La Nacion
+NOTICIA20|Rosales: cuándo podarlos y cómo proteger las plantas hasta la primavera
+DETALLE20|Las heladas y los vientos pueden dañar estas plantas durante el invierno, como ocurre ahora en Estados Unidos..Algunos cuidados ayudan a protegerlas y prepararlas para la próxima floración.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
