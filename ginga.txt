@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 01:15:47
+ACTUALIZADO|2026-12-05 01:20:45
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Ocho árboles que aportan belleza y sombra sin levantar pisos
@@ -60,7 +60,7 @@ FUENTE18|La Nacion
 NOTICIA19|Milei, el peronismo y el Sísifo argentino
 DETALLE19|Pese a las críticas de la oposición y a que la desaprobación al Gobierno permanece en niveles altos, hay una parte importante de la sociedad en la que parece primar la idea de que no se debe desperdiciar el sacrificio realizado en los últimos tres años y comenzar todo de nuevo, como el personaje de la mitología griega
 FUENTE19|La Nacion
-NOTICIA20|Agroquímicos y el costo de restricciones sin sustento
+NOTICIA20|Cartas sábado: Mirar para adelante, costo, diagnósticos de VIH
 DETALLE20|
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
