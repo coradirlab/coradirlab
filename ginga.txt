@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 15:55:36
+ACTUALIZADO|2026-12-06 16:01:12
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Cayó una avioneta al mar frente a las costas de Galicia: buscan a tres personas
-DETALLE1|La aeronave pertenecía a la escuela de vuelo portuguesa Nortávia; viajaban un tripulante y dos pasajeros en el marco de un viaje recreativo
+NOTICIA1|Milo J anunció su llegada al estadio de River: cuándo será el show y cómo conseguir las entr...
+DETALLE1|Tras despedir el año ante 51.000 personas en el estadio Mario Alberto Kempes de Córdoba, el cantante confirmó que en 2027 realizará el show más importante de su carrera
 FUENTE1|La Nacion
-NOTICIA2|La economía, el desafío titánico que enfrenta Venezuela
-DETALLE2|Las expectativas de cambio político y económico crecen ante una eventual transición, pero todavía no se traducen en mejoras concretas para una población que enfrenta los efectos de años de chavismo
+NOTICIA2|Cayó una avioneta al mar frente a las costas de Galicia: buscan a tres personas
+DETALLE2|La aeronave pertenecía a la escuela de vuelo portuguesa Nortávia; viajaban un tripulante y dos pasajeros en el marco de un viaje recreativo
 FUENTE2|La Nacion
-NOTICIA3|Desesperada búsqueda en España: cayó una avioneta al mar frente a Galicia con tres personas ...
-DETALLE3|El bimotor Tecnam había despegado desde la ciudad portuguesa de Oporto hacia la española de Vigo y perdió contacto en el trayecto de regreso sobre la localidad de Oya.Un helicóptero de la guardia costera divisó posibles restos del fuselaje a cinco millas de la costa, cerca del límite con Portugal.
-FUENTE3|Clarin
-NOTICIA4|Celebramos vivir más, pero ¿Quién paga los cuidados?
-DETALLE4|Unos ocho millones de personas de 65 años o más necesitan ayuda para realizar actividades cotidianas en la región. Para 2050, serán aproximadamente 23 millones.
+NOTICIA3|La economía, el desafío titánico que enfrenta Venezuela
+DETALLE3|Las expectativas de cambio político y económico crecen ante una eventual transición, pero todavía no se traducen en mejoras concretas para una población que enfrenta los efectos de años de chavismo
+FUENTE3|La Nacion
+NOTICIA4|Desesperada búsqueda en España: cayó una avioneta al mar frente a Galicia con tres personas ...
+DETALLE4|El bimotor Tecnam había despegado desde la ciudad portuguesa de Oporto hacia la española de Vigo y perdió contacto en el trayecto de regreso sobre la localidad de Oya.Un helicóptero de la guardia costera divisó posibles restos del fuselaje a cinco millas de la costa, cerca del límite con Portugal.
 FUENTE4|Clarin
-NOTICIA5|Vacaciones en Brasil 2027: cuánto cuesta alquilar una reposera y una sombrilla en la playa y...
-DETALLE5|A continuación, los importes de los diferentes servicios que se ofrecen en las principales playas del país vecino
-FUENTE5|La Nacion
-NOTICIA6|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
-DETALLE6|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña
+NOTICIA5|Celebramos vivir más, pero ¿Quién paga los cuidados?
+DETALLE5|Unos ocho millones de personas de 65 años o más necesitan ayuda para realizar actividades cotidianas en la región. Para 2050, serán aproximadamente 23 millones.
+FUENTE5|Clarin
+NOTICIA6|Vacaciones en Brasil 2027: cuánto cuesta alquilar una reposera y una sombrilla en la playa y...
+DETALLE6|A continuación, los importes de los diferentes servicios que se ofrecen en las principales playas del país vecino
 FUENTE6|La Nacion
-NOTICIA7|Argentina vs. España, por el Mundial Sub 17: cuándo juegan, a qué hora y dónde ver en vivo l...
-DETALLE7|La Selección de Diego Placente se enfrenta al equipo más goleador del torneo después de eliminar a México y Croacia.Todo lo que hay que saber sobre el partido en Qatar y el camino hacia la final.
-FUENTE7|Clarin
-NOTICIA8|Hipocresía, fariseísmo y cultura cívica
-DETALLE8|El solo respeto a la ley no alcanza para hablar de cultura cívica. Importan además la tolerancia, el respeto y el cuidado por lo público
+NOTICIA7|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
+DETALLE7|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña
+FUENTE7|La Nacion
+NOTICIA8|Argentina vs. España, por el Mundial Sub 17: cuándo juegan, a qué hora y dónde ver en vivo l...
+DETALLE8|La Selección de Diego Placente se enfrenta al equipo más goleador del torneo después de eliminar a México y Croacia.Todo lo que hay que saber sobre el partido en Qatar y el camino hacia la final.
 FUENTE8|Clarin
-NOTICIA9|Max Verstappen firmó un triunfo épico en Abu Dhabi para despedir a su amigo y también homena...
-DETALLE9|El neerlandés se impuso con maniobras de fantasía en la última carrera del año, en Yas Marina; cierre de ciclo junto al ingeniero Lambiase y honró a Johan Geenen
-FUENTE9|La Nacion
-NOTICIA10|Horóscopo: cómo será tu semana del 6 al 12 de diciembre de 2026
-DETALLE10|Las predicciones de Kirón sobre el amor, el dinero y la suerte
+NOTICIA9|Hipocresía, fariseísmo y cultura cívica
+DETALLE9|El solo respeto a la ley no alcanza para hablar de cultura cívica. Importan además la tolerancia, el respeto y el cuidado por lo público
+FUENTE9|Clarin
+NOTICIA10|Max Verstappen firmó un triunfo épico en Abu Dhabi para despedir a su amigo y también homena...
+DETALLE10|El neerlandés se impuso con maniobras de fantasía en la última carrera del año, en Yas Marina; cierre de ciclo junto al ingeniero Lambiase y honró a Johan Geenen
 FUENTE10|La Nacion
-NOTICIA11|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
-DETALLE11|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
+NOTICIA11|Horóscopo: cómo será tu semana del 6 al 12 de diciembre de 2026
+DETALLE11|Las predicciones de Kirón sobre el amor, el dinero y la suerte
 FUENTE11|La Nacion
-NOTICIA12|El dilema de Trump: cómo frenar a China
-DETALLE12|Un sector sostiene que es necesario cerrar el acceso chino a los procesadores que Nvidia fabrica; otro sector alerta y enarbola un argumento no menor: sin esa importación Pekín acelerará la innovación local.
-FUENTE12|Clarin
-NOTICIA13|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE13|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
-FUENTE13|La Nacion
-NOTICIA14|Un funcionario municipal rescató a un perro que se cayó al mar y el animal le arrancó un ped...
-DETALLE14|El hecho ocurrió en la ciudad patagónica de Comodoro Rivadavia, en Chubut; el intendente destacó su “valentía”; todos quedaron fuera de peligro
+NOTICIA12|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
+DETALLE12|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
+FUENTE12|La Nacion
+NOTICIA13|El dilema de Trump: cómo frenar a China
+DETALLE13|Un sector sostiene que es necesario cerrar el acceso chino a los procesadores que Nvidia fabrica; otro sector alerta y enarbola un argumento no menor: sin esa importación Pekín acelerará la innovación local.
+FUENTE13|Clarin
+NOTICIA14|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE14|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE14|La Nacion
-NOTICIA15|El lamento y la reacción de Franco Colapinto en su cierre de temporada de Fórmula 1 en Abu D...
-DETALLE15|Tras perder cuatro posiciones en la salida y quedar atrapado en el tráfico, el piloto argentino construyó la remontada: finalizó 11° en la carrera y 12° en el campeonato
+NOTICIA15|Un funcionario municipal rescató a un perro que se cayó al mar y el animal le arrancó un ped...
+DETALLE15|El hecho ocurrió en la ciudad patagónica de Comodoro Rivadavia, en Chubut; el intendente destacó su “valentía”; todos quedaron fuera de peligro
 FUENTE15|La Nacion
-NOTICIA16|La última enseñanza de Gengis Kan está escrita en una corteza de abedul: lograron descifrar ...
-DETALLE16|Arqueólogos de Mongolia y Japón recuperaron 21 fragmentos en el templo de Olon Sum; uno retoma una enseñanza atribuida a Gengis Kan sobre sabiduría y estrategia
+NOTICIA16|El lamento y la reacción de Franco Colapinto en su cierre de temporada de Fórmula 1 en Abu D...
+DETALLE16|Tras perder cuatro posiciones en la salida y quedar atrapado en el tráfico, el piloto argentino construyó la remontada: finalizó 11° en la carrera y 12° en el campeonato
 FUENTE16|La Nacion
-NOTICIA17|Franco Colapinto, la peor largada de la temporada y la protesta por radio: “¿Qué carajo fue ...
-DETALLE17|La carrera en Abu Dhabi no fue la mejor para el argentino, que completó su primer año en la categoría, escaló hasta el puesto 11, pero sufrió durante toda la competencia y no sumó puntos
+NOTICIA17|La última enseñanza de Gengis Kan está escrita en una corteza de abedul: lograron descifrar ...
+DETALLE17|Arqueólogos de Mongolia y Japón recuperaron 21 fragmentos en el templo de Olon Sum; uno retoma una enseñanza atribuida a Gengis Kan sobre sabiduría y estrategia
 FUENTE17|La Nacion
-NOTICIA18|Nazarena Vélez recordó su adicción a las anfetaminas para adelgazar: "Podía dejar a mis hijo...
-DETALLE18|La actriz revivió el dramático episodio que la hizo temer por su vida y contó cómo logró salir adelante.Además, apuntó contra las exigencias físicas que imponía la industria del espectáculo.
-FUENTE18|Clarin
-NOTICIA19|Nuevos caminos y más opciones para las pymes
-DETALLE19|Caminos y Sabores edición BNA se realizará en BA Ferial, con una propuesta renovada. Ya comenzó la venta de espacios, con nuevos formatos, una distribución renovada y la posibilidad de que cada expositor elija directamente su lote.
+NOTICIA18|Franco Colapinto, la peor largada de la temporada y la protesta por radio: “¿Qué carajo fue ...
+DETALLE18|La carrera en Abu Dhabi no fue la mejor para el argentino, que completó su primer año en la categoría, escaló hasta el puesto 11, pero sufrió durante toda la competencia y no sumó puntos
+FUENTE18|La Nacion
+NOTICIA19|Nazarena Vélez recordó su adicción a las anfetaminas para adelgazar: "Podía dejar a mis hijo...
+DETALLE19|La actriz revivió el dramático episodio que la hizo temer por su vida y contó cómo logró salir adelante.Además, apuntó contra las exigencias físicas que imponía la industria del espectáculo.
 FUENTE19|Clarin
-NOTICIA20|Por qué la pasividad puede ser un riesgo para los mayores de 60 años, según el neurólogo Con...
-DETALLE20|En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable
-FUENTE20|La Nacion
+NOTICIA20|Nuevos caminos y más opciones para las pymes
+DETALLE20|Caminos y Sabores edición BNA se realizará en BA Ferial, con una propuesta renovada. Ya comenzó la venta de espacios, con nuevos formatos, una distribución renovada y la posibilidad de que cada expositor elija directamente su lote.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
