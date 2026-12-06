@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 07:15:45
+ACTUALIZADO|2026-12-06 07:20:44
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Breve historia de la mesa de luz: del comienzo funcional a su lugar actual de verdadero faro...
-DETALLE1|El pequeño mueble junto a la cama nació en Europa medieval con la misión de esconder el orinal y se transformó entre los siglos XVII y el XIX
+NOTICIA1|Maíz: claves en un mercado atípico
+DETALLE1|Tras una cosecha récord y con un volumen holgado sin comercializar, se proyecta una nueva campaña muy particular que ya se refleja en el mercado
 FUENTE1|La Nacion
-NOTICIA2|Dólar hoy y dólar blue hoy: a cuánto cotiza este domingo 6 de diciembre
-DETALLE2|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
+NOTICIA2|Breve historia de la mesa de luz: del comienzo funcional a su lugar actual de verdadero faro...
+DETALLE2|El pequeño mueble junto a la cama nació en Europa medieval con la misión de esconder el orinal y se transformó entre los siglos XVII y el XIX
 FUENTE2|La Nacion
-NOTICIA3|A qué hora es el Gran Premio de Abu Dhabi de la F1 y qué canal lo transmite en vivo
-DETALLE3|La última carrera de la temporada se disputa en la mañana argentina de este domingo; Isack Hadjar, de Red Bull, largará en el primer lugar de la parrilla
+NOTICIA3|Dólar hoy y dólar blue hoy: a cuánto cotiza este domingo 6 de diciembre
+DETALLE3|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
 FUENTE3|La Nacion
-NOTICIA4|IRS, ICE y FBI lideraron una operación que duró cinco años por fraude masivo de visas contra...
-DETALLE4|Un empresario cobraba a extranjeros por figurar como víctimas de robos armados inexistentes; varias agencias federales investigaron y se dictaron cinco condenas.
+NOTICIA4|A qué hora es el Gran Premio de Abu Dhabi de la F1 y qué canal lo transmite en vivo
+DETALLE4|La última carrera de la temporada se disputa en la mañana argentina de este domingo; Isack Hadjar, de Red Bull, largará en el primer lugar de la parrilla
 FUENTE4|La Nacion
-NOTICIA5|Arañas, escarabajos y hasta un caimán: el mayor estudio sobre fauna que vive dentro de casas...
-DETALLE5|Miles de fotos ciudadanas permitieron identificar casi 2.100 especies en interiores.La mayoría son insectos y arañas; algunos ayudan a controlar otras plagas.
-FUENTE5|Clarin
-NOTICIA6|Verano 2027 en Río de Janeiro: cuánto cuesta alquilar en Copacabana, Ipanema y Leblon
-DETALLE6|La elección del barrio puede modificar considerablemente el presupuesto
-FUENTE6|La Nacion
-NOTICIA7|La increíble fuga que hizo cerrar el centro clandestino de detención Automotores Orletti
-DETALLE7|En 1976, una pareja de militantes de izquierda fue apresada y llevada a un centro clandestino de detención. Entre los secuestradores estaba Aníbal Gordon, ex miembro de la Triple A. La pareja logró fugarse a los tiros y conocer la dirección donde estuvieron presos. La Dictadura tuvo que cerrarlo porque se sabía su u...
-FUENTE7|Clarin
-NOTICIA8|Una desaparición, un pueblo costero y los secretos del pasado: el policial noir de Raquel Sa...
-DETALLE8|En Una forma de cerrar los ojos, la escritora y poeta se adentra en el policial negro a partir de la desaparición de una mujer en un pueblo costero. Una antropóloga que regresa al lugar de su infancia decide investigar el caso por su cuenta. Entre los paisajes desolados del invierno, la búsqueda desentierra secretos...
+NOTICIA5|IRS, ICE y FBI lideraron una operación que duró cinco años por fraude masivo de visas contra...
+DETALLE5|Un empresario cobraba a extranjeros por figurar como víctimas de robos armados inexistentes; varias agencias federales investigaron y se dictaron cinco condenas.
+FUENTE5|La Nacion
+NOTICIA6|Arañas, escarabajos y hasta un caimán: el mayor estudio sobre fauna que vive dentro de casas...
+DETALLE6|Miles de fotos ciudadanas permitieron identificar casi 2.100 especies en interiores.La mayoría son insectos y arañas; algunos ayudan a controlar otras plagas.
+FUENTE6|Clarin
+NOTICIA7|Verano 2027 en Río de Janeiro: cuánto cuesta alquilar en Copacabana, Ipanema y Leblon
+DETALLE7|La elección del barrio puede modificar considerablemente el presupuesto
+FUENTE7|La Nacion
+NOTICIA8|La increíble fuga que hizo cerrar el centro clandestino de detención Automotores Orletti
+DETALLE8|En 1976, una pareja de militantes de izquierda fue apresada y llevada a un centro clandestino de detención. Entre los secuestradores estaba Aníbal Gordon, ex miembro de la Triple A. La pareja logró fugarse a los tiros y conocer la dirección donde estuvieron presos. La Dictadura tuvo que cerrarlo porque se sabía su u...
 FUENTE8|Clarin
-NOTICIA9|Los peligros de la ludopatía en las personas y en la salud pública
-DETALLE9|El Estado reconoce los daños del juego y promueve medidas preventivas, pero a la vez obtiene ingresos que no parece dispuesto a resignar.Las consecuencias en el plano personal y en la economía de los jugadores.
+NOTICIA9|Una desaparición, un pueblo costero y los secretos del pasado: el policial noir de Raquel Sa...
+DETALLE9|En Una forma de cerrar los ojos, la escritora y poeta se adentra en el policial negro a partir de la desaparición de una mujer en un pueblo costero. Una antropóloga que regresa al lugar de su infancia decide investigar el caso por su cuenta. Entre los paisajes desolados del invierno, la búsqueda desentierra secretos...
 FUENTE9|Clarin
-NOTICIA10|Del oficio de mirar a la escritura: las lecciones de Leila Guerriero, maestra de cronistas
-DETALLE10|Autora de Los suicidas del fin del mundo, Una historia sencilla y La llamada, convirtió el periodismo narrativo en una forma de exploración literaria. Su trabajo pone en el centro la subjetividad honesta, la invisibilidad del cronista y la responsabilidad ética frente a las historias ajenas.
+NOTICIA10|Los peligros de la ludopatía en las personas y en la salud pública
+DETALLE10|El Estado reconoce los daños del juego y promueve medidas preventivas, pero a la vez obtiene ingresos que no parece dispuesto a resignar.Las consecuencias en el plano personal y en la economía de los jugadores.
 FUENTE10|Clarin
-NOTICIA11|Pausa porteña, entre un jardín andaluz y 100 árboles pintados por Martín Reyna
-DETALLE11|Estpan en el Museo Larreta, de Belgrano.Al espacio inpirado en tradiciones musulmanas en España, se suma una muestra con obras de 4 décadas del artista argentino radicado en Francia.
+NOTICIA11|Del oficio de mirar a la escritura: las lecciones de Leila Guerriero, maestra de cronistas
+DETALLE11|Autora de Los suicidas del fin del mundo, Una historia sencilla y La llamada, convirtió el periodismo narrativo en una forma de exploración literaria. Su trabajo pone en el centro la subjetividad honesta, la invisibilidad del cronista y la responsabilidad ética frente a las historias ajenas.
 FUENTE11|Clarin
-NOTICIA12|Thierry Frémaux, el mandamás de Cannes: "El cine en las salas, como querían los Lumière, est...
-DETALLE12|Hace 25 años dirige el Festival más importante del mundo. Y vino a presentar la Semana del Festival de Cannes, que empieza el lunes, con precios populares.Y a anunciar la primera edición del Festival Lumière, en Buenos Aires, en febrero de 2027.
+NOTICIA12|Pausa porteña, entre un jardín andaluz y 100 árboles pintados por Martín Reyna
+DETALLE12|Estpan en el Museo Larreta, de Belgrano.Al espacio inpirado en tradiciones musulmanas en España, se suma una muestra con obras de 4 décadas del artista argentino radicado en Francia.
 FUENTE12|Clarin
-NOTICIA13|El Ejército de Israel abatió a Nafez Sabih, el jefe militar de Hamas, durante un ataque aére...
-DETALLE13|Las autoridades castrenses israelíes detallaron que después de la muerte de los cuatro dirigentes anteriores del brazo armado del grupo terrorista, el comandante recientemente eliminado pasó a ser una figura central de la conducción de la milicia en el enclave
-FUENTE13|Infobae Mundo
-NOTICIA14|Startups científicas con plataformas propias y que compiten a menor costo que en EE.UU. y Eu...
-DETALLE14|Ofrece servicios de bioinformática que exportan por valores sensiblemente inferiores a lo que se cotizan en los países desarrollados.A la vez basan su competitividad en base al desarrollo de plataformas y algoritmos propios.
-FUENTE14|Clarin
-NOTICIA15|Cinco casos de pymes que se insertaron en la cadena de valor de la minería
-DETALLE15|Son productoras de bienes y servicios, que apuntan a los proyectos que hoy están centralizados en las provincias cordilleranas. El papel de los gobiernos locales y de las entidades asociativas. Los "compre provinciales".
+NOTICIA13|Thierry Frémaux, el mandamás de Cannes: "El cine en las salas, como querían los Lumière, est...
+DETALLE13|Hace 25 años dirige el Festival más importante del mundo. Y vino a presentar la Semana del Festival de Cannes, que empieza el lunes, con precios populares.Y a anunciar la primera edición del Festival Lumière, en Buenos Aires, en febrero de 2027.
+FUENTE13|Clarin
+NOTICIA14|El Ejército de Israel abatió a Nafez Sabih, el jefe militar de Hamas, durante un ataque aére...
+DETALLE14|Las autoridades castrenses israelíes detallaron que después de la muerte de los cuatro dirigentes anteriores del brazo armado del grupo terrorista, el comandante recientemente eliminado pasó a ser una figura central de la conducción de la milicia en el enclave
+FUENTE14|Infobae Mundo
+NOTICIA15|Startups científicas con plataformas propias y que compiten a menor costo que en EE.UU. y Eu...
+DETALLE15|Ofrece servicios de bioinformática que exportan por valores sensiblemente inferiores a lo que se cotizan en los países desarrollados.A la vez basan su competitividad en base al desarrollo de plataformas y algoritmos propios.
 FUENTE15|Clarin
-NOTICIA16|Un domingo de alta tensión en el fútbol argentino: cuatro gigantes, distintas urgencias y el...
-DETALLE16|River e Independiente abrirán el juego en el Monumental y Rosario Central y Boca definirán en Arroyito al otro finalista.El Xeneize quiere convertirse en un equipo de época, el Millonario necesita salvar el año, el Canalla busca revancha y el Rojo sueña con romper una sequía de 24 años. Las claves futbolísticas de l...
+NOTICIA16|Cinco casos de pymes que se insertaron en la cadena de valor de la minería
+DETALLE16|Son productoras de bienes y servicios, que apuntan a los proyectos que hoy están centralizados en las provincias cordilleranas. El papel de los gobiernos locales y de las entidades asociativas. Los "compre provinciales".
 FUENTE16|Clarin
-NOTICIA17|“Es como llamar a Nerón para apagar un incendio”. Milei y Bullrich trabajan para evitar el j...
-DETALLE17|Los datos que traen las últimas encuestas; el plan de Caputo y las ideas de la oposición de cara al 2027; la vuelta de Macri y el déjà vu que todos quieren evitar; de la juventud libertaria a la imagen de Massa y Kicillof
-FUENTE17|La Nacion
-NOTICIA18|Las dos incógnitas que desvelan a Venezuela desde el regreso de María Corina Machado
-DETALLE18|Muchos dan por hecho que habrá elecciones libres y que la líder opositora llegará a la presidencia, aunque nadie sabe cuándo ni cómo se concretará esa transición
+NOTICIA17|Un domingo de alta tensión en el fútbol argentino: cuatro gigantes, distintas urgencias y el...
+DETALLE17|River e Independiente abrirán el juego en el Monumental y Rosario Central y Boca definirán en Arroyito al otro finalista.El Xeneize quiere convertirse en un equipo de época, el Millonario necesita salvar el año, el Canalla busca revancha y el Rojo sueña con romper una sequía de 24 años. Las claves futbolísticas de l...
+FUENTE17|Clarin
+NOTICIA18|“Es como llamar a Nerón para apagar un incendio”. Milei y Bullrich trabajan para evitar el j...
+DETALLE18|Los datos que traen las últimas encuestas; el plan de Caputo y las ideas de la oposición de cara al 2027; la vuelta de Macri y el déjà vu que todos quieren evitar; de la juventud libertaria a la imagen de Massa y Kicillof
 FUENTE18|La Nacion
-NOTICIA19|Qué margen tiene Alliana para gobernar Paraguay y qué desafíos enfrenta tras la caída de Peña
-DETALLE19|Los analistas prevén pocos cambios de rumbo y mayor influencia del cartismo en el gabinete
+NOTICIA19|Las dos incógnitas que desvelan a Venezuela desde el regreso de María Corina Machado
+DETALLE19|Muchos dan por hecho que habrá elecciones libres y que la líder opositora llegará a la presidencia, aunque nadie sabe cuándo ni cómo se concretará esa transición
 FUENTE19|La Nacion
-NOTICIA20|Tres mujeres en la Plaza San Martín
-DETALLE20|Mercedes de Anchorena, Cora Kavanagh, Rita Gombrowicz: entre amores, literatura y joyas arquitectónicas, ellas hicieron historia
+NOTICIA20|Qué margen tiene Alliana para gobernar Paraguay y qué desafíos enfrenta tras la caída de Peña
+DETALLE20|Los analistas prevén pocos cambios de rumbo y mayor influencia del cartismo en el gabinete
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
