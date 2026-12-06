@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 01:45:46
+ACTUALIZADO|2026-12-06 01:50:43
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Juana Viale sorprendió con un look plateado y se comparó con un adorno de Navidad
@@ -9,59 +9,59 @@ FUENTE1|La Nacion
 NOTICIA2|Gloria Carrá reveló que tomó anfetaminas para adelgazar en los 90: “Hice lío”
 DETALLE2|En PH: Podemos hablar, la actriz recordó la presión estética en tiempos de La banda del Golden Rocket; también contó cómo empezó su amistad virtual con el Indio Solari
 FUENTE2|La Nacion
-NOTICIA3|Rareza en Palermo: Adolfo Cambiaso protagonizó dos caídas en un mismo partido, y entre fuego...
-DETALLE3|El líder de La Natividad-La Dolfina recibió un caballazo de un ex suplente de su equipo y luego padeció a una yegua díscola
-FUENTE3|La Nacion
-NOTICIA4|Murió Bernardo Zupnik, un prócer auténtico y desconocido de cinco décadas de cine nacional
-DETALLE4|Productor y distribuidor todoterreno, estuvo detrás de algunos grandes hitos de la pantalla local como La tregua, La historia oficial y El secreto de sus ojos
-FUENTE4|La Nacion
-NOTICIA5|TV y streaming del domingo: River - Independiente, Rosario Central - Boca, Colapinto, Pumas ...
-DETALLE5|Fútbol, rugby, vóleibol y NFL completan la actividad deportiva del cierre del fin de semana, disponible a través de las pantallas
+NOTICIA3|La muerte de otro peleador sobre el ring conmociona al deporte mundial: un cross de derecha ...
+DETALLE3|El luchador polaco Janusz Magdon se desplomó en el ring, tras recibir un golpe al cuerpo sobre el final del primer asalto. Tenía 38 años. La velada de combates sin guantes en Polonia debió ser suspendida, tras la muerte del luchador y la Policía abrió una investigación del caso.
+FUENTE3|Clarin
+NOTICIA4|Eve Plumb, 68 años, de The Brady Bunch: "No quieras ser famoso. Si quieres ser actor, hacer ...
+DETALLE4|A los 68 años, la actriz reflexiona sobre su experiencia como estrella infantil.
+FUENTE4|Clarin
+NOTICIA5|Rareza en Palermo: Adolfo Cambiaso protagonizó dos caídas en un mismo partido, y entre fuego...
+DETALLE5|El líder de La Natividad-La Dolfina recibió un caballazo de un ex suplente de su equipo y luego padeció a una yegua díscola
 FUENTE5|La Nacion
-NOTICIA6|En un parque, encontró a dos perros atados a una reja y, junto a ellos, una nota desgarrador...
-DETALLE6|
-FUENTE6|La Nacion
-NOTICIA7|Hay alerta naranja y amarilla por tormentas y calor extremo para este domingo 6 de diciembre...
-DETALLE7|El SMN informó que se esperan importantes lluvias en el norte del país; en el AMBA, la máxima será de 30 °C
+NOTICIA6|Cayó en la ludopatía a los 16 años y llegó a apostar en un partido al ping-pong en China: "E...
+DETALLE6|Durante cuatro años, Valentino Solda (22) mantuvo una doble vida marcada por el descontrol financiero y la necesidad constante de revancha."Esta adicción es una cruz que cargaré para toda la vida", afirma. Y celebra que se haya votado una ley que pueda ayudar a jóvenes como él.
+FUENTE6|Clarin
+NOTICIA7|Murió Bernardo Zupnik, un prócer auténtico y desconocido de cinco décadas de cine nacional
+DETALLE7|Productor y distribuidor todoterreno, estuvo detrás de algunos grandes hitos de la pantalla local como La tregua, La historia oficial y El secreto de sus ojos
 FUENTE7|La Nacion
-NOTICIA8|Chapadmalal: El restaurante que abrieron una exproductora del Cirque du Soleil y un diseñado...
-DETALLE8|Con forma de granero nórdico y a tres cuadras del mar, Comedor Austral es una de las apuestas gastronómicas de la temporada. Al proyecto de Magalí Fischtein y Lucas Ramari se sumó Marta Wajda, una cocinera polaca enamorada de la Argentina.
-FUENTE8|La Nacion
-NOTICIA9|Venden una isla privada que tiene un castillo y embarcadero propio a poco más de una hora de...
-DETALLE9|La propiedad tiene más de 10.000 metros cuadrados, siete suites y una particularidad geográfica: en determinadas épocas del año deja de ser una isla
+NOTICIA8|Jalen Brunson, 30 años, base de New York Knicks: cómo su hija lo inspiró a escribir su prime...
+DETALLE8|La paternidad impulsó al capitán de los New York Knicks a transformar sus experiencias deportivas en una historia para chicos. El libro busca transmitir valores que van más allá del básquetbol.
+FUENTE8|Clarin
+NOTICIA9|TV y streaming del domingo: River - Independiente, Rosario Central - Boca, Colapinto, Pumas ...
+DETALLE9|Fútbol, rugby, vóleibol y NFL completan la actividad deportiva del cierre del fin de semana, disponible a través de las pantallas
 FUENTE9|La Nacion
-NOTICIA10|El asedio a la salud privada
-DETALLE10|Por obra y gracia del populismo, se le ha infligido un enorme daño a la medicina prepaga y el Estado se sacó de encima obligaciones complejas
+NOTICIA10|En un parque, encontró a dos perros atados a una reja y, junto a ellos, una nota desgarrador...
+DETALLE10|
 FUENTE10|La Nacion
-NOTICIA11|Cartas de lectores: Escuchar al Papa, justicia e ideología, feriados por doquier
-DETALLE11|
+NOTICIA11|Hay alerta naranja y amarilla por tormentas y calor extremo para este domingo 6 de diciembre...
+DETALLE11|El SMN informó que se esperan importantes lluvias en el norte del país; en el AMBA, la máxima será de 30 °C
 FUENTE11|La Nacion
-NOTICIA12|Policías que honran su deber
-DETALLE12|
+NOTICIA12|Chapadmalal: El restaurante que abrieron una exproductora del Cirque du Soleil y un diseñado...
+DETALLE12|Con forma de granero nórdico y a tres cuadras del mar, Comedor Austral es una de las apuestas gastronómicas de la temporada. Al proyecto de Magalí Fischtein y Lucas Ramari se sumó Marta Wajda, una cocinera polaca enamorada de la Argentina.
 FUENTE12|La Nacion
-NOTICIA13|Lo violento, lo peligroso y lo inútil
-DETALLE13|
+NOTICIA13|Venden una isla privada que tiene un castillo y embarcadero propio a poco más de una hora de...
+DETALLE13|La propiedad tiene más de 10.000 metros cuadrados, siete suites y una particularidad geográfica: en determinadas épocas del año deja de ser una isla
 FUENTE13|La Nacion
-NOTICIA14|No seamos pajarones
-DETALLE14|“Hay un pájaro que siempre me ataca” (Del video de un hombre acosado por una calandria)
+NOTICIA14|El asedio a la salud privada
+DETALLE14|Por obra y gracia del populismo, se le ha infligido un enorme daño a la medicina prepaga y el Estado se sacó de encima obligaciones complejas
 FUENTE14|La Nacion
-NOTICIA15|Check in de patentes y drones: en el último fin de semana largo del año empezaron los contro...
-DETALLE15|La Municipalidad implementó un nuevo registro y el cobro de una Ecotasa.Buscan desalentar a quienes no son habitués y van a exhibirse en la arena.Este sábado hubo pocos turistas en la zona por la incertidumbre sobre las condiciones para circular.
-FUENTE15|Clarin
-NOTICIA16|Milei y Macri midieron fuerzas en sendos actos
-DETALLE16|Con menos de 24 horas de diferencia, el Presidente presentó tres “mamotretos” (así los llamó) y el titular del Pro, un documental
+NOTICIA15|Cartas de lectores: Escuchar al Papa, justicia e ideología, feriados por doquier
+DETALLE15|
+FUENTE15|La Nacion
+NOTICIA16|Policías que honran su deber
+DETALLE16|
 FUENTE16|La Nacion
-NOTICIA17|La variedad perdida: cuál es la cepa que puso a Chile en el mapa del vino mundial
-DETALLE17|Descubierta por casualidad en 1994, fue durante más de un siglo confundida con el Merlot y hoy es la carta de presentación del vino chileno en el mundo
+NOTICIA17|Lo violento, lo peligroso y lo inútil
+DETALLE17|
 FUENTE17|La Nacion
-NOTICIA18|De Mercado Libre a YPF: las estrategias de las empresas más reconocidas para atraer talento ...
-DETALLE18|Qué iniciativas de Recursos Humanos están aplicando las compañías que encabezan el ranking Merco Talento 2026, publicado en exclusiva por LA NACION; los desafíos que enfrentan Mercado Libre, YPF, Galicia, BBVA y Toyota
+NOTICIA18|No seamos pajarones
+DETALLE18|“Hay un pájaro que siempre me ataca” (Del video de un hombre acosado por una calandria)
 FUENTE18|La Nacion
-NOTICIA19|¿Qué cine argentino nos espera en 2027?: estrellas, géneros y el regreso esperado de dos gra...
-DETALLE19|En 2027 llegará a las salas el proyecto compartido por Adrián Suar y Guillermo Francella, y las nuevas películas de Damián Szifron y Santiago Mitre
-FUENTE19|La Nacion
-NOTICIA20|Marcela Wonder: su dura historia familiar, la muerte de su hermana y el poder sanador de la ...
-DETALLE20|En diálogo con LA NACION, la cantante, que se presentará el lunes próximo en Carnal, recorrió su trayectoria, que define como “profunda y dolorosa”
+NOTICIA19|Check in de patentes y drones: en el último fin de semana largo del año empezaron los contro...
+DETALLE19|La Municipalidad implementó un nuevo registro y el cobro de una Ecotasa.Buscan desalentar a quienes no son habitués y van a exhibirse en la arena.Este sábado hubo pocos turistas en la zona por la incertidumbre sobre las condiciones para circular.
+FUENTE19|Clarin
+NOTICIA20|Milei y Macri midieron fuerzas en sendos actos
+DETALLE20|Con menos de 24 horas de diferencia, el Presidente presentó tres “mamotretos” (así los llamó) y el titular del Pro, un documental
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
