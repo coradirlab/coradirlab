@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 09:55:27
+ACTUALIZADO|2026-12-06 10:01:13
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El jefe de la CIA afirmó que la Guardia Revolucionaria tiene el poder real en Irán: “Ellos t...
-DETALLE1|John Ratcliffe sostuvo que el actual líder supremo, Mojtaba Khamenei, depende de la estructura militar y política tras la muerte de su padre. Sobre la guerra en Ucrania, estimó que no terminará este invierno
+NOTICIA1|Las tres ciudades europeas elegidas como capitales navideñas para 2027: cuáles son sus propu...
+DETALLE1|La décima edición de los premios European Capital of Christmas reconoció iniciativas que combinan iluminación, patrimonio local, actividades solidarias y celebraciones comunitarias
 FUENTE1|Infobae Mundo
-NOTICIA2|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
-DETALLE2|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
+NOTICIA2|El cansancio de fin de año y el desafío de dejar la presión de lado
+DETALLE2|Son tiempos en los que el verdadero progreso pasa por recuperar el valor cultural de las siestas sin culpas y el vivir sin presiones y pendientes perpetuos
 FUENTE2|La Nacion
-NOTICIA3|Feriados: qué pasa con el lunes 7 y el martes 8 de diciembre
-DETALLE3|Las jornadas tienen distinta denominación; qué implica cada día y cómo se paga a quienes deban trabajar
+NOTICIA3|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE3|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE3|La Nacion
-NOTICIA4|Signo por signo: qué depara el año 2027, según el horóscopo de Jimena La Torre
-DETALLE4|La astróloga indicó cómo le irá a cada signo del Zodíaco el año entrante y cuáles son los movimientos más relevantes; además, contó cuál será el destino de cada uno de ellos
+NOTICIA4|Telekino 2457: todos los premios del sorteo de este domingo 6 de diciembre
+DETALLE4|El reconocido sorteo tiene en juego un premio millonario, un viaje a Europa, un crucero y una casa amueblada; descubrí los detalles
 FUENTE4|La Nacion
-NOTICIA5|Maxi Meza: del ostracismo del container de River al regreso al Monumental con el entonado In...
-DETALLE5|El volante ofensivo, tras ser descartado en Núñez, es uno de los más destacados en un Rojo que busca la final del Clausura
-FUENTE5|La Nacion
-NOTICIA6|Breve historia de la mesa de luz: del comienzo funcional a su lugar actual de verdadero faro...
-DETALLE6|El pequeño mueble junto a la cama nació en Europa medieval con la misión de esconder el orinal y se transformó entre los siglos XVII y el XIX
+NOTICIA5|El jefe de la CIA afirmó que la Guardia Revolucionaria tiene el poder real en Irán: “Ellos t...
+DETALLE5|John Ratcliffe sostuvo que el actual líder supremo, Mojtaba Khamenei, depende de la estructura militar y política tras la muerte de su padre. Sobre la guerra en Ucrania, estimó que no terminará este invierno
+FUENTE5|Infobae Mundo
+NOTICIA6|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
+DETALLE6|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
 FUENTE6|La Nacion
-NOTICIA7|Zohran Mamdani, sobre la nueva ley de Nueva York: “No dejaremos que Amazon se burle de nosot...
-DETALLE7|El alcalde defendió la Delivery Protection Act, que obligaría a Amazon a contratar en forma directa a sus repartidores
+NOTICIA7|Feriados: qué pasa con el lunes 7 y el martes 8 de diciembre
+DETALLE7|Las jornadas tienen distinta denominación; qué implica cada día y cómo se paga a quienes deban trabajar
 FUENTE7|La Nacion
-NOTICIA8|A cuánto abre el dólar el miércoles 9 de diciembre
-DETALLE8|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
+NOTICIA8|Signo por signo: qué depara el año 2027, según el horóscopo de Jimena La Torre
+DETALLE8|La astróloga indicó cómo le irá a cada signo del Zodíaco el año entrante y cuáles son los movimientos más relevantes; además, contó cuál será el destino de cada uno de ellos
 FUENTE8|La Nacion
-NOTICIA9|Anses: cuándo cobro en diciembre 2026 según el número de DNI
-DETALLE9|El organismo previsional dio a conocer su esquema de pagos del mes, con la exclusión de los días feriados; cuándo se acredita cada prestación
+NOTICIA9|Maxi Meza: del ostracismo del container de River al regreso al Monumental con el entonado In...
+DETALLE9|El volante ofensivo, tras ser descartado en Núñez, es uno de los más destacados en un Rojo que busca la final del Clausura
 FUENTE9|La Nacion
-NOTICIA10|Lewis Hamilton habló sobre la desigualdad económica y Elon Musk salió a cruzarlo: “Hipócrita”
-DETALLE10|El piloto de Fórmula 1 habló sobre la situación de los niños en el mundo y, sin nombrarlo, apuntó contra el empresario; el magnate respondió a través de las redes
+NOTICIA10|Breve historia de la mesa de luz: del comienzo funcional a su lugar actual de verdadero faro...
+DETALLE10|El pequeño mueble junto a la cama nació en Europa medieval con la misión de esconder el orinal y se transformó entre los siglos XVII y el XIX
 FUENTE10|La Nacion
-NOTICIA11|Cómo usar la IA para hacer el balance personal del año: la guía paso a paso que ya están usa...
-DETALLE11|La inteligencia artificial puede ayudar a ordenar recuerdos, reconocer avances y planificar objetivos para el próximo año
+NOTICIA11|Zohran Mamdani, sobre la nueva ley de Nueva York: “No dejaremos que Amazon se burle de nosot...
+DETALLE11|El alcalde defendió la Delivery Protection Act, que obligaría a Amazon a contratar en forma directa a sus repartidores
 FUENTE11|La Nacion
-NOTICIA12|Cuatro pibes con presente (y futuro), un DT extraño y 24 años de espera: el plan de Indepedi...
-DETALLE12|El Rojo juega con River y la historia: está a dos partidos de romper el maleficio; las elecciones, otra clave a tener en cuenta
+NOTICIA12|A cuánto abre el dólar el miércoles 9 de diciembre
+DETALLE12|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
 FUENTE12|La Nacion
-NOTICIA13|Volar un dron en la Argentina: qué permisos pide la ANAC, dónde está prohibido y de cuánto s...
-DETALLE13|La normativa distingue tres categorías de operación según el riesgo y las características del vuelo; los detalles en la nota
+NOTICIA13|Anses: cuándo cobro en diciembre 2026 según el número de DNI
+DETALLE13|El organismo previsional dio a conocer su esquema de pagos del mes, con la exclusión de los días feriados; cuándo se acredita cada prestación
 FUENTE13|La Nacion
-NOTICIA14|Los Pumas 7s vencieron a Francia y se clasificaron a la final del torneo de Ciudad del Cabo
-DETALLE14|En un partido muy equilibrado, la Argentina conservó la pelota en el último minuto y se impuso 21-19; se medirá con Sudáfrica a las 12.13 del domingo
+NOTICIA14|Lewis Hamilton habló sobre la desigualdad económica y Elon Musk salió a cruzarlo: “Hipócrita”
+DETALLE14|El piloto de Fórmula 1 habló sobre la situación de los niños en el mundo y, sin nombrarlo, apuntó contra el empresario; el magnate respondió a través de las redes
 FUENTE14|La Nacion
-NOTICIA15|Comienza a afianzarse un nuevo modelo para la ganadería argentina
-DETALLE15|El consultor Víctor Tonelli sostiene que hay un ciclo de crecimiento de la demanda “como nunca vimos”
+NOTICIA15|Cómo usar la IA para hacer el balance personal del año: la guía paso a paso que ya están usa...
+DETALLE15|La inteligencia artificial puede ayudar a ordenar recuerdos, reconocer avances y planificar objetivos para el próximo año
 FUENTE15|La Nacion
-NOTICIA16|“Ni soñaba con esto”: invirtió US$200.000 con ocho amigos y recuperó una bodega cerrada de l...
-DETALLE16|Miguel Ángel Delgado había estudiado enología, pero durante décadas trabajó en otras actividades; ya jubilado, se sumó a un proyecto en Darwin, Río Negro, y busca abrirse camino con vinos propios
+NOTICIA16|Cuatro pibes con presente (y futuro), un DT extraño y 24 años de espera: el plan de Indepedi...
+DETALLE16|El Rojo juega con River y la historia: está a dos partidos de romper el maleficio; las elecciones, otra clave a tener en cuenta
 FUENTE16|La Nacion
-NOTICIA17|A qué hora juegan hoy River e Independiente por las semifinales del Torneo Clausura 2026
-DETALLE17|El Millonario y el Rojo se enfrentan este domingo en el Monumental, con arbitraje de Hernán Mastrángelo; el ganador avanzará a la final del certamen local
+NOTICIA17|Volar un dron en la Argentina: qué permisos pide la ANAC, dónde está prohibido y de cuánto s...
+DETALLE17|La normativa distingue tres categorías de operación según el riesgo y las características del vuelo; los detalles en la nota
 FUENTE17|La Nacion
-NOTICIA18|Franco Colapinto en el Gran Premio de Abu Dhabi de Fórmula 1, en vivo
-DETALLE18|Se corre la última fecha del calendario en el trazado de Yas Marina; televisan Disney+ y Fox Sports
+NOTICIA18|Los Pumas 7s vencieron a Francia y se clasificaron a la final del torneo de Ciudad del Cabo
+DETALLE18|En un partido muy equilibrado, la Argentina conservó la pelota en el último minuto y se impuso 21-19; se medirá con Sudáfrica a las 12.13 del domingo
 FUENTE18|La Nacion
-NOTICIA19|"Argentina es bastante más que un puñado de commodities”
-DETALLE19|Sostiene el doctor en sociología Daniel Schteingart al analizar la canasta exportadora. ¿Por qué no somos como Australia? En su visión, "los países exitosos en recursos naturales construyeron ecosistemas industriales y de servicios en torno a ellos".
-FUENTE19|Clarin
-NOTICIA20|Los aros de cebolla son una alternativa a las papas fritas en los restaurantes de comida ráp...
-DETALLE20|Un periodista comparó precios, tamaños y sabores de este popular acompañamiento en tres cadenas de comida rápida de los Estados Unidos. Las diferencias fueron más allá del costo de cada porción.
-FUENTE20|Clarin
+NOTICIA19|Comienza a afianzarse un nuevo modelo para la ganadería argentina
+DETALLE19|El consultor Víctor Tonelli sostiene que hay un ciclo de crecimiento de la demanda “como nunca vimos”
+FUENTE19|La Nacion
+NOTICIA20|“Ni soñaba con esto”: invirtió US$200.000 con ocho amigos y recuperó una bodega cerrada de l...
+DETALLE20|Miguel Ángel Delgado había estudiado enología, pero durante décadas trabajó en otras actividades; ya jubilado, se sumó a un proyecto en Darwin, Río Negro, y busca abrirse camino con vinos propios
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
