@@ -1,38 +1,38 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 21:20:45
+ACTUALIZADO|2026-12-05 21:25:33
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Por qué recomiendan clavar un palito de madera en la tierra del árbol de jade antes de regarlo
-DETALLE1|Esta técnica casera funciona como un medidor natural de humedad en las capas profundas de la maceta y previene la pudrición de raíces en la Crassula ovata
+NOTICIA1|Abierto de Palermo: La Natividad-La Dolfina venció a La Hache y jugará la final contra La Ze...
+DETALLE1|“No anduvimos tan bien, pero bajo presión es cuando mejor juega este equipo”, dijo Poroto Cambiaso tras el 18-16 que cerró la zona A
 FUENTE1|La Nacion
-NOTICIA2|Murió el exministro de Ciencia y Tecnología Roberto Salvarezza a los 74 años
-DETALLE2|El investigador y exdiputado nacional se desempeñó como titular de esa cartera desde 2019 hasta 2021; hondo pesar en la comunidad científica
+NOTICIA2|Milei arengó a una multitud de jóvenes en Rosario: “Hoy la alegría es liberal”
+DETALLE2|El Presidente cierra el Congreso de la Juventud de La Libertad Avanza en el Parque España
 FUENTE2|La Nacion
-NOTICIA3|Lula da Silva se sometió a dos intervenciones quirúrgicas y retomará sus actividades el lunes
-DETALLE3|El presidente de Brasil, de 81 años, fue intervenido en el Hospital Sírio-Libanés de São Paulo; ambos procedimientos se realizaron sin complicaciones
+NOTICIA3|Por qué recomiendan clavar un palito de madera en la tierra del árbol de jade antes de regarlo
+DETALLE3|Esta técnica casera funciona como un medidor natural de humedad en las capas profundas de la maceta y previene la pudrición de raíces en la Crassula ovata
 FUENTE3|La Nacion
-NOTICIA4|Daniel López Rosetti explicó por qué las emociones influyen en nuestra forma de razonar
-DETALLE4|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA4|Murió el exministro de Ciencia y Tecnología Roberto Salvarezza a los 74 años
+DETALLE4|El investigador y exdiputado nacional se desempeñó como titular de esa cartera desde 2019 hasta 2021; hondo pesar en la comunidad científica
 FUENTE4|La Nacion
-NOTICIA5|Horóscopo: cómo será tu semana del 6 al 12 de diciembre de 2026
-DETALLE5|Las predicciones de Kirón sobre el amor, el dinero y la suerte
+NOTICIA5|Lula da Silva se sometió a dos intervenciones quirúrgicas y retomará sus actividades el lunes
+DETALLE5|El presidente de Brasil, de 81 años, fue intervenido en el Hospital Sírio-Libanés de São Paulo; ambos procedimientos se realizaron sin complicaciones
 FUENTE5|La Nacion
-NOTICIA6|Ninguno de los cinco gobernadores que desdoblaron su elección cerró aún una alianza con La L...
-DETALLE6|Neuquén, Chubut, Tucumán, Salta y Santa Fe irán a las urnas durante el primer semestre de 2027; por ahora, la mayoría de los mandatarios se encaminan a enfrentar a los libertarios en sus distritos
+NOTICIA6|Daniel López Rosetti explicó por qué las emociones influyen en nuestra forma de razonar
+DETALLE6|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE6|La Nacion
-NOTICIA7|Barcelona goleó 4-1 a Celta con un goleador centenario: Raphinha entró desde el banco y conv...
-DETALLE7|El brasileño se suma a sus compatriotas Rivaldo, Evaristo y Neymar Jr, quienes también anotaron más de 100 tantos con la camiseta blaugrana
+NOTICIA7|Horóscopo: cómo será tu semana del 6 al 12 de diciembre de 2026
+DETALLE7|Las predicciones de Kirón sobre el amor, el dinero y la suerte
 FUENTE7|La Nacion
-NOTICIA8|Rusia lanzó una bomba de tres toneladas contra un refugio antirradiación en la región de Zap...
-DETALLE8|El proyectil impactó junto a una antigua escuela subterránea que había alojado un centro humanitario, cuyas actividades fueron suspendidas en noviembre por el incremento de los bombardeos en esa región ucraniana
-FUENTE8|Infobae Mundo
-NOTICIA9|Abierto de Palermo: La Natividad-La Dolfina venció a La Hache y jugará la final contra La Ze...
-DETALLE9|El dream team estuvo 4-7 y recibió varios golazos, pero su calidad individual lo sacó a flote y con un 18-16 pasó al encuentro decisivo
+NOTICIA8|Ninguno de los cinco gobernadores que desdoblaron su elección cerró aún una alianza con La L...
+DETALLE8|Neuquén, Chubut, Tucumán, Salta y Santa Fe irán a las urnas durante el primer semestre de 2027; por ahora, la mayoría de los mandatarios se encaminan a enfrentar a los libertarios en sus distritos
+FUENTE8|La Nacion
+NOTICIA9|Barcelona goleó 4-1 a Celta con un goleador centenario: Raphinha entró desde el banco y conv...
+DETALLE9|El brasileño se suma a sus compatriotas Rivaldo, Evaristo y Neymar Jr, quienes también anotaron más de 100 tantos con la camiseta blaugrana
 FUENTE9|La Nacion
-NOTICIA10|Milei arengó a una multitud de jóvenes en Rosario: “Hoy la alegría es liberal”
-DETALLE10|El Presidente cierra el Congreso de la Juventud de La Libertad Avanza en el Parque España
-FUENTE10|La Nacion
+NOTICIA10|Rusia lanzó una bomba de tres toneladas contra un refugio antirradiación en la región de Zap...
+DETALLE10|El proyectil impactó junto a una antigua escuela subterránea que había alojado un centro humanitario, cuyas actividades fueron suspendidas en noviembre por el incremento de los bombardeos en esa región ucraniana
+FUENTE10|Infobae Mundo
 NOTICIA11|Milei está en Rosario para un multitudinario acto con la juventud de LLA
 DETALLE11|El Presidente participa este sábado del congreso nacional de un sector de la juventud que responde a su hermana
 FUENTE11|La Nacion
