@@ -1,16 +1,16 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 03:40:45
+ACTUALIZADO|2026-12-06 03:45:44
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El Ejército de Israel lanzó una ofensiva contra el jefe militar de Hamas en Gaza
-DETALLE1|El alto mando del grupo terrorista Nafez Sabih es señalado como el quinto en la sucesión de poder dentro del ala castrense de la milicia. Hasta el momento, las autoridades israelíes no confirmaron la muerte del comandante
-FUENTE1|Infobae Mundo
-NOTICIA2|Pliegos en el Senado: solo uno de los 20 candidatos a jueces del Gobierno ocupó el primer lu...
-DETALLE2|Varios mejoraron su posición por la baja de otros postulantes, la revisión de sus antecedentes o por las cuestionadas entrevistas personales en el Consejo de la Magistratura
-FUENTE2|La Nacion
-NOTICIA3|Israel anunció que atacó al jefe militar de Hamas, Nafez Sabih, en Gaza
-DETALLE3|El primer ministro Benjamin Netanyahu y el ministro de Defensa, Israel Katz, cofirmaron la operación militar para eliminar al líder terrorista
+NOTICIA1|Israel anunció que atacó al jefe militar de Hamas, Nafez Sabih, en Gaza
+DETALLE1|El primer ministro Benjamin Netanyahu y el ministro de Defensa, Israel Katz, cofirmaron la operación militar para eliminar al líder terrorista
+FUENTE1|La Nacion
+NOTICIA2|El Ejército de Israel lanzó una ofensiva contra el jefe militar de Hamas en Gaza
+DETALLE2|El alto mando del grupo terrorista Nafez Sabih es señalado como el quinto en la sucesión de poder dentro del ala castrense de la milicia. Hasta el momento, las autoridades israelíes no confirmaron la muerte del comandante
+FUENTE2|Infobae Mundo
+NOTICIA3|Pliegos en el Senado: solo uno de los 20 candidatos a jueces del Gobierno ocupó el primer lu...
+DETALLE3|Varios mejoraron su posición por la baja de otros postulantes, la revisión de sus antecedentes o por las cuestionadas entrevistas personales en el Consejo de la Magistratura
 FUENTE3|La Nacion
 NOTICIA4|Kate Middleton: en una noche histórica, la princesa de Gales deslumbró en Windsor con impact...
 DETALLE4|Junto al príncipe William y los reyes Carlos III y Camilla, encabezó la recepción al Cuerpo Diplomático
