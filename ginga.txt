@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 08:05:35
+ACTUALIZADO|2026-12-06 08:10:48
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Tensión en Líbano: tras cinco días de violentas protestas, el Gobierno pidió frenar la escal...
-DETALLE1|Las manifestaciones empezaron el martes, cuando el gobierno envió a la Justicia el caso de una carga de explosivos que el grupo terrorista reconoció como suya. Desde entonces hubo bloqueos, choques y más de 80 militares y policías heridos
-FUENTE1|Infobae Mundo
-NOTICIA2|La isla del Caribe que empieza a recibir inmigrantes deportados por el ICE
-DETALLE2|Jamaica aceptó en octubre el primer vuelo de migrantes de terceros países, bajo un memorando firmado en junio con Washington.
-FUENTE2|La Nacion
-NOTICIA3|La empresa “dueña” de las mansiones de Pilar le facturó casi $2200 millones a la AFA en cuat...
-DETALLE3|Esa cifra actualizada por inflación hasta octubre de 2026, supera los $9400 millones; un informe de ARCA calificó a Real Central como una sociedad “con perfil apócrifo”, sin “capacidad económica, financiera u operativa”
+NOTICIA1|Del aula a los boxes: así se prepara la primera escuela porteña que formará técnicos para au...
+DETALLE1|Ubicada en Monte Castro, comenzará a dictar la especialidad en MotorSport orientada a formar profesionales para la industria deportiva; el primer curso tendrá 33 estudiantes
+FUENTE1|La Nacion
+NOTICIA2|Tensión en Líbano: tras cinco días de violentas protestas, el Gobierno pidió frenar la escal...
+DETALLE2|Las manifestaciones empezaron el martes, cuando el gobierno envió a la Justicia el caso de una carga de explosivos que el grupo terrorista reconoció como suya. Desde entonces hubo bloqueos, choques y más de 80 militares y policías heridos
+FUENTE2|Infobae Mundo
+NOTICIA3|La isla del Caribe que empieza a recibir inmigrantes deportados por el ICE
+DETALLE3|Jamaica aceptó en octubre el primer vuelo de migrantes de terceros países, bajo un memorando firmado en junio con Washington.
 FUENTE3|La Nacion
-NOTICIA4|Del escándalo a una temporada mágica: Gianluca Prestianni corre, juega, hace goles y pide ti...
-DETALLE4|El extremo anotó un tanto en la goleada de Benfica sobre Nacional de Madeira en la Liga de Portugal; los datos respaldan un año especial
+NOTICIA4|La empresa “dueña” de las mansiones de Pilar le facturó casi $2200 millones a la AFA en cuat...
+DETALLE4|Esa cifra actualizada por inflación hasta octubre de 2026, supera los $9400 millones; un informe de ARCA calificó a Real Central como una sociedad “con perfil apócrifo”, sin “capacidad económica, financiera u operativa”
 FUENTE4|La Nacion
-NOTICIA5|Hay alerta amarilla por tormentas y calor extremo para este domingo 6 de diciembre: las prov...
-DETALLE5|El SMN informó que se esperan importantes lluvias en el centro y norte del país; en el AMBA, la máxima será de 30 grados
+NOTICIA5|Del escándalo a una temporada mágica: Gianluca Prestianni corre, juega, hace goles y pide ti...
+DETALLE5|El extremo anotó un tanto en la goleada de Benfica sobre Nacional de Madeira en la Liga de Portugal; los datos respaldan un año especial
 FUENTE5|La Nacion
-NOTICIA6|La nueva quinta asociada a la AFA: inquietudes entre los vecinos de La Lonja y una remodelac...
-DETALLE6|La Justicia puso la lupa sobre otra valiosa quinta ubicada en Pilar, con una superficie mayor a dos hectáreas; figura a nombre de Real Central SRL, la misma sociedad que aparece como dueña del predio de Villa Rosa, atribuido a Pablo Toviggino
+NOTICIA6|Hay alerta amarilla por tormentas y calor extremo para este domingo 6 de diciembre: las prov...
+DETALLE6|El SMN informó que se esperan importantes lluvias en el centro y norte del país; en el AMBA, la máxima será de 30 grados
 FUENTE6|La Nacion
-NOTICIA7|Maíz: claves en un mercado atípico
-DETALLE7|Tras una cosecha récord y con un volumen holgado sin comercializar, se proyecta una nueva campaña muy particular que ya se refleja en el mercado
+NOTICIA7|La nueva quinta asociada a la AFA: inquietudes entre los vecinos de La Lonja y una remodelac...
+DETALLE7|La Justicia puso la lupa sobre otra valiosa quinta ubicada en Pilar, con una superficie mayor a dos hectáreas; figura a nombre de Real Central SRL, la misma sociedad que aparece como dueña del predio de Villa Rosa, atribuido a Pablo Toviggino
 FUENTE7|La Nacion
-NOTICIA8|Breve historia de la mesa de luz: del comienzo funcional a su lugar actual de verdadero faro...
-DETALLE8|El pequeño mueble junto a la cama nació en Europa medieval con la misión de esconder el orinal y se transformó entre los siglos XVII y el XIX
+NOTICIA8|Maíz: claves en un mercado atípico
+DETALLE8|Tras una cosecha récord y con un volumen holgado sin comercializar, se proyecta una nueva campaña muy particular que ya se refleja en el mercado
 FUENTE8|La Nacion
-NOTICIA9|Dólar hoy y dólar blue hoy: a cuánto cotiza este domingo 6 de diciembre
-DETALLE9|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
+NOTICIA9|Breve historia de la mesa de luz: del comienzo funcional a su lugar actual de verdadero faro...
+DETALLE9|El pequeño mueble junto a la cama nació en Europa medieval con la misión de esconder el orinal y se transformó entre los siglos XVII y el XIX
 FUENTE9|La Nacion
-NOTICIA10|A qué hora es el Gran Premio de Abu Dhabi de la F1 y qué canal lo transmite en vivo
-DETALLE10|La última carrera de la temporada se disputa en la mañana argentina de este domingo; Isack Hadjar, de Red Bull, largará en el primer lugar de la parrilla
+NOTICIA10|Dólar hoy y dólar blue hoy: a cuánto cotiza este domingo 6 de diciembre
+DETALLE10|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
 FUENTE10|La Nacion
-NOTICIA11|Regla fiscal del IRS en Estados Unidos: cómo es la nueva deducción estándar adicional para m...
-DETALLE11|El ajuste por inflación permitirá que los adultos mayores reduzcan sus ingresos sujetos a impuestos. Los montos varían según la situación de cada contribuyente.
-FUENTE11|Clarin
-NOTICIA12|IRS, ICE y FBI lideraron una operación que duró cinco años por fraude masivo de visas contra...
-DETALLE12|Un empresario cobraba a extranjeros por figurar como víctimas de robos armados inexistentes; varias agencias federales investigaron y se dictaron cinco condenas.
-FUENTE12|La Nacion
-NOTICIA13|La FDA acumula serios retrasos en una guía sobre productos de cáñamo que ordena la ley de Es...
-DETALLE13|El Congreso le había dado plazo hasta febrero para que presentara el informe.Debe determinar qué productos son producidos naturalmente por la planta.
-FUENTE13|Clarin
-NOTICIA14|Cultivan papas en suelo lunar simulado: qué muestra el experimento para futuras misiones
-DETALLE14|Las papas crecieron en un material parecido al regolito lunar, pero necesitaron compost.El resultado ofrece una pista para producir alimentos en futuras bases fuera de la Tierra.
+NOTICIA11|A qué hora es el Gran Premio de Abu Dhabi de la F1 y qué canal lo transmite en vivo
+DETALLE11|La última carrera de la temporada se disputa en la mañana argentina de este domingo; Isack Hadjar, de Red Bull, largará en el primer lugar de la parrilla
+FUENTE11|La Nacion
+NOTICIA12|Regla fiscal del IRS en Estados Unidos: cómo es la nueva deducción estándar adicional para m...
+DETALLE12|El ajuste por inflación permitirá que los adultos mayores reduzcan sus ingresos sujetos a impuestos. Los montos varían según la situación de cada contribuyente.
+FUENTE12|Clarin
+NOTICIA13|IRS, ICE y FBI lideraron una operación que duró cinco años por fraude masivo de visas contra...
+DETALLE13|Un empresario cobraba a extranjeros por figurar como víctimas de robos armados inexistentes; varias agencias federales investigaron y se dictaron cinco condenas.
+FUENTE13|La Nacion
+NOTICIA14|La FDA acumula serios retrasos en una guía sobre productos de cáñamo que ordena la ley de Es...
+DETALLE14|El Congreso le había dado plazo hasta febrero para que presentara el informe.Debe determinar qué productos son producidos naturalmente por la planta.
 FUENTE14|Clarin
-NOTICIA15|Arañas, escarabajos y hasta un caimán: el mayor estudio sobre fauna que vive dentro de casas...
-DETALLE15|Miles de fotos ciudadanas permitieron identificar casi 2.100 especies en interiores.La mayoría son insectos y arañas; algunos ayudan a controlar otras plagas.
+NOTICIA15|Cultivan papas en suelo lunar simulado: qué muestra el experimento para futuras misiones
+DETALLE15|Las papas crecieron en un material parecido al regolito lunar, pero necesitaron compost.El resultado ofrece una pista para producir alimentos en futuras bases fuera de la Tierra.
 FUENTE15|Clarin
-NOTICIA16|Verano 2027 en Río de Janeiro: cuánto cuesta alquilar en Copacabana, Ipanema y Leblon
-DETALLE16|La elección del barrio puede modificar considerablemente el presupuesto
-FUENTE16|La Nacion
-NOTICIA17|La increíble fuga que hizo cerrar el centro clandestino de detención Automotores Orletti
-DETALLE17|En 1976, una pareja de militantes de izquierda fue apresada y llevada a un centro clandestino de detención. Entre los secuestradores estaba Aníbal Gordon, ex miembro de la Triple A. La pareja logró fugarse a los tiros y conocer la dirección donde estuvieron presos. La Dictadura tuvo que cerrarlo porque se sabía su u...
-FUENTE17|Clarin
-NOTICIA18|Una desaparición, un pueblo costero y los secretos del pasado: el policial noir de Raquel Sa...
-DETALLE18|En Una forma de cerrar los ojos, la escritora y poeta se adentra en el policial negro a partir de la desaparición de una mujer en un pueblo costero. Una antropóloga que regresa al lugar de su infancia decide investigar el caso por su cuenta. Entre los paisajes desolados del invierno, la búsqueda desentierra secretos...
+NOTICIA16|Arañas, escarabajos y hasta un caimán: el mayor estudio sobre fauna que vive dentro de casas...
+DETALLE16|Miles de fotos ciudadanas permitieron identificar casi 2.100 especies en interiores.La mayoría son insectos y arañas; algunos ayudan a controlar otras plagas.
+FUENTE16|Clarin
+NOTICIA17|Verano 2027 en Río de Janeiro: cuánto cuesta alquilar en Copacabana, Ipanema y Leblon
+DETALLE17|La elección del barrio puede modificar considerablemente el presupuesto
+FUENTE17|La Nacion
+NOTICIA18|La increíble fuga que hizo cerrar el centro clandestino de detención Automotores Orletti
+DETALLE18|En 1976, una pareja de militantes de izquierda fue apresada y llevada a un centro clandestino de detención. Entre los secuestradores estaba Aníbal Gordon, ex miembro de la Triple A. La pareja logró fugarse a los tiros y conocer la dirección donde estuvieron presos. La Dictadura tuvo que cerrarlo porque se sabía su u...
 FUENTE18|Clarin
-NOTICIA19|Los peligros de la ludopatía en las personas y en la salud pública
-DETALLE19|El Estado reconoce los daños del juego y promueve medidas preventivas, pero a la vez obtiene ingresos que no parece dispuesto a resignar.Las consecuencias en el plano personal y en la economía de los jugadores.
+NOTICIA19|Una desaparición, un pueblo costero y los secretos del pasado: el policial noir de Raquel Sa...
+DETALLE19|En Una forma de cerrar los ojos, la escritora y poeta se adentra en el policial negro a partir de la desaparición de una mujer en un pueblo costero. Una antropóloga que regresa al lugar de su infancia decide investigar el caso por su cuenta. Entre los paisajes desolados del invierno, la búsqueda desentierra secretos...
 FUENTE19|Clarin
-NOTICIA20|Del oficio de mirar a la escritura: las lecciones de Leila Guerriero, maestra de cronistas
-DETALLE20|Autora de Los suicidas del fin del mundo, Una historia sencilla y La llamada, convirtió el periodismo narrativo en una forma de exploración literaria. Su trabajo pone en el centro la subjetividad honesta, la invisibilidad del cronista y la responsabilidad ética frente a las historias ajenas.
+NOTICIA20|Los peligros de la ludopatía en las personas y en la salud pública
+DETALLE20|El Estado reconoce los daños del juego y promueve medidas preventivas, pero a la vez obtiene ingresos que no parece dispuesto a resignar.Las consecuencias en el plano personal y en la economía de los jugadores.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
