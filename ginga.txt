@@ -1,22 +1,22 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 13:31:01
+ACTUALIZADO|2026-12-06 13:35:34
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Lula da Silva se sometió a dos intervenciones quirúrgicas y retomará sus actividades el lunes
-DETALLE1|El presidente de Brasil, de 81 años, fue intervenido en el Hospital Sírio-Libanés de São Paulo; ambos procedimientos se realizaron sin complicaciones
+NOTICIA1|Los Pumas 7s derrotaron a Sudáfrica en Ciudad del Cabo y se quedaron con el título
+DETALLE1|En una brillante actuación, vencieron 24-17 a los locales y se quedaron con su primer lauro de la temporada, tras el subcampeonato en Dubai
 FUENTE1|La Nacion
-NOTICIA2|Hay alerta amarilla por tormentas y calor extremo para este domingo 6 de diciembre: las prov...
-DETALLE2|El SMN informó que se esperan importantes lluvias en el centro y norte del país; en el AMBA, la máxima será de 30 grados
+NOTICIA2|Lula da Silva se sometió a dos intervenciones quirúrgicas y retomará sus actividades el lunes
+DETALLE2|El presidente de Brasil, de 81 años, fue intervenido en el Hospital Sírio-Libanés de São Paulo; ambos procedimientos se realizaron sin complicaciones
 FUENTE2|La Nacion
-NOTICIA3|La regla final que anula las licencias de miles de trabajadores inmigrantes en Estados Unidos
-DETALLE3|Qué dice la regla de la FMCSA sobre las licencias comerciales no domiciliadas: quiénes califican, cuántas se cancelaron y qué definirán los tribunales.
+NOTICIA3|Hay alerta amarilla por tormentas y calor extremo para este domingo 6 de diciembre: las prov...
+DETALLE3|El SMN informó que se esperan importantes lluvias en el centro y norte del país; en el AMBA, la máxima será de 30 grados
 FUENTE3|La Nacion
-NOTICIA4|Así quedó la tabla de posiciones del Circuito Mundial, tras el título de los los Pumas 7s en...
-DETALLE4|La selección argentina venció en la final a Sudáfrica 24 a 17 y escaló el primer puesto de la general por sobre los africanos y Fiji
+NOTICIA4|La regla final que anula las licencias de miles de trabajadores inmigrantes en Estados Unidos
+DETALLE4|Qué dice la regla de la FMCSA sobre las licencias comerciales no domiciliadas: quiénes califican, cuántas se cancelaron y qué definirán los tribunales.
 FUENTE4|La Nacion
-NOTICIA5|Los Pumas 7s derrotaron a Sudáfrica en Ciudad del Cabo y se quedaron con el título
-DETALLE5|En una brillante actuación, vencieron 24-17 a los locales y se quedaron con su primer lauro de la temporada, tras el subcampeonato en Dubai
+NOTICIA5|Así quedó la tabla de posiciones del Circuito Mundial, tras el título de los los Pumas 7s en...
+DETALLE5|La selección argentina venció en la final a Sudáfrica 24 a 17 y escaló el primer puesto de la general por sobre los africanos y Fiji
 FUENTE5|La Nacion
 NOTICIA6|Niña actriz: protagonizó un éxito de taquilla y a los 10 años fue nominada al Oscar, pero do...
 DETALLE6|A dos décadas del estreno de la exitosa película, los trastornos alimenticios que enfrentó la actriz en su adolescencia y los episodios traumáticos que marcaron su vida personal
