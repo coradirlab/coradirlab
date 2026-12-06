@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 21:16:42
+ACTUALIZADO|2026-12-05 21:20:45
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Murió el exministro de Ciencia y Tecnología Roberto Salvarezza a los 74 años
-DETALLE1|El investigador y exdiputado nacional se desempeñó como titular de esa cartera desde 2019 hasta 2021; hondo pesar en la comunidad científica
+NOTICIA1|Por qué recomiendan clavar un palito de madera en la tierra del árbol de jade antes de regarlo
+DETALLE1|Esta técnica casera funciona como un medidor natural de humedad en las capas profundas de la maceta y previene la pudrición de raíces en la Crassula ovata
 FUENTE1|La Nacion
-NOTICIA2|Lula da Silva se sometió a dos intervenciones quirúrgicas y retomará sus actividades el lunes
-DETALLE2|El presidente de Brasil, de 81 años, fue intervenido en el Hospital Sírio-Libanés de São Paulo; ambos procedimientos se realizaron sin complicaciones
+NOTICIA2|Murió el exministro de Ciencia y Tecnología Roberto Salvarezza a los 74 años
+DETALLE2|El investigador y exdiputado nacional se desempeñó como titular de esa cartera desde 2019 hasta 2021; hondo pesar en la comunidad científica
 FUENTE2|La Nacion
-NOTICIA3|Daniel López Rosetti explicó por qué las emociones influyen en nuestra forma de razonar
-DETALLE3|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA3|Lula da Silva se sometió a dos intervenciones quirúrgicas y retomará sus actividades el lunes
+DETALLE3|El presidente de Brasil, de 81 años, fue intervenido en el Hospital Sírio-Libanés de São Paulo; ambos procedimientos se realizaron sin complicaciones
 FUENTE3|La Nacion
-NOTICIA4|Horóscopo: cómo será tu semana del 6 al 12 de diciembre de 2026
-DETALLE4|Las predicciones de Kirón sobre el amor, el dinero y la suerte
+NOTICIA4|Daniel López Rosetti explicó por qué las emociones influyen en nuestra forma de razonar
+DETALLE4|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE4|La Nacion
-NOTICIA5|Ninguno de los cinco gobernadores que desdoblaron su elección cerró aún una alianza con La L...
-DETALLE5|Neuquén, Chubut, Tucumán, Salta y Santa Fe irán a las urnas durante el primer semestre de 2027; por ahora, la mayoría de los mandatarios se encaminan a enfrentar a los libertarios en sus distritos
+NOTICIA5|Horóscopo: cómo será tu semana del 6 al 12 de diciembre de 2026
+DETALLE5|Las predicciones de Kirón sobre el amor, el dinero y la suerte
 FUENTE5|La Nacion
-NOTICIA6|Barcelona goleó 4-1 a Celta con un goleador centenario: Raphinha entró desde el banco y conv...
-DETALLE6|El brasileño se suma a sus compatriotas Rivaldo, Evaristo y Neymar Jr, quienes también anotaron más de 100 tantos con la camiseta blaugrana
+NOTICIA6|Ninguno de los cinco gobernadores que desdoblaron su elección cerró aún una alianza con La L...
+DETALLE6|Neuquén, Chubut, Tucumán, Salta y Santa Fe irán a las urnas durante el primer semestre de 2027; por ahora, la mayoría de los mandatarios se encaminan a enfrentar a los libertarios en sus distritos
 FUENTE6|La Nacion
-NOTICIA7|Rusia lanzó una bomba de tres toneladas contra un refugio antirradiación en la región de Zap...
-DETALLE7|El proyectil impactó junto a una antigua escuela subterránea que había alojado un centro humanitario, cuyas actividades fueron suspendidas en noviembre por el incremento de los bombardeos en esa región ucraniana
-FUENTE7|Infobae Mundo
-NOTICIA8|Abierto de Palermo: La Natividad-La Dolfina venció a La Hache y jugará la final contra La Ze...
-DETALLE8|El dream team estuvo 4-7 y recibió varios golazos, pero su calidad individual lo sacó a flote y con un 18-16 pasó al encuentro decisivo
-FUENTE8|La Nacion
-NOTICIA9|Milei arengó a una multitud de jóvenes en Rosario: “Hoy la alegría es liberal”
-DETALLE9|El Presidente cierra el Congreso de la Juventud de La Libertad Avanza en el Parque España
+NOTICIA7|Barcelona goleó 4-1 a Celta con un goleador centenario: Raphinha entró desde el banco y conv...
+DETALLE7|El brasileño se suma a sus compatriotas Rivaldo, Evaristo y Neymar Jr, quienes también anotaron más de 100 tantos con la camiseta blaugrana
+FUENTE7|La Nacion
+NOTICIA8|Rusia lanzó una bomba de tres toneladas contra un refugio antirradiación en la región de Zap...
+DETALLE8|El proyectil impactó junto a una antigua escuela subterránea que había alojado un centro humanitario, cuyas actividades fueron suspendidas en noviembre por el incremento de los bombardeos en esa región ucraniana
+FUENTE8|Infobae Mundo
+NOTICIA9|Abierto de Palermo: La Natividad-La Dolfina venció a La Hache y jugará la final contra La Ze...
+DETALLE9|El dream team estuvo 4-7 y recibió varios golazos, pero su calidad individual lo sacó a flote y con un 18-16 pasó al encuentro decisivo
 FUENTE9|La Nacion
-NOTICIA10|Milei está en Rosario para un multitudinario acto con la juventud de LLA
-DETALLE10|El Presidente participa este sábado del congreso nacional de un sector de la juventud que responde a su hermana
+NOTICIA10|Milei arengó a una multitud de jóvenes en Rosario: “Hoy la alegría es liberal”
+DETALLE10|El Presidente cierra el Congreso de la Juventud de La Libertad Avanza en el Parque España
 FUENTE10|La Nacion
-NOTICIA11|Gadi Eisenkot suma a los seis disidentes de BYachad a pocas horas de vencer el plazo para fo...
-DETALLE11|La incorporación de los legisladores de la facción de Naftali Bennett eleva al bloque centrista a 27 bancas, la misma representación que posee la fuerza de Benjamin Netanyahu en el Parlamento israelí
-FUENTE11|Infobae Mundo
-NOTICIA12|Asado de cerdo a la naranja: la receta con salsa agridulce especial para la Navidad 2026
-DETALLE12|Probá cómo hacer este plato que puede convertirse en una tradición cada año; prestá atención qué ingredientes necesitás y poné manos a la obra; descubrí los detalles
-FUENTE12|La Nacion
-NOTICIA13|La receta que todos aman: cómo hacer matambre arrollado para la Navidad 2026
-DETALLE13|Seguí el paso a paso de esta guía culinaria para desarrollar este tradicional plato, ideal para la fecha festiva; prestá atención a cada ingrediente y al secreto que lo vuelve único; descubrí los detalles
+NOTICIA11|Milei está en Rosario para un multitudinario acto con la juventud de LLA
+DETALLE11|El Presidente participa este sábado del congreso nacional de un sector de la juventud que responde a su hermana
+FUENTE11|La Nacion
+NOTICIA12|Gadi Eisenkot suma a los seis disidentes de BYachad a pocas horas de vencer el plazo para fo...
+DETALLE12|La incorporación de los legisladores de la facción de Naftali Bennett eleva al bloque centrista a 27 bancas, la misma representación que posee la fuerza de Benjamin Netanyahu en el Parlamento israelí
+FUENTE12|Infobae Mundo
+NOTICIA13|Asado de cerdo a la naranja: la receta con salsa agridulce especial para la Navidad 2026
+DETALLE13|Probá cómo hacer este plato que puede convertirse en una tradición cada año; prestá atención qué ingredientes necesitás y poné manos a la obra; descubrí los detalles
 FUENTE13|La Nacion
-NOTICIA14|Tini Stoessel mostró más imágenes de su despedida de soltera: los looks que compartió con su...
-DETALLE14|En la previa de su boda con Rodrigo De Paul, la cantante celebró en las playas de ese país rodeada de su círculo más íntimo
+NOTICIA14|La receta que todos aman: cómo hacer matambre arrollado para la Navidad 2026
+DETALLE14|Seguí el paso a paso de esta guía culinaria para desarrollar este tradicional plato, ideal para la fecha festiva; prestá atención a cada ingrediente y al secreto que lo vuelve único; descubrí los detalles
 FUENTE14|La Nacion
-NOTICIA15|El pueblo escondido de las Sierras de Córdoba con playas desoladas y menos de mil habitantes
-DETALLE15|Las Rabonas ofrece un refugio de paz entre sierras y espejos de agua; el destino combina naturaleza con propuestas de ocio activo para el verano; los detalles en la nota
+NOTICIA15|Tini Stoessel mostró más imágenes de su despedida de soltera: los looks que compartió con su...
+DETALLE15|En la previa de su boda con Rodrigo De Paul, la cantante celebró en las playas de ese país rodeada de su círculo más íntimo
 FUENTE15|La Nacion
-NOTICIA16|Bombones navideños de coco y chocolate con “corazón sorpresa” en cinco pasos
-DETALLE16|Olvidate de las preparaciones complejas; estos bocados se hacen en minutos, no requieren cocción y tienen una textura irresistible; los detalles en la nota
+NOTICIA16|El pueblo escondido de las Sierras de Córdoba con playas desoladas y menos de mil habitantes
+DETALLE16|Las Rabonas ofrece un refugio de paz entre sierras y espejos de agua; el destino combina naturaleza con propuestas de ocio activo para el verano; los detalles en la nota
 FUENTE16|La Nacion
-NOTICIA17|Luciano Castro reapareció públicamente en la boda de Esteban Lamothe y se encontró con Grise...
-DETALLE17|El actor asistió al evento tras meses de bajo perfil mediático; compartió el festejo con su expareja en una ceremonia íntima organizada por el protagonista de Envidiosa; los detalles en la nota
+NOTICIA17|Bombones navideños de coco y chocolate con “corazón sorpresa” en cinco pasos
+DETALLE17|Olvidate de las preparaciones complejas; estos bocados se hacen en minutos, no requieren cocción y tienen una textura irresistible; los detalles en la nota
 FUENTE17|La Nacion
-NOTICIA18|Ed Sheeran compró tierras agrícolas, construyó un estanque y plantó más de 14.000 árboles pa...
-DETALLE18|En el condado de Suffolk, el músico británico reconvirtió campos linderos a su propiedad en un proyecto de reasilvestramiento con lagunas y praderas nativas para recuperar la biodiversidad y compensar su daño al medio ambiente; los detalles en la nota
+NOTICIA18|Luciano Castro reapareció públicamente en la boda de Esteban Lamothe y se encontró con Grise...
+DETALLE18|El actor asistió al evento tras meses de bajo perfil mediático; compartió el festejo con su expareja en una ceremonia íntima organizada por el protagonista de Envidiosa; los detalles en la nota
 FUENTE18|La Nacion
-NOTICIA19|Encontraron más de 100 cadáveres de 1500 años dentro de una pirámide maya
-DETALLE19|Arqueólogos descubrieron restos humanos en un pozo de cremación en Guatemala; el hallazgo desafía teorías sobre la relación entre los antiguos mayas y la civilización de Teotihuacán; los detalles en la nota
+NOTICIA19|Ed Sheeran compró tierras agrícolas, construyó un estanque y plantó más de 14.000 árboles pa...
+DETALLE19|En el condado de Suffolk, el músico británico reconvirtió campos linderos a su propiedad en un proyecto de reasilvestramiento con lagunas y praderas nativas para recuperar la biodiversidad y compensar su daño al medio ambiente; los detalles en la nota
 FUENTE19|La Nacion
-NOTICIA20|Quién es Paloma Cuevas, la mujer que inspiró el nuevo tema de Luis Miguel
-DETALLE20|La empresaria española ocupa el centro de la escena tras el lanzamiento de la balada “Mi Gran Amor”; su vínculo con el cantante trasciende décadas de historia compartida; los detalles en la nota
+NOTICIA20|Encontraron más de 100 cadáveres de 1500 años dentro de una pirámide maya
+DETALLE20|Arqueólogos descubrieron restos humanos en un pozo de cremación en Guatemala; el hallazgo desafía teorías sobre la relación entre los antiguos mayas y la civilización de Teotihuacán; los detalles en la nota
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
