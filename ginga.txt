@@ -1,20 +1,20 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 09:31:00
+ACTUALIZADO|2026-12-06 09:35:35
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Comienza a afianzarse un nuevo modelo para la ganadería argentina
-DETALLE1|El consultor Víctor Tonelli sostiene que hay un ciclo de crecimiento de la demanda “como nunca vimos”
+NOTICIA1|Los Pumas 7s vencieron a Francia y se clasificaron a la final del torneo de Ciudad del Cabo
+DETALLE1|En un partido muy equilibrado, la Argentina conservó la pelota en el último minuto y se impuso 21-19; se medirá con Sudáfrica a las 12.13 del domingo
 FUENTE1|La Nacion
-NOTICIA2|“Ni soñaba con esto”: invirtió US$200.000 con ocho amigos y recuperó una bodega cerrada de l...
-DETALLE2|Miguel Ángel Delgado había estudiado enología, pero durante décadas trabajó en otras actividades; ya jubilado, se sumó a un proyecto en Darwin, Río Negro, y busca abrirse camino con vinos propios
+NOTICIA2|Comienza a afianzarse un nuevo modelo para la ganadería argentina
+DETALLE2|El consultor Víctor Tonelli sostiene que hay un ciclo de crecimiento de la demanda “como nunca vimos”
 FUENTE2|La Nacion
-NOTICIA3|El jefe de la CIA afirmó que la Guardia Revolucionaria tiene el poder real en Irán: “Ellos t...
-DETALLE3|John Ratcliffe afirmó que el actual líder supremo, Mojtaba Khamenei, depende de la estructura militar y política tras la muerte de su padre. Sobre la guerra en Ucrania, estimó que no terminará este invierno
-FUENTE3|Infobae Mundo
-NOTICIA4|Los Pumas 7s vencieron a Francia y se clasificaron a la final del torneo de Ciudad del Cabo
-DETALLE4|En un partido muy equilibrado, la Argentina conservó la pelota en el último minuto y se impuso 21-19; se medirá con Sudáfrica a las 12.13 del domingo
-FUENTE4|La Nacion
+NOTICIA3|“Ni soñaba con esto”: invirtió US$200.000 con ocho amigos y recuperó una bodega cerrada de l...
+DETALLE3|Miguel Ángel Delgado había estudiado enología, pero durante décadas trabajó en otras actividades; ya jubilado, se sumó a un proyecto en Darwin, Río Negro, y busca abrirse camino con vinos propios
+FUENTE3|La Nacion
+NOTICIA4|El jefe de la CIA afirmó que la Guardia Revolucionaria tiene el poder real en Irán: “Ellos t...
+DETALLE4|John Ratcliffe afirmó que el actual líder supremo, Mojtaba Khamenei, depende de la estructura militar y política tras la muerte de su padre. Sobre la guerra en Ucrania, estimó que no terminará este invierno
+FUENTE4|Infobae Mundo
 NOTICIA5|A qué hora juegan hoy River e Independiente por las semifinales del Torneo Clausura 2026
 DETALLE5|El Millonario y el Rojo se enfrentan este domingo en el Monumental, con arbitraje de Hernán Mastrángelo; el ganador avanzará a la final del certamen local
 FUENTE5|La Nacion
