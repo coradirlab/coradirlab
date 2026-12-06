@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 13:25:36
+ACTUALIZADO|2026-12-06 13:31:01
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La regla final que anula las licencias de miles de trabajadores inmigrantes en Estados Unidos
-DETALLE1|Qué dice la regla de la FMCSA sobre las licencias comerciales no domiciliadas: quiénes califican, cuántas se cancelaron y qué definirán los tribunales.
+NOTICIA1|Lula da Silva se sometió a dos intervenciones quirúrgicas y retomará sus actividades el lunes
+DETALLE1|El presidente de Brasil, de 81 años, fue intervenido en el Hospital Sírio-Libanés de São Paulo; ambos procedimientos se realizaron sin complicaciones
 FUENTE1|La Nacion
-NOTICIA2|Así quedó la tabla de posiciones del Circuito Mundial, tras el título de los los Pumas 7s en...
-DETALLE2|La selección argentina venció en la final a Sudáfrica 24 a 17 y escaló el primer puesto de la general por sobre los africanos y Fiji
+NOTICIA2|Hay alerta amarilla por tormentas y calor extremo para este domingo 6 de diciembre: las prov...
+DETALLE2|El SMN informó que se esperan importantes lluvias en el centro y norte del país; en el AMBA, la máxima será de 30 grados
 FUENTE2|La Nacion
-NOTICIA3|Los Pumas 7s derrotaron a Sudáfrica en Ciudad del Cabo y se quedaron con el título
-DETALLE3|En una brillante actuación, vencieron 24-17 a los locales y se quedaron con su primer lauro de la temporada, tras el subcampeonato en Dubai
+NOTICIA3|La regla final que anula las licencias de miles de trabajadores inmigrantes en Estados Unidos
+DETALLE3|Qué dice la regla de la FMCSA sobre las licencias comerciales no domiciliadas: quiénes califican, cuántas se cancelaron y qué definirán los tribunales.
 FUENTE3|La Nacion
-NOTICIA4|Niña actriz: protagonizó un éxito de taquilla y a los 10 años fue nominada al Oscar, pero do...
-DETALLE4|A dos décadas del estreno de la exitosa película, los trastornos alimenticios que enfrentó la actriz en su adolescencia y los episodios traumáticos que marcaron su vida personal
+NOTICIA4|Así quedó la tabla de posiciones del Circuito Mundial, tras el título de los los Pumas 7s en...
+DETALLE4|La selección argentina venció en la final a Sudáfrica 24 a 17 y escaló el primer puesto de la general por sobre los africanos y Fiji
 FUENTE4|La Nacion
-NOTICIA5|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
-DETALLE5|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
+NOTICIA5|Los Pumas 7s derrotaron a Sudáfrica en Ciudad del Cabo y se quedaron con el título
+DETALLE5|En una brillante actuación, vencieron 24-17 a los locales y se quedaron con su primer lauro de la temporada, tras el subcampeonato en Dubai
 FUENTE5|La Nacion
-NOTICIA6|Así quedó Franco Colapinto en la tabla de posiciones final de la Fórmula 1 2026
-DETALLE6|El argentino no pudo sumar puntos en la última carrera en Abu Dhabi, pero igual cerró su mejor año en el Gran Circo
+NOTICIA6|Niña actriz: protagonizó un éxito de taquilla y a los 10 años fue nominada al Oscar, pero do...
+DETALLE6|A dos décadas del estreno de la exitosa película, los trastornos alimenticios que enfrentó la actriz en su adolescencia y los episodios traumáticos que marcaron su vida personal
 FUENTE6|La Nacion
-NOTICIA7|Cargar el celular en modo avión: cuánto acelera el proceso y qué factores hay que tener en c...
-DETALLE7|El uso de esta configuración permite reducir el tiempo de carga al minimizar el consumo energético en segundo plano; qué dicen los expertos
+NOTICIA7|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
+DETALLE7|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
 FUENTE7|La Nacion
-NOTICIA8|Adiós al gas y al petróleo: el ambicioso plan europeo que promete transforma la temperatura ...
-DETALLE8|Ante la falta de una fuente de energía barata, empresas y poderes políticos del viejo continente planean desarrollar una tecnología para producir KW con la temperatura del océano
+NOTICIA8|Así quedó Franco Colapinto en la tabla de posiciones final de la Fórmula 1 2026
+DETALLE8|El argentino no pudo sumar puntos en la última carrera en Abu Dhabi, pero igual cerró su mejor año en el Gran Circo
 FUENTE8|La Nacion
-NOTICIA9|Francia alertó por la presión rusa en la frontera oriental de Europa: “Putin quiere intimida...
-DETALLE9|El canciller francés recorrió en una semana la frontera de la UE, del mar Negro al Ártico, y habló de ataques a barcos, sobrevuelos militares y globos que alteran el tráfico aéreo. Rechazó la tesis rusa de un supuesto plan de bloquear Kaliningrado
-FUENTE9|Infobae Mundo
-NOTICIA10|Verstappen cerró el año con una maniobra de campeón en Abu Dhabi; Colapinto terminó 11°
-DETALLE10|El neerlandés superó a Oscar Piastri en la penúltima vuelta y se quedó con la última carrera de la temporada
+NOTICIA9|Cargar el celular en modo avión: cuánto acelera el proceso y qué factores hay que tener en c...
+DETALLE9|El uso de esta configuración permite reducir el tiempo de carga al minimizar el consumo energético en segundo plano; qué dicen los expertos
+FUENTE9|La Nacion
+NOTICIA10|Adiós al gas y al petróleo: el ambicioso plan europeo que promete transforma la temperatura ...
+DETALLE10|Ante la falta de una fuente de energía barata, empresas y poderes políticos del viejo continente planean desarrollar una tecnología para producir KW con la temperatura del océano
 FUENTE10|La Nacion
-NOTICIA11|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
-DETALLE11|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; no regresó de una caminata en un cerro local y ahí fue cuando se dio inicio al operativo que continúa hasta hoy
-FUENTE11|La Nacion
-NOTICIA12|Calendario del aguinaldo 2026: cuándo se cobra y cómo se calcula
-DETALLE12|La segunda cuota del SAC tiene una fecha límite de pago en diciembre, que está prevista en la legislación; el monto corresponde al 50% del sueldo de mayor remuneración mensual
+NOTICIA11|Francia alertó por la presión rusa en la frontera oriental de Europa: “Putin quiere intimida...
+DETALLE11|El canciller francés recorrió en una semana la frontera de la UE, del mar Negro al Ártico, y habló de ataques a barcos, sobrevuelos militares y globos que alteran el tráfico aéreo. Rechazó la tesis rusa de un supuesto plan de bloquear Kaliningrado
+FUENTE11|Infobae Mundo
+NOTICIA12|Verstappen cerró el año con una maniobra de campeón en Abu Dhabi; Colapinto terminó 11°
+DETALLE12|El neerlandés superó a Oscar Piastri en la penúltima vuelta y se quedó con la última carrera de la temporada
 FUENTE12|La Nacion
-NOTICIA13|Cuándo se cobra el aguinaldo de diciembre 2026 en la Argentina: fecha de pago y a quiénes le...
-DETALLE13|La legislación establece una fecha límite para abonar el SAC de la segunda mitad del año; a quiénes les corresponde y cómo se calcula este concepto
+NOTICIA13|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
+DETALLE13|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; no regresó de una caminata en un cerro local y ahí fue cuando se dio inicio al operativo que continúa hasta hoy
 FUENTE13|La Nacion
-NOTICIA14|Aguinaldo de diciembre 2026: cuándo se paga y el cálculo para saber cuánto se cobra
-DETALLE14|La fecha exacta de cobro del SAC está prevista en la legislación; la segunda cuota de este concepto se entrega en diciembre y corresponde al 50% del sueldo de mayor remuneración mensual
+NOTICIA14|Calendario del aguinaldo 2026: cuándo se cobra y cómo se calcula
+DETALLE14|La segunda cuota del SAC tiene una fecha límite de pago en diciembre, que está prevista en la legislación; el monto corresponde al 50% del sueldo de mayor remuneración mensual
 FUENTE14|La Nacion
-NOTICIA15|Así quedó la tabla de posiciones final de la Fórmula 1, tras el triunfo de Max Verstappen en...
-DETALLE15|El neerlandés se quedó con la última carrera de la temporada 2026 en el circuito de Yas Marina; Franco Colapinto se ubicó 12°
+NOTICIA15|Cuándo se cobra el aguinaldo de diciembre 2026 en la Argentina: fecha de pago y a quiénes le...
+DETALLE15|La legislación establece una fecha límite para abonar el SAC de la segunda mitad del año; a quiénes les corresponde y cómo se calcula este concepto
 FUENTE15|La Nacion
-NOTICIA16|Paso a paso: cómo calcular tu aguinaldo de diciembre 2026
-DETALLE16|En el último mes del año se entrega un monto adicional; así se puede calcular con exactitud, según el tiempo trabajado
+NOTICIA16|Aguinaldo de diciembre 2026: cuándo se paga y el cálculo para saber cuánto se cobra
+DETALLE16|La fecha exacta de cobro del SAC está prevista en la legislación; la segunda cuota de este concepto se entrega en diciembre y corresponde al 50% del sueldo de mayor remuneración mensual
 FUENTE16|La Nacion
-NOTICIA17|Fecha confirmada: cuándo me pagan el aguinaldo en diciembre 2026
-DETALLE17|El cobro del SAC está previsto para un día exacto en el último mes de año, según la legislación; este concepto corresponde al 50% del sueldo de mayor remuneración mensual
+NOTICIA17|Así quedó la tabla de posiciones final de la Fórmula 1, tras el triunfo de Max Verstappen en...
+DETALLE17|El neerlandés se quedó con la última carrera de la temporada 2026 en el circuito de Yas Marina; Franco Colapinto se ubicó 12°
 FUENTE17|La Nacion
-NOTICIA18|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE18|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+NOTICIA18|Paso a paso: cómo calcular tu aguinaldo de diciembre 2026
+DETALLE18|En el último mes del año se entrega un monto adicional; así se puede calcular con exactitud, según el tiempo trabajado
 FUENTE18|La Nacion
-NOTICIA19|Alemania celebrará una cumbre de ocho países en Berlín para buscar una salida diplomática a ...
-DETALLE19|El ministro de Asuntos Exteriores, Johann Wadephul, informó que la cita se llevará a cabo el próximo 18 de diciembre, y contará con la participación de Francia, Italia, Reino Unido, Pakistán, Arabia Saudí, Egipto y Turquía
-FUENTE19|Infobae Mundo
-NOTICIA20|Poner bolas de papel de aluminio en el freezer: ¿para qué sirven y por qué se recomienda?
-DETALLE20|La costra de hielo que avanza por el fondo y los costados del freezer obliga, cada pocos meses, a vaciarlo por completo sobre la mesada.Un elemento que casi todas las cocinas tienen a mano aparece como aliado para esa tarea.
-FUENTE20|Clarin
+NOTICIA19|Fecha confirmada: cuándo me pagan el aguinaldo en diciembre 2026
+DETALLE19|El cobro del SAC está previsto para un día exacto en el último mes de año, según la legislación; este concepto corresponde al 50% del sueldo de mayor remuneración mensual
+FUENTE19|La Nacion
+NOTICIA20|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE20|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
