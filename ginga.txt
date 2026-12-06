@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 09:45:45
+ACTUALIZADO|2026-12-06 09:50:44
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Zohran Mamdani, sobre la nueva ley de Nueva York: “No dejaremos que Amazon se burle de nosot...
@@ -45,23 +45,23 @@ FUENTE13|La Nacion
 NOTICIA14|Franco Colapinto en el Gran Premio de Abu Dhabi de Fórmula 1, en vivo
 DETALLE14|Se corre la última fecha del calendario en el trazado de Yas Marina; televisan Disney+ y Fox Sports
 FUENTE14|La Nacion
-NOTICIA15|Filipinas denunció un nuevo ataque contra su Guardia Costera por parte de un buque chino en ...
-DETALLE15|Manila afirmó que una nave china bloqueó y lanzó cañones de agua contra un patrullero que vigilaba a un buque científico dentro de su zona económica exclusiva
-FUENTE15|Infobae Mundo
-NOTICIA16|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
-DETALLE16|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; no regresó de una caminata en un cerro local y ahí fue cuando se dio inicio al operativo que continúa hasta hoy
-FUENTE16|La Nacion
-NOTICIA17|Cómo el temor al ICE y sus redadas ha complicado la economía de familias inmigrantes en EE.UU.
-DETALLE17|Testimonios de familias y organizaciones muestran cómo el temor al ICE ha multiplicado los gastos legales de las familias inmigrantes.
-FUENTE17|La Nacion
-NOTICIA18|Cande Ruggeri y Nicolás Maccari mostraron la primera ecografía de su bebé en camino: "¡Vamos...
-DETALLE18|La modelo celebró su segundo embarazo a través de un emotivo posteo en redes. Ocurrió luego de que su padre, Oscar Ruggeri, confirmara el embarazo al aire sin su autorización.
-FUENTE18|Clarin
-NOTICIA19|Fundador de una empresa valuada en más de 600 millones de dólares, Jamie Beaton, 31 años, ac...
-DETALLE19|El neozelandés Jamie Beaton es cofundador y director ejecutivo de Crimson Education, una empresa que ayuda a estudiantes a ingresar en instituciones de élite.Después de alcanzar una cifra extraordinaria de graduaciones, y contando, el joven empresario reveló el vínculo familiar detrás de su pasión por estudiar.
-FUENTE19|Clarin
-NOTICIA20|Juanma y Tony dejaron sus trabajos para vivir en una furgoneta: "No volvería por nada del mu...
-DETALLE20|La pareja convirtió una camioneta Peugeot en su casa rodante y eligió una vida nómada, con más contacto con la naturaleza y menos rutinas.Aunque reconocen que la convivencia y los problemas mecánicos presentan desafíos, aseguran que no cambiarían la experiencia por volver a vivir en un departamento.
+NOTICIA15|"Argentina es bastante más que un puñado de commodities”
+DETALLE15|Sostiene el doctor en sociología Daniel Schteingart al analizar la canasta exportadora. ¿Por qué no somos como Australia? En su visión, "los países exitosos en recursos naturales construyeron ecosistemas industriales y de servicios en torno a ellos".
+FUENTE15|Clarin
+NOTICIA16|Los aros de cebolla son una alternativa a las papas fritas en los restaurantes de comida ráp...
+DETALLE16|Un periodista comparó precios, tamaños y sabores de este popular acompañamiento en tres cadenas de comida rápida de los Estados Unidos. Las diferencias fueron más allá del costo de cada porción.
+FUENTE16|Clarin
+NOTICIA17|Filipinas denunció un nuevo ataque contra su Guardia Costera por parte de un buque chino en ...
+DETALLE17|Manila afirmó que una nave china bloqueó y lanzó cañones de agua contra un patrullero que vigilaba a un buque científico dentro de su zona económica exclusiva
+FUENTE17|Infobae Mundo
+NOTICIA18|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
+DETALLE18|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; no regresó de una caminata en un cerro local y ahí fue cuando se dio inicio al operativo que continúa hasta hoy
+FUENTE18|La Nacion
+NOTICIA19|Cómo el temor al ICE y sus redadas ha complicado la economía de familias inmigrantes en EE.UU.
+DETALLE19|Testimonios de familias y organizaciones muestran cómo el temor al ICE ha multiplicado los gastos legales de las familias inmigrantes.
+FUENTE19|La Nacion
+NOTICIA20|Cande Ruggeri y Nicolás Maccari mostraron la primera ecografía de su bebé en camino: "¡Vamos...
+DETALLE20|La modelo celebró su segundo embarazo a través de un emotivo posteo en redes. Ocurrió luego de que su padre, Oscar Ruggeri, confirmara el embarazo al aire sin su autorización.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
