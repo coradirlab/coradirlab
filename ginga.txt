@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 15:48:21
+ACTUALIZADO|2026-12-06 15:50:46
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Vacaciones en Brasil 2027: cuánto cuesta alquilar una reposera y una sombrilla en la playa y...
-DETALLE1|A continuación, los importes de los diferentes servicios que se ofrecen en las principales playas del país vecino
-FUENTE1|La Nacion
-NOTICIA2|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
-DETALLE2|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña
-FUENTE2|La Nacion
-NOTICIA3|Max Verstappen firmó un triunfo épico en Abu Dhabi para despedir a su amigo y también homena...
-DETALLE3|El neerlandés se impuso con maniobras de fantasía en la última carrera del año, en Yas Marina; cierre de ciclo junto al ingeniero Lambiase y honró a Johan Geenen
+NOTICIA1|Desesperada búsqueda en España: cayó una avioneta al mar frente a Galicia con tres personas ...
+DETALLE1|El bimotor Tecnam había despegado desde la ciudad portuguesa de Oporto hacia la española de Vigo y perdió contacto en el trayecto de regreso sobre la localidad de Oya.Un helicóptero de la guardia costera divisó posibles restos del fuselaje a cinco millas de la costa, cerca del límite con Portugal.
+FUENTE1|Clarin
+NOTICIA2|Celebramos vivir más, pero ¿Quién paga los cuidados?
+DETALLE2|Unos ocho millones de personas de 65 años o más necesitan ayuda para realizar actividades cotidianas en la región. Para 2050, serán aproximadamente 23 millones.
+FUENTE2|Clarin
+NOTICIA3|Vacaciones en Brasil 2027: cuánto cuesta alquilar una reposera y una sombrilla en la playa y...
+DETALLE3|A continuación, los importes de los diferentes servicios que se ofrecen en las principales playas del país vecino
 FUENTE3|La Nacion
-NOTICIA4|Horóscopo: cómo será tu semana del 6 al 12 de diciembre de 2026
-DETALLE4|Las predicciones de Kirón sobre el amor, el dinero y la suerte
+NOTICIA4|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
+DETALLE4|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña
 FUENTE4|La Nacion
-NOTICIA5|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
-DETALLE5|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
-FUENTE5|La Nacion
-NOTICIA6|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE6|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
-FUENTE6|La Nacion
-NOTICIA7|Un funcionario municipal rescató a un perro que se cayó al mar y el animal le arrancó un ped...
-DETALLE7|El hecho ocurrió en la ciudad patagónica de Comodoro Rivadavia, en Chubut; el intendente destacó su “valentía”; todos quedaron fuera de peligro
+NOTICIA5|Argentina vs. España, por el Mundial Sub 17: cuándo juegan, a qué hora y dónde ver en vivo l...
+DETALLE5|La Selección de Diego Placente se enfrenta al equipo más goleador del torneo después de eliminar a México y Croacia.Todo lo que hay que saber sobre el partido en Qatar y el camino hacia la final.
+FUENTE5|Clarin
+NOTICIA6|Hipocresía, fariseísmo y cultura cívica
+DETALLE6|El solo respeto a la ley no alcanza para hablar de cultura cívica. Importan además la tolerancia, el respeto y el cuidado por lo público
+FUENTE6|Clarin
+NOTICIA7|Max Verstappen firmó un triunfo épico en Abu Dhabi para despedir a su amigo y también homena...
+DETALLE7|El neerlandés se impuso con maniobras de fantasía en la última carrera del año, en Yas Marina; cierre de ciclo junto al ingeniero Lambiase y honró a Johan Geenen
 FUENTE7|La Nacion
-NOTICIA8|El lamento y la reacción de Franco Colapinto en su cierre de temporada de Fórmula 1 en Abu D...
-DETALLE8|Tras perder cuatro posiciones en la salida y quedar atrapado en el tráfico, el piloto argentino construyó la remontada: finalizó 11° en la carrera y 12° en el campeonato
+NOTICIA8|Horóscopo: cómo será tu semana del 6 al 12 de diciembre de 2026
+DETALLE8|Las predicciones de Kirón sobre el amor, el dinero y la suerte
 FUENTE8|La Nacion
-NOTICIA9|La última enseñanza de Gengis Kan está escrita en una corteza de abedul: lograron descifrar ...
-DETALLE9|Arqueólogos de Mongolia y Japón recuperaron 21 fragmentos en el templo de Olon Sum; uno retoma una enseñanza atribuida a Gengis Kan sobre sabiduría y estrategia
+NOTICIA9|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
+DETALLE9|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
 FUENTE9|La Nacion
-NOTICIA10|Franco Colapinto, la peor largada de la temporada y la protesta por radio: “¿Qué carajo fue ...
-DETALLE10|La carrera en Abu Dhabi no fue la mejor para el argentino, que completó su primer año en la categoría, escaló hasta el puesto 11, pero sufrió durante toda la competencia y no sumó puntos
-FUENTE10|La Nacion
-NOTICIA11|Por qué la pasividad puede ser un riesgo para los mayores de 60 años, según el neurólogo Con...
-DETALLE11|En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable
+NOTICIA10|El dilema de Trump: cómo frenar a China
+DETALLE10|Un sector sostiene que es necesario cerrar el acceso chino a los procesadores que Nvidia fabrica; otro sector alerta y enarbola un argumento no menor: sin esa importación Pekín acelerará la innovación local.
+FUENTE10|Clarin
+NOTICIA11|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE11|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE11|La Nacion
-NOTICIA12|El partido de Netanyahu advirtió que buscará derrocar un eventual gobierno de Eisenkot si re...
-DETALLE12|La formación calificó el eventual acuerdo como un “punto de no retorno” y pidió a los diputados que rechacen cualquier Ejecutivo encabezado por el ex jefe del Estado Mayor
-FUENTE12|Infobae Mundo
-NOTICIA13|La campaña contra las “narcolanchas”, una ofensiva que se mantiene a flote pese a sus cuesti...
-DETALLE13|La promocionada estrategia lanzada en 2025 dejó hasta el momento más de 200 muertos en el Caribe y el Pacífico; además de las críticas legales y éticas, la cantidad de droga que ingresa a EE.UU. no sufrió el impacto
+NOTICIA12|Un funcionario municipal rescató a un perro que se cayó al mar y el animal le arrancó un ped...
+DETALLE12|El hecho ocurrió en la ciudad patagónica de Comodoro Rivadavia, en Chubut; el intendente destacó su “valentía”; todos quedaron fuera de peligro
+FUENTE12|La Nacion
+NOTICIA13|El lamento y la reacción de Franco Colapinto en su cierre de temporada de Fórmula 1 en Abu D...
+DETALLE13|Tras perder cuatro posiciones en la salida y quedar atrapado en el tráfico, el piloto argentino construyó la remontada: finalizó 11° en la carrera y 12° en el campeonato
 FUENTE13|La Nacion
-NOTICIA14|En qué canal pasan hoy Atlanta vs. Deportivo Madryn por las semifinales del Reducido
-DETALLE14|El partido de vuelta se disputa este domingo en el estadio Don León Kolbovski; en la ida ganó el conjunto de la Patagonia 2 a 1
+NOTICIA14|La última enseñanza de Gengis Kan está escrita en una corteza de abedul: lograron descifrar ...
+DETALLE14|Arqueólogos de Mongolia y Japón recuperaron 21 fragmentos en el templo de Olon Sum; uno retoma una enseñanza atribuida a Gengis Kan sobre sabiduría y estrategia
 FUENTE14|La Nacion
-NOTICIA15|Chery abrió la preventa de su nuevo auto que será el sucesor del QQ
-DETALLE15|El nuevo modelo es un hatchback de cinco plazas con tracción trasera y hasta 400 kilómetros de autonomía declarada; la marca abrió el registro de interesados y todavía no informó el precio
+NOTICIA15|Franco Colapinto, la peor largada de la temporada y la protesta por radio: “¿Qué carajo fue ...
+DETALLE15|La carrera en Abu Dhabi no fue la mejor para el argentino, que completó su primer año en la categoría, escaló hasta el puesto 11, pero sufrió durante toda la competencia y no sumó puntos
 FUENTE15|La Nacion
-NOTICIA16|Honda mantiene bonificaciones de hasta US$6000, financiación y suma el nuevo City Hatchback ...
-DETALLE16|La automotriz japonesa presentó sus propuestas comerciales para el último mes del año con precios congelados, beneficios de posventa y la llegada de su opción más accesible
-FUENTE16|La Nacion
-NOTICIA17|Los Pumas 7s derrotaron a Sudáfrica y se quedaron con el título en la etapa de Ciudad del Cabo
-DETALLE17|En una brillante actuación, vencieron 24-17 a los locales y se quedaron con su primer lauro de la temporada, tras el subcampeonato en Dubai
-FUENTE17|La Nacion
-NOTICIA18|Por dónde pasan Tristán Suárez vs. Colón y qué canal lo transmite en vivo
-DETALLE18|El partido de vuelta de las semifinales del Reducido de la Primera Nacional se disputa este domingo en el estadio 20 de Octubre de Ezeiza
+NOTICIA16|Nazarena Vélez recordó su adicción a las anfetaminas para adelgazar: "Podía dejar a mis hijo...
+DETALLE16|La actriz revivió el dramático episodio que la hizo temer por su vida y contó cómo logró salir adelante.Además, apuntó contra las exigencias físicas que imponía la industria del espectáculo.
+FUENTE16|Clarin
+NOTICIA17|Nuevos caminos y más opciones para las pymes
+DETALLE17|Caminos y Sabores edición BNA se realizará en BA Ferial, con una propuesta renovada. Ya comenzó la venta de espacios, con nuevos formatos, una distribución renovada y la posibilidad de que cada expositor elija directamente su lote.
+FUENTE17|Clarin
+NOTICIA18|Por qué la pasividad puede ser un riesgo para los mayores de 60 años, según el neurólogo Con...
+DETALLE18|En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable
 FUENTE18|La Nacion
-NOTICIA19|Horas decisivas en Israel: Gadi Eisenkot corre contra el reloj para formar gobierno y desban...
-DETALLE19|El dirigente opositor cuenta con 47 bancas aseguradas y necesita alcanzar los 61 escaños parlamentarios para asumir el poder.Con el plazo presidencial a punto de expirar a la medianoche, mantiene intensas tratativas con agrupaciones ultraortodoxas y sectores árabes.
+NOTICIA19|Julián Santero, campeón por segunda vez del Turismo Carretera: la apasionante definición pue...
+DETALLE19|El mendocino largó en el octavo puesto y terminó segundo, detrás de Otto Fritzler, el ganador.Mirá el video.
 FUENTE19|Clarin
-NOTICIA20|Escándalo en el básquetbol universitario de los Estados Unidos: batalla campal y nueve jugad...
-DETALLE20|Sucedió en un partido entre los jugadores de Manhattan Jaspers y los Fairfield Stags
-FUENTE20|La Nacion
+NOTICIA20|El partido de Netanyahu advirtió que buscará derrocar un eventual gobierno de Eisenkot si re...
+DETALLE20|La formación calificó el eventual acuerdo como un “punto de no retorno” y pidió a los diputados que rechacen cualquier Ejecutivo encabezado por el ex jefe del Estado Mayor
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
