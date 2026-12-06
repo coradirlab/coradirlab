@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 13:01:13
+ACTUALIZADO|2026-12-06 13:05:40
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Cargar el celular en modo avión: cuánto acelera el proceso y qué factores hay que tener en c...
-DETALLE1|El uso de esta configuración permite reducir el tiempo de carga al minimizar el consumo energético en segundo plano; qué dicen los expertos
+NOTICIA1|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
+DETALLE1|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
 FUENTE1|La Nacion
 NOTICIA2|Los Pumas 7s derrotaron a Sudáfrica en Ciudad del Cabo y se quedaron con el título
 DETALLE2|En una brillante actuación, vencieron 24-17 a los locales y se quedaron con su primer lauro de la temporada, tras el subcampeonato en Dubai
 FUENTE2|La Nacion
-NOTICIA3|Adiós al gas y al petróleo: el ambicioso plan europeo que promete transforma la temperatura ...
-DETALLE3|Ante la falta de una fuente de energía barata, empresas y poderes políticos del viejo continente planean desarrollar una tecnología para producir KW con la temperatura del océano
+NOTICIA3|Así quedó Franco Colapinto en la tabla de posiciones final de la Fórmula 1 2026
+DETALLE3|El argentino no pudo sumar puntos en la última carrera en Abu Dhabi, pero igual cerró su mejor año en el Gran Circo
 FUENTE3|La Nacion
-NOTICIA4|Francia alertó por la presión rusa en la frontera oriental de Europa: “Putin quiere intimida...
-DETALLE4|El canciller francés recorrió en una semana la frontera de la UE, del mar Negro al Ártico, y habló de ataques a barcos, sobrevuelos militares y globos que alteran el tráfico aéreo. Rechazó la tesis rusa de un supuesto plan de bloquear Kaliningrado
-FUENTE4|Infobae Mundo
-NOTICIA5|Verstappen cerró el año con una maniobra de campeón en Abu Dhabi; Colapinto terminó 11°
-DETALLE5|El neerlandés superó a Oscar Piastri en la penúltima vuelta y se quedó con la última carrera de la temporada
+NOTICIA4|Cargar el celular en modo avión: cuánto acelera el proceso y qué factores hay que tener en c...
+DETALLE4|El uso de esta configuración permite reducir el tiempo de carga al minimizar el consumo energético en segundo plano; qué dicen los expertos
+FUENTE4|La Nacion
+NOTICIA5|Adiós al gas y al petróleo: el ambicioso plan europeo que promete transforma la temperatura ...
+DETALLE5|Ante la falta de una fuente de energía barata, empresas y poderes políticos del viejo continente planean desarrollar una tecnología para producir KW con la temperatura del océano
 FUENTE5|La Nacion
-NOTICIA6|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
-DETALLE6|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; no regresó de una caminata en un cerro local y ahí fue cuando se dio inicio al operativo que continúa hasta hoy
-FUENTE6|La Nacion
-NOTICIA7|Calendario del aguinaldo 2026: cuándo se cobra y cómo se calcula
-DETALLE7|La segunda cuota del SAC tiene una fecha límite de pago en diciembre, que está prevista en la legislación; el monto corresponde al 50% del sueldo de mayor remuneración mensual
+NOTICIA6|Francia alertó por la presión rusa en la frontera oriental de Europa: “Putin quiere intimida...
+DETALLE6|El canciller francés recorrió en una semana la frontera de la UE, del mar Negro al Ártico, y habló de ataques a barcos, sobrevuelos militares y globos que alteran el tráfico aéreo. Rechazó la tesis rusa de un supuesto plan de bloquear Kaliningrado
+FUENTE6|Infobae Mundo
+NOTICIA7|Verstappen cerró el año con una maniobra de campeón en Abu Dhabi; Colapinto terminó 11°
+DETALLE7|El neerlandés superó a Oscar Piastri en la penúltima vuelta y se quedó con la última carrera de la temporada
 FUENTE7|La Nacion
-NOTICIA8|Cuándo se cobra el aguinaldo de diciembre 2026 en la Argentina: fecha de pago y a quiénes le...
-DETALLE8|La legislación establece una fecha límite para abonar el SAC de la segunda mitad del año; a quiénes les corresponde y cómo se calcula este concepto
+NOTICIA8|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
+DETALLE8|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; no regresó de una caminata en un cerro local y ahí fue cuando se dio inicio al operativo que continúa hasta hoy
 FUENTE8|La Nacion
-NOTICIA9|Aguinaldo de diciembre 2026: cuándo se paga y el cálculo para saber cuánto se cobra
-DETALLE9|La fecha exacta de cobro del SAC está prevista en la legislación; la segunda cuota de este concepto se entrega en diciembre y corresponde al 50% del sueldo de mayor remuneración mensual
+NOTICIA9|Calendario del aguinaldo 2026: cuándo se cobra y cómo se calcula
+DETALLE9|La segunda cuota del SAC tiene una fecha límite de pago en diciembre, que está prevista en la legislación; el monto corresponde al 50% del sueldo de mayor remuneración mensual
 FUENTE9|La Nacion
-NOTICIA10|Así quedó la tabla de posiciones final de la Fórmula 1, tras el triunfo de Max Verstappen en...
-DETALLE10|El neerlandés se quedó con la última carrera de la temporada 2026 en el circuito de Yas Marina; Franco Colapinto se ubicó 12°
+NOTICIA10|Cuándo se cobra el aguinaldo de diciembre 2026 en la Argentina: fecha de pago y a quiénes le...
+DETALLE10|La legislación establece una fecha límite para abonar el SAC de la segunda mitad del año; a quiénes les corresponde y cómo se calcula este concepto
 FUENTE10|La Nacion
-NOTICIA11|Paso a paso: cómo calcular tu aguinaldo de diciembre 2026
-DETALLE11|En el último mes del año se entrega un monto adicional; así se puede calcular con exactitud, según el tiempo trabajado
+NOTICIA11|Aguinaldo de diciembre 2026: cuándo se paga y el cálculo para saber cuánto se cobra
+DETALLE11|La fecha exacta de cobro del SAC está prevista en la legislación; la segunda cuota de este concepto se entrega en diciembre y corresponde al 50% del sueldo de mayor remuneración mensual
 FUENTE11|La Nacion
-NOTICIA12|Fecha confirmada: cuándo me pagan el aguinaldo en diciembre 2026
-DETALLE12|El cobro del SAC está previsto para un día exacto en el último mes de año, según la legislación; este concepto corresponde al 50% del sueldo de mayor remuneración mensual
+NOTICIA12|Así quedó la tabla de posiciones final de la Fórmula 1, tras el triunfo de Max Verstappen en...
+DETALLE12|El neerlandés se quedó con la última carrera de la temporada 2026 en el circuito de Yas Marina; Franco Colapinto se ubicó 12°
 FUENTE12|La Nacion
-NOTICIA13|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE13|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+NOTICIA13|Paso a paso: cómo calcular tu aguinaldo de diciembre 2026
+DETALLE13|En el último mes del año se entrega un monto adicional; así se puede calcular con exactitud, según el tiempo trabajado
 FUENTE13|La Nacion
-NOTICIA14|Alemania celebrará una cumbre de ocho países en Berlín para buscar una salida diplomática a ...
-DETALLE14|El ministro de Asuntos Exteriores, Johann Wadephul, informó que la cita se llevará a cabo el próximo 18 de diciembre, y contará con la participación de Francia, Italia, Reino Unido, Pakistán, Arabia Saudí, Egipto y Turquía
-FUENTE14|Infobae Mundo
-NOTICIA15|Poner bolas de papel de aluminio en el freezer: ¿para qué sirven y por qué se recomienda?
-DETALLE15|La costra de hielo que avanza por el fondo y los costados del freezer obliga, cada pocos meses, a vaciarlo por completo sobre la mesada.Un elemento que casi todas las cocinas tienen a mano aparece como aliado para esa tarea.
-FUENTE15|Clarin
-NOTICIA16|Sofi Gonet quedó en medio de un tiroteo mientras hacía una producción de fotos en la calle: ...
-DETALLE16|La influencer tuvo que huir junto a su equipo mientras intentaba sostener el diminuto top y los pantalones que llevaba desabrochados.A través de sus redes sociales, contó cómo fueron los desesperantes momentos que atravesó en Recoleta.
-FUENTE16|Clarin
-NOTICIA17|Tiramisú navideño, la versión del clásico postre italiano ideal para la mesa dulce de Navidad
-DETALLE17|La preparación se puede realizar con anticipación y conservar en la heladera hasta el momento de servir; los secretos para conseguir un resultado perfecto; los detalles en la nota
-FUENTE17|La Nacion
-NOTICIA18|De Kim Basinger a Burt Reynolds: las estrellas de Hollywood que ganaron millones y terminaro...
-DETALLE18|Malas inversiones, divorcios costosos y deudas millonarias dilapidaron sus fortunas.Diez historias de celebridades que conocieron tanto las mieles del éxito como la ruina financiera.
+NOTICIA14|Fecha confirmada: cuándo me pagan el aguinaldo en diciembre 2026
+DETALLE14|El cobro del SAC está previsto para un día exacto en el último mes de año, según la legislación; este concepto corresponde al 50% del sueldo de mayor remuneración mensual
+FUENTE14|La Nacion
+NOTICIA15|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE15|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+FUENTE15|La Nacion
+NOTICIA16|Alemania celebrará una cumbre de ocho países en Berlín para buscar una salida diplomática a ...
+DETALLE16|El ministro de Asuntos Exteriores, Johann Wadephul, informó que la cita se llevará a cabo el próximo 18 de diciembre, y contará con la participación de Francia, Italia, Reino Unido, Pakistán, Arabia Saudí, Egipto y Turquía
+FUENTE16|Infobae Mundo
+NOTICIA17|Poner bolas de papel de aluminio en el freezer: ¿para qué sirven y por qué se recomienda?
+DETALLE17|La costra de hielo que avanza por el fondo y los costados del freezer obliga, cada pocos meses, a vaciarlo por completo sobre la mesada.Un elemento que casi todas las cocinas tienen a mano aparece como aliado para esa tarea.
+FUENTE17|Clarin
+NOTICIA18|Sofi Gonet quedó en medio de un tiroteo mientras hacía una producción de fotos en la calle: ...
+DETALLE18|La influencer tuvo que huir junto a su equipo mientras intentaba sostener el diminuto top y los pantalones que llevaba desabrochados.A través de sus redes sociales, contó cómo fueron los desesperantes momentos que atravesó en Recoleta.
 FUENTE18|Clarin
-NOTICIA19|Murió un surfista de 22 años por el ataque de un tiburón en Australia: encontraron sus resto...
-DETALLE19|La víctima desapareció mientras practicaba el deporte acuático en una playa de Nueva Gales del Sur
+NOTICIA19|Tiramisú navideño, la versión del clásico postre italiano ideal para la mesa dulce de Navidad
+DETALLE19|La preparación se puede realizar con anticipación y conservar en la heladera hasta el momento de servir; los secretos para conseguir un resultado perfecto; los detalles en la nota
 FUENTE19|La Nacion
-NOTICIA20|El DHS acelera contrataciones del ICE y se prevé un aumento en las redadas masivas contra in...
-DETALLE20|Informe del DHS sobre el ICE: reclutas de la contratación masiva recibieron hasta 45% menos de capacitación y cinco la completaron en menos de dos horas.
-FUENTE20|La Nacion
+NOTICIA20|De Kim Basinger a Burt Reynolds: las estrellas de Hollywood que ganaron millones y terminaro...
+DETALLE20|Malas inversiones, divorcios costosos y deudas millonarias dilapidaron sus fortunas.Diez historias de celebridades que conocieron tanto las mieles del éxito como la ruina financiera.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
