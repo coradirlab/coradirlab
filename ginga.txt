@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 20:45:43
+ACTUALIZADO|2026-12-06 20:50:43
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|ICE en Florida: Doral podría terminar el acuerdo 287(g) a pesar de no ser “Ciudad Santuario”...
 DETALLE1|La Sección legal que permitiría a Doral poner fin a su acuerdo con el ICE. Un abogado de inmigración explica las herramientas disponibles para rescindir el convenio
 FUENTE1|La Nacion
-NOTICIA2|River vs. Independiente, en vivo: el Millonario golea 5-1 al Rojo y, por ahora, está en la d...
-DETALLE2|Ángel Correa amplió la diferencia tras un pase de Tobías Andrada. Sebastián Driussi, con asistencia de Marcos Acuña, había hecho el primer tanto del partido.
+NOTICIA2|Faustino Oro ganó las 6 partidas que jugó y podría lograr un récord impensado: la comparació...
+DETALLE2|Seis partidas jugadas, seis partidas ganadas para el joven de 13 años; ganó con negras ante Ian Ocampos y se mantiene en primer lugar en el Campeonato Argentino de Ajedrez
 FUENTE2|La Nacion
-NOTICIA3|La nueva geografía de los ingresos: nueve provincias ganan y el resto no recupera el nivel d...
-DETALLE3|Neuquén, San Juan y Río Negro encabezan el mapa de los distritos que lograron mejorar los ingresos de sus habitantes y en el otro extremo aparecen Misiones, Santa Cruz y Entre Ríos; Buenos Aires y Córdoba están entre las perdedoras
+NOTICIA3|Martín Palermo dejó de ser el técnico de Platense, en medio de rumores sobre su desembarco e...
+DETALLE3|Su segundo paso por Vicente López tuvo un balance positivo y su salida fue “de común acuerdo”, informó la institución a través de un comunicado; Platense le agradeció los logros deportivos, incluyendo la clasificación a la Copa Libertadores
 FUENTE3|La Nacion
-NOTICIA4|Ellerstina-Indios Chapaleufú se despidió del Abierto de Palermo con una victoria ante Las Mo...
-DETALLE4|En pocos días se definirá si “la sociedad” Pieres-Heguy continuará en 2027
+NOTICIA4|Benjamin Netanyahu dijo que hará todo lo posible por derrocar a Eisenkot si forma gobierno
+DETALLE4|El primer ministro israelí cuestionó las negociaciones de su rival con partidos árabes y llamó a los legisladores a rechazar su propuesta; “No dimitan, no se abstengan, no huyan del campo de batalla, voten en contra”, escribió en redes sociales
 FUENTE4|La Nacion
-NOTICIA5|Benjamin Netanyahu dijo que hará todo lo posible por derrocar a Eisenkot si forma gobierno
-DETALLE5|El primer ministro israelí cuestionó las negociaciones de su rival con partidos árabes y llamó a los legisladores a rechazar su propuesta; “No dimitan, no se abstengan, no huyan del campo de batalla, voten en contra”, escribió en redes sociales
+NOTICIA5|River vs. Independiente, en vivo: el Millonario golea 5-1 al Rojo y, por ahora, está en la d...
+DETALLE5|Ángel Correa amplió la diferencia tras un pase de Tobías Andrada. Sebastián Driussi, con asistencia de Marcos Acuña, había hecho el primer tanto del partido.
 FUENTE5|La Nacion
-NOTICIA6|Medido al dólar financiero, el peso sufrió en 30 días su mayor caída desde la corrida electo...
-DETALLE6|El contado con liquidación subió 6,3% y encabezó el ranking de rendimientos del mes según GMA Capital; la moneda argentina fue la más castigada de la región.
+NOTICIA6|La nueva geografía de los ingresos: nueve provincias ganan y el resto no recupera el nivel d...
+DETALLE6|Neuquén, San Juan y Río Negro encabezan el mapa de los distritos que lograron mejorar los ingresos de sus habitantes y en el otro extremo aparecen Misiones, Santa Cruz y Entre Ríos; Buenos Aires y Córdoba están entre las perdedoras
 FUENTE6|La Nacion
-NOTICIA7|Bariloche: reabren el camino a una atracción natural que es un imán cada verano para miles d...
-DETALLE7|De cara a la temporada, la intendencia del Parque Nacional Nahuel Huapi habilitó la circulación vehicular hacia el Ventisquero Negro y la base del Cerro Tronador
+NOTICIA7|Ellerstina-Indios Chapaleufú se despidió del Abierto de Palermo con una victoria ante Las Mo...
+DETALLE7|En pocos días se definirá si “la sociedad” Pieres-Heguy continuará en 2027
 FUENTE7|La Nacion
-NOTICIA8|Betis le ganó 6-5 a Atlético Madrid un duelo que tuvo tres remontadas, golazos y hasta un pe...
-DETALLE8|Giuliano Simeone, titular, anotó y asistió, mientras que Julián Alvarez ingresó y aportó un pase-gol en la loca caída por la Liga de España
+NOTICIA8|Medido al dólar financiero, el peso sufrió en 30 días su mayor caída desde la corrida electo...
+DETALLE8|El contado con liquidación subió 6,3% y encabezó el ranking de rendimientos del mes según GMA Capital; la moneda argentina fue la más castigada de la región.
 FUENTE8|La Nacion
-NOTICIA9|Renunció el ministro de Trabajo de Bolivia tras llamar “tóxicas y conflictivas” a las mujeres
-DETALLE9|Williams Bascopé dejó su cargo luego de una fuerte ola de críticas por declaraciones realizadas durante un acto homenaje contra la violencia de género
+NOTICIA9|Bariloche: reabren el camino a una atracción natural que es un imán cada verano para miles d...
+DETALLE9|De cara a la temporada, la intendencia del Parque Nacional Nahuel Huapi habilitó la circulación vehicular hacia el Ventisquero Negro y la base del Cerro Tronador
 FUENTE9|La Nacion
-NOTICIA10|El Congreso, sin tregua: tres leyes encaminadas y una agenda de Milei que amenaza con desbor...
-DETALLE10|El Poder Ejecutivo no descarta extender las sesiones extraordinarias; las dificultades para sancionar el presupuesto 2027 y la ley Malvinas; los proyectos que podrían postergarse
+NOTICIA10|Betis le ganó 6-5 a Atlético Madrid un duelo que tuvo tres remontadas, golazos y hasta un pe...
+DETALLE10|Giuliano Simeone, titular, anotó y asistió, mientras que Julián Alvarez ingresó y aportó un pase-gol en la loca caída por la Liga de España
 FUENTE10|La Nacion
-NOTICIA11|El mexicano que supera la fortuna del CEO de Nvidia y entra en la lista de los más multimill...
-DETALLE11|Carlos Slim supera a Jensen Huang, CEO de Nvidia: es el 14 en el índice de Bloomberg y el 13 en el de Forbes, con una fortuna de hasta US$122.200 millones
+NOTICIA11|Renunció el ministro de Trabajo de Bolivia tras llamar “tóxicas y conflictivas” a las mujeres
+DETALLE11|Williams Bascopé dejó su cargo luego de una fuerte ola de críticas por declaraciones realizadas durante un acto homenaje contra la violencia de género
 FUENTE11|La Nacion
-NOTICIA12|La agenda de TV y streaming del lunes: La Argentina ante España por el Mundial Sub 17 y fútb...
-DETALLE12|Voleibol y NFL completan la actividad deportiva en el inicio de la semana disponible a través de las pantallas
-FUENTE12|La Nacion
-NOTICIA13|Temporal en la costa atlántica y alerta meteorológica por tormentas fuertes en la Ciudad
-DETALLE13|Necochea, Pinamar y otras ciudades al este de la provincia de Buenos Aires experimentaron fuertes fenómenos
-FUENTE13|La Nacion
-NOTICIA14|Milei difundió una carta de profesores de la UCA que critican el uso de la medición de la po...
-DETALLE14|En la nota, se reclama que se utilicen los datos del Indec y se afirma que el director del Observatorio Social de la Deuda Social utiliza sus mediciones con fines políticos; el presidente lo llamó “farsante”
-FUENTE14|La Nacion
-NOTICIA15|EN VIVO: Isaac Herzog sostuvo que Israel necesita un gobierno “amplio” que represente a todo...
-DETALLE15|El mandatario israelí se refirió a la incertidumbre que atraviesa la sociedad y pidió a los dirigentes políticos priorizar la estabilidad institucional
-FUENTE15|Infobae Mundo
-NOTICIA16|Epicuro, filósofo griego: “Que nadie posponga el amor y la sabiduría cuando es joven, ni se ...
-DETALLE16|El filósofo griego enseñó que el deseo de vivir con plenitud no caduca con los años ni requiere esperar un futuro ideal; descubrí de qué se trata
+NOTICIA12|La UCR de Misiones abrió el juego para 2027 y estalló la interna por un posible pacto con el...
+DETALLE12|Con 46 votos favorables, la dirigencia quedó habilitada para entablar conversaciones políticas sin condicionamientos previos en la provincia.El escenario surge mientras el mandatario misionero busca sumar adhesiones tras distanciarse de Carlos Rovira y armar su propia fuerza.La diputada Rosi Kurtz cuestionó la decis...
+FUENTE12|Clarin
+NOTICIA13|Las Fuerzas armadas de Estados Unidos mataron a dos personas en un ataque a una presunta emb...
+DETALLE13|El Comando Sur confirmó la destrucción de un bote en el mar y elevó a por lo menos 248 las víctimas fatales desde el inicio de la ofensiva en septiembre de 2025.Legisladores y juristas cuestionan la legalidad de los operativos contra presuntos narcotraficantes al considerarlos ejecuciones extrajudiciales en alta mar.
+FUENTE13|Clarin
+NOTICIA14|De "democratizar las finanzas" a convertirse en un banco: una década de crecimiento de Merca...
+DETALLE14|La disputa empezó con el negocio de las tarjetas y siguió con los QR y las denuncias cruzadas con MODO. Con la licencia del Banco Central, la fintech se prepara para competir por los sueldos y las jubilaciones.
+FUENTE14|Clarin
+NOTICIA15|El Congreso, sin tregua: tres leyes encaminadas y una agenda de Milei que amenaza con desbor...
+DETALLE15|El Poder Ejecutivo no descarta extender las sesiones extraordinarias; las dificultades para sancionar el presupuesto 2027 y la ley Malvinas; los proyectos que podrían postergarse
+FUENTE15|La Nacion
+NOTICIA16|El mexicano que supera la fortuna del CEO de Nvidia y entra en la lista de los más multimill...
+DETALLE16|Carlos Slim supera a Jensen Huang, CEO de Nvidia: es el 14 en el índice de Bloomberg y el 13 en el de Forbes, con una fortuna de hasta US$122.200 millones
 FUENTE16|La Nacion
-NOTICIA17|Martín Palermo dejó de ser el técnico de Platense a cuatro días de la derrota con Boca
-DETALLE17|Su segundo paso por Vicente López tuvo un balance positivo y su salida fue “de común acuerdo”, informó la institución a través de un comunicado; Platense le agradeció los logros deportivos, incluyendo la clasificación a la Copa Libertadores
-FUENTE17|La Nacion
-NOTICIA18|De Canals al mundo: una plataforma argentina es la número uno del mundo en el comercio on li...
-DETALLE18|eDairy se desarrolló para el comercio entre compañías de diversos productos lácteos. Contempla la transacción y sus pagos.Los principales intercambios y mercados.Y su ampliación a EE.UU. y la India.
-FUENTE18|Clarin
-NOTICIA19|El cruce entre Elon Musk y Bill Gates por los recortes "a lo Milei" que aplicó en Estados Un...
-DETALLE19|Una entrevista del creador de Microsoft reavivó el conflicto que ambos magnates llevan protagonizando hace años.Musk recordó una conversación entre ambos de 2022 y denunció acuerdos del gobierno norteamericano con la fundación de Gates.
+NOTICIA17|Los hijos de Michael Jackson quieren recuperar el propósito solidario de Neverland: cuáles s...
+DETALLE17|Prince y Bigi Jackson desean que el rancho vuelva a ser un refugio para niños de familias vulnerables.
+FUENTE17|Clarin
+NOTICIA18|La agenda de TV y streaming del lunes: La Argentina ante España por el Mundial Sub 17 y fútb...
+DETALLE18|Voleibol y NFL completan la actividad deportiva en el inicio de la semana disponible a través de las pantallas
+FUENTE18|La Nacion
+NOTICIA19|Arsenal eliminó por penales a Deportivo Armenio y jugará con Camioneros la final por el asce...
+DETALLE19|El equipo de Sarandí se impuso por 4-3 en la definición tras igualar sin goles en los dos partidos de la semifinal.Julián Lobelos fue la figura del Viaducto, que se medirá con el club de los Moyano por un lugar en la segunda categoría del fútbol argentino.
 FUENTE19|Clarin
-NOTICIA20|La empresa que encontró al ARA San Juan buscará el avión Malaysia Airlines que desapareció h...
-DETALLE20|Las múltiples búsquedas del Boeing 777, a lo largo de vastas extensiones del sur del ‌océano Índico, resultaron infructuosas; cuando la aeronave desapareció en 2014 transportaba a 227 pasajeros y 12 tripulantes
-FUENTE20|La Nacion
+NOTICIA20|Con la caída de Netanyahu, Milei pierde un fuerte aliado pero no su relación con Israel
+DETALLE20|La salida del líder israelí se suma a los recientes reveses políticos que debilitaron la red de aliados internacionales del mandatario argentino.La relación continuará anclada en el lazo con la comunidad judía local y la reciente inauguración de vuelos directos entre Buenos Aires y Tel Aviv.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
