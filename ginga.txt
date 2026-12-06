@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 22:55:34
+ACTUALIZADO|2026-12-05 23:01:15
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El desafío más sigiloso para la próxima elección
-DETALLE1|El tema IA quedó fuera de la reforma electoral, pero preocupa mucho a la justicia, que busca acordar un código con las plataformas digitales; los problemas de sesgo y las opacidades en la financiación
+NOTICIA1|“Es como llamar a Nerón para apagar un incendio”. Milei y Bullrich trabajan para evitar el j...
+DETALLE1|Los datos que traen las últimas encuestas. El plan de Caputo y las ideas de la oposición de cara al 2027. La vuelta de Macri y el deja vú que todos quieren evitar
 FUENTE1|La Nacion
-NOTICIA2|Marcela Pagano dijo que desea que Milei no logre terminar su mandato
-DETALLE2|Aludió al instrumento de juicio político para desplazar al Presidente y llamó “cuevero de baja monta” a Luis Caputo
+NOTICIA2|El desafío más sigiloso para la próxima elección
+DETALLE2|El tema IA quedó fuera de la reforma electoral, pero preocupa mucho a la justicia, que busca acordar un código con las plataformas digitales; los problemas de sesgo y las opacidades en la financiación
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei arrancó la campaña con un acto de la Juventud de LLA y arremetió contra el kirc...
-DETALLE3|En el cierre del encuentro partidario en Rosario, el Presidente reivindicó su gestión y dijo que ganará ”en primera vuelta" en 2027; el fervor militante en el Parque de España, los micros y el protagonismo de “El Jefe”
+NOTICIA3|Marcela Pagano dijo que desea que Milei no logre terminar su mandato
+DETALLE3|Aludió al instrumento de juicio político para desplazar al Presidente y llamó “cuevero de baja monta” a Luis Caputo
 FUENTE3|La Nacion
-NOTICIA4|Locura en la segunda división de Alemania: un arquero casi no juega y convirtió el gol sobre...
-DETALLE4|Leo Weinkauf, de 30 años, ataja en Hannover 96 y anotó su primer tanto; una molestia en un hombro lo había puesto en duda
+NOTICIA4|Javier Milei arrancó la campaña con un acto de la Juventud de LLA y arremetió contra el kirc...
+DETALLE4|En el cierre del encuentro partidario en Rosario, el Presidente reivindicó su gestión y dijo que ganará ”en primera vuelta" en 2027; el fervor militante en el Parque de España, los micros y el protagonismo de “El Jefe”
 FUENTE4|La Nacion
-NOTICIA5|Javier Milei apuntó contra el kirchnerismo y arengó a una multitud de jóvenes en un acto en ...
-DETALLE5|En modo campaña, el Presidente brindó un discurso en el cierre del Congreso de la Juventud LLA en el Parque España con fuertes críticas contra la oposición y al periodismo; vaticinó un triunfo oficialista en 2027
+NOTICIA5|Locura en la segunda división de Alemania: un arquero casi no juega y convirtió el gol sobre...
+DETALLE5|Leo Weinkauf, de 30 años, ataja en Hannover 96 y anotó su primer tanto; una molestia en un hombro lo había puesto en duda
 FUENTE5|La Nacion
-NOTICIA6|Horóscopo de hoy, domingo 06 de diciembre: las predicciones para la salud, el amor y el dinero
-DETALLE6|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
-FUENTE6|Clarin
-NOTICIA7|Horóscopo Capricornio de hoy, 06 de diciembre de 2026: las predicciones para la salud, el am...
-DETALLE7|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
+NOTICIA6|Javier Milei apuntó contra el kirchnerismo y arengó a una multitud de jóvenes en un acto en ...
+DETALLE6|En modo campaña, el Presidente brindó un discurso en el cierre del Congreso de la Juventud LLA en el Parque España con fuertes críticas contra la oposición y al periodismo; vaticinó un triunfo oficialista en 2027
+FUENTE6|La Nacion
+NOTICIA7|Horóscopo de hoy, domingo 06 de diciembre: las predicciones para la salud, el amor y el dinero
+DETALLE7|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
 FUENTE7|Clarin
-NOTICIA8|Horóscopo Piscis de hoy, 06 de diciembre de 2026: las predicciones para la salud, el amor y ...
-DETALLE8|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
+NOTICIA8|Horóscopo Capricornio de hoy, 06 de diciembre de 2026: las predicciones para la salud, el am...
+DETALLE8|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
 FUENTE8|Clarin
-NOTICIA9|Horóscopo Acuario de hoy, 06 de diciembre de 2026: las predicciones para la salud, el amor y...
-DETALLE9|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
+NOTICIA9|Horóscopo Piscis de hoy, 06 de diciembre de 2026: las predicciones para la salud, el amor y ...
+DETALLE9|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
 FUENTE9|Clarin
-NOTICIA10|Horóscopo Sagitario de hoy, 06 de diciembre de 2026: las predicciones para la salud, el amor...
-DETALLE10|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
+NOTICIA10|Horóscopo Acuario de hoy, 06 de diciembre de 2026: las predicciones para la salud, el amor y...
+DETALLE10|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
 FUENTE10|Clarin
-NOTICIA11|Horóscopo Escorpio de hoy, 06 de diciembre de 2026: las predicciones para la salud, el amor ...
-DETALLE11|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
+NOTICIA11|Horóscopo Sagitario de hoy, 06 de diciembre de 2026: las predicciones para la salud, el amor...
+DETALLE11|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
 FUENTE11|Clarin
-NOTICIA12|Horóscopo Virgo de hoy, 06 de diciembre de 2026: las predicciones para la salud, el amor y e...
-DETALLE12|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de agosto y el 23 de septiembre en este día de la semana.
+NOTICIA12|Horóscopo Escorpio de hoy, 06 de diciembre de 2026: las predicciones para la salud, el amor ...
+DETALLE12|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
 FUENTE12|Clarin
-NOTICIA13|Horóscopo Libra de hoy, 06 de diciembre de 2026: las predicciones para la salud, el amor y e...
-DETALLE13|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de septiembre y el 23 de octubre en este día de la semana.
+NOTICIA13|Horóscopo Virgo de hoy, 06 de diciembre de 2026: las predicciones para la salud, el amor y e...
+DETALLE13|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de agosto y el 23 de septiembre en este día de la semana.
 FUENTE13|Clarin
-NOTICIA14|Horóscopo Cáncer de hoy, 06 de diciembre de 2026: las predicciones para la salud, el amor y ...
-DETALLE14|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de junio y el 23 de julio en este día de la semana.
+NOTICIA14|Horóscopo Libra de hoy, 06 de diciembre de 2026: las predicciones para la salud, el amor y e...
+DETALLE14|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de septiembre y el 23 de octubre en este día de la semana.
 FUENTE14|Clarin
-NOTICIA15|Horóscopo Leo de hoy, 06 de diciembre de 2026: las predicciones para la salud, el amor y el ...
-DETALLE15|Enterate qué dice el horóscopo de hoy para los nacidos entre el 22 de julio y el 21 de agosto en este día de la semana.
+NOTICIA15|Horóscopo Cáncer de hoy, 06 de diciembre de 2026: las predicciones para la salud, el amor y ...
+DETALLE15|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de junio y el 23 de julio en este día de la semana.
 FUENTE15|Clarin
-NOTICIA16|Hígado graso: cómo debe ser la dieta y por qué conviene moderar el consumo de ciertos alimentos
-DETALLE16|Aceite de oliva, pescado, frutos secos, frutas, verduras y legumbres aparecen entre los alimentos más recomendados para cuidar la salud hepática; en el otro extremo se encuentran algunos productos ricos en azúcares añadidos y endulzantes industriales.
-FUENTE16|La Nacion
-NOTICIA17|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE17|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+NOTICIA16|Horóscopo Leo de hoy, 06 de diciembre de 2026: las predicciones para la salud, el amor y el ...
+DETALLE16|Enterate qué dice el horóscopo de hoy para los nacidos entre el 22 de julio y el 21 de agosto en este día de la semana.
+FUENTE16|Clarin
+NOTICIA17|Hígado graso: cómo debe ser la dieta y por qué conviene moderar el consumo de ciertos alimentos
+DETALLE17|Aceite de oliva, pescado, frutos secos, frutas, verduras y legumbres aparecen entre los alimentos más recomendados para cuidar la salud hepática; en el otro extremo se encuentran algunos productos ricos en azúcares añadidos y endulzantes industriales.
 FUENTE17|La Nacion
-NOTICIA18|El Gordo Dan llevó “La Misa” al Gran Rex: la presencia de Santiago Caputo y el mensaje al se...
-DETALLE18|Los referentes de Las Fuerzas del Cielo buscaron exhibir su poder de convocatoria en la previa del congreso de la juventud libertaria en Rosario
+NOTICIA18|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE18|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE18|La Nacion
-NOTICIA19|Dos hobbits en Buenos Aires: Elijah Wood y Dominic Monaghan recordaron su paso por El señor ...
-DETALLE19|Los actores estuvieron en la convención Argentina Comic Con en BA Ferial
+NOTICIA19|El Gordo Dan llevó “La Misa” al Gran Rex: la presencia de Santiago Caputo y el mensaje al se...
+DETALLE19|Los referentes de Las Fuerzas del Cielo buscaron exhibir su poder de convocatoria en la previa del congreso de la juventud libertaria en Rosario
 FUENTE19|La Nacion
-NOTICIA20|Abierto de Palermo: La Natividad-La Dolfina venció a La Hache y jugará la final contra La Ze...
-DETALLE20|“No anduvimos tan bien, pero bajo presión es cuando mejor juega este equipo”, dijo Poroto Cambiaso tras el 18-16 que cerró la zona A
+NOTICIA20|Dos hobbits en Buenos Aires: Elijah Wood y Dominic Monaghan recordaron su paso por El señor ...
+DETALLE20|Los actores estuvieron en la convención Argentina Comic Con en BA Ferial
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
