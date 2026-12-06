@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 00:35:33
+ACTUALIZADO|2026-12-06 00:40:45
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|En un parque, encontró a dos perros atados a una reja y, junto a ellos, una nota desgarrador...
@@ -33,35 +33,35 @@ FUENTE9|La Nacion
 NOTICIA10|Milei y Macri midieron fuerzas en sendos actos
 DETALLE10|Con menos de 24 horas de diferencia, el Presidente presentó tres “mamotretos” (así los llamó) y el titular del Pro, un documental
 FUENTE10|La Nacion
-NOTICIA11|La variedad perdida: cuál es la cepa que puso a Chile en el mapa del vino mundial
-DETALLE11|Descubierta por casualidad en 1994, fue durante más de un siglo confundida con el Merlot y hoy es la carta de presentación del vino chileno en el mundo
+NOTICIA11|El fotógrafo italiano que se enamoró de Buenos Aires, “una ciudad muy mentirosa”
+DETALLE11|Licenciado en Historia del Arte Contemporáneo y formado en el Instituto Italiano de Fotografía de Milán, Andrea Delle Case expone 29 fotografías
 FUENTE11|La Nacion
-NOTICIA12|Marcela Wonder: su dura historia familiar, la muerte de su hermana y el poder sanador de la ...
-DETALLE12|En diálogo con LA NACION, la cantante, que se presentará el lunes próximo en Carnal, recorrió su trayectoria, que define como “profunda y dolorosa”
+NOTICIA12|Análisis: los Oscar llegan a YouTube y “muere” la televisión abierta
+DETALLE12|En 2029, la entrega de los premios se transmitirá por esa plataforma; los efectos en la industria audiovisual
 FUENTE12|La Nacion
-NOTICIA13|Etienne Sanz de Acedo: “La Argentina debería recibir el doble o el triple de solicitudes de ...
-DETALLE13|El CEO de la International Trademark Association (INTA) afirma que la adhesión al PCT puede impulsar inversiones; habla sobre la necesidad de dar un marco regulatorio a la IA, de la importancia de reducir los tiempos de los trámites y la urgencia de seguir luchando contra el ingreso de productos falsificados
+NOTICIA13|La variedad perdida: cuál es la cepa que puso a Chile en el mapa del vino mundial
+DETALLE13|Descubierta por casualidad en 1994, fue durante más de un siglo confundida con el Merlot y hoy es la carta de presentación del vino chileno en el mundo
 FUENTE13|La Nacion
-NOTICIA14|¿Qué cine argentino nos espera en 2027?: estrellas, géneros y el regreso esperado de dos gra...
-DETALLE14|En 2027 llegará a las salas el proyecto compartido por Adrián Suar y Guillermo Francella, y las nuevas películas de Damián Szifron y Santiago Mitre
+NOTICIA14|De Mercado Libre a YPF: las estrategias de las empresas más reconocidas para atraer talento ...
+DETALLE14|Qué iniciativas de Recursos Humanos están aplicando las compañías que encabezan el ranking Merco Talento 2026, publicado en exclusiva por LA NACION; los desafíos que enfrentan Mercado Libre, YPF, Galicia, BBVA y Toyota
 FUENTE14|La Nacion
-NOTICIA15|De Mercado Libre a YPF: las estrategias de las empresas más reconocidas para atraer talento ...
-DETALLE15|Qué iniciativas de Recursos Humanos están aplicando las compañías que encabezan el ranking Merco Talento 2026, publicado en exclusiva por LA NACION; los desafíos que enfrentan Mercado Libre, YPF, Galicia, BBVA y Toyota
+NOTICIA15|¿Qué cine argentino nos espera en 2027?: estrellas, géneros y el regreso esperado de dos gra...
+DETALLE15|En 2027 llegará a las salas el proyecto compartido por Adrián Suar y Guillermo Francella, y las nuevas películas de Damián Szifron y Santiago Mitre
 FUENTE15|La Nacion
-NOTICIA16|El fotógrafo italiano que se enamoró de Buenos Aires, “una ciudad muy mentirosa”
-DETALLE16|Licenciado en Historia del Arte Contemporáneo y formado en el Instituto Italiano de Fotografía de Milán, Andrea Delle Case expone 29 fotografías
+NOTICIA16|Marcela Wonder: su dura historia familiar, la muerte de su hermana y el poder sanador de la ...
+DETALLE16|En diálogo con LA NACION, la cantante, que se presentará el lunes próximo en Carnal, recorrió su trayectoria, que define como “profunda y dolorosa”
 FUENTE16|La Nacion
-NOTICIA17|Análisis: los Oscar llegan a YouTube y “muere” la televisión abierta
-DETALLE17|En 2029, la entrega de los premios se transmitirá por esa plataforma; los efectos en la industria audiovisual
+NOTICIA17|Etienne Sanz de Acedo: “La Argentina debería recibir el doble o el triple de solicitudes de ...
+DETALLE17|El CEO de la International Trademark Association (INTA) afirma que la adhesión al PCT puede impulsar inversiones; habla sobre la necesidad de dar un marco regulatorio a la IA, de la importancia de reducir los tiempos de los trámites y la urgencia de seguir luchando contra el ingreso de productos falsificados
 FUENTE17|La Nacion
-NOTICIA18|¿Entró la Argentina en un sudden stop de capitales?
-DETALLE18|El financiamiento externo se cortó en noviembre, y la pregunta ahora es qué está dispuesto a hacer el Gobierno para evitar que se prolongue en el tiempo; con el ajuste fiscal y las exportaciones récord, la interrupción debería ser mucho más suave
+NOTICIA18|Horacio Tomás Liendo: “Resolver la inflación no es bajarla al 30%, sino llevarla debajo del ...
+DETALLE18|El abogado que diseñó la Convertibilidad junto con Domingo Cavallo publicó Dinero estable; propone terminar con el control de cambios, declarar de curso legal el dólar y crear una unidad de cuenta indexada
 FUENTE18|La Nacion
-NOTICIA19|Señales de distensión en el financiamiento para 2027
-DETALLE19|El Gobierno acordó con el BID un paquete por US$6000 millones para el año próximo, que permitirá atenuar la presión sobre las reservas a la hora de los vencimientos de deuda de enero
+NOTICIA19|¿Entró la Argentina en un sudden stop de capitales?
+DETALLE19|El financiamiento externo se cortó en noviembre, y la pregunta ahora es qué está dispuesto a hacer el Gobierno para evitar que se prolongue en el tiempo; con el ajuste fiscal y las exportaciones récord, la interrupción debería ser mucho más suave
 FUENTE19|La Nacion
-NOTICIA20|Horacio Tomás Liendo: “Resolver la inflación no es bajarla al 30%, sino llevarla debajo del ...
-DETALLE20|El abogado que diseñó la Convertibilidad junto con Domingo Cavallo publicó Dinero estable; propone terminar con el control de cambios, declarar de curso legal el dólar y crear una unidad de cuenta indexada
+NOTICIA20|Mi madre y mis libros
+DETALLE20|
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
