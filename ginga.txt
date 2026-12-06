@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 01:15:44
+ACTUALIZADO|2026-12-06 01:20:45
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Rareza en Palermo: Adolfo Cambiaso protagonizó dos caídas en un mismo partido, y entre fuego...
@@ -48,17 +48,17 @@ FUENTE14|La Nacion
 NOTICIA15|La variedad perdida: cuál es la cepa que puso a Chile en el mapa del vino mundial
 DETALLE15|Descubierta por casualidad en 1994, fue durante más de un siglo confundida con el Merlot y hoy es la carta de presentación del vino chileno en el mundo
 FUENTE15|La Nacion
-NOTICIA16|De Mercado Libre a YPF: las estrategias de las empresas más reconocidas para atraer talento ...
-DETALLE16|Qué iniciativas de Recursos Humanos están aplicando las compañías que encabezan el ranking Merco Talento 2026, publicado en exclusiva por LA NACION; los desafíos que enfrentan Mercado Libre, YPF, Galicia, BBVA y Toyota
+NOTICIA16|Marcela Wonder: su dura historia familiar, la muerte de su hermana y el poder sanador de la ...
+DETALLE16|En diálogo con LA NACION, la cantante, que se presentará el lunes próximo en Carnal, recorrió su trayectoria, que define como “profunda y dolorosa”
 FUENTE16|La Nacion
-NOTICIA17|¿Qué cine argentino nos espera en 2027?: estrellas, géneros y el regreso esperado de dos gra...
-DETALLE17|En 2027 llegará a las salas el proyecto compartido por Adrián Suar y Guillermo Francella, y las nuevas películas de Damián Szifron y Santiago Mitre
+NOTICIA17|Etienne Sanz de Acedo: “La Argentina debería recibir el doble o el triple de solicitudes de ...
+DETALLE17|El CEO de la International Trademark Association (INTA) afirma que la adhesión al PCT puede impulsar inversiones; habla sobre la necesidad de dar un marco regulatorio a la IA, de la importancia de reducir los tiempos de los trámites y la urgencia de seguir luchando contra el ingreso de productos falsificados
 FUENTE17|La Nacion
-NOTICIA18|Marcela Wonder: su dura historia familiar, la muerte de su hermana y el poder sanador de la ...
-DETALLE18|En diálogo con LA NACION, la cantante, que se presentará el lunes próximo en Carnal, recorrió su trayectoria, que define como “profunda y dolorosa”
+NOTICIA18|¿Qué cine argentino nos espera en 2027?: estrellas, géneros y el regreso esperado de dos gra...
+DETALLE18|En 2027 llegará a las salas el proyecto compartido por Adrián Suar y Guillermo Francella, y las nuevas películas de Damián Szifron y Santiago Mitre
 FUENTE18|La Nacion
-NOTICIA19|Etienne Sanz de Acedo: “La Argentina debería recibir el doble o el triple de solicitudes de ...
-DETALLE19|El CEO de la International Trademark Association (INTA) afirma que la adhesión al PCT puede impulsar inversiones; habla sobre la necesidad de dar un marco regulatorio a la IA, de la importancia de reducir los tiempos de los trámites y la urgencia de seguir luchando contra el ingreso de productos falsificados
+NOTICIA19|De Mercado Libre a YPF: las estrategias de las empresas más reconocidas para atraer talento ...
+DETALLE19|Qué iniciativas de Recursos Humanos están aplicando las compañías que encabezan el ranking Merco Talento 2026, publicado en exclusiva por LA NACION; los desafíos que enfrentan Mercado Libre, YPF, Galicia, BBVA y Toyota
 FUENTE19|La Nacion
 NOTICIA20|El fotógrafo italiano que se enamoró de Buenos Aires, “una ciudad muy mentirosa”
 DETALLE20|Licenciado en Historia del Arte Contemporáneo y formado en el Instituto Italiano de Fotografía de Milán, Andrea Delle Case expone 29 fotografías
