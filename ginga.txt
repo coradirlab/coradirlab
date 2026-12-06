@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 17:47:21
+ACTUALIZADO|2026-12-06 17:50:50
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|ICE en Florida: Doral podría terminar el acuerdo 287(g) a pesar de no ser “Ciudad Santuario”...
 DETALLE1|La Sección legal que permitiría a Doral poner fin a su acuerdo con el ICE. Un abogado de inmigración explica las herramientas disponibles para rescindir el convenio
 FUENTE1|La Nacion
-NOTICIA2|Real Madrid se aleja de Barcelona, Mourinho se queja de los árbitros y Elche despidió al DT ...
-DETALLE2|El equipo del DT portugués, que sufrió la expulsión de Tchouaméni en el primer tiempo, empató 1-1 ante Athletic Bilbao y quedó a ocho puntos del líder
-FUENTE2|La Nacion
-NOTICIA3|Hace una semana incendió una escuela y, como tiene 13 años, lo declararon inimputable y lo s...
-DETALLE3|Esta madrugada rompió un vidrio para irrumpir en el establecimiento del norte de Santa Fe, pero sonó la alarma y tuvo que escapar
-FUENTE3|La Nacion
-NOTICIA4|Cierra la churrería que se hizo famosa por los pedidos de la familia Messi: “Fueron estos do...
-DETALLE4|La dueña del establecimiento, Sofía Snaidero, atribuyó la decisión a los aumentos impositivos, los costos fijos y a la aparición de nuestras ofertas gastronómicas en la zona
+NOTICIA2|El mensaje de Gadi Eisenkot tras anunciar la formación de un nuevo gobierno en Israel
+DETALLE2|El líder de Yashar acusó a Netanyahu de haber buscado usar operaciones militares contra Irán como herramienta política, una acusación formulada tras cuatro semanas de conversaciones para formar un Ejecutivo
+FUENTE2|Infobae Mundo
+NOTICIA3|Gadi Eisenkot anunció que logró formar un nuevo Gobierno en Israel
+DETALLE3|El dirigente de Yashar hizo el anuncio antes de que venciera el plazo otorgado por el presidente Isaac Herzog. El proceso ahora pasa al Parlamento, donde tendrá lugar la votación de investidura en los próximos días
+FUENTE3|Infobae Mundo
+NOTICIA4|Real Madrid se aleja de Barcelona, Mourinho se queja de los árbitros y Elche despidió al DT ...
+DETALLE4|El equipo del DT portugués, que sufrió la expulsión de Tchouaméni en el primer tiempo, empató 1-1 ante Athletic Bilbao y quedó a ocho puntos del líder
 FUENTE4|La Nacion
-NOTICIA5|“Ni soñaba con esto”: invirtió US$200.000 con ocho amigos y recuperó una bodega cerrada de l...
-DETALLE5|Miguel Ángel Delgado había estudiado enología, pero durante décadas trabajó en otras actividades; ya jubilado, se sumó a un proyecto en Darwin, Río Negro, y busca abrirse camino con vinos propios
+NOTICIA5|Hace una semana incendió una escuela y, como tiene 13 años, lo declararon inimputable y lo s...
+DETALLE5|Esta madrugada rompió un vidrio para irrumpir en el establecimiento del norte de Santa Fe, pero sonó la alarma y tuvo que escapar
 FUENTE5|La Nacion
-NOTICIA6|Un dron hutí impactó contra uno de los rascacielos más emblemáticos de Riad y profundiza la ...
-DETALLE6|La Torre Faisaliah fue alcanzada en un ataque reivindicado por los rebeldes respaldados por Irán; no se registraron heridos; la ofensiva se produjo un día después de que amenazaran con atacar el edificio y la sede de Aramco
+NOTICIA6|Cierra la churrería que se hizo famosa por los pedidos de la familia Messi: “Fueron estos do...
+DETALLE6|La dueña del establecimiento, Sofía Snaidero, atribuyó la decisión a los aumentos impositivos, los costos fijos y a la aparición de nuestras ofertas gastronómicas en la zona
 FUENTE6|La Nacion
-NOTICIA7|Comienza a afianzarse un nuevo modelo para la ganadería argentina
-DETALLE7|El consultor Víctor Tonelli sostiene que hay un ciclo de crecimiento de la demanda “como nunca vimos”
+NOTICIA7|“Ni soñaba con esto”: invirtió US$200.000 con ocho amigos y recuperó una bodega cerrada de l...
+DETALLE7|Miguel Ángel Delgado había estudiado enología, pero durante décadas trabajó en otras actividades; ya jubilado, se sumó a un proyecto en Darwin, Río Negro, y busca abrirse camino con vinos propios
 FUENTE7|La Nacion
-NOTICIA8|Tiene 52.000 hectáreas: buscan probar la siembra de cultivos en una de las estancias más luj...
-DETALLE8|El gobierno provincial, que tiene bajo administración diversos campos del empresario condenado, se contactó con la Facultad de Agronomía de la UBA para desarrollar proyectos productivos
+NOTICIA8|Un dron hutí impactó contra uno de los rascacielos más emblemáticos de Riad y profundiza la ...
+DETALLE8|La Torre Faisaliah fue alcanzada en un ataque reivindicado por los rebeldes respaldados por Irán; no se registraron heridos; la ofensiva se produjo un día después de que amenazaran con atacar el edificio y la sede de Aramco
 FUENTE8|La Nacion
-NOTICIA9|El mensaje de Gadi Eisenkot tras anunciar la formación de un nuevo gobierno en Israel
-DETALLE9|El líder de Yashar acusó a Netanyahu de haber buscado usar operaciones militares contra Irán como herramienta política, una acusación formulada tras cuatro semanas de conversaciones para formar un Ejecutivo
-FUENTE9|Infobae Mundo
-NOTICIA10|Marine Le Pen, la invitada estrella de Giorgia Meloni, llama a un renacimiento de Europa
-DETALLE10|La líder de ultraderecha y candidata presidencial francesa desde Roma instó a una alianza de Francia, Italia y España para cambiar a la UE
+NOTICIA9|Comienza a afianzarse un nuevo modelo para la ganadería argentina
+DETALLE9|El consultor Víctor Tonelli sostiene que hay un ciclo de crecimiento de la demanda “como nunca vimos”
+FUENTE9|La Nacion
+NOTICIA10|Tiene 52.000 hectáreas: buscan probar la siembra de cultivos en una de las estancias más luj...
+DETALLE10|El gobierno provincial, que tiene bajo administración diversos campos del empresario condenado, se contactó con la Facultad de Agronomía de la UBA para desarrollar proyectos productivos
 FUENTE10|La Nacion
-NOTICIA11|El partido de Netanyahu acusó a Eisenkot de buscar un gobierno minoritario con sectores “ene...
-DETALLE11|El oficialismo sostuvo que un gobierno de unidad es la única alternativa para proteger al país frente a las amenazas externas y cuestionó la estrategia parlamentaria de la oposición
-FUENTE11|Infobae Mundo
-NOTICIA12|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE12|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
-FUENTE12|La Nacion
-NOTICIA13|El último posteo de Romina, la turista argentina desaparecida y el pedido de su madre
-DETALLE13|Romina Lescano Díaz, de 38 años, fue vista por última vez el 30 de noviembre antes de emprender una caminata en el cerro Calafate; su madre viajó a Santa Cruz para seguir de cerca el operativo de búsqueda
+NOTICIA11|Marine Le Pen, la invitada estrella de Giorgia Meloni, llama a un renacimiento de Europa
+DETALLE11|La líder de ultraderecha y candidata presidencial francesa desde Roma instó a una alianza de Francia, Italia y España para cambiar a la UE
+FUENTE11|La Nacion
+NOTICIA12|El partido de Netanyahu acusó a Eisenkot de buscar un gobierno minoritario con sectores “ene...
+DETALLE12|El oficialismo sostuvo que un gobierno de unidad es la única alternativa para proteger al país frente a las amenazas externas y cuestionó la estrategia parlamentaria de la oposición
+FUENTE12|Infobae Mundo
+NOTICIA13|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE13|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE13|La Nacion
-NOTICIA14|Lanzaron en Mar del Plata un formulario digital para registrar la salida y el regreso de kay...
-DETALLE14|La herramienta busca agilizar la respuesta ante emergencias y reducir los tiempos de búsqueda y rescate durante la temporada 2026/2027
+NOTICIA14|El último posteo de Romina, la turista argentina desaparecida y el pedido de su madre
+DETALLE14|Romina Lescano Díaz, de 38 años, fue vista por última vez el 30 de noviembre antes de emprender una caminata en el cerro Calafate; su madre viajó a Santa Cruz para seguir de cerca el operativo de búsqueda
 FUENTE14|La Nacion
-NOTICIA15|Engañaba a sus víctimas con falsas emergencias para robarles los celulares: lo detuvieron en...
-DETALLE15|El ladrón tiene 23 años y se comprobó que habría protagonizado otro episodio con la misma modalidad, en el que un empleado de una pizzería fue herido con un arma blanca
+NOTICIA15|Lanzaron en Mar del Plata un formulario digital para registrar la salida y el regreso de kay...
+DETALLE15|La herramienta busca agilizar la respuesta ante emergencias y reducir los tiempos de búsqueda y rescate durante la temporada 2026/2027
 FUENTE15|La Nacion
-NOTICIA16|Marcha atrás en Pinamar con la licitación para la venta de churros en la playa para el veran...
-DETALLE16|“Escuchar al sector nos permite buscar la mejor manera de alcanzar un objetivo compartido”, dijo la comuna tras la polémica que se había generado a raíz de la decisión
+NOTICIA16|Engañaba a sus víctimas con falsas emergencias para robarles los celulares: lo detuvieron en...
+DETALLE16|El ladrón tiene 23 años y se comprobó que habría protagonizado otro episodio con la misma modalidad, en el que un empleado de una pizzería fue herido con un arma blanca
 FUENTE16|La Nacion
-NOTICIA17|Israel: el opositor Gadi Eisenkot anunció que tiene los votos para formar gobierno y desplaz...
-DETALLE17|El exjefe militar comunicó al presidente Isaac Herzog que presentará el 38º gobierno ante el Parlamento para su aprobación, tras cerrar acuerdos con varias fuerzas políticas
+NOTICIA17|Marcha atrás en Pinamar con la licitación para la venta de churros en la playa para el veran...
+DETALLE17|“Escuchar al sector nos permite buscar la mejor manera de alcanzar un objetivo compartido”, dijo la comuna tras la polémica que se había generado a raíz de la decisión
 FUENTE17|La Nacion
-NOTICIA18|A casi dos décadas de Superbad, el actor que hizo del joven Seth reveló cuánto dinero recibe...
-DETALLE18|Casey Margolis detalló el monto total acumulado por derechos de emisión y explicó por qué sus ingresos por el filme bajaron con los años
+NOTICIA18|Israel: el opositor Gadi Eisenkot anunció que tiene los votos para formar gobierno y desplaz...
+DETALLE18|El exjefe militar comunicó al presidente Isaac Herzog que presentará el 38º gobierno ante el Parlamento para su aprobación, tras cerrar acuerdos con varias fuerzas políticas
 FUENTE18|La Nacion
-NOTICIA19|Estrés crónico y ataques de pánico: qué señales da el cuerpo en cada caso y por qué es clave...
-DETALLE19|Mario Boskis, médico cardiólogo, advirtió en LN+ de qué manera los procesos terminan generando efectos físicos concretos y recrudecen cuando se hacen sostenidos en el tiempo
+NOTICIA19|A casi dos décadas de Superbad, el actor que hizo del joven Seth reveló cuánto dinero recibe...
+DETALLE19|Casey Margolis detalló el monto total acumulado por derechos de emisión y explicó por qué sus ingresos por el filme bajaron con los años
 FUENTE19|La Nacion
-NOTICIA20|El puente para animales de US$114 millones en California construido sobre una autopista que ...
-DETALLE20|El puente para animales de California abrió sobre la autopista 101 en Los Ángeles, con un costo de 114 millones de dólares y 300.000 carros diarios debajo.
+NOTICIA20|Estrés crónico y ataques de pánico: qué señales da el cuerpo en cada caso y por qué es clave...
+DETALLE20|Mario Boskis, médico cardiólogo, advirtió en LN+ de qué manera los procesos terminan generando efectos físicos concretos y recrudecen cuando se hacen sostenidos en el tiempo
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
