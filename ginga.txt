@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 19:05:33
+ACTUALIZADO|2026-12-06 19:10:51
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|ICE en Florida: Doral podría terminar el acuerdo 287(g) a pesar de no ser “Ciudad Santuario”...
 DETALLE1|La Sección legal que permitiría a Doral poner fin a su acuerdo con el ICE. Un abogado de inmigración explica las herramientas disponibles para rescindir el convenio
 FUENTE1|La Nacion
-NOTICIA2|El misterio de los pictos: por qué tallaban peces en piedra, pero casi no los comían
-DETALLE2|Un análisis de restos óseos realizado por científicos de la Universidad de Aberdeen descubrió que esta antigua civilización escocesa dependía principalmente de recursos terrestres. El hallazgo plantea nuevos interrogantes sobre sus costumbres y creencias
-FUENTE2|Infobae Mundo
-NOTICIA3|Qué señalan los expertos como la principal causa de muerte en menores de cinco años
-DETALLE3|En LN+, Jorge Tartaglione, médico cardiólogo, brindó las claves fundamentales para identificar un atragantamiento y detalló las maniobras de primeros auxilios
-FUENTE3|La Nacion
-NOTICIA4|Seis alimentos que pueden ayudar a mantener el colesterol bajo control
-DETALLE4|Entre las estrategias para atenuar los altos niveles de esta patología, figura la ingesta de ciertos nutrientes; Jorge Tartaglione detalló algunas maneras de lograrlo en su visita a LN+
-FUENTE4|La Nacion
-NOTICIA5|EN VIVO: Isaac Herzog sostuvo que Israel necesita un gobierno “amplio” que represente a todo...
-DETALLE5|El mandatario israelí se refirió a la incertidumbre que atraviesa la sociedad y pidió a los dirigentes políticos priorizar la estabilidad institucional
-FUENTE5|Infobae Mundo
-NOTICIA6|River vs. Independiente, en vivo: hora, TV y formaciones de la semifinal del torneo Clausura
-DETALLE6|Se miden en el Monumental, con arbitraje de Hernán Mastrángelo
+NOTICIA2|Temporal en la costa atlántica y alerta meteorológica por tormentas fuertes en la Ciudad
+DETALLE2|Necochea, Pinamar y otras ciudades al este de la provincia de Buenos Aires experimentaron fuertes fenómenos
+FUENTE2|La Nacion
+NOTICIA3|EN VIVO: Isaac Herzog sostuvo que Israel necesita un gobierno “amplio” que represente a todo...
+DETALLE3|El mandatario israelí se refirió a la incertidumbre que atraviesa la sociedad y pidió a los dirigentes políticos priorizar la estabilidad institucional
+FUENTE3|Infobae Mundo
+NOTICIA4|Gadi Eisenkot, el exjefe del Ejército israelí que busca poner fin a la era de Netanyahu
+DETALLE4|El líder de Yashar consolidó una alianza multipartidista tras semanas de intensas negociaciones, buscando el respaldo legislativo necesario para relevar al actual mandatario
+FUENTE4|Infobae Mundo
+NOTICIA5|River vs. Independiente, en vivo: ya se juega la semifinal del torneo Clausura
+DETALLE5|Se miden en el Monumental, con arbitraje de Hernán Mastrángelo
+FUENTE5|La Nacion
+NOTICIA6|Argentina vs. España, por el Mundial Sub 17: una prueba de fuego en el camino hacia el títul...
+DETALLE6|Se enfrentan este lunes, desde las 13, en busca de un lugar en la semifinal; duelo de candidatos que nunca pudieron consagrarse en la categoría
 FUENTE6|La Nacion
-NOTICIA7|Temporal en la costa atlántica y alerta meteorológica por tormentas fuertes en la Ciudad
-DETALLE7|Necochea, Pinamar y otras ciudades al este de la provincia de Buenos Aires experimentaron fuertes fenómenos
-FUENTE7|La Nacion
-NOTICIA8|Argentina vs. España, por el Mundial Sub 17: una prueba de fuego en el camino hacia el títul...
-DETALLE8|Se enfrentan este lunes, desde las 13, en busca de un lugar en la semifinal; duelo de candidatos que nunca pudieron consagrarse en la categoría
+NOTICIA7|El misterio de los pictos: por qué tallaban peces en piedra, pero casi no los comían
+DETALLE7|Un análisis de restos óseos realizado por científicos de la Universidad de Aberdeen descubrió que esta antigua civilización escocesa dependía principalmente de recursos terrestres. El hallazgo plantea nuevos interrogantes sobre sus costumbres y creencias
+FUENTE7|Infobae Mundo
+NOTICIA8|Malvinas: un exjefe de la Armada de Chile pidió que haya presencia militar durante el viaje ...
+DETALLE8|El excomandante Edmundo González sugirió que debería ser escoltado para que no haya “interferencias”; el navío partirá de Punta Arenas el 17 de diciembre y reactivará la ruta comercial con el archipiélago después de quince años
 FUENTE8|La Nacion
-NOTICIA9|Por primera vez una miniserie argentina fue nominada para los premios de Hollywood en los qu...
-DETALLE9|Mis muertos tristes es candidata a mejor serie extranjera en los galardones de los críticos que se entregarán el 3 de enero; la ceremonia se podrá ver por TNT y HBO Max
+NOTICIA9|Seis alimentos que pueden ayudar a mantener el colesterol bajo control
+DETALLE9|Entre las estrategias para atenuar los altos niveles de esta patología, figura la ingesta de ciertos nutrientes; Jorge Tartaglione detalló algunas maneras de lograrlo en su visita a LN+
 FUENTE9|La Nacion
-NOTICIA10|Renunció el ministro de Trabajo de Bolivia tras llamar “tóxicas y conflictivas” a las mujeres
-DETALLE10|Williams Bascopé dejó su cargo luego de una fuerte ola de críticas por declaraciones realizadas durante un acto homenaje contra la violencia de género
+NOTICIA10|Qué señalan los expertos como la principal causa de muerte en menores de cinco años
+DETALLE10|En LN+, Jorge Tartaglione, médico cardiólogo, brindó las claves fundamentales para identificar un atragantamiento y detalló las maniobras de primeros auxilios
 FUENTE10|La Nacion
-NOTICIA11|Argentina vs. España: cuándo juegan los cuartos de final del Mundial Sub 17 2026
-DETALLE11|El encuentro entre el seleccionado albiceleste y la Roja se disputa en la cancha 2 del complejo Aspire Zone de Doha, con arbitraje del mexicano Ismael López Peñuelas
+NOTICIA11|Por primera vez una miniserie argentina fue nominada para los premios de Hollywood en los qu...
+DETALLE11|Mis muertos tristes es candidata a mejor serie extranjera en los galardones de los críticos que se entregarán el 3 de enero; la ceremonia se podrá ver por TNT y HBO Max
 FUENTE11|La Nacion
-NOTICIA12|Cayó una avioneta al mar frente a las costas de Galicia: buscan a tres personas
-DETALLE12|La aeronave pertenecía a la escuela de vuelo portuguesa Nortávia, aunque, según los medios locales, llevaba matrícula española; viajaban un tripulante y dos pasajeros en el marco de un viaje recreativo
+NOTICIA12|Renunció el ministro de Trabajo de Bolivia tras llamar “tóxicas y conflictivas” a las mujeres
+DETALLE12|Williams Bascopé dejó su cargo luego de una fuerte ola de críticas por declaraciones realizadas durante un acto homenaje contra la violencia de género
 FUENTE12|La Nacion
-NOTICIA13|Israel anunció que mató al jefe militar de Hamas, Nafez Sabih, en Gaza
-DETALLE13|El primer ministro israelí, Benjamin Netanyahu, y el ministro de Defensa, Israel Katz, confirmaron que la operación tenía como objetivo eliminar al líder terrorista
+NOTICIA13|Argentina vs. España: cuándo juegan los cuartos de final del Mundial Sub 17 2026
+DETALLE13|El encuentro entre el seleccionado albiceleste y la Roja se disputa en la cancha 2 del complejo Aspire Zone de Doha, con arbitraje del mexicano Ismael López Peñuelas
 FUENTE13|La Nacion
-NOTICIA14|Pelea por un negocio multimillonario: Mercado Pago vs. los bancos por las cuentas sueldo
-DETALLE14|-El BCRA le otorgó a Mercado Pago su primera licencia bancaria en la región. La puesta en marcha podría demorar entre 9 y 12 meses.Según la compañía, ocho de cada diez adultos argentinos usan la app todos los meses. Los bancos temen que capte sueldos y jubilaciones, un negocio de US$ 16.500 millones al mes.
-FUENTE14|Clarin
-NOTICIA15|El Flaco López, otra vez campeón con Palmeiras: gol, un corte en la cabeza y un nuevo título...
-DETALLE15|El delantero argentino, que lució su pelo platinado, abrió de penal el camino hacia el triunfo por 2-1 ante Gremio en la final de la Copa de Brasil.El equipo de Abel Ferreira consiguió el trofeo por quinta vez en su historia y coronó una temporada con dos grandes conquistas.
-FUENTE15|Clarin
-NOTICIA16|Chuck Schumer anunció que no buscará la reelección y dejará el Senado en 2029
-DETALLE16|El histórico jefe de los demócratas en la Cámara alta completará su mandato después de más de cinco décadas en la política
-FUENTE16|La Nacion
-NOTICIA17|Gustavo Dudamel, sobre Nueva York y su cultura: “Sientes que todo está en la atmósfera y pue...
-DETALLE17|Gustavo Dudamel reflexiona sobre la cultura de Nueva York y su llegada a la Filarmónica. “Aquí sientes que toda la historia está viva en la atmósfera”, afirma
-FUENTE17|La Nacion
-NOTICIA18|Marcha atrás en Pinamar con la licitación para la venta de churros en la playa para el veran...
-DETALLE18|“Escuchar al sector nos permite buscar la mejor manera de alcanzar un objetivo compartido”, dijo la comuna tras la polémica que se había generado a raíz de la decisión
+NOTICIA14|Cayó una avioneta al mar frente a las costas de Galicia: buscan a tres personas
+DETALLE14|La aeronave pertenecía a la escuela de vuelo portuguesa Nortávia, aunque, según los medios locales, llevaba matrícula española; viajaban un tripulante y dos pasajeros en el marco de un viaje recreativo
+FUENTE14|La Nacion
+NOTICIA15|Israel anunció que mató al jefe militar de Hamas, Nafez Sabih, en Gaza
+DETALLE15|El primer ministro israelí, Benjamin Netanyahu, y el ministro de Defensa, Israel Katz, confirmaron que la operación tenía como objetivo eliminar al líder terrorista
+FUENTE15|La Nacion
+NOTICIA16|Pelea por un negocio multimillonario: Mercado Pago vs. los bancos por las cuentas sueldo
+DETALLE16|-El BCRA le otorgó a Mercado Pago su primera licencia bancaria en la región. La puesta en marcha podría demorar entre 9 y 12 meses.Según la compañía, ocho de cada diez adultos argentinos usan la app todos los meses. Los bancos temen que capte sueldos y jubilaciones, un negocio de US$ 16.500 millones al mes.
+FUENTE16|Clarin
+NOTICIA17|El Flaco López, otra vez campeón con Palmeiras: gol, un corte en la cabeza y un nuevo título...
+DETALLE17|El delantero argentino, que lució su pelo platinado, abrió de penal el camino hacia el triunfo por 2-1 ante Gremio en la final de la Copa de Brasil.El equipo de Abel Ferreira consiguió el trofeo por quinta vez en su historia y coronó una temporada con dos grandes conquistas.
+FUENTE17|Clarin
+NOTICIA18|Chuck Schumer anunció que no buscará la reelección y dejará el Senado en 2029
+DETALLE18|El histórico jefe de los demócratas en la Cámara alta completará su mandato después de más de cinco décadas en la política
 FUENTE18|La Nacion
-NOTICIA19|Estados Unidos admitió que el caza F-16 derribado en Ormuz fue atacado por error por sus pro...
-DETALLE19|El Comando Central dijo que el piloto "realizó una eyección de emergencia debido a una identificación de objetivo incorrecta" de otro avión.Explicaron que el operativo se hizo en medio de amenazas de drones de Irán.
-FUENTE19|Clarin
-NOTICIA20|Cómo son los inviernos en Nueva Jersey, a cuánto llega la ola de frío y cuántas pulgadas de ...
-DETALLE20|Nueva Jersey tiene inviernos fríos pero muy variables de un año a otro, con diferencias marcadas entre el norte y el sur. La mayor parte de la nieve cae entre mediados de noviembre y mediados de abril.
+NOTICIA19|Gustavo Dudamel, sobre Nueva York y su cultura: “Sientes que todo está en la atmósfera y pue...
+DETALLE19|Gustavo Dudamel reflexiona sobre la cultura de Nueva York y su llegada a la Filarmónica. “Aquí sientes que toda la historia está viva en la atmósfera”, afirma
+FUENTE19|La Nacion
+NOTICIA20|Marcha atrás en Pinamar con la licitación para la venta de churros en la playa para el veran...
+DETALLE20|“Escuchar al sector nos permite buscar la mejor manera de alcanzar un objetivo compartido”, dijo la comuna tras la polémica que se había generado a raíz de la decisión
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
