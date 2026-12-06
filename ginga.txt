@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 10:31:02
+ACTUALIZADO|2026-12-06 10:35:35
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Anses: cuándo cobro en diciembre 2026 según el número de DNI
-DETALLE1|El organismo previsional dio a conocer su esquema de pagos del mes, con la exclusión de los días feriados; cuándo se acredita cada prestación
+NOTICIA1|Cuánto cuesta el pan dulce de Artiaga, uno de los más emblemáticos de Buenos Aires
+DETALLE1|La panadería porteña ofrece a la venta sus productos tradicionales para la Navidad con diferentes precios y sabores; en diálogo con LA NACION, su dueño dio detalles
 FUENTE1|La Nacion
-NOTICIA2|Calendario AUH de Anses: cuándo se cobra la Asignación Universal por Hijo en diciembre 2026
-DETALLE2|Ya se puede consultar el esquema de pagos y las cifras para el último mes del año, según la terminación del DNI; este mes, el incremento en la prestación es del 2,17%
+NOTICIA2|Del aula a los boxes: así se prepara la primera escuela porteña que formará técnicos para au...
+DETALLE2|Ubicada en Monte Castro, comenzará a dictar la especialidad en MotorSport orientada a formar profesionales para la industria deportiva; el primer curso tendrá 33 estudiantes
 FUENTE2|La Nacion
-NOTICIA3|Pensiones no Contributivas: cuándo se cobra en diciembre de 2026 según el calendario de pago...
-DETALLE3|El organismo previsional dio a conocer el cronograma del mes; de cuánto es el aumento para esta prestación
+NOTICIA3|Anses: cuándo cobro en diciembre 2026 según el número de DNI
+DETALLE3|El organismo previsional dio a conocer su esquema de pagos del mes, con la exclusión de los días feriados; cuándo se acredita cada prestación
 FUENTE3|La Nacion
-NOTICIA4|El Gobierno oficializó un monto adicional: de cuánto es la Tarjeta Alimentar en diciembre 20...
-DETALLE4|Por única vez, en el último mes del año se añade un complemento adicional extraordinario, según la conformación del grupo familiar
+NOTICIA4|Calendario AUH de Anses: cuándo se cobra la Asignación Universal por Hijo en diciembre 2026
+DETALLE4|Ya se puede consultar el esquema de pagos y las cifras para el último mes del año, según la terminación del DNI; este mes, el incremento en la prestación es del 2,17%
 FUENTE4|La Nacion
-NOTICIA5|A cuánto llega la jubilación mínima en diciembre de 2026
-DETALLE5|Los haberes previsionales se ajustan en un 2,17%; cuál es la cifra final con la segunda cuota del aguinaldo
+NOTICIA5|Pensiones no Contributivas: cuándo se cobra en diciembre de 2026 según el calendario de pago...
+DETALLE5|El organismo previsional dio a conocer el cronograma del mes; de cuánto es el aumento para esta prestación
 FUENTE5|La Nacion
-NOTICIA6|SUAF de Anses: el monto de las asignaciones familiares en diciembre de 2026
-DETALLE6|Los titulares de esta prestación tienen un aumento del 2,17%; cuál es la cifra que se acredita en el último mes del año
+NOTICIA6|El Gobierno oficializó un monto adicional: de cuánto es la Tarjeta Alimentar en diciembre 20...
+DETALLE6|Por única vez, en el último mes del año se añade un complemento adicional extraordinario, según la conformación del grupo familiar
 FUENTE6|La Nacion
-NOTICIA7|Pagos Anses: a cuánto llega la PUAM en diciembre de 2026 con el aumento, el bono confirmado ...
-DETALLE7|Los haberes tienen una suba del 2,17%; cuáles son los valores exactos para este mes, junto al bono y la segunda cuota del aguinaldo
+NOTICIA7|A cuánto llega la jubilación mínima en diciembre de 2026
+DETALLE7|Los haberes previsionales se ajustan en un 2,17%; cuál es la cifra final con la segunda cuota del aguinaldo
 FUENTE7|La Nacion
-NOTICIA8|PNC de Anses: cuál es el monto de las Pensiones No Contributivas en diciembre de 2026 con el...
-DETALLE8|Las pensiones aumentan un 2,17%; cuáles son las cifras con el bono y la segunda cuota del aguinaldo
+NOTICIA8|SUAF de Anses: el monto de las asignaciones familiares en diciembre de 2026
+DETALLE8|Los titulares de esta prestación tienen un aumento del 2,17%; cuál es la cifra que se acredita en el último mes del año
 FUENTE8|La Nacion
-NOTICIA9|Monto de la Asignación Universal por Hijo: de cuánto es la AUH en diciembre 2026, con el aum...
-DETALLE9|Este mes, el incremento en la prestación es del 2,17%, cuáles son los nuevos valores, según el caso
+NOTICIA9|Pagos Anses: a cuánto llega la PUAM en diciembre de 2026 con el aumento, el bono confirmado ...
+DETALLE9|Los haberes tienen una suba del 2,17%; cuáles son los valores exactos para este mes, junto al bono y la segunda cuota del aguinaldo
 FUENTE9|La Nacion
-NOTICIA10|Jubilaciones de Anses: cuánto cobro en diciembre 2026 con el aumento, el bono y el aguinaldo
-DETALLE10|Para la actualización de haberes se toma el 2,17%, del último índice de inflación que publicó el Indec; cuáles son las cifras para el último mes del año
+NOTICIA10|PNC de Anses: cuál es el monto de las Pensiones No Contributivas en diciembre de 2026 con el...
+DETALLE10|Las pensiones aumentan un 2,17%; cuáles son las cifras con el bono y la segunda cuota del aguinaldo
 FUENTE10|La Nacion
-NOTICIA11|Cuándo cobro Anses: el calendario completo de diciembre 2026
-DETALLE11|El organismo nacional difundió el cronograma de pagos de todas las prestaciones sociales del último mes del año, según la terminación del DNI
+NOTICIA11|Monto de la Asignación Universal por Hijo: de cuánto es la AUH en diciembre 2026, con el aum...
+DETALLE11|Este mes, el incremento en la prestación es del 2,17%, cuáles son los nuevos valores, según el caso
 FUENTE11|La Nacion
-NOTICIA12|Cuándo es el Año Nuevo Chino 2027: el animal y su significado
-DETALLE12|El próximo 6 de febrero comenzará un nuevo ciclo en el calendario lunisolar; las características del animal que protagonizará el ciclo
+NOTICIA12|Jubilaciones de Anses: cuánto cobro en diciembre 2026 con el aumento, el bono y el aguinaldo
+DETALLE12|Para la actualización de haberes se toma el 2,17%, del último índice de inflación que publicó el Indec; cuáles son las cifras para el último mes del año
 FUENTE12|La Nacion
-NOTICIA13|Paritaria: cuánto gana el personal de la Gendarmería Nacional Argentina en diciembre de 2026...
-DETALLE13|Los gendarmes reciben un incremento salarial, que se suma a la liquidación del aguinaldo; cuáles son lo valores con el aumento confirmado
+NOTICIA13|Cuándo cobro Anses: el calendario completo de diciembre 2026
+DETALLE13|El organismo nacional difundió el cronograma de pagos de todas las prestaciones sociales del último mes del año, según la terminación del DNI
 FUENTE13|La Nacion
-NOTICIA14|La hora de limpieza en el servicio doméstico en diciembre 2026: cuánto cobran, quiénes recib...
-DETALLE14|Los salarios se ajustan en un 1,6% para todas las categorías; cuál es la fecha límite para la liquidación del SAC
+NOTICIA14|Cuándo es el Año Nuevo Chino 2027: el animal y su significado
+DETALLE14|El próximo 6 de febrero comenzará un nuevo ciclo en el calendario lunisolar; las características del animal que protagonizará el ciclo
 FUENTE14|La Nacion
-NOTICIA15|Paritarias con aumento: cuánto cobran los empleados de comercio en diciembre de 2026 con el ...
-DETALLE15|Este mes rige un aumento del 1,9%; cuáles son las cifras finales para cada categoría de trabajador
+NOTICIA15|Paritaria: cuánto gana el personal de la Gendarmería Nacional Argentina en diciembre de 2026...
+DETALLE15|Los gendarmes reciben un incremento salarial, que se suma a la liquidación del aguinaldo; cuáles son lo valores con el aumento confirmado
 FUENTE15|La Nacion
-NOTICIA16|Fecha y hora: cuándo es el solsticio de verano 2026 en la Argentina
-DETALLE16|El Servicio de Hidrografía Naval ya confirmó el momento exacto que dará inicio a la estación más calurosa de todas
+NOTICIA16|La hora de limpieza en el servicio doméstico en diciembre 2026: cuánto cobran, quiénes recib...
+DETALLE16|Los salarios se ajustan en un 1,6% para todas las categorías; cuál es la fecha límite para la liquidación del SAC
 FUENTE16|La Nacion
-NOTICIA17|Cuándo empieza el verano 2026 en la Argentina
-DETALLE17|El Servicio Hidrográfico Nacional (SHN) confirmó la fecha de la estación del año marcada por las altas temperaturas
+NOTICIA17|Paritarias con aumento: cuánto cobran los empleados de comercio en diciembre de 2026 con el ...
+DETALLE17|Este mes rige un aumento del 1,9%; cuáles son las cifras finales para cada categoría de trabajador
 FUENTE17|La Nacion
-NOTICIA18|Fin de semana extralargo: cuándo son los feriados de Carnaval 2027 en la Argentina
-DETALLE18|La celebración genera un fin de semana extendido de cuatro días; cuál es la fecha exacta y cuál es el motivo por el que puede cambiar de mes
+NOTICIA18|Fecha y hora: cuándo es el solsticio de verano 2026 en la Argentina
+DETALLE18|El Servicio de Hidrografía Naval ya confirmó el momento exacto que dará inicio a la estación más calurosa de todas
 FUENTE18|La Nacion
-NOTICIA19|Calendario electoral 2027: fecha confirmada para votar presidente en la Argentina
-DETALLE19|El próximo año conovocará a los argentinos nuevamente a las urnas; qué cargos se eligen y cómo se votará en los comicios
+NOTICIA19|Cuándo empieza el verano 2026 en la Argentina
+DETALLE19|El Servicio Hidrográfico Nacional (SHN) confirmó la fecha de la estación del año marcada por las altas temperaturas
 FUENTE19|La Nacion
-NOTICIA20|Cómo se arma el pesebre para el arbolito de Navidad en la Argentina 2026: elementos claves y...
-DETALLE20|Cada 8 de diciembre se arma el árbol de Navidad, que va acompañado de un pesebre; este elemento central de la Nochebuena es una tradición originaria del siglo XIII
+NOTICIA20|Fin de semana extralargo: cuándo son los feriados de Carnaval 2027 en la Argentina
+DETALLE20|La celebración genera un fin de semana extendido de cuatro días; cuál es la fecha exacta y cuál es el motivo por el que puede cambiar de mes
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
