@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 16:20:45
+ACTUALIZADO|2026-12-06 16:25:35
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Cayó una avioneta al mar frente a las costas de Galicia: buscan a tres personas
-DETALLE1|La aeronave pertenecía a la escuela de vuelo portuguesa Nortávia; viajaban un tripulante y dos pasajeros en el marco de un viaje recreativo
+NOTICIA1|Julián Santero, el bicampeón de Turismo Carretera que hizo historia con la primera corona pa...
+DETALLE1|El mendocino se consagró en el autódromo Roberto Mouras, de La Plata, con la marca alemana, que debutaba en la categoría
 FUENTE1|La Nacion
-NOTICIA2|Cierra la churrería que se hizo famosa por los pedidos de la familia Messi: “Fueron estos do...
-DETALLE2|La dueña del establecimiento, Sofía Snaidero, atribuyó la decisión a los aumentos impositivos, los costos fijos y a la aparición de nuestras ofertas gastronómicas en la zona
+NOTICIA2|Cayó una avioneta al mar frente a las costas de Galicia: buscan a tres personas
+DETALLE2|La aeronave pertenecía a la escuela de vuelo portuguesa Nortávia, aunque, según los medios locales, llevaba matrícula española; viajaban un tripulante y dos pasajeros en el marco de un viaje recreativo
 FUENTE2|La Nacion
-NOTICIA3|Por dónde pasan River e Independiente y qué canal lo transmite en vivo
-DETALLE3|El partido de semifinales del Torneo Clausura se disputa este domingo a las 19 en el estadio Monumental con arbitraje de Hernán Mastrángelo
+NOTICIA3|Cierra la churrería que se hizo famosa por los pedidos de la familia Messi: “Fueron estos do...
+DETALLE3|La dueña del establecimiento, Sofía Snaidero, atribuyó la decisión a los aumentos impositivos, los costos fijos y a la aparición de nuestras ofertas gastronómicas en la zona
 FUENTE3|La Nacion
-NOTICIA4|Un funcionario municipal rescató a un perro que se cayó al mar y el animal le arrancó un ped...
-DETALLE4|El hecho ocurrió en la ciudad patagónica de Comodoro Rivadavia, en Chubut; el intendente destacó su “valentía”; todos quedaron fuera de peligro
+NOTICIA4|Por dónde pasan River e Independiente y qué canal lo transmite en vivo
+DETALLE4|El partido de semifinales del Torneo Clausura se disputa este domingo a las 19 en el estadio Monumental con arbitraje de Hernán Mastrángelo
 FUENTE4|La Nacion
-NOTICIA5|“La tormenta perfecta”: la advertencia de Jorge Tartaglione, médico, sobre el alto riesgo de...
-DETALLE5|Advirtió en LN+ que la combinación de lluvias, calor y acumulación de agua favorece la proliferación del mosquito que transmite el dengue; explicó los síntomas y las medidas de prevención que deben reforzarse
+NOTICIA5|Un funcionario municipal rescató a un perro que se cayó al mar y el animal le arrancó un ped...
+DETALLE5|El hecho ocurrió en la ciudad patagónica de Comodoro Rivadavia, en Chubut; el intendente destacó su “valentía”; todos quedaron fuera de peligro
 FUENTE5|La Nacion
-NOTICIA6|Marine Le Pen llamó a Italia, Francia y España a reformar la UE y anunció un "segundo Renaci...
-DETALLE6|La líder de la Agrupación Nacional francesa lanzó una dura crítica al bloque comunitario durante su discurso en el foro Atreju de Roma, ante la presencia de la primera ministra italiana Giorgia Meloni en primera fila
-FUENTE6|Infobae Mundo
-NOTICIA7|Milo J anunció su llegada al estadio de River: cuándo será el show y cómo conseguir las entr...
-DETALLE7|Tras despedir el año ante 51.000 personas en el estadio Mario Alberto Kempes de Córdoba, el cantante confirmó que en 2027 realizará el show más importante de su carrera
-FUENTE7|La Nacion
-NOTICIA8|La economía, el desafío titánico que enfrenta Venezuela
-DETALLE8|Las expectativas de cambio político y económico crecen ante una eventual transición, pero todavía no se traducen en mejoras concretas para una población que enfrenta los efectos de años de chavismo
+NOTICIA6|“La tormenta perfecta”: la advertencia de Jorge Tartaglione, médico, sobre el alto riesgo de...
+DETALLE6|Advirtió en LN+ que la combinación de lluvias, calor y acumulación de agua favorece la proliferación del mosquito que transmite el dengue; explicó los síntomas y las medidas de prevención que deben reforzarse
+FUENTE6|La Nacion
+NOTICIA7|Marine Le Pen llamó a Italia, Francia y España a reformar la UE y anunció un "segundo Renaci...
+DETALLE7|La líder de la Agrupación Nacional francesa lanzó una dura crítica al bloque comunitario durante su discurso en el foro Atreju de Roma, ante la presencia de la primera ministra italiana Giorgia Meloni en primera fila
+FUENTE7|Infobae Mundo
+NOTICIA8|Milo J anunció su llegada al estadio de River: cuándo será el show y cómo conseguir las entr...
+DETALLE8|Tras despedir el año ante 51.000 personas en el estadio Mario Alberto Kempes de Córdoba, el cantante confirmó que en 2027 realizará el show más importante de su carrera
 FUENTE8|La Nacion
-NOTICIA9|Desesperada búsqueda en España: cayó una avioneta al mar frente a Galicia con tres personas ...
-DETALLE9|El bimotor Tecnam había despegado desde la ciudad portuguesa de Oporto hacia la española de Vigo y perdió contacto en el trayecto de regreso sobre la localidad de Oya.Un helicóptero de la guardia costera divisó posibles restos del fuselaje a cinco millas de la costa, cerca del límite con Portugal.
-FUENTE9|Clarin
-NOTICIA10|Celebramos vivir más, pero ¿Quién paga los cuidados?
-DETALLE10|Unos ocho millones de personas de 65 años o más necesitan ayuda para realizar actividades cotidianas en la región. Para 2050, serán aproximadamente 23 millones.
+NOTICIA9|La economía, el desafío titánico que enfrenta Venezuela
+DETALLE9|Las expectativas de cambio político y económico crecen ante una eventual transición, pero todavía no se traducen en mejoras concretas para una población que enfrenta los efectos de años de chavismo
+FUENTE9|La Nacion
+NOTICIA10|Desesperada búsqueda en España: cayó una avioneta al mar frente a Galicia con tres personas ...
+DETALLE10|El bimotor Tecnam había despegado desde la ciudad portuguesa de Oporto hacia la española de Vigo y perdió contacto en el trayecto de regreso sobre la localidad de Oya.Un helicóptero de la guardia costera divisó posibles restos del fuselaje a cinco millas de la costa, cerca del límite con Portugal.
 FUENTE10|Clarin
-NOTICIA11|Vacaciones en Brasil 2027: cuánto cuesta alquilar una reposera y una sombrilla en la playa y...
-DETALLE11|A continuación, los importes de los diferentes servicios que se ofrecen en las principales playas del país vecino
-FUENTE11|La Nacion
-NOTICIA12|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
-DETALLE12|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña
+NOTICIA11|Celebramos vivir más, pero ¿Quién paga los cuidados?
+DETALLE11|Unos ocho millones de personas de 65 años o más necesitan ayuda para realizar actividades cotidianas en la región. Para 2050, serán aproximadamente 23 millones.
+FUENTE11|Clarin
+NOTICIA12|Vacaciones en Brasil 2027: cuánto cuesta alquilar una reposera y una sombrilla en la playa y...
+DETALLE12|A continuación, los importes de los diferentes servicios que se ofrecen en las principales playas del país vecino
 FUENTE12|La Nacion
-NOTICIA13|Argentina vs. España, por el Mundial Sub 17: cuándo juegan, a qué hora y dónde ver en vivo l...
-DETALLE13|La Selección de Diego Placente se enfrenta al equipo más goleador del torneo después de eliminar a México y Croacia.Todo lo que hay que saber sobre el partido en Qatar y el camino hacia la final.
-FUENTE13|Clarin
-NOTICIA14|Hipocresía, fariseísmo y cultura cívica
-DETALLE14|El solo respeto a la ley no alcanza para hablar de cultura cívica. Importan además la tolerancia, el respeto y el cuidado por lo público
+NOTICIA13|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
+DETALLE13|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña
+FUENTE13|La Nacion
+NOTICIA14|Argentina vs. España, por el Mundial Sub 17: cuándo juegan, a qué hora y dónde ver en vivo l...
+DETALLE14|La Selección de Diego Placente se enfrenta al equipo más goleador del torneo después de eliminar a México y Croacia.Todo lo que hay que saber sobre el partido en Qatar y el camino hacia la final.
 FUENTE14|Clarin
-NOTICIA15|Max Verstappen firmó un triunfo épico en Abu Dhabi para despedir a su amigo y también homena...
-DETALLE15|El neerlandés se impuso con maniobras de fantasía en la última carrera del año, en Yas Marina; cierre de ciclo junto al ingeniero Lambiase y honró a Johan Geenen
-FUENTE15|La Nacion
-NOTICIA16|Horóscopo: cómo será tu semana del 6 al 12 de diciembre de 2026
-DETALLE16|Las predicciones de Kirón sobre el amor, el dinero y la suerte
+NOTICIA15|Hipocresía, fariseísmo y cultura cívica
+DETALLE15|El solo respeto a la ley no alcanza para hablar de cultura cívica. Importan además la tolerancia, el respeto y el cuidado por lo público
+FUENTE15|Clarin
+NOTICIA16|Max Verstappen firmó un triunfo épico en Abu Dhabi para despedir a su amigo y también homena...
+DETALLE16|El neerlandés se impuso con maniobras de fantasía en la última carrera del año, en Yas Marina; cierre de ciclo junto al ingeniero Lambiase y honró a Johan Geenen
 FUENTE16|La Nacion
-NOTICIA17|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
-DETALLE17|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
+NOTICIA17|Horóscopo: cómo será tu semana del 6 al 12 de diciembre de 2026
+DETALLE17|Las predicciones de Kirón sobre el amor, el dinero y la suerte
 FUENTE17|La Nacion
-NOTICIA18|El dilema de Trump: cómo frenar a China
-DETALLE18|Un sector sostiene que es necesario cerrar el acceso chino a los procesadores que Nvidia fabrica; otro sector alerta y enarbola un argumento no menor: sin esa importación Pekín acelerará la innovación local.
-FUENTE18|Clarin
-NOTICIA19|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE19|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
-FUENTE19|La Nacion
-NOTICIA20|El lamento y la reacción de Franco Colapinto en su cierre de temporada de Fórmula 1 en Abu D...
-DETALLE20|Tras perder cuatro posiciones en la salida y quedar atrapado en el tráfico, el piloto argentino construyó la remontada: finalizó 11° en la carrera y 12° en el campeonato
+NOTICIA18|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
+DETALLE18|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
+FUENTE18|La Nacion
+NOTICIA19|El dilema de Trump: cómo frenar a China
+DETALLE19|Un sector sostiene que es necesario cerrar el acceso chino a los procesadores que Nvidia fabrica; otro sector alerta y enarbola un argumento no menor: sin esa importación Pekín acelerará la innovación local.
+FUENTE19|Clarin
+NOTICIA20|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE20|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
