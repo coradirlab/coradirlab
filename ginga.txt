@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 18:40:43
+ACTUALIZADO|2026-12-06 18:45:47
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|ICE en Florida: Doral podría terminar el acuerdo 287(g) a pesar de no ser “Ciudad Santuario”...
 DETALLE1|La Sección legal que permitiría a Doral poner fin a su acuerdo con el ICE. Un abogado de inmigración explica las herramientas disponibles para rescindir el convenio
 FUENTE1|La Nacion
-NOTICIA2|Temporal en la costa atlántica y alerta meteorológica por tormentas fuertes en la Ciudad
-DETALLE2|Necochea, Pinamar y otras ciudades al este de la provincia de Buenos Aires experimentaron fuertes fenómenos
+NOTICIA2|Argentina vs. España: cuándo juegan los cuartos de final del Mundial Sub 17 2026
+DETALLE2|El encuentro entre el seleccionado albiceleste y la Roja se disputa en la cancha 2 del complejo Aspire Zone de Doha, con arbitraje del mexicano Ismael López Peñuelas
 FUENTE2|La Nacion
-NOTICIA3|EN VIVO: Isaac Herzog pidió a Gadi Eisenkot formar un gobierno amplio en Israel que represen...
-DETALLE3|El mandatario israelí se refirió a la incertidumbre que atraviesa la sociedad y pidió a los dirigentes políticos priorizar la estabilidad institucional
-FUENTE3|Infobae Mundo
-NOTICIA4|River vs. Independiente, en vivo: hora, TV y formaciones de la semifinal del torneo Clausura
-DETALLE4|Se miden en el Monumental, con arbitraje de Hernán Mastrángelo
+NOTICIA3|Cayó una avioneta al mar frente a las costas de Galicia: buscan a tres personas
+DETALLE3|La aeronave pertenecía a la escuela de vuelo portuguesa Nortávia, aunque, según los medios locales, llevaba matrícula española; viajaban un tripulante y dos pasajeros en el marco de un viaje recreativo
+FUENTE3|La Nacion
+NOTICIA4|Temporal en la costa atlántica y alerta meteorológica por tormentas fuertes en la Ciudad
+DETALLE4|Necochea, Pinamar y otras ciudades al este de la provincia de Buenos Aires experimentaron fuertes fenómenos
 FUENTE4|La Nacion
-NOTICIA5|Chuck Schumer anunció que no buscará la reelección y dejará el Senado en 2029
-DETALLE5|El histórico jefe de los demócratas en la Cámara alta completará su mandato después de más de cinco décadas en la política
-FUENTE5|La Nacion
-NOTICIA6|Gustavo Dudamel, sobre Nueva York y su cultura: “Sientes que todo está en la atmósfera y pue...
-DETALLE6|Gustavo Dudamel reflexiona sobre la cultura de Nueva York y su llegada a la Filarmónica. “Aquí sientes que toda la historia está viva en la atmósfera”, afirma
+NOTICIA5|EN VIVO: Isaac Herzog sostuvo que Israel necesita un gobierno “amplio” que represente a todo...
+DETALLE5|El mandatario israelí se refirió a la incertidumbre que atraviesa la sociedad y pidió a los dirigentes políticos priorizar la estabilidad institucional
+FUENTE5|Infobae Mundo
+NOTICIA6|River vs. Independiente, en vivo: hora, TV y formaciones de la semifinal del torneo Clausura
+DETALLE6|Se miden en el Monumental, con arbitraje de Hernán Mastrángelo
 FUENTE6|La Nacion
-NOTICIA7|Marcha atrás en Pinamar con la licitación para la venta de churros en la playa para el veran...
-DETALLE7|“Escuchar al sector nos permite buscar la mejor manera de alcanzar un objetivo compartido”, dijo la comuna tras la polémica que se había generado a raíz de la decisión
+NOTICIA7|Israel anunció que mató al jefe militar de Hamas, Nafez Sabih, en Gaza
+DETALLE7|El primer ministro israelí, Benjamin Netanyahu, y el ministro de Defensa, Israel Katz, confirmaron que la operación tenía como objetivo eliminar al líder terrorista
 FUENTE7|La Nacion
-NOTICIA8|Cómo son los inviernos en Nueva Jersey, a cuánto llega la ola de frío y cuántas pulgadas de ...
-DETALLE8|Nueva Jersey tiene inviernos fríos pero muy variables de un año a otro, con diferencias marcadas entre el norte y el sur. La mayor parte de la nieve cae entre mediados de noviembre y mediados de abril.
+NOTICIA8|Chuck Schumer anunció que no buscará la reelección y dejará el Senado en 2029
+DETALLE8|El histórico jefe de los demócratas en la Cámara alta completará su mandato después de más de cinco décadas en la política
 FUENTE8|La Nacion
-NOTICIA9|Polonia movilizó sus cazas por cuarta vez en seis días ante la presencia de un avión espía r...
-DETALLE9|El aparato de reconocimiento no entró en el espacio aéreo polaco. Varsovia acusa a Moscú de poner a prueba las defensas de la OTAN con vuelos que se repiten desde marzo, muchos de ellos sin transpondedor ni plan de vuelo
-FUENTE9|Infobae Mundo
-NOTICIA10|Horóscopo: cómo será tu semana del 6 al 12 de diciembre de 2026
-DETALLE10|Las predicciones de Kirón sobre el amor, el dinero y la suerte
+NOTICIA9|Gustavo Dudamel, sobre Nueva York y su cultura: “Sientes que todo está en la atmósfera y pue...
+DETALLE9|Gustavo Dudamel reflexiona sobre la cultura de Nueva York y su llegada a la Filarmónica. “Aquí sientes que toda la historia está viva en la atmósfera”, afirma
+FUENTE9|La Nacion
+NOTICIA10|Marcha atrás en Pinamar con la licitación para la venta de churros en la playa para el veran...
+DETALLE10|“Escuchar al sector nos permite buscar la mejor manera de alcanzar un objetivo compartido”, dijo la comuna tras la polémica que se había generado a raíz de la decisión
 FUENTE10|La Nacion
-NOTICIA11|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
-DETALLE11|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
+NOTICIA11|Cómo son los inviernos en Nueva Jersey, a cuánto llega la ola de frío y cuántas pulgadas de ...
+DETALLE11|Nueva Jersey tiene inviernos fríos pero muy variables de un año a otro, con diferencias marcadas entre el norte y el sur. La mayor parte de la nieve cae entre mediados de noviembre y mediados de abril.
 FUENTE11|La Nacion
-NOTICIA12|Sofía Gonet creyó estar en medio de un tiroteo durante una producción de fotos en Recoleta: ...
-DETALLE12|La influencer dijo que había vivido un episodio de inseguridad en ese barrio porteño y decidió contar su versión de los hechos; “no hubo disparos ni se secuestraron armas de fuego”, resaltaron las fuentes policiales consultadas por LA NACION
-FUENTE12|La Nacion
-NOTICIA13|La nueva geografía de los ingresos: nueve provincias ganan y el resto no recupera el nivel d...
-DETALLE13|Neuquén, San Juan y Río Negro encabezan el mapa de los distritos que lograron mejorar los ingresos de sus habitantes y en el otro extremo aparecen Misiones, Santa Cruz y Entre Ríos; Buenos Aires y Córdoba están entre las perdedoras
+NOTICIA12|Polonia movilizó sus cazas por cuarta vez en seis días ante la presencia de un avión espía r...
+DETALLE12|El aparato de reconocimiento no entró en el espacio aéreo polaco. Varsovia acusa a Moscú de poner a prueba las defensas de la OTAN con vuelos que se repiten desde marzo, muchos de ellos sin transpondedor ni plan de vuelo
+FUENTE12|Infobae Mundo
+NOTICIA13|Horóscopo: cómo será tu semana del 6 al 12 de diciembre de 2026
+DETALLE13|Las predicciones de Kirón sobre el amor, el dinero y la suerte
 FUENTE13|La Nacion
-NOTICIA14|Los partidos árabes de Israel respaldaron a Eisenkot y se comprometieron a impulsar un cambi...
-DETALLE14|Dirigentes de Hadash y Taal celebraron el avance del líder opositor, aseguraron que están más cerca de poner fin al gobierno de Netanyahu y prometieron impulsar la cooperación entre árabes y judíos
-FUENTE14|Infobae Mundo
-NOTICIA15|Murió un surfista de 22 años por un presunto ataque de un tiburón en Australia: encontraron ...
-DETALLE15|La víctima desapareció mientras practicaba el deporte acuático en una playa de Nueva Gales del Sur
+NOTICIA14|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
+DETALLE14|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
+FUENTE14|La Nacion
+NOTICIA15|Sofía Gonet creyó estar en medio de un tiroteo durante una producción de fotos en Recoleta: ...
+DETALLE15|La influencer dijo que había vivido un episodio de inseguridad en ese barrio porteño y decidió contar su versión de los hechos; “no hubo disparos ni se secuestraron armas de fuego”, resaltaron las fuentes policiales consultadas por LA NACION
 FUENTE15|La Nacion
-NOTICIA16|Milei renovó sus críticas a Lula: dijo que perjudica al Mercosur y cuestionó su reunión con ...
-DETALLE16|El Presidente acusó a su par brasileño de intentar “imponer su política proteccionista” en el bloque de países sudamericanos; “Se abrazó con los que nos pusieron dos bombas en Argentina”, apuntó
+NOTICIA16|La nueva geografía de los ingresos: nueve provincias ganan y el resto no recupera el nivel d...
+DETALLE16|Neuquén, San Juan y Río Negro encabezan el mapa de los distritos que lograron mejorar los ingresos de sus habitantes y en el otro extremo aparecen Misiones, Santa Cruz y Entre Ríos; Buenos Aires y Córdoba están entre las perdedoras
 FUENTE16|La Nacion
-NOTICIA17|Cuenta regresiva en Florida: el servicio de robotaxis que tendrá Miami desde el 10 de diciembre
-DETALLE17|Tesla anunció en redes la fecha para sumar sus Cybercab, sin volante ni pedales, a su red de robotaxis de Miami
-FUENTE17|La Nacion
-NOTICIA18|Persianas de enrollar vs. blackout: la comparación definitiva para elegir lo que mejor se ad...
-DETALLE18|Aunque muchas veces el debate pasa por inclinarse por alguna de las dos opciones, en ocasiones ambos sistemas pueden también complementarse.
+NOTICIA17|Los partidos árabes de Israel respaldaron a Eisenkot y se comprometieron a impulsar un cambi...
+DETALLE17|Dirigentes de Hadash y Taal celebraron el avance del líder opositor, aseguraron que están más cerca de poner fin al gobierno de Netanyahu y prometieron impulsar la cooperación entre árabes y judíos
+FUENTE17|Infobae Mundo
+NOTICIA18|Murió un surfista de 22 años por un presunto ataque de un tiburón en Australia: encontraron ...
+DETALLE18|La víctima desapareció mientras practicaba el deporte acuático en una playa de Nueva Gales del Sur
 FUENTE18|La Nacion
-NOTICIA19|Descubren por qué las mariposas monarca resisten las toxinas de algunas plantas, pero no de ...
-DETALLE19|Una investigación publicada en PNAS identificó tres modificaciones genéticas que permiten a estos insectos tolerar mejor las defensas químicas de sus principales fuentes de alimento. Los experimentos revelaron los límites de esa adaptación evolutiva
-FUENTE19|Infobae Mundo
-NOTICIA20|Cómo ser más feliz con los años: qué propone Arthur Brooks para la segunda mitad de la vida
-DETALLE20|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
+NOTICIA19|Milei renovó sus críticas a Lula: dijo que perjudica al Mercosur y cuestionó su reunión con ...
+DETALLE19|El Presidente acusó a su par brasileño de intentar “imponer su política proteccionista” en el bloque de países sudamericanos; “Se abrazó con los que nos pusieron dos bombas en Argentina”, apuntó
+FUENTE19|La Nacion
+NOTICIA20|Cuenta regresiva en Florida: el servicio de robotaxis que tendrá Miami desde el 10 de diciembre
+DETALLE20|Tesla anunció en redes la fecha para sumar sus Cybercab, sin volante ni pedales, a su red de robotaxis de Miami
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
