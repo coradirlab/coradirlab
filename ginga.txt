@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 22:35:32
+ACTUALIZADO|2026-12-05 22:40:43
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei arrancó la campaña con un acto de la Juventud de LLA y arremetió contra el kirc...
-DETALLE1|En el cierre del encuentro partidario en Rosario, el Presidente reivindicó su gestión y dijo que ganará ”en primera vuelta" en 2027; el fervor militante en el Parque de España, los micros y el protagonismo de “El Jefe”
+NOTICIA1|Marcela Pagano dijo que desea que Milei no logre terminar su mandato
+DETALLE1|Aludió al instrumento de juicio político para desplazar al Presidente y llamó “cuevero de baja monta” a Luis Caputo
 FUENTE1|La Nacion
-NOTICIA2|Locura en la segunda división de Alemania: un arquero casi no juega y convirtió el gol sobre...
-DETALLE2|Leo Weinkauf, de 30 años, ataja en Hannover 96 y anotó su primer tanto; una molestia en un hombro lo había puesto en duda
+NOTICIA2|Javier Milei arrancó la campaña con un acto de la Juventud de LLA y arremetió contra el kirc...
+DETALLE2|En el cierre del encuentro partidario en Rosario, el Presidente reivindicó su gestión y dijo que ganará ”en primera vuelta" en 2027; el fervor militante en el Parque de España, los micros y el protagonismo de “El Jefe”
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei apuntó contra el kirchnerismo y arengó a una multitud de jóvenes en un acto en ...
-DETALLE3|En modo campaña, el Presidente brindó un discurso en el cierre del Congreso de la Juventud LLA en el Parque España con fuertes críticas contra la oposición y al periodismo; vaticinó un triunfo oficialista en 2027
+NOTICIA3|Locura en la segunda división de Alemania: un arquero casi no juega y convirtió el gol sobre...
+DETALLE3|Leo Weinkauf, de 30 años, ataja en Hannover 96 y anotó su primer tanto; una molestia en un hombro lo había puesto en duda
 FUENTE3|La Nacion
-NOTICIA4|Hígado graso: cómo debe ser la dieta y por qué conviene moderar el consumo de ciertos alimentos
-DETALLE4|Aceite de oliva, pescado, frutos secos, frutas, verduras y legumbres aparecen entre los alimentos más recomendados para cuidar la salud hepática; en el otro extremo se encuentran algunos productos ricos en azúcares añadidos y endulzantes industriales.
+NOTICIA4|Javier Milei apuntó contra el kirchnerismo y arengó a una multitud de jóvenes en un acto en ...
+DETALLE4|En modo campaña, el Presidente brindó un discurso en el cierre del Congreso de la Juventud LLA en el Parque España con fuertes críticas contra la oposición y al periodismo; vaticinó un triunfo oficialista en 2027
 FUENTE4|La Nacion
-NOTICIA5|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE5|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+NOTICIA5|Hígado graso: cómo debe ser la dieta y por qué conviene moderar el consumo de ciertos alimentos
+DETALLE5|Aceite de oliva, pescado, frutos secos, frutas, verduras y legumbres aparecen entre los alimentos más recomendados para cuidar la salud hepática; en el otro extremo se encuentran algunos productos ricos en azúcares añadidos y endulzantes industriales.
 FUENTE5|La Nacion
-NOTICIA6|El Gordo Dan llevó “La Misa” al Gran Rex: la presencia de Santiago Caputo y el mensaje al se...
-DETALLE6|Los referentes de Las Fuerzas del Cielo buscaron exhibir su poder de convocatoria en la previa del congreso de la juventud libertaria en Rosario
+NOTICIA6|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE6|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE6|La Nacion
-NOTICIA7|La psicología dice que los niños de clase baja, media y alta crecen con ideas muy diferentes...
-DETALLE7|Por qué las creencias sobre el dinero pueden durar toda la vida.
-FUENTE7|Clarin
-NOTICIA8|Dos hobbits en Buenos Aires: Elijah Wood y Dominic Monaghan recordaron su paso por El señor ...
-DETALLE8|Los actores estuvieron en la convención Argentina Comic Con en BA Ferial
-FUENTE8|La Nacion
-NOTICIA9|Abierto de Palermo: La Natividad-La Dolfina venció a La Hache y jugará la final contra La Ze...
-DETALLE9|“No anduvimos tan bien, pero bajo presión es cuando mejor juega este equipo”, dijo Poroto Cambiaso tras el 18-16 que cerró la zona A
+NOTICIA7|El Gordo Dan llevó “La Misa” al Gran Rex: la presencia de Santiago Caputo y el mensaje al se...
+DETALLE7|Los referentes de Las Fuerzas del Cielo buscaron exhibir su poder de convocatoria en la previa del congreso de la juventud libertaria en Rosario
+FUENTE7|La Nacion
+NOTICIA8|La psicología dice que los niños de clase baja, media y alta crecen con ideas muy diferentes...
+DETALLE8|Por qué las creencias sobre el dinero pueden durar toda la vida.
+FUENTE8|Clarin
+NOTICIA9|Dos hobbits en Buenos Aires: Elijah Wood y Dominic Monaghan recordaron su paso por El señor ...
+DETALLE9|Los actores estuvieron en la convención Argentina Comic Con en BA Ferial
 FUENTE9|La Nacion
-NOTICIA10|Barracas Central le ganó a River y salió campeón de futsal en una final marcada por los cánt...
-DETALLE10|El Guapo se impuso por 1-0 con un gol de Alan De Candia en el Polideportivo Roberto Pando de San Lorenzo.Los hinchas del Millonario apuntaron contra el presidente de la AFA en medio del enfrentamiento entre las dirigencias de ambos clubes.
-FUENTE10|Clarin
-NOTICIA11|100 votos del mundo cultural: Los libros más leídos en 2026
-DETALLE11|Narradores, poetas, ensayistas, artistas visuales, curadores, críticos, dramaturgos, gestores culturales, entre otros, votaron por sus lecturas preferidas del vibrante 2026.
+NOTICIA10|Abierto de Palermo: La Natividad-La Dolfina venció a La Hache y jugará la final contra La Ze...
+DETALLE10|“No anduvimos tan bien, pero bajo presión es cuando mejor juega este equipo”, dijo Poroto Cambiaso tras el 18-16 que cerró la zona A
+FUENTE10|La Nacion
+NOTICIA11|Barracas Central le ganó a River y salió campeón de futsal en una final marcada por los cánt...
+DETALLE11|El Guapo se impuso por 1-0 con un gol de Alan De Candia en el Polideportivo Roberto Pando de San Lorenzo.Los hinchas del Millonario apuntaron contra el presidente de la AFA en medio del enfrentamiento entre las dirigencias de ambos clubes.
 FUENTE11|Clarin
-NOTICIA12|Por qué recomiendan clavar un palito de madera en la tierra del árbol de jade antes de regarlo
-DETALLE12|Esta técnica casera funciona como un medidor natural de humedad en las capas profundas de la maceta y previene la pudrición de raíces en la Crassula ovata
-FUENTE12|La Nacion
-NOTICIA13|Murió el exministro de Ciencia y Tecnología Roberto Salvarezza a los 74 años
-DETALLE13|El investigador y exdiputado nacional se desempeñó como titular de esa cartera desde 2019 hasta 2021; hondo pesar en la comunidad científica
+NOTICIA12|100 votos del mundo cultural: Los libros más leídos en 2026
+DETALLE12|Narradores, poetas, ensayistas, artistas visuales, curadores, críticos, dramaturgos, gestores culturales, entre otros, votaron por sus lecturas preferidas del vibrante 2026.
+FUENTE12|Clarin
+NOTICIA13|Por qué recomiendan clavar un palito de madera en la tierra del árbol de jade antes de regarlo
+DETALLE13|Esta técnica casera funciona como un medidor natural de humedad en las capas profundas de la maceta y previene la pudrición de raíces en la Crassula ovata
 FUENTE13|La Nacion
-NOTICIA14|Lula da Silva se sometió a dos intervenciones quirúrgicas y retomará sus actividades el lunes
-DETALLE14|El presidente de Brasil, de 81 años, fue intervenido en el Hospital Sírio-Libanés de São Paulo; ambos procedimientos se realizaron sin complicaciones
+NOTICIA14|Murió el exministro de Ciencia y Tecnología Roberto Salvarezza a los 74 años
+DETALLE14|El investigador y exdiputado nacional se desempeñó como titular de esa cartera desde 2019 hasta 2021; hondo pesar en la comunidad científica
 FUENTE14|La Nacion
-NOTICIA15|Daniel López Rosetti explicó por qué las emociones influyen en nuestra forma de razonar
-DETALLE15|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA15|Lula da Silva se sometió a dos intervenciones quirúrgicas y retomará sus actividades el lunes
+DETALLE15|El presidente de Brasil, de 81 años, fue intervenido en el Hospital Sírio-Libanés de São Paulo; ambos procedimientos se realizaron sin complicaciones
 FUENTE15|La Nacion
-NOTICIA16|Horóscopo: cómo será tu semana del 6 al 12 de diciembre de 2026
-DETALLE16|Las predicciones de Kirón sobre el amor, el dinero y la suerte
+NOTICIA16|Daniel López Rosetti explicó por qué las emociones influyen en nuestra forma de razonar
+DETALLE16|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE16|La Nacion
-NOTICIA17|Ninguno de los cinco gobernadores que desdoblaron su elección cerró aún una alianza con La L...
-DETALLE17|Neuquén, Chubut, Tucumán, Salta y Santa Fe irán a las urnas durante el primer semestre de 2027; por ahora, la mayoría de los mandatarios se encaminan a enfrentar a los libertarios en sus distritos
+NOTICIA17|Horóscopo: cómo será tu semana del 6 al 12 de diciembre de 2026
+DETALLE17|Las predicciones de Kirón sobre el amor, el dinero y la suerte
 FUENTE17|La Nacion
-NOTICIA18|Barcelona goleó 4-1 a Celta con un goleador centenario: Raphinha entró desde el banco y conv...
-DETALLE18|El brasileño se suma a sus compatriotas Rivaldo, Evaristo y Neymar Jr, quienes también anotaron más de 100 tantos con la camiseta blaugrana
+NOTICIA18|Ninguno de los cinco gobernadores que desdoblaron su elección cerró aún una alianza con La L...
+DETALLE18|Neuquén, Chubut, Tucumán, Salta y Santa Fe irán a las urnas durante el primer semestre de 2027; por ahora, la mayoría de los mandatarios se encaminan a enfrentar a los libertarios en sus distritos
 FUENTE18|La Nacion
-NOTICIA19|Rusia lanzó una bomba de tres toneladas contra un refugio antirradiación en la región de Zap...
-DETALLE19|El proyectil impactó junto a una antigua escuela subterránea que había alojado un centro humanitario, cuyas actividades fueron suspendidas en noviembre por el incremento de los bombardeos en esa región ucraniana
-FUENTE19|Infobae Mundo
-NOTICIA20|New England Revolution vs Columbus Crew, EN VIVO, por los playoffs de la MLS: a qué hora jue...
-DETALLE20|Desde las 21.30, se enfrentan por un lugar en la final de la Conferencia Este de la MLS. La visita viene de eliminar al Inter Miami de Lionel Messi. Seguí el minuto a minuto en Clarín.
-FUENTE20|Clarin
+NOTICIA19|Barcelona goleó 4-1 a Celta con un goleador centenario: Raphinha entró desde el banco y conv...
+DETALLE19|El brasileño se suma a sus compatriotas Rivaldo, Evaristo y Neymar Jr, quienes también anotaron más de 100 tantos con la camiseta blaugrana
+FUENTE19|La Nacion
+NOTICIA20|Rusia lanzó una bomba de tres toneladas contra un refugio antirradiación en la región de Zap...
+DETALLE20|El proyectil impactó junto a una antigua escuela subterránea que había alojado un centro humanitario, cuyas actividades fueron suspendidas en noviembre por el incremento de los bombardeos en esa región ucraniana
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
