@@ -1,38 +1,38 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 19:25:33
+ACTUALIZADO|2026-12-06 19:31:00
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|ICE en Florida: Doral podría terminar el acuerdo 287(g) a pesar de no ser “Ciudad Santuario”...
 DETALLE1|La Sección legal que permitiría a Doral poner fin a su acuerdo con el ICE. Un abogado de inmigración explica las herramientas disponibles para rescindir el convenio
 FUENTE1|La Nacion
-NOTICIA2|River vs. Independiente, en vivo: el Millonario le gana al Rojo y, por ahora, está en la def...
-DETALLE2|Sebastián Driussi, tras centro de Marcos Acuña, hizo el primer tanto del partido.
-FUENTE2|La Nacion
-NOTICIA3|La empresa que encontró al ARA San Juan buscará el avión Malaysia Airlines que desapareció h...
-DETALLE3|Las múltiples búsquedas del Boeing 777, a lo largo de vastas extensiones del sur del ‌océano Índico, resultaron infructuosas; cuando la aeronave desapareció en 2014 transportaba a 227 pasajeros y 12 tripulantes
+NOTICIA2|EN VIVO: Isaac Herzog sostuvo que Israel necesita un gobierno “amplio” que represente a todo...
+DETALLE2|El mandatario israelí se refirió a la incertidumbre que atraviesa la sociedad y pidió a los dirigentes políticos priorizar la estabilidad institucional
+FUENTE2|Infobae Mundo
+NOTICIA3|River vs. Independiente, en vivo: el Millonario le gana al Rojo y, por ahora, está en la def...
+DETALLE3|Sebastián Driussi, tras centro de Marcos Acuña, hizo el primer tanto del partido.
 FUENTE3|La Nacion
-NOTICIA4|Estados Unidos reconoció que un error de sus propias fuerzas fue lo que provocó la caída de ...
-DETALLE4|El Comando Central admitió que otra aeronave estadounidense apuntó por equivocación contra el avión militar, que cayó el viernes en el estrecho de Ormuz
-FUENTE4|Infobae Mundo
-NOTICIA5|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE5|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
-FUENTE5|La Nacion
-NOTICIA6|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
-DETALLE6|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
+NOTICIA4|La empresa que encontró al ARA San Juan buscará el avión Malaysia Airlines que desapareció h...
+DETALLE4|Las múltiples búsquedas del Boeing 777, a lo largo de vastas extensiones del sur del ‌océano Índico, resultaron infructuosas; cuando la aeronave desapareció en 2014 transportaba a 227 pasajeros y 12 tripulantes
+FUENTE4|La Nacion
+NOTICIA5|Estados Unidos reconoció que un error de sus propias fuerzas fue lo que provocó la caída de ...
+DETALLE5|El Comando Central admitió que otra aeronave estadounidense apuntó por equivocación contra el avión militar, que cayó el viernes en el estrecho de Ormuz
+FUENTE5|Infobae Mundo
+NOTICIA6|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE6|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE6|La Nacion
-NOTICIA7|Horóscopo: cómo será tu semana del 6 al 12 de diciembre de 2026
-DETALLE7|Las predicciones de Kirón sobre el amor, el dinero y la suerte
+NOTICIA7|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
+DETALLE7|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
 FUENTE7|La Nacion
-NOTICIA8|Abierto de Palermo: La Zeta Kazak estaba con la mente en otro lado y perdió el invicto con H...
-DETALLE8|“No jugábamos por nada y eso nos pesó un poco, aunque no es excusa”, señaló Lorenzo Chavanne tras la caída por 15-13; el sábado será la gran final contra el Dream Team
+NOTICIA8|Horóscopo: cómo será tu semana del 6 al 12 de diciembre de 2026
+DETALLE8|Las predicciones de Kirón sobre el amor, el dinero y la suerte
 FUENTE8|La Nacion
-NOTICIA9|Temporal en la costa atlántica y alerta meteorológica por tormentas fuertes en la Ciudad
-DETALLE9|Necochea, Pinamar y otras ciudades al este de la provincia de Buenos Aires experimentaron fuertes fenómenos
+NOTICIA9|Abierto de Palermo: La Zeta Kazak estaba con la mente en otro lado y perdió el invicto con H...
+DETALLE9|“No jugábamos por nada y eso nos pesó un poco, aunque no es excusa”, señaló Lorenzo Chavanne tras la caída con Híper por 15-13; el sábado será la gran final contra el Dream Team
 FUENTE9|La Nacion
-NOTICIA10|EN VIVO: Isaac Herzog sostuvo que Israel necesita un gobierno “amplio” que represente a todo...
-DETALLE10|El mandatario israelí se refirió a la incertidumbre que atraviesa la sociedad y pidió a los dirigentes políticos priorizar la estabilidad institucional
-FUENTE10|Infobae Mundo
+NOTICIA10|Temporal en la costa atlántica y alerta meteorológica por tormentas fuertes en la Ciudad
+DETALLE10|Necochea, Pinamar y otras ciudades al este de la provincia de Buenos Aires experimentaron fuertes fenómenos
+FUENTE10|La Nacion
 NOTICIA11|Gadi Eisenkot, el exjefe del Ejército israelí que busca poner fin a la era de Netanyahu
 DETALLE11|El líder de Yashar consolidó una alianza multipartidista tras semanas de intensas negociaciones, buscando el respaldo legislativo necesario para relevar al actual mandatario
 FUENTE11|Infobae Mundo
