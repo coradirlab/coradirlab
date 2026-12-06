@@ -1,14 +1,14 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 08:40:45
+ACTUALIZADO|2026-12-06 08:45:48
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Filipinas denunció un nuevo ataque contra su Guardia Costera por parte de un buque chino en ...
-DETALLE1|Manila afirmó que una nave china bloqueó y lanzó cañones de agua contra un patrullero que vigilaba a un buque científico dentro de su zona económica exclusiva
-FUENTE1|Infobae Mundo
-NOTICIA2|Los Pumas 7s vencieron a Francia y se clasificaron a la final del torneo de Ciudad del Cabo
-DETALLE2|En un partido muy equilibrado, la Argentina conservó la pelota en el último minuto y se impuso 21-19; se medirá con el ganador de Sudáfrica y Fiji
-FUENTE2|La Nacion
+NOTICIA1|Los Pumas 7s vencieron a Francia y se clasificaron a la final del torneo de Ciudad del Cabo
+DETALLE1|En un partido muy equilibrado, la Argentina conservó la pelota en el último minuto y se impuso 21-19; se medirá con Sudáfrica a las 12.13 del domingo
+FUENTE1|La Nacion
+NOTICIA2|Filipinas denunció un nuevo ataque contra su Guardia Costera por parte de un buque chino en ...
+DETALLE2|Manila afirmó que una nave china bloqueó y lanzó cañones de agua contra un patrullero que vigilaba a un buque científico dentro de su zona económica exclusiva
+FUENTE2|Infobae Mundo
 NOTICIA3|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
 DETALLE3|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; no regresó de una caminata en un cerro local y ahí fue cuando se dio inicio al operativo que continúa hasta hoy
 FUENTE3|La Nacion
