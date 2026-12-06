@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-05 20:55:34
+ACTUALIZADO|2026-12-05 21:01:23
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Rusia lanzó una bomba de tres toneladas contra un refugio antirradiación en la región de Zap...
-DETALLE1|El proyectil impactó junto a una antigua escuela subterránea que había alojado un centro humanitario, cuyas actividades fueron suspendidas en noviembre por el incremento de los bombardeos en esa región ucraniana
-FUENTE1|Infobae Mundo
-NOTICIA2|Lula da Silva se sometió a dos intervenciones quirúrgicas y retomará sus actividades el lunes
-DETALLE2|El presidente de Brasil, de 81 años, fue intervenido en el Hospital Sírio-Libanés de São Paulo; según el comunicado médico, ambos procedimientos se realizaron sin complicaciones
+NOTICIA1|Horóscopo: cómo será tu semana del 6 al 12 de diciembre de 2026
+DETALLE1|Las predicciones de Kirón sobre el amor, el dinero y la suerte
+FUENTE1|La Nacion
+NOTICIA2|Murió el exministro de Ciencia y Tecnología Roberto Salvarezza a los 74 años
+DETALLE2|El investigador y exdiputado nacional se desempeñó como titular de esa cartera desde 2019 hasta 2021; hondo pesar en la comunidad científica
 FUENTE2|La Nacion
-NOTICIA3|Abierto de Palermo: La Natividad-La Dolfina venció a La Hache y jugará la final contra La Ze...
-DETALLE3|El dream team estuvo 4-7 y recibió varios golazos, pero su calidad individual lo sacó a flote y con un 18-16 pasó al encuentro decisivo
+NOTICIA3|Ninguno de los cinco gobernadores que desdoblaron su elección cerró aún una alianza con La L...
+DETALLE3|Neuquén, Chubut, Tucumán, Salta y Santa Fe irán a las urnas durante el primer semestre de 2027; por ahora, la mayoría de los mandatarios se encaminan a enfrentar a los libertarios en sus distritos
 FUENTE3|La Nacion
-NOTICIA4|Milei arengó a una multitud de jóvenes en Rosario: “Hoy la alegría es liberal”
-DETALLE4|El Presidente cierra el Congreso de la Juventud de La Libertad Avanza en el Parque España
+NOTICIA4|Barcelona goleó 4-1 a Celta con un goleador centenario: Raphinha entró desde el banco y conv...
+DETALLE4|El brasileño se suma a sus compatriotas Rivaldo, Evaristo y Neymar Jr, quienes también anotaron más de 100 tantos con la camiseta blaugrana
 FUENTE4|La Nacion
-NOTICIA5|Milei está en Rosario para un multitudinario acto con la juventud de LLA
-DETALLE5|El Presidente participa este sábado del congreso nacional de un sector de la juventud que responde a su hermana
-FUENTE5|La Nacion
-NOTICIA6|Gadi Eisenkot suma a los seis disidentes de BYachad a pocas horas de vencer el plazo para fo...
-DETALLE6|La incorporación de los legisladores de la facción de Naftali Bennett eleva al bloque centrista a 27 bancas, la misma representación que posee la fuerza de Benjamin Netanyahu en el Parlamento israelí
-FUENTE6|Infobae Mundo
-NOTICIA7|Asado de cerdo a la naranja: la receta con salsa agridulce especial para la Navidad 2026
-DETALLE7|Probá cómo hacer este plato que puede convertirse en una tradición cada año; prestá atención qué ingredientes necesitás y poné manos a la obra; descubrí los detalles
+NOTICIA5|Rusia lanzó una bomba de tres toneladas contra un refugio antirradiación en la región de Zap...
+DETALLE5|El proyectil impactó junto a una antigua escuela subterránea que había alojado un centro humanitario, cuyas actividades fueron suspendidas en noviembre por el incremento de los bombardeos en esa región ucraniana
+FUENTE5|Infobae Mundo
+NOTICIA6|Lula da Silva se sometió a dos intervenciones quirúrgicas y retomará sus actividades el lunes
+DETALLE6|El presidente de Brasil, de 81 años, fue intervenido en el Hospital Sírio-Libanés de São Paulo; según el comunicado médico, ambos procedimientos se realizaron sin complicaciones
+FUENTE6|La Nacion
+NOTICIA7|Abierto de Palermo: La Natividad-La Dolfina venció a La Hache y jugará la final contra La Ze...
+DETALLE7|El dream team estuvo 4-7 y recibió varios golazos, pero su calidad individual lo sacó a flote y con un 18-16 pasó al encuentro decisivo
 FUENTE7|La Nacion
-NOTICIA8|La receta que todos aman: cómo hacer matambre arrollado para la Navidad 2026
-DETALLE8|Seguí el paso a paso de esta guía culinaria para desarrollar este tradicional plato, ideal para la fecha festiva; prestá atención a cada ingrediente y al secreto que lo vuelve único; descubrí los detalles
+NOTICIA8|Milei arengó a una multitud de jóvenes en Rosario: “Hoy la alegría es liberal”
+DETALLE8|El Presidente cierra el Congreso de la Juventud de La Libertad Avanza en el Parque España
 FUENTE8|La Nacion
-NOTICIA9|Tini Stoessel mostró más imágenes de su despedida de soltera: los looks que compartió con su...
-DETALLE9|En la previa de su boda con Rodrigo De Paul, la cantante celebró en las playas de ese país rodeada de su círculo más íntimo
+NOTICIA9|Milei está en Rosario para un multitudinario acto con la juventud de LLA
+DETALLE9|El Presidente participa este sábado del congreso nacional de un sector de la juventud que responde a su hermana
 FUENTE9|La Nacion
-NOTICIA10|El pueblo escondido de las Sierras de Córdoba con playas desoladas y menos de mil habitantes
-DETALLE10|Las Rabonas ofrece un refugio de paz entre sierras y espejos de agua; el destino combina naturaleza con propuestas de ocio activo para el verano; los detalles en la nota
-FUENTE10|La Nacion
-NOTICIA11|Bombones navideños de coco y chocolate con “corazón sorpresa” en cinco pasos
-DETALLE11|Olvidate de las preparaciones complejas; estos bocados se hacen en minutos, no requieren cocción y tienen una textura irresistible; los detalles en la nota
+NOTICIA10|Gadi Eisenkot suma a los seis disidentes de BYachad a pocas horas de vencer el plazo para fo...
+DETALLE10|La incorporación de los legisladores de la facción de Naftali Bennett eleva al bloque centrista a 27 bancas, la misma representación que posee la fuerza de Benjamin Netanyahu en el Parlamento israelí
+FUENTE10|Infobae Mundo
+NOTICIA11|Asado de cerdo a la naranja: la receta con salsa agridulce especial para la Navidad 2026
+DETALLE11|Probá cómo hacer este plato que puede convertirse en una tradición cada año; prestá atención qué ingredientes necesitás y poné manos a la obra; descubrí los detalles
 FUENTE11|La Nacion
-NOTICIA12|Luciano Castro reapareció públicamente en la boda de Esteban Lamothe y se encontró con Grise...
-DETALLE12|El actor asistió al evento tras meses de bajo perfil mediático; compartió el festejo con su expareja en una ceremonia íntima organizada por el protagonista de Envidiosa; los detalles en la nota
+NOTICIA12|La receta que todos aman: cómo hacer matambre arrollado para la Navidad 2026
+DETALLE12|Seguí el paso a paso de esta guía culinaria para desarrollar este tradicional plato, ideal para la fecha festiva; prestá atención a cada ingrediente y al secreto que lo vuelve único; descubrí los detalles
 FUENTE12|La Nacion
-NOTICIA13|Ed Sheeran compró tierras agrícolas, construyó un estanque y plantó más de 14.000 árboles pa...
-DETALLE13|En el condado de Suffolk, el músico británico reconvirtió campos linderos a su propiedad en un proyecto de reasilvestramiento con lagunas y praderas nativas para recuperar la biodiversidad y compensar su daño al medio ambiente; los detalles en la nota
+NOTICIA13|Tini Stoessel mostró más imágenes de su despedida de soltera: los looks que compartió con su...
+DETALLE13|En la previa de su boda con Rodrigo De Paul, la cantante celebró en las playas de ese país rodeada de su círculo más íntimo
 FUENTE13|La Nacion
-NOTICIA14|Encontraron más de 100 cadáveres de 1500 años dentro de una pirámide maya
-DETALLE14|Arqueólogos descubrieron restos humanos en un pozo de cremación en Guatemala; el hallazgo desafía teorías sobre la relación entre los antiguos mayas y la civilización de Teotihuacán; los detalles en la nota
+NOTICIA14|El pueblo escondido de las Sierras de Córdoba con playas desoladas y menos de mil habitantes
+DETALLE14|Las Rabonas ofrece un refugio de paz entre sierras y espejos de agua; el destino combina naturaleza con propuestas de ocio activo para el verano; los detalles en la nota
 FUENTE14|La Nacion
-NOTICIA15|Quién es Paloma Cuevas, la mujer que inspiró el nuevo tema de Luis Miguel
-DETALLE15|La empresaria española ocupa el centro de la escena tras el lanzamiento de la balada “Mi Gran Amor”; su vínculo con el cantante trasciende décadas de historia compartida; los detalles en la nota
+NOTICIA15|Bombones navideños de coco y chocolate con “corazón sorpresa” en cinco pasos
+DETALLE15|Olvidate de las preparaciones complejas; estos bocados se hacen en minutos, no requieren cocción y tienen una textura irresistible; los detalles en la nota
 FUENTE15|La Nacion
-NOTICIA16|Reid Wiseman, astronauta de Artemis II: “Es absolutamente surrealista, no hay palabras para ...
-DETALLE16|El astronauta de la NASA encabezó el primer vuelo tripulado en torno a la Luna en más de cinco décadas y relató el impacto de observar la cara oculta del satélite y la Tierra desde el espacio profundo; los detalles en la nota
+NOTICIA16|Luciano Castro reapareció públicamente en la boda de Esteban Lamothe y se encontró con Grise...
+DETALLE16|El actor asistió al evento tras meses de bajo perfil mediático; compartió el festejo con su expareja en una ceremonia íntima organizada por el protagonista de Envidiosa; los detalles en la nota
 FUENTE16|La Nacion
-NOTICIA17|El truco del maquillador Roberto Siguero para después de los 60: “Evitaría los acabados en p...
-DETALLE17|El maquillador oficial de Lancôme España explicó qué texturas conviene elegir y qué errores evitar alrededor de los labios para no marcar las líneas de expresión; los detalles en la nota
+NOTICIA17|Ed Sheeran compró tierras agrícolas, construyó un estanque y plantó más de 14.000 árboles pa...
+DETALLE17|En el condado de Suffolk, el músico británico reconvirtió campos linderos a su propiedad en un proyecto de reasilvestramiento con lagunas y praderas nativas para recuperar la biodiversidad y compensar su daño al medio ambiente; los detalles en la nota
 FUENTE17|La Nacion
-NOTICIA18|El paseo familiar de Alexis Mac Allister y Ailén Cova por Chesire: “Alguien no siguió el dre...
-DETALLE18|El futbolista y su pareja disfrutaron de un momento distendido en su residencia inglesa; la diseñadora de indumentaria compartió una divertida observación sobre el vestuario de la pequeña Alaia; los detalles en la nota
+NOTICIA18|Encontraron más de 100 cadáveres de 1500 años dentro de una pirámide maya
+DETALLE18|Arqueólogos descubrieron restos humanos en un pozo de cremación en Guatemala; el hallazgo desafía teorías sobre la relación entre los antiguos mayas y la civilización de Teotihuacán; los detalles en la nota
 FUENTE18|La Nacion
-NOTICIA19|La TV y streaming del domingo: River vs. Independiente y Rosario Central vs. Boca, corre Col...
-DETALLE19|Fútbol internacional, rugby, voleibol y NFL completan la actividad deportiva del cierre del fin de semana disponible a través de las pantallas
+NOTICIA19|Quién es Paloma Cuevas, la mujer que inspiró el nuevo tema de Luis Miguel
+DETALLE19|La empresaria española ocupa el centro de la escena tras el lanzamiento de la balada “Mi Gran Amor”; su vínculo con el cantante trasciende décadas de historia compartida; los detalles en la nota
 FUENTE19|La Nacion
-NOTICIA20|Marcos Senesi y Kelci-Rose Bowers se lucieron como modelos y causaron sensación: “Son todo l...
-DETALLE20|El deportista argentino y su novia británica protagonizaron una sesión de fotos y recibieron elogios de sus seguidores; los detalles en la nota
+NOTICIA20|Reid Wiseman, astronauta de Artemis II: “Es absolutamente surrealista, no hay palabras para ...
+DETALLE20|El astronauta de la NASA encabezó el primer vuelo tripulado en torno a la Luna en más de cinco décadas y relató el impacto de observar la cara oculta del satélite y la Tierra desde el espacio profundo; los detalles en la nota
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
