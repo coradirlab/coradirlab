@@ -1,19 +1,19 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 19:55:33
+ACTUALIZADO|2026-12-06 20:01:12
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|ICE en Florida: Doral podría terminar el acuerdo 287(g) a pesar de no ser “Ciudad Santuario”...
 DETALLE1|La Sección legal que permitiría a Doral poner fin a su acuerdo con el ICE. Un abogado de inmigración explica las herramientas disponibles para rescindir el convenio
 FUENTE1|La Nacion
-NOTICIA2|Milei difundió una carta de profesores de la UCA que critican el uso de la medición de la po...
-DETALLE2|En la nota, se reclama que se utilicen los datos del Indec y se afirma que el director del Observatorio Social de la Deuda Social utiliza sus mediciones con fines políticos; el presidente lo llamó “farsante”
+NOTICIA2|River vs. Independiente, en vivo: el Millonario le gana 2-0 al Rojo y, por ahora, está en la...
+DETALLE2|Ángel Correa amplió la diferencia tras un pase de Tobías Andrada. Sebastián Driussi, con asistencia de Marcos Acuña, había hecho el primer tanto del partido.
 FUENTE2|La Nacion
-NOTICIA3|River vs. Independiente, en vivo: el Millonario le gana 2-0 al Rojo y, por ahora, está en la...
-DETALLE3|Ángel Correa amplió la diferencia tras un pase de Tobías Andrada. Sebastián Driussi, con asistencia de Marcos Acuña, había hecho el primer tanto del partido.
+NOTICIA3|Temporal en la costa atlántica y alerta meteorológica por tormentas fuertes en la Ciudad
+DETALLE3|Necochea, Pinamar y otras ciudades al este de la provincia de Buenos Aires experimentaron fuertes fenómenos
 FUENTE3|La Nacion
-NOTICIA4|Temporal en la costa atlántica y alerta meteorológica por tormentas fuertes en la Ciudad
-DETALLE4|Necochea, Pinamar y otras ciudades al este de la provincia de Buenos Aires experimentaron fuertes fenómenos
+NOTICIA4|Milei difundió una carta de profesores de la UCA que critican el uso de la medición de la po...
+DETALLE4|En la nota, se reclama que se utilicen los datos del Indec y se afirma que el director del Observatorio Social de la Deuda Social utiliza sus mediciones con fines políticos; el presidente lo llamó “farsante”
 FUENTE4|La Nacion
 NOTICIA5|EN VIVO: Isaac Herzog sostuvo que Israel necesita un gobierno “amplio” que represente a todo...
 DETALLE5|El mandatario israelí se refirió a la incertidumbre que atraviesa la sociedad y pidió a los dirigentes políticos priorizar la estabilidad institucional
