@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 08:25:37
+ACTUALIZADO|2026-12-06 08:31:01
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
-DETALLE1|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; no regresó de una caminata en un cerro local y ahí fue cuando se dio inicio al operativo que continúa hasta hoy
+NOTICIA1|Los Pumas 7s vencieron a Francia y se clasificaron a la final del torneo de Ciudad del Cabo
+DETALLE1|En un partido muy equilibrado, la Argentina conservó la pelota en el último minuto y se impuso 21-19; se medirá con el ganador de Sudáfrica y Fiji
 FUENTE1|La Nacion
-NOTICIA2|Cómo el temor al ICE y sus redadas ha complicado la economía de familias inmigrantes en EE.UU.
-DETALLE2|Testimonios de familias y organizaciones muestran cómo el temor al ICE ha multiplicado los gastos legales de las familias inmigrantes.
+NOTICIA2|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
+DETALLE2|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; no regresó de una caminata en un cerro local y ahí fue cuando se dio inicio al operativo que continúa hasta hoy
 FUENTE2|La Nacion
-NOTICIA3|Del aula a los boxes: así se prepara la primera escuela porteña que formará técnicos para au...
-DETALLE3|Ubicada en Monte Castro, comenzará a dictar la especialidad en MotorSport orientada a formar profesionales para la industria deportiva; el primer curso tendrá 33 estudiantes
+NOTICIA3|Cómo el temor al ICE y sus redadas ha complicado la economía de familias inmigrantes en EE.UU.
+DETALLE3|Testimonios de familias y organizaciones muestran cómo el temor al ICE ha multiplicado los gastos legales de las familias inmigrantes.
 FUENTE3|La Nacion
-NOTICIA4|Tensión en Líbano: tras cinco días de violentas protestas, el Gobierno pidió frenar la escal...
-DETALLE4|Las manifestaciones empezaron el martes, cuando el gobierno envió a la Justicia el caso de una carga de explosivos que el grupo terrorista reconoció como suya. Desde entonces hubo bloqueos, choques y más de 80 militares y policías heridos
-FUENTE4|Infobae Mundo
-NOTICIA5|La isla del Caribe que empieza a recibir inmigrantes deportados por el ICE
-DETALLE5|Jamaica aceptó en octubre el primer vuelo de migrantes de terceros países, bajo un memorando firmado en junio con Washington.
-FUENTE5|La Nacion
-NOTICIA6|La empresa “dueña” de las mansiones de Pilar le facturó casi $2200 millones a la AFA en cuat...
-DETALLE6|Esa cifra actualizada por inflación hasta octubre de 2026, supera los $9400 millones; un informe de ARCA calificó a Real Central como una sociedad “con perfil apócrifo”, sin “capacidad económica, financiera u operativa”
+NOTICIA4|Del aula a los boxes: así se prepara la primera escuela porteña que formará técnicos para au...
+DETALLE4|Ubicada en Monte Castro, comenzará a dictar la especialidad en MotorSport orientada a formar profesionales para la industria deportiva; el primer curso tendrá 33 estudiantes
+FUENTE4|La Nacion
+NOTICIA5|Tensión en Líbano: tras cinco días de violentas protestas, el Gobierno pidió frenar la escal...
+DETALLE5|Las manifestaciones empezaron el martes, cuando el gobierno envió a la Justicia el caso de una carga de explosivos que el grupo terrorista reconoció como suya. Desde entonces hubo bloqueos, choques y más de 80 militares y policías heridos
+FUENTE5|Infobae Mundo
+NOTICIA6|La isla del Caribe que empieza a recibir inmigrantes deportados por el ICE
+DETALLE6|Jamaica aceptó en octubre el primer vuelo de migrantes de terceros países, bajo un memorando firmado en junio con Washington.
 FUENTE6|La Nacion
-NOTICIA7|Del escándalo a una temporada mágica: Gianluca Prestianni corre, juega, hace goles y pide ti...
-DETALLE7|El extremo anotó un tanto en la goleada de Benfica sobre Nacional de Madeira en la Liga de Portugal; los datos respaldan un año especial
+NOTICIA7|La empresa “dueña” de las mansiones de Pilar le facturó casi $2200 millones a la AFA en cuat...
+DETALLE7|Esa cifra actualizada por inflación hasta octubre de 2026, supera los $9400 millones; un informe de ARCA calificó a Real Central como una sociedad “con perfil apócrifo”, sin “capacidad económica, financiera u operativa”
 FUENTE7|La Nacion
-NOTICIA8|Hay alerta amarilla por tormentas y calor extremo para este domingo 6 de diciembre: las prov...
-DETALLE8|El SMN informó que se esperan importantes lluvias en el centro y norte del país; en el AMBA, la máxima será de 30 grados
+NOTICIA8|Del escándalo a una temporada mágica: Gianluca Prestianni corre, juega, hace goles y pide ti...
+DETALLE8|El extremo anotó un tanto en la goleada de Benfica sobre Nacional de Madeira en la Liga de Portugal; los datos respaldan un año especial
 FUENTE8|La Nacion
-NOTICIA9|La nueva quinta asociada a la AFA: inquietudes entre los vecinos de La Lonja y una remodelac...
-DETALLE9|La Justicia puso la lupa sobre otra valiosa quinta ubicada en Pilar, con una superficie mayor a dos hectáreas; figura a nombre de Real Central SRL, la misma sociedad que aparece como dueña del predio de Villa Rosa, atribuido a Pablo Toviggino
+NOTICIA9|Hay alerta amarilla por tormentas y calor extremo para este domingo 6 de diciembre: las prov...
+DETALLE9|El SMN informó que se esperan importantes lluvias en el centro y norte del país; en el AMBA, la máxima será de 30 grados
 FUENTE9|La Nacion
-NOTICIA10|Maíz: claves en un mercado atípico
-DETALLE10|Tras una cosecha récord y con un volumen holgado sin comercializar, se proyecta una nueva campaña muy particular que ya se refleja en el mercado
+NOTICIA10|La nueva quinta asociada a la AFA: inquietudes entre los vecinos de La Lonja y una remodelac...
+DETALLE10|La Justicia puso la lupa sobre otra valiosa quinta ubicada en Pilar, con una superficie mayor a dos hectáreas; figura a nombre de Real Central SRL, la misma sociedad que aparece como dueña del predio de Villa Rosa, atribuido a Pablo Toviggino
 FUENTE10|La Nacion
-NOTICIA11|Breve historia de la mesa de luz: del comienzo funcional a su lugar actual de verdadero faro...
-DETALLE11|El pequeño mueble junto a la cama nació en Europa medieval con la misión de esconder el orinal y se transformó entre los siglos XVII y el XIX
+NOTICIA11|Maíz: claves en un mercado atípico
+DETALLE11|Tras una cosecha récord y con un volumen holgado sin comercializar, se proyecta una nueva campaña muy particular que ya se refleja en el mercado
 FUENTE11|La Nacion
-NOTICIA12|Dólar hoy y dólar blue hoy: a cuánto cotiza este domingo 6 de diciembre
-DETALLE12|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
+NOTICIA12|Breve historia de la mesa de luz: del comienzo funcional a su lugar actual de verdadero faro...
+DETALLE12|El pequeño mueble junto a la cama nació en Europa medieval con la misión de esconder el orinal y se transformó entre los siglos XVII y el XIX
 FUENTE12|La Nacion
-NOTICIA13|A qué hora es el Gran Premio de Abu Dhabi de la F1 y qué canal lo transmite en vivo
-DETALLE13|La última carrera de la temporada se disputa en la mañana argentina de este domingo; Isack Hadjar, de Red Bull, largará en el primer lugar de la parrilla
+NOTICIA13|Dólar hoy y dólar blue hoy: a cuánto cotiza este domingo 6 de diciembre
+DETALLE13|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
 FUENTE13|La Nacion
-NOTICIA14|Regla fiscal del IRS en Estados Unidos: cómo es la nueva deducción estándar adicional para m...
-DETALLE14|El ajuste por inflación permitirá que los adultos mayores reduzcan sus ingresos sujetos a impuestos. Los montos varían según la situación de cada contribuyente.
-FUENTE14|Clarin
-NOTICIA15|IRS, ICE y FBI lideraron una operación que duró cinco años por fraude masivo de visas contra...
-DETALLE15|Un empresario cobraba a extranjeros por figurar como víctimas de robos armados inexistentes; varias agencias federales investigaron y se dictaron cinco condenas.
-FUENTE15|La Nacion
-NOTICIA16|La FDA acumula serios retrasos en una guía sobre productos de cáñamo que ordena la ley de Es...
-DETALLE16|El Congreso le había dado plazo hasta febrero para que presentara el informe.Debe determinar qué productos son producidos naturalmente por la planta.
-FUENTE16|Clarin
-NOTICIA17|Cultivan papas en suelo lunar simulado: qué muestra el experimento para futuras misiones
-DETALLE17|Las papas crecieron en un material parecido al regolito lunar, pero necesitaron compost.El resultado ofrece una pista para producir alimentos en futuras bases fuera de la Tierra.
+NOTICIA14|A qué hora es el Gran Premio de Abu Dhabi de la F1 y qué canal lo transmite en vivo
+DETALLE14|La última carrera de la temporada se disputa en la mañana argentina de este domingo; Isack Hadjar, de Red Bull, largará en el primer lugar de la parrilla
+FUENTE14|La Nacion
+NOTICIA15|Regla fiscal del IRS en Estados Unidos: cómo es la nueva deducción estándar adicional para m...
+DETALLE15|El ajuste por inflación permitirá que los adultos mayores reduzcan sus ingresos sujetos a impuestos. Los montos varían según la situación de cada contribuyente.
+FUENTE15|Clarin
+NOTICIA16|IRS, ICE y FBI lideraron una operación que duró cinco años por fraude masivo de visas contra...
+DETALLE16|Un empresario cobraba a extranjeros por figurar como víctimas de robos armados inexistentes; varias agencias federales investigaron y se dictaron cinco condenas.
+FUENTE16|La Nacion
+NOTICIA17|La FDA acumula serios retrasos en una guía sobre productos de cáñamo que ordena la ley de Es...
+DETALLE17|El Congreso le había dado plazo hasta febrero para que presentara el informe.Debe determinar qué productos son producidos naturalmente por la planta.
 FUENTE17|Clarin
-NOTICIA18|Arañas, escarabajos y hasta un caimán: el mayor estudio sobre fauna que vive dentro de casas...
-DETALLE18|Miles de fotos ciudadanas permitieron identificar casi 2.100 especies en interiores.La mayoría son insectos y arañas; algunos ayudan a controlar otras plagas.
+NOTICIA18|Cultivan papas en suelo lunar simulado: qué muestra el experimento para futuras misiones
+DETALLE18|Las papas crecieron en un material parecido al regolito lunar, pero necesitaron compost.El resultado ofrece una pista para producir alimentos en futuras bases fuera de la Tierra.
 FUENTE18|Clarin
-NOTICIA19|Verano 2027 en Río de Janeiro: cuánto cuesta alquilar en Copacabana, Ipanema y Leblon
-DETALLE19|La elección del barrio puede modificar considerablemente el presupuesto
-FUENTE19|La Nacion
-NOTICIA20|La increíble fuga que hizo cerrar el centro clandestino de detención Automotores Orletti
-DETALLE20|En 1976, una pareja de militantes de izquierda fue apresada y llevada a un centro clandestino de detención. Entre los secuestradores estaba Aníbal Gordon, ex miembro de la Triple A. La pareja logró fugarse a los tiros y conocer la dirección donde estuvieron presos. La Dictadura tuvo que cerrarlo porque se sabía su u...
-FUENTE20|Clarin
+NOTICIA19|Arañas, escarabajos y hasta un caimán: el mayor estudio sobre fauna que vive dentro de casas...
+DETALLE19|Miles de fotos ciudadanas permitieron identificar casi 2.100 especies en interiores.La mayoría son insectos y arañas; algunos ayudan a controlar otras plagas.
+FUENTE19|Clarin
+NOTICIA20|Verano 2027 en Río de Janeiro: cuánto cuesta alquilar en Copacabana, Ipanema y Leblon
+DETALLE20|La elección del barrio puede modificar considerablemente el presupuesto
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
