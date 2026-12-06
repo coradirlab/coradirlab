@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 20:10:46
+ACTUALIZADO|2026-12-06 20:15:42
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|ICE en Florida: Doral podría terminar el acuerdo 287(g) a pesar de no ser “Ciudad Santuario”...
@@ -9,17 +9,17 @@ FUENTE1|La Nacion
 NOTICIA2|Betis le ganó 6-5 a Atlético Madrid un duelo que tuvo tres remontadas, golazos y hasta un pe...
 DETALLE2|Giuliano Simeone, titular, anotó y asistió, mientras que Julián Álvarez ingresó y aportó un pase-gol en la loca caída por la Liga de España
 FUENTE2|La Nacion
-NOTICIA3|El Congreso, sin tregua: tres leyes encaminadas y una agenda de Milei que amenaza con desbor...
-DETALLE3|El Poder Ejecutivo no descarta extender las sesiones extraordinarias; las dificultades para sancionar el presupuesto 2027 y la ley Malvinas; los proyectos que podrían postergarse
+NOTICIA3|River vs. Independiente, en vivo: el Millonario le gana 2-0 al Rojo y, por ahora, está en la...
+DETALLE3|Ángel Correa amplió la diferencia tras un pase de Tobías Andrada. Sebastián Driussi, con asistencia de Marcos Acuña, había hecho el primer tanto del partido.
 FUENTE3|La Nacion
-NOTICIA4|El mexicano que supera la fortuna del CEO de Nvidia y entra en la lista de los más multimill...
-DETALLE4|Carlos Slim supera a Jensen Huang, CEO de Nvidia: es el 14 en el índice de Bloomberg y el 13 en el de Forbes, con una fortuna de hasta US$122.200 millones
+NOTICIA4|El Congreso, sin tregua: tres leyes encaminadas y una agenda de Milei que amenaza con desbor...
+DETALLE4|El Poder Ejecutivo no descarta extender las sesiones extraordinarias; las dificultades para sancionar el presupuesto 2027 y la ley Malvinas; los proyectos que podrían postergarse
 FUENTE4|La Nacion
-NOTICIA5|La agenda de TV y streaming del lunes: La Argentina ante España por el Mundial Sub 17 y fútb...
-DETALLE5|Voleibol y NFL completan la actividad deportiva en el inicio de la semana disponible a través de las pantallas
+NOTICIA5|El mexicano que supera la fortuna del CEO de Nvidia y entra en la lista de los más multimill...
+DETALLE5|Carlos Slim supera a Jensen Huang, CEO de Nvidia: es el 14 en el índice de Bloomberg y el 13 en el de Forbes, con una fortuna de hasta US$122.200 millones
 FUENTE5|La Nacion
-NOTICIA6|River vs. Independiente, en vivo: el Millonario le gana 2-0 al Rojo y, por ahora, está en la...
-DETALLE6|Ángel Correa amplió la diferencia tras un pase de Tobías Andrada. Sebastián Driussi, con asistencia de Marcos Acuña, había hecho el primer tanto del partido.
+NOTICIA6|La agenda de TV y streaming del lunes: La Argentina ante España por el Mundial Sub 17 y fútb...
+DETALLE6|Voleibol y NFL completan la actividad deportiva en el inicio de la semana disponible a través de las pantallas
 FUENTE6|La Nacion
 NOTICIA7|Temporal en la costa atlántica y alerta meteorológica por tormentas fuertes en la Ciudad
 DETALLE7|Necochea, Pinamar y otras ciudades al este de la provincia de Buenos Aires experimentaron fuertes fenómenos
