@@ -1,19 +1,19 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 05:10:46
+ACTUALIZADO|2026-12-06 05:15:47
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Más salario, crédito y obra pública: la receta de los analistas para reactivar la economía
-DETALLE1|Son, entre otras propuestas, medidas que economistas consultados por LA NACION dicen que podrían estimular la actividad y sacar al país de la recesión técnica
+NOTICIA1|Cómo bajar el ritmo al terminar una jornada intensa de trabajo, según Daniel López Rosetti
+DETALLE1|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE1|La Nacion
-NOTICIA2|Cómo bajar el ritmo al terminar una jornada intensa de trabajo, según Daniel López Rosetti
-DETALLE2|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA2|Más salario, crédito y obra pública: la receta de los analistas para reactivar la economía
+DETALLE2|Son, entre otras propuestas, medidas que economistas consultados por LA NACION dicen que podrían estimular la actividad y sacar al país de la recesión técnica
 FUENTE2|La Nacion
-NOTICIA3|Stefano Marconi Sgroi, el niño de 9 años que es fan de Colapinto y tiene el coeficiente inte...
-DETALLE3|Vive en Tolosa, La Plata, y en su visita a LN+ dejó en claro su amor por la mecánica automotriz; “Desde muy chiquito que tengo la idea de hacer un vehículo propio”, manifestó
+NOTICIA3|Se espera un pico térmico en Buenos Aires antes del ingreso de un frente frío, con ráfagas d...
+DETALLE3|El AMBA tendrá un domingo húmedo, con chaparrones y tormentas aisladas de distribución irregular; el lunes llegará la jornada más calurosa, antes de un cambio de viento y un leve descenso de las temperaturas
 FUENTE3|La Nacion
-NOTICIA4|Se espera un pico térmico en Buenos Aires antes del ingreso de un frente frío, con ráfagas d...
-DETALLE4|El AMBA tendrá un domingo húmedo, con chaparrones y tormentas aisladas de distribución irregular; el lunes llegará la jornada más calurosa, antes de un cambio de viento y un leve descenso de las temperaturas
+NOTICIA4|Stefano Marconi Sgroi, el niño de 9 años que es fan de Colapinto y tiene el coeficiente inte...
+DETALLE4|Vive en Tolosa, La Plata, y en su visita a LN+ dejó en claro su amor por la mecánica automotriz; “Desde muy chiquito que tengo la idea de hacer un vehículo propio”, manifestó
 FUENTE4|La Nacion
 NOTICIA5|El régimen de Irán presentó una nueva versión del misil Paveh: alcanza todo Medio Oriente y ...
 DETALLE5|Los medios oficialistas de la República Islámica detallaron además que el proyectil de crucero puede llegar a una velocidad cercana a 900 kilómetros por hora a una altura inferior a 50 metros sobre el terreno
