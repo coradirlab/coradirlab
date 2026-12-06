@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 15:35:37
+ACTUALIZADO|2026-12-06 15:40:52
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
-DETALLE1|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña
+NOTICIA1|Vacaciones en Brasil 2027: cuánto cuesta alquilar una reposera y una sombrilla en la playa y...
+DETALLE1|A continuación, los importes de los diferentes servicios que se ofrecen en las principales playas del país vecino
 FUENTE1|La Nacion
-NOTICIA2|Max Verstappen firmó un triunfo épico en Abu Dhabi para despedir a su amigo y también homena...
-DETALLE2|El neerlandés se impuso con maniobras de fantasía en la última carrera del año, en Yas Marina; cierre de ciclo junto al ingeniero Lambiase y honró a Johan Geenen
+NOTICIA2|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
+DETALLE2|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña
 FUENTE2|La Nacion
-NOTICIA3|Horóscopo: cómo será tu semana del 6 al 12 de diciembre de 2026
-DETALLE3|Las predicciones de Kirón sobre el amor, el dinero y la suerte
+NOTICIA3|Max Verstappen firmó un triunfo épico en Abu Dhabi para despedir a su amigo y también homena...
+DETALLE3|El neerlandés se impuso con maniobras de fantasía en la última carrera del año, en Yas Marina; cierre de ciclo junto al ingeniero Lambiase y honró a Johan Geenen
 FUENTE3|La Nacion
-NOTICIA4|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
-DETALLE4|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
+NOTICIA4|Horóscopo: cómo será tu semana del 6 al 12 de diciembre de 2026
+DETALLE4|Las predicciones de Kirón sobre el amor, el dinero y la suerte
 FUENTE4|La Nacion
-NOTICIA5|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE5|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+NOTICIA5|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
+DETALLE5|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
 FUENTE5|La Nacion
-NOTICIA6|Un funcionario municipal rescató a un perro que se cayó al mar y el animal le arrancó un ped...
-DETALLE6|El hecho ocurrió en la ciudad patagónica de Comodoro Rivadavia, en Chubut; el intendente destacó su “valentía”; todos quedaron fuera de peligro
+NOTICIA6|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE6|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE6|La Nacion
-NOTICIA7|El lamento y la reacción de Franco Colapinto en su cierre de temporada de Fórmula 1 en Abu D...
-DETALLE7|Tras perder cuatro posiciones en la salida y quedar atrapado en el tráfico, el piloto argentino construyó la remontada: finalizó 11° en la carrera y 12° en el campeonato
+NOTICIA7|Un funcionario municipal rescató a un perro que se cayó al mar y el animal le arrancó un ped...
+DETALLE7|El hecho ocurrió en la ciudad patagónica de Comodoro Rivadavia, en Chubut; el intendente destacó su “valentía”; todos quedaron fuera de peligro
 FUENTE7|La Nacion
-NOTICIA8|La última enseñanza de Gengis Kan está escrita en una corteza de abedul: lograron descifrar ...
-DETALLE8|Arqueólogos de Mongolia y Japón recuperaron 21 fragmentos en el templo de Olon Sum; uno retoma una enseñanza atribuida a Gengis Kan sobre sabiduría y estrategia
+NOTICIA8|El lamento y la reacción de Franco Colapinto en su cierre de temporada de Fórmula 1 en Abu D...
+DETALLE8|Tras perder cuatro posiciones en la salida y quedar atrapado en el tráfico, el piloto argentino construyó la remontada: finalizó 11° en la carrera y 12° en el campeonato
 FUENTE8|La Nacion
-NOTICIA9|Franco Colapinto, la peor largada de la temporada y la protesta por radio: “¿Qué carajo fue ...
-DETALLE9|La carrera en Abu Dhabi no fue la mejor para el argentino, que completó su primer año en la categoría, escaló hasta el puesto 11, pero sufrió durante toda la competencia y no sumó puntos
+NOTICIA9|La última enseñanza de Gengis Kan está escrita en una corteza de abedul: lograron descifrar ...
+DETALLE9|Arqueólogos de Mongolia y Japón recuperaron 21 fragmentos en el templo de Olon Sum; uno retoma una enseñanza atribuida a Gengis Kan sobre sabiduría y estrategia
 FUENTE9|La Nacion
-NOTICIA10|Por qué la pasividad puede ser un riesgo para los mayores de 60 años, según el neurólogo Con...
-DETALLE10|En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable
+NOTICIA10|Franco Colapinto, la peor largada de la temporada y la protesta por radio: “¿Qué carajo fue ...
+DETALLE10|La carrera en Abu Dhabi no fue la mejor para el argentino, que completó su primer año en la categoría, escaló hasta el puesto 11, pero sufrió durante toda la competencia y no sumó puntos
 FUENTE10|La Nacion
-NOTICIA11|El partido de Netanyahu advirtió que buscará derrocar un eventual gobierno de Eisenkot si re...
-DETALLE11|La formación calificó el eventual acuerdo como un “punto de no retorno” y pidió a los diputados que rechacen cualquier Ejecutivo encabezado por el ex jefe del Estado Mayor
-FUENTE11|Infobae Mundo
-NOTICIA12|La campaña contra las “narcolanchas”, una ofensiva que se mantiene a flote pese a sus cuesti...
-DETALLE12|La promocionada estrategia lanzada en 2025 dejó hasta el momento más de 200 muertos en el Caribe y el Pacífico; además de las críticas legales y éticas, la cantidad de droga que ingresa a EE.UU. no sufrió el impacto
-FUENTE12|La Nacion
-NOTICIA13|En qué canal pasan hoy Atlanta vs. Deportivo Madryn por las semifinales del Reducido
-DETALLE13|El partido de vuelta se disputa este domingo en el estadio Don León Kolbovski; en la ida ganó el conjunto de la Patagonia 2 a 1
+NOTICIA11|Por qué la pasividad puede ser un riesgo para los mayores de 60 años, según el neurólogo Con...
+DETALLE11|En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable
+FUENTE11|La Nacion
+NOTICIA12|El partido de Netanyahu advirtió que buscará derrocar un eventual gobierno de Eisenkot si re...
+DETALLE12|La formación calificó el eventual acuerdo como un “punto de no retorno” y pidió a los diputados que rechacen cualquier Ejecutivo encabezado por el ex jefe del Estado Mayor
+FUENTE12|Infobae Mundo
+NOTICIA13|La campaña contra las “narcolanchas”, una ofensiva que se mantiene a flote pese a sus cuesti...
+DETALLE13|La promocionada estrategia lanzada en 2025 dejó hasta el momento más de 200 muertos en el Caribe y el Pacífico; además de las críticas legales y éticas, la cantidad de droga que ingresa a EE.UU. no sufrió el impacto
 FUENTE13|La Nacion
-NOTICIA14|Chery abrió la preventa de su nuevo auto que será el sucesor del QQ
-DETALLE14|El nuevo modelo es un hatchback de cinco plazas con tracción trasera y hasta 400 kilómetros de autonomía declarada; la marca abrió el registro de interesados y todavía no informó el precio
+NOTICIA14|En qué canal pasan hoy Atlanta vs. Deportivo Madryn por las semifinales del Reducido
+DETALLE14|El partido de vuelta se disputa este domingo en el estadio Don León Kolbovski; en la ida ganó el conjunto de la Patagonia 2 a 1
 FUENTE14|La Nacion
-NOTICIA15|Honda mantiene bonificaciones de hasta US$6000, financiación y suma el nuevo City Hatchback ...
-DETALLE15|La automotriz japonesa presentó sus propuestas comerciales para el último mes del año con precios congelados, beneficios de posventa y la llegada de su opción más accesible
+NOTICIA15|Chery abrió la preventa de su nuevo auto que será el sucesor del QQ
+DETALLE15|El nuevo modelo es un hatchback de cinco plazas con tracción trasera y hasta 400 kilómetros de autonomía declarada; la marca abrió el registro de interesados y todavía no informó el precio
 FUENTE15|La Nacion
-NOTICIA16|Los Pumas 7s derrotaron a Sudáfrica y se quedaron con el título en la etapa de Ciudad del Cabo
-DETALLE16|En una brillante actuación, vencieron 24-17 a los locales y se quedaron con su primer lauro de la temporada, tras el subcampeonato en Dubai
+NOTICIA16|Honda mantiene bonificaciones de hasta US$6000, financiación y suma el nuevo City Hatchback ...
+DETALLE16|La automotriz japonesa presentó sus propuestas comerciales para el último mes del año con precios congelados, beneficios de posventa y la llegada de su opción más accesible
 FUENTE16|La Nacion
-NOTICIA17|Por dónde pasan Tristán Suárez vs. Colón y qué canal lo transmite en vivo
-DETALLE17|El partido de vuelta de las semifinales del Reducido de la Primera Nacional se disputa este domingo en el estadio 20 de Octubre de Ezeiza
+NOTICIA17|Los Pumas 7s derrotaron a Sudáfrica y se quedaron con el título en la etapa de Ciudad del Cabo
+DETALLE17|En una brillante actuación, vencieron 24-17 a los locales y se quedaron con su primer lauro de la temporada, tras el subcampeonato en Dubai
 FUENTE17|La Nacion
-NOTICIA18|Horas decisivas en Israel: Gadi Eisenkot corre contra el reloj para formar gobierno y desban...
-DETALLE18|El dirigente opositor cuenta con 47 bancas aseguradas y necesita alcanzar los 61 escaños parlamentarios para asumir el poder.Con el plazo presidencial a punto de expirar a la medianoche, mantiene intensas tratativas con agrupaciones ultraortodoxas y sectores árabes.
-FUENTE18|Clarin
-NOTICIA19|Escándalo en el básquetbol universitario de los Estados Unidos: batalla campal y nueve jugad...
-DETALLE19|Sucedió en un partido entre los jugadores de Manhattan Jaspers y los Fairfield Stags
-FUENTE19|La Nacion
-NOTICIA20|De La Rivera presenta Valor Interior: el disco con el que busca reencontrarse con sus raíces...
-DETALLE20|El dúo cordobés lanzó su sexto álbum de estudio, con colaboraciones de artistas de distintos puntos del paísApuesta por un sonido más orgánico, en un trabajo que también funciona como una reivindicación de la música hecha desde el interior
-FUENTE20|Clarin
+NOTICIA18|Por dónde pasan Tristán Suárez vs. Colón y qué canal lo transmite en vivo
+DETALLE18|El partido de vuelta de las semifinales del Reducido de la Primera Nacional se disputa este domingo en el estadio 20 de Octubre de Ezeiza
+FUENTE18|La Nacion
+NOTICIA19|Horas decisivas en Israel: Gadi Eisenkot corre contra el reloj para formar gobierno y desban...
+DETALLE19|El dirigente opositor cuenta con 47 bancas aseguradas y necesita alcanzar los 61 escaños parlamentarios para asumir el poder.Con el plazo presidencial a punto de expirar a la medianoche, mantiene intensas tratativas con agrupaciones ultraortodoxas y sectores árabes.
+FUENTE19|Clarin
+NOTICIA20|Escándalo en el básquetbol universitario de los Estados Unidos: batalla campal y nueve jugad...
+DETALLE20|Sucedió en un partido entre los jugadores de Manhattan Jaspers y los Fairfield Stags
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
