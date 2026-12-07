@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 10:05:36
+ACTUALIZADO|2026-12-07 10:10:49
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|En qué canal pasan Argentina Sub 17 vs. España Sub 17 hoy, por el Mundial 2026
-DETALLE1|El encuentro correspondiente a los cuartos de final se disputa este lunes desde las 13 (hora argentina) en el Complejo Aspire Zone de Qatar
+NOTICIA1|Corte parcial en la avenida Lugones: hasta cuándo estará interrumpido el tránsito
+DETALLE1|El esquema de cierres y aperturas restringidas de la arteria comenzó este viernes 4 de diciembre y se extenderá hasta este martes; se registraba caos de tránsito en la bajada de la General Paz
 FUENTE1|La Nacion
-NOTICIA2|Qué se sabe de de Romina, la turista argentina desaparecida en El Calafate
-DETALLE2|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña; la desesperada búsqueda de su familia
+NOTICIA2|Globo de Oro 2027: todos los nominados
+DETALLE2|Cara Delevingne y Mike Colter dan a conocer los candidatos de las 28 categorías; la entrega de premios será el domingo 10 de enero, con la conducción de Nikki Glaser
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
-DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Cannes: de la semana del festival en Buenos Aires a cómo serán las celebraciones por sus 80 ...
+DETALLE3|Hoy comienza la clásica Semana de Cannes y en febrero se realizará el primer Festival Lumière en Buenos Aires; mano a mano con Thierry Frémaux, el máximo responsable del festival francés
 FUENTE3|La Nacion
-NOTICIA4|Paritaria con aumento: cuánto cobran las niñeras y cuidadores de adultos en diciembre 2026 y...
-DETALLE4|Rigen nuevos montos para las distintas modalidades de contratación en el último mes del año; cuál es la fecha de cobro del aguinaldo
+NOTICIA4|En qué canal pasan Argentina Sub 17 vs. España Sub 17 hoy, por el Mundial 2026
+DETALLE4|El encuentro correspondiente a los cuartos de final se disputa este lunes desde las 13 (hora argentina) en el Complejo Aspire Zone de Qatar
 FUENTE4|La Nacion
-NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE5|Por el asueto de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+NOTICIA5|Qué se sabe de de Romina, la turista argentina desaparecida en El Calafate
+DETALLE5|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña; la desesperada búsqueda de su familia
 FUENTE5|La Nacion
-NOTICIA6|Corte total en la avenida Lugones: hasta cuándo estará interrumpido el tránsito
-DETALLE6|El esquema de cierres y aperturas restringidas de la arteria comenzó este viernes 4 de diciembre y se extenderá hasta este martes; se registraba caos de tránsito en la bajada de la General Paz
+NOTICIA6|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
+DETALLE6|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|El puente para animales de US$114 millones en California construido sobre una autopista que ...
-DETALLE7|El puente para animales de California abrió sobre la autopista 101 en Los Ángeles, con un costo de 114 millones de dólares y 300.000 carros diarios debajo.
+NOTICIA7|Paritaria con aumento: cuánto cobran las niñeras y cuidadores de adultos en diciembre 2026 y...
+DETALLE7|Rigen nuevos montos para las distintas modalidades de contratación en el último mes del año; cuál es la fecha de cobro del aguinaldo
 FUENTE7|La Nacion
-NOTICIA8|El bisnieto de Benito Mussolini hizo un gol en Lazio y los gestos de los hinchas reflotaron ...
-DETALLE8|Fue en el empate 2-2 contra Atalanta, por la Serie A de Italia
+NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE8|Por el asueto de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
 FUENTE8|La Nacion
-NOTICIA9|Ed Sheeran compró tierras agrícolas, construyó un estanque y plantó más de 14.000 árboles pa...
-DETALLE9|En el condado de Suffolk, el músico reconvirtió campos linderos a su propiedad en un proyecto de reasilvestramiento con lagunas y praderas nativas para recuperar la biodiversidad y compensar su daño al medio ambiente
+NOTICIA9|El puente para animales de US$114 millones en California construido sobre una autopista que ...
+DETALLE9|El puente para animales de California abrió sobre la autopista 101 en Los Ángeles, con un costo de 114 millones de dólares y 300.000 carros diarios debajo.
 FUENTE9|La Nacion
-NOTICIA10|Qué se sabe del corte total en la avenida Lugones
-DETALLE10|Las obras del Paso Bajo Nivel Pampa generan demoras en el ingreso a la ciudad desde la General Paz; el cronograma prevé una reapertura parcial este lunes y otro cierre durante la madrugada del martes
+NOTICIA10|El bisnieto de Benito Mussolini hizo un gol en Lazio y los gestos de los hinchas reflotaron ...
+DETALLE10|Fue en el empate 2-2 contra Atalanta, por la Serie A de Italia
 FUENTE10|La Nacion
-NOTICIA11|Cómo echar a tu vecino del Wi-Fi sin cambiar la contraseña
-DETALLE11|Si alguien utiliza tu red sin permiso, podés bloquear su dispositivo desde la configuración del router
+NOTICIA11|Ed Sheeran compró tierras agrícolas, construyó un estanque y plantó más de 14.000 árboles pa...
+DETALLE11|En el condado de Suffolk, el músico reconvirtió campos linderos a su propiedad en un proyecto de reasilvestramiento con lagunas y praderas nativas para recuperar la biodiversidad y compensar su daño al medio ambiente
 FUENTE11|La Nacion
-NOTICIA12|Fin de semana largo: cómo funcionarán los servicios públicos, el transporte y los bancos
-DETALLE12|Entre el sábado 5 y el martes 8 de diciembre habrá cuatro días consecutivos de descanso por el día no laborable con fines turísticos y el Día de la Inmaculada Concepción; el tren Mitre estará interrumpido por obras
+NOTICIA12|Qué se sabe del corte total en la avenida Lugones
+DETALLE12|Las obras del Paso Bajo Nivel Pampa generan demoras en el ingreso a la ciudad desde la General Paz; el cronograma prevé una reapertura parcial este lunes y otro cierre durante la madrugada del martes
 FUENTE12|La Nacion
-NOTICIA13|Milei difundió una carta de profesores de la UCA que critican el uso de la medición de la po...
-DETALLE13|En la nota, se reclama que se utilicen los datos del Indec y se afirma que el director del Observatorio Social de la Deuda Social utiliza sus mediciones con fines políticos; el presidente llamó “farsante” al prestigioso académico
+NOTICIA13|Cómo echar a tu vecino del Wi-Fi sin cambiar la contraseña
+DETALLE13|Si alguien utiliza tu red sin permiso, podés bloquear su dispositivo desde la configuración del router
 FUENTE13|La Nacion
-NOTICIA14|La sanción a Lando Norris que bajó a McLaren del podio en el Campeonato de Constructores y l...
-DETALLE14|La escudería fue informada tras el Gran Premio de Abu Dhabi
+NOTICIA14|Fin de semana largo: cómo funcionarán los servicios públicos, el transporte y los bancos
+DETALLE14|Entre el sábado 5 y el martes 8 de diciembre habrá cuatro días consecutivos de descanso por el día no laborable con fines turísticos y el Día de la Inmaculada Concepción; el tren Mitre estará interrumpido por obras
 FUENTE14|La Nacion
-NOTICIA15|El Congreso, sin tregua: tres leyes encaminadas y una agenda de Milei que amenaza con desbor...
-DETALLE15|El Poder Ejecutivo no descarta extender las sesiones extraordinarias; las dificultades para sancionar el presupuesto 2027 y la ley Malvinas; los proyectos que podrían postergarse
+NOTICIA15|Milei difundió una carta de profesores de la UCA que critican el uso de la medición de la po...
+DETALLE15|En la nota, se reclama que se utilicen los datos del Indec y se afirma que el director del Observatorio Social de la Deuda Social utiliza sus mediciones con fines políticos; el presidente llamó “farsante” al prestigioso académico
 FUENTE15|La Nacion
-NOTICIA16|Tiramisú navideño, la versión del clásico postre italiano ideal para la mesa dulce de Navidad
-DETALLE16|La preparación se puede realizar con anticipación y conservar en la heladera hasta el momento de servir; los secretos para conseguir un resultado perfecto; los detalles en la nota
+NOTICIA16|La sanción a Lando Norris que bajó a McLaren del podio en el Campeonato de Constructores y l...
+DETALLE16|La escudería fue informada tras el Gran Premio de Abu Dhabi
 FUENTE16|La Nacion
-NOTICIA17|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE17|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+NOTICIA17|El Congreso, sin tregua: tres leyes encaminadas y una agenda de Milei que amenaza con desbor...
+DETALLE17|El Poder Ejecutivo no descarta extender las sesiones extraordinarias; las dificultades para sancionar el presupuesto 2027 y la ley Malvinas; los proyectos que podrían postergarse
 FUENTE17|La Nacion
-NOTICIA18|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
-DETALLE18|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
+NOTICIA18|Tiramisú navideño, la versión del clásico postre italiano ideal para la mesa dulce de Navidad
+DETALLE18|La preparación se puede realizar con anticipación y conservar en la heladera hasta el momento de servir; los secretos para conseguir un resultado perfecto; los detalles en la nota
 FUENTE18|La Nacion
-NOTICIA19|Morillas, el alimento que gana protagonismo en las mesas por su sabor refinado y alto valor ...
-DETALLE19|Estos hongos de ciprés, aportan nutrientes claves como vitamina D2, contienen más del doble de hierro que un champiñón común y una alta concentración de antioxidantes celulares
+NOTICIA19|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE19|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE19|La Nacion
-NOTICIA20|River o Rosario Central: qué equipos hinchan por cada uno en la final del Clausura y cómo se...
-DETALLE20|La eliminación de Independiente le aseguró a Barracas Central su participación en la Copa Sudamericana.Gimnasia La Plata e Independiente Rivadavia de Mendoza necesitan una victoria del Canalla para mejorar su situación.
-FUENTE20|Clarin
+NOTICIA20|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
+DETALLE20|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
