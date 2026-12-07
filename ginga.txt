@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 19:01:16
+ACTUALIZADO|2026-12-07 19:05:41
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Corea del Norte pide a sus ciudadanos que donen dinero para construir nuevos buques de guerra
@@ -36,7 +36,7 @@ FUENTE10|La Nacion
 NOTICIA11|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
 DETALLE11|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE11|La Nacion
-NOTICIA12|Día de poco movimiento: el riesgo país arrancó la semana al alza y se consolidó por encima d...
+NOTICIA12|En un día con poco movimiento, el riesgo país arrancó la semana al alza y se consolidó por e...
 DETALLE12|Los títulos soberanos en dólares operaron con pérdidas, mientras que las acciones argentinas que cotizan en Wall Street tendieron a la baja
 FUENTE12|La Nacion
 NOTICIA13|Reino Unido investiga un “paquete sospechoso” en una base militar de Oxfordshire
