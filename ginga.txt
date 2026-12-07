@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 19:55:36
+ACTUALIZADO|2026-12-07 20:01:22
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Mateo Pellegrino, el optimista del gol: el gigante de Fiorentina marcó de cabeza y de zurda ...
-DETALLE1|El delantero, de 25 años, selló el triunfo del conjunto de Florencia sobre Cagliari por 3 a 1, por la Serie A
+NOTICIA1|Escándalo en San Juan por un grupo de Telegram que difundía imágenes íntimas de mujeres hech...
+DETALLE1|El chat tenía 97 integrantes y exigía aportar fotografías o videos para permitir el ingreso; la Justicia busca determinar si entre las víctimas hay menores de edad
 FUENTE1|La Nacion
 NOTICIA2|El video de Agustín Salvia con Francisco y Prevost que se viralizó en medio de la tensión en...
 DETALLE2|El registro, filmado en 2019 por la hija del investigador, muestra al entonces Papa elogiar el trabajo del director del observatorio; el Santo Padre destacaba la solidez de su metodología y le advertía sobre posibles intentos de influir en sus publicaciones
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: “Nosotros nos preparamos para escenarios súper adversos...
-DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Mateo Pellegrino, el optimista del gol: el gigante de Fiorentina marcó de cabeza y de zurda ...
+DETALLE3|El delantero, de 25 años, selló el triunfo del conjunto de Florencia sobre Cagliari por 3 a 1, por la Serie A
 FUENTE3|La Nacion
-NOTICIA4|Cuántos dólares podrían comprar los argentinos en el año electoral y por qué el Gobierno es ...
-DETALLE4|Comafi estimó que la demanda privada de divisas crecería un 26% respecto de este año; Caputo apuesta a que las inversiones del RIGI y las exportaciones fortalezcan la oferta
+NOTICIA4|Javier Milei y sus medidas, en vivo: “Nosotros nos preparamos para escenarios súper adversos...
+DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Lecornu promete inversión en educación en la recta final de las negociaciones presupuestaria...
-DETALLE5|El Gobierno prevé destinar 2.000 millones de euros adicionales a becas, escuelas y universidades, en medio de protestas y sin mayoría en el Parlamento
-FUENTE5|Infobae Mundo
-NOTICIA6|Acusan de homicidio al sospechoso de matar a corredora salvadoreña en Nueva York
-DETALLE6|Un hombre de 28 años fue acusado de asesinato y otros cargos por la muerte de una corredora en Brooklyn. La víctima fue atacada mientras entrenaba.El acusado confesó su culpabilidad y enfrenta hasta cadena perpetua. Las grabaciones de seguridad y pruebas de ADN lo vinculan al crimen.
-FUENTE6|Clarin
-NOTICIA7|Polémica por los datos de pobreza de la UCA: profesores envían una carta al rector criticand...
-DETALLE7|Numerosos docentes, investigadores y egresados piden que la universidad tome distancia de los trabajos del Observatorio de la Deuda Social y critican a su director, Agustín Salvia, se conoció un video en el que Francisco, en 2019, elogia la seriedad de sus mediciones y le pide que siga adelante.
+NOTICIA5|Cuántos dólares podrían comprar los argentinos en el año electoral y por qué el Gobierno es ...
+DETALLE5|Comafi estimó que la demanda privada de divisas crecería un 26% respecto de este año; Caputo apuesta a que las inversiones del RIGI y las exportaciones fortalezcan la oferta
+FUENTE5|La Nacion
+NOTICIA6|Lecornu promete inversión en educación en la recta final de las negociaciones presupuestaria...
+DETALLE6|El Gobierno prevé destinar 2.000 millones de euros adicionales a becas, escuelas y universidades, en medio de protestas y sin mayoría en el Parlamento
+FUENTE6|Infobae Mundo
+NOTICIA7|Acusan de homicidio al sospechoso de matar a corredora salvadoreña en Nueva York
+DETALLE7|Un hombre de 28 años fue acusado de asesinato y otros cargos por la muerte de una corredora en Brooklyn. La víctima fue atacada mientras entrenaba.El acusado confesó su culpabilidad y enfrenta hasta cadena perpetua. Las grabaciones de seguridad y pruebas de ADN lo vinculan al crimen.
 FUENTE7|Clarin
-NOTICIA8|Cómo ser más feliz con los años: qué propone Arthur Brooks para la segunda mitad de la vida
-DETALLE8|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
-FUENTE8|La Nacion
-NOTICIA9|La policía francesa frustró un plan para secuestrar a Kylian Mbappé y otras personalidades
-DETALLE9|La organización tenía entre sus víctimas a deportistas, artistas y empresarios de gran poder adquisitivo
+NOTICIA8|Polémica por los datos de pobreza de la UCA: profesores envían una carta al rector criticand...
+DETALLE8|Numerosos docentes, investigadores y egresados piden que la universidad tome distancia de los trabajos del Observatorio de la Deuda Social y critican a su director, Agustín Salvia, se conoció un video en el que Francisco, en 2019, elogia la seriedad de sus mediciones y le pide que siga adelante.
+FUENTE8|Clarin
+NOTICIA9|Cómo ser más feliz con los años: qué propone Arthur Brooks para la segunda mitad de la vida
+DETALLE9|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
 FUENTE9|La Nacion
-NOTICIA10|Cambios en la isla: Cuba aprueba las "fintech" y amplía la participación privada en el secto...
-DETALLE10|Las resoluciones oficiales habilitan billeteras electrónicas y plataformas digitales para transferencias, cobros y financiamiento bajo supervisión estatal.La iniciativa clasifica a las entidades en cuatro categorías de riesgo y exige licencias previas emitidas por el organismo emisor.
-FUENTE10|Clarin
-NOTICIA11|La otra cara de la pobreza
-DETALLE11|El informe de la UCA generó polémica en torno al índice de pobreza. Pocos prestaron atención a un factor clave, presente en el estudio, y que podría colaborar a reducir esos indicadores.
+NOTICIA10|La policía francesa frustró un plan para secuestrar a Kylian Mbappé y otras personalidades
+DETALLE10|La organización tenía entre sus víctimas a deportistas, artistas y empresarios de gran poder adquisitivo
+FUENTE10|La Nacion
+NOTICIA11|Cambios en la isla: Cuba aprueba las "fintech" y amplía la participación privada en el secto...
+DETALLE11|Las resoluciones oficiales habilitan billeteras electrónicas y plataformas digitales para transferencias, cobros y financiamiento bajo supervisión estatal.La iniciativa clasifica a las entidades en cuatro categorías de riesgo y exige licencias previas emitidas por el organismo emisor.
 FUENTE11|Clarin
-NOTICIA12|Remesas por WhatsApp, un emprendimiento latino en EEUU que aprovecha subida de los envíos
-DETALLE12|Dos emprendedores lanzan una plataforma para enviar dinero por WhatsApp desde EE.UU. a Latinoamérica, adaptándose al sistema financiero. Las remesas digitales crecen, impulsadas por un nuevo impuesto y la alta bancarización de los migrantes, alcanzando un 80% de adopción.
+NOTICIA12|La otra cara de la pobreza
+DETALLE12|El informe de la UCA generó polémica en torno al índice de pobreza. Pocos prestaron atención a un factor clave, presente en el estudio, y que podría colaborar a reducir esos indicadores.
 FUENTE12|Clarin
-NOTICIA13|Inicia el juicio de EE.UU. contra soldado que se lucró apostando sobre captura de Maduro
-DETALLE13|El juicio en Nueva York contra un militar por apuestas ilegales en predicciones sobre Venezuela inició con la selección del jurado. El acusado, vinculado a la captura de un líder político, enfrenta cargos por fraude y defiende su inocencia alegando uso de información pública.
+NOTICIA13|Remesas por WhatsApp, un emprendimiento latino en EEUU que aprovecha subida de los envíos
+DETALLE13|Dos emprendedores lanzan una plataforma para enviar dinero por WhatsApp desde EE.UU. a Latinoamérica, adaptándose al sistema financiero. Las remesas digitales crecen, impulsadas por un nuevo impuesto y la alta bancarización de los migrantes, alcanzando un 80% de adopción.
 FUENTE13|Clarin
-NOTICIA14|Corea del Norte pide a sus ciudadanos que donen dinero para construir nuevos buques de guerra
-DETALLE14|La televisión estatal mostró a residentes pagando con una aplicación que incluye un fondo específico para los barcos. La iniciativa llega mientras Pyongyang acelera su plan naval y se acerca a terminar su primer submarino nuclear
-FUENTE14|Infobae Mundo
-NOTICIA15|Quién es la turista desaparecida en un cerro de El Calafate: suman un dron a la búsqueda
-DETALLE15|Romina Soledad Lescano Díaz tiene 38 años y es de Tigre.Fue vista por última vez el lunes 30 de noviembre cuando se fue a hacer una travesía sola.
-FUENTE15|Clarin
-NOTICIA16|Delcy Rodríguez calificó la captura de Maduro como "el principio de la transformación" de Ve...
-DETALLE16|En diálogo con The New York Times, la dirigente chavista destacó la apertura de canales de diálogo con Washington tras años de confrontación bilateral.Asimismo, calificó como respetuoso el trato de Donald Trump durante su reunión en Nueva York y rechazó que el país funcione como un estado estadounidense.
+NOTICIA14|Inicia el juicio de EE.UU. contra soldado que se lucró apostando sobre captura de Maduro
+DETALLE14|El juicio en Nueva York contra un militar por apuestas ilegales en predicciones sobre Venezuela inició con la selección del jurado. El acusado, vinculado a la captura de un líder político, enfrenta cargos por fraude y defiende su inocencia alegando uso de información pública.
+FUENTE14|Clarin
+NOTICIA15|Corea del Norte pide a sus ciudadanos que donen dinero para construir nuevos buques de guerra
+DETALLE15|La televisión estatal mostró a residentes pagando con una aplicación que incluye un fondo específico para los barcos. La iniciativa llega mientras Pyongyang acelera su plan naval y se acerca a terminar su primer submarino nuclear
+FUENTE15|Infobae Mundo
+NOTICIA16|Quién es la turista desaparecida en un cerro de El Calafate: suman un dron a la búsqueda
+DETALLE16|Romina Soledad Lescano Díaz tiene 38 años y es de Tigre.Fue vista por última vez el lunes 30 de noviembre cuando se fue a hacer una travesía sola.
 FUENTE16|Clarin
-NOTICIA17|Valentín Yankelevich le dedicó un emotivo mensaje a su abuelo Gustavo: “Me diste lo que más ...
-DETALLE17|El hijo de Romina Yan compartió una fotografía familiar por el cumpleaños número 77 del reconocido productor; el mensaje resalta el rol crucial del empresario en su historia personal
-FUENTE17|La Nacion
-NOTICIA18|Andy García recuerda su exilio de Cuba, al recibir de Donald Trump el Premio Kennedy
-DETALLE18|El intérprete estadounidense de origen cubano recibe un galardón por su carrera en una ceremonia presidida por el líder estadounidense. El homenaje coincide con tensiones entre Washington y La Habana tras un incidente aéreo y declaraciones del mandatario sobre la isla.
-FUENTE18|Clarin
-NOTICIA19|Casi matan a patadas a un chico de 16 años a la salida de un boliche: lo rescató la novia
-DETALLE19|Ocurrió en la ciudad de Totoras, en Santa Fe; el adolescente quedó internado; los agresores todavía no fueron identificados
-FUENTE19|La Nacion
-NOTICIA20|Crisis en uno de los gremios más grandes del país: la Justicia apartó al jefe de la UATRE y ...
-DETALLE20|El fallo desplazó a José Voytenco, en el marco de una causa que investiga. Se investiga un millonario desvío de fondos.El secretario adjunto, Pedro Peger, quedó al frente del gremio y se designó a un administrador judicial para auditar cuentas.
-FUENTE20|Clarin
+NOTICIA17|Delcy Rodríguez calificó la captura de Maduro como "el principio de la transformación" de Ve...
+DETALLE17|En diálogo con The New York Times, la dirigente chavista destacó la apertura de canales de diálogo con Washington tras años de confrontación bilateral.Asimismo, calificó como respetuoso el trato de Donald Trump durante su reunión en Nueva York y rechazó que el país funcione como un estado estadounidense.
+FUENTE17|Clarin
+NOTICIA18|Valentín Yankelevich le dedicó un emotivo mensaje a su abuelo Gustavo: “Me diste lo que más ...
+DETALLE18|El hijo de Romina Yan compartió una fotografía familiar por el cumpleaños número 77 del reconocido productor; el mensaje resalta el rol crucial del empresario en su historia personal
+FUENTE18|La Nacion
+NOTICIA19|Andy García recuerda su exilio de Cuba, al recibir de Donald Trump el Premio Kennedy
+DETALLE19|El intérprete estadounidense de origen cubano recibe un galardón por su carrera en una ceremonia presidida por el líder estadounidense. El homenaje coincide con tensiones entre Washington y La Habana tras un incidente aéreo y declaraciones del mandatario sobre la isla.
+FUENTE19|Clarin
+NOTICIA20|Casi matan a patadas a un chico de 16 años a la salida de un boliche: lo rescató la novia
+DETALLE20|Ocurrió en la ciudad de Totoras, en Santa Fe; el adolescente quedó internado; los agresores todavía no fueron identificados
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
