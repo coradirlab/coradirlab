@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 01:45:44
+ACTUALIZADO|2026-12-07 01:50:43
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
@@ -27,41 +27,41 @@ FUENTE7|La Nacion
 NOTICIA8|Final del Torneo Clausura 2026: día, horario y sede de la definición
 DETALLE8|El encuentro para decidir al campeón tendrá lugar el próximo fin de semana en un escenario donde todavía no se jugó ningún partido del certamen
 FUENTE8|La Nacion
-NOTICIA9|Boca mereció más en Arroyito, pero Rosario Central le puso fin a su ilusión de conquistar cu...
-DETALLE9|El equipo de Arruabarrena cayó 2-0 y se despidió del Clausura; el Canalla, que festejó de la mano de Di María, definirá el título con River, el sábado en La Plata
-FUENTE9|La Nacion
-NOTICIA10|Barcelona marinera: cómo se reinventó la ciudad de cara al Mediterráneo
-DETALLE10|Lejos del Gótico y el Raval, el perfil más luminoso de la ciudad condal nació con las Olimpíadas del ’92 y mira al Mediterráneo a través de La Barceloneta y Poblenou, dos barrios con carácter, historia y cocina de mar.
+NOTICIA9|Ángel Di María, picante tras eliminar a Boca: el dardo a ESPN, el fastidio porque todos habl...
+DETALLE9|Fideo abrió el camino de la victoria por 2-0 de Rosario Central en el Gigante de Arroyito y apuntó contra quienes daban por descontado un Superclásico en la definición del Clausura."Es feo que ninguneen a Central, a Independiente", disparó el campeón del mundo.
+FUENTE9|Clarin
+NOTICIA10|Boca mereció más en Arroyito, pero Rosario Central le puso fin a su ilusión de conquistar cu...
+DETALLE10|El equipo de Arruabarrena cayó 2-0 y se despidió del Clausura; el Canalla, que festejó de la mano de Di María, definirá el título con River, el sábado en La Plata
 FUENTE10|La Nacion
-NOTICIA11|Los memes de la eliminación de Boca vs. Rosario Central: el duelo Di María-Paredes, el arbit...
-DETALLE11|Angelito abrió la cuenta en Arroyito con un penal que generó enojo en el DT xeneize.El árbitro, bajo la lupa de los hinchas boquenses y las reacciones por el gran partido del arquero Werner.Bromas por la derrota de Boca y la clasificación de Central a la final del Clausura contra River.
-FUENTE11|Clarin
-NOTICIA12|De Santucho a Walsh
-DETALLE12|Ponerle a una estación de subte el nombre de un asesino es una demostración de ignorancia e irresponsablidad o de inmoralidad lisa y llana
-FUENTE12|La Nacion
-NOTICIA13|River vs. Rosario Central: el historial de las finales entre ambos y una supremacía que el C...
-DETALLE13|El Millonario tiene una efectividad del ciento por ciento: ganó la Copa Ibarguren en 1938, la Copa Argentina en 2016 y el Trofeo de Campeones en 2023.Será el decimotercer mano a mano entre ambos, con una leve ventaja del equipo de Núñez en el historial de las series eliminatorias.
-FUENTE13|Clarin
-NOTICIA14|Otra mancha en el ascenso: el penal que no cobró Rey Hilfer, candidato a dirigir la final de...
-DETALLE14|El árbitro que asoma como favorito para el duelo que definirá el título de la máxima categoría, quedó en la mira por una entrada de Bonnín, arquero de Deportivo Madryn a Castro, delantero del Bohemio, sin sanción de la pena máxima; el conjunto de Villa Crespo empató y se quedó afuera
-FUENTE14|La Nacion
-NOTICIA15|Así quedó conformada la final del Reducido, por el segundo ascenso a la Liga Profesional
-DETALLE15|Deportivo Madryn y Colón de Santa Fe se impusieron en sus respectivas series de semifinales y jugarán entre sí por un lugar en la elite
+NOTICIA11|Barcelona marinera: cómo se reinventó la ciudad de cara al Mediterráneo
+DETALLE11|Lejos del Gótico y el Raval, el perfil más luminoso de la ciudad condal nació con las Olimpíadas del ’92 y mira al Mediterráneo a través de La Barceloneta y Poblenou, dos barrios con carácter, historia y cocina de mar.
+FUENTE11|La Nacion
+NOTICIA12|Los memes de la eliminación de Boca vs. Rosario Central: el duelo Di María-Paredes, el arbit...
+DETALLE12|Angelito abrió la cuenta en Arroyito con un penal que generó enojo en el DT xeneize.El árbitro, bajo la lupa de los hinchas boquenses y las reacciones por el gran partido del arquero Werner.Bromas por la derrota de Boca y la clasificación de Central a la final del Clausura contra River.
+FUENTE12|Clarin
+NOTICIA13|De Santucho a Walsh
+DETALLE13|Ponerle a una estación de subte el nombre de un asesino es una demostración de ignorancia e irresponsablidad o de inmoralidad lisa y llana
+FUENTE13|La Nacion
+NOTICIA14|River vs. Rosario Central: el historial de las finales entre ambos y una supremacía que el C...
+DETALLE14|El Millonario tiene una efectividad del ciento por ciento: ganó la Copa Ibarguren en 1938, la Copa Argentina en 2016 y el Trofeo de Campeones en 2023.Será el decimotercer mano a mano entre ambos, con una leve ventaja del equipo de Núñez en el historial de las series eliminatorias.
+FUENTE14|Clarin
+NOTICIA15|Otra mancha en el ascenso: el penal que no cobró Rey Hilfer, candidato a dirigir la final de...
+DETALLE15|El árbitro que asoma como favorito para el duelo que definirá el título de la máxima categoría, quedó en la mira por una entrada de Bonnín, arquero de Deportivo Madryn a Castro, delantero del Bohemio, sin sanción de la pena máxima; el conjunto de Villa Crespo empató y se quedó afuera
 FUENTE15|La Nacion
-NOTICIA16|Siniestros en los médanos
-DETALLE16|
+NOTICIA16|Así quedó conformada la final del Reducido, por el segundo ascenso a la Liga Profesional
+DETALLE16|Deportivo Madryn y Colón de Santa Fe se impusieron en sus respectivas series de semifinales y jugarán entre sí por un lugar en la elite
 FUENTE16|La Nacion
-NOTICIA17|Cría cuervos: el PP y Vox, una convivencia con muchos interrogantes
-DETALLE17|Con el retiro de Pedro Sánchez desaparece el principal factor de cohesión entre ambas agrupaciones políticas
+NOTICIA17|Siniestros en los médanos
+DETALLE17|
 FUENTE17|La Nacion
-NOTICIA18|Cartas de lectores: No volver atrás, valientes, de crítico a enemigo
-DETALLE18|
+NOTICIA18|Cría cuervos: el PP y Vox, una convivencia con muchos interrogantes
+DETALLE18|Con el retiro de Pedro Sánchez desaparece el principal factor de cohesión entre ambas agrupaciones políticas
 FUENTE18|La Nacion
-NOTICIA19|La gran apuesta de Pekín por el yuan digital
-DETALLE19|Comienza a configurarse un nuevo espacio de competencia entre EE.UU. y China, cuyo impacto en la economía global es decisivo
+NOTICIA19|Cartas de lectores: No volver atrás, valientes, de crítico a enemigo
+DETALLE19|
 FUENTE19|La Nacion
-NOTICIA20|Tragedia en Brasil: dos muertos y al menos seis heridos por un tiroteo en una fiesta popular
-DETALLE20|Tras el incidente en Bahía, el gobierno municipal decretó tres días de luto oficial y canceló los conciertos.La Policía Civil investiga las causas y busca a los responsables, mientras la Policía Militar reforzó la seguridad en la zona sin registrar detenidos hasta ahora.
-FUENTE20|Clarin
+NOTICIA20|La gran apuesta de Pekín por el yuan digital
+DETALLE20|Comienza a configurarse un nuevo espacio de competencia entre EE.UU. y China, cuyo impacto en la economía global es decisivo
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
