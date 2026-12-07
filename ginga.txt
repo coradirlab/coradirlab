@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 09:01:21
+ACTUALIZADO|2026-12-07 09:05:35
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Así quedó la torre Faisaliah de Riad tras ser alcanzada por un dron lanzado por los rebeldes...
-DETALLE1|El artefacto detonó contra el rascacielos saudita dejando cristales rotos y marcas de fuego en dos niveles comerciales. Los servicios de emergencia confirmaron que no hubo personas lesionadas
-FUENTE1|Infobae Mundo
-NOTICIA2|Sky City, el pueblo indígena de 1.000 años que permanece habitado en lo alto de una meseta e...
-DETALLE2|Sin agua corriente ni electricidad, Acoma conserva prácticas ancestrales sobre su formación rocosa situada cerca de Albuquerque, donde cinco familias custodian viviendas y espacios ceremoniales
+NOTICIA1|Leonardo Ponzio, del interinato en River a llevar al equipo a la final: “Ojalá sea once cont...
+DETALLE1|El entrenador asumió hace poco más de tres meses tras la errática salida de Chacho Coudet y sus registros son muy productivos; le apuntó al arbitraje
+FUENTE1|La Nacion
+NOTICIA2|The Wall Street Journal apoyó a Rafael Grossi como candidato a conducir la ONU
+DETALLE2|El diario norteamericano sostiene que la selección del sucesor de António Guterres puede privilegiar posturas aceptables para las potencias con derecho de veto sobre las reformas
 FUENTE2|Infobae Mundo
-NOTICIA3|Salvadoreño detenido por el ICE tras ganar un millón de dólares busca no ser deportado y dis...
-DETALLE3|Ariel Antonio Velásquez Morales reclamó el premio el 18 de noviembre y fue arrestado seis días después; una jueza frenó su deportación y el gobierno debe responder el 14 de diciembre.
-FUENTE3|La Nacion
-NOTICIA4|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE4|Por el asueto de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
-FUENTE4|La Nacion
-NOTICIA5|¿Es feriado mañana, martes 8 de diciembre, en la Argentina?
-DETALLE5|Tras el día no laborable de este lunes, muchos se preguntan si el martes hay asueto nacional; durante la jornada se conmemora la Inmaculada Concepción
+NOTICIA3|Así quedó la torre Faisaliah de Riad tras ser alcanzada por un dron lanzado por los rebeldes...
+DETALLE3|El artefacto detonó contra el rascacielos saudita dejando cristales rotos y marcas de fuego en dos niveles comerciales. Los servicios de emergencia confirmaron que no hubo personas lesionadas
+FUENTE3|Infobae Mundo
+NOTICIA4|Sky City, el pueblo indígena de 1.000 años que permanece habitado en lo alto de una meseta e...
+DETALLE4|Sin agua corriente ni electricidad, Acoma conserva prácticas ancestrales sobre su formación rocosa situada cerca de Albuquerque, donde cinco familias custodian viviendas y espacios ceremoniales
+FUENTE4|Infobae Mundo
+NOTICIA5|Salvadoreño detenido por el ICE tras ganar un millón de dólares busca no ser deportado y dis...
+DETALLE5|Ariel Antonio Velásquez Morales reclamó el premio el 18 de noviembre y fue arrestado seis días después; una jueza frenó su deportación y el gobierno debe responder el 14 de diciembre.
 FUENTE5|La Nacion
-NOTICIA6|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
-DETALLE6|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA6|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE6|Por el asueto de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
 FUENTE6|La Nacion
-NOTICIA7|River está en la final del Clausura, pero aún no aseguró su lugar en la Copa Libertadores
-DETALLE7|El equipo de Ponzio goleó a Independiente y jugará la definición del torneo el próximo sábado. Sin embargo, llegar al partido decisivo no le garantiza una plaza
+NOTICIA7|¿Es feriado mañana, martes 8 de diciembre, en la Argentina?
+DETALLE7|Tras el día no laborable de este lunes, muchos se preguntan si el martes hay asueto nacional; durante la jornada se conmemora la Inmaculada Concepción
 FUENTE7|La Nacion
-NOTICIA8|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
-DETALLE8|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
+NOTICIA8|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
+DETALLE8|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE8|La Nacion
-NOTICIA9|Horóscopo: cómo será tu semana del 6 al 12 de diciembre de 2026
-DETALLE9|Las predicciones de Kirón sobre el amor, el dinero y la suerte
+NOTICIA9|River está en la final del Clausura, pero aún no aseguró su lugar en la Copa Libertadores
+DETALLE9|El equipo de Ponzio goleó a Independiente y jugará la definición del torneo el próximo sábado. Sin embargo, llegar al partido decisivo no le garantiza una plaza
 FUENTE9|La Nacion
-NOTICIA10|Las hipótesis sobre la desaparición de la turista argentina de 38 años en El Calafate
-DETALLE10|Romina Soledad Lezcano Díaz fue vista por última vez el lunes 30 de noviembre, cuando salió sola hacia el cerro Calafate; los investigadores analizaron las cámaras de seguridad, los registros telefónicos y sus pertenencias para intentar establecer qué ocurrió
+NOTICIA10|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
+DETALLE10|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
 FUENTE10|La Nacion
-NOTICIA11|Cuánto cuesta el pan dulce de Plaza Mayor para esta Navidad y los secretos detrás
-DETALLE11|En diálogo con LA NACION, Federico Yahbes dio detalles del tradicional postre que se ofrece en su restaurante y cómo podés conseguirlo antes de las Fiestas
+NOTICIA11|Horóscopo: cómo será tu semana del 6 al 12 de diciembre de 2026
+DETALLE11|Las predicciones de Kirón sobre el amor, el dinero y la suerte
 FUENTE11|La Nacion
-NOTICIA12|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE12|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+NOTICIA12|Las hipótesis sobre la desaparición de la turista argentina de 38 años en El Calafate
+DETALLE12|Romina Soledad Lezcano Díaz fue vista por última vez el lunes 30 de noviembre, cuando salió sola hacia el cerro Calafate; los investigadores analizaron las cámaras de seguridad, los registros telefónicos y sus pertenencias para intentar establecer qué ocurrió
 FUENTE12|La Nacion
-NOTICIA13|Calendario SUAF: cuándo cobro la Asignación Familiar de diciembre 2026
-DETALLE13|Los beneficiarios de esta prestación ya pueden consultar el cronograma para este mes y el monto; las asignaciones de la Anses tienen un aumento del 2,17% este mes
+NOTICIA13|Cuánto cuesta el pan dulce de Plaza Mayor para esta Navidad y los secretos detrás
+DETALLE13|En diálogo con LA NACION, Federico Yahbes dio detalles del tradicional postre que se ofrece en su restaurante y cómo podés conseguirlo antes de las Fiestas
 FUENTE13|La Nacion
-NOTICIA14|Cinco claves de Gadi Eisenkot: el opositor que perdió a un hijo en Gaza y apunta a ser el pr...
-DETALLE14|Hijo de inmigrantes marroquíes y ex jefe del Estado Mayor, lidera el partido Yashar. Su origen, su carrera militar, su ruptura con Netanyahu y su duelo personal explican su ascenso
-FUENTE14|Infobae Mundo
-NOTICIA15|El precio del bitcoin inició una lenta recuperación luego del derrumbe del fin de semana
-DETALLE15|El sábado tocó un piso inferior a los USD 41.000 por las amenazas a su seguridad. Las demás criptomonedas también muestran subas
-FUENTE15|Infobae Mundo
-NOTICIA16|Eisenkot inició el trámite formal para que el parlamento trate su elección como primer minis...
-DETALLE16|El líder de Yashar informó por carta al presidente del parlamento que logró armar un Ejecutivo. Su bloque busca más tiempo para cerrar un acuerdo con un partido ultraortodoxo y ordenar las disidencias internas
+NOTICIA14|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE14|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+FUENTE14|La Nacion
+NOTICIA15|Calendario SUAF: cuándo cobro la Asignación Familiar de diciembre 2026
+DETALLE15|Los beneficiarios de esta prestación ya pueden consultar el cronograma para este mes y el monto; las asignaciones de la Anses tienen un aumento del 2,17% este mes
+FUENTE15|La Nacion
+NOTICIA16|Cinco claves de Gadi Eisenkot: el opositor que perdió a un hijo en Gaza y apunta a ser el pr...
+DETALLE16|Hijo de inmigrantes marroquíes y ex jefe del Estado Mayor, lidera el partido Yashar. Su origen, su carrera militar, su ruptura con Netanyahu y su duelo personal explican su ascenso
 FUENTE16|Infobae Mundo
-NOTICIA17|Condenado por abusar de su nieta, cumplía prisión domiciliaria y atropelló a un familiar que...
-DETALLE17|El hombre fue condenado el 12 de noviembre a ocho años por el delito de abuso sexual reiterado de la menor de edad, a quien violentó entre 2016 y 2024
-FUENTE17|La Nacion
-NOTICIA18|La isla del Caribe que empieza a recibir inmigrantes deportados por el ICE
-DETALLE18|Jamaica aceptó en octubre el primer vuelo de migrantes de terceros países, bajo un memorando firmado en junio con Washington.
-FUENTE18|La Nacion
-NOTICIA19|Cuánto cuesta el billete del Gordo de Navidad 2026
-DETALLE19|En esta edición, la Lotería de la Provincia de Buenos Aires sortea $2900 millones en su especial de fin de año; el valor del ticket completo y fraccionado
+NOTICIA17|El precio del bitcoin inició una lenta recuperación luego del derrumbe del fin de semana
+DETALLE17|El sábado tocó un piso inferior a los USD 41.000 por las amenazas a su seguridad. Las demás criptomonedas también muestran subas
+FUENTE17|Infobae Mundo
+NOTICIA18|Eisenkot inició el trámite formal para que el parlamento trate su elección como primer minis...
+DETALLE18|El líder de Yashar informó por carta al presidente del parlamento que logró armar un Ejecutivo. Su bloque busca más tiempo para cerrar un acuerdo con un partido ultraortodoxo y ordenar las disidencias internas
+FUENTE18|Infobae Mundo
+NOTICIA19|Condenado por abusar de su nieta, cumplía prisión domiciliaria y atropelló a un familiar que...
+DETALLE19|El hombre fue condenado el 12 de noviembre a ocho años por el delito de abuso sexual reiterado de la menor de edad, a quien violentó entre 2016 y 2024
 FUENTE19|La Nacion
-NOTICIA20|Gordo de Navidad 2026: cuándo es y cuánta plata se sortea
-DETALLE20|La edición especial de fin de año sortea un premio millonario; qué tener en cuenta sobre los boletos que se venden en las agencias provinciales
+NOTICIA20|La isla del Caribe que empieza a recibir inmigrantes deportados por el ICE
+DETALLE20|Jamaica aceptó en octubre el primer vuelo de migrantes de terceros países, bajo un memorando firmado en junio con Washington.
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
