@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 20:10:51
+ACTUALIZADO|2026-12-07 20:16:00
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Qué señalan los expertos como la principal causa de muerte en menores de cinco años
-DETALLE1|En LN+, Jorge Tartaglione, médico cardiólogo, brindó las claves fundamentales para identificar un atragantamiento y detalló las maniobras de primeros auxilios
+NOTICIA1|Hezbollah redobla la presión sobre el gobierno libanés con protestas y bloqueos en Beirut
+DETALLE1|Los manifestantes del grupo terrorista bloquearon la principal ruta de acceso al aeropuerto de la capital libanesa, en la sexta noche consecutiva de movilizaciones contra la decisión del Ejecutivo de avanzar con el desarme de su brazo militar
 FUENTE1|La Nacion
-NOTICIA2|Javier Milei y sus medidas, en vivo: “Nosotros nos preparamos para escenarios súper adversos...
-DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|Víctor, adiestrador canino: “O al perro lo agarrás, lo sentás y en calma le das mimos, o ent...
+DETALLE2|El reconocido profesional reconoció que su postura puede generar “hate” en redes sociales, pero advirtió que es la única forma correcta de hacerlo
 FUENTE2|La Nacion
-NOTICIA3|Agenda de TV y streaming del martes: Barcelona - Manchester City, Aston Villa - PSG y United...
-DETALLE3|El principal torneo de clubes de Europa acapara la atención
+NOTICIA3|Ángel Correa, la gran carta de River para volver a ser campeón: “Ahora disfruto y se me nota...
+DETALLE3|Con nueve goles y tres asistencias en 20 partidos, hoy es el futbolista más determinante del equipo de Leo Ponzio, que jugará la final del Clausura ante Rosario Central
 FUENTE3|La Nacion
-NOTICIA4|Escándalo en San Juan por un grupo de Telegram que difundía imágenes íntimas de mujeres hech...
-DETALLE4|El chat tenía 97 integrantes y exigía aportar fotografías o videos para permitir el ingreso; la Justicia busca determinar si entre las víctimas hay menores de edad
+NOTICIA4|El video de Agustín Salvia con Francisco y Prevost que se viralizó en medio de la tensión en...
+DETALLE4|El registro, filmado en 2019 por la hija del investigador, muestra al entonces Papa elogiar el trabajo del observatorio; el Santo Padre destacaba la solidez de su metodología y advertía sobre posibles intentos de influir en sus publicaciones
 FUENTE4|La Nacion
-NOTICIA5|El video de Agustín Salvia con Francisco y Prevost que se viralizó en medio de la tensión en...
-DETALLE5|El registro, filmado en 2019 por la hija del investigador, muestra al entonces Papa elogiar el trabajo del director del observatorio; el Santo Padre destacaba la solidez de su metodología y le advertía sobre posibles intentos de influir en sus publicaciones
+NOTICIA5|Estanislao Bachrach reflexiona sobre el autoconocimiento y qué implica conocerse a uno mismo
+DETALLE5|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre su desarrollo personal y los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
 FUENTE5|La Nacion
-NOTICIA6|Mateo Pellegrino, el optimista del gol: el gigante de Fiorentina marcó de cabeza y de zurda ...
-DETALLE6|El delantero, de 25 años, selló el triunfo del conjunto de Florencia sobre Cagliari por 3 a 1, por la Serie A
+NOTICIA6|Qué señalan los expertos como la principal causa de muerte en menores de cinco años
+DETALLE6|En LN+, Jorge Tartaglione, médico cardiólogo, brindó las claves fundamentales para identificar un atragantamiento y detalló las maniobras de primeros auxilios
 FUENTE6|La Nacion
-NOTICIA7|Cuántos dólares podrían comprar los argentinos en el año electoral y por qué el Gobierno es ...
-DETALLE7|Comafi estimó que la demanda privada de divisas crecería un 26% respecto de este año; Caputo apuesta a que las inversiones del RIGI y las exportaciones fortalezcan la oferta
+NOTICIA7|Javier Milei y sus medidas, en vivo: “Nosotros nos preparamos para escenarios súper adversos...
+DETALLE7|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE7|La Nacion
-NOTICIA8|Lecornu promete inversión en educación en la recta final de las negociaciones presupuestaria...
-DETALLE8|El Gobierno prevé destinar 2.000 millones de euros adicionales a becas, escuelas y universidades, en medio de protestas y sin mayoría en el Parlamento
-FUENTE8|Infobae Mundo
-NOTICIA9|Acusan de homicidio al sospechoso de matar a corredora salvadoreña en Nueva York
-DETALLE9|Un hombre de 28 años fue acusado de asesinato y otros cargos por la muerte de una corredora en Brooklyn. La víctima fue atacada mientras entrenaba.El acusado confesó su culpabilidad y enfrenta hasta cadena perpetua. Las grabaciones de seguridad y pruebas de ADN lo vinculan al crimen.
-FUENTE9|Clarin
-NOTICIA10|Polémica por los datos de pobreza de la UCA: profesores envían una carta al rector criticand...
-DETALLE10|Numerosos docentes, investigadores y egresados piden que la universidad tome distancia de los trabajos del Observatorio de la Deuda Social y critican a su director, Agustín Salvia, se conoció un video en el que Francisco, en 2019, elogia la seriedad de sus mediciones y le pide que siga adelante.
-FUENTE10|Clarin
-NOTICIA11|Cómo ser más feliz con los años: qué propone Arthur Brooks para la segunda mitad de la vida
-DETALLE11|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
+NOTICIA8|Agenda de TV y streaming del martes: Barcelona - Manchester City, Aston Villa - PSG y United...
+DETALLE8|El principal torneo de clubes de Europa acapara la atención
+FUENTE8|La Nacion
+NOTICIA9|Escándalo en San Juan por un grupo de Telegram que difundía imágenes íntimas de mujeres hech...
+DETALLE9|El chat tenía 97 integrantes y exigía aportar fotografías o videos para permitir el ingreso; la Justicia busca determinar si entre las víctimas hay menores de edad
+FUENTE9|La Nacion
+NOTICIA10|Mateo Pellegrino, el optimista del gol: el gigante de Fiorentina marcó de cabeza y de zurda ...
+DETALLE10|El delantero, de 25 años, selló el triunfo del conjunto de Florencia sobre Cagliari por 3 a 1, por la Serie A
+FUENTE10|La Nacion
+NOTICIA11|Cuántos dólares podrían comprar los argentinos en el año electoral y por qué el Gobierno es ...
+DETALLE11|Comafi estimó que la demanda privada de divisas crecería un 26% respecto de este año; Caputo apuesta a que las inversiones del RIGI y las exportaciones fortalezcan la oferta
 FUENTE11|La Nacion
-NOTICIA12|La policía francesa frustró un plan para secuestrar a Kylian Mbappé y otras personalidades
-DETALLE12|La organización tenía entre sus víctimas a deportistas, artistas y empresarios de gran poder adquisitivo
-FUENTE12|La Nacion
-NOTICIA13|Cambios en la isla: Cuba aprueba las "fintech" y amplía la participación privada en el secto...
-DETALLE13|Las resoluciones oficiales habilitan billeteras electrónicas y plataformas digitales para transferencias, cobros y financiamiento bajo supervisión estatal.La iniciativa clasifica a las entidades en cuatro categorías de riesgo y exige licencias previas emitidas por el organismo emisor.
+NOTICIA12|Lecornu promete inversión en educación en la recta final de las negociaciones presupuestaria...
+DETALLE12|El Gobierno prevé destinar 2.000 millones de euros adicionales a becas, escuelas y universidades, en medio de protestas y sin mayoría en el Parlamento
+FUENTE12|Infobae Mundo
+NOTICIA13|Acusan de homicidio al sospechoso de matar a corredora salvadoreña en Nueva York
+DETALLE13|Un hombre de 28 años fue acusado de asesinato y otros cargos por la muerte de una corredora en Brooklyn. La víctima fue atacada mientras entrenaba.El acusado confesó su culpabilidad y enfrenta hasta cadena perpetua. Las grabaciones de seguridad y pruebas de ADN lo vinculan al crimen.
 FUENTE13|Clarin
-NOTICIA14|La otra cara de la pobreza
-DETALLE14|El informe de la UCA generó polémica en torno al índice de pobreza. Pocos prestaron atención a un factor clave, presente en el estudio, y que podría colaborar a reducir esos indicadores.
+NOTICIA14|Polémica por los datos de pobreza de la UCA: profesores envían una carta al rector criticand...
+DETALLE14|Numerosos docentes, investigadores y egresados piden que la universidad tome distancia de los trabajos del Observatorio de la Deuda Social y critican a su director, Agustín Salvia, se conoció un video en el que Francisco, en 2019, elogia la seriedad de sus mediciones y le pide que siga adelante.
 FUENTE14|Clarin
-NOTICIA15|Remesas por WhatsApp, un emprendimiento latino en EEUU que aprovecha subida de los envíos
-DETALLE15|Dos emprendedores lanzan una plataforma para enviar dinero por WhatsApp desde EE.UU. a Latinoamérica, adaptándose al sistema financiero. Las remesas digitales crecen, impulsadas por un nuevo impuesto y la alta bancarización de los migrantes, alcanzando un 80% de adopción.
-FUENTE15|Clarin
-NOTICIA16|Inicia el juicio de EE.UU. contra soldado que se lucró apostando sobre captura de Maduro
-DETALLE16|El juicio en Nueva York contra un militar por apuestas ilegales en predicciones sobre Venezuela inició con la selección del jurado. El acusado, vinculado a la captura de un líder político, enfrenta cargos por fraude y defiende su inocencia alegando uso de información pública.
-FUENTE16|Clarin
-NOTICIA17|Corea del Norte pide a sus ciudadanos que donen dinero para construir nuevos buques de guerra
-DETALLE17|La televisión estatal mostró a residentes pagando con una aplicación que incluye un fondo específico para los barcos. La iniciativa llega mientras Pyongyang acelera su plan naval y se acerca a terminar su primer submarino nuclear
-FUENTE17|Infobae Mundo
-NOTICIA18|Quién es la turista desaparecida en un cerro de El Calafate: suman un dron a la búsqueda
-DETALLE18|Romina Soledad Lescano Díaz tiene 38 años y es de Tigre.Fue vista por última vez el lunes 30 de noviembre cuando se fue a hacer una travesía sola.
+NOTICIA15|Cómo ser más feliz con los años: qué propone Arthur Brooks para la segunda mitad de la vida
+DETALLE15|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
+FUENTE15|La Nacion
+NOTICIA16|La policía francesa frustró un plan para secuestrar a Kylian Mbappé y otras personalidades
+DETALLE16|La organización tenía entre sus víctimas a deportistas, artistas y empresarios de gran poder adquisitivo
+FUENTE16|La Nacion
+NOTICIA17|Cambios en la isla: Cuba aprueba las "fintech" y amplía la participación privada en el secto...
+DETALLE17|Las resoluciones oficiales habilitan billeteras electrónicas y plataformas digitales para transferencias, cobros y financiamiento bajo supervisión estatal.La iniciativa clasifica a las entidades en cuatro categorías de riesgo y exige licencias previas emitidas por el organismo emisor.
+FUENTE17|Clarin
+NOTICIA18|La otra cara de la pobreza
+DETALLE18|El informe de la UCA generó polémica en torno al índice de pobreza. Pocos prestaron atención a un factor clave, presente en el estudio, y que podría colaborar a reducir esos indicadores.
 FUENTE18|Clarin
-NOTICIA19|Delcy Rodríguez calificó la captura de Maduro como "el principio de la transformación" de Ve...
-DETALLE19|En diálogo con The New York Times, la dirigente chavista destacó la apertura de canales de diálogo con Washington tras años de confrontación bilateral.Asimismo, calificó como respetuoso el trato de Donald Trump durante su reunión en Nueva York y rechazó que el país funcione como un estado estadounidense.
+NOTICIA19|Remesas por WhatsApp, un emprendimiento latino en EEUU que aprovecha subida de los envíos
+DETALLE19|Dos emprendedores lanzan una plataforma para enviar dinero por WhatsApp desde EE.UU. a Latinoamérica, adaptándose al sistema financiero. Las remesas digitales crecen, impulsadas por un nuevo impuesto y la alta bancarización de los migrantes, alcanzando un 80% de adopción.
 FUENTE19|Clarin
-NOTICIA20|Valentín Yankelevich le dedicó un emotivo mensaje a su abuelo Gustavo: “Me diste lo que más ...
-DETALLE20|El hijo de Romina Yan compartió una fotografía familiar por el cumpleaños número 77 del reconocido productor; el mensaje resalta el rol crucial del empresario en su historia personal
-FUENTE20|La Nacion
+NOTICIA20|Inicia el juicio de EE.UU. contra soldado que se lucró apostando sobre captura de Maduro
+DETALLE20|El juicio en Nueva York contra un militar por apuestas ilegales en predicciones sobre Venezuela inició con la selección del jurado. El acusado, vinculado a la captura de un líder político, enfrenta cargos por fraude y defiende su inocencia alegando uso de información pública.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
