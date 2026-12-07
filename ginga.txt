@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 00:01:15
+ACTUALIZADO|2026-12-07 00:05:35
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Violeta Kreimer: la productora argentina que ganó el Oscar a mejor cortometraje de ficción
-DETALLE1|
+NOTICIA1|Solo en Off Zancadillas en el peronismo en busca de la ansiada foto con Lula en Montevideo
+DETALLE1|Karina Milei rechaza opciones para ser candidata, Yamandú Orsi trata bien a la prensa argentina e intentan reflotar la unidad PJ-UCR
 FUENTE1|La Nacion
-NOTICIA2|Horacio Marín: por qué lloró tras un elogio de Milei, la historia familiar detrás de Argenti...
-DETALLE2|El presidente y CEO de YPF relató cómo vivió la presentación del megaproyecto para exportar gas de Vaca Muerta; aseguró que ni él ni Javier Milei verán sus resultados finales desde sus cargos y defendió la estrategia de la compañía sobre combustibles
+NOTICIA2|Navidad real: cuánto cuesta dormir en la propiedad donde el rey Carlos III pasa las fiestas
+DETALLE2|La familia real británica se reúne cada diciembre en Sandringham, una de las residencias privadas del monarca; dentro de la finca hay tres propiedades históricas que se pueden alquilar
 FUENTE2|La Nacion
-NOTICIA3|Sofía Gonet creyó estar en medio de un tiroteo durante una producción de fotos en Recoleta: ...
-DETALLE3|La influencer dijo que había vivido un episodio de inseguridad en ese barrio porteño y decidió contar su versión de los hechos; “no hubo disparos ni se secuestraron armas de fuego”, resaltaron las fuentes policiales consultadas por LA NACION
+NOTICIA3|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
+DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
-DETALLE4|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña
+NOTICIA4|Violeta Kreimer: la productora argentina que ganó el Oscar a mejor cortometraje de ficción
+DETALLE4|
 FUENTE4|La Nacion
-NOTICIA5|Milei renovó sus críticas a Lula: dijo que perjudica al Mercosur y cuestionó su reunión con ...
-DETALLE5|El Presidente acusó a su par brasileño de intentar “imponer su política proteccionista” en el bloque de países sudamericanos; “Se abrazó con los que nos pusieron dos bombas en Argentina”, apuntó
+NOTICIA5|Horacio Marín: por qué lloró tras un elogio de Milei, la historia familiar detrás de Argenti...
+DETALLE5|El presidente y CEO de YPF relató cómo vivió la presentación del megaproyecto para exportar gas de Vaca Muerta; aseguró que ni él ni Javier Milei verán sus resultados finales desde sus cargos y defendió la estrategia de la compañía sobre combustibles
 FUENTE5|La Nacion
-NOTICIA6|Temporal en la costa atlántica y alerta meteorológica por tormentas fuertes en la Ciudad
-DETALLE6|Necochea, Pinamar y otras ciudades al este de la provincia de Buenos Aires experimentaron fuertes fenómenos
+NOTICIA6|Sofía Gonet creyó estar en medio de un tiroteo durante una producción de fotos en Recoleta: ...
+DETALLE6|La influencer dijo que había vivido un episodio de inseguridad en ese barrio porteño y decidió contar su versión de los hechos; “no hubo disparos ni se secuestraron armas de fuego”, resaltaron las fuentes policiales consultadas por LA NACION
 FUENTE6|La Nacion
-NOTICIA7|Otra mancha en el ascenso: el penal que no cobró Rey Hilfer, candidato a dirigir la final de...
-DETALLE7|El árbitro que asoma como favorito para el duelo que definirá el título de la máxima categoría, quedó en la mira por una entrada de Bonnín, arquero de Deportivo Madryn a Castro, delantero del Bohemio, sin sanción de la pena máxima; el conjunto de Villa Crespo empató y se quedó afuera
+NOTICIA7|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
+DETALLE7|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña
 FUENTE7|La Nacion
-NOTICIA8|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE8|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+NOTICIA8|Milei renovó sus críticas a Lula: dijo que perjudica al Mercosur y cuestionó su reunión con ...
+DETALLE8|El Presidente acusó a su par brasileño de intentar “imponer su política proteccionista” en el bloque de países sudamericanos; “Se abrazó con los que nos pusieron dos bombas en Argentina”, apuntó
 FUENTE8|La Nacion
-NOTICIA9|Argentina vs. España, por el Mundial Sub 17: una prueba de fuego en el camino hacia el títul...
-DETALLE9|Se enfrentan este lunes, desde las 13, en busca de un lugar en la semifinal; duelo de candidatos que nunca pudieron consagrarse en la categoría
+NOTICIA9|Temporal en la costa atlántica y alerta meteorológica por tormentas fuertes en la Ciudad
+DETALLE9|Necochea, Pinamar y otras ciudades al este de la provincia de Buenos Aires experimentaron fuertes fenómenos
 FUENTE9|La Nacion
-NOTICIA10|Independiente, un adiós a puro dolor y con la mirada puesta en las elecciones
-DETALLE10|“Llegamos en un momento del club en el que casi no quería venir nadie”, dijo Jadson Viera, que dirigió su último partido con el Rojo este domingo
+NOTICIA10|Otra mancha en el ascenso: el penal que no cobró Rey Hilfer, candidato a dirigir la final de...
+DETALLE10|El árbitro que asoma como favorito para el duelo que definirá el título de la máxima categoría, quedó en la mira por una entrada de Bonnín, arquero de Deportivo Madryn a Castro, delantero del Bohemio, sin sanción de la pena máxima; el conjunto de Villa Crespo empató y se quedó afuera
 FUENTE10|La Nacion
-NOTICIA11|Milei vuelve a su faceta más exitosa
-DETALLE11|El Presidente refuerza sus rasgos de outsider, con el objetivo de mantener a sus fieles más acérrimos, en un contexto desafiante
+NOTICIA11|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE11|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE11|La Nacion
-NOTICIA12|52.000 hectáreas: buscan probar la siembra de cultivos en una de las estancias más lujosas q...
-DETALLE12|El gobierno provincial, que posee bajo administración diversos campos del empresario condenado, se contactó con la Facultad de Agronomía de la UBA para desarrollar proyectos productivos
+NOTICIA12|Argentina vs. España, por el Mundial Sub 17: una prueba de fuego en el camino hacia el títul...
+DETALLE12|Se enfrentan este lunes, desde las 13, en busca de un lugar en la semifinal; duelo de candidatos que nunca pudieron consagrarse en la categoría
 FUENTE12|La Nacion
-NOTICIA13|Agenda presidencial: Javier Milei mantendrá reuniones con empresarios y encabezará un encuen...
-DETALLE13|A partir del miércoles, después del feriado, el Presidente volverá a la actividad; el próximo domingo partirá a Estados Unidos para participar del G20
+NOTICIA13|Independiente, un adiós a puro dolor y con la mirada puesta en las elecciones
+DETALLE13|“Llegamos en un momento del club en el que casi no quería venir nadie”, dijo Jadson Viera, que dirigió su último partido con el Rojo este domingo
 FUENTE13|La Nacion
-NOTICIA14|Estilo Pilar 2026: el diseño contemporáneo habita SLS Pilar Residences
-DETALLE14|Con el lema “Diseño que se vive”, la muestra solidaria despliega su 21° edición hasta el 19 de diciembre. Departamentos intervenidos, premios de interiorismo, un concurso de arte y un paseo gastronómico.
-FUENTE14|Clarin
-NOTICIA15|River se metió en la final con el mensaje que le faltó todo el año: esta vez va en serio
-DETALLE15|Con un descollante Ángel Correa, autor de cuatro goles, el equipo de Ponzio vapuleó 6-1 a Independiente y definirá el Clausura en su mejor momento futbolístico
+NOTICIA14|Milei vuelve a su faceta más exitosa
+DETALLE14|El Presidente refuerza sus rasgos de outsider, con el objetivo de mantener a sus fieles más acérrimos, en un contexto desafiante
+FUENTE14|La Nacion
+NOTICIA15|52.000 hectáreas: buscan probar la siembra de cultivos en una de las estancias más lujosas q...
+DETALLE15|El gobierno provincial, que posee bajo administración diversos campos del empresario condenado, se contactó con la Facultad de Agronomía de la UBA para desarrollar proyectos productivos
 FUENTE15|La Nacion
-NOTICIA16|El penal de Montero a Copetti en el inicio de Rosario Central vs Boca: del "siga, siga" de T...
-DETALLE16|El arquero colombiano se llevó puesto al delantero dentro del área tras un pase atrás de Jagger Herrera.El árbitro había dado continuidad pero Salomé Di Iorio, desde Ezeiza, le torció con acierto la decisión inicial.
-FUENTE16|Clarin
-NOTICIA17|Leonardo Ponzio, del interinato en River a llevar al equipo a la final: “Queremos ganarla, p...
-DETALLE17|El entrenador asumió hace poco más de tres meses tras la errática salida de Chacho Coudet y sus registros son muy productivos
-FUENTE17|La Nacion
-NOTICIA18|Horóscopo: cómo será tu semana del 6 al 12 de diciembre de 2026
-DETALLE18|Las predicciones de Kirón sobre el amor, el dinero y la suerte
+NOTICIA16|Agenda presidencial: Javier Milei mantendrá reuniones con empresarios y encabezará un encuen...
+DETALLE16|A partir del miércoles, después del feriado, el Presidente volverá a la actividad; el próximo domingo partirá a Estados Unidos para participar del G20
+FUENTE16|La Nacion
+NOTICIA17|Estilo Pilar 2026: el diseño contemporáneo habita SLS Pilar Residences
+DETALLE17|Con el lema “Diseño que se vive”, la muestra solidaria despliega su 21° edición hasta el 19 de diciembre. Departamentos intervenidos, premios de interiorismo, un concurso de arte y un paseo gastronómico.
+FUENTE17|Clarin
+NOTICIA18|River se metió en la final con el mensaje que le faltó todo el año: esta vez va en serio
+DETALLE18|Con un descollante Ángel Correa, autor de cuatro goles, el equipo de Ponzio vapuleó 6-1 a Independiente y definirá el Clausura en su mejor momento futbolístico
 FUENTE18|La Nacion
-NOTICIA19|El proyecto de ley que busca terminar con las detenciones migratorias del ICE y limitar facu...
-DETALLE19|La Melt ICE Act, de la demócrata Delia Ramirez, liberaría a los detenidos por el DHS y prohibiría usar fondos del ICE para arrestos migratorios civiles.
-FUENTE19|La Nacion
-NOTICIA20|Horóscopo de hoy, lunes 07 de diciembre: las predicciones para la salud, el amor y el dinero
-DETALLE20|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
-FUENTE20|Clarin
+NOTICIA19|El penal de Montero a Copetti en el inicio de Rosario Central vs Boca: del "siga, siga" de T...
+DETALLE19|El arquero colombiano se llevó puesto al delantero dentro del área tras un pase atrás de Jagger Herrera.El árbitro había dado continuidad pero Salomé Di Iorio, desde Ezeiza, le torció con acierto la decisión inicial.
+FUENTE19|Clarin
+NOTICIA20|Leonardo Ponzio, del interinato en River a llevar al equipo a la final: “Queremos ganarla, p...
+DETALLE20|El entrenador asumió hace poco más de tres meses tras la errática salida de Chacho Coudet y sus registros son muy productivos
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
