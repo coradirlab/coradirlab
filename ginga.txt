@@ -1,61 +1,61 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 11:10:49
+ACTUALIZADO|2026-12-07 11:15:53
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Dos investigaciones de LA NACION fueron seleccionadas entre las diez mejores del año en Amér...
-DETALLE1|Los trabajos sobre el criptoescándalo $LIBRA y los negocios oscuros de la AFA fueron reconocidos entre más de 300 postulaciones durante la Conferencia Latinoamericana de Periodismo de Investigación
+NOTICIA1|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
+DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|La Corte Suprema acelera para resolver antes del fin de año sobre la reelección de Gildo Ins...
-DETALLE2|Los jueces tienen previstos tres encuentros definitorios antes del cierre de 2026 y podrían surgir fallos de alto voltaje político
+NOTICIA2|Dos investigaciones de LA NACION fueron seleccionadas entre las diez mejores del año en Amér...
+DETALLE2|Los trabajos sobre el criptoescándalo $LIBRA y los negocios oscuros de la AFA fueron reconocidos entre más de 300 postulaciones durante la Conferencia Latinoamericana de Periodismo de Investigación
 FUENTE2|La Nacion
-NOTICIA3|Catherine Fulop se emocionó al conocer a María Corina Machado y destacó su lucha: las fotos ...
-DETALLE3|La actriz compartió imágenes junto a la Premio Nobel de la Paz y publicó una extensa reflexión en la que manifestó su deseo de involucrarse más activamente en la causa por la libertad de Venezuela
+NOTICIA3|La Corte Suprema acelera para resolver antes del fin de año sobre la reelección de Gildo Ins...
+DETALLE3|Los jueces tienen previstos tres encuentros definitorios antes del cierre de 2026 y podrían surgir fallos de alto voltaje político
 FUENTE3|La Nacion
-NOTICIA4|Qué dice la carta de profesores y egresados de la UCA que cuestiona la medición de la pobrez...
-DETALLE4|Los firmantes de la misiva aseguran que, normalizado el Indec, sus cifras deben tomarse como válidas; además, cuestionan el uso político del relevamiento
+NOTICIA4|Catherine Fulop se emocionó al conocer a María Corina Machado y destacó su lucha: las fotos ...
+DETALLE4|La actriz compartió imágenes junto a la Premio Nobel de la Paz y publicó una extensa reflexión en la que manifestó su deseo de involucrarse más activamente en la causa por la libertad de Venezuela
 FUENTE4|La Nacion
-NOTICIA5|Qué se sabe de de Romina, la turista argentina desaparecida en El Calafate
-DETALLE5|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña; la desesperada búsqueda de su familia
+NOTICIA5|Qué dice la carta de profesores y egresados de la UCA que cuestiona la medición de la pobrez...
+DETALLE5|Los firmantes de la misiva aseguran que, normalizado el Indec, sus cifras deben tomarse como válidas; además, cuestionan el uso político del relevamiento
 FUENTE5|La Nacion
-NOTICIA6|Qué día será el más caluroso de la semana, a cuánto llegará la temperatura máxima y para cuá...
-DETALLE6|Un frente frío ingresará sobre el AMBA tras una jornada de calor agobiante; el viento rotará hacia el sur y el este con ráfagas de unos 45 km/h
+NOTICIA6|Qué se sabe de de Romina, la turista argentina desaparecida en El Calafate
+DETALLE6|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña; la desesperada búsqueda de su familia
 FUENTE6|La Nacion
-NOTICIA7|Darío Sztajnszrajber plantea para qué sirve la filosofía: “Para cuestionar por qué todo tien...
-DETALLE7|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA7|Qué día será el más caluroso de la semana, a cuánto llegará la temperatura máxima y para cuá...
+DETALLE7|Un frente frío ingresará sobre el AMBA tras una jornada de calor agobiante; el viento rotará hacia el sur y el este con ráfagas de unos 45 km/h
 FUENTE7|La Nacion
-NOTICIA8|Estanislao Bachrach reflexiona sobre el autoconocimiento y qué implica conocerse a uno mismo
-DETALLE8|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre su desarrollo personal y los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
+NOTICIA8|Darío Sztajnszrajber plantea para qué sirve la filosofía: “Para cuestionar por qué todo tien...
+DETALLE8|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE8|La Nacion
-NOTICIA9|Artemis II: las expectativas de Reid Wiseman para la próxima misión de la NASA y el legado p...
-DETALLE9|Tras su regreso a la Tierra, Donald Trump le entregó a cada tripulante una medalla Medalla de Honor Espacial del Congreso, durante una ceremonia en el Centro Espacial Jonhson de Houston
+NOTICIA9|Estanislao Bachrach reflexiona sobre el autoconocimiento y qué implica conocerse a uno mismo
+DETALLE9|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre su desarrollo personal y los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
 FUENTE9|La Nacion
-NOTICIA10|Diálogo interno: Pilar Sordo detalla cómo puede ayudar a fortalecer la estabilidad emocional
-DETALLE10|En una entrevista con LA NACION, la especialista analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA10|Artemis II: las expectativas de Reid Wiseman para la próxima misión de la NASA y el legado p...
+DETALLE10|Tras su regreso a la Tierra, Donald Trump le entregó a cada tripulante una medalla Medalla de Honor Espacial del Congreso, durante una ceremonia en el Centro Espacial Jonhson de Houston
 FUENTE10|La Nacion
-NOTICIA11|Parkinson: cómo reconocer una de sus primeras señales, según un especialista
-DETALLE11|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
+NOTICIA11|Diálogo interno: Pilar Sordo detalla cómo puede ayudar a fortalecer la estabilidad emocional
+DETALLE11|En una entrevista con LA NACION, la especialista analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE11|La Nacion
-NOTICIA12|Qué señalan los expertos como la principal causa de muerte en menores de cinco años
-DETALLE12|En LN+, Jorge Tartaglione, médico cardiólogo, brindó las claves fundamentales para identificar un atragantamiento y detalló las maniobras de primeros auxilios
+NOTICIA12|Parkinson: cómo reconocer una de sus primeras señales, según un especialista
+DETALLE12|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
 FUENTE12|La Nacion
-NOTICIA13|Cómo ser más feliz con los años: qué propone Arthur Brooks para la segunda mitad de la vida
-DETALLE13|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
+NOTICIA13|Qué señalan los expertos como la principal causa de muerte en menores de cinco años
+DETALLE13|En LN+, Jorge Tartaglione, médico cardiólogo, brindó las claves fundamentales para identificar un atragantamiento y detalló las maniobras de primeros auxilios
 FUENTE13|La Nacion
-NOTICIA14|Stefano Marconi Sgroi, el niño de 9 años que es fan de Colapinto y tiene el coeficiente inte...
-DETALLE14|Vive en Tolosa, La Plata, y en su visita a LN+ dejó en claro su amor por la mecánica automotriz; “Desde muy chiquito que tengo la idea de hacer un vehículo propio”, manifestó
+NOTICIA14|Cómo ser más feliz con los años: qué propone Arthur Brooks para la segunda mitad de la vida
+DETALLE14|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
 FUENTE14|La Nacion
-NOTICIA15|Gabriel Rolón reflexiona sobre qué significa ser un hijo deseado y cómo se expresa el amor e...
-DETALLE15|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
+NOTICIA15|Stefano Marconi Sgroi, el niño de 9 años que es fan de Colapinto y tiene el coeficiente inte...
+DETALLE15|Vive en Tolosa, La Plata, y en su visita a LN+ dejó en claro su amor por la mecánica automotriz; “Desde muy chiquito que tengo la idea de hacer un vehículo propio”, manifestó
 FUENTE15|La Nacion
-NOTICIA16|Lisa Watson, editora del diario de las islas Malvinas: “Es inmoral deshumanizar a toda una c...
-DETALLE16|La jefa de redacción del Penguin News cuestiona al gobierno argentino por intentar disminuir la legitimidad de la existencia de los isleños; habla de los mensajes que recibe desde el continente
+NOTICIA16|Gabriel Rolón reflexiona sobre qué significa ser un hijo deseado y cómo se expresa el amor e...
+DETALLE16|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
 FUENTE16|La Nacion
-NOTICIA17|Gastón Gaudio explotó tras la goleada sufrida por Independiente y le apuntó a la actual diri...
-DETALLE17|El extenista, uno de los candidatos en las elecciones presidenciales del próximo domingo en el Rojo, pidió que la gente vaya a votar
+NOTICIA17|Lisa Watson, editora del diario de las islas Malvinas: “Es inmoral deshumanizar a toda una c...
+DETALLE17|La jefa de redacción del Penguin News cuestiona al gobierno argentino por intentar disminuir la legitimidad de la existencia de los isleños; habla de los mensajes que recibe desde el continente
 FUENTE17|La Nacion
-NOTICIA18|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
-DETALLE18|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA18|Gastón Gaudio explotó tras la goleada sufrida por Independiente y le apuntó a la actual diri...
+DETALLE18|El extenista, uno de los candidatos en las elecciones presidenciales del próximo domingo en el Rojo, pidió que la gente vaya a votar
 FUENTE18|La Nacion
 NOTICIA19|River y Rosario Central jugarán la final del Torneo Clausura: día, sede y todo lo que hay qu...
 DETALLE19|El Millonario goleó a Independiente y el Canalla eliminó a Boca para avanzar al partido decisivo del certamen. La definición será el próximo sábado en La Plata y otorgará un lugar en la Copa Libertadores 2027
