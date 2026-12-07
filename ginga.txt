@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 09:40:52
+ACTUALIZADO|2026-12-07 09:45:47
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Fin de semana largo: cómo funcionarán los servicios públicos, el transporte y los bancos
-DETALLE1|Entre el sábado 5 y el martes 8 de diciembre habrá cuatro días consecutivos de descanso por el día no laborable con fines turísticos y el Día de la Inmaculada Concepción; el tren Mitre estará interrumpido por obras
+NOTICIA1|Qué se sabe del corte total en la avenida Lugones
+DETALLE1|Las obras del Paso Bajo Nivel Pampa generan demoras en el ingreso a la ciudad desde la General Paz; el cronograma prevé una reapertura parcial este lunes y otro cierre durante la madrugada del martes
 FUENTE1|La Nacion
-NOTICIA2|Milei difundió una carta de profesores de la UCA que critican el uso de la medición de la po...
-DETALLE2|En la nota, se reclama que se utilicen los datos del Indec y se afirma que el director del Observatorio Social de la Deuda Social utiliza sus mediciones con fines políticos; el presidente llamó “farsante” al prestigioso académico
+NOTICIA2|Cómo echar a tu vecino del Wi-Fi sin cambiar la contraseña
+DETALLE2|Si alguien utiliza tu red sin permiso, podés bloquear su dispositivo desde la configuración del router
 FUENTE2|La Nacion
-NOTICIA3|Qué se sabe del corte total en la avenida Lugones
-DETALLE3|Las obras del Paso Bajo Nivel Pampa generan demoras en el ingreso a la ciudad desde la General Paz; el cronograma prevé una reapertura parcial este lunes y otro cierre durante la madrugada del martes
+NOTICIA3|Fin de semana largo: cómo funcionarán los servicios públicos, el transporte y los bancos
+DETALLE3|Entre el sábado 5 y el martes 8 de diciembre habrá cuatro días consecutivos de descanso por el día no laborable con fines turísticos y el Día de la Inmaculada Concepción; el tren Mitre estará interrumpido por obras
 FUENTE3|La Nacion
-NOTICIA4|La sanción a Lando Norris que bajó a McLaren del podio en el Campeonato de Constructores y l...
-DETALLE4|La escudería fue informada tras el Gran Premio de Abu Dhabi
+NOTICIA4|Milei difundió una carta de profesores de la UCA que critican el uso de la medición de la po...
+DETALLE4|En la nota, se reclama que se utilicen los datos del Indec y se afirma que el director del Observatorio Social de la Deuda Social utiliza sus mediciones con fines políticos; el presidente llamó “farsante” al prestigioso académico
 FUENTE4|La Nacion
-NOTICIA5|El Congreso, sin tregua: tres leyes encaminadas y una agenda de Milei que amenaza con desbor...
-DETALLE5|El Poder Ejecutivo no descarta extender las sesiones extraordinarias; las dificultades para sancionar el presupuesto 2027 y la ley Malvinas; los proyectos que podrían postergarse
+NOTICIA5|La sanción a Lando Norris que bajó a McLaren del podio en el Campeonato de Constructores y l...
+DETALLE5|La escudería fue informada tras el Gran Premio de Abu Dhabi
 FUENTE5|La Nacion
-NOTICIA6|Tiramisú navideño, la versión del clásico postre italiano ideal para la mesa dulce de Navidad
-DETALLE6|La preparación se puede realizar con anticipación y conservar en la heladera hasta el momento de servir; los secretos para conseguir un resultado perfecto; los detalles en la nota
+NOTICIA6|El Congreso, sin tregua: tres leyes encaminadas y una agenda de Milei que amenaza con desbor...
+DETALLE6|El Poder Ejecutivo no descarta extender las sesiones extraordinarias; las dificultades para sancionar el presupuesto 2027 y la ley Malvinas; los proyectos que podrían postergarse
 FUENTE6|La Nacion
-NOTICIA7|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE7|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+NOTICIA7|Tiramisú navideño, la versión del clásico postre italiano ideal para la mesa dulce de Navidad
+DETALLE7|La preparación se puede realizar con anticipación y conservar en la heladera hasta el momento de servir; los secretos para conseguir un resultado perfecto; los detalles en la nota
 FUENTE7|La Nacion
-NOTICIA8|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
-DETALLE8|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
+NOTICIA8|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE8|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE8|La Nacion
-NOTICIA9|Morillas, el alimento que gana protagonismo en las mesas por su sabor refinado y alto valor ...
-DETALLE9|Estos hongos de ciprés, aportan nutrientes claves como vitamina D2, contienen más del doble de hierro que un champiñón común y una alta concentración de antioxidantes celulares
+NOTICIA9|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
+DETALLE9|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
 FUENTE9|La Nacion
-NOTICIA10|Bernardo Stamateas, psicólogo: “Ser paciente significa reconocer que no todo lo que ocurre a...
-DETALLE10|El reconocido escritor habla en su nuevo libro “Riqueza interior” sobre la impaciencia de hoy en día y da consejos para ganar paz interior
+NOTICIA10|Morillas, el alimento que gana protagonismo en las mesas por su sabor refinado y alto valor ...
+DETALLE10|Estos hongos de ciprés, aportan nutrientes claves como vitamina D2, contienen más del doble de hierro que un champiñón común y una alta concentración de antioxidantes celulares
 FUENTE10|La Nacion
-NOTICIA11|Qué día será el más caluroso de la semana, a cuánto llegará la temperatura máxima y para cuá...
-DETALLE11|Un frente frío ingresará sobre el AMBA tras una jornada de calor agobiante; el viento rotará hacia el sur y el este con ráfagas de unos 45 km/h
+NOTICIA11|Bernardo Stamateas, psicólogo: “Ser paciente significa reconocer que no todo lo que ocurre a...
+DETALLE11|El reconocido escritor habla en su nuevo libro “Riqueza interior” sobre la impaciencia de hoy en día y da consejos para ganar paz interior
 FUENTE11|La Nacion
-NOTICIA12|Darío Sztajnszrajber plantea para qué sirve la filosofía: “Para cuestionar por qué todo tien...
-DETALLE12|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA12|Qué día será el más caluroso de la semana, a cuánto llegará la temperatura máxima y para cuá...
+DETALLE12|Un frente frío ingresará sobre el AMBA tras una jornada de calor agobiante; el viento rotará hacia el sur y el este con ráfagas de unos 45 km/h
 FUENTE12|La Nacion
-NOTICIA13|Estanislao Bachrach reflexiona sobre el autoconocimiento y qué implica conocerse a uno mismo
-DETALLE13|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre su desarrollo personal y los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
+NOTICIA13|Darío Sztajnszrajber plantea para qué sirve la filosofía: “Para cuestionar por qué todo tien...
+DETALLE13|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE13|La Nacion
-NOTICIA14|Artemis II: las expectativas de Reid Wiseman para la próxima misión de la NASA y el legado p...
-DETALLE14|Tras su regreso a la Tierra, Donald Trump le entregó a cada tripulante una medalla Medalla de Honor Espacial del Congreso, durante una ceremonia en el Centro Espacial Jonhson de Houston
+NOTICIA14|Estanislao Bachrach reflexiona sobre el autoconocimiento y qué implica conocerse a uno mismo
+DETALLE14|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre su desarrollo personal y los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
 FUENTE14|La Nacion
-NOTICIA15|Diálogo interno: Pilar Sordo detalla cómo puede ayudar a fortalecer la estabilidad emocional
-DETALLE15|En una entrevista con LA NACION, la especialista analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA15|Artemis II: las expectativas de Reid Wiseman para la próxima misión de la NASA y el legado p...
+DETALLE15|Tras su regreso a la Tierra, Donald Trump le entregó a cada tripulante una medalla Medalla de Honor Espacial del Congreso, durante una ceremonia en el Centro Espacial Jonhson de Houston
 FUENTE15|La Nacion
-NOTICIA16|Parkinson: cómo reconocer una de sus primeras señales, según un especialista
-DETALLE16|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
+NOTICIA16|Diálogo interno: Pilar Sordo detalla cómo puede ayudar a fortalecer la estabilidad emocional
+DETALLE16|En una entrevista con LA NACION, la especialista analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE16|La Nacion
-NOTICIA17|Qué señalan los expertos como la principal causa de muerte en menores de cinco años
-DETALLE17|En LN+, Jorge Tartaglione, médico cardiólogo, brindó las claves fundamentales para identificar un atragantamiento y detalló las maniobras de primeros auxilios
+NOTICIA17|Parkinson: cómo reconocer una de sus primeras señales, según un especialista
+DETALLE17|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
 FUENTE17|La Nacion
-NOTICIA18|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
-DETALLE18|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA18|Qué señalan los expertos como la principal causa de muerte en menores de cinco años
+DETALLE18|En LN+, Jorge Tartaglione, médico cardiólogo, brindó las claves fundamentales para identificar un atragantamiento y detalló las maniobras de primeros auxilios
 FUENTE18|La Nacion
-NOTICIA19|Cómo ser más feliz con los años: qué propone Arthur Brooks para la segunda mitad de la vida
-DETALLE19|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
+NOTICIA19|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
+DETALLE19|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE19|La Nacion
-NOTICIA20|Stefano Marconi Sgroi, el niño de 9 años que es fan de Colapinto y tiene el coeficiente inte...
-DETALLE20|Vive en Tolosa, La Plata, y en su visita a LN+ dejó en claro su amor por la mecánica automotriz; “Desde muy chiquito que tengo la idea de hacer un vehículo propio”, manifestó
+NOTICIA20|Cómo ser más feliz con los años: qué propone Arthur Brooks para la segunda mitad de la vida
+DETALLE20|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
