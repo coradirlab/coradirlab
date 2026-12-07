@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 07:15:47
+ACTUALIZADO|2026-12-07 07:20:46
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
-DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|¿Es feriado hoy, lunes 7 de diciembre, en la Argentina?
+DETALLE1|Este fin de semana es extralargo para gran parte de la población; mientras que el lunes es un día no laborable puente, el martes es un feriado nacional
 FUENTE1|La Nacion
-NOTICIA2|La Anmat prohibió el uso de un lote de fentanilo tras una denuncia de un hospital de La Pampa
-DETALLE2|El organismo instruyó a todas las instituciones sanitarias del país a abstenerse de utilizar este producto; “presunto desvío de calidad”, es lo que se investiga
+NOTICIA2|Su refugio en el Delta del Tigre: fue construido por Sarmiento en 1855, un incendio lo dejó ...
+DETALLE2|La casa de fin de semana del prócer argentino es una reliquia que duerme en las islas frente al municipio bonaerense; a continuación, la historia que guarda tras sus muros
 FUENTE2|La Nacion
-NOTICIA3|Corte total en la avenida Lugones: hasta cuándo estará interrumpido el tránsito
-DETALLE3|El esquema de cierres y aperturas restringidas de la arteria comenzó este viernes 4 de diciembre y se extenderá hasta este martes; se registraba caos de tránsito en la bajada de la General Paz
+NOTICIA3|Niña actriz: protagonizó un éxito de taquilla y a los 10 años fue nominada al Oscar, pero do...
+DETALLE3|A dos décadas del estreno de la exitosa película, los trastornos alimenticios que enfrentó la actriz en su adolescencia y los episodios traumáticos que marcaron su vida personal
 FUENTE3|La Nacion
-NOTICIA4|Real Central le facturó más de $1000 millones a las cinco sociedades con las que compartió s...
-DETALLE4|Las empresas son Servicios Lindor SA, Servicios Neurus SA, Maroma SA, Vandap SAS y Wicca SAS, que entre sus autoridades tiene a la pareja del tesorero Pablo Toviggino, María Florencia Sartirana
+NOTICIA4|La acusan de volver a plagiar a Wanda Nara: la China Suárez compartió una foto íntima y gene...
+DETALLE4|La actriz compartió una imagen tomada por el delantero y el estilo campestre del lugar despertó comparaciones inmediatas con la histórica vivienda de la mediática en Italia
 FUENTE4|La Nacion
-NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE5|Por el asueto de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+NOTICIA5|Fenómenos astronómicos 2027: todos los eclipses y lluvias de estrellas que se verán desde la...
+DETALLE5|La NASA confirmó el calendario de eventos que se podrán ver en el territorio argentino; conocé el detalle
 FUENTE5|La Nacion
-NOTICIA6|Tabernas, fondas y cafés
-DETALLE6|
+NOTICIA6|Vacaciones en Brasil 2027: cuánto cuesta alquilar una reposera y una sombrilla en la playa y...
+DETALLE6|A continuación, los importes de los diferentes servicios que se ofrecen en las principales playas del país vecino
 FUENTE6|La Nacion
-NOTICIA7|Lewis Hamilton habló sobre la desigualdad económica y Elon Musk salió a cruzarlo: “Hipócrita”
-DETALLE7|El piloto de Fórmula 1 habló sobre la situación de los niños en el mundo y, sin nombrarlo, apuntó contra el empresario; el magnate respondió a través de las redes
+NOTICIA7|Morillas, el alimento que gana protagonismo en las mesas por su sabor refinado y alto valor ...
+DETALLE7|Estos hongos de ciprés, aportan nutrientes claves como vitamina D2, contienen más del doble de hierro que un champiñón común y una alta concentración de antioxidantes celulares
 FUENTE7|La Nacion
-NOTICIA8|Milei habló sobre la economía de cara a un año electoral, una eventual candidatura de Karina...
-DETALLE8|El Presidente aseguró que el Gobierno está preparado para afrontar un escenario político adverso, elogió el armado de La Libertad Avanza y justificó sus cuestionamientos a periodistas
+NOTICIA8|Zohran Mamdani, sobre la nueva ley de Nueva York: “No dejaremos que Amazon se burle de nosot...
+DETALLE8|El alcalde defendió la Delivery Protection Act, que obligaría a Amazon a contratar en forma directa a sus repartidores
 FUENTE8|La Nacion
-NOTICIA9|Límite del 401(k) del IRS en 2027: cuánto podrán aportar los trabajadores de 60 a 63 años en...
-DETALLE9|El IRS actualizó los límites de ahorro para la jubilación. Los trabajadores próximos a la edad de retiro podrán beneficiarse de una disposición especial.
-FUENTE9|Clarin
-NOTICIA10|Un empresario dio los viernes libres a sus empleados: cómo evolucionaron los ingresos tres a...
-DETALLE10|Brick Media, una agencia de marketing de Florida, implementó una semana laboral de cuatro días sin reducir salarios. El experimento también produjo cambios en la cantidad de clientes y en la permanencia de sus trabajadores.
-FUENTE10|Clarin
-NOTICIA11|Sada Abe, la geisha que asesinó a su amante y se convirtió en una celebridad del Japón de la...
-DETALLE11|En 1936, fue condenada a seis años de prisión, pese a que ella misma había solicitado la pena de muerte.Sus confesiones despertaron un debate sobre la sexualidad femenina e inspiraron producciones literarias y cinematográficas.
-FUENTE11|Clarin
-NOTICIA12|Esther García Llovet, autora española: “Quería un lugar parecido a los telos de Buenos Aires"
-DETALLE12|La autora vuelve con Las jefas, una novela protagonizada por tres mujeres que pasan sus días en un hotel de lujo. Con ese escenario extravagante, explora las diferencias de clase, el dinero y el vacío detrás de una vida sin propósito. También cuenta por qué el cine y el terror son referencias centrales de su escritura.
-FUENTE12|Clarin
-NOTICIA13|Cuenta regresiva en Florida: el servicio de robotaxis que tendrá Miami desde el 10 de diciembre
-DETALLE13|Tesla anunció en redes la fecha para sumar sus Cybercab, sin volante ni pedales, a su red de robotaxis de Miami
+NOTICIA9|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
+DETALLE9|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE9|La Nacion
+NOTICIA10|La Anmat prohibió el uso de un lote de fentanilo tras una denuncia de un hospital de La Pampa
+DETALLE10|El organismo instruyó a todas las instituciones sanitarias del país a abstenerse de utilizar este producto; “presunto desvío de calidad”, es lo que se investiga
+FUENTE10|La Nacion
+NOTICIA11|Corte total en la avenida Lugones: hasta cuándo estará interrumpido el tránsito
+DETALLE11|El esquema de cierres y aperturas restringidas de la arteria comenzó este viernes 4 de diciembre y se extenderá hasta este martes; se registraba caos de tránsito en la bajada de la General Paz
+FUENTE11|La Nacion
+NOTICIA12|Real Central le facturó más de $1000 millones a las cinco sociedades con las que compartió s...
+DETALLE12|Las empresas son Servicios Lindor SA, Servicios Neurus SA, Maroma SA, Vandap SAS y Wicca SAS, que entre sus autoridades tiene a la pareja del tesorero Pablo Toviggino, María Florencia Sartirana
+FUENTE12|La Nacion
+NOTICIA13|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE13|Por el asueto de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
 FUENTE13|La Nacion
-NOTICIA14|La historia de Emma Reyes, la pintora que escapó de un convento y conquistó París
-DETALLE14|Una nueva edición de Memoria por correspondencia, con prólogo de Leila Guerriero, recupera un testimonio excepcional. En veintiuna cartas dirigidas a un amigo, recordó esos años con una mirada despojada de autocompasión.
-FUENTE14|Clarin
-NOTICIA15|El nuevo mapa de incentivos que puede cambiar las inversiones del agro
-DETALLE15|Mientras el RIMI nacional ofrece beneficios en Ganancias e IVA, varias provincias compiten por atraer inversiones.Ofrecen exenciones impositivas, facilidades financieras y ventajas para agregar valor a la producción. Una oportunidad que exige mirar más allá del lugar donde está ubicado el campo.
-FUENTE15|Clarin
-NOTICIA16|Flavio Mendoza y la difícil decisión de ponerle un freno a su carrera sobre el escenario: "E...
-DETALLE16|El director teatral, que se prepara para desembarcar en Mar del Plata con su nuevo show, "7 Auras", se confesó sobre los dolores físicos que sufre y que lo llevaron a tomar una importante decisión laboral.Qué planea para su futuro.
-FUENTE16|Clarin
-NOTICIA17|Las navidades legendarias de Alejandro Romay
-DETALLE17|Un recuerdo de los noventa por la pantalla de Canal 9 y esos institucionales que se hacen virales cada diciembre.
+NOTICIA14|Tabernas, fondas y cafés
+DETALLE14|
+FUENTE14|La Nacion
+NOTICIA15|Lewis Hamilton habló sobre la desigualdad económica y Elon Musk salió a cruzarlo: “Hipócrita”
+DETALLE15|El piloto de Fórmula 1 habló sobre la situación de los niños en el mundo y, sin nombrarlo, apuntó contra el empresario; el magnate respondió a través de las redes
+FUENTE15|La Nacion
+NOTICIA16|Milei habló sobre la economía de cara a un año electoral, una eventual candidatura de Karina...
+DETALLE16|El Presidente aseguró que el Gobierno está preparado para afrontar un escenario político adverso, elogió el armado de La Libertad Avanza y justificó sus cuestionamientos a periodistas
+FUENTE16|La Nacion
+NOTICIA17|Límite del 401(k) del IRS en 2027: cuánto podrán aportar los trabajadores de 60 a 63 años en...
+DETALLE17|El IRS actualizó los límites de ahorro para la jubilación. Los trabajadores próximos a la edad de retiro podrán beneficiarse de una disposición especial.
 FUENTE17|Clarin
-NOTICIA18|Claudia Piñeiro y otras diez escritoras reivindicaron la literatura de mujeres en México
-DETALLE18|Las argentinas Claudia Piñeiro y Josefina Licitra fueron algunas de las autoras que participaron del encuentro en la Feria Internacional del Libro de Guadalajara. Las once ganadoras del Premio Sor Juana Inés de la Cruz compartieron lecturas, reflexiones y anécdotas sobre sus trayectorias.
+NOTICIA18|Un empresario dio los viernes libres a sus empleados: cómo evolucionaron los ingresos tres a...
+DETALLE18|Brick Media, una agencia de marketing de Florida, implementó una semana laboral de cuatro días sin reducir salarios. El experimento también produjo cambios en la cantidad de clientes y en la permanencia de sus trabajadores.
 FUENTE18|Clarin
-NOTICIA19|En Mendoza, un templo aloja huéspedes con vista directa a la cordillera
-DETALLE19|Entre viñedos en Tunuyán, Sanctuary plantea una lectura contemporánea de la idea clásica del templum. Concebido por Andrew Caplan y diseñado por GO&V Arquitectos, el resort dentro de The Vines connota el lujo a partir de una arquitectura contundente y sin estridencias.
+NOTICIA19|Sada Abe, la geisha que asesinó a su amante y se convirtió en una celebridad del Japón de la...
+DETALLE19|En 1936, fue condenada a seis años de prisión, pese a que ella misma había solicitado la pena de muerte.Sus confesiones despertaron un debate sobre la sexualidad femenina e inspiraron producciones literarias y cinematográficas.
 FUENTE19|Clarin
-NOTICIA20|Casas en barrios cerrados para enero: cuánto piden por mes y por quincena en el GBA
-DETALLE20|Estar cerca del centro porteño pero con pileta, parrilla y jardín es una alternativa para quienes buscan disfrutar de las vacaciones sin alejarse demasiado de la ciudad
-FUENTE20|La Nacion
+NOTICIA20|Esther García Llovet, autora española: “Quería un lugar parecido a los telos de Buenos Aires"
+DETALLE20|La autora vuelve con Las jefas, una novela protagonizada por tres mujeres que pasan sus días en un hotel de lujo. Con ese escenario extravagante, explora las diferencias de clase, el dinero y el vacío detrás de una vida sin propósito. También cuenta por qué el cine y el terror son referencias centrales de su escritura.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
