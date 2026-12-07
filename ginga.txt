@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 12:15:46
+ACTUALIZADO|2026-12-07 12:20:46
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El piloto que arrojó folletos desde una avioneta en Cuba desapareció tras un aterrizaje de e...
-DETALLE1|Steven Mylrea, de 37 años, estrelló su avioneta en los Everglades; un misterioso mensaje en su cuenta de Facebook aseguró que estaba “vivo y bien” y que no quería ser localizado
+NOTICIA1|Tras una semana sin rastros, concentran la búsqueda en una nueva zona clave del cerro Calafate
+DETALLE1|La búsqueda de Romina Lezcano Díaz se concentra ahora en la ladera este del cerro, donde se sumaron un avión y rescatistas especializados
 FUENTE1|La Nacion
-NOTICIA2|La fiesta de 15 de la hija de Mauro Zárate y Natalie Weber: la emoción del jugador y los fam...
-DETALLE2|Mía vivió una jornada de ensueño rodeado de amigos y seres queridos; el registro en redes por parte de la modelo y el exjugador de fútbol
-FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
-DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|“No distinguía lo que era real de lo que era falso”: Inhalaba “gas de la risa”, sufrió un ep...
+DETALLE2|Sam Bramman consumía 50 cartuchos diarios de la sustancia cuando tenía 19 años y terminó internado en una clínica psiquiátrica; hoy lleva su campaña al gobierno de Australia del Sur
+FUENTE2|Infobae Mundo
+NOTICIA3|El piloto que arrojó folletos desde una avioneta en Cuba desapareció tras un aterrizaje de e...
+DETALLE3|Steven Mylrea, de 37 años, estrelló su avioneta en los Everglades; un misterioso mensaje en su cuenta de Facebook aseguró que estaba “vivo y bien” y que no quería ser localizado
 FUENTE3|La Nacion
-NOTICIA4|El Gobierno no tendió aún puentes con el opositor a Netanyahu, pero aseguran que el vínculo ...
-DETALLE4|En la Cancillería aseguran que no habrá gestiones hasta que Eisenkot sea confirmado como primer ministro; “no cambiará demasiado”, dijeron sobre el vínculo entre ambos países
+NOTICIA4|La fiesta de 15 de la hija de Mauro Zárate y Natalie Weber: la emoción del jugador y los fam...
+DETALLE4|Mía vivió una jornada de ensueño rodeado de amigos y seres queridos; el registro en redes por parte de la modelo y el exjugador de fútbol
 FUENTE4|La Nacion
-NOTICIA5|Tras el corte en la avenida Lugones, se liberó toda la traza y ya no volverán a cerrarla
-DETALLE5|El esquema de cierres y aperturas restringidas de la arteria comenzó este viernes 4 de diciembre y se extendería hasta este martes, pero AUSA informó que como se terminaron las obras del Paso Bajo Nivel Pampa el cronograma de restricciones quedó anulado
+NOTICIA5|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
+DETALLE5|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE5|La Nacion
-NOTICIA6|Cuándo y dónde juegan Colón vs. Deportivo Madryn por la final por el ascenso
-DETALLE6|La definición será con partidos de ida y vuelta y sin ventaja deportiva; el primer boleto a la elite se lo quedó Godoy Cruz
+NOTICIA6|El Gobierno no tendió aún puentes con el opositor a Netanyahu, pero aseguran que el vínculo ...
+DETALLE6|En la Cancillería aseguran que no habrá gestiones hasta que Eisenkot sea confirmado como primer ministro; “no cambiará demasiado”, dijeron sobre el vínculo entre ambos países
 FUENTE6|La Nacion
-NOTICIA7|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE7|Por el asueto de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+NOTICIA7|Tras el corte en la avenida Lugones, se liberó toda la traza y ya no volverán a cerrarla
+DETALLE7|El esquema de cierres y aperturas restringidas de la arteria comenzó este viernes 4 de diciembre y se extendería hasta este martes, pero AUSA informó que como se terminaron las obras del Paso Bajo Nivel Pampa el cronograma de restricciones quedó anulado
 FUENTE7|La Nacion
-NOTICIA8|Qué se sabe del corte total en la avenida Lugones
-DETALLE8|Las obras del Paso Bajo Nivel Pampa generaron demoras en el ingreso a la ciudad desde la General Paz; el cronograma previsto quedó anulado
+NOTICIA8|Cuándo y dónde juegan Colón vs. Deportivo Madryn por la final por el ascenso
+DETALLE8|La definición será con partidos de ida y vuelta y sin ventaja deportiva; el primer boleto a la elite se lo quedó Godoy Cruz
 FUENTE8|La Nacion
-NOTICIA9|Condenado por abusar de su nieta, cumplía prisión domiciliaria y atropelló a un familiar que...
-DETALLE9|El hombre fue condenado el 12 de noviembre a ocho años por el delito de abuso sexual reiterado de la menor de edad, a quien violentó entre 2016 y 2024
+NOTICIA9|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE9|Por el asueto de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
 FUENTE9|La Nacion
-NOTICIA10|Comprar un auto sin perder plata: cuánto cuesta mantenerlo, 0 km o usado y cómo financiarlo
-DETALLE10|Incluso un auto económico cuesta entre $400.000 y $700.000 por mes entre seguro, patente y nafta; cómo calcular el gasto real, qué mirar en un usado y cuándo conviene más moverse en aplicaciones
+NOTICIA10|Qué se sabe del corte total en la avenida Lugones
+DETALLE10|Las obras del Paso Bajo Nivel Pampa generaron demoras en el ingreso a la ciudad desde la General Paz; el cronograma previsto quedó anulado
 FUENTE10|La Nacion
-NOTICIA11|Dónde ver Mi pobre angelito online para esta Navidad 2026
-DETALLE11|Este clásico del cine navideño protagonizado por Macaulay Culkin se puede ver en casa desde una plataforma de streaming
+NOTICIA11|Condenado por abusar de su nieta, cumplía prisión domiciliaria y atropelló a un familiar que...
+DETALLE11|El hombre fue condenado el 12 de noviembre a ocho años por el delito de abuso sexual reiterado de la menor de edad, a quien violentó entre 2016 y 2024
 FUENTE11|La Nacion
-NOTICIA12|Murió Ricardo “Gato” Handley, uno de los referentes de los Pumas
-DETALLE12|Integró el plantel de la recordada gira por Sudáfrica de 1965 y tuvo una extensa trayectoria tanto adentro como afuera de las canchas
+NOTICIA12|Comprar un auto sin perder plata: cuánto cuesta mantenerlo, 0 km o usado y cómo financiarlo
+DETALLE12|Incluso un auto económico cuesta entre $400.000 y $700.000 por mes entre seguro, patente y nafta; cómo calcular el gasto real, qué mirar en un usado y cuándo conviene más moverse en aplicaciones
 FUENTE12|La Nacion
-NOTICIA13|Cuánto cuesta cargar nafta en Brasil 2027
-DETALLE13|El valor de referencia sirve para calcular el trayecto hacia los destinos turísticos del sur del país; cómo monitorear los valores según la fecha de viaje
+NOTICIA13|Dónde ver Mi pobre angelito online para esta Navidad 2026
+DETALLE13|Este clásico del cine navideño protagonizado por Macaulay Culkin se puede ver en casa desde una plataforma de streaming
 FUENTE13|La Nacion
-NOTICIA14|Caminos y Sabores 2027, con un espacio para alfajores: cuándo y dónde es y cuánto cuestan lo...
-DETALLE14|La feria gastronómica regresará a BA Ferial del 8 al 11 de julio; habrá espacios más pequeños para las pymes, una distribución renovada y nuevas alternativas para los productores
+NOTICIA14|Murió Ricardo “Gato” Handley, uno de los referentes de los Pumas
+DETALLE14|Integró el plantel de la recordada gira por Sudáfrica de 1965 y tuvo una extensa trayectoria tanto adentro como afuera de las canchas
 FUENTE14|La Nacion
-NOTICIA15|Emiliano Grillo Junior Open: todo lo que hay que saber del torneo que reúne a los chicos en ...
-DETALLE15|El torneo comienza este martes y contará con el doble campeón del PGA Tour como anfitrión
+NOTICIA15|Cuánto cuesta cargar nafta en Brasil 2027
+DETALLE15|El valor de referencia sirve para calcular el trayecto hacia los destinos turísticos del sur del país; cómo monitorear los valores según la fecha de viaje
 FUENTE15|La Nacion
-NOTICIA16|Cómo es ver funcionar una locomotora del siglo XIX: “Escuchar sus sonidos y observar el vapo...
-DETALLE16|A metros de la General Paz, en Sáenz Peña, los voluntarios del Ferroclub Argentino trabajan en la recuperación del patrimonio ferroviario; los sábados ofrecen visitas guiadas por un predio que reúne coches históricos, vagones de pasajeros y un museo
+NOTICIA16|Caminos y Sabores 2027, con un espacio para alfajores: cuándo y dónde es y cuánto cuestan lo...
+DETALLE16|La feria gastronómica regresará a BA Ferial del 8 al 11 de julio; habrá espacios más pequeños para las pymes, una distribución renovada y nuevas alternativas para los productores
 FUENTE16|La Nacion
-NOTICIA17|De las playas de California en los 70 a Buenos Aires, cómo aprender a bailar sobre patines: ...
-DETALLE17|Popularizado en las playas de California durante los años 70, el roller dance resurgió en la Argentina durante la pandemia; quiénes impulsan la disciplina, cómo se practica con patines tradicionales y en línea y dónde se ofrecen clases gratuitas al aire libre
+NOTICIA17|Emiliano Grillo Junior Open: todo lo que hay que saber del torneo que reúne a los chicos en ...
+DETALLE17|El torneo comienza este martes y contará con el doble campeón del PGA Tour como anfitrión
 FUENTE17|La Nacion
-NOTICIA18|Íconos porteños: cuáles son las 12 pastelerías “emblemáticas” que distinguió la Ciudad
-DETALLE18|El nuevo registro busca preservar la tradición y los oficios del rubro
+NOTICIA18|Cómo es ver funcionar una locomotora del siglo XIX: “Escuchar sus sonidos y observar el vapo...
+DETALLE18|A metros de la General Paz, en Sáenz Peña, los voluntarios del Ferroclub Argentino trabajan en la recuperación del patrimonio ferroviario; los sábados ofrecen visitas guiadas por un predio que reúne coches históricos, vagones de pasajeros y un museo
 FUENTE18|La Nacion
-NOTICIA19|¿Nuevo gobierno en Israel? La votación clave para Gadi Eisenkot, quiénes serían socios y la ...
-DETALLE19|El líder opositor anunció que logró formar un gobierno de emergencia, pero todavía debe conseguir aprobación de la Knesset; mientras negocia para ampliar su respaldo, el premier y sus aliados buscan quebrar la coalición
+NOTICIA19|De las playas de California en los 70 a Buenos Aires, cómo aprender a bailar sobre patines: ...
+DETALLE19|Popularizado en las playas de California durante los años 70, el roller dance resurgió en la Argentina durante la pandemia; quiénes impulsan la disciplina, cómo se practica con patines tradicionales y en línea y dónde se ofrecen clases gratuitas al aire libre
 FUENTE19|La Nacion
-NOTICIA20|Manejaba borracho por la Ruta 2, derrumbó una parada y atropelló a un hombre que esperaba el...
-DETALLE20|Un test de alcoholemia al que accedió LA NACION confirmó que el conductor tenía más del triple del límite que regía antes de la ley de Alcohol Cero en la provincia; la víctima, de 34 años, sufrió politraumatismos y los vecinos impidieron que el automovilista escapara
+NOTICIA20|Íconos porteños: cuáles son las 12 pastelerías “emblemáticas” que distinguió la Ciudad
+DETALLE20|El nuevo registro busca preservar la tradición y los oficios del rubro
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
