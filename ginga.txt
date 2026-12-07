@@ -1,22 +1,22 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 00:55:35
+ACTUALIZADO|2026-12-07 01:01:12
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Arruabarrena defendió a sus jugadores tras la eliminación de Boca: “No puedo reprocharles nada”
-DETALLE1|El técnico lamentó la derrota ante Central, pero valoró la entrega de sus jugadores, analizó el arbitraje y empezó a pensar en 2027
+NOTICIA1|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
+DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
-DETALLE2|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña
+NOTICIA2|Arruabarrena defendió a sus jugadores tras la eliminación de Boca: “No puedo reprocharles nada”
+DETALLE2|El técnico lamentó la derrota ante Central, pero valoró la entrega de sus jugadores, analizó el arbitraje y empezó a pensar en 2027
 FUENTE2|La Nacion
-NOTICIA3|Milei renovó sus críticas a Lula: dijo que perjudica al Mercosur y cuestionó su reunión con ...
-DETALLE3|El Presidente acusó a su par brasileño de intentar “imponer su política proteccionista” en el bloque de países sudamericanos; “Se abrazó con los que nos pusieron dos bombas en Argentina”, apuntó
+NOTICIA3|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
+DETALLE3|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña
 FUENTE3|La Nacion
-NOTICIA4|Temporal en la costa atlántica y alerta meteorológica por tormentas fuertes en la Ciudad
-DETALLE4|Necochea, Pinamar y otras ciudades al este de la provincia de Buenos Aires experimentaron fuertes fenómenos
+NOTICIA4|Milei renovó sus críticas a Lula: dijo que perjudica al Mercosur y cuestionó su reunión con ...
+DETALLE4|El Presidente acusó a su par brasileño de intentar “imponer su política proteccionista” en el bloque de países sudamericanos; “Se abrazó con los que nos pusieron dos bombas en Argentina”, apuntó
 FUENTE4|La Nacion
-NOTICIA5|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
-DETALLE5|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA5|Temporal en la costa atlántica y alerta meteorológica por tormentas fuertes en la Ciudad
+DETALLE5|Necochea, Pinamar y otras ciudades al este de la provincia de Buenos Aires experimentaron fuertes fenómenos
 FUENTE5|La Nacion
 NOTICIA6|Así quedó conformada la final del Torneo Clausura 2026
 DETALLE6|El partido decisivo se disputará el sábado 12 de diciembre en el estadio de La Plata; el ganador accederá al Trofeo de Campeones vs. Belgrano de Córdoba
