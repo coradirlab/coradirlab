@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 13:50:45
+ACTUALIZADO|2026-12-07 13:55:36
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
-DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE1|La Nacion
-NOTICIA2|Juegos gratis de la semana en Epic Games Store: cómo descargar los 3 títulos
-DETALLE2|La tienda digital renovó su catálogo con opciones sin costo para los usuarios; el proceso de obtención requiere pasos sencillos dentro de la plataforma
+NOTICIA1|Reino Unido: murió por cianuro tras tomar cápsulas de semilla de damasco y su padre exige pr...
+DETALLE1|Joe Robinson tenía 26 años y había adquirido el producto por internet. La investigación determinó que el envase no advertía sobre los riesgos de exceder la dosis indicada
+FUENTE1|Infobae Mundo
+NOTICIA2|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
+DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Todos los campeones del fútbol argentino en 2026 y los dos títulos que todavía quedan por de...
-DETALLE3|Belgrano, Boca, Rosario Central y Estudiantes ya levantaron trofeos durante la temporada
+NOTICIA3|Juegos gratis de la semana en Epic Games Store: cómo descargar los 3 títulos
+DETALLE3|La tienda digital renovó su catálogo con opciones sin costo para los usuarios; el proceso de obtención requiere pasos sencillos dentro de la plataforma
 FUENTE3|La Nacion
-NOTICIA4|Este es el color de la suerte para cada signo del Zodíaco en diciembre 2026 en la Argentina
-DETALLE4|Cada uno tiene una tonalidad que se alinea con su energía y con los objetivos que tiene para el último mes del año; ¿cuál le toca a cada uno?
+NOTICIA4|Todos los campeones del fútbol argentino en 2026 y los dos títulos que todavía quedan por de...
+DETALLE4|Belgrano, Boca, Rosario Central y Estudiantes ya levantaron trofeos durante la temporada
 FUENTE4|La Nacion
-NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE5|Por el asueto de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+NOTICIA5|Este es el color de la suerte para cada signo del Zodíaco en diciembre 2026 en la Argentina
+DETALLE5|Cada uno tiene una tonalidad que se alinea con su energía y con los objetivos que tiene para el último mes del año; ¿cuál le toca a cada uno?
 FUENTE5|La Nacion
-NOTICIA6|Murió Ricardo “Gato” Handley, uno de los referentes de los Pumas
-DETALLE6|Integró el plantel de la recordada gira por Sudáfrica de 1965 y tuvo una extensa trayectoria tanto adentro como afuera de las canchas
+NOTICIA6|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE6|Por el asueto de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
 FUENTE6|La Nacion
-NOTICIA7|Qué se sabe del corte total en la avenida Lugones
-DETALLE7|Las obras del Paso Bajo Nivel Pampa generaron demoras en el ingreso a la ciudad desde la General Paz; el cronograma previsto quedó anulado
+NOTICIA7|Murió Ricardo “Gato” Handley, uno de los referentes de los Pumas
+DETALLE7|Integró el plantel de la recordada gira por Sudáfrica de 1965 y tuvo una extensa trayectoria tanto adentro como afuera de las canchas
 FUENTE7|La Nacion
-NOTICIA8|Fracasan las negociaciones para la fusión entre SpaceX y Tesla
-DETALLE8|Las negociaciones para fusionar las dos empresas de Elon Musk se han cancelado tras no alcanzar un acuerdo en su valoración, según la SEC.Tesla cae más de 11% en bolsa mientras SpaceX sufre una leve baja tras el fin de las tratativas entre los comités especiales.
-FUENTE8|Clarin
-NOTICIA9|"La Odisea" lidera los Globos de Oro con 9 nominaciones
-DETALLE9|"La Odisea" lidera los Globos de Oro con nueve nominaciones, destacando en categorías dramáticas. Matt Damon y Anne Hathaway compiten por actuación."La Bola Negra" de Los Javis y "La invitación" de Olivia Wilde siguen con siete nominaciones cada una, destacando en las categorías de lengua no inglesa y comedia.
+NOTICIA8|Qué se sabe del corte total en la avenida Lugones
+DETALLE8|Las obras del Paso Bajo Nivel Pampa generaron demoras en el ingreso a la ciudad desde la General Paz; el cronograma previsto quedó anulado
+FUENTE8|La Nacion
+NOTICIA9|Fracasan las negociaciones para la fusión entre SpaceX y Tesla
+DETALLE9|Las negociaciones para fusionar las dos empresas de Elon Musk se han cancelado tras no alcanzar un acuerdo en su valoración, según la SEC.Tesla cae más de 11% en bolsa mientras SpaceX sufre una leve baja tras el fin de las tratativas entre los comités especiales.
 FUENTE9|Clarin
-NOTICIA10|Diplomáticos rusos visitan al periodista detenido en EE.UU. y exigen su liberación
-DETALLE10|Diplomáticos de Rusia visitaron al periodista Akínchenko, detenido en EE.UU., y exigieron su liberación, según informó el Ministerio de Exteriores. Las autoridades estadounidenses lo consideran inmigrante ilegal, pero su canal afirma que tenía documentos válidos para residir y trabajar.
+NOTICIA10|"La Odisea" lidera los Globos de Oro con 9 nominaciones
+DETALLE10|"La Odisea" lidera los Globos de Oro con nueve nominaciones, destacando en categorías dramáticas. Matt Damon y Anne Hathaway compiten por actuación."La Bola Negra" de Los Javis y "La invitación" de Olivia Wilde siguen con siete nominaciones cada una, destacando en las categorías de lengua no inglesa y comedia.
 FUENTE10|Clarin
-NOTICIA11|Centro Kennedy muda sus premios a un estadio por el cierre de su sede ordenado por Trump
-DETALLE11|El teatro más grande de Washington traslada su entrega anual de premios a un estadio, debido al cierre ordenado por el mandatario estadounidense. Artistas como Paul Anka y Andy García serán homenajeados, mientras que la gala será retransmitida en diciembre por una cadena televisiva.
+NOTICIA11|Diplomáticos rusos visitan al periodista detenido en EE.UU. y exigen su liberación
+DETALLE11|Diplomáticos de Rusia visitaron al periodista Akínchenko, detenido en EE.UU., y exigieron su liberación, según informó el Ministerio de Exteriores. Las autoridades estadounidenses lo consideran inmigrante ilegal, pero su canal afirma que tenía documentos válidos para residir y trabajar.
 FUENTE11|Clarin
-NOTICIA12|The New York Times compra la aplicación Letterboxd por 330 millones de dólares
-DETALLE12|El diario neoyorquino adquirirá Letterboxd, una app cinéfila, por 330 millones, buscando ampliar su oferta digital y alcanzar 15 millones de suscriptores.La compra, prevista para 2027, añade 35 millones de usuarios a su cartera. La app seguirá gratuita, con opción de pago para funciones extra.
+NOTICIA12|Centro Kennedy muda sus premios a un estadio por el cierre de su sede ordenado por Trump
+DETALLE12|El teatro más grande de Washington traslada su entrega anual de premios a un estadio, debido al cierre ordenado por el mandatario estadounidense. Artistas como Paul Anka y Andy García serán homenajeados, mientras que la gala será retransmitida en diciembre por una cadena televisiva.
 FUENTE12|Clarin
-NOTICIA13|El crimen y la desconfianza política, los mayores riesgos en Latinoamérica, según estudio
-DETALLE13|La expansión del crimen organizado en América Latina amenaza la estabilidad política y económica, debilitando la confianza en las instituciones. El desempleo y la inflación agravan la crisis social, aumentando la vulnerabilidad de la población ante redes criminales y afectando procesos electorales.
+NOTICIA13|The New York Times compra la aplicación Letterboxd por 330 millones de dólares
+DETALLE13|El diario neoyorquino adquirirá Letterboxd, una app cinéfila, por 330 millones, buscando ampliar su oferta digital y alcanzar 15 millones de suscriptores.La compra, prevista para 2027, añade 35 millones de usuarios a su cartera. La app seguirá gratuita, con opción de pago para funciones extra.
 FUENTE13|Clarin
-NOTICIA14|Michael Jordan dona 20 millones al fondo Legacy de jugadores NBA
-DETALLE14|Jordan destina 20 millones al NBA Players Legacy Fund para apoyar a exjugadores en situaciones difíciles. Esta donación ampliará programas de salud y asesoría.El gesto, impulsado por su iniciativa, busca reconocer el legado de quienes forjaron el baloncesto actual, brindando recursos esenciales y destacando su contr...
+NOTICIA14|El crimen y la desconfianza política, los mayores riesgos en Latinoamérica, según estudio
+DETALLE14|La expansión del crimen organizado en América Latina amenaza la estabilidad política y económica, debilitando la confianza en las instituciones. El desempleo y la inflación agravan la crisis social, aumentando la vulnerabilidad de la población ante redes criminales y afectando procesos electorales.
 FUENTE14|Clarin
-NOTICIA15|Qué se sabe de de Romina, la turista argentina desaparecida en El Calafate
-DETALLE15|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña; la desesperada búsqueda de su familia
-FUENTE15|La Nacion
-NOTICIA16|Qué día será el más caluroso de la semana, a cuánto llegará la temperatura máxima y para cuá...
-DETALLE16|Un frente frío ingresará sobre el AMBA tras una jornada de calor agobiante; el viento rotará hacia el sur y el este con ráfagas de unos 45 km/h
+NOTICIA15|Michael Jordan dona 20 millones al fondo Legacy de jugadores NBA
+DETALLE15|Jordan destina 20 millones al NBA Players Legacy Fund para apoyar a exjugadores en situaciones difíciles. Esta donación ampliará programas de salud y asesoría.El gesto, impulsado por su iniciativa, busca reconocer el legado de quienes forjaron el baloncesto actual, brindando recursos esenciales y destacando su contr...
+FUENTE15|Clarin
+NOTICIA16|Qué se sabe de de Romina, la turista argentina desaparecida en El Calafate
+DETALLE16|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña; la desesperada búsqueda de su familia
 FUENTE16|La Nacion
-NOTICIA17|Darío Sztajnszrajber plantea para qué sirve la filosofía: “Para cuestionar por qué todo tien...
-DETALLE17|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA17|Qué día será el más caluroso de la semana, a cuánto llegará la temperatura máxima y para cuá...
+DETALLE17|Un frente frío ingresará sobre el AMBA tras una jornada de calor agobiante; el viento rotará hacia el sur y el este con ráfagas de unos 45 km/h
 FUENTE17|La Nacion
-NOTICIA18|Estanislao Bachrach reflexiona sobre el autoconocimiento y qué implica conocerse a uno mismo
-DETALLE18|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre su desarrollo personal y los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
+NOTICIA18|Darío Sztajnszrajber plantea para qué sirve la filosofía: “Para cuestionar por qué todo tien...
+DETALLE18|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE18|La Nacion
-NOTICIA19|Artemis II: las expectativas de Reid Wiseman para la próxima misión de la NASA y el legado p...
-DETALLE19|Tras su regreso a la Tierra, Donald Trump le entregó a cada tripulante una medalla Medalla de Honor Espacial del Congreso, durante una ceremonia en el Centro Espacial Jonhson de Houston
+NOTICIA19|Estanislao Bachrach reflexiona sobre el autoconocimiento y qué implica conocerse a uno mismo
+DETALLE19|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre su desarrollo personal y los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
 FUENTE19|La Nacion
-NOTICIA20|Diálogo interno: Pilar Sordo detalla cómo puede ayudar a fortalecer la estabilidad emocional
-DETALLE20|En una entrevista con LA NACION, la especialista analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA20|Artemis II: las expectativas de Reid Wiseman para la próxima misión de la NASA y el legado p...
+DETALLE20|Tras su regreso a la Tierra, Donald Trump le entregó a cada tripulante una medalla Medalla de Honor Espacial del Congreso, durante una ceremonia en el Centro Espacial Jonhson de Houston
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
