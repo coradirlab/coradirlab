@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 07:20:46
+ACTUALIZADO|2026-12-07 07:25:36
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|¿Es feriado hoy, lunes 7 de diciembre, en la Argentina?
-DETALLE1|Este fin de semana es extralargo para gran parte de la población; mientras que el lunes es un día no laborable puente, el martes es un feriado nacional
+NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE1|Por el asueto de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
 FUENTE1|La Nacion
-NOTICIA2|Su refugio en el Delta del Tigre: fue construido por Sarmiento en 1855, un incendio lo dejó ...
-DETALLE2|La casa de fin de semana del prócer argentino es una reliquia que duerme en las islas frente al municipio bonaerense; a continuación, la historia que guarda tras sus muros
+NOTICIA2|Calendario Anses: comienza el pago de las prestaciones sociales que se cobran en la semana d...
+DETALLE2|La Administración Nacional de la Seguridad Social comenzará con los pagos el día miércoles al haber un día no laborable y un feriado en la semana entrante
 FUENTE2|La Nacion
-NOTICIA3|Niña actriz: protagonizó un éxito de taquilla y a los 10 años fue nominada al Oscar, pero do...
-DETALLE3|A dos décadas del estreno de la exitosa película, los trastornos alimenticios que enfrentó la actriz en su adolescencia y los episodios traumáticos que marcaron su vida personal
+NOTICIA3|A cuánto abre el dólar el miércoles 9 de diciembre
+DETALLE3|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
 FUENTE3|La Nacion
-NOTICIA4|La acusan de volver a plagiar a Wanda Nara: la China Suárez compartió una foto íntima y gene...
-DETALLE4|La actriz compartió una imagen tomada por el delantero y el estilo campestre del lugar despertó comparaciones inmediatas con la histórica vivienda de la mediática en Italia
+NOTICIA4|A casi dos décadas de Superbad, el actor que hizo del joven Seth reveló cuánto dinero recibe...
+DETALLE4|Casey Margolis detalló el monto total acumulado por derechos de emisión y explicó por qué sus ingresos por el filme bajaron con los años
 FUENTE4|La Nacion
-NOTICIA5|Fenómenos astronómicos 2027: todos los eclipses y lluvias de estrellas que se verán desde la...
-DETALLE5|La NASA confirmó el calendario de eventos que se podrán ver en el territorio argentino; conocé el detalle
+NOTICIA5|Hay alerta naranja y amarilla por tormentas para este lunes 7 de diciembre: las provincias a...
+DETALLE5|El SMN informó que se esperan importantes lluvias en el centro y sur del país; en el AMBA, la máxima será de 32 grados
 FUENTE5|La Nacion
-NOTICIA6|Vacaciones en Brasil 2027: cuánto cuesta alquilar una reposera y una sombrilla en la playa y...
-DETALLE6|A continuación, los importes de los diferentes servicios que se ofrecen en las principales playas del país vecino
+NOTICIA6|¿Es feriado hoy, lunes 7 de diciembre, en la Argentina?
+DETALLE6|Este fin de semana es extralargo para gran parte de la población; mientras que el lunes es un día no laborable puente, el martes es un feriado nacional
 FUENTE6|La Nacion
-NOTICIA7|Morillas, el alimento que gana protagonismo en las mesas por su sabor refinado y alto valor ...
-DETALLE7|Estos hongos de ciprés, aportan nutrientes claves como vitamina D2, contienen más del doble de hierro que un champiñón común y una alta concentración de antioxidantes celulares
+NOTICIA7|Su refugio en el Delta del Tigre: fue construido por Sarmiento en 1855, un incendio lo dejó ...
+DETALLE7|La casa de fin de semana del prócer argentino es una reliquia que duerme en las islas frente al municipio bonaerense; a continuación, la historia que guarda tras sus muros
 FUENTE7|La Nacion
-NOTICIA8|Zohran Mamdani, sobre la nueva ley de Nueva York: “No dejaremos que Amazon se burle de nosot...
-DETALLE8|El alcalde defendió la Delivery Protection Act, que obligaría a Amazon a contratar en forma directa a sus repartidores
+NOTICIA8|Niña actriz: protagonizó un éxito de taquilla y a los 10 años fue nominada al Oscar, pero do...
+DETALLE8|A dos décadas del estreno de la exitosa película, los trastornos alimenticios que enfrentó la actriz en su adolescencia y los episodios traumáticos que marcaron su vida personal
 FUENTE8|La Nacion
-NOTICIA9|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
-DETALLE9|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA9|La acusan de volver a plagiar a Wanda Nara: la China Suárez compartió una foto íntima y gene...
+DETALLE9|La actriz compartió una imagen tomada por el delantero y el estilo campestre del lugar despertó comparaciones inmediatas con la histórica vivienda de la mediática en Italia
 FUENTE9|La Nacion
-NOTICIA10|La Anmat prohibió el uso de un lote de fentanilo tras una denuncia de un hospital de La Pampa
-DETALLE10|El organismo instruyó a todas las instituciones sanitarias del país a abstenerse de utilizar este producto; “presunto desvío de calidad”, es lo que se investiga
+NOTICIA10|Fenómenos astronómicos 2027: todos los eclipses y lluvias de estrellas que se verán desde la...
+DETALLE10|La NASA confirmó el calendario de eventos que se podrán ver en el territorio argentino; conocé el detalle
 FUENTE10|La Nacion
-NOTICIA11|Corte total en la avenida Lugones: hasta cuándo estará interrumpido el tránsito
-DETALLE11|El esquema de cierres y aperturas restringidas de la arteria comenzó este viernes 4 de diciembre y se extenderá hasta este martes; se registraba caos de tránsito en la bajada de la General Paz
+NOTICIA11|Vacaciones en Brasil 2027: cuánto cuesta alquilar una reposera y una sombrilla en la playa y...
+DETALLE11|A continuación, los importes de los diferentes servicios que se ofrecen en las principales playas del país vecino
 FUENTE11|La Nacion
-NOTICIA12|Real Central le facturó más de $1000 millones a las cinco sociedades con las que compartió s...
-DETALLE12|Las empresas son Servicios Lindor SA, Servicios Neurus SA, Maroma SA, Vandap SAS y Wicca SAS, que entre sus autoridades tiene a la pareja del tesorero Pablo Toviggino, María Florencia Sartirana
+NOTICIA12|Zohran Mamdani, sobre la nueva ley de Nueva York: “No dejaremos que Amazon se burle de nosot...
+DETALLE12|El alcalde defendió la Delivery Protection Act, que obligaría a Amazon a contratar en forma directa a sus repartidores
 FUENTE12|La Nacion
-NOTICIA13|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE13|Por el asueto de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+NOTICIA13|Morillas, el alimento que gana protagonismo en las mesas por su sabor refinado y alto valor ...
+DETALLE13|Estos hongos de ciprés, aportan nutrientes claves como vitamina D2, contienen más del doble de hierro que un champiñón común y una alta concentración de antioxidantes celulares
 FUENTE13|La Nacion
-NOTICIA14|Tabernas, fondas y cafés
-DETALLE14|
+NOTICIA14|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
+DETALLE14|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE14|La Nacion
-NOTICIA15|Lewis Hamilton habló sobre la desigualdad económica y Elon Musk salió a cruzarlo: “Hipócrita”
-DETALLE15|El piloto de Fórmula 1 habló sobre la situación de los niños en el mundo y, sin nombrarlo, apuntó contra el empresario; el magnate respondió a través de las redes
+NOTICIA15|La Anmat prohibió el uso de un lote de fentanilo tras una denuncia de un hospital de La Pampa
+DETALLE15|El organismo instruyó a todas las instituciones sanitarias del país a abstenerse de utilizar este producto; “presunto desvío de calidad”, es lo que se investiga
 FUENTE15|La Nacion
-NOTICIA16|Milei habló sobre la economía de cara a un año electoral, una eventual candidatura de Karina...
-DETALLE16|El Presidente aseguró que el Gobierno está preparado para afrontar un escenario político adverso, elogió el armado de La Libertad Avanza y justificó sus cuestionamientos a periodistas
+NOTICIA16|Corte total en la avenida Lugones: hasta cuándo estará interrumpido el tránsito
+DETALLE16|El esquema de cierres y aperturas restringidas de la arteria comenzó este viernes 4 de diciembre y se extenderá hasta este martes; se registraba caos de tránsito en la bajada de la General Paz
 FUENTE16|La Nacion
-NOTICIA17|Límite del 401(k) del IRS en 2027: cuánto podrán aportar los trabajadores de 60 a 63 años en...
-DETALLE17|El IRS actualizó los límites de ahorro para la jubilación. Los trabajadores próximos a la edad de retiro podrán beneficiarse de una disposición especial.
-FUENTE17|Clarin
-NOTICIA18|Un empresario dio los viernes libres a sus empleados: cómo evolucionaron los ingresos tres a...
-DETALLE18|Brick Media, una agencia de marketing de Florida, implementó una semana laboral de cuatro días sin reducir salarios. El experimento también produjo cambios en la cantidad de clientes y en la permanencia de sus trabajadores.
-FUENTE18|Clarin
-NOTICIA19|Sada Abe, la geisha que asesinó a su amante y se convirtió en una celebridad del Japón de la...
-DETALLE19|En 1936, fue condenada a seis años de prisión, pese a que ella misma había solicitado la pena de muerte.Sus confesiones despertaron un debate sobre la sexualidad femenina e inspiraron producciones literarias y cinematográficas.
-FUENTE19|Clarin
-NOTICIA20|Esther García Llovet, autora española: “Quería un lugar parecido a los telos de Buenos Aires"
-DETALLE20|La autora vuelve con Las jefas, una novela protagonizada por tres mujeres que pasan sus días en un hotel de lujo. Con ese escenario extravagante, explora las diferencias de clase, el dinero y el vacío detrás de una vida sin propósito. También cuenta por qué el cine y el terror son referencias centrales de su escritura.
-FUENTE20|Clarin
+NOTICIA17|Real Central le facturó más de $1000 millones a las cinco sociedades con las que compartió s...
+DETALLE17|Las empresas son Servicios Lindor SA, Servicios Neurus SA, Maroma SA, Vandap SAS y Wicca SAS, que entre sus autoridades tiene a la pareja del tesorero Pablo Toviggino, María Florencia Sartirana
+FUENTE17|La Nacion
+NOTICIA18|Tabernas, fondas y cafés
+DETALLE18|
+FUENTE18|La Nacion
+NOTICIA19|Lewis Hamilton habló sobre la desigualdad económica y Elon Musk salió a cruzarlo: “Hipócrita”
+DETALLE19|El piloto de Fórmula 1 habló sobre la situación de los niños en el mundo y, sin nombrarlo, apuntó contra el empresario; el magnate respondió a través de las redes
+FUENTE19|La Nacion
+NOTICIA20|Milei habló sobre la economía de cara a un año electoral, una eventual candidatura de Karina...
+DETALLE20|El Presidente aseguró que el Gobierno está preparado para afrontar un escenario político adverso, elogió el armado de La Libertad Avanza y justificó sus cuestionamientos a periodistas
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
