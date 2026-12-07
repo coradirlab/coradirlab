@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 17:15:53
+ACTUALIZADO|2026-12-07 17:20:47
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Murió el “Gato” Handley, el exrugbier que lideró el Citibank y tuvo un rol clave en las priv...
-DETALLE1|Tenía 82 años; presidió la filial argentina y la operación regional del banco norteamericano, donde encabezó el proceso de capitalización de la deuda externa; participó en el histórico plantel de los Pumas de 1965
+NOTICIA1|Zohran Mamdani, alcalde: “Las familias con hijos pequeños tienen el doble de probabilidades ...
+DETALLE1|Zohran Mamdani advirtió que las familias con hijos pequeños tienen más probabilidades de dejar Nueva York y defendió medidas para hacer más asequible la crianza en la ciudad
 FUENTE1|La Nacion
-NOTICIA2|El partido de Gadi Eisenkot negó que haya acelerado la formación de gobierno para impedir un...
-DETALLE2|Yashar rechazó las acusaciones del ministro de Defensa saliente, Israel Katz, quien sostuvo que el líder opositor adelantó el anuncio de su nuevo ejecutivo para bloquear una ofensiva conjunta con Estados Unidos
-FUENTE2|Infobae Mundo
-NOTICIA3|Qué día será el más caluroso de la semana, a cuánto llegará la temperatura máxima y para cuá...
-DETALLE3|Un frente frío ingresará sobre el AMBA tras una jornada de calor agobiante; el viento rotará hacia el sur y el este con ráfagas de unos 45 km/h
+NOTICIA2|Rescataron a un zorro que llevaba más de un día atrapado en el fondo de una balsa de agua
+DETALLE2|El animal no podía salir por sus propios medios debido a la profundidad y las paredes de la instalación; bomberos emplearon un bote inflable para sacarlo y liberarlo a salvo
+FUENTE2|La Nacion
+NOTICIA3|Ricardo “Gato” Handley, un líder del Citibank que tuvo un rol clave en las privatizaciones d...
+DETALLE3|Tenía 82 años; presidió la filial argentina y la operación regional del banco norteamericano, donde encabezó el proceso de capitalización de la deuda externa; había participado en el histórico plantel de los Pumas de 1965
 FUENTE3|La Nacion
-NOTICIA4|Forbes publicó su ranking de las 100 mujeres más poderosas del mundo: quiénes ocupan los pri...
-DETALLE4|La clasificación anual reconoce a las figuras femeninas con mayor influencia global, según su poder político, económico y empresarial, el impacto de sus decisiones y su capacidad para incidir en la agenda internacional
+NOTICIA4|El partido de Gadi Eisenkot negó que haya acelerado la formación de gobierno para impedir un...
+DETALLE4|Yashar rechazó las acusaciones del ministro de Defensa saliente, Israel Katz, quien sostuvo que el líder opositor adelantó el anuncio de su nuevo ejecutivo para bloquear una ofensiva conjunta con Estados Unidos
 FUENTE4|Infobae Mundo
-NOTICIA5|Artemis II: las expectativas de Reid Wiseman para la próxima misión de la NASA y el legado p...
-DETALLE5|Tras su regreso a la Tierra, Donald Trump le entregó a cada tripulante una medalla Medalla de Honor Espacial del Congreso, durante una ceremonia en el Centro Espacial Jonhson de Houston
+NOTICIA5|Qué día será el más caluroso de la semana, a cuánto llegará la temperatura máxima y para cuá...
+DETALLE5|Un frente frío ingresará sobre el AMBA tras una jornada de calor agobiante; el viento rotará hacia el sur y el este con ráfagas de unos 45 km/h
 FUENTE5|La Nacion
-NOTICIA6|Javier Milei y sus medidas, en vivo: “Nosotros nos preparamos para escenarios súper adversos...
-DETALLE6|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE6|La Nacion
-NOTICIA7|Stefano Marconi Sgroi, el niño de 9 años que es fan de Colapinto y tiene el coeficiente inte...
-DETALLE7|Vive en Tolosa, La Plata, y en su visita a LN+ dejó en claro su amor por la mecánica automotriz; “Desde muy chiquito que tengo la idea de hacer un vehículo propio”, manifestó
+NOTICIA6|Forbes publicó su ranking de las 100 mujeres más poderosas del mundo: quiénes ocupan los pri...
+DETALLE6|La clasificación anual reconoce a las figuras femeninas con mayor influencia global, según su poder político, económico y empresarial, el impacto de sus decisiones y su capacidad para incidir en la agenda internacional
+FUENTE6|Infobae Mundo
+NOTICIA7|Artemis II: las expectativas de Reid Wiseman para la próxima misión de la NASA y el legado p...
+DETALLE7|Tras su regreso a la Tierra, Donald Trump le entregó a cada tripulante una medalla Medalla de Honor Espacial del Congreso, durante una ceremonia en el Centro Espacial Jonhson de Houston
 FUENTE7|La Nacion
-NOTICIA8|Otros cuatro petroleros sufrieron ataques iraníes mientras navegaban por el estrecho de Ormuz
-DETALLE8|Las autoridades militares iraníes atribuyeron los siniestros a minas navales y señalaron que las embarcaciones navegaban por trayectos prohibidos durante el bloqueo de esta vía estratégica
-FUENTE8|Infobae Mundo
-NOTICIA9|Boca y el desafío de armar un plantel para ganar la Libertadores: las prioridades de Arruaba...
-DETALLE9|El técnico tiró las primeras líneas con el presidente Juan Román Riquelme de cara al año próximo, donde estará el gran objetivo: la Copa Libertadores; ya se barajan los primeros nombres
+NOTICIA8|Javier Milei y sus medidas, en vivo: “Nosotros nos preparamos para escenarios súper adversos...
+DETALLE8|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE8|La Nacion
+NOTICIA9|Stefano Marconi Sgroi, el niño de 9 años que es fan de Colapinto y tiene el coeficiente inte...
+DETALLE9|Vive en Tolosa, La Plata, y en su visita a LN+ dejó en claro su amor por la mecánica automotriz; “Desde muy chiquito que tengo la idea de hacer un vehículo propio”, manifestó
 FUENTE9|La Nacion
-NOTICIA10|Otorgan hasta US$20.000 a negocios y vendedores afectados por redadas del ICE en Los Angeles
-DETALLE10|El Fondo de Resiliencia para Pequeños Negocios del condado entregó US$1,53 millones a 367 negocios en la primera ronda de diciembre de 2025 y US$3,6 millones a más de 850 en la segunda, según el DEO y LAist.
-FUENTE10|La Nacion
-NOTICIA11|Luis Miguel regresa a la Argentina con su nuevo tour: cuándo y dónde serán sus shows y cómo ...
-DETALLE11|Después de jugar al misterio durante varios días, el “Sol de México” anunció que vuelve a los escenarios en 2027, con una gira que iniciará en junio en el DF y lo llevará por los Estados Unidos, República Dominicana, El Salvador, Venezuela, Colombia, Ecuador, Perú, Paraguay, Uruguay, Chile y nuestro país
+NOTICIA10|Otros cuatro petroleros sufrieron ataques iraníes mientras navegaban por el estrecho de Ormuz
+DETALLE10|Las autoridades militares iraníes atribuyeron los siniestros a minas navales y señalaron que las embarcaciones navegaban por trayectos prohibidos durante el bloqueo de esta vía estratégica
+FUENTE10|Infobae Mundo
+NOTICIA11|Boca y el desafío de armar un plantel para ganar la Libertadores: las prioridades de Arruaba...
+DETALLE11|El técnico tiró las primeras líneas con el presidente Juan Román Riquelme de cara al año próximo, donde estará el gran objetivo: la Copa Libertadores; ya se barajan los primeros nombres
 FUENTE11|La Nacion
-NOTICIA12|Conmoción en EE.UU. por el ataque mortal de tres menores a un chef chino en el subte de Nuev...
-DETALLE12|Liang Jie Cai, de 42 años, recibió una brutal paliza en lo que piden que sea investigado como un delito de odio; hubo protestas, un reclamo de Pekín y Trump se manifestó “listo” para intervenir
+NOTICIA12|Otorgan hasta US$20.000 a negocios y vendedores afectados por redadas del ICE en Los Angeles
+DETALLE12|El Fondo de Resiliencia para Pequeños Negocios del condado entregó US$1,53 millones a 367 negocios en la primera ronda de diciembre de 2025 y US$3,6 millones a más de 850 en la segunda, según el DEO y LAist.
 FUENTE12|La Nacion
-NOTICIA13|A quién le pertenece la medianera: todo lo que hay que saber antes de enojarse con el vecino
-DETALLE13|Antes de iniciar una discusión sobre la pared, conviene verificar primero cuál es la situación jurídica y técnica concreta del muro de separación.
+NOTICIA13|Luis Miguel regresa a la Argentina con su nuevo tour: cuándo y dónde serán sus shows y cómo ...
+DETALLE13|Después de jugar al misterio durante varios días, el “Sol de México” anunció que vuelve a los escenarios en 2027, con una gira que iniciará en junio en el DF y lo llevará por los Estados Unidos, República Dominicana, El Salvador, Venezuela, Colombia, Ecuador, Perú, Paraguay, Uruguay, Chile y nuestro país
 FUENTE13|La Nacion
-NOTICIA14|Mercado Libre prohíbe a ChatGPT, Claude y Perplexity entrar a su sitio para comprar por los ...
-DETALLE14|La decisión se enmarca en una disputa que cobra cada vez más fuerza en el comercio electrónico: quién controla el proceso de compra cuando los usuarios delegan tareas en herramientas de IA
+NOTICIA14|Conmoción en EE.UU. por el ataque mortal de tres menores a un chef chino en el subte de Nuev...
+DETALLE14|Liang Jie Cai, de 42 años, recibió una brutal paliza en lo que piden que sea investigado como un delito de odio; hubo protestas, un reclamo de Pekín y Trump se manifestó “listo” para intervenir
 FUENTE14|La Nacion
-NOTICIA15|Rescataron a un zorro que llevaba más de un día atrapado en el fondo de una balsa de agua
-DETALLE15|El animal no podía salir por sus propios medios debido a la profundidad y las paredes de la instalación; bomberos emplearon un bote inflable para sacarlo y liberarlo a salvo
+NOTICIA15|A quién le pertenece la medianera: todo lo que hay que saber antes de enojarse con el vecino
+DETALLE15|Antes de iniciar una discusión sobre la pared, conviene verificar primero cuál es la situación jurídica y técnica concreta del muro de separación.
 FUENTE15|La Nacion
-NOTICIA16|Una banda disfrazada de gendarmes y agentes de ARCA orquestó un golpe comando contra una fáb...
-DETALLE16|Los asaltantes ingresaron con vehículos identificados con logos oficiales, sometieron a al menos 100 trabajadores y escaparon antes de la llegada de la Policía bonaerense
+NOTICIA16|Mercado Libre prohíbe a ChatGPT, Claude y Perplexity entrar a su sitio para comprar por los ...
+DETALLE16|La decisión se enmarca en una disputa que cobra cada vez más fuerza en el comercio electrónico: quién controla el proceso de compra cuando los usuarios delegan tareas en herramientas de IA
 FUENTE16|La Nacion
-NOTICIA17|Sin un “plan platita” en agenda, el Gobierno apunta al RIGI para reactivar la economía
-DETALLE17|En Balcarce 50 apuestan a las actividades que se suman al régimen, pero también a las pymes que puedan convertirse en proveedoras; la mira oficial puesta en cómo terminará el Presupuesto para proyectar el 2027
+NOTICIA17|Una banda disfrazada de gendarmes y agentes de ARCA orquestó un golpe comando contra una fáb...
+DETALLE17|Los asaltantes ingresaron con vehículos identificados con logos oficiales, sometieron a al menos 100 trabajadores y escaparon antes de la llegada de la Policía bonaerense
 FUENTE17|La Nacion
-NOTICIA18|Gadi Eisenkot prometió un cambio, pero en líneas generales respalda las guerras de Israel
-DETALLE18|El líder opositor israelí afirmó el domingo que logró conformar un nuevo gobierno para someterlo a la aprobación del Parlamento, un paso significativo hacia el objetivo de su coalición de desplazar del poder a Benjamin Netanyahu
+NOTICIA18|Sin un “plan platita” en agenda, el Gobierno apunta al RIGI para reactivar la economía
+DETALLE18|En Balcarce 50 apuestan a las actividades que se suman al régimen, pero también a las pymes que puedan convertirse en proveedoras; la mira oficial puesta en cómo terminará el Presupuesto para proyectar el 2027
 FUENTE18|La Nacion
-NOTICIA19|Los memes y reacciones a la eliminación de la selección argentina del Mundial Sub 17 ante Es...
-DETALLE19|La derrota de la Albiceleste en Qatar generó diversas manifestaciones en redes sociales; los usuarios expresaron su frustración ante la caída desde los 12 pasos
+NOTICIA19|Gadi Eisenkot prometió un cambio, pero en líneas generales respalda las guerras de Israel
+DETALLE19|El líder opositor israelí afirmó el domingo que logró conformar un nuevo gobierno para someterlo a la aprobación del Parlamento, un paso significativo hacia el objetivo de su coalición de desplazar del poder a Benjamin Netanyahu
 FUENTE19|La Nacion
-NOTICIA20|Peligro en las costas de Chile: prohíben bañarse en más de diez playas por la llegada de la ...
-DETALLE20|Es un organismo marino que causa daño al contacto.Apareció en varias regiones en la víspera del fin de semana largo.
-FUENTE20|Clarin
+NOTICIA20|Los memes y reacciones a la eliminación de la selección argentina del Mundial Sub 17 ante Es...
+DETALLE20|La derrota de la Albiceleste en Qatar generó diversas manifestaciones en redes sociales; los usuarios expresaron su frustración ante la caída desde los 12 pasos
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
