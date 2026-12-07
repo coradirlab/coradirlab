@@ -1,14 +1,14 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 01:30:59
+ACTUALIZADO|2026-12-07 01:35:33
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El acercamiento de Mark Carney a Narendra Modi para ampliar el comercio con India generó mal...
-DETALLE1|La visita del primer ministro indio, prevista para esta semana, contempla un acuerdo para ampliar los vínculos económicos, pese a las denuncias sobre operaciones de intimidación y violencia contra activistas sijs en territorio canadiense
-FUENTE1|Infobae Mundo
-NOTICIA2|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
-DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE2|La Nacion
+NOTICIA1|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
+DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE1|La Nacion
+NOTICIA2|El acercamiento de Mark Carney a Narendra Modi para ampliar el comercio con India generó mal...
+DETALLE2|La visita del primer ministro indio, prevista para esta semana, contempla un acuerdo para ampliar los vínculos económicos, pese a las denuncias sobre operaciones de intimidación y violencia contra activistas sijs en territorio canadiense
+FUENTE2|Infobae Mundo
 NOTICIA3|Arruabarrena defendió a sus jugadores tras la eliminación de Boca: “No puedo reprocharles nada”
 DETALLE3|El técnico lamentó la derrota ante Central, pero valoró la entrega de sus jugadores, analizó el arbitraje y empezó a pensar en 2027
 FUENTE3|La Nacion
