@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 18:05:38
+ACTUALIZADO|2026-12-07 18:10:49
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Luis Miguel regresa a la Argentina con su nuevo tour: cuándo y dónde serán sus shows y cómo ...
-DETALLE1|Después de jugar al misterio durante varios días, el “Sol de México” anunció que vuelve a los escenarios en 2027, con una gira que iniciará en junio en el DF y lo llevará por los Estados Unidos, República Dominicana, El Salvador, Venezuela, Colombia, Ecuador, Perú, Paraguay, Uruguay, Chile y nuestro país
-FUENTE1|La Nacion
-NOTICIA2|Una banda disfrazada de gendarmes y agentes de ARCA orquestó un golpe comando contra una fáb...
-DETALLE2|Los asaltantes ingresaron con vehículos identificados con logos oficiales, sometieron a al menos 100 trabajadores y escaparon antes de la llegada de la Policía bonaerense
+NOTICIA1|Reino Unido investiga un “paquete sospechoso” en una base militar de Oxfordshire
+DETALLE1|El hallazgo del domingo en Oxfordshire motivó un desalojo preventivo de las viviendas cercanas, aunque luego las autoridades confirmaron que la zona es segura
+FUENTE1|Infobae Mundo
+NOTICIA2|Pondrán una placa conmemorativa en el cuarto donde vivió el papa Francisco en Santa Marta
+DETALLE2|Era un pedido de los residentes “históricos” de la residencia; se colocará el 18 de diciembre próximo, después de una misa que presidirá el cardenal Parolin
 FUENTE2|La Nacion
-NOTICIA3|La NASA reveló asombrosas imágenes tomadas por el telescopio Nancy Grace Roman
-DETALLE3|El nuevo telescopio fue lanzado en agosto; estudiará la energía oscura, la materia oscura y los planetas fuera de nuestro sistema solar
+NOTICIA3|Mudanzas cada cinco días y la ayuda de un exconcejal y un empresario con pasado de estafador...
+DETALLE3|Bedraldo Kaja tiene 24 años y habría entrado de manera ilegal a la Argentina en septiembre para ultimar los detalles del cargamento de 105 kilos de cocaína que pretendían enviar a Nápoles, Italia
 FUENTE3|La Nacion
-NOTICIA4|Ed Sheeran compró tierras agrícolas, construyó un estanque y plantó más de 14.000 árboles pa...
-DETALLE4|En el condado de Suffolk, el músico reconvirtió campos linderos a su propiedad en un proyecto de reasilvestramiento con lagunas y praderas nativas para recuperar la biodiversidad y compensar su daño al medio ambiente; los detalles en la nota
+NOTICIA4|La NASA reveló asombrosas imágenes tomadas por el telescopio Nancy Grace Roman
+DETALLE4|El nuevo telescopio fue lanzado en agosto; estudiará la energía oscura, la materia oscura y los planetas fuera de nuestro sistema solar
 FUENTE4|La Nacion
-NOTICIA5|Dibu Martínez abrió el corazón como nunca antes y se refirió a la final del Mundial: “Fue un...
-DETALLE5|El arquero de la selección argentina se refirió al cansancio, el calor y los viajes, durante el Mundial 2026
+NOTICIA5|Javier Milei y sus medidas, en vivo: “Nosotros nos preparamos para escenarios súper adversos...
+DETALLE5|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE5|La Nacion
-NOTICIA6|Billie Holiday recibió un indulto póstumo, casi 80 años después de la condena que marcó su c...
-DETALLE6|En 1947, la cantante de jazz había sido sentenciada a un año de prisión por tenencia de drogas; esta medida -que significa un perdón legal simbólico- fue dictaminada por el presidente de los Estados Unidos, Donald Trump
+NOTICIA6|Cuál es la semilla que aporta nutrientes y puede ayudar a mantener la masa muscular
+DETALLE6|El nutricionista Diego Sívori visitó los estudios de LN+ para analizar el contenido calórico de los alimentos más consumidos cuando hace calor; “La sandía y el melón hidratan y brindan saciedad”, reveló
 FUENTE6|La Nacion
-NOTICIA7|Eisenkot busca ampliar los apoyos para desplazar a Netanyahu y enfrenta una nueva acusación ...
-DETALLE7|El exjefe del Ejército negocia con los ultraortodoxos para asegurar su investidura, mientras Katz lo acusó de intentar bloquear un eventual ataque conjunto contra Irán
+NOTICIA7|Argentina y la maldición del Mundial Sub 17: tuvo todo para ganarle a España y quedó eliminada
+DETALLE7|Ganaba 2-0 a nueve minutos del final y estuvo 3-1 arriba en los penales, pero otra vez se quedó con las manos vacías
 FUENTE7|La Nacion
-NOTICIA8|Intelectuales e investigadores exigen que el “licenciado Milei” y la ministra Pettovello le ...
-DETALLE8|Cientos de personas firman hoy una carta que se opone a la que el sábado dieron a conocer profesores de la UCA, por la polémica sobre el índice de pobreza del Observatorio de la Deuda Social Argentina
+NOTICIA8|Compraba hacienda con cheques sin fondos: detuvieron a un hombre por una presunta estafa de ...
+DETALLE8|El sospechoso era buscado por la Justicia de Corrientes tras una serie de operaciones con productores ganaderos; durante un allanamiento, la Policía secuestró seis vacunos
 FUENTE8|La Nacion
 NOTICIA9|Área Natural Municipal Monte Blanco: cómo llegar, horarios, entrada gratuita y qué hacer en ...
 DETALLE9|Ubicado sobre el arroyo Rama Negra Chico, este espacio protegido ofrece dos circuitos de senderismo, avistaje de fauna y actividades de educación ambiental; cómo llegar en lancha colectiva y cuándo visitarlo
 FUENTE9|La Nacion
-NOTICIA10|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE10|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+NOTICIA10|Detuvieron a dos ladrones chilenos en Villa Lugano: circulaban en una camioneta robada y ten...
+DETALLE10|Los sospechosos, de 46 y 30 años, fueron interceptados en el estacionamiento de un hipermercado; llevaban patentes de otros vehículos, guantes y pasamontañas
 FUENTE10|La Nacion
-NOTICIA11|Drones ucranianos atacaron la mayor refinería de los Urales en plena escasez de gasolina en ...
-DETALLE11|La planta de Tiumén, a unos 2.000 kilómetros de la frontera ucraniana, ya había parado tras un ataque en julio. Rosneft, Gazprom Neft y Tatneft limitan la venta de combustible en todo el país después de que la producción rusa de gasolina cayera un 24 % en noviembre
-FUENTE11|Infobae Mundo
-NOTICIA12|Argentina y la maldición del Mundial Sub 17: tuvo todo para ganarle a España y quedó eliminada
-DETALLE12|Ganaba 2-0 a nueve minutos del final y estuvo 3-1 arriba en los penales, pero otra vez se quedó con las manos vacías
+NOTICIA11|Luis Miguel regresa a la Argentina con su nuevo tour: cuándo y dónde serán sus shows y cómo ...
+DETALLE11|Después de jugar al misterio durante varios días, el “Sol de México” anunció que vuelve a los escenarios en 2027, con una gira que iniciará en junio en el DF y lo llevará por los Estados Unidos, República Dominicana, El Salvador, Venezuela, Colombia, Ecuador, Perú, Paraguay, Uruguay, Chile y nuestro país
+FUENTE11|La Nacion
+NOTICIA12|Una banda disfrazada de gendarmes y agentes de ARCA orquestó un golpe comando contra una fáb...
+DETALLE12|Los asaltantes ingresaron con vehículos identificados con logos oficiales, sometieron a al menos 100 trabajadores y escaparon antes de la llegada de la Policía bonaerense
 FUENTE12|La Nacion
-NOTICIA13|El magnate Vincent Bolloré recibió una bofetada cuando llegaba a un tribunal de París para a...
-DETALLE13|El experto ferroviario Michel Bosio fue arrestado y enviado a prisión preventiva tras agredir al empresario, a quien reprochó haber continuado sin él un proyecto que uniría Costa de Marfil con Benín
-FUENTE13|Infobae Mundo
-NOTICIA14|Mudanzas cada cinco días y la ayuda de un empresario y un exconcejal con pasado de estafador...
-DETALLE14|Bedraldo Kaja tiene 24 años y habría entrado de manera ilegal a la Argentina en septiembre para ultimar los detalles del cargamento de 105 kilos de cocaína que pretendían enviar a Nápoles, Italia
+NOTICIA13|Ed Sheeran compró tierras agrícolas, construyó un estanque y plantó más de 14.000 árboles pa...
+DETALLE13|En el condado de Suffolk, el músico reconvirtió campos linderos a su propiedad en un proyecto de reasilvestramiento con lagunas y praderas nativas para recuperar la biodiversidad y compensar su daño al medio ambiente; los detalles en la nota
+FUENTE13|La Nacion
+NOTICIA14|Dibu Martínez abrió el corazón como nunca antes y se refirió a la final del Mundial: “Fue un...
+DETALLE14|El arquero de la selección argentina se refirió al cansancio, el calor y los viajes, durante el Mundial 2026
 FUENTE14|La Nacion
-NOTICIA15|Javier Milei y sus medidas, en vivo: “Nosotros nos preparamos para escenarios súper adversos...
-DETALLE15|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA15|Billie Holiday recibió un indulto póstumo, casi 80 años después de la condena que marcó su c...
+DETALLE15|En 1947, la cantante de jazz había sido sentenciada a un año de prisión por tenencia de drogas; esta medida -que significa un perdón legal simbólico- fue dictaminada por el presidente de los Estados Unidos, Donald Trump
 FUENTE15|La Nacion
-NOTICIA16|Ajuste en Brasil: el Gobierno de Lula anuncia unnuevo paquete de recortes e impuestos a la b...
-DETALLE16|El plan económico busca un impacto de unos 20.000 millones de dólares para equilibrar las cuentas públicas mediante la reducción de erogaciones y mayores cargas impositivas.La iniciativa legislativa contempla gravar a las grandes plataformas digitales y elevar al 25 % la contribución sobre los beneficios netos de la...
-FUENTE16|Clarin
-NOTICIA17|Luis Miguel vuelve a la Argentina: ¿cómo conseguir las entradas?
-DETALLE17|Días atrás, el artista había lanzado su primer tema nuevo en 9 años.Por ahora serán dos presentaciones en el Estadio de Vélez en diciembre de 2027.
-FUENTE17|Clarin
-NOTICIA18|Un intendente radical llegó a La Plata a pie para promocionarse como candidato a gobernador ...
-DETALLE18|Franco Flexas, de General Viamonte, hizo un recorrido con paradas en pueblos que comenzó el 17 de noviembre; la última fórmula radical fue Alfonsín-Brandoni, en 2007
+NOTICIA16|Eisenkot busca ampliar los apoyos para desplazar a Netanyahu y enfrenta una nueva acusación ...
+DETALLE16|El exjefe del Ejército negocia con los ultraortodoxos para asegurar su investidura, mientras Katz lo acusó de intentar bloquear un eventual ataque conjunto contra Irán
+FUENTE16|La Nacion
+NOTICIA17|Intelectuales e investigadores exigen que el “licenciado Milei” y la ministra Pettovello le ...
+DETALLE17|Cientos de personas firman hoy una carta que se opone a la que el sábado dieron a conocer profesores de la UCA, por la polémica sobre el índice de pobreza del Observatorio de la Deuda Social Argentina
+FUENTE17|La Nacion
+NOTICIA18|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE18|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE18|La Nacion
-NOTICIA19|Pondrán una placa conmemorativa en el cuarto donde vivió el papa Francisco en Santa Marta
-DETALLE19|Era un pedido de los residentes “históricos” de la residencia; se colocará el 18 de diciembre próximo, después de una misa que presidirá el cardenal Parolin
-FUENTE19|La Nacion
-NOTICIA20|Minino Garay: le dio identidad propia al jazz, no se olvidó del cuarteto cordobés y tocó con...
-DETALLE20|El virtuoso percusionista argentino, radicado en París, regresa a Buenos Aires para presentar en vivo Los Arregladores, el proyecto que lo une al saxofonista francés Baptiste Herbin
-FUENTE20|La Nacion
+NOTICIA19|Drones ucranianos atacaron la mayor refinería de los Urales en plena escasez de gasolina en ...
+DETALLE19|La planta de Tiumén, a unos 2.000 kilómetros de la frontera ucraniana, ya había parado tras un ataque en julio. Rosneft, Gazprom Neft y Tatneft limitan la venta de combustible en todo el país después de que la producción rusa de gasolina cayera un 24 % en noviembre
+FUENTE19|Infobae Mundo
+NOTICIA20|El magnate Vincent Bolloré recibió una bofetada cuando llegaba a un tribunal de París para a...
+DETALLE20|El experto ferroviario Michel Bosio fue arrestado y enviado a prisión preventiva tras agredir al empresario, a quien reprochó haber continuado sin él un proyecto que uniría Costa de Marfil con Benín
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
