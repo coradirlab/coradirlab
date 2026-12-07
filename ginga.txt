@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 00:10:42
+ACTUALIZADO|2026-12-07 00:15:41
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Solo en Off Zancadillas en el peronismo en busca de la ansiada foto con Lula en Montevideo
-DETALLE1|Karina Milei rechaza opciones para ser candidata, Yamandú Orsi trata bien a la prensa argentina e intentan reflotar la unidad PJ-UCR
+NOTICIA1|Barcelona marinera: cómo se reinventó la ciudad de cara al Mediterráneo
+DETALLE1|Lejos del Gótico y el Raval, el perfil más luminoso de la ciudad condal nació con las Olimpíadas del ’92 y mira al Mediterráneo a través de La Barceloneta y Poblenou, dos barrios con carácter, historia y cocina de mar.
 FUENTE1|La Nacion
-NOTICIA2|Navidad real: cuánto cuesta dormir en la propiedad donde el rey Carlos III pasa las fiestas
-DETALLE2|La familia real británica se reúne cada diciembre en Sandringham, una de las residencias privadas del monarca; dentro de la finca hay tres propiedades históricas que se pueden alquilar
+NOTICIA2|De Santucho a Walsh
+DETALLE2|Ponerle a una estación de subte el nombre de un asesino es una demostración de ignorancia e irresponsablidad o de inmoralidad lisa y llana
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
-DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Otra mancha en el ascenso: el penal que no cobró Rey Hilfer, candidato a dirigir la final de...
+DETALLE3|El árbitro que asoma como favorito para el duelo que definirá el título de la máxima categoría, quedó en la mira por una entrada de Bonnín, arquero de Deportivo Madryn a Castro, delantero del Bohemio, sin sanción de la pena máxima; el conjunto de Villa Crespo empató y se quedó afuera
 FUENTE3|La Nacion
-NOTICIA4|Violeta Kreimer: la productora argentina que ganó el Oscar a mejor cortometraje de ficción
-DETALLE4|
+NOTICIA4|Así quedó conformada la final del Reducido, por el segundo ascenso a la Liga Profesional
+DETALLE4|Deportivo Madryn y Colón de Santa Fe se impusieron en sus respectivas series de semifinales y jugarán entre sí por un lugar en la elite
 FUENTE4|La Nacion
-NOTICIA5|Horacio Marín: por qué lloró tras un elogio de Milei, la historia familiar detrás de Argenti...
-DETALLE5|El presidente y CEO de YPF relató cómo vivió la presentación del megaproyecto para exportar gas de Vaca Muerta; aseguró que ni él ni Javier Milei verán sus resultados finales desde sus cargos y defendió la estrategia de la compañía sobre combustibles
+NOTICIA5|Siniestros en los médanos
+DETALLE5|
 FUENTE5|La Nacion
-NOTICIA6|Sofía Gonet creyó estar en medio de un tiroteo durante una producción de fotos en Recoleta: ...
-DETALLE6|La influencer dijo que había vivido un episodio de inseguridad en ese barrio porteño y decidió contar su versión de los hechos; “no hubo disparos ni se secuestraron armas de fuego”, resaltaron las fuentes policiales consultadas por LA NACION
+NOTICIA6|Cría cuervos: el PP y Vox, una convivencia con muchos interrogantes
+DETALLE6|Con el retiro de Pedro Sánchez desaparece el principal factor de cohesión entre ambas agrupaciones políticas
 FUENTE6|La Nacion
-NOTICIA7|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
-DETALLE7|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña
+NOTICIA7|Cartas de lectores: No volver atrás, valientes, de crítico a enemigo
+DETALLE7|
 FUENTE7|La Nacion
-NOTICIA8|Milei renovó sus críticas a Lula: dijo que perjudica al Mercosur y cuestionó su reunión con ...
-DETALLE8|El Presidente acusó a su par brasileño de intentar “imponer su política proteccionista” en el bloque de países sudamericanos; “Se abrazó con los que nos pusieron dos bombas en Argentina”, apuntó
+NOTICIA8|La gran apuesta de Pekín por el yuan digital
+DETALLE8|Comienza a configurarse un nuevo espacio de competencia entre EE.UU. y China, cuyo impacto en la economía global es decisivo
 FUENTE8|La Nacion
-NOTICIA9|Temporal en la costa atlántica y alerta meteorológica por tormentas fuertes en la Ciudad
-DETALLE9|Necochea, Pinamar y otras ciudades al este de la provincia de Buenos Aires experimentaron fuertes fenómenos
+NOTICIA9|Solo en Off Zancadillas en el peronismo en busca de la ansiada foto con Lula en Montevideo
+DETALLE9|Karina Milei rechaza opciones para ser candidata, Yamandú Orsi trata bien a la prensa argentina e intentan reflotar la unidad PJ-UCR
 FUENTE9|La Nacion
-NOTICIA10|Otra mancha en el ascenso: el penal que no cobró Rey Hilfer, candidato a dirigir la final de...
-DETALLE10|El árbitro que asoma como favorito para el duelo que definirá el título de la máxima categoría, quedó en la mira por una entrada de Bonnín, arquero de Deportivo Madryn a Castro, delantero del Bohemio, sin sanción de la pena máxima; el conjunto de Villa Crespo empató y se quedó afuera
+NOTICIA10|Navidad real: cuánto cuesta dormir en la propiedad donde el rey Carlos III pasa las fiestas
+DETALLE10|La familia real británica se reúne cada diciembre en Sandringham, una de las residencias privadas del monarca; dentro de la finca hay tres propiedades históricas que se pueden alquilar
 FUENTE10|La Nacion
-NOTICIA11|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE11|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+NOTICIA11|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
+DETALLE11|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE11|La Nacion
-NOTICIA12|Argentina vs. España, por el Mundial Sub 17: una prueba de fuego en el camino hacia el títul...
-DETALLE12|Se enfrentan este lunes, desde las 13, en busca de un lugar en la semifinal; duelo de candidatos que nunca pudieron consagrarse en la categoría
+NOTICIA12|Violeta Kreimer: la productora argentina que ganó el Oscar a mejor cortometraje de ficción
+DETALLE12|
 FUENTE12|La Nacion
-NOTICIA13|Independiente, un adiós a puro dolor y con la mirada puesta en las elecciones
-DETALLE13|“Llegamos en un momento del club en el que casi no quería venir nadie”, dijo Jadson Viera, que dirigió su último partido con el Rojo este domingo
+NOTICIA13|Horacio Marín: por qué lloró tras un elogio de Milei, la historia familiar detrás de Argenti...
+DETALLE13|El presidente y CEO de YPF relató cómo vivió la presentación del megaproyecto para exportar gas de Vaca Muerta; aseguró que ni él ni Javier Milei verán sus resultados finales desde sus cargos y defendió la estrategia de la compañía sobre combustibles
 FUENTE13|La Nacion
-NOTICIA14|Milei vuelve a su faceta más exitosa
-DETALLE14|El Presidente refuerza sus rasgos de outsider, con el objetivo de mantener a sus fieles más acérrimos, en un contexto desafiante
+NOTICIA14|Sofía Gonet creyó estar en medio de un tiroteo durante una producción de fotos en Recoleta: ...
+DETALLE14|La influencer dijo que había vivido un episodio de inseguridad en ese barrio porteño y decidió contar su versión de los hechos; “no hubo disparos ni se secuestraron armas de fuego”, resaltaron las fuentes policiales consultadas por LA NACION
 FUENTE14|La Nacion
-NOTICIA15|52.000 hectáreas: buscan probar la siembra de cultivos en una de las estancias más lujosas q...
-DETALLE15|El gobierno provincial, que posee bajo administración diversos campos del empresario condenado, se contactó con la Facultad de Agronomía de la UBA para desarrollar proyectos productivos
+NOTICIA15|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
+DETALLE15|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña
 FUENTE15|La Nacion
-NOTICIA16|Agenda presidencial: Javier Milei mantendrá reuniones con empresarios y encabezará un encuen...
-DETALLE16|A partir del miércoles, después del feriado, el Presidente volverá a la actividad; el próximo domingo partirá a Estados Unidos para participar del G20
+NOTICIA16|Milei renovó sus críticas a Lula: dijo que perjudica al Mercosur y cuestionó su reunión con ...
+DETALLE16|El Presidente acusó a su par brasileño de intentar “imponer su política proteccionista” en el bloque de países sudamericanos; “Se abrazó con los que nos pusieron dos bombas en Argentina”, apuntó
 FUENTE16|La Nacion
-NOTICIA17|Estilo Pilar 2026: el diseño contemporáneo habita SLS Pilar Residences
-DETALLE17|Con el lema “Diseño que se vive”, la muestra solidaria despliega su 21° edición hasta el 19 de diciembre. Departamentos intervenidos, premios de interiorismo, un concurso de arte y un paseo gastronómico.
-FUENTE17|Clarin
-NOTICIA18|River se metió en la final con el mensaje que le faltó todo el año: esta vez va en serio
-DETALLE18|Con un descollante Ángel Correa, autor de cuatro goles, el equipo de Ponzio vapuleó 6-1 a Independiente y definirá el Clausura en su mejor momento futbolístico
+NOTICIA17|Temporal en la costa atlántica y alerta meteorológica por tormentas fuertes en la Ciudad
+DETALLE17|Necochea, Pinamar y otras ciudades al este de la provincia de Buenos Aires experimentaron fuertes fenómenos
+FUENTE17|La Nacion
+NOTICIA18|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE18|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE18|La Nacion
-NOTICIA19|El penal de Montero a Copetti en el inicio de Rosario Central vs Boca: del "siga, siga" de T...
-DETALLE19|El arquero colombiano se llevó puesto al delantero dentro del área tras un pase atrás de Jagger Herrera.El árbitro había dado continuidad pero Salomé Di Iorio, desde Ezeiza, le torció con acierto la decisión inicial.
-FUENTE19|Clarin
-NOTICIA20|Leonardo Ponzio, del interinato en River a llevar al equipo a la final: “Queremos ganarla, p...
-DETALLE20|El entrenador asumió hace poco más de tres meses tras la errática salida de Chacho Coudet y sus registros son muy productivos
+NOTICIA19|Argentina vs. España, por el Mundial Sub 17: una prueba de fuego en el camino hacia el títul...
+DETALLE19|Se enfrentan este lunes, desde las 13, en busca de un lugar en la semifinal; duelo de candidatos que nunca pudieron consagrarse en la categoría
+FUENTE19|La Nacion
+NOTICIA20|Independiente, un adiós a puro dolor y con la mirada puesta en las elecciones
+DETALLE20|“Llegamos en un momento del club en el que casi no quería venir nadie”, dijo Jadson Viera, que dirigió su último partido con el Rojo este domingo
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
