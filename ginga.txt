@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 05:45:44
+ACTUALIZADO|2026-12-07 05:50:45
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Qué día será el más caluroso de la semana, a cuánto llegará la temperatura máxima y para cuá...
@@ -9,59 +9,59 @@ FUENTE1|La Nacion
 NOTICIA2|Darío Sztajnszrajber plantea para qué sirve la filosofía: “Para cuestionar por qué todo tien...
 DETALLE2|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE2|La Nacion
-NOTICIA3|Dejó un riñón adentro de una conservadora en Aeroparque como broma y ahora deberá pagar $5 m...
-DETALLE3|La Justicia federal le concedió la suspensión del juicio a prueba por 18 meses y fijó una reparación económica a favor de la Policía de Seguridad Aeroportuaria. Además del pago en cuotas actualizables por inflación, el comerciante de Berisso, de 46 años, deberá cumplir 234 horas de tareas comunitarias.
-FUENTE3|Clarin
-NOTICIA4|Cifras del Departamento de Seguridad Nacional sobre deportaciones y arrestos migratorios: Es...
-DETALLE4|La intensificación de los operativos migratorios encendió el debate sobre el perfil de las personas detenidas.Las cifras marcan récords para la agencia, aunque el modo de contabilizar las expulsiones requiere algunas precisiones.
-FUENTE4|Clarin
-NOTICIA5|Los Ángeles transforma un puente de autopista en corredor para animales: cómo se construyó e...
-DETALLE5|La estructura busca reconectar dos ecosistemas separados durante décadas por el crecimiento urbano.
-FUENTE5|Clarin
-NOTICIA6|Horacio Marín: por qué lloró tras un elogio de Milei, la historia familiar detrás de Argenti...
-DETALLE6|El presidente y CEO de YPF relató cómo vivió la presentación del megaproyecto para exportar gas de Vaca Muerta; aseguró que ni él ni Javier Milei verán sus resultados finales desde sus cargos y defendió la estrategia de la compañía sobre combustibles
+NOTICIA3|Horacio Marín: por qué lloró tras un elogio de Milei, la historia familiar detrás de Argenti...
+DETALLE3|El presidente y CEO de YPF relató cómo vivió la presentación del megaproyecto para exportar gas de Vaca Muerta; aseguró que ni él ni Javier Milei verán sus resultados finales desde sus cargos y defendió la estrategia de la compañía sobre combustibles
+FUENTE3|La Nacion
+NOTICIA4|Las hipótesis sobre la desaparición de la turista argentina de 38 años en El Calafate
+DETALLE4|Romina Soledad Lezcano Díaz fue vista por última vez el lunes 30 de noviembre, cuando salió sola hacia el cerro Calafate; los investigadores analizaron las cámaras de seguridad, los registros telefónicos y sus pertenencias para intentar establecer qué ocurrió
+FUENTE4|La Nacion
+NOTICIA5|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
+DETALLE5|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE5|La Nacion
+NOTICIA6|Estanislao Bachrach reflexiona sobre el autoconocimiento y qué implica conocerse a uno mismo
+DETALLE6|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre su desarrollo personal y los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
 FUENTE6|La Nacion
-NOTICIA7|Las hipótesis sobre la desaparición de la turista argentina de 38 años en El Calafate
-DETALLE7|Romina Soledad Lezcano Díaz fue vista por última vez el lunes 30 de noviembre, cuando salió sola hacia el cerro Calafate; los investigadores analizaron las cámaras de seguridad, los registros telefónicos y sus pertenencias para intentar establecer qué ocurrió
-FUENTE7|La Nacion
-NOTICIA8|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
-DETALLE8|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE8|La Nacion
-NOTICIA9|Mariano, carnicero, muestra cómo ahorrar dinero al comprar carne: "Pedid un trozo de chuleta...
-DETALLE9|El experimentado hombre explicó por qué pedir directamente uno de los cortes más habituales del cerdo puede no ser la mejor decisión al hacer la compra. Su alternativa permite aprovechar mucho más el alimento.
-FUENTE9|Clarin
-NOTICIA10|Dólar blue hoy: a cuánto cotiza este lunes 07 de diciembre
-DETALLE10|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
-FUENTE10|Clarin
-NOTICIA11|Estanislao Bachrach reflexiona sobre el autoconocimiento y qué implica conocerse a uno mismo
-DETALLE11|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre su desarrollo personal y los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
+NOTICIA7|Museo de Arte Chichu: cómo es el museo oculto bajo una colina en Japón
+DETALLE7|El edificio fue inaugurado en 2004 y utiliza geometría, hormigón visto e iluminación exterior para organizar el recorrido de los visitantes
+FUENTE7|Infobae Mundo
+NOTICIA8|Los desafíos que deberá afrontar el gobierno de Eisenkot en Israel: la fragilidad parlamenta...
+DETALLE8|El dirigente de Yashar anunció la formación del Ejecutivo el domingo antes de que venciera el plazo que le había otorgado el presidente Isaac Herzog. Ahora, el proceso continuará en el Parlamento, donde la Knéset deberá votar la investidura de la nueva administración en los próximos días
+FUENTE8|Infobae Mundo
+NOTICIA9|Israel: el opositor Gadi Eisenkot anunció que tiene los votos para formar gobierno y desplaz...
+DETALLE9|El exjefe militar comunicó al presidente Isaac Herzog que presentará el 38º gobierno ante el Parlamento para su aprobación, tras cerrar acuerdos con varias fuerzas políticas
+FUENTE9|La Nacion
+NOTICIA10|Cómo son los inviernos en California y en qué ciudades cae más nieve
+DETALLE10|Cómo son los inviernos en California, dónde cae más nieve y cuáles son las diez localidades con las temperaturas históricas más bajas del estado.
+FUENTE10|La Nacion
+NOTICIA11|Di María cuestionó los pronósticos que anticipaban una final River-Boca y dijo que “ningunea...
+DETALLE11|Tras eliminar al Xeneize, el capitán del conjunto rosarino afirmó que el equipo sintió el impacto de las especulaciones sobre la definición del torneo
 FUENTE11|La Nacion
-NOTICIA12|Museo de Arte Chichu: cómo es el museo oculto bajo una colina en Japón
-DETALLE12|El edificio fue inaugurado en 2004 y utiliza geometría, hormigón visto e iluminación exterior para organizar el recorrido de los visitantes
-FUENTE12|Infobae Mundo
-NOTICIA13|Los desafíos que deberá afrontar el gobierno de Eisenkot en Israel: la fragilidad parlamenta...
-DETALLE13|El dirigente de Yashar anunció la formación del Ejecutivo el domingo antes de que venciera el plazo que le había otorgado el presidente Isaac Herzog. Ahora, el proceso continuará en el Parlamento, donde la Knéset deberá votar la investidura de la nueva administración en los próximos días
-FUENTE13|Infobae Mundo
-NOTICIA14|Israel: el opositor Gadi Eisenkot anunció que tiene los votos para formar gobierno y desplaz...
-DETALLE14|El exjefe militar comunicó al presidente Isaac Herzog que presentará el 38º gobierno ante el Parlamento para su aprobación, tras cerrar acuerdos con varias fuerzas políticas
-FUENTE14|La Nacion
-NOTICIA15|Cómo son los inviernos en California y en qué ciudades cae más nieve
-DETALLE15|Cómo son los inviernos en California, dónde cae más nieve y cuáles son las diez localidades con las temperaturas históricas más bajas del estado.
+NOTICIA12|IRS, ICE y FBI lideraron una operación que duró cinco años por fraude masivo de visas contra...
+DETALLE12|Un empresario cobraba a extranjeros por figurar como víctimas de robos armados inexistentes; varias agencias federales investigaron y se dictaron cinco condenas.
+FUENTE12|La Nacion
+NOTICIA13|Milei habló sobre la economía de cara a un año electoral, una eventual candidatura de Karina...
+DETALLE13|El Presidente aseguró que el Gobierno está preparado para afrontar un escenario político adverso, elogió el armado de La Libertad Avanza y justificó sus cuestionamientos a periodistas
+FUENTE13|La Nacion
+NOTICIA14|Zelensky se reúne con Andy Burnham en Londres para fortalecer la cooperación bilateral y amp...
+DETALLE14|El encuentro en Downing Street buscará fortalecer la cooperación bilateral y avanzar en nuevas decisiones de apoyo a Kiev, mientras Ucrania y sus aliados europeos intentan aumentar la presión sobre Moscú por la invasión rusa
+FUENTE14|Infobae Mundo
+NOTICIA15|Artemis II: las expectativas de Reid Wiseman para la próxima misión de la NASA y el legado p...
+DETALLE15|Tras su regreso a la Tierra, Donald Trump le entregó a cada tripulante una medalla Medalla de Honor Espacial del Congreso, durante una ceremonia en el Centro Espacial Jonhson de Houston
 FUENTE15|La Nacion
-NOTICIA16|Di María cuestionó los pronósticos que anticipaban una final River-Boca y dijo que “ningunea...
-DETALLE16|Tras eliminar al Xeneize, el capitán del conjunto rosarino afirmó que el equipo sintió el impacto de las especulaciones sobre la definición del torneo
+NOTICIA16|Ella es rusa, él de Ucrania y cuentan el mayor impacto de elegir Argentina para vivir: “Como...
+DETALLE16|Se enamoraron en la antesala de la guerra, les atraía la lejanía de los conflictos, pero hubo un gran impacto cultural inesperado
 FUENTE16|La Nacion
-NOTICIA17|"Dejé atrás mi carrera en Hollywood. Cambié una casa grande y un sueño alto por más libertad"
-DETALLE17|Una productora cinematográfica estadounidense se instaló en Roma junto a su esposo después de 25 años de trayectoria profesional. La experiencia transformó su manera de entender el éxito, el dinero y el valor del tiempo.
-FUENTE17|Clarin
-NOTICIA18|Volker Eckert, el camionero alemán que asesinaba prostitutas durante sus viajes por Europa: ...
-DETALLE18|Lo detuvieron en noviembre de 2006 en las afueras de Colonia, dos semanas después de un crimen en Cataluña.Lo identificaron gracias a la descripción que dio una testigo y a las imágenes de una cámara de seguridad.
-FUENTE18|Clarin
-NOTICIA19|IRS, ICE y FBI lideraron una operación que duró cinco años por fraude masivo de visas contra...
-DETALLE19|Un empresario cobraba a extranjeros por figurar como víctimas de robos armados inexistentes; varias agencias federales investigaron y se dictaron cinco condenas.
+NOTICIA17|El hijo de Arnold Schwarzenegger: Christopher sorprende con su radical transformación física...
+DETALLE17|El reconocido productor de cine asistió a un evento solidario y allí compartió sus cambios de hábitos. “Fue un largo proceso que llevó seis años”, reveló
+FUENTE17|La Nacion
+NOTICIA18|Leche de burra: un emprendimiento argentino quedó entre los más innovadores del planeta
+DETALLE18|Equslac, una firma de Córdoba, es finalista de un programa impulsado por Eatable Adventures y BID Lab para acompañar emprendimientos vinculados con la alimentación; su producto ya lo consumen unos 70 chicos
+FUENTE18|La Nacion
+NOTICIA19|Diálogo interno: Pilar Sordo detalla cómo puede ayudar a fortalecer la estabilidad emocional
+DETALLE19|En una entrevista con LA NACION, la especialista analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE19|La Nacion
-NOTICIA20|Milei habló sobre la economía de cara a un año electoral, una eventual candidatura de Karina...
-DETALLE20|El Presidente aseguró que el Gobierno está preparado para afrontar un escenario político adverso, elogió el armado de La Libertad Avanza y justificó sus cuestionamientos a periodistas
-FUENTE20|La Nacion
+NOTICIA20|El acercamiento de Mark Carney a Narendra Modi para ampliar el comercio con India generó mal...
+DETALLE20|La visita del primer ministro indio, prevista para esta semana, contempla un acuerdo para ampliar los vínculos económicos, pese a las denuncias sobre operaciones de intimidación y violencia contra activistas sijs en territorio canadiense
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
