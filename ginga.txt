@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 06:50:46
+ACTUALIZADO|2026-12-07 06:55:36
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE1|Por el asueto de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+NOTICIA1|Corte total en la avenida Lugones: hasta cuándo estará interrumpido el tránsito
+DETALLE1|El esquema de cierres y aperturas restringidas de la arteria comenzó este viernes 4 de diciembre y se extenderá hasta este martes; se registraba caos de tránsito en la bajada de la General Paz
 FUENTE1|La Nacion
-NOTICIA2|Tabernas, fondas y cafés
-DETALLE2|
+NOTICIA2|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
+DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Lewis Hamilton habló sobre la desigualdad económica y Elon Musk salió a cruzarlo: “Hipócrita”
-DETALLE3|El piloto de Fórmula 1 habló sobre la situación de los niños en el mundo y, sin nombrarlo, apuntó contra el empresario; el magnate respondió a través de las redes
+NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE3|Por el asueto de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
 FUENTE3|La Nacion
-NOTICIA4|Corte total en la avenida Lugones: hasta cuándo estará interrumpido el tránsito
-DETALLE4|El esquema de cierres y aperturas restringidas de la arteria comenzó este viernes 4 de diciembre y se extenderá hasta este martes; se registraba caos de tránsito en la bajada de la General Paz
+NOTICIA4|Tabernas, fondas y cafés
+DETALLE4|
 FUENTE4|La Nacion
-NOTICIA5|Milei habló sobre la economía de cara a un año electoral, una eventual candidatura de Karina...
-DETALLE5|El Presidente aseguró que el Gobierno está preparado para afrontar un escenario político adverso, elogió el armado de La Libertad Avanza y justificó sus cuestionamientos a periodistas
+NOTICIA5|Lewis Hamilton habló sobre la desigualdad económica y Elon Musk salió a cruzarlo: “Hipócrita”
+DETALLE5|El piloto de Fórmula 1 habló sobre la situación de los niños en el mundo y, sin nombrarlo, apuntó contra el empresario; el magnate respondió a través de las redes
 FUENTE5|La Nacion
-NOTICIA6|Límite del 401(k) del IRS en 2027: cuánto podrán aportar los trabajadores de 60 a 63 años en...
-DETALLE6|El IRS actualizó los límites de ahorro para la jubilación. Los trabajadores próximos a la edad de retiro podrán beneficiarse de una disposición especial.
-FUENTE6|Clarin
-NOTICIA7|Un empresario dio los viernes libres a sus empleados: cómo evolucionaron los ingresos tres a...
-DETALLE7|Brick Media, una agencia de marketing de Florida, implementó una semana laboral de cuatro días sin reducir salarios. El experimento también produjo cambios en la cantidad de clientes y en la permanencia de sus trabajadores.
+NOTICIA6|Milei habló sobre la economía de cara a un año electoral, una eventual candidatura de Karina...
+DETALLE6|El Presidente aseguró que el Gobierno está preparado para afrontar un escenario político adverso, elogió el armado de La Libertad Avanza y justificó sus cuestionamientos a periodistas
+FUENTE6|La Nacion
+NOTICIA7|Límite del 401(k) del IRS en 2027: cuánto podrán aportar los trabajadores de 60 a 63 años en...
+DETALLE7|El IRS actualizó los límites de ahorro para la jubilación. Los trabajadores próximos a la edad de retiro podrán beneficiarse de una disposición especial.
 FUENTE7|Clarin
-NOTICIA8|Sada Abe, la geisha que asesinó a su amante y se convirtió en una celebridad del Japón de la...
-DETALLE8|En 1936, fue condenada a seis años de prisión, pese a que ella misma había solicitado la pena de muerte.Sus confesiones despertaron un debate sobre la sexualidad femenina e inspiraron producciones literarias y cinematográficas.
+NOTICIA8|Un empresario dio los viernes libres a sus empleados: cómo evolucionaron los ingresos tres a...
+DETALLE8|Brick Media, una agencia de marketing de Florida, implementó una semana laboral de cuatro días sin reducir salarios. El experimento también produjo cambios en la cantidad de clientes y en la permanencia de sus trabajadores.
 FUENTE8|Clarin
-NOTICIA9|Esther García Llovet, autora española: “Quería un lugar parecido a los telos de Buenos Aires"
-DETALLE9|La autora vuelve con Las jefas, una novela protagonizada por tres mujeres que pasan sus días en un hotel de lujo. Con ese escenario extravagante, explora las diferencias de clase, el dinero y el vacío detrás de una vida sin propósito. También cuenta por qué el cine y el terror son referencias centrales de su escritura.
+NOTICIA9|Sada Abe, la geisha que asesinó a su amante y se convirtió en una celebridad del Japón de la...
+DETALLE9|En 1936, fue condenada a seis años de prisión, pese a que ella misma había solicitado la pena de muerte.Sus confesiones despertaron un debate sobre la sexualidad femenina e inspiraron producciones literarias y cinematográficas.
 FUENTE9|Clarin
-NOTICIA10|Cuenta regresiva en Florida: el servicio de robotaxis que tendrá Miami desde el 10 de diciembre
-DETALLE10|Tesla anunció en redes la fecha para sumar sus Cybercab, sin volante ni pedales, a su red de robotaxis de Miami
-FUENTE10|La Nacion
-NOTICIA11|La historia de Emma Reyes, la pintora que escapó de un convento y conquistó París
-DETALLE11|Una nueva edición de Memoria por correspondencia, con prólogo de Leila Guerriero, recupera un testimonio excepcional. En veintiuna cartas dirigidas a un amigo, recordó esos años con una mirada despojada de autocompasión.
-FUENTE11|Clarin
-NOTICIA12|El nuevo mapa de incentivos que puede cambiar las inversiones del agro
-DETALLE12|Mientras el RIMI nacional ofrece beneficios en Ganancias e IVA, varias provincias compiten por atraer inversiones.Ofrecen exenciones impositivas, facilidades financieras y ventajas para agregar valor a la producción. Una oportunidad que exige mirar más allá del lugar donde está ubicado el campo.
+NOTICIA10|Esther García Llovet, autora española: “Quería un lugar parecido a los telos de Buenos Aires"
+DETALLE10|La autora vuelve con Las jefas, una novela protagonizada por tres mujeres que pasan sus días en un hotel de lujo. Con ese escenario extravagante, explora las diferencias de clase, el dinero y el vacío detrás de una vida sin propósito. También cuenta por qué el cine y el terror son referencias centrales de su escritura.
+FUENTE10|Clarin
+NOTICIA11|Cuenta regresiva en Florida: el servicio de robotaxis que tendrá Miami desde el 10 de diciembre
+DETALLE11|Tesla anunció en redes la fecha para sumar sus Cybercab, sin volante ni pedales, a su red de robotaxis de Miami
+FUENTE11|La Nacion
+NOTICIA12|La historia de Emma Reyes, la pintora que escapó de un convento y conquistó París
+DETALLE12|Una nueva edición de Memoria por correspondencia, con prólogo de Leila Guerriero, recupera un testimonio excepcional. En veintiuna cartas dirigidas a un amigo, recordó esos años con una mirada despojada de autocompasión.
 FUENTE12|Clarin
-NOTICIA13|Flavio Mendoza y la difícil decisión de ponerle un freno a su carrera sobre el escenario: "E...
-DETALLE13|El director teatral, que se prepara para desembarcar en Mar del Plata con su nuevo show, "7 Auras", se confesó sobre los dolores físicos que sufre y que lo llevaron a tomar una importante decisión laboral.Qué planea para su futuro.
+NOTICIA13|El nuevo mapa de incentivos que puede cambiar las inversiones del agro
+DETALLE13|Mientras el RIMI nacional ofrece beneficios en Ganancias e IVA, varias provincias compiten por atraer inversiones.Ofrecen exenciones impositivas, facilidades financieras y ventajas para agregar valor a la producción. Una oportunidad que exige mirar más allá del lugar donde está ubicado el campo.
 FUENTE13|Clarin
-NOTICIA14|Las navidades legendarias de Alejandro Romay
-DETALLE14|Un recuerdo de los noventa por la pantalla de Canal 9 y esos institucionales que se hacen virales cada diciembre.
+NOTICIA14|Flavio Mendoza y la difícil decisión de ponerle un freno a su carrera sobre el escenario: "E...
+DETALLE14|El director teatral, que se prepara para desembarcar en Mar del Plata con su nuevo show, "7 Auras", se confesó sobre los dolores físicos que sufre y que lo llevaron a tomar una importante decisión laboral.Qué planea para su futuro.
 FUENTE14|Clarin
-NOTICIA15|Claudia Piñeiro y otras diez escritoras reivindicaron la literatura de mujeres en México
-DETALLE15|Las argentinas Claudia Piñeiro y Josefina Licitra fueron algunas de las autoras que participaron del encuentro en la Feria Internacional del Libro de Guadalajara. Las once ganadoras del Premio Sor Juana Inés de la Cruz compartieron lecturas, reflexiones y anécdotas sobre sus trayectorias.
+NOTICIA15|Las navidades legendarias de Alejandro Romay
+DETALLE15|Un recuerdo de los noventa por la pantalla de Canal 9 y esos institucionales que se hacen virales cada diciembre.
 FUENTE15|Clarin
-NOTICIA16|En Mendoza, un templo aloja huéspedes con vista directa a la cordillera
-DETALLE16|Entre viñedos en Tunuyán, Sanctuary plantea una lectura contemporánea de la idea clásica del templum. Concebido por Andrew Caplan y diseñado por GO&V Arquitectos, el resort dentro de The Vines connota el lujo a partir de una arquitectura contundente y sin estridencias.
+NOTICIA16|Claudia Piñeiro y otras diez escritoras reivindicaron la literatura de mujeres en México
+DETALLE16|Las argentinas Claudia Piñeiro y Josefina Licitra fueron algunas de las autoras que participaron del encuentro en la Feria Internacional del Libro de Guadalajara. Las once ganadoras del Premio Sor Juana Inés de la Cruz compartieron lecturas, reflexiones y anécdotas sobre sus trayectorias.
 FUENTE16|Clarin
-NOTICIA17|Casas en barrios cerrados para enero: cuánto piden por mes y por quincena en el GBA
-DETALLE17|Estar cerca del centro porteño pero con pileta, parrilla y jardín es una alternativa para quienes buscan disfrutar de las vacaciones sin alejarse demasiado de la ciudad
-FUENTE17|La Nacion
-NOTICIA18|Nicolás Francella: La relación con su padre, el ritual de los rodajes en España y la convive...
-DETALLE18|A días del estreno de En nombre de otro, el thriller que rodó en Barcelona para Netflix, el actor habla de su crecimiento internacional, la convivencia con su novia, la complicidad con su padre y su decisión de preservar la intimidad; además, adelanta sus planes como productor
+NOTICIA17|En Mendoza, un templo aloja huéspedes con vista directa a la cordillera
+DETALLE17|Entre viñedos en Tunuyán, Sanctuary plantea una lectura contemporánea de la idea clásica del templum. Concebido por Andrew Caplan y diseñado por GO&V Arquitectos, el resort dentro de The Vines connota el lujo a partir de una arquitectura contundente y sin estridencias.
+FUENTE17|Clarin
+NOTICIA18|Casas en barrios cerrados para enero: cuánto piden por mes y por quincena en el GBA
+DETALLE18|Estar cerca del centro porteño pero con pileta, parrilla y jardín es una alternativa para quienes buscan disfrutar de las vacaciones sin alejarse demasiado de la ciudad
 FUENTE18|La Nacion
-NOTICIA19|El trigo desafió la lógica: cayó la radiación, se retrasó el ciclo y aun así se esperan buen...
-DETALLE19|En Balcarce, octubre tuvo un 30% menos de radiación solar que el promedio histórico, pero también fue unos dos grados más frío de lo habitual; la disponibilidad de agua favoreció a los cultivos en suelos poco profundos
+NOTICIA19|Nicolás Francella: La relación con su padre, el ritual de los rodajes en España y la convive...
+DETALLE19|A días del estreno de En nombre de otro, el thriller que rodó en Barcelona para Netflix, el actor habla de su crecimiento internacional, la convivencia con su novia, la complicidad con su padre y su decisión de preservar la intimidad; además, adelanta sus planes como productor
 FUENTE19|La Nacion
-NOTICIA20|El clan de la araña
-DETALLE20|
+NOTICIA20|El trigo desafió la lógica: cayó la radiación, se retrasó el ciclo y aun así se esperan buen...
+DETALLE20|En Balcarce, octubre tuvo un 30% menos de radiación solar que el promedio histórico, pero también fue unos dos grados más frío de lo habitual; la disponibilidad de agua favoreció a los cultivos en suelos poco profundos
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
