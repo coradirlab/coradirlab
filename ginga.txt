@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 17:45:51
+ACTUALIZADO|2026-12-07 17:50:46
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Drones ucranianos atacaron la mayor refinería de los Urales en plena escasez de gasolina en ...
-DETALLE1|La planta de Tiumén, a unos 2.000 kilómetros de la frontera ucraniana, ya había parado tras un ataque en julio. Rosneft, Gazprom Neft y Tatneft limitan la venta de combustible en todo el país después de que la producción rusa de gasolina cayera un 24 % en noviembre
-FUENTE1|Infobae Mundo
-NOTICIA2|Argentina y la maldición del Mundial Sub 17: tuvo todo para ganarle a España y quedó eliminada
-DETALLE2|Ganaba 2-0 a nueve minutos del final y estuvo 3-1 arriba en los penales, pero otra vez se quedó con las manos vacías
+NOTICIA1|La NASA reveló las primeras imágenes tomadas por el telescopio Nancy Grace Roman
+DETALLE1|El nuevo telescopio fue lanzado en agosto; estudiará la energía oscura, la materia oscura y los planetas fuera de nuestro sistema solar
+FUENTE1|La Nacion
+NOTICIA2|Área Natural Municipal Monte Blanco: cómo llegar, horarios, entrada gratuita y qué hacer en ...
+DETALLE2|Ubicado sobre el arroyo Rama Negra Chico, este espacio protegido ofrece dos circuitos de senderismo, avistaje de fauna y actividades de educación ambiental; cómo llegar en lancha colectiva y cuándo visitarlo
 FUENTE2|La Nacion
-NOTICIA3|El magnate Vincent Bolloré recibió una bofetada cuando llegaba a un tribunal de París para a...
-DETALLE3|El experto ferroviario Michel Bosio fue arrestado y enviado a prisión preventiva tras agredir al empresario, a quien reprochó haber continuado sin él un proyecto que uniría Costa de Marfil con Benín
-FUENTE3|Infobae Mundo
-NOTICIA4|Mudanzas cada cinco días y la ayuda de un empresario y un exconcejal con pasado de estafador...
-DETALLE4|Bedraldo Kaja tiene 24 años y habría entrado de manera ilegal a la Argentina en septiembre para ultimar los detalles del cargamento de 105 kilos de cocaína que pretendían enviar a Nápoles, Italia
+NOTICIA3|Una banda disfrazada de gendarmes y agentes de ARCA orquestó un golpe comando contra una fáb...
+DETALLE3|Los asaltantes ingresaron con vehículos identificados con logos oficiales, sometieron a al menos 100 trabajadores y escaparon antes de la llegada de la Policía bonaerense
+FUENTE3|La Nacion
+NOTICIA4|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE4|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE4|La Nacion
-NOTICIA5|Área Natural Municipal Monte Blanco: cómo llegar, horarios, entrada gratuita y qué hacer en ...
-DETALLE5|Ubicado sobre el arroyo Rama Negra Chico, este espacio protegido ofrece dos circuitos de senderismo, avistaje de fauna y actividades de educación ambiental; cómo llegar en lancha colectiva y cuándo visitarlo
-FUENTE5|La Nacion
-NOTICIA6|Javier Milei y sus medidas, en vivo: “Nosotros nos preparamos para escenarios súper adversos...
-DETALLE6|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA5|Drones ucranianos atacaron la mayor refinería de los Urales en plena escasez de gasolina en ...
+DETALLE5|La planta de Tiumén, a unos 2.000 kilómetros de la frontera ucraniana, ya había parado tras un ataque en julio. Rosneft, Gazprom Neft y Tatneft limitan la venta de combustible en todo el país después de que la producción rusa de gasolina cayera un 24 % en noviembre
+FUENTE5|Infobae Mundo
+NOTICIA6|Argentina y la maldición del Mundial Sub 17: tuvo todo para ganarle a España y quedó eliminada
+DETALLE6|Ganaba 2-0 a nueve minutos del final y estuvo 3-1 arriba en los penales, pero otra vez se quedó con las manos vacías
 FUENTE6|La Nacion
-NOTICIA7|Un intendente radical llegó a La Plata a pie para promocionarse como candidato a gobernador ...
-DETALLE7|Franco Flexas, de General Viamonte, hizo un recorrido con paradas en pueblos que comenzó el 17 de noviembre; la última fórmula radical fue Alfonsín-Brandoni, en 2007
-FUENTE7|La Nacion
-NOTICIA8|Pondrán una placa conmemorativa en el cuarto donde vivió el papa Francisco en Santa Marta
-DETALLE8|Era un pedido de los residentes “históricos” de la residencia; se colocará el 18 de diciembre próximo, después de una misa que presidirá el cardenal Parolin
+NOTICIA7|El magnate Vincent Bolloré recibió una bofetada cuando llegaba a un tribunal de París para a...
+DETALLE7|El experto ferroviario Michel Bosio fue arrestado y enviado a prisión preventiva tras agredir al empresario, a quien reprochó haber continuado sin él un proyecto que uniría Costa de Marfil con Benín
+FUENTE7|Infobae Mundo
+NOTICIA8|Mudanzas cada cinco días y la ayuda de un empresario y un exconcejal con pasado de estafador...
+DETALLE8|Bedraldo Kaja tiene 24 años y habría entrado de manera ilegal a la Argentina en septiembre para ultimar los detalles del cargamento de 105 kilos de cocaína que pretendían enviar a Nápoles, Italia
 FUENTE8|La Nacion
-NOTICIA9|Minino Garay: le dio identidad propia al jazz, no se olvidó del cuarteto cordobés y tocó con...
-DETALLE9|El virtuoso percusionista argentino, radicado en París, regresa a Buenos Aires para presentar en vivo Los Arregladores, el proyecto que lo une al saxofonista francés Baptiste Herbin
+NOTICIA9|Javier Milei y sus medidas, en vivo: “Nosotros nos preparamos para escenarios súper adversos...
+DETALLE9|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE9|La Nacion
-NOTICIA10|Dónde se juega la final del Torneo Clausura 2026 entre River y Rosario Central
-DETALLE10|El duelo decisivo por el título tendrá lugar el próximo sábado 12 de diciembre y el ganador accederá al Trofeo de Campeones vs. Belgrano de Córdoba
-FUENTE10|La Nacion
-NOTICIA11|Después del feriado, Javier Milei va al Banco Central a celebrar la reforma de la carta orgá...
-DETALLE11|A partir del miércoles, el Presidente volverá a la actividad; por la tarde asistirá a un acto en el BCRA junto a Caputo y Bausili
-FUENTE11|La Nacion
-NOTICIA12|Zohran Mamdani, alcalde: “Las familias con hijos pequeños tienen el doble de probabilidades ...
-DETALLE12|Zohran Mamdani advirtió que las familias con hijos pequeños tienen más probabilidades de dejar Nueva York y defendió medidas para hacer más asequible la crianza en la ciudad
+NOTICIA10|Ajuste en Brasil: el Gobierno de Lula anuncia unnuevo paquete de recortes e impuestos a la b...
+DETALLE10|El plan económico busca un impacto de unos 20.000 millones de dólares para equilibrar las cuentas públicas mediante la reducción de erogaciones y mayores cargas impositivas.La iniciativa legislativa contempla gravar a las grandes plataformas digitales y elevar al 25 % la contribución sobre los beneficios netos de la...
+FUENTE10|Clarin
+NOTICIA11|Luis Miguel vuelve a la Argentina: ¿cómo conseguir las entradas?
+DETALLE11|Días atrás, el artista había lanzado su primer tema nuevo en 9 años.Por ahora serán dos presentaciones en el Estadio de Vélez en diciembre de 2027.
+FUENTE11|Clarin
+NOTICIA12|Un intendente radical llegó a La Plata a pie para promocionarse como candidato a gobernador ...
+DETALLE12|Franco Flexas, de General Viamonte, hizo un recorrido con paradas en pueblos que comenzó el 17 de noviembre; la última fórmula radical fue Alfonsín-Brandoni, en 2007
 FUENTE12|La Nacion
-NOTICIA13|Rescataron a un zorro que llevaba más de un día atrapado en el fondo de una balsa de agua
-DETALLE13|El animal no podía salir por sus propios medios debido a la profundidad y las paredes de la instalación; bomberos emplearon un bote inflable para sacarlo y liberarlo a salvo
+NOTICIA13|Pondrán una placa conmemorativa en el cuarto donde vivió el papa Francisco en Santa Marta
+DETALLE13|Era un pedido de los residentes “históricos” de la residencia; se colocará el 18 de diciembre próximo, después de una misa que presidirá el cardenal Parolin
 FUENTE13|La Nacion
-NOTICIA14|Ricardo “Gato” Handley, un líder del Citibank que tuvo un rol clave en las privatizaciones d...
-DETALLE14|Tenía 82 años; presidió la filial argentina y la operación regional del banco norteamericano, donde encabezó el proceso de capitalización de la deuda externa; había participado en el histórico plantel de los Pumas de 1965
+NOTICIA14|Minino Garay: le dio identidad propia al jazz, no se olvidó del cuarteto cordobés y tocó con...
+DETALLE14|El virtuoso percusionista argentino, radicado en París, regresa a Buenos Aires para presentar en vivo Los Arregladores, el proyecto que lo une al saxofonista francés Baptiste Herbin
 FUENTE14|La Nacion
-NOTICIA15|El partido de Gadi Eisenkot negó que haya acelerado la formación de gobierno para impedir un...
-DETALLE15|Yashar rechazó las acusaciones del ministro de Defensa saliente, Israel Katz, quien sostuvo que el líder opositor adelantó el anuncio de su nuevo ejecutivo para bloquear una ofensiva conjunta con Estados Unidos
-FUENTE15|Infobae Mundo
-NOTICIA16|Qué día será el más caluroso de la semana, a cuánto llegará la temperatura máxima y para cuá...
-DETALLE16|Un frente frío ingresará sobre el AMBA tras una jornada de calor agobiante; el viento rotará hacia el sur y el este con ráfagas de unos 45 km/h
+NOTICIA15|Dónde se juega la final del Torneo Clausura 2026 entre River y Rosario Central
+DETALLE15|El duelo decisivo por el título tendrá lugar el próximo sábado 12 de diciembre y el ganador accederá al Trofeo de Campeones vs. Belgrano de Córdoba
+FUENTE15|La Nacion
+NOTICIA16|Después del feriado, Javier Milei va al Banco Central a celebrar la reforma de la carta orgá...
+DETALLE16|A partir del miércoles, el Presidente volverá a la actividad; por la tarde asistirá a un acto en el BCRA junto a Caputo y Bausili
 FUENTE16|La Nacion
-NOTICIA17|Forbes publicó su ranking de las 100 mujeres más poderosas del mundo: quiénes ocupan los pri...
-DETALLE17|La clasificación anual reconoce a las figuras femeninas con mayor influencia global, según su poder político, económico y empresarial, el impacto de sus decisiones y su capacidad para incidir en la agenda internacional
-FUENTE17|Infobae Mundo
-NOTICIA18|Artemis II: las expectativas de Reid Wiseman para la próxima misión de la NASA y el legado p...
-DETALLE18|Tras su regreso a la Tierra, Donald Trump le entregó a cada tripulante una medalla Medalla de Honor Espacial del Congreso, durante una ceremonia en el Centro Espacial Jonhson de Houston
+NOTICIA17|Denuncian que Nicolás Maduro y Cilia Flores lideraron una red de corrupción de más de 36.000...
+DETALLE17|Un documento de Transparencia Venezuela entregado a los tribunales de Nueva York expone maniobras que involucraron a más de 860 firmas entre 2013 y 2026.La investigación detalla 154 episodios ilícitos con ramificaciones financieras que abarcan al menos 26 países.
+FUENTE17|Clarin
+NOTICIA18|Zohran Mamdani, alcalde: “Las familias con hijos pequeños tienen el doble de probabilidades ...
+DETALLE18|Zohran Mamdani advirtió que las familias con hijos pequeños tienen más probabilidades de dejar Nueva York y defendió medidas para hacer más asequible la crianza en la ciudad
 FUENTE18|La Nacion
-NOTICIA19|Stefano Marconi Sgroi, el niño de 9 años que es fan de Colapinto y tiene el coeficiente inte...
-DETALLE19|Vive en Tolosa, La Plata, y en su visita a LN+ dejó en claro su amor por la mecánica automotriz; “Desde muy chiquito que tengo la idea de hacer un vehículo propio”, manifestó
+NOTICIA19|Rescataron a un zorro que llevaba más de un día atrapado en el fondo de una balsa de agua
+DETALLE19|El animal no podía salir por sus propios medios debido a la profundidad y las paredes de la instalación; bomberos emplearon un bote inflable para sacarlo y liberarlo a salvo
 FUENTE19|La Nacion
-NOTICIA20|Otros cuatro petroleros sufrieron ataques iraníes mientras navegaban por el estrecho de Ormuz
-DETALLE20|Las autoridades militares iraníes atribuyeron los siniestros a minas navales y señalaron que las embarcaciones navegaban por trayectos prohibidos durante el bloqueo de esta vía estratégica
-FUENTE20|Infobae Mundo
+NOTICIA20|Trump amenaza con reducción de tropas y de ayuda a Ucrania si hay cierre del gobierno
+DETALLE20|Trump advierte con retirar tropas de Asia y Europa si el Congreso no evita el cierre del gobierno en fiestas navideñas.La financiación para Ucrania también está en riesgo, generando preocupación entre aliados de la OTAN.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
