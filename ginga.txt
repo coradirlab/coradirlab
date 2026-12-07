@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-06 22:05:32
+ACTUALIZADO|2026-12-06 22:10:44
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Crece la tensión en Líbano: seguidores de Hezbollah desataron nuevos disturbios y bloquearon...
-DETALLE1|Las movilizaciones contra el plan gubernamental para desarmar al grupo respaldado por Irán cumplieron seis días consecutivos y dejaron más de 80 militares y agentes de seguridad heridos
-FUENTE1|Infobae Mundo
-NOTICIA2|Parkinson: cómo reconocer una de sus primeras señales, según un especialista
-DETALLE2|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
-FUENTE2|La Nacion
+NOTICIA1|El proyecto de ley que busca terminar con las detenciones migratorias del ICE y limitar facu...
+DETALLE1|La Melt ICE Act, de la demócrata Delia Ramirez, liberaría a los detenidos por el DHS y prohibiría usar fondos del ICE para arrestos migratorios civiles.
+FUENTE1|La Nacion
+NOTICIA2|Crece la tensión en Líbano: seguidores de Hezbollah desataron nuevos disturbios y bloquearon...
+DETALLE2|Las movilizaciones contra el plan gubernamental para desarmar al grupo respaldado por Irán cumplieron seis días consecutivos y dejaron más de 80 militares y agentes de seguridad heridos
+FUENTE2|Infobae Mundo
 NOTICIA3|Los cinco lugares del mundo con mayor longevidad y qué tienen en común sus habitantes
 DETALLE3|Jorge Tartaglione, médico cardiólogo, explicó en LN+ cómo llegar a una vejez saludable; profundizó en la importancia de mantener la mente positiva y acerca de cómo impacta el entorno
 FUENTE3|La Nacion
-NOTICIA4|Leonardo Ponzio, del interinato en River a llevar al equipo a la final: “Queremos ganarla, p...
-DETALLE4|El entrenador asumió hace poco más de tres meses tras la errática salida de Chacho Coudet y sus registros son muy productivos
+NOTICIA4|Parkinson: cómo reconocer una de sus primeras señales, según un especialista
+DETALLE4|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
 FUENTE4|La Nacion
-NOTICIA5|EN VIVO: Netanyahu defendió su permanencia en el poder tras el anuncio de Eisenkot: “No renu...
-DETALLE5|El primer ministro israelí cuestionó que sus rivales busquen apoyo en las fuerzas políticas árabes y sostuvo que no se puede construir un gobierno sobre sus escaños
-FUENTE5|Infobae Mundo
-NOTICIA6|La OMS elevó el riesgo asociado a la circulación del dengue y otros virus transmitidos por m...
-DETALLE6|Tras una actualización del escenario epidemiológico, el organismo determinó que pase de leve a moderado
-FUENTE6|La Nacion
-NOTICIA7|River goleó a Independiente con un póker de Ángel Correa: 6-1 en el Monumental, a la espera ...
-DETALLE7|El equipo de Leonardo Ponzio humilló al de Jadson Viera para meterse en el duelo que definirá el título del Clausura, ante el vencedor del duelo entre el Canalla y el Xeneize
+NOTICIA5|Leonardo Ponzio, del interinato en River a llevar al equipo a la final: “Queremos ganarla, p...
+DETALLE5|El entrenador asumió hace poco más de tres meses tras la errática salida de Chacho Coudet y sus registros son muy productivos
+FUENTE5|La Nacion
+NOTICIA6|EN VIVO: Netanyahu defendió su permanencia en el poder tras el anuncio de Eisenkot: “No renu...
+DETALLE6|El primer ministro israelí cuestionó que sus rivales busquen apoyo en las fuerzas políticas árabes y sostuvo que no se puede construir un gobierno sobre sus escaños
+FUENTE6|Infobae Mundo
+NOTICIA7|La OMS elevó el riesgo asociado a la circulación del dengue y otros virus transmitidos por m...
+DETALLE7|Tras una actualización del escenario epidemiológico, el organismo determinó que pase de leve a moderado
 FUENTE7|La Nacion
-NOTICIA8|Estados Unidos inutilizó un buque vinculado al régimen de Irán que intentó evadir el bloqueo...
-DETALLE8|El Comando Central estadounidense informó que la embarcación ignoró varias advertencias antes de ser alcanzada por municiones de precisión
-FUENTE8|Infobae Mundo
-NOTICIA9|Procesaron a seis brasileños por el transporte de más de 47 kilos de éxtasis valuados en US$...
-DETALLE9|Fueron detenidos en septiembre durante un control sobre la Ruta Nacional 14, en Entre Ríos; la droga estaba oculta en dos autos y un tercer vehículo habría cumplido funciones de apoyo
-FUENTE9|La Nacion
-NOTICIA10|Otorgan hasta US$20.000 a negocios y vendedores afectados por redadas del ICE en Los Angeles
-DETALLE10|El Fondo de Resiliencia para Pequeños Negocios del condado entregó US$1,53 millones a 367 negocios en la primera ronda de diciembre de 2025 y US$3,6 millones a más de 850 en la segunda, según el DEO y LAist.
+NOTICIA8|River goleó a Independiente con un póker de Ángel Correa: 6-1 en el Monumental, a la espera ...
+DETALLE8|El equipo de Leonardo Ponzio humilló al de Jadson Viera para meterse en el duelo que definirá el título del Clausura, ante el vencedor del duelo entre el Canalla y el Xeneize
+FUENTE8|La Nacion
+NOTICIA9|Estados Unidos inutilizó un buque vinculado al régimen de Irán que intentó evadir el bloqueo...
+DETALLE9|El Comando Central estadounidense informó que la embarcación ignoró varias advertencias antes de ser alcanzada por municiones de precisión
+FUENTE9|Infobae Mundo
+NOTICIA10|Procesaron a seis brasileños por el transporte de más de 47 kilos de éxtasis valuados en US$...
+DETALLE10|Fueron detenidos en septiembre durante un control sobre la Ruta Nacional 14, en Entre Ríos; la droga estaba oculta en dos autos y un tercer vehículo habría cumplido funciones de apoyo
 FUENTE10|La Nacion
-NOTICIA11|Ángel Correa hizo cuatro goles y fue la figura en la victoria de River ante Independiente po...
-DETALLE11|El N° 10 tuvo una actuación consagratoria en las semifinales del campeonato local
+NOTICIA11|Otorgan hasta US$20.000 a negocios y vendedores afectados por redadas del ICE en Los Angeles
+DETALLE11|El Fondo de Resiliencia para Pequeños Negocios del condado entregó US$1,53 millones a 367 negocios en la primera ronda de diciembre de 2025 y US$3,6 millones a más de 850 en la segunda, según el DEO y LAist.
 FUENTE11|La Nacion
-NOTICIA12|Hay alerta naranja y amarilla por tormentas para este lunes 7 de diciembre: las provincias a...
-DETALLE12|El SMN informó que se esperan importantes lluvias en el centro y sur del país; en el AMBA, la máxima será de 32° C
+NOTICIA12|Ángel Correa hizo cuatro goles y fue la figura en la victoria de River ante Independiente po...
+DETALLE12|El N° 10 tuvo una actuación consagratoria en las semifinales del campeonato local
 FUENTE12|La Nacion
-NOTICIA13|El 1x1 de River vs Independiente: un Ángel Correa de 10, cuatro golazos y dos pibes que bril...
-DETALLE13|El campeón del mundo jugó el partido de su vida y se llevó una gran ovación del Monumental.Santiago Espíndola y Tobías Andrada fueron otras de las figuras del equipo de Leonardo Ponzio, que mostró su mejor versión justo antes de la final del Torneo Clausura.
-FUENTE13|Clarin
-NOTICIA14|Rosario Central vs. Boca por la segunda semifinal del torneo Clausura, en vivo: el minuto a ...
-DETALLE14|Se miden en el Gigante de Arroyito para conocer al segundo finalista, que enfrentará a River; transmiten TNT Sports Premium y ESPN Premium
-FUENTE14|La Nacion
-NOTICIA15|Bariloche: reabren el camino a una atracción natural que es un imán cada verano para miles d...
-DETALLE15|De cara a la temporada, la intendencia del parque Nahuel Huapi habilitó la circulación vehicular hacia el Ventisquero Negro y la base del Cerro Tronador luego de dos meses
+NOTICIA13|Hay alerta naranja y amarilla por tormentas para este lunes 7 de diciembre: las provincias a...
+DETALLE13|El SMN informó que se esperan importantes lluvias en el centro y sur del país; en el AMBA, la máxima será de 32° C
+FUENTE13|La Nacion
+NOTICIA14|El 1x1 de River vs Independiente: un Ángel Correa de 10, cuatro golazos y dos pibes que bril...
+DETALLE14|El campeón del mundo jugó el partido de su vida y se llevó una gran ovación del Monumental.Santiago Espíndola y Tobías Andrada fueron otras de las figuras del equipo de Leonardo Ponzio, que mostró su mejor versión justo antes de la final del Torneo Clausura.
+FUENTE14|Clarin
+NOTICIA15|Rosario Central vs. Boca por la segunda semifinal del torneo Clausura, en vivo: el minuto a ...
+DETALLE15|Se miden en el Gigante de Arroyito para conocer al segundo finalista, que enfrentará a River; transmiten TNT Sports Premium y ESPN Premium
 FUENTE15|La Nacion
-NOTICIA16|River jugará la undécima final de Liga de su historia y volverá a disputar las dos de un mis...
-DETALLE16|El Millonario perdió este año la definición del Torneo Apertura ante Belgrano y tendrá revancha en el Clausura.En 1979 fue campeón del Metropolitano ante Vélez y del Nacional ante Unión. De las diez finales que disputó, ganó cuatro y perdió seis.
-FUENTE16|Clarin
-NOTICIA17|Los enojos de Santilli y Santiago Caputo, y las dudas sobre el índice de pobreza
-DETALLE17|El jefe de Gabinete está molesto por el adelantamiento de la discusión electoral en la provincia.El asesor presidencial acusa al titular de Diputados la lentitud del tratamiento de la Ley Malvinas. Pero en el horizonte aparece Patricia Bullrich como la principal barrera para el proyecto.
+NOTICIA16|Bariloche: reabren el camino a una atracción natural que es un imán cada verano para miles d...
+DETALLE16|De cara a la temporada, la intendencia del parque Nahuel Huapi habilitó la circulación vehicular hacia el Ventisquero Negro y la base del Cerro Tronador luego de dos meses
+FUENTE16|La Nacion
+NOTICIA17|River jugará la undécima final de Liga de su historia y volverá a disputar las dos de un mis...
+DETALLE17|El Millonario perdió este año la definición del Torneo Apertura ante Belgrano y tendrá revancha en el Clausura.En 1979 fue campeón del Metropolitano ante Vélez y del Nacional ante Unión. De las diez finales que disputó, ganó cuatro y perdió seis.
 FUENTE17|Clarin
-NOTICIA18|ANMAT alertó sobre un cargamento de fentanilo contaminado y prohibe su uso
-DETALLE18|El lote está bajo investigación por "presunto desvío de calidad".El aviso se dio tras una advertencia de un institución hospitalaria de La Pampa.
+NOTICIA18|Los enojos de Santilli y Santiago Caputo, y las dudas sobre el índice de pobreza
+DETALLE18|El jefe de Gabinete está molesto por el adelantamiento de la discusión electoral en la provincia.El asesor presidencial acusa al titular de Diputados la lentitud del tratamiento de la Ley Malvinas. Pero en el horizonte aparece Patricia Bullrich como la principal barrera para el proyecto.
 FUENTE18|Clarin
-NOTICIA19|ICE en Florida: Doral podría terminar el acuerdo 287(g) a pesar de no ser “Ciudad Santuario”...
-DETALLE19|La Sección legal que permitiría a Doral poner fin a su acuerdo con el ICE. Un abogado de inmigración explica las herramientas disponibles para rescindir el convenio
-FUENTE19|La Nacion
-NOTICIA20|El IRS podría otorgar un crédito fiscal de hasta US$3400 a parejas que declaren sus taxes a ...
-DETALLE20|El crédito federal del IRS permite descontar hasta US$1700 por contribuyente por donar a becas escolares en EE.UU.
+NOTICIA19|ANMAT alertó sobre un cargamento de fentanilo contaminado y prohibe su uso
+DETALLE19|El lote está bajo investigación por "presunto desvío de calidad".El aviso se dio tras una advertencia de un institución hospitalaria de La Pampa.
+FUENTE19|Clarin
+NOTICIA20|ICE en Florida: Doral podría terminar el acuerdo 287(g) a pesar de no ser “Ciudad Santuario”...
+DETALLE20|La Sección legal que permitiría a Doral poner fin a su acuerdo con el ICE. Un abogado de inmigración explica las herramientas disponibles para rescindir el convenio
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
