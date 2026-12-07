@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 20:50:46
+ACTUALIZADO|2026-12-07 20:55:35
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, en vivo: “Nosotros nos preparamos para escenarios súper adversos...
-DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Presupuesto: Santilli negocia más fondos con los rectores, pero depende del aval de Caputo y...
+DETALLE1|El número que baraja el oficialismo es de $9 billones, por debajo de los $10 billones que reclaman desde el Consejo Interuniversitario Nacional y los $11 billones que aprobó la oposición en Diputados; la mira en Economía
 FUENTE1|La Nacion
-NOTICIA2|Demócratas fijan como prioridades para 2027 los aranceles de Trump y el salario mínimo
-DETALLE2|El futuro líder demócrata del Senado priorizará revertir aranceles y subir el salario mínimo en 2027. Buscarán apoyo republicano clave.Schumer advierte sobre límites legislativos, pero sus propuestas buscan exponer posiciones políticas de cara a las elecciones presidenciales.
-FUENTE2|Clarin
-NOTICIA3|Comienza el juicio federal contra el autor de la matanza racista de Búfalo (Nueva York)
-DETALLE3|El juicio federal contra un joven por el asesinato de diez personas negras en 2022 en Búfalo podría culminar en pena de muerte. El ataque fue transmitido en vivo.Familiares de las víctimas testificarán en el proceso, que se extenderá hasta febrero. La defensa busca evitar la pena capital tras su condena estatal.
+NOTICIA2|Javier Milei y sus medidas, en vivo: “Nosotros nos preparamos para escenarios súper adversos...
+DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE2|La Nacion
+NOTICIA3|Demócratas fijan como prioridades para 2027 los aranceles de Trump y el salario mínimo
+DETALLE3|El futuro líder demócrata del Senado priorizará revertir aranceles y subir el salario mínimo en 2027. Buscarán apoyo republicano clave.Schumer advierte sobre límites legislativos, pero sus propuestas buscan exponer posiciones políticas de cara a las elecciones presidenciales.
 FUENTE3|Clarin
-NOTICIA4|La NBA dice que no sabía de las apuestas de Jontay Porter antes de su 'mala conducta' como j...
-DETALLE4|La NBA refuta las acusaciones de Jontay Porter sobre su conocimiento previo de su adicción al juego, tras su suspensión por apuestas ilegales. Porter admite haber apostado grandes sumas, incluso robando a su familia, y acepta su suspensión y posible prisión para prevenir futuros casos.
+NOTICIA4|Comienza el juicio federal contra el autor de la matanza racista de Búfalo (Nueva York)
+DETALLE4|El juicio federal contra un joven por el asesinato de diez personas negras en 2022 en Búfalo podría culminar en pena de muerte. El ataque fue transmitido en vivo.Familiares de las víctimas testificarán en el proceso, que se extenderá hasta febrero. La defensa busca evitar la pena capital tras su condena estatal.
 FUENTE4|Clarin
-NOTICIA5|La NASA reveló asombrosas imágenes tomadas por el telescopio Nancy Grace Roman
-DETALLE5|El nuevo telescopio fue lanzado en agosto; estudiará la energía oscura, la materia oscura y los planetas fuera de nuestro sistema solar
-FUENTE5|La Nacion
-NOTICIA6|"Fuimos a robar y le pegaron un tiro a Axel": un policía mató a un motochorro, su cómplice l...
-DETALLE6|Dos ladrones en moto intentaron asaltar a un integrante de la Policía Federal en Virrey del PinoLos agresores trataron de fugarse, pero uno cayó herido; su cómplice avisó a la familia y así lograron identificarlo.
-FUENTE6|Clarin
-NOTICIA7|Hezbollah redobla la presión sobre el gobierno libanés con protestas y bloqueos en Beirut
-DETALLE7|Los manifestantes del grupo terrorista bloquearon la principal ruta de acceso al aeropuerto de la capital libanesa, en la sexta noche consecutiva de movilizaciones contra la decisión del Ejecutivo de avanzar con el desarme de su brazo militar
-FUENTE7|La Nacion
-NOTICIA8|Víctor, adiestrador canino: “O al perro lo agarrás, lo sentás y en calma le das mimos, o ent...
-DETALLE8|El reconocido profesional reconoció que su postura puede generar “hate” en redes sociales, pero advirtió que es la única forma correcta de hacerlo
+NOTICIA5|La NBA dice que no sabía de las apuestas de Jontay Porter antes de su 'mala conducta' como j...
+DETALLE5|La NBA refuta las acusaciones de Jontay Porter sobre su conocimiento previo de su adicción al juego, tras su suspensión por apuestas ilegales. Porter admite haber apostado grandes sumas, incluso robando a su familia, y acepta su suspensión y posible prisión para prevenir futuros casos.
+FUENTE5|Clarin
+NOTICIA6|La NASA reveló asombrosas imágenes tomadas por el telescopio Nancy Grace Roman
+DETALLE6|El nuevo telescopio fue lanzado en agosto; estudiará la energía oscura, la materia oscura y los planetas fuera de nuestro sistema solar
+FUENTE6|La Nacion
+NOTICIA7|"Fuimos a robar y le pegaron un tiro a Axel": un policía mató a un motochorro, su cómplice l...
+DETALLE7|Dos ladrones en moto intentaron asaltar a un integrante de la Policía Federal en Virrey del PinoLos agresores trataron de fugarse, pero uno cayó herido; su cómplice avisó a la familia y así lograron identificarlo.
+FUENTE7|Clarin
+NOTICIA8|Hezbollah redobla la presión sobre el gobierno libanés con protestas y bloqueos en Beirut
+DETALLE8|Los manifestantes del grupo terrorista bloquearon la principal ruta de acceso al aeropuerto de la capital libanesa, en la sexta noche consecutiva de movilizaciones contra la decisión del Ejecutivo de avanzar con el desarme de su brazo militar
 FUENTE8|La Nacion
-NOTICIA9|"Fue como una ejecución": testigos contradicen a ICE sobre disparo a un hondureño en Texas
-DETALLE9|Un migrante hondureño fue herido de gravedad por un agente en Texas, según testigos, sin previo aviso mientras huía. La Fiscalía investiga el caso.El incidente ocurrió cuando el migrante y su familia fueron interceptados por agentes federales. La versión oficial alega un intento de arresto.
-FUENTE9|Clarin
-NOTICIA10|EEUU suspende temporalmente inspecciones de aguacate en el occidente de México debido a prot...
-DETALLE10|La suspensión de inspecciones de aguacate por seguridad en Michoacán detiene las exportaciones a EE.UU., afectando a la principal región productora.Protestas por precios del "oro verde" paralizan envíos al norte, mientras el crimen organizado extorsiona a productores en la región.
+NOTICIA9|Víctor, adiestrador canino: “O al perro lo agarrás, lo sentás y en calma le das mimos, o ent...
+DETALLE9|El reconocido profesional reconoció que su postura puede generar “hate” en redes sociales, pero advirtió que es la única forma correcta de hacerlo
+FUENTE9|La Nacion
+NOTICIA10|"Fue como una ejecución": testigos contradicen a ICE sobre disparo a un hondureño en Texas
+DETALLE10|Un migrante hondureño fue herido de gravedad por un agente en Texas, según testigos, sin previo aviso mientras huía. La Fiscalía investiga el caso.El incidente ocurrió cuando el migrante y su familia fueron interceptados por agentes federales. La versión oficial alega un intento de arresto.
 FUENTE10|Clarin
-NOTICIA11|Cuba autoriza la operación de Fintech y agentes financieros privados
-DETALLE11|Cuba autoriza a agentes de pago y Fintech en un intento por diversificar su sistema financiero, históricamente controlado por el Estado. Las nuevas regulaciones buscan ampliar opciones financieras bajo supervisión, en respuesta a desafíos económicos y restricciones externas.
+NOTICIA11|EEUU suspende temporalmente inspecciones de aguacate en el occidente de México debido a prot...
+DETALLE11|La suspensión de inspecciones de aguacate por seguridad en Michoacán detiene las exportaciones a EE.UU., afectando a la principal región productora.Protestas por precios del "oro verde" paralizan envíos al norte, mientras el crimen organizado extorsiona a productores en la región.
 FUENTE11|Clarin
-NOTICIA12|Ángel Correa, la gran carta de River para volver a ser campeón: “Ahora disfruto y se me nota...
-DETALLE12|Con nueve goles y tres asistencias en 20 partidos, hoy es el futbolista más determinante del equipo de Leo Ponzio, que jugará la final del Clausura ante Rosario Central
-FUENTE12|La Nacion
-NOTICIA13|El video de Agustín Salvia con Francisco y Prevost que se viralizó en medio de la tensión en...
-DETALLE13|El registro, filmado en 2019 por la hija del investigador, muestra al entonces Papa elogiar el trabajo del observatorio; el Santo Padre destacaba la solidez de su metodología y advertía sobre posibles intentos de influir en sus publicaciones
+NOTICIA12|Cuba autoriza la operación de Fintech y agentes financieros privados
+DETALLE12|Cuba autoriza a agentes de pago y Fintech en un intento por diversificar su sistema financiero, históricamente controlado por el Estado. Las nuevas regulaciones buscan ampliar opciones financieras bajo supervisión, en respuesta a desafíos económicos y restricciones externas.
+FUENTE12|Clarin
+NOTICIA13|Ángel Correa, la gran carta de River para volver a ser campeón: “Ahora disfruto y se me nota...
+DETALLE13|Con nueve goles y tres asistencias en 20 partidos, hoy es el futbolista más determinante del equipo de Leo Ponzio, que jugará la final del Clausura ante Rosario Central
 FUENTE13|La Nacion
-NOTICIA14|Estanislao Bachrach reflexiona sobre el autoconocimiento y qué implica conocerse a uno mismo
-DETALLE14|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre su desarrollo personal y los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
+NOTICIA14|El video de Agustín Salvia con Francisco y Prevost que se viralizó en medio de la tensión en...
+DETALLE14|El registro, filmado en 2019 por la hija del investigador, muestra al entonces Papa elogiar el trabajo del observatorio; el Santo Padre destacaba la solidez de su metodología y advertía sobre posibles intentos de influir en sus publicaciones
 FUENTE14|La Nacion
-NOTICIA15|Qué señalan los expertos como la principal causa de muerte en menores de cinco años
-DETALLE15|En LN+, Jorge Tartaglione, médico cardiólogo, brindó las claves fundamentales para identificar un atragantamiento y detalló las maniobras de primeros auxilios
+NOTICIA15|Estanislao Bachrach reflexiona sobre el autoconocimiento y qué implica conocerse a uno mismo
+DETALLE15|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre su desarrollo personal y los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
 FUENTE15|La Nacion
-NOTICIA16|La SIDE y su gran chance para encontrar al James Bond argentino
-DETALLE16|El organismo de inteligencia lanzó una convocatoria pública y más de 100.000 personas se anotaron con ganas de ser espías. Pero solo 50 o 60 quedarán: con semejante filtro, los elegidos deberían ser extraordinariamente talentosos.
-FUENTE16|Clarin
-NOTICIA17|Agenda de TV y streaming del martes: Barcelona - Manchester City, Aston Villa - PSG y United...
-DETALLE17|El principal torneo de clubes de Europa acapara la atención
-FUENTE17|La Nacion
-NOTICIA18|Escándalo en San Juan por un grupo de Telegram que difundía imágenes íntimas de mujeres hech...
-DETALLE18|El chat tenía 97 integrantes y exigía aportar fotografías o videos para permitir el ingreso; la Justicia busca determinar si entre las víctimas hay menores de edad
+NOTICIA16|Qué señalan los expertos como la principal causa de muerte en menores de cinco años
+DETALLE16|En LN+, Jorge Tartaglione, médico cardiólogo, brindó las claves fundamentales para identificar un atragantamiento y detalló las maniobras de primeros auxilios
+FUENTE16|La Nacion
+NOTICIA17|La SIDE y su gran chance para encontrar al James Bond argentino
+DETALLE17|El organismo de inteligencia lanzó una convocatoria pública y más de 100.000 personas se anotaron con ganas de ser espías. Pero solo 50 o 60 quedarán: con semejante filtro, los elegidos deberían ser extraordinariamente talentosos.
+FUENTE17|Clarin
+NOTICIA18|Agenda de TV y streaming del martes: Barcelona - Manchester City, Aston Villa - PSG y United...
+DETALLE18|El principal torneo de clubes de Europa acapara la atención
 FUENTE18|La Nacion
-NOTICIA19|Camas sobre tablas, moho y sin agua caliente: la grave denuncia del Seleccionado femenino de...
-DETALLE19|La Garra expuso en redes sociales las precarias condiciones del hotel provisto por los organizadores del torneo en Mariana.Pese a los reclamos por suciedad, falta de agua caliente y cables al descubierto, el equipo inició la competencia con una victoria contundente ante Nicaragua.
-FUENTE19|Clarin
-NOTICIA20|Muere en EEUU uno de los últimos navajos que envió mensajes secretos en la Segunda Guerra Mu...
-DETALLE20|Falleció Thomas Begay, uno de los últimos "Code Talkers" navajo, a los 101 años. Participó en la Segunda Guerra Mundial usando su lengua nativa para enviar mensajes cifrados.Los transmisores navajo jugaron un papel crucial en batallas clave del Pacífico, siendo reconocidos por su valentía tras la desclasificación de...
+NOTICIA19|Escándalo en San Juan por un grupo de Telegram que difundía imágenes íntimas de mujeres hech...
+DETALLE19|El chat tenía 97 integrantes y exigía aportar fotografías o videos para permitir el ingreso; la Justicia busca determinar si entre las víctimas hay menores de edad
+FUENTE19|La Nacion
+NOTICIA20|Camas sobre tablas, moho y sin agua caliente: la grave denuncia del Seleccionado femenino de...
+DETALLE20|La Garra expuso en redes sociales las precarias condiciones del hotel provisto por los organizadores del torneo en Mariana.Pese a los reclamos por suciedad, falta de agua caliente y cables al descubierto, el equipo inició la competencia con una victoria contundente ante Nicaragua.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
