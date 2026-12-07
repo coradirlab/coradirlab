@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 07:05:39
+ACTUALIZADO|2026-12-07 07:10:48
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Real Central le facturó más de $1000 millones a las cinco sociedades con las que compartió s...
-DETALLE1|Las empresas son Servicios Lindor SA, Servicios Neurus SA, Maroma SA, Vandap SAS y Wicca SAS, que entre sus autoridades tiene a la pareja del tesorero Pablo Toviggino, María Florencia Sartirana
+NOTICIA1|La Anmat prohibió el uso de un lote de fentanilo tras una denuncia de un hospital de La Pampa
+DETALLE1|El organismo instruyó a todas las instituciones sanitarias del país a abstenerse de utilizar este producto; “presunto desvío de calidad”, es lo que se investiga
 FUENTE1|La Nacion
 NOTICIA2|Corte total en la avenida Lugones: hasta cuándo estará interrumpido el tránsito
 DETALLE2|El esquema de cierres y aperturas restringidas de la arteria comenzó este viernes 4 de diciembre y se extenderá hasta este martes; se registraba caos de tránsito en la bajada de la General Paz
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
-DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Real Central le facturó más de $1000 millones a las cinco sociedades con las que compartió s...
+DETALLE3|Las empresas son Servicios Lindor SA, Servicios Neurus SA, Maroma SA, Vandap SAS y Wicca SAS, que entre sus autoridades tiene a la pareja del tesorero Pablo Toviggino, María Florencia Sartirana
 FUENTE3|La Nacion
-NOTICIA4|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE4|Por el asueto de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+NOTICIA4|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
+DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Tabernas, fondas y cafés
-DETALLE5|
+NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE5|Por el asueto de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
 FUENTE5|La Nacion
-NOTICIA6|Lewis Hamilton habló sobre la desigualdad económica y Elon Musk salió a cruzarlo: “Hipócrita”
-DETALLE6|El piloto de Fórmula 1 habló sobre la situación de los niños en el mundo y, sin nombrarlo, apuntó contra el empresario; el magnate respondió a través de las redes
+NOTICIA6|Tabernas, fondas y cafés
+DETALLE6|
 FUENTE6|La Nacion
-NOTICIA7|Milei habló sobre la economía de cara a un año electoral, una eventual candidatura de Karina...
-DETALLE7|El Presidente aseguró que el Gobierno está preparado para afrontar un escenario político adverso, elogió el armado de La Libertad Avanza y justificó sus cuestionamientos a periodistas
+NOTICIA7|Lewis Hamilton habló sobre la desigualdad económica y Elon Musk salió a cruzarlo: “Hipócrita”
+DETALLE7|El piloto de Fórmula 1 habló sobre la situación de los niños en el mundo y, sin nombrarlo, apuntó contra el empresario; el magnate respondió a través de las redes
 FUENTE7|La Nacion
-NOTICIA8|Límite del 401(k) del IRS en 2027: cuánto podrán aportar los trabajadores de 60 a 63 años en...
-DETALLE8|El IRS actualizó los límites de ahorro para la jubilación. Los trabajadores próximos a la edad de retiro podrán beneficiarse de una disposición especial.
-FUENTE8|Clarin
-NOTICIA9|Un empresario dio los viernes libres a sus empleados: cómo evolucionaron los ingresos tres a...
-DETALLE9|Brick Media, una agencia de marketing de Florida, implementó una semana laboral de cuatro días sin reducir salarios. El experimento también produjo cambios en la cantidad de clientes y en la permanencia de sus trabajadores.
+NOTICIA8|Milei habló sobre la economía de cara a un año electoral, una eventual candidatura de Karina...
+DETALLE8|El Presidente aseguró que el Gobierno está preparado para afrontar un escenario político adverso, elogió el armado de La Libertad Avanza y justificó sus cuestionamientos a periodistas
+FUENTE8|La Nacion
+NOTICIA9|Límite del 401(k) del IRS en 2027: cuánto podrán aportar los trabajadores de 60 a 63 años en...
+DETALLE9|El IRS actualizó los límites de ahorro para la jubilación. Los trabajadores próximos a la edad de retiro podrán beneficiarse de una disposición especial.
 FUENTE9|Clarin
-NOTICIA10|Sada Abe, la geisha que asesinó a su amante y se convirtió en una celebridad del Japón de la...
-DETALLE10|En 1936, fue condenada a seis años de prisión, pese a que ella misma había solicitado la pena de muerte.Sus confesiones despertaron un debate sobre la sexualidad femenina e inspiraron producciones literarias y cinematográficas.
+NOTICIA10|Un empresario dio los viernes libres a sus empleados: cómo evolucionaron los ingresos tres a...
+DETALLE10|Brick Media, una agencia de marketing de Florida, implementó una semana laboral de cuatro días sin reducir salarios. El experimento también produjo cambios en la cantidad de clientes y en la permanencia de sus trabajadores.
 FUENTE10|Clarin
-NOTICIA11|Esther García Llovet, autora española: “Quería un lugar parecido a los telos de Buenos Aires"
-DETALLE11|La autora vuelve con Las jefas, una novela protagonizada por tres mujeres que pasan sus días en un hotel de lujo. Con ese escenario extravagante, explora las diferencias de clase, el dinero y el vacío detrás de una vida sin propósito. También cuenta por qué el cine y el terror son referencias centrales de su escritura.
+NOTICIA11|Sada Abe, la geisha que asesinó a su amante y se convirtió en una celebridad del Japón de la...
+DETALLE11|En 1936, fue condenada a seis años de prisión, pese a que ella misma había solicitado la pena de muerte.Sus confesiones despertaron un debate sobre la sexualidad femenina e inspiraron producciones literarias y cinematográficas.
 FUENTE11|Clarin
-NOTICIA12|Cuenta regresiva en Florida: el servicio de robotaxis que tendrá Miami desde el 10 de diciembre
-DETALLE12|Tesla anunció en redes la fecha para sumar sus Cybercab, sin volante ni pedales, a su red de robotaxis de Miami
-FUENTE12|La Nacion
-NOTICIA13|La historia de Emma Reyes, la pintora que escapó de un convento y conquistó París
-DETALLE13|Una nueva edición de Memoria por correspondencia, con prólogo de Leila Guerriero, recupera un testimonio excepcional. En veintiuna cartas dirigidas a un amigo, recordó esos años con una mirada despojada de autocompasión.
-FUENTE13|Clarin
-NOTICIA14|El nuevo mapa de incentivos que puede cambiar las inversiones del agro
-DETALLE14|Mientras el RIMI nacional ofrece beneficios en Ganancias e IVA, varias provincias compiten por atraer inversiones.Ofrecen exenciones impositivas, facilidades financieras y ventajas para agregar valor a la producción. Una oportunidad que exige mirar más allá del lugar donde está ubicado el campo.
+NOTICIA12|Esther García Llovet, autora española: “Quería un lugar parecido a los telos de Buenos Aires"
+DETALLE12|La autora vuelve con Las jefas, una novela protagonizada por tres mujeres que pasan sus días en un hotel de lujo. Con ese escenario extravagante, explora las diferencias de clase, el dinero y el vacío detrás de una vida sin propósito. También cuenta por qué el cine y el terror son referencias centrales de su escritura.
+FUENTE12|Clarin
+NOTICIA13|Cuenta regresiva en Florida: el servicio de robotaxis que tendrá Miami desde el 10 de diciembre
+DETALLE13|Tesla anunció en redes la fecha para sumar sus Cybercab, sin volante ni pedales, a su red de robotaxis de Miami
+FUENTE13|La Nacion
+NOTICIA14|La historia de Emma Reyes, la pintora que escapó de un convento y conquistó París
+DETALLE14|Una nueva edición de Memoria por correspondencia, con prólogo de Leila Guerriero, recupera un testimonio excepcional. En veintiuna cartas dirigidas a un amigo, recordó esos años con una mirada despojada de autocompasión.
 FUENTE14|Clarin
-NOTICIA15|Flavio Mendoza y la difícil decisión de ponerle un freno a su carrera sobre el escenario: "E...
-DETALLE15|El director teatral, que se prepara para desembarcar en Mar del Plata con su nuevo show, "7 Auras", se confesó sobre los dolores físicos que sufre y que lo llevaron a tomar una importante decisión laboral.Qué planea para su futuro.
+NOTICIA15|El nuevo mapa de incentivos que puede cambiar las inversiones del agro
+DETALLE15|Mientras el RIMI nacional ofrece beneficios en Ganancias e IVA, varias provincias compiten por atraer inversiones.Ofrecen exenciones impositivas, facilidades financieras y ventajas para agregar valor a la producción. Una oportunidad que exige mirar más allá del lugar donde está ubicado el campo.
 FUENTE15|Clarin
-NOTICIA16|Las navidades legendarias de Alejandro Romay
-DETALLE16|Un recuerdo de los noventa por la pantalla de Canal 9 y esos institucionales que se hacen virales cada diciembre.
+NOTICIA16|Flavio Mendoza y la difícil decisión de ponerle un freno a su carrera sobre el escenario: "E...
+DETALLE16|El director teatral, que se prepara para desembarcar en Mar del Plata con su nuevo show, "7 Auras", se confesó sobre los dolores físicos que sufre y que lo llevaron a tomar una importante decisión laboral.Qué planea para su futuro.
 FUENTE16|Clarin
-NOTICIA17|Claudia Piñeiro y otras diez escritoras reivindicaron la literatura de mujeres en México
-DETALLE17|Las argentinas Claudia Piñeiro y Josefina Licitra fueron algunas de las autoras que participaron del encuentro en la Feria Internacional del Libro de Guadalajara. Las once ganadoras del Premio Sor Juana Inés de la Cruz compartieron lecturas, reflexiones y anécdotas sobre sus trayectorias.
+NOTICIA17|Las navidades legendarias de Alejandro Romay
+DETALLE17|Un recuerdo de los noventa por la pantalla de Canal 9 y esos institucionales que se hacen virales cada diciembre.
 FUENTE17|Clarin
-NOTICIA18|En Mendoza, un templo aloja huéspedes con vista directa a la cordillera
-DETALLE18|Entre viñedos en Tunuyán, Sanctuary plantea una lectura contemporánea de la idea clásica del templum. Concebido por Andrew Caplan y diseñado por GO&V Arquitectos, el resort dentro de The Vines connota el lujo a partir de una arquitectura contundente y sin estridencias.
+NOTICIA18|Claudia Piñeiro y otras diez escritoras reivindicaron la literatura de mujeres en México
+DETALLE18|Las argentinas Claudia Piñeiro y Josefina Licitra fueron algunas de las autoras que participaron del encuentro en la Feria Internacional del Libro de Guadalajara. Las once ganadoras del Premio Sor Juana Inés de la Cruz compartieron lecturas, reflexiones y anécdotas sobre sus trayectorias.
 FUENTE18|Clarin
-NOTICIA19|Casas en barrios cerrados para enero: cuánto piden por mes y por quincena en el GBA
-DETALLE19|Estar cerca del centro porteño pero con pileta, parrilla y jardín es una alternativa para quienes buscan disfrutar de las vacaciones sin alejarse demasiado de la ciudad
-FUENTE19|La Nacion
-NOTICIA20|Nicolás Francella: La relación con su padre, el ritual de los rodajes en España y la convive...
-DETALLE20|A días del estreno de En nombre de otro, el thriller que rodó en Barcelona para Netflix, el actor habla de su crecimiento internacional, la convivencia con su novia, la complicidad con su padre y su decisión de preservar la intimidad; además, adelanta sus planes como productor
+NOTICIA19|En Mendoza, un templo aloja huéspedes con vista directa a la cordillera
+DETALLE19|Entre viñedos en Tunuyán, Sanctuary plantea una lectura contemporánea de la idea clásica del templum. Concebido por Andrew Caplan y diseñado por GO&V Arquitectos, el resort dentro de The Vines connota el lujo a partir de una arquitectura contundente y sin estridencias.
+FUENTE19|Clarin
+NOTICIA20|Casas en barrios cerrados para enero: cuánto piden por mes y por quincena en el GBA
+DETALLE20|Estar cerca del centro porteño pero con pileta, parrilla y jardín es una alternativa para quienes buscan disfrutar de las vacaciones sin alejarse demasiado de la ciudad
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
