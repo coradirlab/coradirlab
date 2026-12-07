@@ -1,28 +1,28 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 09:15:50
+ACTUALIZADO|2026-12-07 09:20:46
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Leonardo Ponzio, del interinato en River a llevar al equipo a la final: “Ojalá sea once cont...
-DETALLE1|El entrenador asumió hace poco más de tres meses tras la errática salida de Chacho Coudet y sus registros son muy productivos; le apuntó al arbitraje
+NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE1|Por el asueto de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
 FUENTE1|La Nacion
-NOTICIA2|Arabia respondió al ataque a la torre de Riad con un bombardeo contra los hutíes en Yemen: o...
-DETALLE2|La contraofensiva saudita alcanzó Saná, Taiz y Dále, tras el impacto de un dron hutí contra la Torre Al Faisaliah. Los intercambios de misiles y drones no cesan en el frente más activo de las guerras en Medio Oriente
-FUENTE2|Infobae Mundo
-NOTICIA3|The Wall Street Journal apoyó a Rafael Grossi como candidato a conducir la ONU
-DETALLE3|El diario norteamericano sostiene que la selección del sucesor de António Guterres puede privilegiar posturas aceptables para las potencias con derecho de veto sobre las reformas
+NOTICIA2|Leonardo Ponzio, del interinato en River a llevar al equipo a la final: “Ojalá sea once cont...
+DETALLE2|El entrenador asumió hace poco más de tres meses tras la errática salida de Chacho Coudet y sus registros son muy productivos; le apuntó al arbitraje
+FUENTE2|La Nacion
+NOTICIA3|Arabia respondió al ataque a la torre de Riad con un bombardeo contra los hutíes en Yemen: o...
+DETALLE3|La contraofensiva saudita alcanzó Saná, Taiz y Dále, tras el impacto de un dron hutí contra la Torre Al Faisaliah. Los intercambios de misiles y drones no cesan en el frente más activo de las guerras en Medio Oriente
 FUENTE3|Infobae Mundo
-NOTICIA4|Así quedó la torre Faisaliah de Riad tras ser alcanzada por un dron lanzado por los rebeldes...
-DETALLE4|El artefacto detonó contra el rascacielos saudita dejando cristales rotos y marcas de fuego en dos niveles comerciales. Los servicios de emergencia confirmaron que no hubo personas lesionadas
+NOTICIA4|The Wall Street Journal apoyó a Rafael Grossi como candidato a conducir la ONU
+DETALLE4|El diario norteamericano sostiene que la selección del sucesor de António Guterres puede privilegiar posturas aceptables para las potencias con derecho de veto sobre las reformas
 FUENTE4|Infobae Mundo
-NOTICIA5|Sky City, el pueblo indígena de 1.000 años que permanece habitado en lo alto de una meseta e...
-DETALLE5|Sin agua corriente ni electricidad, Acoma conserva prácticas ancestrales sobre su formación rocosa situada cerca de Albuquerque, donde cinco familias custodian viviendas y espacios ceremoniales
+NOTICIA5|Así quedó la torre Faisaliah de Riad tras ser alcanzada por un dron lanzado por los rebeldes...
+DETALLE5|El artefacto detonó contra el rascacielos saudita dejando cristales rotos y marcas de fuego en dos niveles comerciales. Los servicios de emergencia confirmaron que no hubo personas lesionadas
 FUENTE5|Infobae Mundo
-NOTICIA6|Salvadoreño detenido por el ICE tras ganar un millón de dólares busca no ser deportado y dis...
-DETALLE6|Ariel Antonio Velásquez Morales reclamó el premio el 18 de noviembre y fue arrestado seis días después; una jueza frenó su deportación y el gobierno debe responder el 14 de diciembre.
-FUENTE6|La Nacion
-NOTICIA7|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE7|Por el asueto de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+NOTICIA6|Sky City, el pueblo indígena de 1.000 años que permanece habitado en lo alto de una meseta e...
+DETALLE6|Sin agua corriente ni electricidad, Acoma conserva prácticas ancestrales sobre su formación rocosa situada cerca de Albuquerque, donde cinco familias custodian viviendas y espacios ceremoniales
+FUENTE6|Infobae Mundo
+NOTICIA7|Salvadoreño detenido por el ICE tras ganar un millón de dólares busca no ser deportado y dis...
+DETALLE7|Ariel Antonio Velásquez Morales reclamó el premio el 18 de noviembre y fue arrestado seis días después; una jueza frenó su deportación y el gobierno debe responder el 14 de diciembre.
 FUENTE7|La Nacion
 NOTICIA8|¿Es feriado mañana, martes 8 de diciembre, en la Argentina?
 DETALLE8|Tras el día no laborable de este lunes, muchos se preguntan si el martes hay asueto nacional; durante la jornada se conmemora la Inmaculada Concepción
