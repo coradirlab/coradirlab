@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 00:30:58
+ACTUALIZADO|2026-12-07 00:35:32
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Así quedó conformada la final del Torneo Clausura 2026
-DETALLE1|El partido decisivo se disputará el sábado 12 de diciembre en el estadio de La Plata; el ganador accederá al Trofeo de Campeones vs. Belgrano de Córdoba
+NOTICIA1|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
+DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Boca mereció más en Arroyito, pero Rosario Central le puso fin a su ilusión de conquistar cu...
-DETALLE2|El equipo de Arruabarrena cayó 2-0 y se despidió del Clausura; el Canalla, que festejó de la mano de Di María, definirá el título con River, el sábado en La Plata
+NOTICIA2|Así quedó conformada la final del Torneo Clausura 2026
+DETALLE2|El partido decisivo se disputará el sábado 12 de diciembre en el estadio de La Plata; el ganador accederá al Trofeo de Campeones vs. Belgrano de Córdoba
 FUENTE2|La Nacion
-NOTICIA3|Barcelona marinera: cómo se reinventó la ciudad de cara al Mediterráneo
-DETALLE3|Lejos del Gótico y el Raval, el perfil más luminoso de la ciudad condal nació con las Olimpíadas del ’92 y mira al Mediterráneo a través de La Barceloneta y Poblenou, dos barrios con carácter, historia y cocina de mar.
+NOTICIA3|Final del Torneo Clausura 2026: día, horario y sede de la definición
+DETALLE3|El encuentro para decidir al campeón tendrá lugar el próximo fin de semana en un escenario donde todavía no se jugó ningún partido del certamen
 FUENTE3|La Nacion
-NOTICIA4|De Santucho a Walsh
-DETALLE4|Ponerle a una estación de subte el nombre de un asesino es una demostración de ignorancia e irresponsablidad o de inmoralidad lisa y llana
+NOTICIA4|Boca mereció más en Arroyito, pero Rosario Central le puso fin a su ilusión de conquistar cu...
+DETALLE4|El equipo de Arruabarrena cayó 2-0 y se despidió del Clausura; el Canalla, que festejó de la mano de Di María, definirá el título con River, el sábado en La Plata
 FUENTE4|La Nacion
-NOTICIA5|Otra mancha en el ascenso: el penal que no cobró Rey Hilfer, candidato a dirigir la final de...
-DETALLE5|El árbitro que asoma como favorito para el duelo que definirá el título de la máxima categoría, quedó en la mira por una entrada de Bonnín, arquero de Deportivo Madryn a Castro, delantero del Bohemio, sin sanción de la pena máxima; el conjunto de Villa Crespo empató y se quedó afuera
+NOTICIA5|Barcelona marinera: cómo se reinventó la ciudad de cara al Mediterráneo
+DETALLE5|Lejos del Gótico y el Raval, el perfil más luminoso de la ciudad condal nació con las Olimpíadas del ’92 y mira al Mediterráneo a través de La Barceloneta y Poblenou, dos barrios con carácter, historia y cocina de mar.
 FUENTE5|La Nacion
-NOTICIA6|Así quedó conformada la final del Reducido, por el segundo ascenso a la Liga Profesional
-DETALLE6|Deportivo Madryn y Colón de Santa Fe se impusieron en sus respectivas series de semifinales y jugarán entre sí por un lugar en la elite
+NOTICIA6|De Santucho a Walsh
+DETALLE6|Ponerle a una estación de subte el nombre de un asesino es una demostración de ignorancia e irresponsablidad o de inmoralidad lisa y llana
 FUENTE6|La Nacion
-NOTICIA7|Siniestros en los médanos
-DETALLE7|
+NOTICIA7|Otra mancha en el ascenso: el penal que no cobró Rey Hilfer, candidato a dirigir la final de...
+DETALLE7|El árbitro que asoma como favorito para el duelo que definirá el título de la máxima categoría, quedó en la mira por una entrada de Bonnín, arquero de Deportivo Madryn a Castro, delantero del Bohemio, sin sanción de la pena máxima; el conjunto de Villa Crespo empató y se quedó afuera
 FUENTE7|La Nacion
-NOTICIA8|Cría cuervos: el PP y Vox, una convivencia con muchos interrogantes
-DETALLE8|Con el retiro de Pedro Sánchez desaparece el principal factor de cohesión entre ambas agrupaciones políticas
+NOTICIA8|Así quedó conformada la final del Reducido, por el segundo ascenso a la Liga Profesional
+DETALLE8|Deportivo Madryn y Colón de Santa Fe se impusieron en sus respectivas series de semifinales y jugarán entre sí por un lugar en la elite
 FUENTE8|La Nacion
-NOTICIA9|Cartas de lectores: No volver atrás, valientes, de crítico a enemigo
+NOTICIA9|Siniestros en los médanos
 DETALLE9|
 FUENTE9|La Nacion
-NOTICIA10|La gran apuesta de Pekín por el yuan digital
-DETALLE10|Comienza a configurarse un nuevo espacio de competencia entre EE.UU. y China, cuyo impacto en la economía global es decisivo
+NOTICIA10|Cría cuervos: el PP y Vox, una convivencia con muchos interrogantes
+DETALLE10|Con el retiro de Pedro Sánchez desaparece el principal factor de cohesión entre ambas agrupaciones políticas
 FUENTE10|La Nacion
-NOTICIA11|Solo en Off Zancadillas en el peronismo en busca de la ansiada foto con Lula en Montevideo
-DETALLE11|Karina Milei rechaza opciones para ser candidata, Yamandú Orsi trata bien a la prensa argentina e intentan reflotar la unidad PJ-UCR
+NOTICIA11|Cartas de lectores: No volver atrás, valientes, de crítico a enemigo
+DETALLE11|
 FUENTE11|La Nacion
-NOTICIA12|Navidad real: cuánto cuesta dormir en la propiedad donde el rey Carlos III pasa las fiestas
-DETALLE12|La familia real británica se reúne cada diciembre en Sandringham, una de las residencias privadas del monarca; dentro de la finca hay tres propiedades históricas que se pueden alquilar
+NOTICIA12|La gran apuesta de Pekín por el yuan digital
+DETALLE12|Comienza a configurarse un nuevo espacio de competencia entre EE.UU. y China, cuyo impacto en la economía global es decisivo
 FUENTE12|La Nacion
-NOTICIA13|Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” p...
-DETALLE13|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA13|Solo en Off Zancadillas en el peronismo en busca de la ansiada foto con Lula en Montevideo
+DETALLE13|Karina Milei rechaza opciones para ser candidata, Yamandú Orsi trata bien a la prensa argentina e intentan reflotar la unidad PJ-UCR
 FUENTE13|La Nacion
-NOTICIA14|Violeta Kreimer: la productora argentina que ganó el Oscar a mejor cortometraje de ficción
-DETALLE14|
+NOTICIA14|Navidad real: cuánto cuesta dormir en la propiedad donde el rey Carlos III pasa las fiestas
+DETALLE14|La familia real británica se reúne cada diciembre en Sandringham, una de las residencias privadas del monarca; dentro de la finca hay tres propiedades históricas que se pueden alquilar
 FUENTE14|La Nacion
-NOTICIA15|Horacio Marín: por qué lloró tras un elogio de Milei, la historia familiar detrás de Argenti...
-DETALLE15|El presidente y CEO de YPF relató cómo vivió la presentación del megaproyecto para exportar gas de Vaca Muerta; aseguró que ni él ni Javier Milei verán sus resultados finales desde sus cargos y defendió la estrategia de la compañía sobre combustibles
+NOTICIA15|Violeta Kreimer: la productora argentina que ganó el Oscar a mejor cortometraje de ficción
+DETALLE15|
 FUENTE15|La Nacion
-NOTICIA16|Sofía Gonet creyó estar en medio de un tiroteo durante una producción de fotos en Recoleta: ...
-DETALLE16|La influencer dijo que había vivido un episodio de inseguridad en ese barrio porteño y decidió contar su versión de los hechos; “no hubo disparos ni se secuestraron armas de fuego”, resaltaron las fuentes policiales consultadas por LA NACION
+NOTICIA16|Horacio Marín: por qué lloró tras un elogio de Milei, la historia familiar detrás de Argenti...
+DETALLE16|El presidente y CEO de YPF relató cómo vivió la presentación del megaproyecto para exportar gas de Vaca Muerta; aseguró que ni él ni Javier Milei verán sus resultados finales desde sus cargos y defendió la estrategia de la compañía sobre combustibles
 FUENTE16|La Nacion
-NOTICIA17|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
-DETALLE17|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña
+NOTICIA17|Sofía Gonet creyó estar en medio de un tiroteo durante una producción de fotos en Recoleta: ...
+DETALLE17|La influencer dijo que había vivido un episodio de inseguridad en ese barrio porteño y decidió contar su versión de los hechos; “no hubo disparos ni se secuestraron armas de fuego”, resaltaron las fuentes policiales consultadas por LA NACION
 FUENTE17|La Nacion
-NOTICIA18|Milei renovó sus críticas a Lula: dijo que perjudica al Mercosur y cuestionó su reunión con ...
-DETALLE18|El Presidente acusó a su par brasileño de intentar “imponer su política proteccionista” en el bloque de países sudamericanos; “Se abrazó con los que nos pusieron dos bombas en Argentina”, apuntó
+NOTICIA18|Buscan a una turista de 38 años que desapareció en El Calafate mientras hacía una excursión
+DETALLE18|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña
 FUENTE18|La Nacion
-NOTICIA19|Temporal en la costa atlántica y alerta meteorológica por tormentas fuertes en la Ciudad
-DETALLE19|Necochea, Pinamar y otras ciudades al este de la provincia de Buenos Aires experimentaron fuertes fenómenos
+NOTICIA19|Milei renovó sus críticas a Lula: dijo que perjudica al Mercosur y cuestionó su reunión con ...
+DETALLE19|El Presidente acusó a su par brasileño de intentar “imponer su política proteccionista” en el bloque de países sudamericanos; “Se abrazó con los que nos pusieron dos bombas en Argentina”, apuntó
 FUENTE19|La Nacion
-NOTICIA20|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE20|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+NOTICIA20|Temporal en la costa atlántica y alerta meteorológica por tormentas fuertes en la Ciudad
+DETALLE20|Necochea, Pinamar y otras ciudades al este de la provincia de Buenos Aires experimentaron fuertes fenómenos
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
