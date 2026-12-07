@@ -1,31 +1,31 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 20:35:34
+ACTUALIZADO|2026-12-07 20:40:51
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La NASA reveló asombrosas imágenes tomadas por el telescopio Nancy Grace Roman
-DETALLE1|El nuevo telescopio fue lanzado en agosto; estudiará la energía oscura, la materia oscura y los planetas fuera de nuestro sistema solar
+NOTICIA1|Javier Milei y sus medidas, en vivo: “Nosotros nos preparamos para escenarios súper adversos...
+DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Hezbollah redobla la presión sobre el gobierno libanés con protestas y bloqueos en Beirut
-DETALLE2|Los manifestantes del grupo terrorista bloquearon la principal ruta de acceso al aeropuerto de la capital libanesa, en la sexta noche consecutiva de movilizaciones contra la decisión del Ejecutivo de avanzar con el desarme de su brazo militar
+NOTICIA2|La NASA reveló asombrosas imágenes tomadas por el telescopio Nancy Grace Roman
+DETALLE2|El nuevo telescopio fue lanzado en agosto; estudiará la energía oscura, la materia oscura y los planetas fuera de nuestro sistema solar
 FUENTE2|La Nacion
-NOTICIA3|Víctor, adiestrador canino: “O al perro lo agarrás, lo sentás y en calma le das mimos, o ent...
-DETALLE3|El reconocido profesional reconoció que su postura puede generar “hate” en redes sociales, pero advirtió que es la única forma correcta de hacerlo
+NOTICIA3|Hezbollah redobla la presión sobre el gobierno libanés con protestas y bloqueos en Beirut
+DETALLE3|Los manifestantes del grupo terrorista bloquearon la principal ruta de acceso al aeropuerto de la capital libanesa, en la sexta noche consecutiva de movilizaciones contra la decisión del Ejecutivo de avanzar con el desarme de su brazo militar
 FUENTE3|La Nacion
-NOTICIA4|Ángel Correa, la gran carta de River para volver a ser campeón: “Ahora disfruto y se me nota...
-DETALLE4|Con nueve goles y tres asistencias en 20 partidos, hoy es el futbolista más determinante del equipo de Leo Ponzio, que jugará la final del Clausura ante Rosario Central
+NOTICIA4|Víctor, adiestrador canino: “O al perro lo agarrás, lo sentás y en calma le das mimos, o ent...
+DETALLE4|El reconocido profesional reconoció que su postura puede generar “hate” en redes sociales, pero advirtió que es la única forma correcta de hacerlo
 FUENTE4|La Nacion
-NOTICIA5|El video de Agustín Salvia con Francisco y Prevost que se viralizó en medio de la tensión en...
-DETALLE5|El registro, filmado en 2019 por la hija del investigador, muestra al entonces Papa elogiar el trabajo del observatorio; el Santo Padre destacaba la solidez de su metodología y advertía sobre posibles intentos de influir en sus publicaciones
+NOTICIA5|Ángel Correa, la gran carta de River para volver a ser campeón: “Ahora disfruto y se me nota...
+DETALLE5|Con nueve goles y tres asistencias en 20 partidos, hoy es el futbolista más determinante del equipo de Leo Ponzio, que jugará la final del Clausura ante Rosario Central
 FUENTE5|La Nacion
-NOTICIA6|Estanislao Bachrach reflexiona sobre el autoconocimiento y qué implica conocerse a uno mismo
-DETALLE6|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre su desarrollo personal y los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
+NOTICIA6|El video de Agustín Salvia con Francisco y Prevost que se viralizó en medio de la tensión en...
+DETALLE6|El registro, filmado en 2019 por la hija del investigador, muestra al entonces Papa elogiar el trabajo del observatorio; el Santo Padre destacaba la solidez de su metodología y advertía sobre posibles intentos de influir en sus publicaciones
 FUENTE6|La Nacion
-NOTICIA7|Qué señalan los expertos como la principal causa de muerte en menores de cinco años
-DETALLE7|En LN+, Jorge Tartaglione, médico cardiólogo, brindó las claves fundamentales para identificar un atragantamiento y detalló las maniobras de primeros auxilios
+NOTICIA7|Estanislao Bachrach reflexiona sobre el autoconocimiento y qué implica conocerse a uno mismo
+DETALLE7|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre su desarrollo personal y los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
 FUENTE7|La Nacion
-NOTICIA8|Javier Milei y sus medidas, en vivo: “Nosotros nos preparamos para escenarios súper adversos...
-DETALLE8|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA8|Qué señalan los expertos como la principal causa de muerte en menores de cinco años
+DETALLE8|En LN+, Jorge Tartaglione, médico cardiólogo, brindó las claves fundamentales para identificar un atragantamiento y detalló las maniobras de primeros auxilios
 FUENTE8|La Nacion
 NOTICIA9|Agenda de TV y streaming del martes: Barcelona - Manchester City, Aston Villa - PSG y United...
 DETALLE9|El principal torneo de clubes de Europa acapara la atención
