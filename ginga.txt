@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 16:50:45
+ACTUALIZADO|2026-12-08 16:55:35
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Champions League, EN VIVO: el minuto a minuto de los partidos
 DETALLE1|Se disputa en Europa la sexta fecha, la última del año, con siete partidos en simultáneo
 FUENTE1|La Nacion
-NOTICIA2|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
-DETALLE2|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
+NOTICIA2|Tras una semana sin rastros, hallaron muerta a la turista que estaba perdida en el cerro Cal...
+DETALLE2|La búsqueda de Romina Lezcano Díaz se concentró en la ladera este del cerro, donde se sumaron un avión y rescatistas especializados
 FUENTE2|La Nacion
-NOTICIA3|Yael Falcón Pérez fue elegido el árbitro para Rosario Central y River: quiénes lo acompañarán
-DETALLE3|La AFA confirmó el equipo arbitral para la definición del Torneo Clausura 2026, que se disputará el sábado 12 de diciembre, a las 19, en La Plata
+NOTICIA3|La Fed definirá mañana la tasa de interés y suma presión sobre la deuda argentina
+DETALLE3|Milei planteó la posibilidad de recomprar pasivos para hacer desaparecer el riesgo país; en el mercado le reclaman no haber salido a refinanciar vencimientos en febrero y junio, cuando el indicador rondaba los 400 puntos
 FUENTE3|La Nacion
-NOTICIA4|El Gobierno redobló su ataque al periodismo y apuntó contra Nelson Castro por una opinión so...
-DETALLE4|El canciller Pablo Quirno y el asesor presidencial Santiago Caputo salieron al cruce del conductor; con el miso tono, el ministro de Economía le contestó también a Andrés Oppenheimer
+NOTICIA4|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
-DETALLE5|Romina Lescano Díaz había sido vista por última vez el 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro,
+NOTICIA5|Mariano Martínez cumplió 48 años y lo celebró desde la pileta: las fotos de un festejo bajo ...
+DETALLE5|El actor recibió su cumpleaños en una pileta, junto a su novia e hija; su emotivo posteo en Instagram
 FUENTE5|La Nacion
-NOTICIA6|Lionel Messi tendrá su propio muñeco Ken: las fotos del diseño que saldrá a la venta con la ...
-DETALLE6|El excapitán de la selección argentina se suma a la línea Kenbassadors; el producto replica sus tatuajes distintivos y su estética deportiva bajo un estricto control de calidad
+NOTICIA6|El misterio de la patente de la camioneta oficial usada para simular un allanamiento en una ...
+DETALLE6|Los ladrones que se hicieron pasar por gendarmes para entrar a robar en el establecimiento comercial situado en Ciudadela, Tres de Febrero, usaron el número de dominio de un vehículo real de la fuerza para colocarlo en uno “mellizo”
 FUENTE6|La Nacion
-NOTICIA7|Final del Torneo Clausura 2026: cómo está el historial entre River y Rosario Central
-DETALLE7|El Millonario y el Canalla se cruzaron 179 veces y uno de los dos tiene clara ventaja en el mano a mano, incluyendo triunfos en las definiciones entre sí
+NOTICIA7|Son 9 pasos, a $400.000. El único restaurante argentino con 2 estrellas Michelin apuesta por...
+DETALLE7|“Hoy la gente está menos atada a la idea de que una cena importante tiene que girar en torno a la carne”, afirma el chef Gonzalo Aramburu
 FUENTE7|La Nacion
-NOTICIA8|Pan dulce de los Bares Notables: cuándo y dónde participar de las degustaciones gratuitas en...
-DETALLE8|La Casa de la Cultura reúne a referentes de emblemáticos establecimientos gastronómicos de la Ciudad en un ciclo que combina relatos, anécdotas y degustaciones; quedan dos encuentros en diciembre
+NOTICIA8|“Hay un cambio”: estas son las razones que moldean el ánimo en la costa atlántica de cara a ...
+DETALLE8|El futuro inmediato son las fiestas de fin de año, con indicadores de reservas de alojamiento muy optimistas, según el destino
 FUENTE8|La Nacion
-NOTICIA9|En fotos: del regreso de Cameron Díaz al particular look de Anya Taylor-Joy y las llamativas...
-DETALLE9|Berlín, Londres, Seúl, Nueva York, Los Ángeles y Milán fueron el escenario de una agenda de alfombra rojas que reunió a grandes figuras del espectáculo
+NOTICIA9|El Gobierno redobló su ataque al periodismo y apuntó contra Nelson Castro por una opinión so...
+DETALLE9|El canciller Pablo Quirno y el asesor presidencial Santiago Caputo salieron al cruce del conductor; con el miso tono, el ministro de Economía le contestó también a Andrés Oppenheimer
 FUENTE9|La Nacion
-NOTICIA10|Despedida de Tevez: horario del partido y todas las figuras confirmadas
-DETALLE10|La fiesta del adiós de ‘Carlitos’ se realizará el sábado 20 de diciembre en la Bombonera con la participación de excompañeros y otros deportistas invitados
+NOTICIA10|Yael Falcón Pérez fue elegido el árbitro para la final entre Rosario Central y River: quiéne...
+DETALLE10|La AFA confirmó el equipo arbitral para la definición del Torneo Clausura 2026, que se disputará el sábado 12 de diciembre, a las 19, en La Plata
 FUENTE10|La Nacion
-NOTICIA11|El Gobierno busca cambiar la ley de telecomunicaciones y abre la puerta a restringir tecnolo...
-DETALLE11|Un proyecto enviado al Congreso contempla nuevas exigencias de ciberseguridad y la adecuación de las redes existentes; está en línea con EE.UU.
+NOTICIA11|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
+DETALLE11|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
 FUENTE11|La Nacion
-NOTICIA12|Jubilaciones de Anses: cuánto y cuándo se cobrará este mes, con aguinaldo, y qué pasó este a...
-DETALLE12|Desde mañana y hasta el miércoles 23 se percibirán los haberes con un reajuste de 2,17%; en 2026, los ingresos subieron por movilidad un 33,1%, pero para los ingresos más bajos el alza fue de entre 25,6% y 27,5%, por lo que pierden frente a la inflación
+NOTICIA12|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
+DETALLE12|Romina Lescano Díaz había sido vista por última vez el 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro,
 FUENTE12|La Nacion
-NOTICIA13|Chile prohíbe bañarse en más de 10 playas por la presencia de carabelas portuguesas
-DETALLE13|La picadura puede provocar lesiones en la piel y otras complicaciones de salud que requieren atención médica urgente
+NOTICIA13|Lionel Messi tendrá su propio muñeco Ken: las fotos del diseño que saldrá a la venta con la ...
+DETALLE13|El excapitán de la selección argentina se suma a la línea Kenbassadors; el producto replica sus tatuajes distintivos y su estética deportiva bajo un estricto control de calidad
 FUENTE13|La Nacion
-NOTICIA14|Un ataque ruso con drones mató a tres personas y dejó 13 heridos en el centro de Ucrania
-DETALLE14|La ofensiva alcanzó una instalación civil en la periferia de la ciudad ucraniana, a 220 kilómetros de Kiev, provocó incendios y dañó cerca de dos docenas de camiones y varios automóviles
-FUENTE14|Infobae Mundo
-NOTICIA15|La carrera de Ocasio-Cortez al Senado trastoca la vía de los progresistas a la Casa Blanca
-DETALLE15|Ocasio-Cortez anuncia su candidatura al Senado en 2028, alterando las expectativas sobre su participación en las primarias presidenciales. La renuncia de Chuck Schumer abre la contienda por su escaño, mientras AOC se enfoca en su rol en el Congreso y su agenda progresista.
-FUENTE15|Clarin
-NOTICIA16|Cuba pide a EEUU que impida incursiones aéreas no autorizadas sobre su territorio
-DETALLE16|Cuba exige a EE.UU. impedir vuelos desde su territorio tras incidente con un piloto que lanzó panfletos sobre La Habana pidiendo derechos civiles.El gobierno cubano advierte que no tolerará más incursiones y que sus Fuerzas Armadas están listas para defender su espacio aéreo.
-FUENTE16|Clarin
-NOTICIA17|Ocasio-Cortez no buscará la presidencia. ¿Quién llenará el vacío progresista en la boleta de...
-DETALLE17|La postulación de Alexandria Ocasio-Cortez al Senado deja un vacío en el movimiento progresista de cara a 2028. Nina Turner y Ro Khanna emergen como posibles líderes.Otros demócratas, como Chris Van Hollen y Jon Ossoff, también son considerados para liderar el ala progresista, mientras el debate sobre el futuro del ...
-FUENTE17|Clarin
-NOTICIA18|Un Murillo y un Goya, parte del botín del otro robo a un museo protagonizado por la banda de...
-DETALLE18|En noviembre de 1983, tres años después del golpe en el Bellas Artes, y un mes antes de la asunción de Raúl Alfonsín, se llevaron cinco pinturas del Decorativo de Rosario
+NOTICIA14|Final del Torneo Clausura 2026: cómo está el historial entre River y Rosario Central
+DETALLE14|El Millonario y el Canalla se cruzaron 179 veces y uno de los dos tiene clara ventaja en el mano a mano, incluyendo triunfos en las definiciones entre sí
+FUENTE14|La Nacion
+NOTICIA15|Pan dulce de los Bares Notables: cuándo y dónde participar de las degustaciones gratuitas en...
+DETALLE15|La Casa de la Cultura reúne a referentes de emblemáticos establecimientos gastronómicos de la Ciudad en un ciclo que combina relatos, anécdotas y degustaciones; quedan dos encuentros en diciembre
+FUENTE15|La Nacion
+NOTICIA16|En fotos: del regreso de Cameron Díaz al particular look de Anya Taylor-Joy y las llamativas...
+DETALLE16|Berlín, Londres, Seúl, Nueva York, Los Ángeles y Milán fueron el escenario de una agenda de alfombra rojas que reunió a grandes figuras del espectáculo
+FUENTE16|La Nacion
+NOTICIA17|Despedida de Tevez: horario del partido y todas las figuras confirmadas
+DETALLE17|La fiesta del adiós de ‘Carlitos’ se realizará el sábado 20 de diciembre en la Bombonera con la participación de excompañeros y otros deportistas invitados
+FUENTE17|La Nacion
+NOTICIA18|El Gobierno busca cambiar la ley de telecomunicaciones y abre la puerta a restringir tecnolo...
+DETALLE18|Un proyecto enviado al Congreso contempla nuevas exigencias de ciberseguridad y la adecuación de las redes existentes; está en línea con EE.UU.
 FUENTE18|La Nacion
-NOTICIA19|La aliada clave de Mamdani que acelera su camino a la presidencia de EE.UU. con un paso clav...
-DETALLE19|Alexandria Ocasio-Cortez, clave en el ascenso político de Zohran Mamdani, se prepara para competir por el Senado mientras crecen las especulaciones sobre el futuro del alcalde
+NOTICIA19|Jubilaciones de Anses: cuánto y cuándo se cobrará este mes, con aguinaldo, y qué pasó este a...
+DETALLE19|Desde mañana y hasta el miércoles 23 se percibirán los haberes con un reajuste de 2,17%; en 2026, los ingresos subieron por movilidad un 33,1%, pero para los ingresos más bajos el alza fue de entre 25,6% y 27,5%, por lo que pierden frente a la inflación
 FUENTE19|La Nacion
-NOTICIA20|Lilia Lemoine dijo que se usó la inteligencia artificial para el último libro de Milei y la ...
-DETALLE20|Andrés Mego, jefe de la empresa Hojas del Sur, emitió un comunicado luego de que la diputada dijera que “agentes de Claude” participaron de la confección de la publicación del Presidente
+NOTICIA20|Chile prohíbe bañarse en más de 10 playas por la presencia de carabelas portuguesas
+DETALLE20|La picadura puede provocar lesiones en la piel y otras complicaciones de salud que requieren atención médica urgente
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
