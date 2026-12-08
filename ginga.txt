@@ -1,35 +1,35 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 22:25:35
+ACTUALIZADO|2026-12-07 22:31:03
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Gaby Milito eliminó al Monterrey de Almeyda y Chivas va por el título que ganó por última ve...
-DETALLE1|La final a doble partido del Torneo Apertura de México la disputarán el equipo de Guadalajara y Cruz Azul, defensor del título
+NOTICIA1|Pablo Quirno solicitó que el proyecto de Ley de Soberanía Nacional se vote “de manera urgente”
+DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Lionel Messi: “Me costó muchísimo volver a encontrar esa alegría que siempre tuve jugando”
-DETALLE2|El N° 10 contó cuánto lo afectó la pérdida de su padre
+NOTICIA2|Gaby Milito eliminó al Monterrey de Almeyda y Chivas va por el título que ganó por última ve...
+DETALLE2|La final a doble partido del Torneo Apertura de México la disputarán el equipo de Guadalajara y Cruz Azul, defensor del título
 FUENTE2|La Nacion
-NOTICIA3|Del trasplante óseo a la cirugía 4.0: cien años del primer servicio de ortopedia y traumatol...
-DETALLE3|El equipo del Hospital Italiano de Buenos Aires lideró la aplicación de técnicas a nivel regional; traduce ideas en dispositivos, instrumentos o desarrollos para incorporar a la atención
+NOTICIA3|Lionel Messi: “Me costó muchísimo volver a encontrar esa alegría que siempre tuve jugando”
+DETALLE3|El N° 10 contó cuánto lo afectó la pérdida de su padre
 FUENTE3|La Nacion
-NOTICIA4|Parkinson: cómo reconocer una de sus primeras señales, según un especialista
-DETALLE4|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
+NOTICIA4|Del trasplante óseo a la cirugía 4.0: cien años del primer servicio de ortopedia y traumatol...
+DETALLE4|El equipo del Hospital Italiano de Buenos Aires lideró la aplicación de técnicas a nivel regional; traduce ideas en dispositivos, instrumentos o desarrollos para incorporar a la atención
 FUENTE4|La Nacion
-NOTICIA5|Joseph Pilates, creador del método, relaciona los hábitos cotidianos con las dolencias físicas
-DETALLE5|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+NOTICIA5|Parkinson: cómo reconocer una de sus primeras señales, según un especialista
+DETALLE5|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
 FUENTE5|La Nacion
-NOTICIA6|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE6|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA6|Joseph Pilates, creador del método, relaciona los hábitos cotidianos con las dolencias físicas
+DETALLE6|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
 FUENTE6|La Nacion
-NOTICIA7|La OTAN elevó a 700.000 la cifra de soldados rusos muertos en Ucrania desde el comienzo de l...
-DETALLE7|El secretario general de la alianza, Mark Rutte, estimó en 1,5 millones las bajas rusas entre fallecidos y heridos graves y reveló que los nuevos reclutas tienen una esperanza de vida de apenas 20 a 30 minutos en algunos sectores del frente
-FUENTE7|Infobae Mundo
-NOTICIA8|Zelensky afirmó que Rusia atraviesa su peor momento militar en años y pidió a Estados Unidos...
-DETALLE8|El presidente ucranio habla tras confirmar que no fue invitado a la cumbre del G20 en Miami, a la que sí asistirá una delegación rusa, y recibe de Reino Unido un nuevo paquete de misiles Storm Shadow
+NOTICIA7|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE7|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+FUENTE7|La Nacion
+NOTICIA8|La OTAN elevó a 700.000 la cifra de soldados rusos muertos en Ucrania desde el comienzo de l...
+DETALLE8|El secretario general de la alianza, Mark Rutte, estimó en 1,5 millones las bajas rusas entre fallecidos y heridos graves y reveló que los nuevos reclutas tienen una esperanza de vida de apenas 20 a 30 minutos en algunos sectores del frente
 FUENTE8|Infobae Mundo
-NOTICIA9|Javier Milei y sus medidas, en vivo: “Nosotros nos preparamos para escenarios súper adversos...
-DETALLE9|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE9|La Nacion
+NOTICIA9|Zelensky afirmó que Rusia atraviesa su peor momento militar en años y pidió a Estados Unidos...
+DETALLE9|El presidente ucranio habla tras confirmar que no fue invitado a la cumbre del G20 en Miami, a la que sí asistirá una delegación rusa, y recibe de Reino Unido un nuevo paquete de misiles Storm Shadow
+FUENTE9|Infobae Mundo
 NOTICIA10|Macri viajó a Abu Dhabi, habló con el presidente de Emiratos y encabezará un acto político e...
 DETALLE10|El expresidente vio el último gran premio de la temporada con el jeque Mohamed bin Zayed Al Nahyan; a su regreso, encabezará un acto en la escuela de dirigentes de PRO; qué charló con Stefano Domenicali y Pep Guardiola
 FUENTE10|La Nacion
