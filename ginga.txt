@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 16:45:49
+ACTUALIZADO|2026-12-08 16:50:45
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Champions League, EN VIVO: el minuto a minuto de los partidos
@@ -45,23 +45,23 @@ FUENTE13|La Nacion
 NOTICIA14|Un ataque ruso con drones mató a tres personas y dejó 13 heridos en el centro de Ucrania
 DETALLE14|La ofensiva alcanzó una instalación civil en la periferia de la ciudad ucraniana, a 220 kilómetros de Kiev, provocó incendios y dañó cerca de dos docenas de camiones y varios automóviles
 FUENTE14|Infobae Mundo
-NOTICIA15|Un Murillo y un Goya, parte del botín del otro robo a un museo protagonizado por la banda de...
-DETALLE15|En noviembre de 1983, tres años después del golpe en el Bellas Artes, y un mes antes de la asunción de Raúl Alfonsín, se llevaron cinco pinturas del Decorativo de Rosario
-FUENTE15|La Nacion
-NOTICIA16|La aliada clave de Mamdani que acelera su camino a la presidencia de EE.UU. con un paso clav...
-DETALLE16|Alexandria Ocasio-Cortez, clave en el ascenso político de Zohran Mamdani, se prepara para competir por el Senado mientras crecen las especulaciones sobre el futuro del alcalde
-FUENTE16|La Nacion
-NOTICIA17|Lilia Lemoine dijo que se usó la inteligencia artificial para el último libro de Milei y la ...
-DETALLE17|Andrés Mego, jefe de la empresa Hojas del Sur, emitió un comunicado luego de que la diputada dijera que “agentes de Claude” participaron de la confección de la publicación del Presidente
-FUENTE17|La Nacion
-NOTICIA18|Javokhir Sindarov quedó a un paso de la corona: ganó la duodécima partida ante el campeón Do...
-DETALLE18|El uzbeko protagonizó un desenlace magistral en Ginebra; le bastará con un empate en los dos últimos encuentros para destronar al indio
+NOTICIA15|La carrera de Ocasio-Cortez al Senado trastoca la vía de los progresistas a la Casa Blanca
+DETALLE15|Ocasio-Cortez anuncia su candidatura al Senado en 2028, alterando las expectativas sobre su participación en las primarias presidenciales. La renuncia de Chuck Schumer abre la contienda por su escaño, mientras AOC se enfoca en su rol en el Congreso y su agenda progresista.
+FUENTE15|Clarin
+NOTICIA16|Cuba pide a EEUU que impida incursiones aéreas no autorizadas sobre su territorio
+DETALLE16|Cuba exige a EE.UU. impedir vuelos desde su territorio tras incidente con un piloto que lanzó panfletos sobre La Habana pidiendo derechos civiles.El gobierno cubano advierte que no tolerará más incursiones y que sus Fuerzas Armadas están listas para defender su espacio aéreo.
+FUENTE16|Clarin
+NOTICIA17|Ocasio-Cortez no buscará la presidencia. ¿Quién llenará el vacío progresista en la boleta de...
+DETALLE17|La postulación de Alexandria Ocasio-Cortez al Senado deja un vacío en el movimiento progresista de cara a 2028. Nina Turner y Ro Khanna emergen como posibles líderes.Otros demócratas, como Chris Van Hollen y Jon Ossoff, también son considerados para liderar el ala progresista, mientras el debate sobre el futuro del ...
+FUENTE17|Clarin
+NOTICIA18|Un Murillo y un Goya, parte del botín del otro robo a un museo protagonizado por la banda de...
+DETALLE18|En noviembre de 1983, tres años después del golpe en el Bellas Artes, y un mes antes de la asunción de Raúl Alfonsín, se llevaron cinco pinturas del Decorativo de Rosario
 FUENTE18|La Nacion
-NOTICIA19|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE19|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA19|La aliada clave de Mamdani que acelera su camino a la presidencia de EE.UU. con un paso clav...
+DETALLE19|Alexandria Ocasio-Cortez, clave en el ascenso político de Zohran Mamdani, se prepara para competir por el Senado mientras crecen las especulaciones sobre el futuro del alcalde
 FUENTE19|La Nacion
-NOTICIA20|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE20|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+NOTICIA20|Lilia Lemoine dijo que se usó la inteligencia artificial para el último libro de Milei y la ...
+DETALLE20|Andrés Mego, jefe de la empresa Hojas del Sur, emitió un comunicado luego de que la diputada dijera que “agentes de Claude” participaron de la confección de la publicación del Presidente
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
