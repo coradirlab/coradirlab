@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 01:20:51
+ACTUALIZADO|2026-12-08 01:25:34
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Artesanos, costumbres y mitos de una tradición que nació entre el fuego y el acero
@@ -57,11 +57,11 @@ FUENTE17|La Nacion
 NOTICIA18|La disyuntiva entre negacionismo y voluntarismo complica la crisis ambiental
 DETALLE18|Más allá de la discusión, subsiste una necesidad insoslayable: avanzar en medidas de adaptación a las consecuencias del cambio climático
 FUENTE18|La Nacion
-NOTICIA19|Otra situación de bullying, y seguimos llegando tarde
-DETALLE19|El reciente suicidio de una adolescente que había pedido ayuda ante situaciones de acoso escolar nos obliga a pensar, más allá de este caso, qué pasa cuando un chico se anima a pedir ayuda. No alcanza con indignarnos si no asumimos la responsabilidad de educar para prevenirlo e intervenir a tiempo
+NOTICIA19|Cartas de lectores: Pagar la fiesta, no frustrar a los menores, acceso oriental
+DETALLE19|
 FUENTE19|La Nacion
-NOTICIA20|Cartas de lectores: Pagar la fiesta, no frustrar a los menores, acceso oriental
-DETALLE20|
+NOTICIA20|Otra situación de bullying, y seguimos llegando tarde
+DETALLE20|El reciente suicidio de una adolescente que había pedido ayuda ante situaciones de acoso escolar nos obliga a pensar, más allá de este caso, qué pasa cuando un chico se anima a pedir ayuda. No alcanza con indignarnos si no asumimos la responsabilidad de educar para prevenirlo e intervenir a tiempo
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
