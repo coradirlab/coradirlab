@@ -1,25 +1,25 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 07:05:38
+ACTUALIZADO|2026-12-08 07:08:09
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|“Las puertas sí se abren”: tiene 25 años, no heredó un campo y busca que más jóvenes se anim...
-DETALLE1|Francisco Flores Iglesias es tucumano y produce maíz y sorgo en campos alquilados; desde marzo preside el Ateneo CRA y busca transmitirles a otros jóvenes que no es necesario tener tierras propias para dedicarse a la actividad agropecuaria
+NOTICIA1|Un camión y una combi chocaron en la ruta 226: al menos 15 heridos
+DETALLE1|El incidente ocurrió a última hora de este lunes a la altura del kilómetro 104; al parecer, se habría desprendido el acoplado del rodado de mayor porte y eso provocó la colisión
 FUENTE1|La Nacion
-NOTICIA2|Un camión y una combi chocaron en la ruta 226: al menos 15 heridos
-DETALLE2|El incidente ocurrió a última hora de este lunes a la altura del kilómetro 104; al parecer, se habría desprendido el acoplado del rodado de mayor porte y eso provocó la colisión
+NOTICIA2|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Las soñadas vacaciones de Benjamín Vicuña con sus hijos y su novia: montañas rusas, compras ...
-DETALLE3|El actor compartió en sus redes sociales las mejores postales de su estadía junto a Anita Espasandin, que también viajó con ellos
+NOTICIA3|“Las puertas sí se abren”: tiene 25 años, no heredó un campo y busca que más jóvenes se anim...
+DETALLE3|Francisco Flores Iglesias es tucumano y produce maíz y sorgo en campos alquilados; desde marzo preside el Ateneo CRA y busca transmitirles a otros jóvenes que no es necesario tener tierras propias para dedicarse a la actividad agropecuaria
 FUENTE3|La Nacion
-NOTICIA4|Texas exige colaborar con el ICE a ciudades santuario de inmigrantes o perderían millones de...
-DETALLE4|Texas exige colaborar con el ICE a ciudades santuario de inmigrantes o perderían millones de dólares en financiación.
+NOTICIA4|Las soñadas vacaciones de Benjamín Vicuña con sus hijos y su novia: montañas rusas, compras ...
+DETALLE4|El actor compartió en sus redes sociales las mejores postales de su estadía junto a Anita Espasandin, que también viajó con ellos
 FUENTE4|La Nacion
-NOTICIA5|Inauguran en China una exposición en homenaje a Jorge Luis Borges a 40 años de su muerte
-DETALLE5|La biblioteca de Guangzhou, en el sur del país asiático, presentó una exposición sobre la obra del autor argentino
+NOTICIA5|Texas exige colaborar con el ICE a ciudades santuario de inmigrantes o perderían millones de...
+DETALLE5|Texas exige colaborar con el ICE a ciudades santuario de inmigrantes o perderían millones de dólares en financiación.
 FUENTE5|La Nacion
-NOTICIA6|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA6|Inauguran en China una exposición en homenaje a Jorge Luis Borges a 40 años de su muerte
+DETALLE6|La biblioteca de Guangzhou, en el sur del país asiático, presentó una exposición sobre la obra del autor argentino
 FUENTE6|La Nacion
 NOTICIA7|Niña actriz: protagonizó un éxito de taquilla y a los 10 años fue nominada al Oscar, pero do...
 DETALLE7|A dos décadas del estreno de la exitosa película, los trastornos alimenticios que enfrentó la actriz en su adolescencia y los episodios traumáticos que marcaron su vida personal; los detalles en la nota
