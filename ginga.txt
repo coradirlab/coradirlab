@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 17:45:47
+ACTUALIZADO|2026-12-08 17:50:49
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Champions League, EN VIVO: el minuto a minuto de los partidos
-DETALLE1|Se disputa en Europa la sexta fecha, la última del año, con siete partidos en simultáneo
+NOTICIA1|Lionel Messi tendrá su propio muñeco Ken: las fotos del diseño que saldrá a la venta con la ...
+DETALLE1|El excapitán de la selección argentina se suma a la línea Kenbassadors; el producto replica sus tatuajes distintivos y su estética deportiva bajo un estricto control de calidad
 FUENTE1|La Nacion
-NOTICIA2|fiestas-pan-dulce-diciembre-avellaneda-moron-suipacha-2026
-DETALLE2|Más de 80 expositores se reunirán en Parque La Estación de Avellaneda, mientras que en Morón se elegirá la mejor receta regional y habrá clases de cocina en Suipacha
+NOTICIA2|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
-DETALLE3|Romina Lescano Díaz había sido vista por última vez el 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro,
+NOTICIA3|Champions League, EN VIVO: el minuto a minuto de los partidos
+DETALLE3|Se disputa en Europa la sexta fecha, la última del año, con siete partidos en simultáneo
 FUENTE3|La Nacion
-NOTICIA4|Motín en un instituto de menores de Lomas de Zamora: hay dos detenidos
-DETALLE4|El episodio transcurre en un establecimiento situado en la intersección de Larroque y 12 de octubre; la Policía montó un operativo para controlar la situación
+NOTICIA4|El truco casero con dos elementos que tenés en tu casa para sacar los pelos del perro del auto
+DETALLE4|Viajar con mascotas se volvió habitual en muchos hogares, pero el tapizado y el baúl suelen llenarse de pelo difícil de quitar
 FUENTE4|La Nacion
-NOTICIA5|La Recopa de Campeones, el primer desaguisado de Tapia con el calendario del fútbol argentin...
-DETALLE5|Ni Boca ni Rosario Central ni Estudiantes aceptan jugarla en enero; su posible postergación se definirá este jueves
+NOTICIA5|El Banco Central hace equilibrio para tratar de evitar presiones sobre las tasas en medio de...
+DETALLE5|La entidad retira e inyecta a la vez liquidez a plaza mientras mantiene tutelado al dólar y busca no cortar la compra de reservas
 FUENTE5|La Nacion
-NOTICIA6|Se desarma un mito: bajan las retenciones y la recaudación se mantiene en niveles elevados
-DETALLE6|La cosecha récord permitió sostener un importante ingreso por derechos de exportación; el dato no prueba que el alivio fiscal se autofinancie, pero sí que una menor alícuota no implica necesariamente una caída proporcional de recursos
+NOTICIA6|fiestas-pan-dulce-diciembre-avellaneda-moron-suipacha-2026
+DETALLE6|Más de 80 expositores se reunirán en Parque La Estación de Avellaneda, mientras que en Morón se elegirá la mejor receta regional y habrá clases de cocina en Suipacha
 FUENTE6|La Nacion
-NOTICIA7|Milei redobló su ataque contra el periodismo y apuntó contra Nelson Castro por una opinión s...
-DETALLE7|Además del Presidente, el canciller Pablo Quirno y el asesor presidencial Santiago Caputo también salieron al cruce del conductor; con el miso tono, el ministro de Economía le contestó también a Andrés Oppenheimer
+NOTICIA7|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
+DETALLE7|Romina Lescano Díaz había sido vista por última vez el 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro,
 FUENTE7|La Nacion
-NOTICIA8|El principal diario de Chile cuestionó la estrategia de Milei y pidió que la disputa no cont...
-DETALLE8|En un editorial, El Mercurio sostuvo que la ofensiva diplomática y legal de la Casa Rosada mezcla asuntos distintos: el reclamo de soberanía, el tránsito por aguas argentinas y el proyecto de conexión marítima entre Punta Arenas y Puerto Argentino
+NOTICIA8|Motín en un instituto de menores de Lomas de Zamora: hay dos detenidos
+DETALLE8|El episodio transcurre en un establecimiento situado en la intersección de Larroque y 12 de octubre; la Policía montó un operativo para controlar la situación
 FUENTE8|La Nacion
-NOTICIA9|Aliados de la OTAN están en desacuerdo sobre los ataques con drones de Ucrania en el mar Bál...
-DETALLE9|Estonia y Finlandia han mostrado posturas divergentes respecto a los ataques con drones que Ucrania lleva a cabo contra buques rusos en aguas neutrales del mar Báltico
-FUENTE9|Infobae Mundo
-NOTICIA10|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
-DETALLE10|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
+NOTICIA9|La Recopa de Campeones, el primer desaguisado de Tapia con el calendario del fútbol argentin...
+DETALLE9|Ni Boca ni Rosario Central ni Estudiantes aceptan jugarla en enero; su posible postergación se definirá este jueves
+FUENTE9|La Nacion
+NOTICIA10|Se desarma un mito: bajan las retenciones y la recaudación se mantiene en niveles elevados
+DETALLE10|La cosecha récord permitió sostener un importante ingreso por derechos de exportación; el dato no prueba que el alivio fiscal se autofinancie, pero sí que una menor alícuota no implica necesariamente una caída proporcional de recursos
 FUENTE10|La Nacion
-NOTICIA11|Tras una semana sin rastros, hallaron muerta a la turista que estaba perdida en el cerro Cal...
-DETALLE11|La búsqueda de Romina Lezcano Díaz se concentró en la ladera este del cerro, donde se sumaron un avión y rescatistas especializados
+NOTICIA11|Milei redobló su ataque contra el periodismo y apuntó contra Nelson Castro por una opinión s...
+DETALLE11|Además del Presidente, el canciller Pablo Quirno y el asesor presidencial Santiago Caputo también salieron al cruce del conductor; con el miso tono, el ministro de Economía le contestó también a Andrés Oppenheimer
 FUENTE11|La Nacion
-NOTICIA12|Denuncian que tiraron una bomba molotov y prendieron fuego las puertas de la sede del PJ en ...
-DETALLE12|Desde el Consejo Ejecutivo partidario repudiaron el hecho y hablaron de “un acto de violencia política”; pidieron el accionar de las fuerzas de seguridad
+NOTICIA12|El principal diario de Chile cuestionó la estrategia de Milei y pidió que la disputa no cont...
+DETALLE12|En un editorial, El Mercurio sostuvo que la ofensiva diplomática y legal de la Casa Rosada mezcla asuntos distintos: el reclamo de soberanía, el tránsito por aguas argentinas y el proyecto de conexión marítima entre Punta Arenas y Puerto Argentino
 FUENTE12|La Nacion
-NOTICIA13|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE13|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE13|La Nacion
-NOTICIA14|Zelensky pidió a Estados Unidos más presión sobre Rusia después de que Trump amenazara con c...
-DETALLE14|Un borrador del Pentágono prevé suspender todo el apoyo a Kiev y retirar tropas de Europa si el Congreso no aprueba los fondos antes del viernes. Desde Helsinki, el presidente ucraniano también cuestionó a los socios de la OTAN que descartan derribar misiles rusos sobre su territorio
-FUENTE14|Infobae Mundo
-NOTICIA15|El fuerte cruce entre Marcela Pagano y Virginia Gallardo por un video de baile publicado en ...
-DETALLE15|La exlibertaria acusó a la legisladora correntina de desentenderse de los problemas sociales de su provincia; la irónica respuesta de la exbailarina
+NOTICIA13|Aliados de la OTAN están en desacuerdo sobre los ataques con drones de Ucrania en el mar Bál...
+DETALLE13|Estonia y Finlandia han mostrado posturas divergentes respecto a los ataques con drones que Ucrania lleva a cabo contra buques rusos en aguas neutrales del mar Báltico
+FUENTE13|Infobae Mundo
+NOTICIA14|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
+DETALLE14|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
+FUENTE14|La Nacion
+NOTICIA15|Tras una semana sin rastros, hallaron muerta a la turista que estaba perdida en el cerro Cal...
+DETALLE15|La búsqueda de Romina Lezcano Díaz se concentró en la ladera este del cerro, donde se sumaron un avión y rescatistas especializados
 FUENTE15|La Nacion
-NOTICIA16|“Hay un cambio”: estas son las razones que moldean el ánimo en la costa atlántica de cara a ...
-DETALLE16|El futuro inmediato son las fiestas de fin de año, con indicadores de reservas de alojamiento muy optimistas, según el destino
+NOTICIA16|Denuncian que tiraron una bomba molotov y prendieron fuego las puertas de la sede del PJ en ...
+DETALLE16|Desde el Consejo Ejecutivo partidario repudiaron el hecho y hablaron de “un acto de violencia política”; pidieron el accionar de las fuerzas de seguridad
 FUENTE16|La Nacion
-NOTICIA17|La cereza de Chile avanza en el mercado argentino y piden investigar un presunto dumping
-DETALLE17|La cámara del sector sostiene que la fruta que llega del vecino país se vende a menor precio y reduce lo que cobran los productores locales
-FUENTE17|La Nacion
-NOTICIA18|Calor y lluvias en AMBA: cuándo llegan las tormentas, qué zonas entran en alerta y cuándo vu...
-DETALLE18|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
-FUENTE18|La Nacion
-NOTICIA19|¿Cuál es su secreto? Las 1001 caras del vino argentino que no para de ganar premios de la cr...
-DETALLE19|Hoy se celebra el Día del Cabernet Franc, variedad que sigue sumando hectáreas en la Argentina
-FUENTE19|La Nacion
-NOTICIA20|Nueva York aumenta la presencia de la policía y de la Guardia Nacional en el subte por el as...
-DETALLE20|Hubo anuncios del Departamento de Policía local y de la gobernadora del estado, la demócrata Kathy Hochul; Trump calificó de “animal” al menor de los tres atacantes de Liang y pidió un castigo severo
-FUENTE20|La Nacion
+NOTICIA17|Rolando Figueroa confirmó que buscará su reelección como gobernador de Neuquén
+DETALLE17|El actual gobernador irá por un nuevo mandato.Las elecciones se desarrollarán el 14 de febrero.Este viernes vence el plazo para la presentación de candidaturas.
+FUENTE17|Clarin
+NOTICIA18|El polémico director de Comunicaciones de la Casa Blanca deja el puesto tras dos años
+DETALLE18|Steven Cheung, aliado cercano de Trump, dejará la Casa Blanca para unirse al sector privado tras una década de colaboración con el mandatario.Su salida ocurre tras la pérdida republicana en el Congreso. Cheung es conocido por su estilo provocador y leal defensa del presidente.
+FUENTE18|Clarin
+NOTICIA19|"Jurisdicción 91": qué es y cómo funciona la partida que puede destrabar la negociación por ...
+DETALLE19|Obligaciones a cargo del Tesoro concentra $14,8 billones en el proyecto presupuestario.El Gobierno busca una cifra intermedia entre los $7,3 billones que había previsto y los $11 billones que aprobó Diputados, sin comprometer el equilibrio fiscal.
+FUENTE19|Clarin
+NOTICIA20|Zelensky pidió a Estados Unidos más presión sobre Rusia después de que Trump amenazara con c...
+DETALLE20|Un borrador del Pentágono prevé suspender todo el apoyo a Kiev y retirar tropas de Europa si el Congreso no aprueba los fondos antes del viernes. Desde Helsinki, el presidente ucraniano también cuestionó a los socios de la OTAN que descartan derribar misiles rusos sobre su territorio
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
