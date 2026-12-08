@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 11:20:48
+ACTUALIZADO|2026-12-08 11:25:36
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Horario del partido de River vs. Rosario Central, por la final del Torneo Clausura 2026
-DETALLE1|Se definió cuándo comenzará el duelo el próximo sábado 12 de diciembre en La Plata; el ganador accederá al Trofeo de Campeones vs. Belgrano
+NOTICIA1|Qué se sabe de Romina, la turista argentina desaparecida en El Calafate
+DETALLE1|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña; la desesperada búsqueda de su familia
 FUENTE1|La Nacion
-NOTICIA2|La encuesta que mira el peronismo: empate técnico, segunda vuelta y la condición básica para...
-DETALLE2|Un sondeo de Hugo Haime que circula en reserva le otorga al PJ una posibilidad cierta de derrotar a Milei en 2027; sin embargo, su autor, muy consultado por el PJ, piensa que puede perder si no se presenta en unidad
+NOTICIA2|Julieta Zylberberg estuvo en el casamiento de Lamothe y Nishimoto y tuvo una actitud que sor...
+DETALLE2|La actriz, quien tiene un hijo en común con Lamothe, presenció el casamiento de su ex y disfrutó de la fiesta con los demás invitados; qué dijo en sus redes sociales
 FUENTE2|La Nacion
-NOTICIA3|Pasión, escándalo y millones de dólares. La boda del artista vivo mejor cotizado del mundo y...
-DETALLE3|Hace 35 años, Ilona Staller y Jeff Koons se casaron por el rito luterano en Budapest; el matrimonio atravesó pasiones, escándalos y feroces disputas legales
-FUENTE3|La Nacion
-NOTICIA4|Caminaba por unas escaleras de Mar del Plata, perdió el equilibrio, se cayó y murió
-DETALLE4|La mujer de 80 años estaba paseando en las inmediaciones de la denominada Banquina de los Pescadores
+NOTICIA3|De Australia a Reino Unido: qué países asumen el desafío de alejar a los adolescentes de las...
+DETALLE3|Los controles por edad se multiplican entre leyes vigentes, proyectos parlamentarios y planes comunitarios, aunque los primeros resultados exponen dificultades para impedir el ingreso de usuarios jóvenes
+FUENTE3|Infobae Mundo
+NOTICIA4|El “dilema de la ambulancia”: por qué acelerar antes de 2027 podría salirle caro al Gobierno...
+DETALLE4|Para la entidad, flexibilizar la política fiscal o monetaria antes de las elecciones pondría en riesgo la desinflación y la estabilidad cambiaria a cambio de una mejora incierta
 FUENTE4|La Nacion
-NOTICIA5|Gerónimo Rauch: “Este fue el año más espectacular y duro de mi vida”
-DETALLE5|Luego de haber deslumbrado a las audiencias asiáticas y al público de Nueva York, regresa al país para ofrecer un show en donde repasará sus 26 años en escena; en diálogo con LA NACION, hizo un balance de este especial 2026 y sus planes futuros
+NOTICIA5|Horario del partido de River vs. Rosario Central, por la final del Torneo Clausura 2026
+DETALLE5|Se definió cuándo comenzará el duelo el próximo sábado 12 de diciembre en La Plata; el ganador accederá al Trofeo de Campeones vs. Belgrano
 FUENTE5|La Nacion
-NOTICIA6|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA6|La encuesta que mira el peronismo: empate técnico, segunda vuelta y la condición básica para...
+DETALLE6|Un sondeo de Hugo Haime que circula en reserva le otorga al PJ una posibilidad cierta de derrotar a Milei en 2027; sin embargo, su autor, muy consultado por el PJ, piensa que puede perder si no se presenta en unidad
 FUENTE6|La Nacion
-NOTICIA7|Anses: cuándo cobro la jubilación de diciembre si mi DNI termina en 1, con aumento y aguinaldo
-DETALLE7|El organismo previsional paga las jubilaciones a los DNI terminados en 1 en fechas diferentes, según cobren el haber mínimo, superior o una pensión
+NOTICIA7|Pasión, escándalo y millones de dólares. La boda del artista vivo mejor cotizado del mundo y...
+DETALLE7|Hace 35 años, Ilona Staller y Jeff Koons se casaron por el rito luterano en Budapest; el matrimonio atravesó pasiones, escándalos y feroces disputas legales
 FUENTE7|La Nacion
-NOTICIA8|Uno por uno, el mantra que debe repetir cada signo del Zodíaco para tener suerte en diciembr...
-DETALLE8|Qué le depara a cada signo zodiacal para el último mes del año; los movimientos planetarios y energías
+NOTICIA8|Caminaba por unas escaleras de Mar del Plata, perdió el equilibrio, se cayó y murió
+DETALLE8|La mujer de 80 años estaba paseando en las inmediaciones de la denominada Banquina de los Pescadores
 FUENTE8|La Nacion
-NOTICIA9|¿Invitarías a tu expareja a tu casamiento? Julieta Zylberberg estuvo presente en la boda de ...
-DETALLE9|La actriz, quien es madre de Luis Ernesto junto a Lamothe, estuvo en el casamiento de su ex y disfrutó de la fiesta con todos los demás invitados; qué dijo en sus redes sociales
+NOTICIA9|Gerónimo Rauch: “Este fue el año más espectacular y duro de mi vida”
+DETALLE9|Luego de haber deslumbrado a las audiencias asiáticas y al público de Nueva York, regresa al país para ofrecer un show en donde repasará sus 26 años en escena; en diálogo con LA NACION, hizo un balance de este especial 2026 y sus planes futuros
 FUENTE9|La Nacion
-NOTICIA10|Cómo revisar qué aplicaciones acceden a tu cámara y micrófono sin que lo sepas
-DETALLE10|Android y iPhone permiten revisar los accesos, revocar autorizaciones y reconocer los indicadores de privacidad
+NOTICIA10|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE10|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE10|La Nacion
-NOTICIA11|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE11|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+NOTICIA11|Anses: cuándo cobro la jubilación de diciembre si mi DNI termina en 1, con aumento y aguinaldo
+DETALLE11|El organismo previsional paga las jubilaciones a los DNI terminados en 1 en fechas diferentes, según cobren el haber mínimo, superior o una pensión
 FUENTE11|La Nacion
-NOTICIA12|Alemania ante un quiebre histórico: una extrema derecha radicalizada rompe el “cordón sanita...
-DETALLE12|Con una AfD cada vez más radicalizada y en ascenso en las encuestas, la victoria expone las fisuras de los partidos tradicionales y anticipa una disputa por el poder nacional
+NOTICIA12|Uno por uno, el mantra que debe repetir cada signo del Zodíaco para tener suerte en diciembr...
+DETALLE12|Qué le depara a cada signo zodiacal para el último mes del año; los movimientos planetarios y energías
 FUENTE12|La Nacion
-NOTICIA13|Una ola de ciberataques afecta a múltiples empresas asiáticas
-DETALLE13|En Corea del Sur y en Japón se acumulan los reportes de compañías afectadas
+NOTICIA13|Cómo revisar qué aplicaciones acceden a tu cámara y micrófono sin que lo sepas
+DETALLE13|Android y iPhone permiten revisar los accesos, revocar autorizaciones y reconocer los indicadores de privacidad
 FUENTE13|La Nacion
-NOTICIA14|Qué impacto tiene El Niño en la propagación del dengue
-DETALLE14|En LN+, Jorge Tartaglione advirtió que la combinación de lluvias, calor y acumulación de agua favorece la proliferación del mosquito que transmite la enfermedad; explicó los síntomas y las medidas de prevención que deben reforzarse
+NOTICIA14|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE14|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
 FUENTE14|La Nacion
-NOTICIA15|La frase de Gabriel Rolón que invita a pensar cómo nos atraviesan el pasado y el futuro
-DETALLE15|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+NOTICIA15|Alemania ante un quiebre histórico: una extrema derecha radicalizada rompe el “cordón sanita...
+DETALLE15|Con una AfD cada vez más radicalizada y en ascenso en las encuestas, la victoria expone las fisuras de los partidos tradicionales y anticipa una disputa por el poder nacional
 FUENTE15|La Nacion
-NOTICIA16|Cuánto ejercicio se recomienda para cuidar la salud mental, según Daniel López Rosetti
-DETALLE16|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+NOTICIA16|Una ola de ciberataques afecta a múltiples empresas asiáticas
+DETALLE16|En Corea del Sur y en Japón se acumulan los reportes de compañías afectadas
 FUENTE16|La Nacion
-NOTICIA17|Parkinson: cómo reconocer una de sus primeras señales, según un especialista
-DETALLE17|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
+NOTICIA17|Qué impacto tiene El Niño en la propagación del dengue
+DETALLE17|En LN+, Jorge Tartaglione advirtió que la combinación de lluvias, calor y acumulación de agua favorece la proliferación del mosquito que transmite la enfermedad; explicó los síntomas y las medidas de prevención que deben reforzarse
 FUENTE17|La Nacion
-NOTICIA18|Joseph Pilates, creador del método, relaciona los hábitos cotidianos con las dolencias físicas
-DETALLE18|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+NOTICIA18|La frase de Gabriel Rolón que invita a pensar cómo nos atraviesan el pasado y el futuro
+DETALLE18|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
 FUENTE18|La Nacion
-NOTICIA19|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE19|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA19|Cuánto ejercicio se recomienda para cuidar la salud mental, según Daniel López Rosetti
+DETALLE19|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
 FUENTE19|La Nacion
-NOTICIA20|Cómo ser más feliz con los años: qué propone Arthur Brooks para la segunda mitad de la vida
-DETALLE20|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
+NOTICIA20|Parkinson: cómo reconocer una de sus primeras señales, según un especialista
+DETALLE20|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
