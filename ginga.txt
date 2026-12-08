@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 05:46:21
+ACTUALIZADO|2026-12-08 05:50:45
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Vacaciones 2027. los precios de los alquileres en Brasil y en la costa argentina ¿dónde es m...
-DETALLE1|A menos de un mes del comienzo de enero, un relevamiento compara cuánto cuesta alquilar durante una semana en los destinos más elegidos por los argentinos
+NOTICIA1|El Límite que el IRS aplicará el 1° de enero de 2027 y la regla de los US$37.250 para mayore...
+DETALLE1|El IRS subió US$1.000 el tope del 401(k) para 2027; desde los 50 años se puede sumar más, con un monto mayor entre los 60 y 63, y el límite de las cuentas IRA no cambia
 FUENTE1|La Nacion
-NOTICIA2|El mexicano que supera la fortuna del CEO de Nvidia y entra en la lista de los más multimill...
-DETALLE2|Carlos Slim supera a Jensen Huang, CEO de Nvidia: es el 14 en el índice de Bloomberg y el 13 en el de Forbes, con una fortuna de hasta US$122.200 millones
+NOTICIA2|No solo Miami: las ciudades de Florida que intentaron romper acuerdos con el ICE y desistier...
+DETALLE2|No solo Miami: varias ciudades de Florida intentaron romper acuerdos con el ICE bajo la sección 287(g), pero desistieron ante las limitaciones impuestas por la ley estatal
 FUENTE2|La Nacion
-NOTICIA3|La advertencia del jefe de la CIA al régimen de Cuba: “No dejen que les pase lo mismo que a ...
-DETALLE3|El jefe de la CIA, John Ratcliffe, advirtió al régimen de Cuba que podría enfrentar consecuencias similares a las de Maduro y vinculó el caso con el futuro de la isla
+NOTICIA3|Vacaciones 2027. los precios de los alquileres en Brasil y en la costa argentina ¿dónde es m...
+DETALLE3|A menos de un mes del comienzo de enero, un relevamiento compara cuánto cuesta alquilar durante una semana en los destinos más elegidos por los argentinos
 FUENTE3|La Nacion
-NOTICIA4|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA4|El mexicano que supera la fortuna del CEO de Nvidia y entra en la lista de los más multimill...
+DETALLE4|Carlos Slim supera a Jensen Huang, CEO de Nvidia: es el 14 en el índice de Bloomberg y el 13 en el de Forbes, con una fortuna de hasta US$122.200 millones
 FUENTE4|La Nacion
-NOTICIA5|Preocupación en Texas: uno de cada tres universitarios dejó sus estudios sin graduarse, segú...
-DETALLE5|Una investigación que siguió la trayectoria académica de más de 900.000 estudiantes reveló que casi ocho de cada diez abandonos se produjeron durante los primeros dos años de carrera.
-FUENTE5|Clarin
-NOTICIA6|Judit Mascó, a sus 57 años, revela que su carrera marcó su personalidad: "Soy una mujer fuer...
-DETALLE6|La española, que comenzó a desfilar a los 15 años, recordó los rechazos que enfrentó durante su trayectoria.También reflexionó sobre los cambios en la relación con su cuerpo y la idea de ser "invencible".
-FUENTE6|Clarin
-NOTICIA7|Arthur Schopenhauer, filósofo alemán, sobre el paso de los años: "En la juventud predomina l...
-DETALLE7|En Aforismos sobre el arte de vivir, el pensador analizó cómo cambia nuestra forma de entender la realidad a medida que envejecemos.
-FUENTE7|Clarin
-NOTICIA8|Dólar blue hoy: a cuánto cotiza este martes 08 de diciembre
-DETALLE8|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
-FUENTE8|Clarin
-NOTICIA9|Salvadoreño detenido por el ICE tras ganar un millón de dólares busca no ser deportado y dis...
-DETALLE9|Ariel Antonio Velásquez Morales reclamó el premio el 18 de noviembre y fue arrestado seis días después; una jueza frenó su deportación y el gobierno debe responder el 14 de diciembre.
+NOTICIA5|La advertencia del jefe de la CIA al régimen de Cuba: “No dejen que les pase lo mismo que a ...
+DETALLE5|El jefe de la CIA, John Ratcliffe, advirtió al régimen de Cuba que podría enfrentar consecuencias similares a las de Maduro y vinculó el caso con el futuro de la isla
+FUENTE5|La Nacion
+NOTICIA6|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE6|La Nacion
+NOTICIA7|Salvadoreño detenido por el ICE tras ganar un millón de dólares busca no ser deportado y dis...
+DETALLE7|Ariel Antonio Velásquez Morales reclamó el premio el 18 de noviembre y fue arrestado seis días después; una jueza frenó su deportación y el gobierno debe responder el 14 de diciembre.
+FUENTE7|La Nacion
+NOTICIA8|No solo California: algunos deciden dejar Texas y buscar otros bastiones republicanos tras e...
+DETALLE8|Dejar Texas tras la victoria de Hinojosa: qué estados evalúan algunos conservadores, qué dicen los datos y qué reglas de empleo cambian al mudarse.
+FUENTE8|La Nacion
+NOTICIA9|Milei vs. Lula: tambalea el Mercosur
+DETALLE9|El Presidente declara inexistente la unión aduanera; Brasil amaga con acuerdos individuales con China o Canadá; la industria, contra las cuerdas; Malvinas: la petrolera Navitas va por más
 FUENTE9|La Nacion
-NOTICIA10|No solo California: algunos deciden dejar Texas y buscar otros bastiones republicanos tras e...
-DETALLE10|Dejar Texas tras la victoria de Hinojosa: qué estados evalúan algunos conservadores, qué dicen los datos y qué reglas de empleo cambian al mudarse.
-FUENTE10|La Nacion
-NOTICIA11|Milei vs. Lula: tambalea el Mercosur
-DETALLE11|El Presidente declara inexistente la unión aduanera; Brasil amaga con acuerdos individuales con China o Canadá; la industria, contra las cuerdas; Malvinas: la petrolera Navitas va por más
+NOTICIA10|Australia demandó a inversores vinculados al régimen chino por incumplir una orden de venta ...
+DETALLE10|El ministro de Economía australiano, Jim Chalmers, anunció una demanda contra cuatro inversores internacionales por incumplir las órdenes de desinversión emitidas en mayo, que les exigían vender sus acciones en Northern Minerals a personas ajenas a su entorno
+FUENTE10|Infobae Mundo
+NOTICIA11|Un incendio en el valle Luracatao de Salta consumió 2000 hectáreas y obligó la evacuación de...
+DETALLE11|Las llamas afectaron las serranías del paraje El Churquillo, en el departamento de Molinos; las causas del hecho no fueron esclarecidas
 FUENTE11|La Nacion
-NOTICIA12|Josep Talleda, el vecino amable que ocultaba una doble vida: violó y asesinó durante años si...
-DETALLE12|En un pueblo de Cataluña, el tornero acompañó a la familia de una chica de 14 años a reconocer su cuerpo.La causa se reactivó tres años después, cuando una adolescente se animó a declarar.
-FUENTE12|Clarin
-NOTICIA13|Australia demandó a inversores vinculados al régimen chino por incumplir una orden de venta ...
-DETALLE13|El ministro de Economía australiano, Jim Chalmers, anunció una demanda contra cuatro inversores internacionales por incumplir las órdenes de desinversión emitidas en mayo, que les exigían vender sus acciones en Northern Minerals a personas ajenas a su entorno
-FUENTE13|Infobae Mundo
-NOTICIA14|"Nos mudamos al otro lado del país, a una ciudad más cara. Me encanta, pero me da vergüenza ...
-DETALLE14|Una periodista y su marido dejaron el sur de Estados Unidos en 2021 para instalarse en el noroeste, en un lugar que nunca habían visitado.La casa que compraron les costó mucho más que las de su estado natal, y eso le trajo una incomodidad inesperada con sus amigos.
-FUENTE14|Clarin
-NOTICIA15|Un incendio en el valle Luracatao de Salta consumió 2000 hectáreas y obligó la evacuación de...
-DETALLE15|Las llamas afectaron las serranías del paraje El Churquillo, en el departamento de Molinos; las causas del hecho no fueron esclarecidas
+NOTICIA12|La Conferencia de la ONU sobre el Agua comienza en Abu Dhabi en medio de la crisis climática...
+DETALLE12|El encuentro, organizado por Emiratos Árabes Unidos y Senegal, se extenderá hasta el jueves y estará marcado por un informe de Naciones Unidas que advierte que 909 millones de personas sufren problemas de inseguridad hídrica que alteran su vida cotidiana
+FUENTE12|Infobae Mundo
+NOTICIA13|Hallaron rastros de depósitos de hielo en Mate, lo que indicaría que existieron glaciares en...
+DETALLE13|Un equipo de investigadores identificó 29 formaciones geológicas en la región volcánica de Alba Mons; el descubrimiento aporta nuevas pistas sobre la evolución climática marciana y las condiciones que permitieron la conservación del hielo
+FUENTE13|La Nacion
+NOTICIA14|Gustavo Dudamel, músico y compositor, sobre Nueva York y su cultura: “Sientes que todo está ...
+DETALLE14|Gustavo Dudamel reflexiona sobre la cultura de Nueva York y su llegada a la Filarmónica. “Aquí sientes que toda la historia está viva en la atmósfera”, afirma
+FUENTE14|La Nacion
+NOTICIA15|Qué se sabe de… La cita de Angelina Jolie con un ex, la relación de Ashton Kutcher con su me...
+DETALLE15|Dos décadas después de haber firmado el divorcio, la actriz de Tomb Raider mantiene una profunda amistad con su viejo amor
 FUENTE15|La Nacion
-NOTICIA16|La Conferencia de la ONU sobre el Agua comienza en Abu Dhabi en medio de la crisis climática...
-DETALLE16|El encuentro, organizado por Emiratos Árabes Unidos y Senegal, se extenderá hasta el jueves y estará marcado por un informe de Naciones Unidas que advierte que 909 millones de personas sufren problemas de inseguridad hídrica que alteran su vida cotidiana
-FUENTE16|Infobae Mundo
-NOTICIA17|Hallaron rastros de depósitos de hielo en Mate, lo que indicaría que existieron glaciares en...
-DETALLE17|Un equipo de investigadores identificó 29 formaciones geológicas en la región volcánica de Alba Mons; el descubrimiento aporta nuevas pistas sobre la evolución climática marciana y las condiciones que permitieron la conservación del hielo
+NOTICIA16|Mariano Balbarrey, de la cerveza en un cuartito a un acuerdo inédito: “Es como conseguir la ...
+DETALLE16|El ingeniero santafesino creó un laboratorio de biotecnología que produce levaduras para bebidas fermentadas; logró una licencia internacional con uno de los centros científicos más prestigiosos del mundo en materia cervecera, TUM Weihenstephan, perteneciente a la Universidad Técnica de Múnich
+FUENTE16|La Nacion
+NOTICIA17|Se acostó con una molestia leve, perdió la audición y recibió un diagnóstico inesperado: “Pe...
+DETALLE17|Diagnosticado con hipoacusia súbita tras creer que tenía el oído tapado, Christian Dodero peleó contrarreloj para recuperar la audición
 FUENTE17|La Nacion
-NOTICIA18|Gustavo Dudamel, músico y compositor, sobre Nueva York y su cultura: “Sientes que todo está ...
-DETALLE18|Gustavo Dudamel reflexiona sobre la cultura de Nueva York y su llegada a la Filarmónica. “Aquí sientes que toda la historia está viva en la atmósfera”, afirma
+NOTICIA18|El recordado local de “La Munich” de Recoleta abre con nueva propuesta: “Nos inspiramos en l...
+DETALLE18|
 FUENTE18|La Nacion
-NOTICIA19|Día de la Inmaculada Concepción de la Virgen María: por qué se conmemora cada 8 de diciembre...
-DETALLE19|En este día, la Iglesia católica conmemora uno de sus dogmas fundamentales. Cómo rezar estas oraciones para encomendar a la familia, el hogar y los seres queridos.
-FUENTE19|Clarin
-NOTICIA20|Qué se sabe de… La cita de Angelina Jolie con un ex, la relación de Ashton Kutcher con su me...
-DETALLE20|Dos décadas después de haber firmado el divorcio, la actriz de Tomb Raider mantiene una profunda amistad con su viejo amor
+NOTICIA19|Cuánto ejercicio se recomienda para cuidar la salud mental, según Daniel López Rosetti
+DETALLE19|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+FUENTE19|La Nacion
+NOTICIA20|Javier Milei, sobre la guerra en Medio Oriente: “Creí que iba a terminar más rápido”
+DETALLE20|El Presidente consideró que cometió un error al prever la duración del conflicto bélico y explicó cómo repercutió en la economía argentina; además criticó a la prensa y aseguró que la inteligencia artificial no afectará el mercado laboral
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
