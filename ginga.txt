@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-07 22:45:46
+ACTUALIZADO|2026-12-07 22:50:44
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Pablo Quirno solicitó que el proyecto de Ley de Soberanía Nacional se vote “de manera urgente”
 DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Gaby Milito eliminó al Monterrey de Almeyda y Chivas va por el título que ganó por última ve...
-DETALLE2|La final a doble partido del Torneo Apertura de México la disputarán el equipo de Guadalajara y Cruz Azul, defensor del título
-FUENTE2|La Nacion
-NOTICIA3|Lionel Messi: “Me costó muchísimo volver a encontrar esa alegría que siempre tuve jugando”
-DETALLE3|El N° 10 contó cuánto lo afectó la pérdida de su padre y también se refirió al futuro
+NOTICIA2|IRS y herencias: cuándo las deudas tributarias pueden afectar los bienes heredados
+DETALLE2|La deuda del fallecido no se convierte automáticamente en deuda personal de cada heredero.Pero un gravamen previo o una mala distribución del patrimonio pueden complicar la herencia.
+FUENTE2|Clarin
+NOTICIA3|Gaby Milito eliminó al Monterrey de Almeyda y Chivas va por el título que ganó por última ve...
+DETALLE3|La final a doble partido del Torneo Apertura de México la disputarán el equipo de Guadalajara y Cruz Azul, defensor del título
 FUENTE3|La Nacion
-NOTICIA4|Del trasplante óseo a la cirugía 4.0: cien años del primer servicio de ortopedia y traumatol...
-DETALLE4|El equipo del Hospital Italiano de Buenos Aires lideró la aplicación de técnicas a nivel regional; traduce ideas en dispositivos, instrumentos o desarrollos para incorporar a la atención
-FUENTE4|La Nacion
-NOTICIA5|Parkinson: cómo reconocer una de sus primeras señales, según un especialista
-DETALLE5|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
+NOTICIA4|Ante 25 mil personas, Migue Granados celebró el final de su ciclo en Olga al ritmo de Nicki ...
+DETALLE4|La despedida de "Soñé que volaba" convocó a diez propuestas musicales en un festival gratuito en el Planetario y superó los 160 mil espectadores en simultáneo por YouTube.En diálogo con Clarín, el conductor explicó por qué decidió cerrar esta etapa en pleno éxito.
+FUENTE4|Clarin
+NOTICIA5|Lionel Messi: “Me costó muchísimo volver a encontrar esa alegría que siempre tuve jugando”
+DETALLE5|El N° 10 contó cuánto lo afectó la pérdida de su padre y también se refirió al futuro
 FUENTE5|La Nacion
-NOTICIA6|Joseph Pilates, creador del método, relaciona los hábitos cotidianos con las dolencias físicas
-DETALLE6|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
-FUENTE6|La Nacion
-NOTICIA7|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE7|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
-FUENTE7|La Nacion
-NOTICIA8|La OTAN elevó a 700.000 la cifra de soldados rusos muertos en Ucrania desde el comienzo de l...
-DETALLE8|El secretario general de la alianza, Mark Rutte, estimó en 1,5 millones las bajas rusas entre fallecidos y heridos graves y reveló que los nuevos reclutas tienen una esperanza de vida de apenas 20 a 30 minutos en algunos sectores del frente
-FUENTE8|Infobae Mundo
-NOTICIA9|Zelensky afirmó que Rusia atraviesa su peor momento militar en años y pidió a Estados Unidos...
-DETALLE9|El presidente ucranio habla tras confirmar que no fue invitado a la cumbre del G20 en Miami, a la que sí asistirá una delegación rusa, y recibe de Reino Unido un nuevo paquete de misiles Storm Shadow
-FUENTE9|Infobae Mundo
-NOTICIA10|Macri viajó a Abu Dhabi, habló con el presidente de Emiratos y encabezará un acto político e...
-DETALLE10|El expresidente vio el último gran premio de la temporada con el jeque Mohamed bin Zayed Al Nahyan; a su regreso, encabezará un acto en la escuela de dirigentes de PRO; qué charló con Stefano Domenicali y Pep Guardiola
+NOTICIA6|"Me costó muchísimo volver, volver a encontrar esa felicidad": Messi habló por primera vez s...
+DETALLE6|El capitán de la Selección Argentina hizo un balance de su temporada tras la eliminación del Inter Miami y contó cómo atravesó los últimos meses del año después del fallecimiento de Jorge Messi.
+FUENTE6|Clarin
+NOTICIA7|Trump prevé un cambio político en Cuba "en los próximos dos años"
+DETALLE7|El líder estadounidense anticipa una transformación en la isla caribeña, proyectando un giro político significativo en un futuro cercano.Durante un evento cultural en la capital, expresó confianza en que este cambio podría materializarse incluso antes de lo previsto.
+FUENTE7|Clarin
+NOTICIA8|Del trasplante óseo a la cirugía 4.0: cien años del primer servicio de ortopedia y traumatol...
+DETALLE8|El equipo del Hospital Italiano de Buenos Aires lideró la aplicación de técnicas a nivel regional; traduce ideas en dispositivos, instrumentos o desarrollos para incorporar a la atención
+FUENTE8|La Nacion
+NOTICIA9|Horóscopo de hoy, martes 08 de diciembre: las predicciones para la salud, el amor y el dinero
+DETALLE9|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
+FUENTE9|Clarin
+NOTICIA10|Parkinson: cómo reconocer una de sus primeras señales, según un especialista
+DETALLE10|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
 FUENTE10|La Nacion
-NOTICIA11|JD Vance descartó “por ahora” nuevos ataques contra Irán, pero advirtió que Trump puede ampl...
-DETALLE11|El vicepresidente estadounidense sostuvo que el nivel de riesgo para los militares desplegados en Medio Oriente todavía no justifica operaciones de combate a gran escala
-FUENTE11|Infobae Mundo
-NOTICIA12|La psicología dice que las personas que todavía envían tarjetas de Navidad a quienes no ven ...
-DETALLE12|Esta tradición navideña permite preservar los vínculos afectivos, recuperar recuerdos compartidos y mantener la posibilidad de un reencuentro en el futuro.
+NOTICIA11|Hoy es la Luna nueva en Sagitario: qué energía trae el último novilunio del año y en qué sig...
+DETALLE11|Qué nos propone esta lunación y cómo aprovechar su energía de cara a 2027.Predicciones para todos los signos, según la astróloga Giuliana Piloni.
+FUENTE11|Clarin
+NOTICIA12|EEUU detiene a 19 extranjeros por cruces irregulares en las fronteras con México y Canadá
+DETALLE12|Agentes fronterizos detuvieron a 19 extranjeros y un estadounidense en dos operativos en las fronteras con México y Canadá. En Arizona, capturaron a 17 personas; en Minnesota, a dos surcoreanos y un estadounidense por tráfico de personas.
 FUENTE12|Clarin
-NOTICIA13|Se cerró el agujero de la capa de ozono de 2026: era el tercero más grande jamás registrado
-DETALLE13|Con una superficie equivalente a casi dos veces la Antártida, el fenómeno desapareció de forma abrupta el último sábado; según el programa espacial europeo Copernicus, pese a su enorme extensión, tuvo poca profundidad y confirma señales de recuperación
-FUENTE13|La Nacion
-NOTICIA14|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE14|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
-FUENTE14|La Nacion
-NOTICIA15|Reino Unido prohibirá el acceso a las redes sociales a los menores de 16 años desde mayo de ...
-DETALLE15|La medida alcanzará a las principales plataformas de contenido y podría extenderse a entre 100 y 150 servicios digitales. Las empresas deberán aplicar controles de edad eficaces o se expondrán a multas de hasta el 10% de su facturación global
-FUENTE15|Infobae Mundo
-NOTICIA16|Mel Robbins, experta en desarrollo personal: “Cuando las cosas se ponen difíciles, el cerebr...
-DETALLE16|Su propuesta consiste en sumar una actividad que genere entusiasmo y permita recuperar la atención sobre otros aspectos de la vida, sin negar las situaciones que necesitan una solución.
-FUENTE16|Clarin
-NOTICIA17|Mel Robbins analiza cómo incide en los vínculos familiares que los padres no quieran ir a te...
-DETALLE17|La especialista advirtió sobre la intención de muchos hijos de modificar a los progenitores; sugiere que la aceptación es el camino hacia vínculos más sanos
+NOTICIA13|Cómo el “moneymaxxing” puede ayudarle a gestionar sus finanzas
+DETALLE13|El "moneymaxxing" impulsa a optimizar finanzas, destacando la importancia de rastrear ingresos y gastos. Expertos sugieren dividir tareas para evitar agobios.Reducir deudas de alto interés y ajustar gastos mayores son estrategias clave. La tendencia promueve metas realistas para mejorar la administración monetaria.
+FUENTE13|Clarin
+NOTICIA14|Horóscopo Acuario de hoy, 08 de diciembre de 2026: las predicciones para la salud, el amor y...
+DETALLE14|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
+FUENTE14|Clarin
+NOTICIA15|Horóscopo Piscis de hoy, 08 de diciembre de 2026: las predicciones para la salud, el amor y ...
+DETALLE15|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
+FUENTE15|Clarin
+NOTICIA16|Joseph Pilates, creador del método, relaciona los hábitos cotidianos con las dolencias físicas
+DETALLE16|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+FUENTE16|La Nacion
+NOTICIA17|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE17|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE17|La Nacion
-NOTICIA18|Presupuesto: Santilli negocia más fondos con los rectores, pero depende del aval de Caputo y...
-DETALLE18|El número que baraja el oficialismo es de $9 billones, por debajo de los $10 billones que reclaman desde el Consejo Interuniversitario Nacional y los $11 billones que aprobó la oposición en Diputados; la mira en Economía
-FUENTE18|La Nacion
-NOTICIA19|Del gol en la final a un insólito blooper: el micro del Palmeiras se olvidó del Flaco López ...
-DETALLE19|El delantero argentino, que viene de consagrarse campeón de la Copa de Brasil, se demoró en el hotel y tuvo que trasladarse por su cuenta hasta el aeropuerto. El miércoles enfrentará al Toluca por la Copa Intercontinental.
-FUENTE19|Clarin
-NOTICIA20|El Consejo de Seguridad de la ONU aprueba resolución sobre protección médica en conflictos
-DETALLE20|La ONU aprobó una resolución para proteger instalaciones y personal médico en conflictos, con el apoyo de 13 países. Rusia y EE.UU. se abstuvieron.La medida condena ataques a unidades sanitarias y resalta el estatus protegido del personal, instando a investigar violaciones y considerar sanciones.
-FUENTE20|Clarin
+NOTICIA18|La OTAN elevó a 700.000 la cifra de soldados rusos muertos en Ucrania desde el comienzo de l...
+DETALLE18|El secretario general de la alianza, Mark Rutte, estimó en 1,5 millones las bajas rusas entre fallecidos y heridos graves y reveló que los nuevos reclutas tienen una esperanza de vida de apenas 20 a 30 minutos en algunos sectores del frente
+FUENTE18|Infobae Mundo
+NOTICIA19|Zelensky afirmó que Rusia atraviesa su peor momento militar en años y pidió a Estados Unidos...
+DETALLE19|El presidente ucranio habla tras confirmar que no fue invitado a la cumbre del G20 en Miami, a la que sí asistirá una delegación rusa, y recibe de Reino Unido un nuevo paquete de misiles Storm Shadow
+FUENTE19|Infobae Mundo
+NOTICIA20|Macri viajó a Abu Dhabi, habló con el presidente de Emiratos y encabezará un acto político e...
+DETALLE20|El expresidente vio el último gran premio de la temporada con el jeque Mohamed bin Zayed Al Nahyan; a su regreso, encabezará un acto en la escuela de dirigentes de PRO; qué charló con Stefano Domenicali y Pep Guardiola
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
