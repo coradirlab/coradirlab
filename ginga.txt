@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 04:25:37
+ACTUALIZADO|2026-12-08 04:31:06
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Salvadoreño detenido por el ICE tras ganar un millón de dólares busca no ser deportado y dis...
@@ -48,11 +48,11 @@ FUENTE14|La Nacion
 NOTICIA15|Se acostó con una molestia leve, perdió la audición y recibió un diagnóstico inesperado: “Pe...
 DETALLE15|Diagnosticado con hipoacusia súbita tras creer que tenía el oído tapado, Christian Dodero peleó contrarreloj para recuperar la audición
 FUENTE15|La Nacion
-NOTICIA16|El recordado local de “La Munich” de Recoleta abre con nueva propuesta: “Nos inspiramos en l...
-DETALLE16|
+NOTICIA16|Cuánto ejercicio se recomienda para cuidar la salud mental, según Daniel López Rosetti
+DETALLE16|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
 FUENTE16|La Nacion
-NOTICIA17|Cuánto ejercicio se recomienda para cuidar la salud mental, según Daniel López Rosetti
-DETALLE17|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+NOTICIA17|El recordado local de “La Munich” de Recoleta abre con nueva propuesta: “Nos inspiramos en l...
+DETALLE17|
 FUENTE17|La Nacion
 NOTICIA18|Javier Milei, sobre la guerra en Medio Oriente: “Creí que iba a terminar más rápido”
 DETALLE18|El Presidente consideró que cometió un error al prever la duración del conflicto bélico y explicó cómo repercutió en la economía argentina; además criticó a la prensa y aseguró que la inteligencia artificial no afectará el mercado laboral
