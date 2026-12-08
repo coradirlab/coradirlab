@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 03:10:46
+ACTUALIZADO|2026-12-08 03:15:48
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Mariano Balbarrey, de la cerveza en un cuartito a un acuerdo inédito: “Es como conseguir la ...
-DETALLE1|El ingeniero santafesino creó un laboratorio de biotecnología que produce levaduras para bebidas fermentadas; logró una licencia internacional con uno de los centros científicos más prestigiosos del mundo en materia cervecera, TUM Weihenstephan, perteneciente a la Universidad Técnica de Múnich
-FUENTE1|La Nacion
-NOTICIA2|Qué se sabe de… La cita de Angelina Jolie con un ex, la relación de Ashton Kutcher con su me...
-DETALLE2|Dos décadas después de haber firmado el divorcio, la actriz de Tomb Raider mantiene una profunda amistad con su viejo amor
+NOTICIA1|La Conferencia de la ONU sobre el Agua comienza en Abu Dhabi en medio de la crisis climática...
+DETALLE1|El encuentro, organizado por Emiratos Árabes Unidos y Senegal, se extenderá hasta el jueves y estará marcado por un informe de Naciones Unidas que advierte que 909 millones de personas sufren problemas de inseguridad hídrica que alteran su vida cotidiana
+FUENTE1|Infobae Mundo
+NOTICIA2|Hallaron rastros de depósitos de hielo en Mate, lo que indicaría que existieron glaciares en...
+DETALLE2|Un equipo de investigadores identificó 29 formaciones geológicas en la región volcánica de Alba Mons; el descubrimiento aporta nuevas pistas sobre la evolución climática marciana y las condiciones que permitieron la conservación del hielo
 FUENTE2|La Nacion
-NOTICIA3|Se acostó con una molestia leve, perdió la audición y recibió un diagnóstico inesperado: “Pe...
-DETALLE3|Diagnosticado con hipoacusia súbita tras creer que tenía el oído tapado, Christian Dodero peleó contrarreloj para recuperar la audición
+NOTICIA3|Gustavo Dudamel, músico y compositor, sobre Nueva York y su cultura: “Sientes que todo está ...
+DETALLE3|Gustavo Dudamel reflexiona sobre la cultura de Nueva York y su llegada a la Filarmónica. “Aquí sientes que toda la historia está viva en la atmósfera”, afirma
 FUENTE3|La Nacion
-NOTICIA4|Cuánto ejercicio se recomienda para cuidar la salud mental, según Daniel López Rosetti
-DETALLE4|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+NOTICIA4|Qué se sabe de… La cita de Angelina Jolie con un ex, la relación de Ashton Kutcher con su me...
+DETALLE4|Dos décadas después de haber firmado el divorcio, la actriz de Tomb Raider mantiene una profunda amistad con su viejo amor
 FUENTE4|La Nacion
-NOTICIA5|El recordado local de “La Munich” de Recoleta abre con nueva propuesta: “Nos inspiramos en l...
-DETALLE5|
+NOTICIA5|Mariano Balbarrey, de la cerveza en un cuartito a un acuerdo inédito: “Es como conseguir la ...
+DETALLE5|El ingeniero santafesino creó un laboratorio de biotecnología que produce levaduras para bebidas fermentadas; logró una licencia internacional con uno de los centros científicos más prestigiosos del mundo en materia cervecera, TUM Weihenstephan, perteneciente a la Universidad Técnica de Múnich
 FUENTE5|La Nacion
-NOTICIA6|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA6|Se acostó con una molestia leve, perdió la audición y recibió un diagnóstico inesperado: “Pe...
+DETALLE6|Diagnosticado con hipoacusia súbita tras creer que tenía el oído tapado, Christian Dodero peleó contrarreloj para recuperar la audición
 FUENTE6|La Nacion
-NOTICIA7|Javier Milei, sobre la guerra en Medio Oriente: “Creí que iba a terminar más rápido”
-DETALLE7|El Presidente consideró que cometió un error al prever la duración del conflicto bélico y explicó cómo repercutió en la economía argentina; además criticó a la prensa y aseguró que la inteligencia artificial no afectará el mercado laboral
+NOTICIA7|El recordado local de “La Munich” de Recoleta abre con nueva propuesta: “Nos inspiramos en l...
+DETALLE7|
 FUENTE7|La Nacion
-NOTICIA8|"Me sentí muy amado": el mensaje de Rodrigo Tapari tras recibir el alta médica
-DETALLE8|Estaba internado desde el martes pasado, cuando fue operado de urgencia por una apendicitis que derivó en una peritonitis y lo obligó a permanecer bajo observación en terapia intensiva. Desde una historia de Instagram, contó que ya regresó a su casa y que en los próximos días deberá someterse a nuevos controles médi...
-FUENTE8|Clarin
-NOTICIA9|Del trasplante óseo a la cirugía 4.0: cien años del primer servicio de ortopedia y traumatol...
-DETALLE9|El equipo del Hospital Italiano de Buenos Aires lideró la aplicación de técnicas a nivel regional; traduce ideas en dispositivos, instrumentos o desarrollos para incorporar a la atención
+NOTICIA8|Cuánto ejercicio se recomienda para cuidar la salud mental, según Daniel López Rosetti
+DETALLE8|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+FUENTE8|La Nacion
+NOTICIA9|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE9|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE9|La Nacion
-NOTICIA10|Independiente decidió apartar del club a un juvenil que festejó la victoria de River: “Esto ...
-DETALLE10|Neyen Rivarola, jugador de la Séptima División del Rojo, celebró la goleada del Millonario en la semifinal del torneo Clausura a través de su Instagram
+NOTICIA10|Javier Milei, sobre la guerra en Medio Oriente: “Creí que iba a terminar más rápido”
+DETALLE10|El Presidente consideró que cometió un error al prever la duración del conflicto bélico y explicó cómo repercutió en la economía argentina; además criticó a la prensa y aseguró que la inteligencia artificial no afectará el mercado laboral
 FUENTE10|La Nacion
-NOTICIA11|Stephen Curry anota 47 en su regreso tras lesión y Warriors superan 120-119 a Pelicans
-DETALLE11|El regreso de Curry fue estelar, sumando 47 puntos y liderando a Golden State en una ajustada victoria sobre el conjunto de Nueva Orleans.A pesar del esfuerzo de Williamson, que anotó 29 puntos, los Warriors remontaron en los minutos finales para asegurar el triunfo.
+NOTICIA11|"Me sentí muy amado": el mensaje de Rodrigo Tapari tras recibir el alta médica
+DETALLE11|Estaba internado desde el martes pasado, cuando fue operado de urgencia por una apendicitis que derivó en una peritonitis y lo obligó a permanecer bajo observación en terapia intensiva. Desde una historia de Instagram, contó que ya regresó a su casa y que en los próximos días deberá someterse a nuevos controles médi...
 FUENTE11|Clarin
-NOTICIA12|Pedro Casteras Aznar, el "genio de las Guillerías" que vivía aislado en un bosque de Girona ...
-DETALLE12|Vivía solo en el establo de una masía abandonada de Cataluña y buscaba empresas que le compraran un motor y una casa antisísmica.Lo encontraron sin vida en mayo de 2021, dentro de su cabaña destruida por el fuego.
-FUENTE12|Clarin
-NOTICIA13|"Gano 5.000 dólares al mes alquilando mi ropa por internet. Antes me daba pavor ir a mi trab...
-DETALLE13|Una mujer que se desempeñó siete años en finanzas, dejó su puesto y encontró en su placard una fuente de ingresos mensuales.Hoy tiene cientos de prendas publicadas en una aplicación y reparte la semana con otro emprendimiento gastronómico.
-FUENTE13|Clarin
-NOTICIA14|Scottie Barnes iguala récord de Raptors con 54 puntos en triunfo 117-111 ante Hornets
-DETALLE14|El conjunto canadiense superó a Charlotte con la destacada actuación de su estrella, quien igualó el récord de anotación del equipo con 54 puntos.El jugador, dos veces All-Star, logró 31 puntos en la primera mitad y estableció una nueva marca de tiros de campo anotados en un juego.
+NOTICIA12|Del trasplante óseo a la cirugía 4.0: cien años del primer servicio de ortopedia y traumatol...
+DETALLE12|El equipo del Hospital Italiano de Buenos Aires lideró la aplicación de técnicas a nivel regional; traduce ideas en dispositivos, instrumentos o desarrollos para incorporar a la atención
+FUENTE12|La Nacion
+NOTICIA13|Independiente decidió apartar del club a un juvenil que festejó la victoria de River: “Esto ...
+DETALLE13|Neyen Rivarola, jugador de la Séptima División del Rojo, celebró la goleada del Millonario en la semifinal del torneo Clausura a través de su Instagram
+FUENTE13|La Nacion
+NOTICIA14|Stephen Curry anota 47 en su regreso tras lesión y Warriors superan 120-119 a Pelicans
+DETALLE14|El regreso de Curry fue estelar, sumando 47 puntos y liderando a Golden State en una ajustada victoria sobre el conjunto de Nueva Orleans.A pesar del esfuerzo de Williamson, que anotó 29 puntos, los Warriors remontaron en los minutos finales para asegurar el triunfo.
 FUENTE14|Clarin
-NOTICIA15|"La avenida Corrientes, en imaginaria travesía"
-DETALLE15|
+NOTICIA15|Pedro Casteras Aznar, el "genio de las Guillerías" que vivía aislado en un bosque de Girona ...
+DETALLE15|Vivía solo en el establo de una masía abandonada de Cataluña y buscaba empresas que le compraran un motor y una casa antisísmica.Lo encontraron sin vida en mayo de 2021, dentro de su cabaña destruida por el fuego.
 FUENTE15|Clarin
-NOTICIA16|Departamento de Estado de EEUU confirma una violación de ciberseguridad
-DETALLE16|Una brecha en la herramienta de pago del brazo diplomático de EE.UU. afectó el envío de fondos al personal en el extranjero, detectada hace dos semanas.El gobierno estadounidense refuerza su ciberseguridad tras esta intrusión, que sigue a recientes ataques en otras agencias federales.
+NOTICIA16|"Gano 5.000 dólares al mes alquilando mi ropa por internet. Antes me daba pavor ir a mi trab...
+DETALLE16|Una mujer que se desempeñó siete años en finanzas, dejó su puesto y encontró en su placard una fuente de ingresos mensuales.Hoy tiene cientos de prendas publicadas en una aplicación y reparte la semana con otro emprendimiento gastronómico.
 FUENTE16|Clarin
-NOTICIA17|Nets ganan partidos seguidos por 1ra vez esta temporada al vencer 118-91 a Bulls
-DETALLE17|Julius Randle lideró con 24 puntos en la victoria de Brooklyn 118-91 sobre un Chicago mermado, logrando dos triunfos seguidos por primera vez este año.Los Nets dominaron el tercer cuarto con un parcial de 25-4, destacando el aporte de Danny Wolf y la ausencia de tres titulares clave en los Bulls.
+NOTICIA17|Scottie Barnes iguala récord de Raptors con 54 puntos en triunfo 117-111 ante Hornets
+DETALLE17|El conjunto canadiense superó a Charlotte con la destacada actuación de su estrella, quien igualó el récord de anotación del equipo con 54 puntos.El jugador, dos veces All-Star, logró 31 puntos en la primera mitad y estableció una nueva marca de tiros de campo anotados en un juego.
 FUENTE17|Clarin
-NOTICIA18|Fuerte temporal en varias partes del país: granizo como nieve, árboles caídos y alertas por ...
-DETALLE18|Las lluvias afectaron a Mendoza, Córdoba y Tucumán, donde se reportaron daños en viviendas y calles anegadas.El Servicio Meteorológico Nacional mantiene alertas amarillas y naranjas por tormentas en amplias zonas del centro y norte del país.
+NOTICIA18|"La avenida Corrientes, en imaginaria travesía"
+DETALLE18|
 FUENTE18|Clarin
-NOTICIA19|"Nos mudamos de Nueva York a una ciudad más pequeña en el Medio Oeste para reducir el estrés...
-DETALLE19|Vivieron más de 20 años en Nueva York, se mudaron a una ciudad más económica y a los 15 meses se arrepintieron.
+NOTICIA19|Departamento de Estado de EEUU confirma una violación de ciberseguridad
+DETALLE19|Una brecha en la herramienta de pago del brazo diplomático de EE.UU. afectó el envío de fondos al personal en el extranjero, detectada hace dos semanas.El gobierno estadounidense refuerza su ciberseguridad tras esta intrusión, que sigue a recientes ataques en otras agencias federales.
 FUENTE19|Clarin
-NOTICIA20|Artesanos, costumbres y mitos de una tradición que nació entre el fuego y el acero
-DETALLE20|La cuchillería argentina conserva un legado de forjadores, artesanos y coleccionistas que mantienen vigente una de las expresiones más características de la cultura gaucha
-FUENTE20|La Nacion
+NOTICIA20|Nets ganan partidos seguidos por 1ra vez esta temporada al vencer 118-91 a Bulls
+DETALLE20|Julius Randle lideró con 24 puntos en la victoria de Brooklyn 118-91 sobre un Chicago mermado, logrando dos triunfos seguidos por primera vez este año.Los Nets dominaron el tercer cuarto con un parcial de 25-4, destacando el aporte de Danny Wolf y la ausencia de tres titulares clave en los Bulls.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
