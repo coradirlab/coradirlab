@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 09:20:48
+ACTUALIZADO|2026-12-08 09:25:37
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La frase de Gabriel Rolón que invita a pensar cómo nos atraviesan el pasado y el futuro
-DETALLE1|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+NOTICIA1|El Gobierno apuntó contra Lula tras la cumbre del Mercosur: “Brasil nos quiere de rehenes”
+DETALLE1|El canciller Pablo Quirno se refirió también al futuro de la relación con Israel si sale Netanyahu y pidió acelerar la aprobación del proyecto de Soberanía Nacional
 FUENTE1|La Nacion
-NOTICIA2|Cuánto ejercicio se recomienda para cuidar la salud mental, según Daniel López Rosetti
-DETALLE2|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+NOTICIA2|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Parkinson: cómo reconocer una de sus primeras señales, según un especialista
-DETALLE3|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
+NOTICIA3|Se avecina una “semana cambiante”: después de los 33°C llegan las lluvias y tormentas
+DETALLE3|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
 FUENTE3|La Nacion
-NOTICIA4|Joseph Pilates, creador del método, relaciona los hábitos cotidianos con las dolencias físicas
-DETALLE4|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+NOTICIA4|La frase de Gabriel Rolón que invita a pensar cómo nos atraviesan el pasado y el futuro
+DETALLE4|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
 FUENTE4|La Nacion
-NOTICIA5|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE5|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA5|Cuánto ejercicio se recomienda para cuidar la salud mental, según Daniel López Rosetti
+DETALLE5|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
 FUENTE5|La Nacion
-NOTICIA6|Cómo ser más feliz con los años: qué propone Arthur Brooks para la segunda mitad de la vida
-DETALLE6|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
+NOTICIA6|Parkinson: cómo reconocer una de sus primeras señales, según un especialista
+DETALLE6|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
 FUENTE6|La Nacion
-NOTICIA7|Stefano Marconi Sgroi, el niño de 9 años que es fan de Colapinto y tiene el coeficiente inte...
-DETALLE7|Vive en Tolosa, La Plata, y en su visita a LN+ dejó en claro su amor por la mecánica automotriz; “Desde muy chiquito que tengo la idea de hacer un vehículo propio”, manifestó
+NOTICIA7|Joseph Pilates, creador del método, relaciona los hábitos cotidianos con las dolencias físicas
+DETALLE7|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
 FUENTE7|La Nacion
-NOTICIA8|Qué se sabe de Romina, la turista argentina desaparecida en El Calafate
-DETALLE8|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña; la desesperada búsqueda de su familia
+NOTICIA8|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE8|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE8|La Nacion
-NOTICIA9|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE9|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+NOTICIA9|Cómo ser más feliz con los años: qué propone Arthur Brooks para la segunda mitad de la vida
+DETALLE9|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
 FUENTE9|La Nacion
-NOTICIA10|La ultraderecha llegó al gobierno de una región de Alemania por primera vez desde el nazismo...
-DETALLE10|Ulrich Siegmund fue elegido en la segunda votación parlamentaria; el resultado representa un hito para la fuerza ultranacionalista y un nuevo revés para el canciller Friedrich Merz
+NOTICIA10|Stefano Marconi Sgroi, el niño de 9 años que es fan de Colapinto y tiene el coeficiente inte...
+DETALLE10|Vive en Tolosa, La Plata, y en su visita a LN+ dejó en claro su amor por la mecánica automotriz; “Desde muy chiquito que tengo la idea de hacer un vehículo propio”, manifestó
 FUENTE10|La Nacion
-NOTICIA11|IA: ¿cómo se forma el que recién empieza?
-DETALLE11|La inteligencia artificial automatiza las tareas que históricamente permitieron adquirir experiencia y desarrollar criterio profesional; el desafío de las empresas es repensar cómo formar a las nuevas generaciones
+NOTICIA11|Qué se sabe de Romina, la turista argentina desaparecida en El Calafate
+DETALLE11|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña; la desesperada búsqueda de su familia
 FUENTE11|La Nacion
-NOTICIA12|Cinco amigos salieron a pescar en Córdoba por unas horas pero no volvieron por tres días: op...
-DETALLE12|Después de varias horas de búsqueda, a primera hora de este martes dos de los seis hombres fueron hallados en buen estado de salud, confirmaron a LA NACION; se separaron del resto del grupo para pedir ayuda
+NOTICIA12|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE12|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
 FUENTE12|La Nacion
-NOTICIA13|Un camión y una combi chocaron en la ruta 226: al menos 15 heridos
-DETALLE13|El incidente ocurrió a última hora de este lunes a la altura del kilómetro 104; al parecer, se desprendió el acoplado del vehículo de mayor porte
+NOTICIA13|La ultraderecha llegó al gobierno de una región de Alemania por primera vez desde el nazismo...
+DETALLE13|Ulrich Siegmund fue elegido en la segunda votación parlamentaria; el resultado representa un hito para la fuerza ultranacionalista y un nuevo revés para el canciller Friedrich Merz
 FUENTE13|La Nacion
-NOTICIA14|Extraño episodio en la casa de Jorge Fernández Díaz
-DETALLE14|Este sábado uno o más desconocidos irrumpieron en el departamento del periodista ubicado en la ciudad de Buenos Aires
+NOTICIA14|IA: ¿cómo se forma el que recién empieza?
+DETALLE14|La inteligencia artificial automatiza las tareas que históricamente permitieron adquirir experiencia y desarrollar criterio profesional; el desafío de las empresas es repensar cómo formar a las nuevas generaciones
 FUENTE14|La Nacion
-NOTICIA15|De una escuela rural de Misiones y un taller de Villa Soldati: dos argentinos competirán por...
-DETALLE15|Gabriela Büttner y Sebastián Muñoz quedaron entre los 50 finalistas del Global Teacher Prize, elegidos entre más de 20.000 postulantes de 125 países; en febrero se definirá en Dubái quién gana el millón de dólares
+NOTICIA15|Cinco amigos salieron a pescar en Córdoba por unas horas pero no volvieron por tres días: op...
+DETALLE15|Después de varias horas de búsqueda, a primera hora de este martes dos de los seis hombres fueron hallados en buen estado de salud, confirmaron a LA NACION; se separaron del resto del grupo para pedir ayuda
 FUENTE15|La Nacion
-NOTICIA16|Paritaria: cuánto gana el personal de las Fuerzas Armadas Argentinas en diciembre de 2026 co...
-DETALLE16|Las distintas categorías reciben un nuevo incremento este mes; cuáles son las cifras exactas para cada cargo jerárquico
+NOTICIA16|Un camión y una combi chocaron en la ruta 226: al menos 15 heridos
+DETALLE16|El incidente ocurrió a última hora de este lunes a la altura del kilómetro 104; al parecer, se desprendió el acoplado del vehículo de mayor porte
 FUENTE16|La Nacion
-NOTICIA17|Oriana Sabatini se hizo un radical cambio de look e impactó a sus seguidores
-DETALLE17|La cantante pasó por la peluquería para decirle adiós al cabello negro; su estilista mostró todo el proceso de transformación y sorprendió a más de uno
+NOTICIA17|Extraño episodio en la casa de Jorge Fernández Díaz
+DETALLE17|Este sábado uno o más desconocidos irrumpieron en el departamento del periodista ubicado en la ciudad de Buenos Aires
 FUENTE17|La Nacion
-NOTICIA18|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE18|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA18|De una escuela rural de Misiones y un taller de Villa Soldati: dos argentinos competirán por...
+DETALLE18|Gabriela Büttner y Sebastián Muñoz quedaron entre los 50 finalistas del Global Teacher Prize, elegidos entre más de 20.000 postulantes de 125 países; en febrero se definirá en Dubái quién gana el millón de dólares
 FUENTE18|La Nacion
-NOTICIA19|Polo: Los Pingüinos cumple 75 años de su conquista de Palermo con una historia que se remont...
-DETALLE19|Lo fundaron los siete Braun Menéndez, que no llegaron a obtener el Argentino pero vieron ganadora a la entidad nacida en la Casa Grande
+NOTICIA19|Paritaria: cuánto gana el personal de las Fuerzas Armadas Argentinas en diciembre de 2026 co...
+DETALLE19|Las distintas categorías reciben un nuevo incremento este mes; cuáles son las cifras exactas para cada cargo jerárquico
 FUENTE19|La Nacion
-NOTICIA20|Dibu Martínez reveló cómo maneja sus finanzas y dónde invierte su dinero: “Campos, hectáreas...
-DETALLE20|El arquero de la selección argentina detalló su estrategia patrimonial basada en el ahorro constante y la compra de activos inmobiliarios; prioriza la estabilidad a largo plazo sobre los lujos excesivos
+NOTICIA20|Oriana Sabatini se hizo un radical cambio de look e impactó a sus seguidores
+DETALLE20|La cantante pasó por la peluquería para decirle adiós al cabello negro; su estilista mostró todo el proceso de transformación y sorprendió a más de uno
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
