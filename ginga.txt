@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 07:55:34
+ACTUALIZADO|2026-12-08 08:01:20
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Cuándo se arma el árbol de Navidad en la Argentina en 2026 y cuál es su significado
-DETALLE1|Junto a su sentido festivo, esta tradición posee un significado religioso y cultural que se transmitió a lo largo de los siglos
+NOTICIA1|Se avecina una “semana cambiante”: después de los 33°C llegan las lluvias y tormentas
+DETALLE1|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
 FUENTE1|La Nacion
-NOTICIA2|Detectan $1241 millones “de origen incierto” de la empresa que lavaría dinero de las autorid...
-DETALLE2|La cifra surge de la diferencia entre el aporte de capital que declaró Real Central en 2024 y lo declarado por sus socios en ARCA; se trata de la firma que figura como dueña de las quintas de Pilar
+NOTICIA2|Seis amigos salieron a pescar en Córdoba y no volvieron: no se sabe nada de ellos desde el s...
+DETALLE2|Fue la mujer de uno de ellos quien realizó la denuncia policial; operativo en la zona para encontrarlos
 FUENTE2|La Nacion
-NOTICIA3|La organización Peta pide boicotear la leche de coco enlatada de Tailandia por el uso de mon...
-DETALLE3|La agrupación de derechos animales documentó con imágenes la práctica en tres provincias del sur del país, pese a las certificaciones que el gobierno y la industria habían promovido para erradicarla
-FUENTE3|Infobae Mundo
-NOTICIA4|El legado que DeSantis quiere dejar a los republicanos para extender las políticas de Florid...
-DETALLE4|El modelo Florida de DeSantis une recortes de impuestos y alianza con el ICE. Qué quiere exportar y cómo votaron los latinos en Miami-Dade en 2026.
+NOTICIA3|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE3|La Nacion
+NOTICIA4|Cuándo se arma el árbol de Navidad en la Argentina en 2026 y cuál es su significado
+DETALLE4|Junto a su sentido festivo, esta tradición posee un significado religioso y cultural que se transmitió a lo largo de los siglos
 FUENTE4|La Nacion
-NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE5|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+NOTICIA5|Detectan $1241 millones “de origen incierto” de la empresa que lavaría dinero de las autorid...
+DETALLE5|La cifra surge de la diferencia entre el aporte de capital que declaró Real Central en 2024 y lo declarado por sus socios en ARCA; se trata de la firma que figura como dueña de las quintas de Pilar
 FUENTE5|La Nacion
-NOTICIA6|Las soñadas vacaciones de Benjamín Vicuña con sus hijos y su novia: montañas rusas, compras ...
-DETALLE6|El actor compartió en sus redes sociales las mejores postales de su estadía junto a Anita Espasandin, que también viajó con ellos
-FUENTE6|La Nacion
-NOTICIA7|Se avecina una “semana cambiante”: después de los 33°C llegan las lluvias y tormentas
-DETALLE7|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
+NOTICIA6|La organización Peta pide boicotear la leche de coco enlatada de Tailandia por el uso de mon...
+DETALLE6|La agrupación de derechos animales documentó con imágenes la práctica en tres provincias del sur del país, pese a las certificaciones que el gobierno y la industria habían promovido para erradicarla
+FUENTE6|Infobae Mundo
+NOTICIA7|El legado que DeSantis quiere dejar a los republicanos para extender las políticas de Florid...
+DETALLE7|El modelo Florida de DeSantis une recortes de impuestos y alianza con el ICE. Qué quiere exportar y cómo votaron los latinos en Miami-Dade en 2026.
 FUENTE7|La Nacion
-NOTICIA8|Qué se sabe de Romina, la turista argentina desaparecida en El Calafate
-DETALLE8|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña; la desesperada búsqueda de su familia
+NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE8|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
 FUENTE8|La Nacion
-NOTICIA9|¿Es feriado hoy, martes 8 de diciembre, en la Argentina?
-DETALLE9|Tras el día no laborable de este lunes, muchos se preguntan si el martes hay asueto nacional; durante la jornada se conmemora la Inmaculada Concepción; los detalles en la nota
+NOTICIA9|Las soñadas vacaciones de Benjamín Vicuña con sus hijos y su novia: montañas rusas, compras ...
+DETALLE9|El actor compartió en sus redes sociales las mejores postales de su estadía junto a Anita Espasandin, que también viajó con ellos
 FUENTE9|La Nacion
-NOTICIA10|Murió tras entrar al recinto de un tigre en Reino Unido: el homenaje de sus padres para ayud...
-DETALLE10|Gary Chapman y Ginny Burges lanzaron The William Chapman Foundation tras la muerte del joven de 24 años, que tenía esquizofrenia y estaba bajo atención de salud mental en Doncaster
-FUENTE10|Infobae Mundo
-NOTICIA11|Anses: cuándo cobro la jubilación de diciembre si mi DNI termina en 0
-DETALLE11|El organismo previsional paga las jubilaciones a los DNI terminados en 0 en fechas diferentes, según cobren el haber mínimo, superior o una pensión
+NOTICIA10|Qué se sabe de Romina, la turista argentina desaparecida en El Calafate
+DETALLE10|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña; la desesperada búsqueda de su familia
+FUENTE10|La Nacion
+NOTICIA11|¿Es feriado hoy, martes 8 de diciembre, en la Argentina?
+DETALLE11|Tras el día no laborable de este lunes, muchos se preguntan si el martes hay asueto nacional; durante la jornada se conmemora la Inmaculada Concepción; los detalles en la nota
 FUENTE11|La Nacion
-NOTICIA12|Cuánto cuesta el billete del Gordo de Navidad 2026
-DETALLE12|En esta edición, la Lotería de la Provincia de Buenos Aires sortea $2900 millones en su especial de fin de año; el valor del ticket completo y fraccionado
-FUENTE12|La Nacion
-NOTICIA13|Con una inversión de $11.600 millones y asfalto de 5 centímetros de espesor en la puerta de ...
-DETALLE13|Estas son las mejoras sobre el corredor vial que une a la ciudad de Buenos Aires con la provincia de La Pampa; a continuación, los detalles
+NOTICIA12|Murió tras entrar al recinto de un tigre en Reino Unido: el homenaje de sus padres para ayud...
+DETALLE12|Gary Chapman y Ginny Burges lanzaron The William Chapman Foundation tras la muerte del joven de 24 años, que tenía esquizofrenia y estaba bajo atención de salud mental en Doncaster
+FUENTE12|Infobae Mundo
+NOTICIA13|Anses: cuándo cobro la jubilación de diciembre si mi DNI termina en 0
+DETALLE13|El organismo previsional paga las jubilaciones a los DNI terminados en 0 en fechas diferentes, según cobren el haber mínimo, superior o una pensión
 FUENTE13|La Nacion
-NOTICIA14|La frase de Gabriel Rolón que invita a pensar cómo nos atraviesan el pasado y el futuro
-DETALLE14|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+NOTICIA14|Cuánto cuesta el billete del Gordo de Navidad 2026
+DETALLE14|En esta edición, la Lotería de la Provincia de Buenos Aires sortea $2900 millones en su especial de fin de año; el valor del ticket completo y fraccionado
 FUENTE14|La Nacion
-NOTICIA15|Cuánto ejercicio se recomienda para cuidar la salud mental, según Daniel López Rosetti
-DETALLE15|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+NOTICIA15|Con una inversión de $11.600 millones y asfalto de 5 centímetros de espesor en la puerta de ...
+DETALLE15|Estas son las mejoras sobre el corredor vial que une a la ciudad de Buenos Aires con la provincia de La Pampa; a continuación, los detalles
 FUENTE15|La Nacion
-NOTICIA16|Parkinson: cómo reconocer una de sus primeras señales, según un especialista
-DETALLE16|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
+NOTICIA16|La frase de Gabriel Rolón que invita a pensar cómo nos atraviesan el pasado y el futuro
+DETALLE16|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
 FUENTE16|La Nacion
-NOTICIA17|Joseph Pilates, creador del método, relaciona los hábitos cotidianos con las dolencias físicas
-DETALLE17|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+NOTICIA17|Cuánto ejercicio se recomienda para cuidar la salud mental, según Daniel López Rosetti
+DETALLE17|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
 FUENTE17|La Nacion
-NOTICIA18|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE18|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA18|Parkinson: cómo reconocer una de sus primeras señales, según un especialista
+DETALLE18|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
 FUENTE18|La Nacion
-NOTICIA19|Cómo ser más feliz con los años: qué propone Arthur Brooks para la segunda mitad de la vida
-DETALLE19|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
+NOTICIA19|Joseph Pilates, creador del método, relaciona los hábitos cotidianos con las dolencias físicas
+DETALLE19|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
 FUENTE19|La Nacion
-NOTICIA20|Stefano Marconi Sgroi, el niño de 9 años que es fan de Colapinto y tiene el coeficiente inte...
-DETALLE20|Vive en Tolosa, La Plata, y en su visita a LN+ dejó en claro su amor por la mecánica automotriz; “Desde muy chiquito que tengo la idea de hacer un vehículo propio”, manifestó
+NOTICIA20|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE20|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
