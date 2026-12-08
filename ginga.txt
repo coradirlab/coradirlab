@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 00:20:45
+ACTUALIZADO|2026-12-08 00:25:33
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|No necesitamos jueces amigos, sino jueces justos
-DETALLE1|Las ternas y los acuerdos pueden cumplir los requisitos legales, pero producir resultados institucionalmente deplorables si los criterios son la afinidad, la obediencia o la gratitud
+NOTICIA1|Leche de burra: un emprendimiento argentino quedó entre los más innovadores del planeta
+DETALLE1|Equslac, una firma de Córdoba, es finalista de un programa impulsado por Eatable Adventures y BID Lab para acompañar emprendimientos vinculados con la alimentación; su producto ya lo consumen unos 70 chicos
 FUENTE1|La Nacion
-NOTICIA2|La disyuntiva entre negacionismo y voluntarismo complica la crisis ambiental
-DETALLE2|Más allá de la discusión, subsiste una necesidad insoslayable: avanzar en medidas de adaptación a las consecuencias del cambio climático
+NOTICIA2|“Ni soñaba con esto”: invirtió US$200.000 con ocho amigos y recuperó una bodega cerrada de l...
+DETALLE2|Miguel Ángel Delgado había estudiado enología, pero durante décadas trabajó en otras actividades; ya jubilado, se sumó a un proyecto en Darwin, Río Negro, y busca abrirse camino con vinos propios
 FUENTE2|La Nacion
-NOTICIA3|Otra situación de bullying, y seguimos llegando tarde
-DETALLE3|El reciente suicidio de una adolescente que había pedido ayuda ante situaciones de acoso escolar nos obliga a pensar, más allá de este caso, qué pasa cuando un chico se anima a pedir ayuda. No alcanza con indignarnos si no asumimos la responsabilidad de educar para prevenirlo e intervenir a tiempo
+NOTICIA3|Australia, una política exterior multilateral y resiliente
+DETALLE3|El país está consciente de que opera en un mundo cada vez menos estable
 FUENTE3|La Nacion
-NOTICIA4|Cartas de lectores: Pagar la fiesta, no frustrar a los menores, acceso oriental
-DETALLE4|
+NOTICIA4|No necesitamos jueces amigos, sino jueces justos
+DETALLE4|Las ternas y los acuerdos pueden cumplir los requisitos legales, pero producir resultados institucionalmente deplorables si los criterios son la afinidad, la obediencia o la gratitud
 FUENTE4|La Nacion
-NOTICIA5|España cambia de rumbo
-DETALLE5|
+NOTICIA5|La disyuntiva entre negacionismo y voluntarismo complica la crisis ambiental
+DETALLE5|Más allá de la discusión, subsiste una necesidad insoslayable: avanzar en medidas de adaptación a las consecuencias del cambio climático
 FUENTE5|La Nacion
-NOTICIA6|Costa Rica: el país feliz que atrae a cada vez más turistas con aguas turquesas y avistajes ...
-DETALLE6|
+NOTICIA6|Otra situación de bullying, y seguimos llegando tarde
+DETALLE6|El reciente suicidio de una adolescente que había pedido ayuda ante situaciones de acoso escolar nos obliga a pensar, más allá de este caso, qué pasa cuando un chico se anima a pedir ayuda. No alcanza con indignarnos si no asumimos la responsabilidad de educar para prevenirlo e intervenir a tiempo
 FUENTE6|La Nacion
-NOTICIA7|¿Al Presidente le alcanza con la ambulancia de Bullrich y el frente anti-Milei?
-DETALLE7|Sin una alternativa moderna, racional, creíble y popular, el mileísmo tiene mejores chances
+NOTICIA7|Cartas de lectores: Pagar la fiesta, no frustrar a los menores, acceso oriental
+DETALLE7|
 FUENTE7|La Nacion
-NOTICIA8|Hay alerta naranja y amarilla por tormentas para este martes 8 de diciembre: las provincias ...
-DETALLE8|El SMN informó que se esperan importantes lluvias en varias provincias del país; en el AMBA la máxima será de 19 °C
+NOTICIA8|España cambia de rumbo
+DETALLE8|
 FUENTE8|La Nacion
-NOTICIA9|Las casas del elenco de Friends: cómo son y cuánto valen hoy las propiedades de los seis pro...
-DETALLE9|De mansiones con vistas al océano Pacífico a un rancho de más de 400 hectáreas y una residencia en Manhattan que desató una polémica entre los vecinos: las inversiones inmobiliarias de los actores de la icónica serie
+NOTICIA9|Costa Rica: el país feliz que atrae a cada vez más turistas con aguas turquesas y avistajes ...
+DETALLE9|
 FUENTE9|La Nacion
-NOTICIA10|De Europa a Buenos Aires: la transformación de un departamento antiguo en una casa con ident...
-DETALLE10|Con una reforma a distancia y el desafío de recuperar el encanto original, el estudio Guillermina Frangi transformó un antiguo departamento del Pasaje Anasagasti en un lugar único
+NOTICIA10|¿Al Presidente le alcanza con la ambulancia de Bullrich y el frente anti-Milei?
+DETALLE10|Sin una alternativa moderna, racional, creíble y popular, el mileísmo tiene mejores chances
 FUENTE10|La Nacion
-NOTICIA11|Federico Lauría: construyó un gigante del entretenimiento a partir de la libertad creativa y...
-DETALLE11|
+NOTICIA11|Hay alerta naranja y amarilla por tormentas para este martes 8 de diciembre: las provincias ...
+DETALLE11|El SMN informó que se esperan importantes lluvias en varias provincias del país; en el AMBA la máxima será de 19 °C
 FUENTE11|La Nacion
-NOTICIA12|La FIFA inhibió a San Lorenzo y no podrá incorporar jugadores en el mercado de pases
-DETALLE12|La medida estaría relacionada con una deuda millonaria que El Ciclón mantiene desde 2025 con el defensor colombiano Nicolás Hernández
+NOTICIA12|Las casas del elenco de Friends: cómo son y cuánto valen hoy las propiedades de los seis pro...
+DETALLE12|De mansiones con vistas al océano Pacífico a un rancho de más de 400 hectáreas y una residencia en Manhattan que desató una polémica entre los vecinos: las inversiones inmobiliarias de los actores de la icónica serie
 FUENTE12|La Nacion
-NOTICIA13|Trabajaba doble turno para que su esposa pudiera estudiar, pero ella se enamoró de un reclus...
-DETALLE13|El hombre había abandonado la universidad para sostener económicamente a su familia.Una serie de mensajes y fotografías le permitió descubrir la mujer.
-FUENTE13|Clarin
-NOTICIA14|Directivo de Nvidia contradice a Jensen Huang sobre ventas a Megaspeed
-DETALLE14|El responsable legal de Nvidia contradice a su CEO sobre el cese de ventas a Megaspeed, implicada en espionaje, según audiencias en el Congreso.Tim Teter afirma haber advertido a Jensen Huang sobre la suspensión en octubre, discrepando con fechas dadas por autoridades estadounidenses.
-FUENTE14|Clarin
-NOTICIA15|Pablo Quirno solicitó que el proyecto de Ley de Soberanía Nacional se vote “de manera urgente”
-DETALLE15|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA13|De Europa a Buenos Aires: la transformación de un departamento antiguo en una casa con ident...
+DETALLE13|Con una reforma a distancia y el desafío de recuperar el encanto original, el estudio Guillermina Frangi transformó un antiguo departamento del Pasaje Anasagasti en un lugar único
+FUENTE13|La Nacion
+NOTICIA14|Federico Lauría: construyó un gigante del entretenimiento a partir de la libertad creativa y...
+DETALLE14|
+FUENTE14|La Nacion
+NOTICIA15|La FIFA inhibió a San Lorenzo y no podrá incorporar jugadores en el mercado de pases
+DETALLE15|La medida estaría relacionada con una deuda millonaria que El Ciclón mantiene desde 2025 con el defensor colombiano Nicolás Hernández
 FUENTE15|La Nacion
-NOTICIA16|IRS y herencias: cuándo las deudas tributarias pueden afectar los bienes heredados
-DETALLE16|La deuda del fallecido no se convierte automáticamente en deuda personal de cada heredero.Pero un gravamen previo o una mala distribución del patrimonio pueden complicar la herencia.
+NOTICIA16|Trabajaba doble turno para que su esposa pudiera estudiar, pero ella se enamoró de un reclus...
+DETALLE16|El hombre había abandonado la universidad para sostener económicamente a su familia.Una serie de mensajes y fotografías le permitió descubrir la mujer.
 FUENTE16|Clarin
-NOTICIA17|Gaby Milito eliminó al Monterrey de Almeyda y Chivas va por el título que ganó por última ve...
-DETALLE17|La final a doble partido del Torneo Apertura de México la disputarán el equipo de Guadalajara y Cruz Azul, defensor del título
-FUENTE17|La Nacion
-NOTICIA18|Ante 25 mil personas, Migue Granados celebró el final de su ciclo en Olga al ritmo de Nicki ...
-DETALLE18|La despedida de "Soñé que volaba" convocó a diez propuestas musicales en un festival gratuito en el Planetario y superó los 160 mil espectadores en simultáneo por YouTube.En diálogo con Clarín, el conductor explicó por qué decidió cerrar esta etapa en pleno éxito.
-FUENTE18|Clarin
-NOTICIA19|Lionel Messi: “Me costó muchísimo volver a encontrar esa alegría que siempre tuve jugando”
-DETALLE19|El N° 10 contó cuánto lo afectó la pérdida de su padre y también se refirió al futuro
-FUENTE19|La Nacion
-NOTICIA20|"Me costó muchísimo volver a encontrar esa felicidad": Messi habló por primera vez sobre cóm...
-DETALLE20|El capitán de la Selección Argentina hizo un balance de su temporada tras la eliminación del Inter Miami y contó cómo atravesó los últimos meses del año después del fallecimiento de Jorge Messi.
-FUENTE20|Clarin
+NOTICIA17|Directivo de Nvidia contradice a Jensen Huang sobre ventas a Megaspeed
+DETALLE17|El responsable legal de Nvidia contradice a su CEO sobre el cese de ventas a Megaspeed, implicada en espionaje, según audiencias en el Congreso.Tim Teter afirma haber advertido a Jensen Huang sobre la suspensión en octubre, discrepando con fechas dadas por autoridades estadounidenses.
+FUENTE17|Clarin
+NOTICIA18|Pablo Quirno solicitó que el proyecto de Ley de Soberanía Nacional se vote “de manera urgente”
+DETALLE18|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE18|La Nacion
+NOTICIA19|IRS y herencias: cuándo las deudas tributarias pueden afectar los bienes heredados
+DETALLE19|La deuda del fallecido no se convierte automáticamente en deuda personal de cada heredero.Pero un gravamen previo o una mala distribución del patrimonio pueden complicar la herencia.
+FUENTE19|Clarin
+NOTICIA20|Gaby Milito eliminó al Monterrey de Almeyda y Chivas va por el título que ganó por última ve...
+DETALLE20|La final a doble partido del Torneo Apertura de México la disputarán el equipo de Guadalajara y Cruz Azul, defensor del título
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
