@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 13:05:35
+ACTUALIZADO|2026-12-08 13:10:47
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Calor y lluvias en AMBA: cuándo llegan las tormentas, qué zonas entran en alerta y cuándo vu...
+NOTICIA1|Se avecina una “semana cambiante”: después de los 33°C llegan las lluvias y tormentas
 DETALLE1|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
 FUENTE1|La Nacion
-NOTICIA2|La millonaria caja sindical de la Uatre que fue de Pro y el PJ, y que se volvió casi una obs...
-DETALLE2|La Unión Argentina de Trabajadores Rurales y Estibadores (Uatre) tiene su obra social intervenida por el Gobierno desde la llegada de Milei y ahora una cautelar desplazó a su jefe, acusado de lavado de dinero
+NOTICIA2|Calor y lluvias en AMBA: cuándo llegan las tormentas, qué zonas entran en alerta y cuándo vu...
+DETALLE2|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
 FUENTE2|La Nacion
-NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE3|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+NOTICIA3|Por dónde pasan la final de Reserva entre Boca y Talleres y qué canal lo transmite en vivo
+DETALLE3|El encuentro entre el equipo dirigido por Mariano Herrón y la T se disputa este martes en el estadio Florencio Sola, con arbitraje de Mauro Trinidad
 FUENTE3|La Nacion
-NOTICIA4|Por dónde pasan la final de Reserva entre Boca y Talleres y qué canal lo transmite en vivo
-DETALLE4|El encuentro entre el equipo dirigido por Mariano Herrón y la T se disputa este martes en el estadio Florencio Sola, con arbitraje de Mauro Trinidad
+NOTICIA4|La millonaria caja sindical de la Uatre que fue de Pro y el PJ, y que se volvió casi una obs...
+DETALLE4|La Unión Argentina de Trabajadores Rurales y Estibadores (Uatre) tiene su obra social intervenida por el Gobierno desde la llegada de Milei y ahora una cautelar desplazó a su jefe, acusado de lavado de dinero
 FUENTE4|La Nacion
-NOTICIA5|Milei volvió a arremeter contra Salvia: “La UCA debería tomar medidas con este impresentable”
-DETALLE5|El Presidente cuestionó una vez más la metodología implementada por el Observatorio de la Deuda Social Argentina; el dato de pobreza arrojó un 43%, un número que el Gobierno rechaza
+NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE5|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
 FUENTE5|La Nacion
-NOTICIA6|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA6|Milei volvió a arremeter contra Salvia: “La UCA debería tomar medidas con este impresentable”
+DETALLE6|El Presidente cuestionó una vez más la metodología implementada por el Observatorio de la Deuda Social Argentina; el dato de pobreza arrojó un 43%, un número que el Gobierno rechaza
 FUENTE6|La Nacion
-NOTICIA7|Hallaron a un jubilado muerto en el baño de su casa en Lanús: estaba maniatado, golpeado y c...
-DETALLE7|Tenía 76 años; la policía encontró pertenencias de la víctima que habían sido preparadas para ser sustraídas
+NOTICIA7|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE7|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE7|La Nacion
-NOTICIA8|Inhabilitan de por vida al automovilista que conducía borracho por la Ruta 2, chocó una para...
-DETALLE8|Lo resolvió el Ministerio de Transporte bonaerense respecto de Demián Héctor Torres Solalindez, que manejaba con 1,64 gramos por litro de alcohol en sangre, cuando en la provincia rige la tolerancia cero
+NOTICIA8|Hallaron a un jubilado muerto en el baño de su casa en Lanús: estaba maniatado, golpeado y c...
+DETALLE8|Tenía 76 años; la policía encontró pertenencias de la víctima que habían sido preparadas para ser sustraídas
 FUENTE8|La Nacion
-NOTICIA9|La isla del Caribe que empieza a recibir inmigrantes deportados por el ICE
-DETALLE9|Jamaica aceptó en octubre el primer vuelo de migrantes de terceros países, bajo un memorando firmado en junio con Washington.
+NOTICIA9|Inhabilitan de por vida al automovilista que conducía borracho por la Ruta 2, chocó una para...
+DETALLE9|Lo resolvió el Ministerio de Transporte bonaerense respecto de Demián Héctor Torres Solalindez, que manejaba con 1,64 gramos por litro de alcohol en sangre, cuando en la provincia rige la tolerancia cero
 FUENTE9|La Nacion
-NOTICIA10|Nuevo ataque de Milei a Carlos Pagni, columnista de LA NACION: “Mediocre y mentiroso”
-DETALLE10|El Presidente cuestionó con dureza al periodista durante una entrevista radial; lo acusó de querer “sembrar terror”
+NOTICIA10|La isla del Caribe que empieza a recibir inmigrantes deportados por el ICE
+DETALLE10|Jamaica aceptó en octubre el primer vuelo de migrantes de terceros países, bajo un memorando firmado en junio con Washington.
 FUENTE10|La Nacion
-NOTICIA11|Un exjugador de Manchester City cuestionó la titularidad de Enzo Fernández por sobre la de u...
-DETALLE11|El francés Samir Nasri, que brilló durante varios años en el conjunto ciudadano, dio su punto de vista sobre la ausencia del equipo titular de Rayan Cherki y lo relacionó directamente al vínculo entre el DT Enzo Maresca y el mediocampista argentino
+NOTICIA11|Nuevo ataque de Milei a Carlos Pagni, columnista de LA NACION: “Mediocre y mentiroso”
+DETALLE11|El Presidente cuestionó con dureza al periodista durante una entrevista radial; lo acusó de querer “sembrar terror”
 FUENTE11|La Nacion
-NOTICIA12|Martín Gana, consultor, sobre empresas del agro con dificultades: “Lo llamativo es que el pr...
-DETALLE12|Los costos internos en dólares y los gastos de estructura y administración influyen cada vez más en el negocio
+NOTICIA12|Un exjugador de Manchester City cuestionó la titularidad de Enzo Fernández por sobre la de u...
+DETALLE12|El francés Samir Nasri, que brilló durante varios años en el conjunto ciudadano, dio su punto de vista sobre la ausencia del equipo titular de Rayan Cherki y lo relacionó directamente al vínculo entre el DT Enzo Maresca y el mediocampista argentino
 FUENTE12|La Nacion
-NOTICIA13|Habló la mujer que vio por última vez a Romina, la turista desaparecida en El Calafate: “Emp...
-DETALLE13|La empleada del complejo de cabañas donde se hospedó la joven de Tigre reveló que dejó sus cosas en la habitación; intensa búsqueda en el cerro Calafate
+NOTICIA13|Martín Gana, consultor, sobre empresas del agro con dificultades: “Lo llamativo es que el pr...
+DETALLE13|Los costos internos en dólares y los gastos de estructura y administración influyen cada vez más en el negocio
 FUENTE13|La Nacion
-NOTICIA14|Alemania, ante un quiebre histórico: una extrema derecha radicalizada rompe el “cordón sanit...
-DETALLE14|Con una AfD cada vez más radicalizada y en ascenso en las encuestas, la victoria expone las fisuras de los partidos tradicionales y anticipa una disputa por el poder nacional
+NOTICIA14|Habló la mujer que vio por última vez a Romina, la turista desaparecida en El Calafate: “Emp...
+DETALLE14|La empleada del complejo de cabañas donde se hospedó la joven de Tigre reveló que dejó sus cosas en la habitación; intensa búsqueda en el cerro Calafate
 FUENTE14|La Nacion
-NOTICIA15|Boca vs. Talleres, por la final de Reserva: horario y dónde ver por TV o streaming
-DETALLE15|El encuentro entre el equipo dirigido por Mariano Herrón y la T se disputa este martes en el estadio Florencio Sola, con arbitraje de Mauro Trinidad
+NOTICIA15|Alemania, ante un quiebre histórico: una extrema derecha radicalizada rompe el “cordón sanit...
+DETALLE15|Con una AfD cada vez más radicalizada y en ascenso en las encuestas, la victoria expone las fisuras de los partidos tradicionales y anticipa una disputa por el poder nacional
 FUENTE15|La Nacion
-NOTICIA16|Secretario del Tesoro amenaza a Irán con una "respuesta devastadora" si ataca a EEUU o a sus...
-DETALLE16|El responsable del Tesoro de EE.UU. advirtió a Irán de una "respuesta devastadora" si ataca a fuerzas estadounidenses o sus aliados tras nuevas sanciones.Las medidas incluyen sanciones a una red que facilita exportaciones de petróleo iraní, buscando aislar económicamente al régimen de Teherán.
-FUENTE16|Clarin
-NOTICIA17|Fixture de las Leonas en la FIH Pro League 2026-2027
-DETALLE17|La selección argentina buscará su tercer título en el certamen, tras ganar el Mundial 2026; todos los partidos y el formato de competencia
-FUENTE17|La Nacion
-NOTICIA18|Líderes musulmanes asocian el incendio de dos mezquitas en Texas al auge de la islamofobia
-DETALLE18|Dos mezquitas en Texas sufrieron incendios sospechosos en una noche, sin heridos. El FBI investiga mientras la comunidad ofrece recompensa.Líderes musulmanes vinculan los ataques al aumento de islamofobia, exacerbada por discursos políticos en EE.UU. durante las recientes elecciones.
-FUENTE18|Clarin
-NOTICIA19|Soledad Pastorutti lanzó su versión de "Alma Misionera" junto a su hermana Natalia y donará ...
-DETALLE19|La cantante interpretó el tema religioso durante la visita del papa León XIV a la Argentina. Lo recaudado será para el Cottolengo Don Orione y la Fundación Sí.
+NOTICIA16|Boca vs. Talleres, por la final de Reserva: horario y dónde ver por TV o streaming
+DETALLE16|El encuentro entre el equipo dirigido por Mariano Herrón y la T se disputa este martes en el estadio Florencio Sola, con arbitraje de Mauro Trinidad
+FUENTE16|La Nacion
+NOTICIA17|Secretario del Tesoro amenaza a Irán con una "respuesta devastadora" si ataca a EEUU o a sus...
+DETALLE17|El responsable del Tesoro de EE.UU. advirtió a Irán de una "respuesta devastadora" si ataca a fuerzas estadounidenses o sus aliados tras nuevas sanciones.Las medidas incluyen sanciones a una red que facilita exportaciones de petróleo iraní, buscando aislar económicamente al régimen de Teherán.
+FUENTE17|Clarin
+NOTICIA18|Fixture de las Leonas en la FIH Pro League 2026-2027
+DETALLE18|La selección argentina buscará su tercer título en el certamen, tras ganar el Mundial 2026; todos los partidos y el formato de competencia
+FUENTE18|La Nacion
+NOTICIA19|Líderes musulmanes asocian el incendio de dos mezquitas en Texas al auge de la islamofobia
+DETALLE19|Dos mezquitas en Texas sufrieron incendios sospechosos en una noche, sin heridos. El FBI investiga mientras la comunidad ofrece recompensa.Líderes musulmanes vinculan los ataques al aumento de islamofobia, exacerbada por discursos políticos en EE.UU. durante las recientes elecciones.
 FUENTE19|Clarin
-NOTICIA20|Las provincias sin petróleo ni cobre buscan captar el derrame de Vaca Muerta y la minería
-DETALLE20|Gobernadores y ministros tejen alianzas y lanzan regímenes locales para abastecer a las empresas que operan en la zona cordillerana; convenios bilaterales, créditos y “mini RIGI” son parte de la variada estrategia; el rol de las rondas de negocios
-FUENTE20|La Nacion
+NOTICIA20|Soledad Pastorutti lanzó su versión de "Alma Misionera" junto a su hermana Natalia y donará ...
+DETALLE20|La cantante interpretó el tema religioso durante la visita del papa León XIV a la Argentina. Lo recaudado será para el Cottolengo Don Orione y la Fundación Sí.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
