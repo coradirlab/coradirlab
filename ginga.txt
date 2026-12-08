@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 12:55:43
+ACTUALIZADO|2026-12-08 13:01:20
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La isla del Caribe que empieza a recibir inmigrantes deportados por el ICE
-DETALLE1|Jamaica aceptó en octubre el primer vuelo de migrantes de terceros países, bajo un memorando firmado en junio con Washington.
+NOTICIA1|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Calor y lluvias en AMBA: cuándo llegan las tormentas, qué zonas entran en alerta y cuándo vu...
-DETALLE2|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
+NOTICIA2|Hallaron a un jubilado muerto en el baño de su casa en Lanús: estaba maniatado, golpeado y c...
+DETALLE2|Tenía 76 años; la policía encontró pertenencias de la víctima que habían sido preparadas para ser sustraídas
 FUENTE2|La Nacion
-NOTICIA3|Nuevo ataque de Milei a Carlos Pagni, columnista de LA NACION: “Mediocre y mentiroso”
-DETALLE3|El Presidente cuestionó con dureza al periodista durante una entrevista radial; lo acusó de querer “sembrar terror”
+NOTICIA3|Inhabilitan de por vida al automovilista que conducía borracho por la Ruta 2, chocó una para...
+DETALLE3|Lo resolvió el Ministerio de Transporte bonaerense respecto de Demián Héctor Torres Solalindez, que manejaba con 1,64 gramos por litro de alcohol en sangre, cuando en la provincia rige la tolerancia cero
 FUENTE3|La Nacion
-NOTICIA4|Un exjugador de Manchester City cuestionó la titularidad de Enzo Fernández por sobre la de u...
-DETALLE4|El francés Samir Nasri, que brilló durante varios años en el conjunto ciudadano, dio su punto de vista sobre la ausencia del equipo titular de Rayan Cherki y lo relacionó directamente al vínculo entre el DT Enzo Maresca y el mediocampista argentino
+NOTICIA4|La isla del Caribe que empieza a recibir inmigrantes deportados por el ICE
+DETALLE4|Jamaica aceptó en octubre el primer vuelo de migrantes de terceros países, bajo un memorando firmado en junio con Washington.
 FUENTE4|La Nacion
-NOTICIA5|Martín Gana, consultor, sobre empresas del agro con dificultades: “Lo llamativo es que el pr...
-DETALLE5|Los costos internos en dólares y los gastos de estructura y administración influyen cada vez más en el negocio
+NOTICIA5|Calor y lluvias en AMBA: cuándo llegan las tormentas, qué zonas entran en alerta y cuándo vu...
+DETALLE5|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
 FUENTE5|La Nacion
-NOTICIA6|Hallaron a un jubilado muerto en el baño de su casa en Lanús: estaba maniatado, golpeado y c...
-DETALLE6|Tenía 76 años; la policía encontró pertenencias de la víctima que habían sido preparadas para ser sustraídas
+NOTICIA6|Nuevo ataque de Milei a Carlos Pagni, columnista de LA NACION: “Mediocre y mentiroso”
+DETALLE6|El Presidente cuestionó con dureza al periodista durante una entrevista radial; lo acusó de querer “sembrar terror”
 FUENTE6|La Nacion
-NOTICIA7|Habló la mujer que vio por última vez a Romina, la turista desaparecida en El Calafate: “Emp...
-DETALLE7|La empleada del complejo de cabañas donde se hospedó la joven de Tigre reveló que dejó sus cosas en la habitación; intensa búsqueda en el cerro Calafate
+NOTICIA7|Un exjugador de Manchester City cuestionó la titularidad de Enzo Fernández por sobre la de u...
+DETALLE7|El francés Samir Nasri, que brilló durante varios años en el conjunto ciudadano, dio su punto de vista sobre la ausencia del equipo titular de Rayan Cherki y lo relacionó directamente al vínculo entre el DT Enzo Maresca y el mediocampista argentino
 FUENTE7|La Nacion
-NOTICIA8|Milei volvió a arremeter contra Salvia: “La UCA debería tomar medidas con este impresentable”
-DETALLE8|El Presidente cuestionó una vez más la metodología implementada por el Observatorio de la Deuda Social Argentina; el dato de pobreza arrojó un 43%, un número que el Gobierno rechaza
+NOTICIA8|Martín Gana, consultor, sobre empresas del agro con dificultades: “Lo llamativo es que el pr...
+DETALLE8|Los costos internos en dólares y los gastos de estructura y administración influyen cada vez más en el negocio
 FUENTE8|La Nacion
-NOTICIA9|Alemania, ante un quiebre histórico: una extrema derecha radicalizada rompe el “cordón sanit...
-DETALLE9|Con una AfD cada vez más radicalizada y en ascenso en las encuestas, la victoria expone las fisuras de los partidos tradicionales y anticipa una disputa por el poder nacional
+NOTICIA9|Habló la mujer que vio por última vez a Romina, la turista desaparecida en El Calafate: “Emp...
+DETALLE9|La empleada del complejo de cabañas donde se hospedó la joven de Tigre reveló que dejó sus cosas en la habitación; intensa búsqueda en el cerro Calafate
 FUENTE9|La Nacion
-NOTICIA10|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE10|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+NOTICIA10|Milei volvió a arremeter contra Salvia: “La UCA debería tomar medidas con este impresentable”
+DETALLE10|El Presidente cuestionó una vez más la metodología implementada por el Observatorio de la Deuda Social Argentina; el dato de pobreza arrojó un 43%, un número que el Gobierno rechaza
 FUENTE10|La Nacion
-NOTICIA11|Boca vs. Talleres, por la final de Reserva: horario y dónde ver por TV o streaming
-DETALLE11|El encuentro entre el equipo dirigido por Mariano Herrón y la T se disputa este martes en el estadio Florencio Sola, con arbitraje de Mauro Trinidad
+NOTICIA11|Alemania, ante un quiebre histórico: una extrema derecha radicalizada rompe el “cordón sanit...
+DETALLE11|Con una AfD cada vez más radicalizada y en ascenso en las encuestas, la victoria expone las fisuras de los partidos tradicionales y anticipa una disputa por el poder nacional
 FUENTE11|La Nacion
-NOTICIA12|Secretario del Tesoro amenaza a Irán con una "respuesta devastadora" si ataca a EEUU o a sus...
-DETALLE12|El responsable del Tesoro de EE.UU. advirtió a Irán de una "respuesta devastadora" si ataca a fuerzas estadounidenses o sus aliados tras nuevas sanciones.Las medidas incluyen sanciones a una red que facilita exportaciones de petróleo iraní, buscando aislar económicamente al régimen de Teherán.
-FUENTE12|Clarin
-NOTICIA13|Fixture de las Leonas en la FIH Pro League 2026-2027
-DETALLE13|La selección argentina buscará su tercer título en el certamen, tras ganar el Mundial 2026; todos los partidos y el formato de competencia
+NOTICIA12|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE12|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+FUENTE12|La Nacion
+NOTICIA13|Boca vs. Talleres, por la final de Reserva: horario y dónde ver por TV o streaming
+DETALLE13|El encuentro entre el equipo dirigido por Mariano Herrón y la T se disputa este martes en el estadio Florencio Sola, con arbitraje de Mauro Trinidad
 FUENTE13|La Nacion
-NOTICIA14|Líderes musulmanes asocian el incendio de dos mezquitas en Texas al auge de la islamofobia
-DETALLE14|Dos mezquitas en Texas sufrieron incendios sospechosos en una noche, sin heridos. El FBI investiga mientras la comunidad ofrece recompensa.Líderes musulmanes vinculan los ataques al aumento de islamofobia, exacerbada por discursos políticos en EE.UU. durante las recientes elecciones.
+NOTICIA14|Secretario del Tesoro amenaza a Irán con una "respuesta devastadora" si ataca a EEUU o a sus...
+DETALLE14|El responsable del Tesoro de EE.UU. advirtió a Irán de una "respuesta devastadora" si ataca a fuerzas estadounidenses o sus aliados tras nuevas sanciones.Las medidas incluyen sanciones a una red que facilita exportaciones de petróleo iraní, buscando aislar económicamente al régimen de Teherán.
 FUENTE14|Clarin
-NOTICIA15|Soledad Pastorutti lanzó su versión de "Alma Misionera" junto a su hermana Natalia y donará ...
-DETALLE15|La cantante interpretó el tema religioso durante la visita del papa León XIV a la Argentina. Lo recaudado será para el Cottolengo Don Orione y la Fundación Sí.
-FUENTE15|Clarin
-NOTICIA16|Las provincias sin petróleo ni cobre buscan captar el derrame de Vaca Muerta y la minería
-DETALLE16|Gobernadores y ministros tejen alianzas y lanzan regímenes locales para abastecer a las empresas que operan en la zona cordillerana; convenios bilaterales, créditos y “mini RIGI” son parte de la variada estrategia; el rol de las rondas de negocios
-FUENTE16|La Nacion
-NOTICIA17|Calendario electoral: cuándo se vota para gobernador en Santa Fe 2027
-DETALLE17|La provincia anunció las fechas de los comicios del año próximo; qué se vota en cada departamento
-FUENTE17|La Nacion
-NOTICIA18|La millonaria caja sindical de la Uatre que fue de Pro y el PJ, y que se volvió casi una obs...
-DETALLE18|La Unión Argentina de Trabajadores Rurales y Estibadores (Uatre) tiene su obra social intervenida por el Gobierno desde la llegada de Milei y ahora una cautelar desplazó a su jefe, acusado de lavado de dinero
+NOTICIA15|Fixture de las Leonas en la FIH Pro League 2026-2027
+DETALLE15|La selección argentina buscará su tercer título en el certamen, tras ganar el Mundial 2026; todos los partidos y el formato de competencia
+FUENTE15|La Nacion
+NOTICIA16|Líderes musulmanes asocian el incendio de dos mezquitas en Texas al auge de la islamofobia
+DETALLE16|Dos mezquitas en Texas sufrieron incendios sospechosos en una noche, sin heridos. El FBI investiga mientras la comunidad ofrece recompensa.Líderes musulmanes vinculan los ataques al aumento de islamofobia, exacerbada por discursos políticos en EE.UU. durante las recientes elecciones.
+FUENTE16|Clarin
+NOTICIA17|Soledad Pastorutti lanzó su versión de "Alma Misionera" junto a su hermana Natalia y donará ...
+DETALLE17|La cantante interpretó el tema religioso durante la visita del papa León XIV a la Argentina. Lo recaudado será para el Cottolengo Don Orione y la Fundación Sí.
+FUENTE17|Clarin
+NOTICIA18|Las provincias sin petróleo ni cobre buscan captar el derrame de Vaca Muerta y la minería
+DETALLE18|Gobernadores y ministros tejen alianzas y lanzan regímenes locales para abastecer a las empresas que operan en la zona cordillerana; convenios bilaterales, créditos y “mini RIGI” son parte de la variada estrategia; el rol de las rondas de negocios
 FUENTE18|La Nacion
-NOTICIA19|Qué impacto tiene El Niño en la propagación del dengue
-DETALLE19|En LN+, Jorge Tartaglione advirtió que la combinación de lluvias, calor y acumulación de agua favorece la proliferación del mosquito que transmite la enfermedad; explicó los síntomas y las medidas de prevención que deben reforzarse
+NOTICIA19|Calendario electoral: cuándo se vota para gobernador en Santa Fe 2027
+DETALLE19|La provincia anunció las fechas de los comicios del año próximo; qué se vota en cada departamento
 FUENTE19|La Nacion
-NOTICIA20|La frase de Gabriel Rolón que invita a pensar cómo nos atraviesan el pasado y el futuro
-DETALLE20|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+NOTICIA20|La millonaria caja sindical de la Uatre que fue de Pro y el PJ, y que se volvió casi una obs...
+DETALLE20|La Unión Argentina de Trabajadores Rurales y Estibadores (Uatre) tiene su obra social intervenida por el Gobierno desde la llegada de Milei y ahora una cautelar desplazó a su jefe, acusado de lavado de dinero
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
