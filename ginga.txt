@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 13:50:45
+ACTUALIZADO|2026-12-08 13:55:38
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El embajador de Estados Unidos insistió en que Israel debe castigar los ataques en contra ig...
-DETALLE1|Mike Huckabee reclamó sanciones por las agresiones y denunció un trato judicial desigual, al sostener que la impunidad afecta la imagen israelí entre demócratas y republicanos favorables a la relación bilateral
-FUENTE1|Infobae Mundo
-NOTICIA2|Qué impacto tiene El Niño en la propagación del dengue
-DETALLE2|En LN+, Jorge Tartaglione advirtió que la combinación de lluvias, calor y acumulación de agua favorece la proliferación del mosquito que transmite la enfermedad; explicó los síntomas y las medidas de prevención que deben reforzarse
+NOTICIA1|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE1|La Nacion
+NOTICIA2|Asado, show en vivo y famosos: así fue el primer cumpleaños de Isidro, el hijo de Rocío Marengo
+DETALLE2|La conductora y su pareja, Eduardo Fort, celebraron el primer año de vida de su hijo rodeados de sus familiares y amigo en un festejo de campo
 FUENTE2|La Nacion
-NOTICIA3|La frase de Gabriel Rolón que invita a pensar cómo nos atraviesan el pasado y el futuro
-DETALLE3|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
-FUENTE3|La Nacion
-NOTICIA4|Cuánto ejercicio se recomienda para cuidar la salud mental, según Daniel López Rosetti
-DETALLE4|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+NOTICIA3|El embajador de Estados Unidos insistió en que Israel debe castigar los ataques en contra ig...
+DETALLE3|Mike Huckabee reclamó sanciones por las agresiones y denunció un trato judicial desigual, al sostener que la impunidad afecta la imagen israelí entre demócratas y republicanos favorables a la relación bilateral
+FUENTE3|Infobae Mundo
+NOTICIA4|Qué impacto tiene El Niño en la propagación del dengue
+DETALLE4|En LN+, Jorge Tartaglione advirtió que la combinación de lluvias, calor y acumulación de agua favorece la proliferación del mosquito que transmite la enfermedad; explicó los síntomas y las medidas de prevención que deben reforzarse
 FUENTE4|La Nacion
-NOTICIA5|Parkinson: cómo reconocer una de sus primeras señales, según un especialista
-DETALLE5|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
+NOTICIA5|La frase de Gabriel Rolón que invita a pensar cómo nos atraviesan el pasado y el futuro
+DETALLE5|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
 FUENTE5|La Nacion
-NOTICIA6|Joseph Pilates, creador del método, relaciona los hábitos cotidianos con las dolencias físicas
-DETALLE6|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+NOTICIA6|Cuánto ejercicio se recomienda para cuidar la salud mental, según Daniel López Rosetti
+DETALLE6|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
 FUENTE6|La Nacion
-NOTICIA7|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE7|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA7|Parkinson: cómo reconocer una de sus primeras señales, según un especialista
+DETALLE7|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
 FUENTE7|La Nacion
-NOTICIA8|Cómo ser más feliz con los años: qué propone Arthur Brooks para la segunda mitad de la vida
-DETALLE8|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
+NOTICIA8|Joseph Pilates, creador del método, relaciona los hábitos cotidianos con las dolencias físicas
+DETALLE8|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
 FUENTE8|La Nacion
-NOTICIA9|Stefano Marconi Sgroi, el niño de 9 años que es fan de Colapinto y tiene el coeficiente inte...
-DETALLE9|Vive en Tolosa, La Plata, y en su visita a LN+ dejó en claro su amor por la mecánica automotriz; “Desde muy chiquito que tengo la idea de hacer un vehículo propio”, manifestó
+NOTICIA9|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE9|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE9|La Nacion
-NOTICIA10|Qué se sabe de Romina, la turista argentina desaparecida en El Calafate
-DETALLE10|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña; la desesperada búsqueda de su familia
+NOTICIA10|Cómo ser más feliz con los años: qué propone Arthur Brooks para la segunda mitad de la vida
+DETALLE10|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
 FUENTE10|La Nacion
-NOTICIA11|La encuesta que mira el peronismo: empate técnico, segunda vuelta y la condición básica para...
-DETALLE11|Un sondeo de Hugo Haime que circula en reserva le otorga al PJ una posibilidad cierta de derrotar a Milei en 2027; sin embargo, su autor, muy consultado en el partido opositor, piensa que puede perder si no se presenta en unidad
+NOTICIA11|Stefano Marconi Sgroi, el niño de 9 años que es fan de Colapinto y tiene el coeficiente inte...
+DETALLE11|Vive en Tolosa, La Plata, y en su visita a LN+ dejó en claro su amor por la mecánica automotriz; “Desde muy chiquito que tengo la idea de hacer un vehículo propio”, manifestó
 FUENTE11|La Nacion
-NOTICIA12|Irán declaró feriado nacional este miércoles para ahorrar gas en plena crisis energética y b...
-DETALLE12|El Gobierno justificó la medida por la gripe y por la necesidad de ahorrar combustible, mientras el invierno llega con un déficit de gas provocado por los ataques contra el yacimiento de South Pars, el bloqueo de sus puertos y las sanciones
-FUENTE12|Infobae Mundo
-NOTICIA13|La hija de Hayden Panettiere heredará más de 6 millones de dólares: su padre administrará la...
-DETALLE13|La justicia designó a Wladimir Klitschko como tutor del patrimonio de Kaya, luego de que denunciara la desaparición de algunas pertenencias de la actriz
+NOTICIA12|Qué se sabe de Romina, la turista argentina desaparecida en El Calafate
+DETALLE12|Romina Lescano Díaz fue vista por última vez el 30 de noviembre; regresó de una caminata en un cerro local y dejó sus pertenencias en una cabaña; la desesperada búsqueda de su familia
+FUENTE12|La Nacion
+NOTICIA13|La encuesta que mira el peronismo: empate técnico, segunda vuelta y la condición básica para...
+DETALLE13|Un sondeo de Hugo Haime que circula en reserva le otorga al PJ una posibilidad cierta de derrotar a Milei en 2027; sin embargo, su autor, muy consultado en el partido opositor, piensa que puede perder si no se presenta en unidad
 FUENTE13|La Nacion
-NOTICIA14|La conferencia de prensa anual de Putin: cinco temas a seguir
-DETALLE14|El jefe del Kremlin enfrentará este jueves la cita con los medios mientras el crecimiento ronda cero, la inflación se acerca al 7% y Moscú planea gastar 200.000 millones de dólares en defensa: más que en salud, educación y bienestar social juntos
+NOTICIA14|Irán declaró feriado nacional este miércoles para ahorrar gas en plena crisis energética y b...
+DETALLE14|El Gobierno justificó la medida por la gripe y por la necesidad de ahorrar combustible, mientras el invierno llega con un déficit de gas provocado por los ataques contra el yacimiento de South Pars, el bloqueo de sus puertos y las sanciones
 FUENTE14|Infobae Mundo
-NOTICIA15|Al Sharaa prometió una Siria “a la altura de su historia” en el segundo aniversario del derr...
-DETALLE15|El presidente interino lideró la oración del amanecer en Homs y pidió a la población asumir su parte de una tarea “muy grande”, en un país donde 15,6 millones de personas necesitan ayuda humanitaria
-FUENTE15|Infobae Mundo
-NOTICIA16|Duki anunció su gira por las 23 provincias de la Argentina: cuándo y dónde son los shows y c...
-DETALLE16|El referente del trap argentino recorrerá el país entre marzo y mayo de 2027; la preventa y la venta general se realizarán de manera simultánea para todas las fechas
-FUENTE16|La Nacion
-NOTICIA17|Negociaciones en el Congreso de EEUU para evitar un nuevo cierre del gobierno
-DETALLE17|El Congreso de EE.UU. negocia intensamente para evitar un cierre gubernamental en Navidad, con desacuerdos entre partidos sobre temas militares.Trump amenaza con retirar tropas y cortar ayuda a Ucrania si no se aprueba un aumento del presupuesto del Pentágono antes del viernes.
-FUENTE17|Clarin
-NOTICIA18|Milei volvió a arremeter contra Salvia: “La UCA debería tomar medidas con este impresentable”
-DETALLE18|El Presidente cuestionó una vez más la metodología implementada por el Observatorio de la Deuda Social Argentina; el dato de pobreza arrojó un 43%, un número que el Gobierno rechaza
+NOTICIA15|La hija de Hayden Panettiere heredará más de 6 millones de dólares: su padre administrará la...
+DETALLE15|La justicia designó a Wladimir Klitschko como tutor del patrimonio de Kaya, luego de que denunciara la desaparición de algunas pertenencias de la actriz
+FUENTE15|La Nacion
+NOTICIA16|La conferencia de prensa anual de Putin: cinco temas a seguir
+DETALLE16|El jefe del Kremlin enfrentará este jueves la cita con los medios mientras el crecimiento ronda cero, la inflación se acerca al 7% y Moscú planea gastar 200.000 millones de dólares en defensa: más que en salud, educación y bienestar social juntos
+FUENTE16|Infobae Mundo
+NOTICIA17|Al Sharaa prometió una Siria “a la altura de su historia” en el segundo aniversario del derr...
+DETALLE17|El presidente interino lideró la oración del amanecer en Homs y pidió a la población asumir su parte de una tarea “muy grande”, en un país donde 15,6 millones de personas necesitan ayuda humanitaria
+FUENTE17|Infobae Mundo
+NOTICIA18|Duki anunció su gira por las 23 provincias de la Argentina: cuándo y dónde son los shows y c...
+DETALLE18|El referente del trap argentino recorrerá el país entre marzo y mayo de 2027; la preventa y la venta general se realizarán de manera simultánea para todas las fechas
 FUENTE18|La Nacion
-NOTICIA19|Mucho más que una espía y amante: EEUU investiga si Megaspeed mantuvo vínculos más amplios c...
-DETALLE19|Un informe de The New York Times indicó que varios directivos de la empresa, compradora de chips de Nvidia, mantuvieron comunicación con el Ministerio de Seguridad del régimen de Xi Jinping. Los contactos bajo revisión incluyen a antiguos y actuales empleados
-FUENTE19|Infobae Mundo
-NOTICIA20|Habló la mujer que vio por última vez a Romina, la turista desaparecida en El Calafate: “Emp...
-DETALLE20|La empleada del complejo de cabañas donde se hospedó la joven de Tigre reveló que dejó sus cosas en la habitación; intensa búsqueda en el cerro Calafate
+NOTICIA19|Negociaciones en el Congreso de EEUU para evitar un nuevo cierre del gobierno
+DETALLE19|El Congreso de EE.UU. negocia intensamente para evitar un cierre gubernamental en Navidad, con desacuerdos entre partidos sobre temas militares.Trump amenaza con retirar tropas y cortar ayuda a Ucrania si no se aprueba un aumento del presupuesto del Pentágono antes del viernes.
+FUENTE19|Clarin
+NOTICIA20|Milei volvió a arremeter contra Salvia: “La UCA debería tomar medidas con este impresentable”
+DETALLE20|El Presidente cuestionó una vez más la metodología implementada por el Observatorio de la Deuda Social Argentina; el dato de pobreza arrojó un 43%, un número que el Gobierno rechaza
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
