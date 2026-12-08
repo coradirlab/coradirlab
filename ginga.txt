@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 15:05:40
+ACTUALIZADO|2026-12-08 15:10:49
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE1|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+NOTICIA1|Hallaron a los cinco amigos que habían salido a pescar en Córdoba el sábado y no habían regr...
+DETALLE1|Los equipos de rescate dieron con ellos en un sector de difícil acceso, después de que dos integrantes se separaran para pedir ayuda y orientaran a los efectivos sobre dónde estaba el resto
 FUENTE1|La Nacion
-NOTICIA2|Hallaron a los cinco amigos que habían salido a pescar en Córdoba el sábado y no habían regr...
-DETALLE2|Los equipos de rescate dieron con ellos en un sector de difícil acceso, después de que dos integrantes se separaran para pedir ayuda y orientaran a los efectivos sobre dónde estaba el resto
+NOTICIA2|Comenzó el Emiliano Grillo Junior Open: un torneo que abre puertas al futuro
+DETALLE2|El tercer campeonato presentado por Fast Track, que reunirá finalmente a 132 jugadores de 18 países del 8 al 10 de diciembre en Pilará Golf; forma parte de un ecosistema internacional que conecta al golf juvenil con nuevas oportunidades deportivas y académicas
 FUENTE2|La Nacion
-NOTICIA3|Un aval ultraortodoxo acerca a Gadi Eisenkot al poder y derrumba las pocas esperzanzas de Ne...
-DETALLE3|El rabino Dov Lando autorizó a Judaísmo Unido por la Torá a cerrar un acuerdo para sumarse al gobierno opositor
+NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE3|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
 FUENTE3|La Nacion
-NOTICIA4|Zohran Mamdani, alcalde de Nueva York: “Es hora de cobrar impuestos a los ricos y reducir lo...
-DETALLE4|Zohran Mamdani propuso subir impuestos a los más ricos para recaudar hasta US$8000 millones y reducir el costo de vida de los trabajadores en Nueva York
+NOTICIA4|Un aval ultraortodoxo acerca a Gadi Eisenkot al poder y derrumba las pocas esperzanzas de Ne...
+DETALLE4|El rabino Dov Lando autorizó a Judaísmo Unido por la Torá a cerrar un acuerdo para sumarse al gobierno opositor
 FUENTE4|La Nacion
-NOTICIA5|Marta Fort habría encontrado el amor: quién es el empresario con el que se la vio en complic...
-DETALLE5|Tras su separación en noviembre del uruguayo Juan Manuel Ramírez, la mediática fue vista con un hombre vinculado al rubro de la carne
+NOTICIA5|Zohran Mamdani, alcalde de Nueva York: “Es hora de cobrar impuestos a los ricos y reducir lo...
+DETALLE5|Zohran Mamdani propuso subir impuestos a los más ricos para recaudar hasta US$8000 millones y reducir el costo de vida de los trabajadores en Nueva York
 FUENTE5|La Nacion
-NOTICIA6|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA6|Marta Fort habría encontrado el amor: quién es el empresario con el que se la vio en complic...
+DETALLE6|Tras su separación en noviembre del uruguayo Juan Manuel Ramírez, la mediática fue vista con un hombre vinculado al rubro de la carne
 FUENTE6|La Nacion
-NOTICIA7|Pese a las protestas, el presidente del Líbano advirtió que no habrá marcha atrás en la caus...
-DETALLE7|La medida, firmada por Joseph Aoun, deriva de la incautación en octubre de un camión interceptado en Dahr al Baydar cuando se dirigía desde el este del país hacia Beirut
-FUENTE7|Infobae Mundo
-NOTICIA8|Una familia platense, el explorador más famoso del mundo y el misterio de un tesoro inca per...
-DETALLE8|Juan Diego Soldi reconstruye la historia de su bisabuelo, Emilio Franck, quien fue amigo de Percy Fawcett, el explorador que inspiró el personaje de Indiana Jones
-FUENTE8|La Nacion
-NOTICIA9|Más de 100.000 carpas de desplazados quedaron inundadas o dañadas en Gaza tras un temporal
-DETALLE9|El 65% de los 2,1 millones de habitantes vive en carpas, según la ONU, y 295.000 hogares necesitan ayuda de refugio para el invierno. 13 personas murieron por las consecuencias del mal tiempo
-FUENTE9|Infobae Mundo
-NOTICIA10|Las aerolíneas ganarán un 35% menos en 2027 por el costo récord del combustible
-DETALLE10|La Asociación Internacional de Transporte Aéreo comparó la ganancia por pasajero con el valor de una barrita de chocolate, y advirtió que el impacto pleno de la crisis energética provocada por la guerra y de las tasas de interés todavía no se sintió
+NOTICIA7|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE7|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE7|La Nacion
+NOTICIA8|Pese a las protestas, el presidente del Líbano advirtió que no habrá marcha atrás en la caus...
+DETALLE8|La medida, firmada por Joseph Aoun, deriva de la incautación en octubre de un camión interceptado en Dahr al Baydar cuando se dirigía desde el este del país hacia Beirut
+FUENTE8|Infobae Mundo
+NOTICIA9|Una familia platense, el explorador más famoso del mundo y el misterio de un tesoro inca per...
+DETALLE9|Juan Diego Soldi reconstruye la historia de su bisabuelo, Emilio Franck, quien fue amigo de Percy Fawcett, el explorador que inspiró el personaje de Indiana Jones
+FUENTE9|La Nacion
+NOTICIA10|Más de 100.000 carpas de desplazados quedaron inundadas o dañadas en Gaza tras un temporal
+DETALLE10|El 65% de los 2,1 millones de habitantes vive en carpas, según la ONU, y 295.000 hogares necesitan ayuda de refugio para el invierno. 13 personas murieron por las consecuencias del mal tiempo
 FUENTE10|Infobae Mundo
-NOTICIA11|Murió Frank Miller, el creador de cómics como Batman: The Dark Knight Returns, Sin City y 300
-DETALLE11|El guionista y dibujante tenía 69 años y era considerado un revolucionario en su arte
-FUENTE11|La Nacion
-NOTICIA12|Cuándo es el próximo feriado de diciembre 2026 en la Argentina
-DETALLE12|El feriado inamovible coincide con la cuarta semana del mes; cuáles son las costumbres que acompañan a esta jornada
+NOTICIA11|Las aerolíneas ganarán un 35% menos en 2027 por el costo récord del combustible
+DETALLE11|La Asociación Internacional de Transporte Aéreo comparó la ganancia por pasajero con el valor de una barrita de chocolate, y advirtió que el impacto pleno de la crisis energética provocada por la guerra y de las tasas de interés todavía no se sintió
+FUENTE11|Infobae Mundo
+NOTICIA12|Murió Frank Miller, el creador de cómics como Batman: The Dark Knight Returns, Sin City y 300
+DETALLE12|El guionista y dibujante tenía 69 años y era considerado un revolucionario en su arte
 FUENTE12|La Nacion
-NOTICIA13|Enzo Fernández va a Barcelona y juega una pulseada con Rodri: Manchester City busca dar un g...
-DETALLE13|El conjunto inglés visitará tierra catalana en en el partido más atractivo de este martes en el torneo
+NOTICIA13|Cuándo es el próximo feriado de diciembre 2026 en la Argentina
+DETALLE13|El feriado inamovible coincide con la cuarta semana del mes; cuáles son las costumbres que acompañan a esta jornada
 FUENTE13|La Nacion
-NOTICIA14|GTA 6 para regalar en Navidad: cuánto cuesta en la Argentina y qué edición conviene comprar
-DETALLE14|Grand Theft Auto VI ya está disponible para PlayStation 5 y Xbox Series X S
+NOTICIA14|Enzo Fernández va a Barcelona y juega una pulseada con Rodri: Manchester City busca dar un g...
+DETALLE14|El conjunto inglés visitará tierra catalana en en el partido más atractivo de este martes en el torneo
 FUENTE14|La Nacion
-NOTICIA15|Fernando ‘Pichi’ Iglesias: “Soy un loco tocado con una varita mágica, que pasó de comer salt...
-DETALLE15|El excorredor rememoró sus inicios en el deporte motor y contó cómo lo afectó la crisis de 2001; su fanatismo por Franco Colapinto y el gran problema del automovilismo actual
+NOTICIA15|GTA 6 para regalar en Navidad: cuánto cuesta en la Argentina y qué edición conviene comprar
+DETALLE15|Grand Theft Auto VI ya está disponible para PlayStation 5 y Xbox Series X S
 FUENTE15|La Nacion
-NOTICIA16|Adiós al ICE: Legisladores de Estados Unidos exigen explicaciones por presuntos sobreprecios...
-DETALLE16|Los congresistas Betty McCollum y Bennie Thompson reclaman información sobre el dinero destinado a los centros de detención y el trato que reciben las personas bajo custodia.
-FUENTE16|Clarin
-NOTICIA17|Pilar, Mar del Plata y Córdoba: Javier y Karina Milei aceleran el "modo campaña" antes de vi...
-DETALLE17|El sábado estuvieron en Rosario y ahora harán recorridas por esos distritos.Además, el Presidente hará un acto en el Banco Central por la nueva Carta Orgánica y se mostrará con Sandra Pettovello en medio de la pelea por los números de pobreza.
+NOTICIA16|Fernando ‘Pichi’ Iglesias: “Soy un loco tocado con una varita mágica, que pasó de comer salt...
+DETALLE16|El excorredor rememoró sus inicios en el deporte motor y contó cómo lo afectó la crisis de 2001; su fanatismo por Franco Colapinto y el gran problema del automovilismo actual
+FUENTE16|La Nacion
+NOTICIA17|Adiós al ICE: Legisladores de Estados Unidos exigen explicaciones por presuntos sobreprecios...
+DETALLE17|Los congresistas Betty McCollum y Bennie Thompson reclaman información sobre el dinero destinado a los centros de detención y el trato que reciben las personas bajo custodia.
 FUENTE17|Clarin
-NOTICIA18|Festejo multitudinario en Roma: el Papa homenajeó a la Virgen de la Inmaculada Concepción y ...
-DETALLE18|Durante la emotiva jornada en Roma, el pontífice dedicó 40 minutos a saludar y abrazar de manera individual a más de doscientos enfermos y a sus familias.Acompañado por el cardenal vicario Baldo Reina y el alcalde Roberto Gualtieri, el pontífice depositó una corona de flores al pie del monumento a la Virgen inaugura...
+NOTICIA18|Pilar, Mar del Plata y Córdoba: Javier y Karina Milei aceleran el "modo campaña" antes de vi...
+DETALLE18|El sábado estuvieron en Rosario y ahora harán recorridas por esos distritos.Además, el Presidente hará un acto en el Banco Central por la nueva Carta Orgánica y se mostrará con Sandra Pettovello en medio de la pelea por los números de pobreza.
 FUENTE18|Clarin
-NOTICIA19|"Vení mamá, por favor": el desesperado llamado de una nena escondida en un ropero durante un...
-DETALLE19|Dos asaltantes armados irrumpieron en una vivienda de barrio Ampliación Lamadrid y golpearon con brutalidad al hijo mayor de la dueña.La madre de las víctimas, que atendía su comercio a dos cuadras, regresó de urgencia tras recibir el aviso telefónico mientras los atacantes escapaban sin llevarse nada.Durante el vio...
+NOTICIA19|Festejo multitudinario en Roma: el Papa homenajeó a la Virgen de la Inmaculada Concepción y ...
+DETALLE19|Durante la emotiva jornada en Roma, el pontífice dedicó 40 minutos a saludar y abrazar de manera individual a más de doscientos enfermos y a sus familias.Acompañado por el cardenal vicario Baldo Reina y el alcalde Roberto Gualtieri, el pontífice depositó una corona de flores al pie del monumento a la Virgen inaugura...
 FUENTE19|Clarin
-NOTICIA20|Milei sugirió una posible recompra de deuda: "Uno puede explorar hacer un rescate"
-DETALLE20|El Presidente dijo que el Gobierno podría avanzar en esa operación ante la baja de los precios de los bonos.Planteó que si, por ejemplo, se utilizaran US$ 30.000 millones "podría llevarse toda la deuda".
+NOTICIA20|"Vení mamá, por favor": el desesperado llamado de una nena escondida en un ropero durante un...
+DETALLE20|Dos asaltantes armados irrumpieron en una vivienda de barrio Ampliación Lamadrid y golpearon con brutalidad al hijo mayor de la dueña.La madre de las víctimas, que atendía su comercio a dos cuadras, regresó de urgencia tras recibir el aviso telefónico mientras los atacantes escapaban sin llevarse nada.Durante el vio...
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
