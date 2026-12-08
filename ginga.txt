@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 06:31:08
+ACTUALIZADO|2026-12-08 06:35:40
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Un camión y una combi chocaron en la ruta 226: al menos 15 heridos
-DETALLE1|El incidente ocurrió a última hora de este lunes a la altura del kilómetro 104
+DETALLE1|El incidente ocurrió a última hora de este lunes a la altura del kilómetro 104; al parecer, se habría desprendido el acoplado del rodado de mayor porte y eso provocó la colisión
 FUENTE1|La Nacion
-NOTICIA2|La fiesta de 15 de la hija de Mauro Zárate y Natalie Weber: la emoción del jugador y los fam...
-DETALLE2|Mía vivió una jornada de ensueño rodeado de amigos y seres queridos; el registro en redes por parte de la modelo y el exjugador de fútbol; los detalles en la nota
+NOTICIA2|Cine catástrofe
+DETALLE2|
 FUENTE2|La Nacion
-NOTICIA3|Sebastián Graviotto realizó un descargo tras las críticas por faltar al acto de su hijo y ge...
-DETALLE3|El instructor de esquí y exmarido de Juana Repetto acudió a sus redes sociales para hacer catarsis sobre lo sucedido y dar su opinión al respecto; los detalles en la nota
+NOTICIA3|Se cerró el agujero de la capa de ozono de 2026: era el tercero más grande jamás registrado
+DETALLE3|Con una superficie equivalente a casi dos veces la Antártida, el fenómeno desapareció de forma abrupta el último sábado; según el programa espacial europeo Copernicus, pese a su enorme extensión, tuvo poca profundidad y confirma señales de recuperación
 FUENTE3|La Nacion
-NOTICIA4|El proyecto de Brad Pitt en África: creó un refugio de siete hectáreas que hoy resguarda a e...
-DETALLE4|El actor respaldó la iniciativa mediante su fundación y permitió ampliar las instalaciones destinadas a la protección de felinos en Namibia; descubrí los detalles
+NOTICIA4|La fiesta de 15 de la hija de Mauro Zárate y Natalie Weber: la emoción del jugador y los fam...
+DETALLE4|Mía vivió una jornada de ensueño rodeado de amigos y seres queridos; el registro en redes por parte de la modelo y el exjugador de fútbol; los detalles en la nota
 FUENTE4|La Nacion
-NOTICIA5|Ed Sheeran compró tierras agrícolas, construyó un estanque y plantó más de 14.000 árboles pa...
-DETALLE5|En el condado de Suffolk, el músico reconvirtió campos linderos a su propiedad en un proyecto de reasilvestramiento con lagunas y praderas nativas para recuperar la biodiversidad y compensar su daño al medio ambiente; los detalles en la nota
+NOTICIA5|Sebastián Graviotto realizó un descargo tras las críticas por faltar al acto de su hijo y ge...
+DETALLE5|El instructor de esquí y exmarido de Juana Repetto acudió a sus redes sociales para hacer catarsis sobre lo sucedido y dar su opinión al respecto; los detalles en la nota
 FUENTE5|La Nacion
-NOTICIA6|Valentín Yankelevich le dedicó un emotivo mensaje a su abuelo Gustavo: “Me diste lo que más ...
-DETALLE6|El hijo de Romina Yan compartió una fotografía familiar por el cumpleaños número 77 del reconocido productor; el mensaje resalta el rol crucial del empresario en su historia personal
+NOTICIA6|El proyecto de Brad Pitt en África: creó un refugio de siete hectáreas que hoy resguarda a e...
+DETALLE6|El actor respaldó la iniciativa mediante su fundación y permitió ampliar las instalaciones destinadas a la protección de felinos en Namibia; descubrí los detalles
 FUENTE6|La Nacion
-NOTICIA7|Subastas de propiedades en diciembre: qué sale a remate, con qué precio base y cómo ofertar
-DETALLE7|Hay desde terrenos y casas hasta instalaciones industriales a lo largo del país
+NOTICIA7|Ed Sheeran compró tierras agrícolas, construyó un estanque y plantó más de 14.000 árboles pa...
+DETALLE7|En el condado de Suffolk, el músico reconvirtió campos linderos a su propiedad en un proyecto de reasilvestramiento con lagunas y praderas nativas para recuperar la biodiversidad y compensar su daño al medio ambiente; los detalles en la nota
 FUENTE7|La Nacion
-NOTICIA8|Mariano Martínez cumplió 48 años y lo celebró desde la pileta: las fotos de un festejo bajo ...
-DETALLE8|El actor recibió su cumpleaños en una pileta, junto a su novia e hija; su emotivo posteo en Instagram
+NOTICIA8|Valentín Yankelevich le dedicó un emotivo mensaje a su abuelo Gustavo: “Me diste lo que más ...
+DETALLE8|El hijo de Romina Yan compartió una fotografía familiar por el cumpleaños número 77 del reconocido productor; el mensaje resalta el rol crucial del empresario en su historia personal
 FUENTE8|La Nacion
-NOTICIA9|Adiós para siempre a los baños blancos: los azulejos color pastel de los años 50 vuelven a s...
-DETALLE9|De cara a la próxima temporada, el diseño de interiores abandona la frialdad de los ambientes monocromáticos y estandarizados para recuperar el optimismo visual de los revestimientos en tonos pastel
+NOTICIA9|Subastas de propiedades en diciembre: qué sale a remate, con qué precio base y cómo ofertar
+DETALLE9|Hay desde terrenos y casas hasta instalaciones industriales a lo largo del país
 FUENTE9|La Nacion
-NOTICIA10|Horacio Pagani estalló en vivo por un comentario y tuvieron que agarrarlo para que se sentara
-DETALLE10|El periodista se enojó con un colega sobre qué es informar y qué no; el video se viralizó rápidamente
+NOTICIA10|Mariano Martínez cumplió 48 años y lo celebró desde la pileta: las fotos de un festejo bajo ...
+DETALLE10|El actor recibió su cumpleaños en una pileta, junto a su novia e hija; su emotivo posteo en Instagram
 FUENTE10|La Nacion
-NOTICIA11|Víctor, adiestrador canino: “O al perro lo agarrás, lo sentás y en calma le das mimos, o ent...
-DETALLE11|El reconocido profesional reconoció que su postura puede generar “hate” en redes sociales, pero advirtió que es la única forma correcta de hacerlo
+NOTICIA11|Adiós para siempre a los baños blancos: los azulejos color pastel de los años 50 vuelven a s...
+DETALLE11|De cara a la próxima temporada, el diseño de interiores abandona la frialdad de los ambientes monocromáticos y estandarizados para recuperar el optimismo visual de los revestimientos en tonos pastel
 FUENTE11|La Nacion
-NOTICIA12|Rescataron a un zorro que llevaba más de un día atrapado en el fondo de una balsa de agua
-DETALLE12|El animal no podía salir por sus propios medios debido a la profundidad y las paredes de la instalación; bomberos emplearon un bote inflable para sacarlo y liberarlo a salvo
+NOTICIA12|Horacio Pagani estalló en vivo por un comentario y tuvieron que agarrarlo para que se sentara
+DETALLE12|El periodista se enojó con un colega sobre qué es informar y qué no; el video se viralizó rápidamente
 FUENTE12|La Nacion
-NOTICIA13|La NASA reveló asombrosas imágenes tomadas por el telescopio Nancy Grace Roman
-DETALLE13|El nuevo telescopio fue lanzado en agosto; estudiará la energía oscura, la materia oscura y los planetas fuera de nuestro sistema solar
+NOTICIA13|Víctor, adiestrador canino: “O al perro lo agarrás, lo sentás y en calma le das mimos, o ent...
+DETALLE13|El reconocido profesional reconoció que su postura puede generar “hate” en redes sociales, pero advirtió que es la única forma correcta de hacerlo
 FUENTE13|La Nacion
-NOTICIA14|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE14|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA14|Rescataron a un zorro que llevaba más de un día atrapado en el fondo de una balsa de agua
+DETALLE14|El animal no podía salir por sus propios medios debido a la profundidad y las paredes de la instalación; bomberos emplearon un bote inflable para sacarlo y liberarlo a salvo
 FUENTE14|La Nacion
-NOTICIA15|Monna Antonópulos: su debut literario, los recuerdos de su infancia y la familia que formó c...
-DETALLE15|Tras un año de intensa actividad actoral, presentó La niña orquesta, su primera novela; en diálogo con LA NACION, habló de la maternidad, su relación de pareja y sus próximos proyectos
+NOTICIA15|La NASA reveló asombrosas imágenes tomadas por el telescopio Nancy Grace Roman
+DETALLE15|El nuevo telescopio fue lanzado en agosto; estudiará la energía oscura, la materia oscura y los planetas fuera de nuestro sistema solar
 FUENTE15|La Nacion
-NOTICIA16|Nacho Elizalde: las renuncias que marcaron su camino, el vértigo del éxito y su apuesta por ...
-DETALLE16|El influencer, emprendedor y conductor conversó con LA NACION sobre el camino recorrido, su necesidad de “hacer” y los proyectos que lo tendrán como protagonista
+NOTICIA16|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE16|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE16|La Nacion
-NOTICIA17|El fósil que un paleontólogo sintió como “una descarga eléctrica”: así se descubrió una nuev...
-DETALLE17|Jeff Wilson Mantilla, investigador de la Universidad de Michigan, relató el instante en que el cráneo cayó en su mano durante los trabajos de extracción en un yacimiento de Karnataka, India. El hallazgo permitió identificar un ejemplar bautizado Gokakelys eos
-FUENTE17|Infobae Mundo
-NOTICIA18|Un alpinista alemán intentará escalar el Everest en invierno, solo y sin oxígeno suplementario
-DETALLE18|Jost Kobusch, montañista alemán de 34 años, apunta a la tercera semana de diciembre tras aclimatarse en Nepal, donde superó los 6.050 metros en el Lhotse Shar, según la empresa organizadora
-FUENTE18|Infobae Mundo
-NOTICIA19|¿Cómo terminás el año? Cuatro perfiles para descubrir qué tan bien están tus finanzas
-DETALLE19|
-FUENTE19|La Nacion
-NOTICIA20|El infierno está vacío
-DETALLE20|
-FUENTE20|La Nacion
+NOTICIA17|Monna Antonópulos: su debut literario, los recuerdos de su infancia y la familia que formó c...
+DETALLE17|Tras un año de intensa actividad actoral, presentó La niña orquesta, su primera novela; en diálogo con LA NACION, habló de la maternidad, su relación de pareja y sus próximos proyectos
+FUENTE17|La Nacion
+NOTICIA18|Nacho Elizalde: las renuncias que marcaron su camino, el vértigo del éxito y su apuesta por ...
+DETALLE18|El influencer, emprendedor y conductor conversó con LA NACION sobre el camino recorrido, su necesidad de “hacer” y los proyectos que lo tendrán como protagonista
+FUENTE18|La Nacion
+NOTICIA19|Un alpinista alemán intentará escalar el Everest en invierno, solo y sin oxígeno suplementario
+DETALLE19|Jost Kobusch, montañista alemán de 34 años, apunta a la tercera semana de diciembre tras aclimatarse en Nepal, donde superó los 6.050 metros en el Lhotse Shar, según la empresa organizadora
+FUENTE19|Infobae Mundo
+NOTICIA20|El fósil que un paleontólogo sintió como “una descarga eléctrica”: así se descubrió una nuev...
+DETALLE20|Jeff Wilson Mantilla, investigador de la Universidad de Michigan, relató el instante en que el cráneo cayó en su mano durante los trabajos de extracción en un yacimiento de Karnataka, India. El hallazgo permitió identificar un ejemplar bautizado Gokakelys eos
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
