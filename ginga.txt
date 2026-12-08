@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 09:05:36
+ACTUALIZADO|2026-12-08 09:10:48
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Cinco amigos salieron a pescar en Córdoba por unas horas pero no volvieron por tres días: op...
 DETALLE1|Después de varias horas de intensa búsqueda, a primera hora de este martes dos de los seis hombres fueron hallados en buen estado de salud, confirmaron a LA NACION; ellos se separaron del resto del grupo para pedir ayuda
 FUENTE1|La Nacion
-NOTICIA2|Paritaria: cuánto gana el personal de las Fuerzas Armadas Argentinas en diciembre de 2026 co...
-DETALLE2|Las distintas categorías reciben un nuevo incremento este mes; cuáles son las cifras exactas para cada cargo jerárquico
+NOTICIA2|Extraño episodio en la casa de Jorge Fernández Díaz
+DETALLE2|Este sábado uno o más desconocidos irrumpieron en el departamento del periodista ubicado en la ciudad de Buenos Aires
 FUENTE2|La Nacion
-NOTICIA3|Oriana Sabatini se hizo un radical cambio de look e impactó a sus seguidores
-DETALLE3|La cantante pasó por la peluquería para decirle adiós al cabello negro; su estilista mostró todo el proceso de transformación y sorprendió a más de uno
+NOTICIA3|De una escuela rural de Misiones y un taller de Villa Soldati: dos argentinos competirán por...
+DETALLE3|Gabriela Büttner y Sebastián Muñoz quedaron entre los 50 finalistas del Global Teacher Prize, elegidos entre más de 20.000 postulantes de 125 países; en febrero se definirá en Dubái quién gana el millón de dólares
 FUENTE3|La Nacion
-NOTICIA4|La ultraderecha llegó al gobierno de una región de Alemania por primera vez desde el nazismo...
-DETALLE4|Ulrich Siegmund, candidato de Alternativa para Alemania (AfD), fue elegido ministro presidente de Sajonia-Anhalt en la segunda votación parlamentaria; el resultado representa un hito para la fuerza ultranacionalista y un nuevo revés para el canciller Friedrich Merz
+NOTICIA4|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE4|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
 FUENTE4|La Nacion
-NOTICIA5|Un camión y una combi chocaron en la ruta 226: al menos 15 heridos
-DETALLE5|El incidente ocurrió a última hora de este lunes a la altura del kilómetro 104; al parecer, se desprendió el acoplado del vehículo de mayor porte
+NOTICIA5|La ultraderecha llegó al gobierno de una región de Alemania por primera vez desde el nazismo...
+DETALLE5|Ulrich Siegmund fue elegido en la segunda votación parlamentaria; el resultado representa un hito para la fuerza ultranacionalista y un nuevo revés para el canciller Friedrich Merz
 FUENTE5|La Nacion
-NOTICIA6|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA6|Paritaria: cuánto gana el personal de las Fuerzas Armadas Argentinas en diciembre de 2026 co...
+DETALLE6|Las distintas categorías reciben un nuevo incremento este mes; cuáles son las cifras exactas para cada cargo jerárquico
 FUENTE6|La Nacion
-NOTICIA7|Polo: Los Pingüinos cumple 75 años de su conquista de Palermo con una historia que se remont...
-DETALLE7|Lo fundaron los siete Braun Menéndez, que no llegaron a obtener el Argentino pero vieron ganadora a la entidad nacida en la Casa Grande
+NOTICIA7|Oriana Sabatini se hizo un radical cambio de look e impactó a sus seguidores
+DETALLE7|La cantante pasó por la peluquería para decirle adiós al cabello negro; su estilista mostró todo el proceso de transformación y sorprendió a más de uno
 FUENTE7|La Nacion
-NOTICIA8|Extraño episodio en la casa de Jorge Fernández Díaz
-DETALLE8|Este sábado uno o más desconocidos irrumpieron en su departamento en la ciudad de Buenos Aires
+NOTICIA8|Un camión y una combi chocaron en la ruta 226: al menos 15 heridos
+DETALLE8|El incidente ocurrió a última hora de este lunes a la altura del kilómetro 104; al parecer, se desprendió el acoplado del vehículo de mayor porte
 FUENTE8|La Nacion
-NOTICIA9|Dibu Martínez reveló cómo maneja sus finanzas y dónde invierte su dinero: “Campos, hectáreas...
-DETALLE9|El arquero de la selección argentina detalló su estrategia patrimonial basada en el ahorro constante y la compra de activos inmobiliarios; prioriza la estabilidad a largo plazo sobre los lujos excesivos
+NOTICIA9|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE9|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE9|La Nacion
-NOTICIA10|Tragedia en Córdoba: un hombre murió tras ser atacado por un enjambre de abejas mientras des...
-DETALLE10|El hecho ocurrió ayer por la tarde en una zona suburbana de Porteña; la víctima es un empleado municipal de 60 años
+NOTICIA10|Polo: Los Pingüinos cumple 75 años de su conquista de Palermo con una historia que se remont...
+DETALLE10|Lo fundaron los siete Braun Menéndez, que no llegaron a obtener el Argentino pero vieron ganadora a la entidad nacida en la Casa Grande
 FUENTE10|La Nacion
-NOTICIA11|Se avecina una “semana cambiante”: después de los 33°C llegan las lluvias y tormentas
-DETALLE11|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
+NOTICIA11|Dibu Martínez reveló cómo maneja sus finanzas y dónde invierte su dinero: “Campos, hectáreas...
+DETALLE11|El arquero de la selección argentina detalló su estrategia patrimonial basada en el ahorro constante y la compra de activos inmobiliarios; prioriza la estabilidad a largo plazo sobre los lujos excesivos
 FUENTE11|La Nacion
-NOTICIA12|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE12|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+NOTICIA12|Tragedia en Córdoba: un hombre murió tras ser atacado por un enjambre de abejas mientras des...
+DETALLE12|El hecho ocurrió ayer por la tarde en una zona suburbana de Porteña; la víctima es un empleado municipal de 60 años
 FUENTE12|La Nacion
-NOTICIA13|El proyecto de ley que busca terminar con las detenciones migratorias del ICE y limitar facu...
-DETALLE13|La Melt ICE Act, de la demócrata Delia Ramirez, liberaría a los detenidos por el DHS y prohibiría usar fondos del ICE para arrestos migratorios civiles.
+NOTICIA13|Se avecina una “semana cambiante”: después de los 33°C llegan las lluvias y tormentas
+DETALLE13|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
 FUENTE13|La Nacion
-NOTICIA14|ICE en Florida: Doral podría terminar el acuerdo 287(g) a pesar de no ser “Ciudad Santuario”...
-DETALLE14|La Sección legal que permitiría a Doral poner fin a su acuerdo con el ICE. Un abogado de inmigración explica las herramientas disponibles para rescindir el convenio
+NOTICIA14|El proyecto de ley que busca terminar con las detenciones migratorias del ICE y limitar facu...
+DETALLE14|La Melt ICE Act, de la demócrata Delia Ramirez, liberaría a los detenidos por el DHS y prohibiría usar fondos del ICE para arrestos migratorios civiles.
 FUENTE14|La Nacion
-NOTICIA15|Las autoridades australianas detuvieron a un espía chino que trabajaba para el régimen de Be...
-DETALLE15|La Policía Federal sostuvo que el sospechoso recopiló datos sobre activistas hongkoneses, referentes religiosos y funcionarios en Sidney, tras una investigación iniciada al menos en agosto del año pasado por sus agentes
-FUENTE15|Infobae Mundo
-NOTICIA16|Pakistán bombardeó una provincia del suroeste de Afganistán y dijo haber matado a más de tre...
-DETALLE16|Islamabad sostiene que alcanzó un “complejo de planificación” de militantes y que murió un presunto enlace con la inteligencia india. Las autoridades afganas dicen que el blanco era un puesto de seguridad y que perdieron a tres efectivos
+NOTICIA15|ICE en Florida: Doral podría terminar el acuerdo 287(g) a pesar de no ser “Ciudad Santuario”...
+DETALLE15|La Sección legal que permitiría a Doral poner fin a su acuerdo con el ICE. Un abogado de inmigración explica las herramientas disponibles para rescindir el convenio
+FUENTE15|La Nacion
+NOTICIA16|Las autoridades australianas detuvieron a un espía chino que trabajaba para el régimen de Be...
+DETALLE16|La Policía Federal sostuvo que el sospechoso recopiló datos sobre activistas hongkoneses, referentes religiosos y funcionarios en Sidney, tras una investigación iniciada al menos en agosto del año pasado por sus agentes
 FUENTE16|Infobae Mundo
-NOTICIA17|La Justicia intervino el gremio de los trabajadores rurales e investiga a su jefe por admini...
-DETALLE17|Un fallo de la justicia federal de Tucumán ordenó apartar a José Voytenco de la Uatre; había elecciones previstas para la semana que viene
-FUENTE17|La Nacion
-NOTICIA18|Monna Antonópulos: su debut literario, los recuerdos de su infancia y la familia que formó c...
-DETALLE18|Tras un año de intensa actividad actoral, presentó La niña orquesta, su primera novela; en diálogo con LA NACION, habló de la maternidad, su relación de pareja y sus próximos proyectos
+NOTICIA17|Pakistán bombardeó una provincia del suroeste de Afganistán y dijo haber matado a más de tre...
+DETALLE17|Islamabad sostiene que alcanzó un “complejo de planificación” de militantes y que murió un presunto enlace con la inteligencia india. Las autoridades afganas dicen que el blanco era un puesto de seguridad y que perdieron a tres efectivos
+FUENTE17|Infobae Mundo
+NOTICIA18|La Justicia intervino el gremio de los trabajadores rurales e investiga a su jefe por admini...
+DETALLE18|Un fallo de la justicia federal de Tucumán ordenó apartar a José Voytenco de la Uatre; había elecciones previstas para la semana que viene
 FUENTE18|La Nacion
-NOTICIA19|“Julmys”: cómo es la tradición sueca que busca combatir el estrés navideño con rituales coti...
-DETALLE19|En el país escandinavo, velas, reuniones familiares y propuestas gastronómicas ordenan un período marcado por la oscuridad invernal y los compromisos de fin de año
-FUENTE19|Infobae Mundo
-NOTICIA20|Contrabando de chips de Nvidia a China: las redes buscan abastecerse en Europa ante el bloqu...
-DETALLE20|Las organizaciones clandestinas modificaron sus operaciones para eludir las sanciones estadounidenses, traficando semiconductores a través de países occidentales. Cómo funciona el circuito y qué trabajo extra requiere a los compradores
+NOTICIA19|Monna Antonópulos: su debut literario, los recuerdos de su infancia y la familia que formó c...
+DETALLE19|Tras un año de intensa actividad actoral, presentó La niña orquesta, su primera novela; en diálogo con LA NACION, habló de la maternidad, su relación de pareja y sus próximos proyectos
+FUENTE19|La Nacion
+NOTICIA20|“Julmys”: cómo es la tradición sueca que busca combatir el estrés navideño con rituales coti...
+DETALLE20|En el país escandinavo, velas, reuniones familiares y propuestas gastronómicas ordenan un período marcado por la oscuridad invernal y los compromisos de fin de año
 FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
