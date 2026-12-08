@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 09:45:53
+ACTUALIZADO|2026-12-08 09:50:46
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE1|La Nacion
-NOTICIA2|Calor y lluvias en AMBA: cuándo llegan las tormentas, qué zonas entran en alerta y cuándo vu...
-DETALLE2|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
-FUENTE2|La Nacion
-NOTICIA3|Franco Colapinto logró un buen rendimiento en la primera parte de los tests de la Fórmula 1 ...
-DETALLE3|El piloto argentino terminó cuarto en la tanda inicial de la jornada que se desarrolla en el trazado de Yas Marina, donde en principio giraron varios novatos
+NOTICIA1|Pakistán bombardeó una provincia del suroeste de Afganistán y dijo haber matado a más de tre...
+DETALLE1|Islamabad sostiene que alcanzó un “complejo de planificación” de militantes y que murió un presunto enlace con la inteligencia india. Las autoridades afganas dicen que el blanco era un puesto de seguridad y que perdieron a tres efectivos
+FUENTE1|Infobae Mundo
+NOTICIA2|Un partido de ultraderecha gobernará un estado alemán por primera vez desde la era nazi
+DETALLE2|Ulrich Siegmund, de Alternativa para Alemania, quedó al frente de Sajonia-Anhalt. Prometió una “ofensiva de deportación” y sacar a la región de la radiodifusión pública. Es un nuevo golpe para el gobierno de Friedrich Merz
+FUENTE2|Infobae Mundo
+NOTICIA3|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|AfD encabezará el primer gobierno regional de ultraderecha en Alemania desde la caída del na...
-DETALLE4|Ulrich Siegmund fue elegido en la segunda votación parlamentaria en Sajonia-Anhalt; el resultado representa un quiebre político para el país y un nuevo revés para el canciller Friedrich Merz
+NOTICIA4|Calor y lluvias en AMBA: cuándo llegan las tormentas, qué zonas entran en alerta y cuándo vu...
+DETALLE4|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
 FUENTE4|La Nacion
-NOTICIA5|Gaby Milito eliminó al Monterrey de Almeyda y Chivas va por el título que ganó por última ve...
-DETALLE5|La final a doble partido del Torneo Apertura de México la disputarán el equipo de Guadalajara y Cruz Azul, defensor del título
+NOTICIA5|Franco Colapinto logró un buen rendimiento en la primera parte de los tests de la Fórmula 1 ...
+DETALLE5|El piloto argentino terminó cuarto en la tanda inicial de la jornada que se desarrolla en el trazado de Yas Marina, donde en principio giraron varios novatos
 FUENTE5|La Nacion
-NOTICIA6|Tras una semana sin rastros, concentran la búsqueda en una nueva zona clave del cerro Calafate
-DETALLE6|La búsqueda de Romina Lezcano Díaz se concentra ahora en la ladera este del cerro, donde se sumaron un avión y rescatistas especializados
+NOTICIA6|AfD encabezará el primer gobierno regional de ultraderecha en Alemania desde la caída del na...
+DETALLE6|Ulrich Siegmund fue elegido en la segunda votación parlamentaria en Sajonia-Anhalt; el resultado representa un quiebre político para el país y un nuevo revés para el canciller Friedrich Merz
 FUENTE6|La Nacion
-NOTICIA7|Juegos gratis de la semana en Epic Games Store: cómo descargar los 3 títulos
-DETALLE7|La tienda digital renovó su catálogo con opciones sin costo para los usuarios; el proceso de obtención requiere pasos sencillos dentro de la plataforma
+NOTICIA7|Gaby Milito eliminó al Monterrey de Almeyda y Chivas va por el título que ganó por última ve...
+DETALLE7|La final a doble partido del Torneo Apertura de México la disputarán el equipo de Guadalajara y Cruz Azul, defensor del título
 FUENTE7|La Nacion
-NOTICIA8|La IA eligió a la mejor playa de Pinamar y por qué no es la que creés
-DETALLE8|Definir el lugar exacto para vacacionar en esta localidad costera de la provincia de Buenos Aires no es tarea sencilla; es por eso que la inteligencia artificial puede dar una ayuda concreta
+NOTICIA8|Tras una semana sin rastros, concentran la búsqueda en una nueva zona clave del cerro Calafate
+DETALLE8|La búsqueda de Romina Lezcano Díaz se concentra ahora en la ladera este del cerro, donde se sumaron un avión y rescatistas especializados
 FUENTE8|La Nacion
-NOTICIA9|Cómo echar a tu vecino del Wi-Fi sin cambiar la contraseña
-DETALLE9|Si alguien utiliza tu red sin permiso, podés bloquear su dispositivo desde la configuración del router
+NOTICIA9|Juegos gratis de la semana en Epic Games Store: cómo descargar los 3 títulos
+DETALLE9|La tienda digital renovó su catálogo con opciones sin costo para los usuarios; el proceso de obtención requiere pasos sencillos dentro de la plataforma
 FUENTE9|La Nacion
-NOTICIA10|Se avecina una “semana cambiante”: después de los 33°C llegan las lluvias y tormentas
-DETALLE10|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
+NOTICIA10|La IA eligió a la mejor playa de Pinamar y por qué no es la que creés
+DETALLE10|Definir el lugar exacto para vacacionar en esta localidad costera de la provincia de Buenos Aires no es tarea sencilla; es por eso que la inteligencia artificial puede dar una ayuda concreta
 FUENTE10|La Nacion
-NOTICIA11|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE11|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+NOTICIA11|Cómo echar a tu vecino del Wi-Fi sin cambiar la contraseña
+DETALLE11|Si alguien utiliza tu red sin permiso, podés bloquear su dispositivo desde la configuración del router
 FUENTE11|La Nacion
-NOTICIA12|El Gobierno apuntó contra Lula tras la cumbre del Mercosur: “Brasil nos quiere de rehenes”
-DETALLE12|El canciller Pablo Quirno se refirió también al futuro de la relación con Israel si sale Netanyahu y pidió acelerar la aprobación del proyecto de Soberanía Nacional
-FUENTE12|La Nacion
-NOTICIA13|Trabajo de Gendarmería y el Conicet: vieron una roca desprendida y encontraron restos fósile...
-DETALLE13|Efectivos de Gendarmería detectaron los materiales cerca de una estancia fueguina; resta definir su procedencia y antigüedad
+NOTICIA12|Brutal golpiza a la salida de un boliche en Santa Fe: le pegaron un ladrillazo en la cabeza ...
+DETALLE12|Un grupo le dio golpes de puño y dio patadas al salir del local Bora Bora en la madrugada de este lunes.La víctima, cuya identidad no trascendió, fue atendido en un centro de salud y dado de alta.
+FUENTE12|Clarin
+NOTICIA13|Se avecina una “semana cambiante”: después de los 33°C llegan las lluvias y tormentas
+DETALLE13|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
 FUENTE13|La Nacion
-NOTICIA14|La frase de Gabriel Rolón que invita a pensar cómo nos atraviesan el pasado y el futuro
-DETALLE14|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+NOTICIA14|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE14|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
 FUENTE14|La Nacion
-NOTICIA15|Cuánto ejercicio se recomienda para cuidar la salud mental, según Daniel López Rosetti
-DETALLE15|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+NOTICIA15|El Gobierno apuntó contra Lula tras la cumbre del Mercosur: “Brasil nos quiere de rehenes”
+DETALLE15|El canciller Pablo Quirno se refirió también al futuro de la relación con Israel si sale Netanyahu y pidió acelerar la aprobación del proyecto de Soberanía Nacional
 FUENTE15|La Nacion
-NOTICIA16|Parkinson: cómo reconocer una de sus primeras señales, según un especialista
-DETALLE16|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
+NOTICIA16|Trabajo de Gendarmería y el Conicet: vieron una roca desprendida y encontraron restos fósile...
+DETALLE16|Efectivos de Gendarmería detectaron los materiales cerca de una estancia fueguina; resta definir su procedencia y antigüedad
 FUENTE16|La Nacion
-NOTICIA17|Joseph Pilates, creador del método, relaciona los hábitos cotidianos con las dolencias físicas
-DETALLE17|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
-FUENTE17|La Nacion
-NOTICIA18|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE18|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA17|Nacho López, el vocero de la democracia, cumple 90 años
+DETALLE17|En plena dictadura, le hizo a Videla la recordada pregunta sobre los desaparecidos.Luego fue ejemplo de pluralismo y profesionalidad como vocero de Alfonsín.
+FUENTE17|Clarin
+NOTICIA18|La frase de Gabriel Rolón que invita a pensar cómo nos atraviesan el pasado y el futuro
+DETALLE18|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
 FUENTE18|La Nacion
-NOTICIA19|Cómo ser más feliz con los años: qué propone Arthur Brooks para la segunda mitad de la vida
-DETALLE19|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
+NOTICIA19|Cuánto ejercicio se recomienda para cuidar la salud mental, según Daniel López Rosetti
+DETALLE19|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
 FUENTE19|La Nacion
-NOTICIA20|Stefano Marconi Sgroi, el niño de 9 años que es fan de Colapinto y tiene el coeficiente inte...
-DETALLE20|Vive en Tolosa, La Plata, y en su visita a LN+ dejó en claro su amor por la mecánica automotriz; “Desde muy chiquito que tengo la idea de hacer un vehículo propio”, manifestó
+NOTICIA20|Parkinson: cómo reconocer una de sus primeras señales, según un especialista
+DETALLE20|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
