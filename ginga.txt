@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 19:35:36
+ACTUALIZADO|2026-12-08 19:40:45
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La advertencia del ICE a los inmigrantes con estatus irregular: “Los agentes los perseguirán...
-DETALLE1|El ICE lanzó una dura advertencia a los inmigrantes con estatus irregular y aseguró que sus agentes los perseguirán, arrestarán y deportarán de Estados Unidos
+NOTICIA1|Cena de Navidad: la receta para hacer la ensalada de pera asada y deslumbrar a tu familia
+DETALLE1|El calendario se aproxima al 24 y 25 de diciembre y las familias ya organizan el menú para la celebración religiosa; conocé esta opción fuera de lo común con la que enamorarás a todos
 FUENTE1|La Nacion
-NOTICIA2|“No se fabrica ni se puede comprar”: un hospital de niños de referencia necesita donantes de...
-DETALLE2|El Garrahan requiere aumentar sus reservas para atender la demanda sostenida ante la caída de donantes durante las fiestas de fin de año y el verano
+NOTICIA2|La advertencia del ICE a los inmigrantes con estatus irregular: “Los agentes los perseguirán...
+DETALLE2|El ICE lanzó una dura advertencia a los inmigrantes con estatus irregular y aseguró que sus agentes los perseguirán, arrestarán y deportarán de Estados Unidos
 FUENTE2|La Nacion
-NOTICIA3|Paredes y Merentiel quedaron en medio de una pelea en una panchería en San Martín
-DETALLE3|Los jugadores de Boca pararon a comer en un local y se vieron enfrascados en un altercado; el capitán xeneize indicó que se trató de un grupo de personas que “les faltó el respeto”
+NOTICIA3|“No se fabrica ni se puede comprar”: un hospital de niños de referencia necesita donantes de...
+DETALLE3|El Garrahan requiere aumentar sus reservas para atender la demanda sostenida ante la caída de donantes durante las fiestas de fin de año y el verano
 FUENTE3|La Nacion
-NOTICIA4|“Las puertas sí se abren”: tiene 25 años, no heredó un campo y busca que más jóvenes se anim...
-DETALLE4|Francisco Flores Iglesias es tucumano y produce maíz y sorgo en campos alquilados; desde marzo preside el Ateneo CRA y busca transmitirles a otros jóvenes que no es necesario tener tierras propias para dedicarse a la actividad agropecuaria
+NOTICIA4|Paredes y Merentiel quedaron en medio de una pelea en una panchería en San Martín
+DETALLE4|Los jugadores de Boca pararon a comer en un local y se vieron enfrascados en un altercado; el capitán xeneize indicó que se trató de un grupo de personas que “les faltó el respeto”
 FUENTE4|La Nacion
-NOTICIA5|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA5|“Las puertas sí se abren”: tiene 25 años, no heredó un campo y busca que más jóvenes se anim...
+DETALLE5|Francisco Flores Iglesias es tucumano y produce maíz y sorgo en campos alquilados; desde marzo preside el Ateneo CRA y busca transmitirles a otros jóvenes que no es necesario tener tierras propias para dedicarse a la actividad agropecuaria
 FUENTE5|La Nacion
-NOTICIA6|Champions League: Barcelona venció al City en un partidazo, Pochettino y Demichelis igualaro...
-DETALLE6|Se disputó en Europa la sexta fecha, la última del año, en una electrizante jornada con nueve partidos
+NOTICIA6|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|Quién era Romina, la turista hallada muerta en El Calafate tras desaparecer el 30 de noviembre
-DETALLE7|Tenía 38 años; su cuerpo fue encontrado en el cerro tras una caída desde un precipicio; la intensa búsqueda duró cinco jornadas
+NOTICIA7|Champions League: Barcelona venció al City en un partidazo, Pochettino y Demichelis igualaro...
+DETALLE7|Se disputó en Europa la sexta fecha, la última del año, en una electrizante jornada con nueve partidos
 FUENTE7|La Nacion
-NOTICIA8|Tras una semana sin rastros, hallaron muerta a la turista que estaba perdida en el cerro Cal...
-DETALLE8|La búsqueda de Romina Lezcano Díaz se concentró en la ladera este del cerro, donde se sumaron un avión y rescatistas especializados
+NOTICIA8|Quién era Romina, la turista hallada muerta en El Calafate tras desaparecer el 30 de noviembre
+DETALLE8|Tenía 38 años; su cuerpo fue encontrado en el cerro tras una caída desde un precipicio; la intensa búsqueda duró cinco jornadas
 FUENTE8|La Nacion
-NOTICIA9|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
-DETALLE9|Romina Lescano Díaz había sido vista por última vez el 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
+NOTICIA9|Tras una semana sin rastros, hallaron muerta a la turista que estaba perdida en el cerro Cal...
+DETALLE9|La búsqueda de Romina Lezcano Díaz se concentró en la ladera este del cerro, donde se sumaron un avión y rescatistas especializados
 FUENTE9|La Nacion
-NOTICIA10|Mariano Balbarrey, de la cerveza en un cuartito a un acuerdo inédito: “Es como conseguir la ...
-DETALLE10|El ingeniero santafesino creó un laboratorio de biotecnología que produce levaduras para bebidas fermentadas; logró una licencia internacional con uno de los centros científicos más prestigiosos del mundo en materia cervecera, TUM Weihenstephan, perteneciente a la Universidad Técnica de Múnich
+NOTICIA10|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
+DETALLE10|Romina Lescano Díaz había sido vista por última vez el 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
 FUENTE10|La Nacion
-NOTICIA11|Pink se divorcia de Carey Hart: una historia de amor de 25 años, varias crisis y una inesper...
-DETALLE11|La cantante y el expiloto de motocross decidieron ponerle punto final a su matrimonio después de casi 21 años
+NOTICIA11|Mariano Balbarrey, de la cerveza en un cuartito a un acuerdo inédito: “Es como conseguir la ...
+DETALLE11|El ingeniero santafesino creó un laboratorio de biotecnología que produce levaduras para bebidas fermentadas; logró una licencia internacional con uno de los centros científicos más prestigiosos del mundo en materia cervecera, TUM Weihenstephan, perteneciente a la Universidad Técnica de Múnich
 FUENTE11|La Nacion
-NOTICIA12|Cristina Koch y una experiencia inesperada en Artemis II: “Veíamos destellos azules cuando c...
-DETALLE12|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA12|Pink se divorcia de Carey Hart: una historia de amor de 25 años, varias crisis y una inesper...
+DETALLE12|La cantante y el expiloto de motocross decidieron ponerle punto final a su matrimonio después de casi 21 años
 FUENTE12|La Nacion
-NOTICIA13|Hipertensión: cómo detectarla a tiempo y qué hacer para controlarla, según un especialista
-DETALLE13|En LN+, Jorge Tartaglione sobre la prevalencia de la presión alta en la población adulta; subrayó que se trata de una patología que no suele presentar síntomas y requiere controles periódicos para prevenir riesgos cardiovasculares
+NOTICIA13|Cristina Koch y una experiencia inesperada en Artemis II: “Veíamos destellos azules cuando c...
+DETALLE13|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
 FUENTE13|La Nacion
-NOTICIA14|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
-DETALLE14|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
+NOTICIA14|Hipertensión: cómo detectarla a tiempo y qué hacer para controlarla, según un especialista
+DETALLE14|En LN+, Jorge Tartaglione sobre la prevalencia de la presión alta en la población adulta; subrayó que se trata de una patología que no suele presentar síntomas y requiere controles periódicos para prevenir riesgos cardiovasculares
 FUENTE14|La Nacion
-NOTICIA15|Lionel Scaloni volvió a Deportivo La Coruña, confesó su deseo de dirigirlo y evitó hablar de...
-DETALLE15|“Sería un sueño”, reconoció el entrenador, que tiene contrato con la AFA hasta 2030; fue recibido con una ovación
+NOTICIA15|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
+DETALLE15|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
 FUENTE15|La Nacion
-NOTICIA16|Cristiano Ronaldo estaba a punto de convertir, pero un compañero se anticipó, hizo el gol......
-DETALLE16|Una situación curiosa se dio en el triunfo de Al-Nassr sobre Al-Gharafa, por la Champions League asiática
+NOTICIA16|Lionel Scaloni volvió a Deportivo La Coruña, confesó su deseo de dirigirlo y evitó hablar de...
+DETALLE16|“Sería un sueño”, reconoció el entrenador, que tiene contrato con la AFA hasta 2030; fue recibido con una ovación
 FUENTE16|La Nacion
-NOTICIA17|Qué impacto tiene El Niño en la propagación del dengue
-DETALLE17|En LN+, Jorge Tartaglione advirtió que la combinación de lluvias, calor y acumulación de agua favorece la proliferación del mosquito que transmite la enfermedad; explicó los síntomas y las medidas de prevención que deben reforzarse
+NOTICIA17|Cristiano Ronaldo estaba a punto de convertir, pero un compañero se anticipó, hizo el gol......
+DETALLE17|Una situación curiosa se dio en el triunfo de Al-Nassr sobre Al-Gharafa, por la Champions League asiática
 FUENTE17|La Nacion
-NOTICIA18|Cómo ser más feliz con los años: qué propone Arthur Brooks para la segunda mitad de la vida
-DETALLE18|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
+NOTICIA18|Qué impacto tiene El Niño en la propagación del dengue
+DETALLE18|En LN+, Jorge Tartaglione advirtió que la combinación de lluvias, calor y acumulación de agua favorece la proliferación del mosquito que transmite la enfermedad; explicó los síntomas y las medidas de prevención que deben reforzarse
 FUENTE18|La Nacion
-NOTICIA19|Escándalo: detuvieron al jefe de una comisaría y a un sargento e investigan si participaban ...
-DETALLE19|La dependencia policial de La Eduvigis, en Chaco, quedó intervenida tras el resonante caso; detectaron irregularidades en las marcas y señales de los animales
+NOTICIA19|Cómo ser más feliz con los años: qué propone Arthur Brooks para la segunda mitad de la vida
+DETALLE19|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
 FUENTE19|La Nacion
-NOTICIA20|Tras el desplante de Karina Milei, el Presidente invitó a la agrupación militante que respon...
-DETALLE20|El Presidente les pidió a los referentes de Las Fuerzas del Cielo que movilicen a sus seguidores para el evento de mañana; el sábado habían sido marginados del encuentro de la Juventud de LLA en Rosario
+NOTICIA20|Escándalo: detuvieron al jefe de una comisaría y a un sargento e investigan si participaban ...
+DETALLE20|La dependencia policial de La Eduvigis, en Chaco, quedó intervenida tras el resonante caso; detectaron irregularidades en las marcas y señales de los animales
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
