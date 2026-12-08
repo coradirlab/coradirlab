@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 00:45:45
+ACTUALIZADO|2026-12-08 00:50:46
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Artesanos, costumbres y mitos de una tradición que nació entre el fuego y el acero
@@ -21,47 +21,47 @@ FUENTE5|La Nacion
 NOTICIA6|Australia, una política exterior multilateral y resiliente
 DETALLE6|El país está consciente de que opera en un mundo cada vez menos estable
 FUENTE6|La Nacion
-NOTICIA7|No necesitamos jueces amigos, sino jueces justos
-DETALLE7|Las ternas y los acuerdos pueden cumplir los requisitos legales, pero producir resultados institucionalmente deplorables si los criterios son la afinidad, la obediencia o la gratitud
-FUENTE7|La Nacion
-NOTICIA8|La disyuntiva entre negacionismo y voluntarismo complica la crisis ambiental
-DETALLE8|Más allá de la discusión, subsiste una necesidad insoslayable: avanzar en medidas de adaptación a las consecuencias del cambio climático
-FUENTE8|La Nacion
-NOTICIA9|Otra situación de bullying, y seguimos llegando tarde
-DETALLE9|El reciente suicidio de una adolescente que había pedido ayuda ante situaciones de acoso escolar nos obliga a pensar, más allá de este caso, qué pasa cuando un chico se anima a pedir ayuda. No alcanza con indignarnos si no asumimos la responsabilidad de educar para prevenirlo e intervenir a tiempo
-FUENTE9|La Nacion
-NOTICIA10|Cartas de lectores: Pagar la fiesta, no frustrar a los menores, acceso oriental
-DETALLE10|
-FUENTE10|La Nacion
-NOTICIA11|España cambia de rumbo
-DETALLE11|
-FUENTE11|La Nacion
-NOTICIA12|Costa Rica: el país feliz que atrae a cada vez más turistas con aguas turquesas y avistajes ...
-DETALLE12|
-FUENTE12|La Nacion
-NOTICIA13|¿Al Presidente le alcanza con la ambulancia de Bullrich y el frente anti-Milei?
-DETALLE13|Sin una alternativa moderna, racional, creíble y popular, el mileísmo tiene mejores chances
-FUENTE13|La Nacion
-NOTICIA14|Hay alerta naranja y amarilla por tormentas para este martes 8 de diciembre: las provincias ...
-DETALLE14|El SMN informó que se esperan importantes lluvias en varias provincias del país; en el AMBA la máxima será de 19 °C
-FUENTE14|La Nacion
-NOTICIA15|Las casas del elenco de Friends: cómo son y cuánto valen hoy las propiedades de los seis pro...
-DETALLE15|De mansiones con vistas al océano Pacífico a un rancho de más de 400 hectáreas y una residencia en Manhattan que desató una polémica entre los vecinos: las inversiones inmobiliarias de los actores de la icónica serie
-FUENTE15|La Nacion
-NOTICIA16|De Europa a Buenos Aires: la transformación de un departamento antiguo en una casa con ident...
-DETALLE16|Con una reforma a distancia y el desafío de recuperar el encanto original, el estudio Guillermina Frangi transformó un antiguo departamento del Pasaje Anasagasti en un lugar único
-FUENTE16|La Nacion
-NOTICIA17|Federico Lauría: construyó un gigante del entretenimiento a partir de la libertad creativa y...
-DETALLE17|
+NOTICIA7|Clima hoy en Punta Lara, Buenos Aires: el pronóstico del tiempo para este martes 8 diciembre...
+DETALLE7|El SMN anticipa para este martes temperaturas entre 18°C y 26°C.El pronóstico extendido durante la jornada. ¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvias?
+FUENTE7|Clarin
+NOTICIA8|Clima hoy en Maracaibo, Venezuela: el pronóstico del tiempo para este martes 8 diciembre de ...
+DETALLE8|El pronóstico extendido durante la jornada.¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvias?
+FUENTE8|Clarin
+NOTICIA9|Clima hoy en Maracay, Venezuela: el pronóstico del tiempo para este martes 8 diciembre de 2026
+DETALLE9|El pronóstico extendido durante la jornada.¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvias?
+FUENTE9|Clarin
+NOTICIA10|Clima hoy en Valencia, Carabobo, Venezuela: el pronóstico del tiempo para este martes 8 dici...
+DETALLE10|El pronóstico extendido durante la jornada.¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvias?
+FUENTE10|Clarin
+NOTICIA11|Clima hoy en Barquisimeto, Venezuela: el pronóstico del tiempo para este martes 8 diciembre ...
+DETALLE11|El pronóstico extendido durante la jornada.¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvias?
+FUENTE11|Clarin
+NOTICIA12|Clima hoy en Caracas, Venezuela: el pronóstico del tiempo para este martes 8 diciembre de 2026
+DETALLE12|El pronóstico extendido durante la jornada.¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvias?
+FUENTE12|Clarin
+NOTICIA13|Clima hoy en Ciudad Guayana, Venezuela: el pronóstico del tiempo para este martes 8 diciembr...
+DETALLE13|El pronóstico extendido durante la jornada.¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvias?
+FUENTE13|Clarin
+NOTICIA14|Clima hoy en Montevideo, Uruguay: el pronóstico del tiempo para este martes 8 diciembre de 2026
+DETALLE14|El pronóstico extendido durante la jornada.¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvias?
+FUENTE14|Clarin
+NOTICIA15|Clima hoy en Lima, Perú: el pronóstico del tiempo para este martes 8 diciembre de 2026
+DETALLE15|El pronóstico extendido durante la jornada.¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvias?
+FUENTE15|Clarin
+NOTICIA16|Clima hoy en Santo Domingo, República Dominicana: el pronóstico del tiempo para este martes ...
+DETALLE16|El pronóstico extendido durante la jornada.¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvias?
+FUENTE16|Clarin
+NOTICIA17|No necesitamos jueces amigos, sino jueces justos
+DETALLE17|Las ternas y los acuerdos pueden cumplir los requisitos legales, pero producir resultados institucionalmente deplorables si los criterios son la afinidad, la obediencia o la gratitud
 FUENTE17|La Nacion
-NOTICIA18|La FIFA inhibió a San Lorenzo y no podrá incorporar jugadores en el mercado de pases
-DETALLE18|La medida estaría relacionada con una deuda millonaria que El Ciclón mantiene desde 2025 con el defensor colombiano Nicolás Hernández
+NOTICIA18|La disyuntiva entre negacionismo y voluntarismo complica la crisis ambiental
+DETALLE18|Más allá de la discusión, subsiste una necesidad insoslayable: avanzar en medidas de adaptación a las consecuencias del cambio climático
 FUENTE18|La Nacion
-NOTICIA19|Trabajaba doble turno para que su esposa pudiera estudiar, pero ella se enamoró de un reclus...
-DETALLE19|El hombre había abandonado la universidad para sostener económicamente a su familia.Una serie de mensajes y fotografías le permitió descubrir la mujer.
-FUENTE19|Clarin
-NOTICIA20|Directivo de Nvidia contradice a Jensen Huang sobre ventas a Megaspeed
-DETALLE20|El responsable legal de Nvidia contradice a su CEO sobre el cese de ventas a Megaspeed, implicada en espionaje, según audiencias en el Congreso.Tim Teter afirma haber advertido a Jensen Huang sobre la suspensión en octubre, discrepando con fechas dadas por autoridades estadounidenses.
-FUENTE20|Clarin
+NOTICIA19|Otra situación de bullying, y seguimos llegando tarde
+DETALLE19|El reciente suicidio de una adolescente que había pedido ayuda ante situaciones de acoso escolar nos obliga a pensar, más allá de este caso, qué pasa cuando un chico se anima a pedir ayuda. No alcanza con indignarnos si no asumimos la responsabilidad de educar para prevenirlo e intervenir a tiempo
+FUENTE19|La Nacion
+NOTICIA20|Cartas de lectores: Pagar la fiesta, no frustrar a los menores, acceso oriental
+DETALLE20|
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
