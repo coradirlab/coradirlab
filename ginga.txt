@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 10:31:06
+ACTUALIZADO|2026-12-08 10:35:36
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Se avecina una “semana cambiante”: después de los 33°C llegan las lluvias y tormentas
-DETALLE1|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
+NOTICIA1|La Justicia intervino el gremio de los trabajadores rurales e investiga a su jefe por admini...
+DETALLE1|Un fallo de la justicia federal de Tucumán ordenó apartar a José Voytenco de la Uatre; había elecciones previstas para la semana que viene
 FUENTE1|La Nacion
-NOTICIA2|Calor y lluvias en AMBA: cuándo llegan las tormentas, qué zonas entran en alerta y cuándo vu...
-DETALLE2|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
+NOTICIA2|Breve historia de la mesa de luz: del comienzo funcional a su lugar actual de verdadero faro...
+DETALLE2|El pequeño mueble junto a la cama nació en Europa medieval con la misión de esconder el orinal y se transformó entre los siglos XVII y el XIX
 FUENTE2|La Nacion
-NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE3|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+NOTICIA3|No siempre llega sin aviso: revelan qué síntomas anteceden a un paro cardíaco y por qué suel...
+DETALLE3|Un estudio publicado en Circulation analizó los testimonios de sobrevivientes tras el alta hospitalaria y reveló que la mayoría subestima los síntomas previos o intenta ir por sus propios medios a una guardia
 FUENTE3|La Nacion
-NOTICIA4|Caminaba por unas escaleras de Mar del Plata, perdió el equilibrio, se cayó y murió
-DETALLE4|La mujer de 80 años estaba paseando en las inmediaciones de la denominada Banquina de los Pescadores
+NOTICIA4|Se avecina una “semana cambiante”: después de los 33°C llegan las lluvias y tormentas
+DETALLE4|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
 FUENTE4|La Nacion
-NOTICIA5|Un camión y una combi chocaron en la ruta 226: al menos 20 heridos
-DETALLE5|El incidente ocurrió a última hora de este lunes a la altura del kilómetro 104; al parecer, se desprendió el acoplado del vehículo de mayor porte; una de las víctimas permanece internada en terapia intensiva, en tanto que las otras se encuentran estables
+NOTICIA5|Calor y lluvias en AMBA: cuándo llegan las tormentas, qué zonas entran en alerta y cuándo vu...
+DETALLE5|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
 FUENTE5|La Nacion
-NOTICIA6|AfD encabezará el primer gobierno regional de ultraderecha en Alemania desde la caída del na...
-DETALLE6|Ulrich Siegmund fue elegido en la segunda votación parlamentaria en Sajonia-Anhalt; el resultado representa un quiebre político para el país y un nuevo revés para el canciller Friedrich Merz
+NOTICIA6|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE6|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
 FUENTE6|La Nacion
-NOTICIA7|Calendario escolar: cuándo empiezan las clases en Córdoba 2027
-DETALLE7|El ministerio de Educación provincial confirmó las fechas de inicio, finalización y vacaciones de invierno
+NOTICIA7|Caminaba por unas escaleras de Mar del Plata, perdió el equilibrio, se cayó y murió
+DETALLE7|La mujer de 80 años estaba paseando en las inmediaciones de la denominada Banquina de los Pescadores
 FUENTE7|La Nacion
-NOTICIA8|Un partido de ultraderecha gobernará un estado alemán por primera vez desde la era nazi
-DETALLE8|Ulrich Siegmund, de Alternativa para Alemania, quedó al frente de Sajonia-Anhalt. Prometió una “ofensiva de deportación” y sacar a la región de la radiodifusión pública. Es un nuevo golpe para el gobierno de Friedrich Merz
-FUENTE8|Infobae Mundo
-NOTICIA9|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE9|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA8|Un camión y una combi chocaron en la ruta 226: al menos 20 heridos
+DETALLE8|El incidente ocurrió a última hora de este lunes a la altura del kilómetro 104; al parecer, se desprendió el acoplado del vehículo de mayor porte; una de las víctimas permanece internada en terapia intensiva, en tanto que las otras se encuentran estables
+FUENTE8|La Nacion
+NOTICIA9|AfD encabezará el primer gobierno regional de ultraderecha en Alemania desde la caída del na...
+DETALLE9|Ulrich Siegmund fue elegido en la segunda votación parlamentaria en Sajonia-Anhalt; el resultado representa un quiebre político para el país y un nuevo revés para el canciller Friedrich Merz
 FUENTE9|La Nacion
-NOTICIA10|La última noche de Los Redondos: la entrevista de 6 horas, lo que dijo el Indio y la llegada...
-DETALLE10|En Una noche de cristal, biodrama protagonizado por los periodistas Martín Correa, Humphrey Inzillo y Pablo Marchetti, se podrá escuchar una conversación histórica entre el Indio, Skay y Poli ocurrida 25 años atrás
+NOTICIA10|Calendario escolar: cuándo empiezan las clases en Córdoba 2027
+DETALLE10|El ministerio de Educación provincial confirmó las fechas de inicio, finalización y vacaciones de invierno
 FUENTE10|La Nacion
-NOTICIA11|La Justicia intervino el gremio de los trabajadores rurales e investiga a su jefe por admini...
-DETALLE11|Un fallo de la justicia federal de Tucumán ordenó apartar a José Voytenco de la Uatre; había elecciones previstas para la semana que viene
-FUENTE11|La Nacion
-NOTICIA12|Las Next Gen ATP Finals: el torneo que presenta al futuro del tenis y tiene un reglamento in...
-DETALLE12|Desde este miércoles, en Italia, comenzará el certamen que reúne a los mejores Sub 20 del tour; Chela y Monachesi, la presencia argentina como entrenadores del estadounidense Blanch
+NOTICIA11|Un partido de ultraderecha gobernará un estado alemán por primera vez desde la era nazi
+DETALLE11|Ulrich Siegmund, de Alternativa para Alemania, quedó al frente de Sajonia-Anhalt. Prometió una “ofensiva de deportación” y sacar a la región de la radiodifusión pública. Es un nuevo golpe para el gobierno de Friedrich Merz
+FUENTE11|Infobae Mundo
+NOTICIA12|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE12|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE12|La Nacion
-NOTICIA13|Karina Milei levanta el perfil y se muestra como complemento de su hermano
-DETALLE13|La secretaria general visita empresas y busca mostrar un rol “productivista” en medio de las turbulencias económicas; el ida y vuelta con Moria Casán y el rechazo a la Revista Gente
+NOTICIA13|La última noche de Los Redondos: la entrevista de 6 horas, lo que dijo el Indio y la llegada...
+DETALLE13|En Una noche de cristal, biodrama protagonizado por los periodistas Martín Correa, Humphrey Inzillo y Pablo Marchetti, se podrá escuchar una conversación histórica entre el Indio, Skay y Poli ocurrida 25 años atrás
 FUENTE13|La Nacion
-NOTICIA14|El Gobierno apuntó contra Lula tras la cumbre del Mercosur: “Brasil nos quiere de rehenes”
-DETALLE14|El canciller Pablo Quirno se refirió también al futuro de la relación con Israel si sale Netanyahu y pidió acelerar la aprobación del proyecto de Soberanía Nacional
+NOTICIA14|Las Next Gen ATP Finals: el torneo que presenta al futuro del tenis y tiene un reglamento in...
+DETALLE14|Desde este miércoles, en Italia, comenzará el certamen que reúne a los mejores Sub 20 del tour; Chela y Monachesi, la presencia argentina como entrenadores del estadounidense Blanch
 FUENTE14|La Nacion
-NOTICIA15|Revelan detalles del reencuentro entre Griselda Siciliani y Luciano Castro a casi un año de ...
-DETALLE15|Los actores asistieron al casamiento de Estaban Lamothe y Débora Nishimoto, y Paula Varela contó en Intrusos (América TV) cómo habría sido su interacción
+NOTICIA15|Karina Milei levanta el perfil y se muestra como complemento de su hermano
+DETALLE15|La secretaria general visita empresas y busca mostrar un rol “productivista” en medio de las turbulencias económicas; el ida y vuelta con Moria Casán y el rechazo a la Revista Gente
 FUENTE15|La Nacion
-NOTICIA16|Detectan $1241 millones “de origen incierto” de la empresa acusada de lavar dinero de las au...
-DETALLE16|La cifra surge de la diferencia entre el aporte de capital que declaró Real Central en 2024 y lo declarado por sus socios en ARCA; se trata de la firma que figura como dueña de las quintas de Pilar
+NOTICIA16|El Gobierno apuntó contra Lula tras la cumbre del Mercosur: “Brasil nos quiere de rehenes”
+DETALLE16|El canciller Pablo Quirno se refirió también al futuro de la relación con Israel si sale Netanyahu y pidió acelerar la aprobación del proyecto de Soberanía Nacional
 FUENTE16|La Nacion
-NOTICIA17|River, de la final del Apertura a la del Clausura: una vorágine que se llevó puesta a técnic...
-DETALLE17|Dos cambios de entrenador y una profunda transformación del plantel mediaron entre la definición perdida ante Belgrano y la que le espera frente a Rosario Central
+NOTICIA17|Revelan detalles del reencuentro entre Griselda Siciliani y Luciano Castro a casi un año de ...
+DETALLE17|Los actores asistieron al casamiento de Estaban Lamothe y Débora Nishimoto, y Paula Varela contó en Intrusos (América TV) cómo habría sido su interacción
 FUENTE17|La Nacion
-NOTICIA18|Qué impacto tiene El Niño en la propagación del dengue
-DETALLE18|En LN+, Jorge Tartaglione advirtió que la combinación de lluvias, calor y acumulación de agua favorece la proliferación del mosquito que transmite la enfermedad; explicó los síntomas y las medidas de prevención que deben reforzarse
+NOTICIA18|Detectan $1241 millones “de origen incierto” de la empresa acusada de lavar dinero de las au...
+DETALLE18|La cifra surge de la diferencia entre el aporte de capital que declaró Real Central en 2024 y lo declarado por sus socios en ARCA; se trata de la firma que figura como dueña de las quintas de Pilar
 FUENTE18|La Nacion
-NOTICIA19|River y Rosario Central jugarán la final del Torneo Clausura: día, sede y todo lo que hay qu...
-DETALLE19|El Millonario goleó a Independiente y el Canalla eliminó a Boca para avanzar al partido decisivo del certamen. La definición será el próximo sábado en La Plata y otorgará un lugar en la Copa Libertadores 2027
+NOTICIA19|River, de la final del Apertura a la del Clausura: una vorágine que se llevó puesta a técnic...
+DETALLE19|Dos cambios de entrenador y una profunda transformación del plantel mediaron entre la definición perdida ante Belgrano y la que le espera frente a Rosario Central
 FUENTE19|La Nacion
-NOTICIA20|Pakistán bombardeó una provincia del suroeste de Afganistán y dijo haber matado a más de tre...
-DETALLE20|Islamabad sostiene que alcanzó un “complejo de planificación” de militantes y que murió un presunto enlace con la inteligencia india. Las autoridades afganas dicen que el blanco era un puesto de seguridad y que perdieron a tres efectivos
-FUENTE20|Infobae Mundo
+NOTICIA20|Qué impacto tiene El Niño en la propagación del dengue
+DETALLE20|En LN+, Jorge Tartaglione advirtió que la combinación de lluvias, calor y acumulación de agua favorece la proliferación del mosquito que transmite la enfermedad; explicó los síntomas y las medidas de prevención que deben reforzarse
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
