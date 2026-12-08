@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 08:25:36
+ACTUALIZADO|2026-12-08 08:29:57
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Contrabando de chips de Nvidia a China: las redes buscan abastecerse en Europa ante el bloqu...
-DETALLE1|Las organizaciones clandestinas modificaron sus operaciones para eludir las sanciones estadounidenses, traficando semiconductores a través de países occidentales. Cómo funciona el circuito y qué trabajo extra requiere a los compradores
+NOTICIA1|“Julmys”: cómo es la tradición sueca que busca combatir el estrés navideño con rituales coti...
+DETALLE1|En el país escandinavo, velas, reuniones familiares y propuestas gastronómicas ordenan un período marcado por la oscuridad invernal y los compromisos de fin de año
 FUENTE1|Infobae Mundo
-NOTICIA2|Por qué se celebra hoy el Día de la Inmaculada Concepción de María y qué oración rezar para ...
-DETALLE2|Esta jornada religiosa también se asocia con una tradición familiar, el armado del árbol de Navidad, costumbre que suele realizarse durante este día
+NOTICIA2|Dibu Martínez reveló cómo maneja sus finanzas y dónde invierte su dinero: “Campos, hectáreas...
+DETALLE2|El arquero de la selección argentina detalló su estrategia patrimonial basada en el ahorro constante y la compra de activos inmobiliarios; prioriza la estabilidad a largo plazo sobre los lujos excesivos
 FUENTE2|La Nacion
-NOTICIA3|Seis amigos salieron a pescar en Córdoba y no volvieron: no se sabe nada de ellos desde el s...
-DETALLE3|Fue la mujer de uno de ellos quien realizó la denuncia policial; operativo en la zona para encontrarlos
+NOTICIA3|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Qué dicen las normas de las ciudades santuario en EE.UU. en 2026 y por qué Florida no entra ...
-DETALLE4|Las ciudades santuario en EE.UU. limitan la cooperación con autoridades migratorias, pero Florida no forma parte de esta lista desde 2019. Conoce qué dicen las normas vigentes
+NOTICIA4|Seis amigos salieron a pescar en Córdoba y no volvieron: no se sabe nada de ellos desde el s...
+DETALLE4|Fue la mujer de uno de ellos quien realizó la denuncia policial; operativo en la zona para encontrarlos
 FUENTE4|La Nacion
-NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE5|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
-FUENTE5|La Nacion
-NOTICIA6|Calendario SUAF: cuándo cobro la Asignación Familiar de diciembre 2026
-DETALLE6|Los beneficiarios de esta prestación ya pueden consultar el cronograma para este mes y el monto; las asignaciones de la Anses tienen un aumento del 2,17% este mes
+NOTICIA5|Contrabando de chips de Nvidia a China: las redes buscan abastecerse en Europa ante el bloqu...
+DETALLE5|Las organizaciones clandestinas modificaron sus operaciones para eludir las sanciones estadounidenses, traficando semiconductores a través de países occidentales. Cómo funciona el circuito y qué trabajo extra requiere a los compradores
+FUENTE5|Infobae Mundo
+NOTICIA6|Por qué se celebra hoy el Día de la Inmaculada Concepción de María y qué oración rezar para ...
+DETALLE6|Esta jornada religiosa también se asocia con una tradición familiar, el armado del árbol de Navidad, costumbre que suele realizarse durante este día
 FUENTE6|La Nacion
-NOTICIA7|Anses: cuándo cobro en diciembre 2026 según el número de DNI
-DETALLE7|El organismo previsional dio a conocer su esquema de pagos del mes, con la exclusión de los días feriados; cuándo se acredita cada prestación
+NOTICIA7|Qué dicen las normas de las ciudades santuario en EE.UU. en 2026 y por qué Florida no entra ...
+DETALLE7|Las ciudades santuario en EE.UU. limitan la cooperación con autoridades migratorias, pero Florida no forma parte de esta lista desde 2019. Conoce qué dicen las normas vigentes
 FUENTE7|La Nacion
-NOTICIA8|Calendario AUH de Anses: cuándo se cobra la Asignación Universal por Hijo en diciembre 2026
-DETALLE8|Ya se puede consultar el esquema de pagos y las cifras para el último mes del año, según la terminación del DNI; este mes, el incremento en la prestación es del 2,17%
+NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE8|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
 FUENTE8|La Nacion
-NOTICIA9|Pensiones no Contributivas: cuándo se cobra en diciembre de 2026 según el calendario de pago...
-DETALLE9|El organismo previsional dio a conocer el cronograma del mes; de cuánto es el aumento para esta prestación
+NOTICIA9|Calendario SUAF: cuándo cobro la Asignación Familiar de diciembre 2026
+DETALLE9|Los beneficiarios de esta prestación ya pueden consultar el cronograma para este mes y el monto; las asignaciones de la Anses tienen un aumento del 2,17% este mes
 FUENTE9|La Nacion
-NOTICIA10|El Gobierno oficializó un monto adicional: de cuánto es la Tarjeta Alimentar en diciembre 20...
-DETALLE10|Por única vez, en el último mes del año se añade un complemento adicional extraordinario, según la conformación del grupo familiar
+NOTICIA10|Anses: cuándo cobro en diciembre 2026 según el número de DNI
+DETALLE10|El organismo previsional dio a conocer su esquema de pagos del mes, con la exclusión de los días feriados; cuándo se acredita cada prestación
 FUENTE10|La Nacion
-NOTICIA11|A cuánto llega la jubilación mínima en diciembre de 2026
-DETALLE11|Los haberes previsionales se ajustan en un 2,17%; cuál es la cifra final con la segunda cuota del aguinaldo
+NOTICIA11|Calendario AUH de Anses: cuándo se cobra la Asignación Universal por Hijo en diciembre 2026
+DETALLE11|Ya se puede consultar el esquema de pagos y las cifras para el último mes del año, según la terminación del DNI; este mes, el incremento en la prestación es del 2,17%
 FUENTE11|La Nacion
-NOTICIA12|SUAF de Anses: el monto de las asignaciones familiares en diciembre de 2026
-DETALLE12|Los titulares de esta prestación tienen un aumento del 2,17%; cuál es la cifra que se acredita en el último mes del año
+NOTICIA12|Pensiones no Contributivas: cuándo se cobra en diciembre de 2026 según el calendario de pago...
+DETALLE12|El organismo previsional dio a conocer el cronograma del mes; de cuánto es el aumento para esta prestación
 FUENTE12|La Nacion
-NOTICIA13|Pagos Anses: a cuánto llega la PUAM en diciembre de 2026 con el aumento, el bono confirmado ...
-DETALLE13|Los haberes tienen una suba del 2,17%; cuáles son los valores exactos para este mes, junto al bono y la segunda cuota del aguinaldo
+NOTICIA13|El Gobierno oficializó un monto adicional: de cuánto es la Tarjeta Alimentar en diciembre 20...
+DETALLE13|Por única vez, en el último mes del año se añade un complemento adicional extraordinario, según la conformación del grupo familiar
 FUENTE13|La Nacion
-NOTICIA14|PNC de Anses: cuál es el monto de las Pensiones No Contributivas en diciembre de 2026 con el...
-DETALLE14|Las pensiones aumentan un 2,17%; cuáles son las cifras con el bono y la segunda cuota del aguinaldo
+NOTICIA14|A cuánto llega la jubilación mínima en diciembre de 2026
+DETALLE14|Los haberes previsionales se ajustan en un 2,17%; cuál es la cifra final con la segunda cuota del aguinaldo
 FUENTE14|La Nacion
-NOTICIA15|Monto de la Asignación Universal por Hijo: de cuánto es la AUH en diciembre 2026, con el aum...
-DETALLE15|Este mes, el incremento en la prestación es del 2,17%, cuáles son los nuevos valores, según el caso
+NOTICIA15|SUAF de Anses: el monto de las asignaciones familiares en diciembre de 2026
+DETALLE15|Los titulares de esta prestación tienen un aumento del 2,17%; cuál es la cifra que se acredita en el último mes del año
 FUENTE15|La Nacion
-NOTICIA16|Santilli negocia el pago a las universidades del Presupuesto; conmoción en Bélgica por una h...
-DETALLE16|Además, Javier Milei retoma su agenda luego de los feriados; chocaron un camión y una combi en Balcarce; la FIFA inhibe a San Lorenzo para contratar refuerzos. Estas son las noticias de la mañana del martes 8 de diciembre de 2026
+NOTICIA16|Pagos Anses: a cuánto llega la PUAM en diciembre de 2026 con el aumento, el bono confirmado ...
+DETALLE16|Los haberes tienen una suba del 2,17%; cuáles son los valores exactos para este mes, junto al bono y la segunda cuota del aguinaldo
 FUENTE16|La Nacion
-NOTICIA17|Consejos para el próximo primer ministro de Israel
-DETALLE17|Una de las principales cosas que deberá hacer el líder del partido Yashar al asumir será tratar a su país como una familia, no como un conjunto de tribus irreconciliables
-FUENTE17|Infobae Mundo
-NOTICIA18|Hallaron muerta a la atleta etíope Frehiwot Gesese: su esposo se suicidó y dejó una carta
-DETALLE18|La joven de 20 años saltó a la fama internacional en 2023 cuando ganó una medalla de plata en Zambia
+NOTICIA17|PNC de Anses: cuál es el monto de las Pensiones No Contributivas en diciembre de 2026 con el...
+DETALLE17|Las pensiones aumentan un 2,17%; cuáles son las cifras con el bono y la segunda cuota del aguinaldo
+FUENTE17|La Nacion
+NOTICIA18|Monto de la Asignación Universal por Hijo: de cuánto es la AUH en diciembre 2026, con el aum...
+DETALLE18|Este mes, el incremento en la prestación es del 2,17%, cuáles son los nuevos valores, según el caso
 FUENTE18|La Nacion
-NOTICIA19|Jubilaciones de Anses: cuánto cobro en diciembre 2026 con el aumento, el bono y el aguinaldo
-DETALLE19|Para la actualización de haberes se toma el 2,17%, del último índice de inflación que publicó el Indec; cuáles son las cifras para el último mes del año
+NOTICIA19|Santilli negocia el pago a las universidades del Presupuesto; conmoción en Bélgica por una h...
+DETALLE19|Además, Javier Milei retoma su agenda luego de los feriados; chocaron un camión y una combi en Balcarce; la FIFA inhibe a San Lorenzo para contratar refuerzos. Estas son las noticias de la mañana del martes 8 de diciembre de 2026
 FUENTE19|La Nacion
-NOTICIA20|Cuándo cobro Anses: el calendario completo de diciembre 2026
-DETALLE20|El organismo nacional difundió el cronograma de pagos de todas las prestaciones sociales del último mes del año, según la terminación del DNI
-FUENTE20|La Nacion
+NOTICIA20|Consejos para el próximo primer ministro de Israel
+DETALLE20|Una de las principales cosas que deberá hacer el líder del partido Yashar al asumir será tratar a su país como una familia, no como un conjunto de tribus irreconciliables
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
