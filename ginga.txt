@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 10:20:48
+ACTUALIZADO|2026-12-08 10:25:34
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Un camión y una combi chocaron en la ruta 226: al menos 20 heridos
-DETALLE1|El incidente ocurrió a última hora de este lunes a la altura del kilómetro 104; al parecer, se desprendió el acoplado del vehículo de mayor porte; una de las víctimas permanece internada en terapia intensiva, en tanto que las otras se encuentran estables
+NOTICIA1|Caminaba por unas escaleras de Mar del Plata, perdió el equilibrio, se cayó y murió
+DETALLE1|La mujer de 80 años estaba paseando en las inmediaciones de la denominada Banquina de los Pescadores
 FUENTE1|La Nacion
-NOTICIA2|Calendario escolar: cuándo empiezan las clases en Córdoba 2027
-DETALLE2|El ministerio de Educación provincial confirmó las fechas de inicio, finalización y vacaciones de invierno
+NOTICIA2|Un camión y una combi chocaron en la ruta 226: al menos 20 heridos
+DETALLE2|El incidente ocurrió a última hora de este lunes a la altura del kilómetro 104; al parecer, se desprendió el acoplado del vehículo de mayor porte; una de las víctimas permanece internada en terapia intensiva, en tanto que las otras se encuentran estables
 FUENTE2|La Nacion
-NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE3|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+NOTICIA3|Calendario escolar: cuándo empiezan las clases en Córdoba 2027
+DETALLE3|El ministerio de Educación provincial confirmó las fechas de inicio, finalización y vacaciones de invierno
 FUENTE3|La Nacion
-NOTICIA4|Un partido de ultraderecha gobernará un estado alemán por primera vez desde la era nazi
-DETALLE4|Ulrich Siegmund, de Alternativa para Alemania, quedó al frente de Sajonia-Anhalt. Prometió una “ofensiva de deportación” y sacar a la región de la radiodifusión pública. Es un nuevo golpe para el gobierno de Friedrich Merz
-FUENTE4|Infobae Mundo
-NOTICIA5|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE5|La Nacion
-NOTICIA6|Se avecina una “semana cambiante”: después de los 33°C llegan las lluvias y tormentas
-DETALLE6|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
+NOTICIA4|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE4|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+FUENTE4|La Nacion
+NOTICIA5|Un partido de ultraderecha gobernará un estado alemán por primera vez desde la era nazi
+DETALLE5|Ulrich Siegmund, de Alternativa para Alemania, quedó al frente de Sajonia-Anhalt. Prometió una “ofensiva de deportación” y sacar a la región de la radiodifusión pública. Es un nuevo golpe para el gobierno de Friedrich Merz
+FUENTE5|Infobae Mundo
+NOTICIA6|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|Calor y lluvias en AMBA: cuándo llegan las tormentas, qué zonas entran en alerta y cuándo vu...
+NOTICIA7|Se avecina una “semana cambiante”: después de los 33°C llegan las lluvias y tormentas
 DETALLE7|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
 FUENTE7|La Nacion
-NOTICIA8|La última noche de Los Redondos: la entrevista de 6 horas, lo que dijo el Indio y la llegada...
-DETALLE8|En Una noche de cristal, biodrama protagonizado por los periodistas Martín Correa, Humphrey Inzillo y Pablo Marchetti, se podrá escuchar una conversación histórica entre el Indio, Skay y Poli ocurrida 25 años atrás
+NOTICIA8|Calor y lluvias en AMBA: cuándo llegan las tormentas, qué zonas entran en alerta y cuándo vu...
+DETALLE8|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
 FUENTE8|La Nacion
-NOTICIA9|La Justicia intervino el gremio de los trabajadores rurales e investiga a su jefe por admini...
-DETALLE9|Un fallo de la justicia federal de Tucumán ordenó apartar a José Voytenco de la Uatre; había elecciones previstas para la semana que viene
+NOTICIA9|La última noche de Los Redondos: la entrevista de 6 horas, lo que dijo el Indio y la llegada...
+DETALLE9|En Una noche de cristal, biodrama protagonizado por los periodistas Martín Correa, Humphrey Inzillo y Pablo Marchetti, se podrá escuchar una conversación histórica entre el Indio, Skay y Poli ocurrida 25 años atrás
 FUENTE9|La Nacion
-NOTICIA10|Las Next Gen ATP Finals: el torneo que presenta al futuro del tenis y tiene un reglamento in...
-DETALLE10|Desde este miércoles, en Italia, comenzará el certamen que reúne a los mejores Sub 20 del tour; Chela y Monachesi, la presencia argentina como entrenadores del estadounidense Blanch
+NOTICIA10|La Justicia intervino el gremio de los trabajadores rurales e investiga a su jefe por admini...
+DETALLE10|Un fallo de la justicia federal de Tucumán ordenó apartar a José Voytenco de la Uatre; había elecciones previstas para la semana que viene
 FUENTE10|La Nacion
-NOTICIA11|Karina Milei levanta el perfil y se muestra como complemento de su hermano
-DETALLE11|La secretaria general visita empresas y busca mostrar un rol “productivista” en medio de las turbulencias económicas; el ida y vuelta con Moria Casán y el rechazo a la Revista Gente
+NOTICIA11|Las Next Gen ATP Finals: el torneo que presenta al futuro del tenis y tiene un reglamento in...
+DETALLE11|Desde este miércoles, en Italia, comenzará el certamen que reúne a los mejores Sub 20 del tour; Chela y Monachesi, la presencia argentina como entrenadores del estadounidense Blanch
 FUENTE11|La Nacion
-NOTICIA12|El Gobierno apuntó contra Lula tras la cumbre del Mercosur: “Brasil nos quiere de rehenes”
-DETALLE12|El canciller Pablo Quirno se refirió también al futuro de la relación con Israel si sale Netanyahu y pidió acelerar la aprobación del proyecto de Soberanía Nacional
+NOTICIA12|Karina Milei levanta el perfil y se muestra como complemento de su hermano
+DETALLE12|La secretaria general visita empresas y busca mostrar un rol “productivista” en medio de las turbulencias económicas; el ida y vuelta con Moria Casán y el rechazo a la Revista Gente
 FUENTE12|La Nacion
-NOTICIA13|Revelan detalles del reencuentro entre Griselda Siciliani y Luciano Castro a casi un año de ...
-DETALLE13|Los actores asistieron al casamiento de Estaban Lamothe y Débora Nishimoto, y Paula Varela contó en Intrusos (América TV) cómo habría sido su interacción
+NOTICIA13|El Gobierno apuntó contra Lula tras la cumbre del Mercosur: “Brasil nos quiere de rehenes”
+DETALLE13|El canciller Pablo Quirno se refirió también al futuro de la relación con Israel si sale Netanyahu y pidió acelerar la aprobación del proyecto de Soberanía Nacional
 FUENTE13|La Nacion
-NOTICIA14|Detectan $1241 millones “de origen incierto” de la empresa acusada de lavar dinero de las au...
-DETALLE14|La cifra surge de la diferencia entre el aporte de capital que declaró Real Central en 2024 y lo declarado por sus socios en ARCA; se trata de la firma que figura como dueña de las quintas de Pilar
+NOTICIA14|Revelan detalles del reencuentro entre Griselda Siciliani y Luciano Castro a casi un año de ...
+DETALLE14|Los actores asistieron al casamiento de Estaban Lamothe y Débora Nishimoto, y Paula Varela contó en Intrusos (América TV) cómo habría sido su interacción
 FUENTE14|La Nacion
-NOTICIA15|River, de la final del Apertura a la del Clausura: una vorágine que se llevó puesta a técnic...
-DETALLE15|Dos cambios de entrenador y una profunda transformación del plantel mediaron entre la definición perdida ante Belgrano y la que le espera frente a Rosario Central
+NOTICIA15|Detectan $1241 millones “de origen incierto” de la empresa acusada de lavar dinero de las au...
+DETALLE15|La cifra surge de la diferencia entre el aporte de capital que declaró Real Central en 2024 y lo declarado por sus socios en ARCA; se trata de la firma que figura como dueña de las quintas de Pilar
 FUENTE15|La Nacion
-NOTICIA16|Qué impacto tiene El Niño en la propagación del dengue
-DETALLE16|En LN+, Jorge Tartaglione advirtió que la combinación de lluvias, calor y acumulación de agua favorece la proliferación del mosquito que transmite la enfermedad; explicó los síntomas y las medidas de prevención que deben reforzarse
+NOTICIA16|River, de la final del Apertura a la del Clausura: una vorágine que se llevó puesta a técnic...
+DETALLE16|Dos cambios de entrenador y una profunda transformación del plantel mediaron entre la definición perdida ante Belgrano y la que le espera frente a Rosario Central
 FUENTE16|La Nacion
-NOTICIA17|River y Rosario Central jugarán la final del Torneo Clausura: día, sede y todo lo que hay qu...
-DETALLE17|El Millonario goleó a Independiente y el Canalla eliminó a Boca para avanzar al partido decisivo del certamen. La definición será el próximo sábado en La Plata y otorgará un lugar en la Copa Libertadores 2027
+NOTICIA17|Qué impacto tiene El Niño en la propagación del dengue
+DETALLE17|En LN+, Jorge Tartaglione advirtió que la combinación de lluvias, calor y acumulación de agua favorece la proliferación del mosquito que transmite la enfermedad; explicó los síntomas y las medidas de prevención que deben reforzarse
 FUENTE17|La Nacion
-NOTICIA18|Pakistán bombardeó una provincia del suroeste de Afganistán y dijo haber matado a más de tre...
-DETALLE18|Islamabad sostiene que alcanzó un “complejo de planificación” de militantes y que murió un presunto enlace con la inteligencia india. Las autoridades afganas dicen que el blanco era un puesto de seguridad y que perdieron a tres efectivos
-FUENTE18|Infobae Mundo
-NOTICIA19|Mariano Balbarrey, de la cerveza en un cuartito a un acuerdo inédito: “Es como conseguir la ...
-DETALLE19|El ingeniero santafesino creó un laboratorio de biotecnología que produce levaduras para bebidas fermentadas; logró una licencia internacional con uno de los centros científicos más prestigiosos del mundo en materia cervecera, TUM Weihenstephan, perteneciente a la Universidad Técnica de Múnich
-FUENTE19|La Nacion
-NOTICIA20|Franco Colapinto logró un buen rendimiento en la primera parte de los tests de la Fórmula 1 ...
-DETALLE20|El piloto argentino terminó cuarto en la tanda inicial de la jornada que se desarrolla en el trazado de Yas Marina, donde en principio giraron varios novatos
+NOTICIA18|River y Rosario Central jugarán la final del Torneo Clausura: día, sede y todo lo que hay qu...
+DETALLE18|El Millonario goleó a Independiente y el Canalla eliminó a Boca para avanzar al partido decisivo del certamen. La definición será el próximo sábado en La Plata y otorgará un lugar en la Copa Libertadores 2027
+FUENTE18|La Nacion
+NOTICIA19|Pakistán bombardeó una provincia del suroeste de Afganistán y dijo haber matado a más de tre...
+DETALLE19|Islamabad sostiene que alcanzó un “complejo de planificación” de militantes y que murió un presunto enlace con la inteligencia india. Las autoridades afganas dicen que el blanco era un puesto de seguridad y que perdieron a tres efectivos
+FUENTE19|Infobae Mundo
+NOTICIA20|Mariano Balbarrey, de la cerveza en un cuartito a un acuerdo inédito: “Es como conseguir la ...
+DETALLE20|El ingeniero santafesino creó un laboratorio de biotecnología que produce levaduras para bebidas fermentadas; logró una licencia internacional con uno de los centros científicos más prestigiosos del mundo en materia cervecera, TUM Weihenstephan, perteneciente a la Universidad Técnica de Múnich
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
