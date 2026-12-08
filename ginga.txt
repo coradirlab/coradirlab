@@ -1,37 +1,37 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 19:40:45
+ACTUALIZADO|2026-12-08 19:45:47
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Cena de Navidad: la receta para hacer la ensalada de pera asada y deslumbrar a tu familia
-DETALLE1|El calendario se aproxima al 24 y 25 de diciembre y las familias ya organizan el menú para la celebración religiosa; conocé esta opción fuera de lo común con la que enamorarás a todos
+NOTICIA1|Paredes y Merentiel quedaron en medio de una pelea en una panchería en San Martín
+DETALLE1|Los jugadores de Boca pararon a comer en un local y se vieron enfrascados en un altercado; el capitán xeneize indicó que se trató de un grupo de personas que “les faltó el respeto”
 FUENTE1|La Nacion
-NOTICIA2|La advertencia del ICE a los inmigrantes con estatus irregular: “Los agentes los perseguirán...
-DETALLE2|El ICE lanzó una dura advertencia a los inmigrantes con estatus irregular y aseguró que sus agentes los perseguirán, arrestarán y deportarán de Estados Unidos
+NOTICIA2|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
+DETALLE2|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
 FUENTE2|La Nacion
-NOTICIA3|“No se fabrica ni se puede comprar”: un hospital de niños de referencia necesita donantes de...
-DETALLE3|El Garrahan requiere aumentar sus reservas para atender la demanda sostenida ante la caída de donantes durante las fiestas de fin de año y el verano
+NOTICIA3|Cena de Navidad: la receta para hacer la ensalada de pera asada y deslumbrar a tu familia
+DETALLE3|El calendario se aproxima al 24 y 25 de diciembre y las familias ya organizan el menú para la celebración religiosa; conocé esta opción fuera de lo común con la que enamorarás a todos
 FUENTE3|La Nacion
-NOTICIA4|Paredes y Merentiel quedaron en medio de una pelea en una panchería en San Martín
-DETALLE4|Los jugadores de Boca pararon a comer en un local y se vieron enfrascados en un altercado; el capitán xeneize indicó que se trató de un grupo de personas que “les faltó el respeto”
+NOTICIA4|La advertencia del ICE a los inmigrantes con estatus irregular: “Los agentes los perseguirán...
+DETALLE4|El ICE lanzó una dura advertencia a los inmigrantes con estatus irregular y aseguró que sus agentes los perseguirán, arrestarán y deportarán de Estados Unidos
 FUENTE4|La Nacion
-NOTICIA5|“Las puertas sí se abren”: tiene 25 años, no heredó un campo y busca que más jóvenes se anim...
-DETALLE5|Francisco Flores Iglesias es tucumano y produce maíz y sorgo en campos alquilados; desde marzo preside el Ateneo CRA y busca transmitirles a otros jóvenes que no es necesario tener tierras propias para dedicarse a la actividad agropecuaria
+NOTICIA5|“No se fabrica ni se puede comprar”: un hospital de niños de referencia necesita donantes de...
+DETALLE5|El Garrahan requiere aumentar sus reservas para atender la demanda sostenida ante la caída de donantes durante las fiestas de fin de año y el verano
 FUENTE5|La Nacion
-NOTICIA6|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA6|“Las puertas sí se abren”: tiene 25 años, no heredó un campo y busca que más jóvenes se anim...
+DETALLE6|Francisco Flores Iglesias es tucumano y produce maíz y sorgo en campos alquilados; desde marzo preside el Ateneo CRA y busca transmitirles a otros jóvenes que no es necesario tener tierras propias para dedicarse a la actividad agropecuaria
 FUENTE6|La Nacion
-NOTICIA7|Champions League: Barcelona venció al City en un partidazo, Pochettino y Demichelis igualaro...
-DETALLE7|Se disputó en Europa la sexta fecha, la última del año, en una electrizante jornada con nueve partidos
+NOTICIA7|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE7|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE7|La Nacion
-NOTICIA8|Quién era Romina, la turista hallada muerta en El Calafate tras desaparecer el 30 de noviembre
-DETALLE8|Tenía 38 años; su cuerpo fue encontrado en el cerro tras una caída desde un precipicio; la intensa búsqueda duró cinco jornadas
+NOTICIA8|Champions League: Barcelona venció al City en un partidazo, Pochettino y Demichelis igualaro...
+DETALLE8|Se disputó en Europa la sexta fecha, la última del año, en una electrizante jornada con nueve partidos
 FUENTE8|La Nacion
-NOTICIA9|Tras una semana sin rastros, hallaron muerta a la turista que estaba perdida en el cerro Cal...
-DETALLE9|La búsqueda de Romina Lezcano Díaz se concentró en la ladera este del cerro, donde se sumaron un avión y rescatistas especializados
+NOTICIA9|Quién era Romina, la turista hallada muerta en El Calafate tras desaparecer el 30 de noviembre
+DETALLE9|Tenía 38 años; su cuerpo fue encontrado en el cerro tras una caída desde un precipicio; la intensa búsqueda duró cinco jornadas
 FUENTE9|La Nacion
-NOTICIA10|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
-DETALLE10|Romina Lescano Díaz había sido vista por última vez el 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
+NOTICIA10|Tras una semana sin rastros, hallaron muerta a la turista que estaba perdida en el cerro Cal...
+DETALLE10|La búsqueda de Romina Lezcano Díaz se concentró en la ladera este del cerro, donde se sumaron un avión y rescatistas especializados
 FUENTE10|La Nacion
 NOTICIA11|Mariano Balbarrey, de la cerveza en un cuartito a un acuerdo inédito: “Es como conseguir la ...
 DETALLE11|El ingeniero santafesino creó un laboratorio de biotecnología que produce levaduras para bebidas fermentadas; logró una licencia internacional con uno de los centros científicos más prestigiosos del mundo en materia cervecera, TUM Weihenstephan, perteneciente a la Universidad Técnica de Múnich
