@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 11:50:47
+ACTUALIZADO|2026-12-08 11:55:36
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Mariano Martínez cumplió 48 años y lo celebró desde la pileta: las fotos de un festejo bajo ...
-DETALLE1|El actor recibió su cumpleaños en una pileta, junto a su novia e hija; su emotivo posteo en Instagram
+NOTICIA1|El riesgo país tiene un leve retroceso, pero se consolida por encima de los 900 puntos
+DETALLE1|El índice elaborado por JP Morgan cae 13 unidades, hasta las 938; las acciones argentinas en Wall Street caen hasta 3%; la Bolsa local no opera por el feriado
 FUENTE1|La Nacion
-NOTICIA2|Franco Yankelevich le dedicó un sentido mensaje de cumpleaños a su abuelo Gustavo: “No me al...
-DETALLE2|El productor cumplió 77 años y su nieto mayor le dedicó una emotiva publicación en Instagram; “Gracias por ser mi lugar seguro”, expresó
+NOTICIA2|Valentín Yankelevich le dedicó un emotivo mensaje a su abuelo Gustavo: “Me diste lo que más ...
+DETALLE2|El hijo de Romina Yan compartió una fotografía familiar por el cumpleaños número 77 del reconocido productor; el mensaje resalta el rol crucial del empresario en su historia personal
 FUENTE2|La Nacion
-NOTICIA3|¿Es feriado el 1° de enero de 2027 en la Argentina?
-DETALLE3|La jornada es asueto en todo el país; qué día cae y cómo funcionana los servicios públicos
+NOTICIA3|Trump amenaza con cortar la ayuda a Ucrania y retirar las tropas en Europa si el Congreso no...
+DETALLE3|La advertencia del presidente llega mientras los legisladores buscan un acuerdo para el presupuesto del año entrante en el Congreso; Zelensky llamó a la unidad
 FUENTE3|La Nacion
-NOTICIA4|Caso $Libra: los damnificados redoblan la pelea judicial para evitar que queden firmes los s...
-DETALLE4|Uno de los inversores presentó una queja ante la Cámara Federal; el objetivo final es volver a la Corte Suprema, que ya convalidó antes su planteo
+NOTICIA4|Víctor, adiestrador canino: “O al perro lo agarrás, lo sentás y en calma le das mimos, o ent...
+DETALLE4|El reconocido profesional reconoció que su postura puede generar “hate” en redes sociales, pero advirtió que es la única forma correcta de hacerlo
 FUENTE4|La Nacion
-NOTICIA5|La regla final que anula las licencias de miles de trabajadores inmigrantes en Estados Unidos
-DETALLE5|Qué dice la regla de la FMCSA sobre las licencias comerciales no domiciliadas: quiénes califican, cuántas se cancelaron y qué definirán los tribunales.
+NOTICIA5|Adiós para siempre a los baños blancos: los azulejos color pastel de los años 50 vuelven a s...
+DETALLE5|De cara a la próxima temporada, el diseño de interiores abandona la frialdad de los ambientes monocromáticos y estandarizados para recuperar el optimismo visual de los revestimientos en tonos pastel
 FUENTE5|La Nacion
-NOTICIA6|Luis Miguel regresa a la Argentina con su nuevo tour: cuándo y dónde serán sus shows y cómo ...
-DETALLE6|Después de jugar al misterio durante varios días, el “Sol de México” anunció que vuelve a los escenarios en 2027, con una gira que iniciará en junio en el DF y lo llevará por los Estados Unidos, República Dominicana, El Salvador, Venezuela, Colombia, Ecuador, Perú, Paraguay, Uruguay, Chile y nuestro país
+NOTICIA6|Franco Yankelevich le dedicó un sentido mensaje de cumpleaños a su abuelo Gustavo: “No me al...
+DETALLE6|El productor cumplió 77 años y su nieto mayor se expresó a través de su cuenta de Instagram; “Gracias por ser mi lugar seguro”, le dijo
 FUENTE6|La Nacion
-NOTICIA7|Este es el color de la suerte para cada signo del Zodíaco en diciembre 2026 en la Argentina
-DETALLE7|Cada uno tiene una tonalidad que se alinea con su energía y con los objetivos que tiene para el último mes del año; ¿cuál le toca a cada uno?
+NOTICIA7|Milei volvió a arremeter contra Salvia: “La UCA debería tomar medidas con este impresentable”
+DETALLE7|El Presidente cuestionó una vez más la metodología implementada por el Observatorio de la Deuda Social Argentina; el dato de pobreza arrojó un 43%, un número que el Gobierno rechaza
 FUENTE7|La Nacion
-NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE8|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+NOTICIA8|Rescataron a un zorro que llevaba más de un día atrapado en el fondo de una balsa de agua
+DETALLE8|El animal no podía salir por sus propios medios debido a la profundidad y las paredes de la instalación; bomberos emplearon un bote inflable para sacarlo y liberarlo a salvo
 FUENTE8|La Nacion
-NOTICIA9|Buenos Aires enciende las luces del árbol tradicional de Navidad: cuándo y a qué hora
-DETALLE9|Este martes el gobierno porteño oficiará el espectáculo con la convocatoria a todos los vecinos y turistas; habrá invitados especiales y shows en vivo
+NOTICIA9|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE9|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE9|La Nacion
-NOTICIA10|Milei volvió a arremeter contra Salvia: “La UCA debería tomar medidas con este impresentable”
-DETALLE10|El Presidente cuestionó la metodología implementada por el Observatorio de la Deuda Social Argentina; el dato de pobreza arrojó un 43%
+NOTICIA10|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE10|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
 FUENTE10|La Nacion
-NOTICIA11|Debía estar en prisión domiciliaria, pero fue a asaltar una joyería y ni siquiera se sacó la...
-DETALLE11|Cumplía prisión domiciliaria y ahora participó de un golpe comando a un local en Lomas de Zamora; los delincuentes escaparon con 10.000 dólares y cinco millones de pesos después de un enfrentamiento armado con un policía
+NOTICIA11|Mariano Martínez cumplió 48 años y lo celebró desde la pileta: las fotos de un festejo bajo ...
+DETALLE11|El actor recibió su cumpleaños en una pileta, junto a su novia e hija; su emotivo posteo en Instagram
 FUENTE11|La Nacion
-NOTICIA12|Mamdani va a fondo con su plan socialista en Nueva York y desafía a la élite económica con n...
-DETALLE12|Busca recaudar más de US$ 8000 millones anuales con aumentos impositivos a las grandes fortunas y corporaciones
+NOTICIA12|¿Es feriado el 1° de enero de 2027 en la Argentina?
+DETALLE12|La jornada es asueto en todo el país; qué día cae y cómo funcionana los servicios públicos
 FUENTE12|La Nacion
-NOTICIA13|Una sobreviviente del Holocausto asistió a la elección del candidato de ultraderecha en Sajo...
-DETALLE13|Charlotte Knobloch, de 94 años, viajó a Magdeburgo para seguir en persona la elección de Ulrich Siegmund. Es la primera vez desde la era nazi que un partido de ultraderecha gobernará un estado alemán
-FUENTE13|Infobae Mundo
-NOTICIA14|El “brutal” duelo que atraviesa Cindy Crawford por la muerte de su hijo: “No me pregunten có...
-DETALLE14|A dos meses del fallecimiento de Presley Gerber, la supermodelo compartió una extensa reflexión sobre el duelo que atraviesa
+NOTICIA13|Caso $Libra: los damnificados redoblan la pelea judicial para evitar que queden firmes los s...
+DETALLE13|Uno de los inversores presentó una queja ante la Cámara Federal; el objetivo final es volver a la Corte Suprema, que ya convalidó antes su planteo
+FUENTE13|La Nacion
+NOTICIA14|La regla final que anula las licencias de miles de trabajadores inmigrantes en Estados Unidos
+DETALLE14|Qué dice la regla de la FMCSA sobre las licencias comerciales no domiciliadas: quiénes califican, cuántas se cancelaron y qué definirán los tribunales.
 FUENTE14|La Nacion
-NOTICIA15|Fernando ‘Pichi’ Iglesias: “Soy un loco tocado con una varita mágica, que pasó de comer salt...
-DETALLE15|El excorredor rememoró sus inicios en el deporte motor y contó cómo lo afectó la crisis de 2001; su fanatismo por Franco Colapinto y el gran problema del automovilismo actual
+NOTICIA15|Luis Miguel regresa a la Argentina con su nuevo tour: cuándo y dónde serán sus shows y cómo ...
+DETALLE15|Después de jugar al misterio durante varios días, el “Sol de México” anunció que vuelve a los escenarios en 2027, con una gira que iniciará en junio en el DF y lo llevará por los Estados Unidos, República Dominicana, El Salvador, Venezuela, Colombia, Ecuador, Perú, Paraguay, Uruguay, Chile y nuestro país
 FUENTE15|La Nacion
-NOTICIA16|Renault ofrece financiación de hasta $30 millones a tasa 0 en diciembre para sus modelos
-DETALLE16|Los montos máximos corresponden a la Niagara, el Boreal y la Master en 12 cuotas; el Kwid renovado se puede comprar con un préstamo de hasta 30 meses o mediante plan de ahorro
+NOTICIA16|Este es el color de la suerte para cada signo del Zodíaco en diciembre 2026 en la Argentina
+DETALLE16|Cada uno tiene una tonalidad que se alinea con su energía y con los objetivos que tiene para el último mes del año; ¿cuál le toca a cada uno?
 FUENTE16|La Nacion
-NOTICIA17|Barcelona vs. Manchester City: dónde ver y qué canal lo transmite en vivo
-DETALLE17|El encuentro entre el Barça y el combinado citizen se disputa este martes a las 17 (horario argentino) en el Camp Nou; Enzo Fernández sería titular en el visitante
+NOTICIA17|Buenos Aires enciende las luces del árbol tradicional de Navidad: cuándo y a qué hora
+DETALLE17|Este martes el gobierno porteño oficiará el espectáculo con la convocatoria a todos los vecinos y turistas; habrá invitados especiales y shows en vivo
 FUENTE17|La Nacion
-NOTICIA18|De Australia a Reino Unido: qué países asumen el desafío de alejar a los adolescentes de las...
-DETALLE18|Los controles por edad se multiplican entre leyes vigentes, proyectos parlamentarios y planes comunitarios, aunque los primeros resultados exponen dificultades para impedir el ingreso de usuarios jóvenes
-FUENTE18|Infobae Mundo
-NOTICIA19|Horario del partido de River vs. Rosario Central, por la final del Torneo Clausura 2026
-DETALLE19|La Liga Profesional confirmó cuándo se juega el encuentro que definirá al campeón, que además accederá a la Copa Libertadores 2027 y al Trofeo de Campeones
+NOTICIA18|Debía estar en prisión domiciliaria, pero fue a asaltar una joyería y ni siquiera se sacó la...
+DETALLE18|Cumplía prisión domiciliaria y ahora participó de un golpe comando a un local en Lomas de Zamora; los delincuentes escaparon con 10.000 dólares y cinco millones de pesos después de un enfrentamiento armado con un policía
+FUENTE18|La Nacion
+NOTICIA19|Mamdani va a fondo con su plan socialista en Nueva York y desafía a la élite económica con n...
+DETALLE19|Busca recaudar más de US$ 8000 millones anuales con aumentos impositivos a las grandes fortunas y corporaciones
 FUENTE19|La Nacion
-NOTICIA20|Millones de trabajadores podrían tener sus sueldo suspendido si se aplica un nuevo cierre de...
-DETALLE20|Millones de trabajadores podrían ver suspendidos sus salarios si ocurre un nuevo cierre de gobierno en EE.UU. Conoce quiénes serían afectados y qué pasará con los pagos
-FUENTE20|La Nacion
+NOTICIA20|Una sobreviviente del Holocausto asistió a la elección del candidato de ultraderecha en Sajo...
+DETALLE20|Charlotte Knobloch, de 94 años, viajó a Magdeburgo para seguir en persona la elección de Ulrich Siegmund. Es la primera vez desde la era nazi que un partido de ultraderecha gobernará un estado alemán
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
