@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 20:50:45
+ACTUALIZADO|2026-12-08 20:55:36
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|A meses de las elecciones, el Gobierno francés se expone a una moción de censura tras impone...
-DETALLE1|Sébastien Lecornu usó el artículo 49.3 de la Constitución para aprobar las cuentas de la seguridad social. Socialistas e insumisos presentarán mociones para derribarlo, y la abstención de Marine Le Pen basta para salvarlo a cuatro meses de las presidenciales
-FUENTE1|Infobae Mundo
-NOTICIA2|El gremio ATE Capital homenajeará a Mario Santucho tras la polémica con la UBA
-DETALLE2|El sindicato de estatales convocó a una actividad en reconocimiento al exjefe del ERP para el viernes próximo; los antecedentes de la controversia con la Facultad de Ciencias Sociales
-FUENTE2|La Nacion
-NOTICIA3|Niña actriz: protagonizó un éxito de taquilla y a los 10 años fue nominada al Oscar, pero do...
-DETALLE3|A dos décadas del estreno de la exitosa película, los trastornos alimenticios que enfrentó la actriz en su adolescencia y los episodios traumáticos que marcaron su vida personal; descubrí los detalles
+NOTICIA1|Joseph Pilates, creador del método, relaciona los hábitos cotidianos con las dolencias físicas
+DETALLE1|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+FUENTE1|La Nacion
+NOTICIA2|A meses de las elecciones, el Gobierno francés se expone a una moción de censura tras impone...
+DETALLE2|Sébastien Lecornu usó el artículo 49.3 de la Constitución para aprobar las cuentas de la seguridad social. Socialistas e insumisos presentarán mociones para derribarlo, y la abstención de Marine Le Pen basta para salvarlo a cuatro meses de las presidenciales
+FUENTE2|Infobae Mundo
+NOTICIA3|El gremio ATE Capital homenajeará a Mario Santucho tras la polémica con la UBA
+DETALLE3|El sindicato de estatales convocó a una actividad en reconocimiento al exjefe del ERP para el viernes próximo; los antecedentes de la controversia con la Facultad de Ciencias Sociales
 FUENTE3|La Nacion
-NOTICIA4|Sebastián Graviotto realizó un descargo tras las críticas por faltar al acto de su hijo y ge...
-DETALLE4|El instructor de esquí y exmarido de Juana Repetto acudió a sus redes sociales para hacer catarsis sobre lo sucedido y dar su opinión al respecto; descubrí los detalles
+NOTICIA4|Niña actriz: protagonizó un éxito de taquilla y a los 10 años fue nominada al Oscar, pero do...
+DETALLE4|A dos décadas del estreno de la exitosa película, los trastornos alimenticios que enfrentó la actriz en su adolescencia y los episodios traumáticos que marcaron su vida personal; descubrí los detalles
 FUENTE4|La Nacion
-NOTICIA5|La fiesta de 15 de la hija de Mauro Zárate y Natalie Weber: la emoción del jugador y los fam...
-DETALLE5|Mía vivió una jornada de ensueño rodeado de amigos y seres queridos; el registro en redes por parte de la modelo y el exjugador de fútbol; descubrí los detalles
+NOTICIA5|Sebastián Graviotto realizó un descargo tras las críticas por faltar al acto de su hijo y ge...
+DETALLE5|El instructor de esquí y exmarido de Juana Repetto acudió a sus redes sociales para hacer catarsis sobre lo sucedido y dar su opinión al respecto; descubrí los detalles
 FUENTE5|La Nacion
-NOTICIA6|Buenos Aires enciende las luces del árbol tradicional de Navidad: cuándo y a qué hora
-DETALLE6|Este martes el gobierno porteño oficiará el espectáculo con la convocatoria a todos los vecinos y turistas; habrá invitados especiales y shows en vivo; los detalles en la nota
+NOTICIA6|La fiesta de 15 de la hija de Mauro Zárate y Natalie Weber: la emoción del jugador y los fam...
+DETALLE6|Mía vivió una jornada de ensueño rodeado de amigos y seres queridos; el registro en redes por parte de la modelo y el exjugador de fútbol; descubrí los detalles
 FUENTE6|La Nacion
-NOTICIA7|Wanda Nara y Maxi López se reunieron para la graduación de Valentino y tuvieron una actitud ...
-DETALLE7|La conductora y el exfutbolista estuvieron en River junto a sus respectivas parejas e hijos para celebrar el importante logro de su primogénito; los detalles en la nota
+NOTICIA7|Buenos Aires enciende las luces del árbol tradicional de Navidad: cuándo y a qué hora
+DETALLE7|Este martes el gobierno porteño oficiará el espectáculo con la convocatoria a todos los vecinos y turistas; habrá invitados especiales y shows en vivo; los detalles en la nota
 FUENTE7|La Nacion
-NOTICIA8|Franco Yankelevich le dedicó un sentido mensaje de cumpleaños a su abuelo Gustavo: “No me al...
-DETALLE8|El productor cumplió 77 años y su nieto mayor se expresó a través de su cuenta de Instagram; “Gracias por ser mi lugar seguro”, le dijo; los detalles en la nota
+NOTICIA8|Wanda Nara y Maxi López se reunieron para la graduación de Valentino y tuvieron una actitud ...
+DETALLE8|La conductora y el exfutbolista estuvieron en River junto a sus respectivas parejas e hijos para celebrar el importante logro de su primogénito; los detalles en la nota
 FUENTE8|La Nacion
-NOTICIA9|Julieta Zylberberg estuvo en el casamiento de Lamothe y Nishimoto y tuvo una actitud que sor...
-DETALLE9|La actriz, quien tiene un hijo en común con Lamothe, presenció el casamiento de su ex y disfrutó de la fiesta con los demás invitados; los detalles en la nota
+NOTICIA9|Franco Yankelevich le dedicó un sentido mensaje de cumpleaños a su abuelo Gustavo: “No me al...
+DETALLE9|El productor cumplió 77 años y su nieto mayor se expresó a través de su cuenta de Instagram; “Gracias por ser mi lugar seguro”, le dijo; los detalles en la nota
 FUENTE9|La Nacion
-NOTICIA10|Rodrigo Tapari recibió el alta tras la delicada operación a la que se sometió y reveló cómo ...
-DETALLE10|El músico fue intervenido por una peritonitis, pero durante el posoperatorio sufrió una insuficiencia respiratoria que prolongó su internación; los detalles en la nota
+NOTICIA10|Julieta Zylberberg estuvo en el casamiento de Lamothe y Nishimoto y tuvo una actitud que sor...
+DETALLE10|La actriz, quien tiene un hijo en común con Lamothe, presenció el casamiento de su ex y disfrutó de la fiesta con los demás invitados; los detalles en la nota
 FUENTE10|La Nacion
-NOTICIA11|Revelan detalles del reencuentro entre Griselda Siciliani y Luciano Castro a casi un año de ...
-DETALLE11|Los actores asistieron al casamiento de Estaban Lamothe y Débora Nishimoto, y Paula Varela contó en Intrusos (América TV) cómo habría sido su interacción; los detalles en la nota
+NOTICIA11|Rodrigo Tapari recibió el alta tras la delicada operación a la que se sometió y reveló cómo ...
+DETALLE11|El músico fue intervenido por una peritonitis, pero durante el posoperatorio sufrió una insuficiencia respiratoria que prolongó su internación; los detalles en la nota
 FUENTE11|La Nacion
-NOTICIA12|Dibu Martínez reveló cómo maneja sus finanzas y dónde invierte su dinero: “Campos, hectáreas...
-DETALLE12|El arquero de la selección argentina detalló su estrategia patrimonial basada en el ahorro constante y la compra de activos inmobiliarios; prioriza la estabilidad a largo plazo sobre los lujos excesivos; los detalles en la nota
+NOTICIA12|Revelan detalles del reencuentro entre Griselda Siciliani y Luciano Castro a casi un año de ...
+DETALLE12|Los actores asistieron al casamiento de Estaban Lamothe y Débora Nishimoto, y Paula Varela contó en Intrusos (América TV) cómo habría sido su interacción; los detalles en la nota
 FUENTE12|La Nacion
-NOTICIA13|Oriana Sabatini se hizo un radical cambio de look e impactó a sus seguidores
-DETALLE13|La cantante pasó por la peluquería para decirle adiós al cabello negro; su estilista mostró todo el proceso de transformación y sorprendió a más de uno; los detalles en la nota
+NOTICIA13|Dibu Martínez reveló cómo maneja sus finanzas y dónde invierte su dinero: “Campos, hectáreas...
+DETALLE13|El arquero de la selección argentina detalló su estrategia patrimonial basada en el ahorro constante y la compra de activos inmobiliarios; prioriza la estabilidad a largo plazo sobre los lujos excesivos; los detalles en la nota
 FUENTE13|La Nacion
-NOTICIA14|Las soñadas vacaciones de Benjamín Vicuña con sus hijos y su novia: montañas rusas, compras ...
-DETALLE14|El actor compartió en sus redes sociales las mejores postales de su estadía junto a Anita Espasandin, que también viajó con ellos; los detalles en la nota
+NOTICIA14|Oriana Sabatini se hizo un radical cambio de look e impactó a sus seguidores
+DETALLE14|La cantante pasó por la peluquería para decirle adiós al cabello negro; su estilista mostró todo el proceso de transformación y sorprendió a más de uno; los detalles en la nota
 FUENTE14|La Nacion
-NOTICIA15|Se cerró el agujero de la capa de ozono de 2026: era el tercero más grande jamás registrado
-DETALLE15|Con una superficie equivalente a casi dos veces la Antártida, el fenómeno desapareció de forma abrupta el último sábado; según el programa espacial europeo Copernicus, pese a su enorme extensión, tuvo poca profundidad y confirma señales de recuperación; los detalles en la nota
+NOTICIA15|Las soñadas vacaciones de Benjamín Vicuña con sus hijos y su novia: montañas rusas, compras ...
+DETALLE15|El actor compartió en sus redes sociales las mejores postales de su estadía junto a Anita Espasandin, que también viajó con ellos; los detalles en la nota
 FUENTE15|La Nacion
-NOTICIA16|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
-DETALLE16|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
+NOTICIA16|Se cerró el agujero de la capa de ozono de 2026: era el tercero más grande jamás registrado
+DETALLE16|Con una superficie equivalente a casi dos veces la Antártida, el fenómeno desapareció de forma abrupta el último sábado; según el programa espacial europeo Copernicus, pese a su enorme extensión, tuvo poca profundidad y confirma señales de recuperación; los detalles en la nota
 FUENTE16|La Nacion
-NOTICIA17|El proyecto de Brad Pitt en África: creó un refugio de siete hectáreas que hoy resguarda a e...
-DETALLE17|El actor respaldó la iniciativa mediante su fundación y permitió ampliar las instalaciones destinadas a la protección de felinos en Namibia; los detalles en la nota
+NOTICIA17|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
+DETALLE17|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
 FUENTE17|La Nacion
-NOTICIA18|Ed Sheeran compró tierras agrícolas, construyó un estanque y plantó más de 14.000 árboles pa...
-DETALLE18|En el condado de Suffolk, el músico reconvirtió campos linderos a su propiedad en un proyecto de reasilvestramiento con lagunas y praderas nativas para recuperar la biodiversidad y compensar su daño al medio ambiente; descubrí los detalles
+NOTICIA18|El proyecto de Brad Pitt en África: creó un refugio de siete hectáreas que hoy resguarda a e...
+DETALLE18|El actor respaldó la iniciativa mediante su fundación y permitió ampliar las instalaciones destinadas a la protección de felinos en Namibia; los detalles en la nota
 FUENTE18|La Nacion
-NOTICIA19|Valentín Yankelevich le dedicó un emotivo mensaje a su abuelo Gustavo: “Me diste lo que más ...
-DETALLE19|El hijo de Romina Yan compartió una fotografía familiar por el cumpleaños número 77 del reconocido productor; el mensaje resalta el rol crucial del empresario en su historia personal; los detalles en la nota
+NOTICIA19|Ed Sheeran compró tierras agrícolas, construyó un estanque y plantó más de 14.000 árboles pa...
+DETALLE19|En el condado de Suffolk, el músico reconvirtió campos linderos a su propiedad en un proyecto de reasilvestramiento con lagunas y praderas nativas para recuperar la biodiversidad y compensar su daño al medio ambiente; descubrí los detalles
 FUENTE19|La Nacion
-NOTICIA20|Víctor, adiestrador canino: “O al perro lo agarrás, lo sentás y en calma le das mimos, o ent...
-DETALLE20|El reconocido profesional reconoció que su postura puede generar “hate” en redes sociales, pero advirtió que es la única forma correcta de hacerlo; los detalles en la nota
+NOTICIA20|Valentín Yankelevich le dedicó un emotivo mensaje a su abuelo Gustavo: “Me diste lo que más ...
+DETALLE20|El hijo de Romina Yan compartió una fotografía familiar por el cumpleaños número 77 del reconocido productor; el mensaje resalta el rol crucial del empresario en su historia personal; los detalles en la nota
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
