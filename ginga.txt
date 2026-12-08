@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 03:25:35
+ACTUALIZADO|2026-12-08 03:31:06
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE1|La Nacion
-NOTICIA2|Un incendio en el valle Luracatao de Salta consumió 2000 hectáreas y obligó la evacuación de...
-DETALLE2|Las llamas afectaron las serranías del paraje El Churquillo, en el departamento de Molinos; las causas del hecho no fueron esclarecidas
+NOTICIA1|Australia demandó a inversores vinculados al régimen chino por incumplir una orden de venta ...
+DETALLE1|El ministro de Economía australiano, Jim Chalmers, anunció una demanda contra cuatro inversores internacionales por incumplir las órdenes de desinversión emitidas en mayo, que les exigían vender sus acciones en Northern Minerals a personas ajenas a su entorno
+FUENTE1|Infobae Mundo
+NOTICIA2|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|La Conferencia de la ONU sobre el Agua comienza en Abu Dhabi en medio de la crisis climática...
-DETALLE3|El encuentro, organizado por Emiratos Árabes Unidos y Senegal, se extenderá hasta el jueves y estará marcado por un informe de Naciones Unidas que advierte que 909 millones de personas sufren problemas de inseguridad hídrica que alteran su vida cotidiana
-FUENTE3|Infobae Mundo
-NOTICIA4|Hallaron rastros de depósitos de hielo en Mate, lo que indicaría que existieron glaciares en...
-DETALLE4|Un equipo de investigadores identificó 29 formaciones geológicas en la región volcánica de Alba Mons; el descubrimiento aporta nuevas pistas sobre la evolución climática marciana y las condiciones que permitieron la conservación del hielo
-FUENTE4|La Nacion
-NOTICIA5|Gustavo Dudamel, músico y compositor, sobre Nueva York y su cultura: “Sientes que todo está ...
-DETALLE5|Gustavo Dudamel reflexiona sobre la cultura de Nueva York y su llegada a la Filarmónica. “Aquí sientes que toda la historia está viva en la atmósfera”, afirma
+NOTICIA3|Un incendio en el valle Luracatao de Salta consumió 2000 hectáreas y obligó la evacuación de...
+DETALLE3|Las llamas afectaron las serranías del paraje El Churquillo, en el departamento de Molinos; las causas del hecho no fueron esclarecidas
+FUENTE3|La Nacion
+NOTICIA4|La Conferencia de la ONU sobre el Agua comienza en Abu Dhabi en medio de la crisis climática...
+DETALLE4|El encuentro, organizado por Emiratos Árabes Unidos y Senegal, se extenderá hasta el jueves y estará marcado por un informe de Naciones Unidas que advierte que 909 millones de personas sufren problemas de inseguridad hídrica que alteran su vida cotidiana
+FUENTE4|Infobae Mundo
+NOTICIA5|Hallaron rastros de depósitos de hielo en Mate, lo que indicaría que existieron glaciares en...
+DETALLE5|Un equipo de investigadores identificó 29 formaciones geológicas en la región volcánica de Alba Mons; el descubrimiento aporta nuevas pistas sobre la evolución climática marciana y las condiciones que permitieron la conservación del hielo
 FUENTE5|La Nacion
-NOTICIA6|Qué se sabe de… La cita de Angelina Jolie con un ex, la relación de Ashton Kutcher con su me...
-DETALLE6|Dos décadas después de haber firmado el divorcio, la actriz de Tomb Raider mantiene una profunda amistad con su viejo amor
+NOTICIA6|Gustavo Dudamel, músico y compositor, sobre Nueva York y su cultura: “Sientes que todo está ...
+DETALLE6|Gustavo Dudamel reflexiona sobre la cultura de Nueva York y su llegada a la Filarmónica. “Aquí sientes que toda la historia está viva en la atmósfera”, afirma
 FUENTE6|La Nacion
-NOTICIA7|Mariano Balbarrey, de la cerveza en un cuartito a un acuerdo inédito: “Es como conseguir la ...
-DETALLE7|El ingeniero santafesino creó un laboratorio de biotecnología que produce levaduras para bebidas fermentadas; logró una licencia internacional con uno de los centros científicos más prestigiosos del mundo en materia cervecera, TUM Weihenstephan, perteneciente a la Universidad Técnica de Múnich
+NOTICIA7|Qué se sabe de… La cita de Angelina Jolie con un ex, la relación de Ashton Kutcher con su me...
+DETALLE7|Dos décadas después de haber firmado el divorcio, la actriz de Tomb Raider mantiene una profunda amistad con su viejo amor
 FUENTE7|La Nacion
-NOTICIA8|Se acostó con una molestia leve, perdió la audición y recibió un diagnóstico inesperado: “Pe...
-DETALLE8|Diagnosticado con hipoacusia súbita tras creer que tenía el oído tapado, Christian Dodero peleó contrarreloj para recuperar la audición
+NOTICIA8|Mariano Balbarrey, de la cerveza en un cuartito a un acuerdo inédito: “Es como conseguir la ...
+DETALLE8|El ingeniero santafesino creó un laboratorio de biotecnología que produce levaduras para bebidas fermentadas; logró una licencia internacional con uno de los centros científicos más prestigiosos del mundo en materia cervecera, TUM Weihenstephan, perteneciente a la Universidad Técnica de Múnich
 FUENTE8|La Nacion
-NOTICIA9|Cuánto ejercicio se recomienda para cuidar la salud mental, según Daniel López Rosetti
-DETALLE9|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+NOTICIA9|Se acostó con una molestia leve, perdió la audición y recibió un diagnóstico inesperado: “Pe...
+DETALLE9|Diagnosticado con hipoacusia súbita tras creer que tenía el oído tapado, Christian Dodero peleó contrarreloj para recuperar la audición
 FUENTE9|La Nacion
-NOTICIA10|El recordado local de “La Munich” de Recoleta abre con nueva propuesta: “Nos inspiramos en l...
-DETALLE10|
+NOTICIA10|Cuánto ejercicio se recomienda para cuidar la salud mental, según Daniel López Rosetti
+DETALLE10|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
 FUENTE10|La Nacion
-NOTICIA11|Javier Milei, sobre la guerra en Medio Oriente: “Creí que iba a terminar más rápido”
-DETALLE11|El Presidente consideró que cometió un error al prever la duración del conflicto bélico y explicó cómo repercutió en la economía argentina; además criticó a la prensa y aseguró que la inteligencia artificial no afectará el mercado laboral
+NOTICIA11|El recordado local de “La Munich” de Recoleta abre con nueva propuesta: “Nos inspiramos en l...
+DETALLE11|
 FUENTE11|La Nacion
-NOTICIA12|"Me sentí muy amado": el mensaje de Rodrigo Tapari tras recibir el alta médica
-DETALLE12|Estaba internado desde el martes pasado, cuando fue operado de urgencia por una apendicitis que derivó en una peritonitis y lo obligó a permanecer bajo observación en terapia intensiva. Desde una historia de Instagram, contó que ya regresó a su casa y que en los próximos días deberá someterse a nuevos controles médi...
-FUENTE12|Clarin
-NOTICIA13|Del trasplante óseo a la cirugía 4.0: cien años del primer servicio de ortopedia y traumatol...
-DETALLE13|El equipo del Hospital Italiano de Buenos Aires lideró la aplicación de técnicas a nivel regional; traduce ideas en dispositivos, instrumentos o desarrollos para incorporar a la atención
-FUENTE13|La Nacion
-NOTICIA14|Independiente decidió apartar del club a un juvenil que festejó la victoria de River: “Esto ...
-DETALLE14|Neyen Rivarola, jugador de la Séptima División del Rojo, celebró la goleada del Millonario en la semifinal del torneo Clausura a través de su Instagram
+NOTICIA12|Javier Milei, sobre la guerra en Medio Oriente: “Creí que iba a terminar más rápido”
+DETALLE12|El Presidente consideró que cometió un error al prever la duración del conflicto bélico y explicó cómo repercutió en la economía argentina; además criticó a la prensa y aseguró que la inteligencia artificial no afectará el mercado laboral
+FUENTE12|La Nacion
+NOTICIA13|"Me sentí muy amado": el mensaje de Rodrigo Tapari tras recibir el alta médica
+DETALLE13|Estaba internado desde el martes pasado, cuando fue operado de urgencia por una apendicitis que derivó en una peritonitis y lo obligó a permanecer bajo observación en terapia intensiva. Desde una historia de Instagram, contó que ya regresó a su casa y que en los próximos días deberá someterse a nuevos controles médi...
+FUENTE13|Clarin
+NOTICIA14|Del trasplante óseo a la cirugía 4.0: cien años del primer servicio de ortopedia y traumatol...
+DETALLE14|El equipo del Hospital Italiano de Buenos Aires lideró la aplicación de técnicas a nivel regional; traduce ideas en dispositivos, instrumentos o desarrollos para incorporar a la atención
 FUENTE14|La Nacion
-NOTICIA15|Stephen Curry anota 47 en su regreso tras lesión y Warriors superan 120-119 a Pelicans
-DETALLE15|El regreso de Curry fue estelar, sumando 47 puntos y liderando a Golden State en una ajustada victoria sobre el conjunto de Nueva Orleans.A pesar del esfuerzo de Williamson, que anotó 29 puntos, los Warriors remontaron en los minutos finales para asegurar el triunfo.
-FUENTE15|Clarin
-NOTICIA16|Pedro Casteras Aznar, el "genio de las Guillerías" que vivía aislado en un bosque de Girona ...
-DETALLE16|Vivía solo en el establo de una masía abandonada de Cataluña y buscaba empresas que le compraran un motor y una casa antisísmica.Lo encontraron sin vida en mayo de 2021, dentro de su cabaña destruida por el fuego.
+NOTICIA15|Independiente decidió apartar del club a un juvenil que festejó la victoria de River: “Esto ...
+DETALLE15|Neyen Rivarola, jugador de la Séptima División del Rojo, celebró la goleada del Millonario en la semifinal del torneo Clausura a través de su Instagram
+FUENTE15|La Nacion
+NOTICIA16|Stephen Curry anota 47 en su regreso tras lesión y Warriors superan 120-119 a Pelicans
+DETALLE16|El regreso de Curry fue estelar, sumando 47 puntos y liderando a Golden State en una ajustada victoria sobre el conjunto de Nueva Orleans.A pesar del esfuerzo de Williamson, que anotó 29 puntos, los Warriors remontaron en los minutos finales para asegurar el triunfo.
 FUENTE16|Clarin
-NOTICIA17|"Gano 5.000 dólares al mes alquilando mi ropa por internet. Antes me daba pavor ir a mi trab...
-DETALLE17|Una mujer que se desempeñó siete años en finanzas, dejó su puesto y encontró en su placard una fuente de ingresos mensuales.Hoy tiene cientos de prendas publicadas en una aplicación y reparte la semana con otro emprendimiento gastronómico.
+NOTICIA17|Pedro Casteras Aznar, el "genio de las Guillerías" que vivía aislado en un bosque de Girona ...
+DETALLE17|Vivía solo en el establo de una masía abandonada de Cataluña y buscaba empresas que le compraran un motor y una casa antisísmica.Lo encontraron sin vida en mayo de 2021, dentro de su cabaña destruida por el fuego.
 FUENTE17|Clarin
-NOTICIA18|Scottie Barnes iguala récord de Raptors con 54 puntos en triunfo 117-111 ante Hornets
-DETALLE18|El conjunto canadiense superó a Charlotte con la destacada actuación de su estrella, quien igualó el récord de anotación del equipo con 54 puntos.El jugador, dos veces All-Star, logró 31 puntos en la primera mitad y estableció una nueva marca de tiros de campo anotados en un juego.
+NOTICIA18|"Gano 5.000 dólares al mes alquilando mi ropa por internet. Antes me daba pavor ir a mi trab...
+DETALLE18|Una mujer que se desempeñó siete años en finanzas, dejó su puesto y encontró en su placard una fuente de ingresos mensuales.Hoy tiene cientos de prendas publicadas en una aplicación y reparte la semana con otro emprendimiento gastronómico.
 FUENTE18|Clarin
-NOTICIA19|"La avenida Corrientes, en imaginaria travesía"
-DETALLE19|
+NOTICIA19|Scottie Barnes iguala récord de Raptors con 54 puntos en triunfo 117-111 ante Hornets
+DETALLE19|El conjunto canadiense superó a Charlotte con la destacada actuación de su estrella, quien igualó el récord de anotación del equipo con 54 puntos.El jugador, dos veces All-Star, logró 31 puntos en la primera mitad y estableció una nueva marca de tiros de campo anotados en un juego.
 FUENTE19|Clarin
-NOTICIA20|Departamento de Estado de EEUU confirma una violación de ciberseguridad
-DETALLE20|Una brecha en la herramienta de pago del brazo diplomático de EE.UU. afectó el envío de fondos al personal en el extranjero, detectada hace dos semanas.El gobierno estadounidense refuerza su ciberseguridad tras esta intrusión, que sigue a recientes ataques en otras agencias federales.
+NOTICIA20|"La avenida Corrientes, en imaginaria travesía"
+DETALLE20|
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
