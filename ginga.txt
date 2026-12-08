@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 06:45:46
+ACTUALIZADO|2026-12-08 06:50:48
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Las soñadas vacaciones de Benjamín Vicuña con Magnolia y Amancio: montañas rusas, compras y ...
@@ -42,26 +42,26 @@ FUENTE12|La Nacion
 NOTICIA13|Subastas de propiedades en diciembre: qué sale a remate, con qué precio base y cómo ofertar
 DETALLE13|Hay desde terrenos y casas hasta instalaciones industriales a lo largo del país
 FUENTE13|La Nacion
-NOTICIA14|Mariano Martínez cumplió 48 años y lo celebró desde la pileta: las fotos de un festejo bajo ...
-DETALLE14|El actor recibió su cumpleaños en una pileta, junto a su novia e hija; su emotivo posteo en Instagram
-FUENTE14|La Nacion
-NOTICIA15|Adiós para siempre a los baños blancos: los azulejos color pastel de los años 50 vuelven a s...
-DETALLE15|De cara a la próxima temporada, el diseño de interiores abandona la frialdad de los ambientes monocromáticos y estandarizados para recuperar el optimismo visual de los revestimientos en tonos pastel
+NOTICIA14|El elefante más pequeño de África: vive en los bosques tropicales y está en peligro crítico ...
+DETALLE14|La caza intensiva y la destrucción de su hábitat afectaron la cantidad de ejemplares.Además, desapareció de muchas regiones donde, hasta hace apenas un siglo, era común verlo.
+FUENTE14|Clarin
+NOTICIA15|Mariano Martínez cumplió 48 años y lo celebró desde la pileta: las fotos de un festejo bajo ...
+DETALLE15|El actor recibió su cumpleaños en una pileta, junto a su novia e hija; su emotivo posteo en Instagram
 FUENTE15|La Nacion
-NOTICIA16|Horacio Pagani estalló en vivo por un comentario y tuvieron que agarrarlo para que se sentara
-DETALLE16|El periodista se enojó con un colega sobre qué es informar y qué no; el video se viralizó rápidamente
+NOTICIA16|Adiós para siempre a los baños blancos: los azulejos color pastel de los años 50 vuelven a s...
+DETALLE16|De cara a la próxima temporada, el diseño de interiores abandona la frialdad de los ambientes monocromáticos y estandarizados para recuperar el optimismo visual de los revestimientos en tonos pastel
 FUENTE16|La Nacion
-NOTICIA17|Víctor, adiestrador canino: “O al perro lo agarrás, lo sentás y en calma le das mimos, o ent...
-DETALLE17|El reconocido profesional reconoció que su postura puede generar “hate” en redes sociales, pero advirtió que es la única forma correcta de hacerlo
+NOTICIA17|Horacio Pagani estalló en vivo por un comentario y tuvieron que agarrarlo para que se sentara
+DETALLE17|El periodista se enojó con un colega sobre qué es informar y qué no; el video se viralizó rápidamente
 FUENTE17|La Nacion
-NOTICIA18|Rescataron a un zorro que llevaba más de un día atrapado en el fondo de una balsa de agua
-DETALLE18|El animal no podía salir por sus propios medios debido a la profundidad y las paredes de la instalación; bomberos emplearon un bote inflable para sacarlo y liberarlo a salvo
+NOTICIA18|Víctor, adiestrador canino: “O al perro lo agarrás, lo sentás y en calma le das mimos, o ent...
+DETALLE18|El reconocido profesional reconoció que su postura puede generar “hate” en redes sociales, pero advirtió que es la única forma correcta de hacerlo
 FUENTE18|La Nacion
-NOTICIA19|La NASA reveló asombrosas imágenes tomadas por el telescopio Nancy Grace Roman
-DETALLE19|El nuevo telescopio fue lanzado en agosto; estudiará la energía oscura, la materia oscura y los planetas fuera de nuestro sistema solar
+NOTICIA19|Rescataron a un zorro que llevaba más de un día atrapado en el fondo de una balsa de agua
+DETALLE19|El animal no podía salir por sus propios medios debido a la profundidad y las paredes de la instalación; bomberos emplearon un bote inflable para sacarlo y liberarlo a salvo
 FUENTE19|La Nacion
-NOTICIA20|Monna Antonópulos: su debut literario, los recuerdos de su infancia y la familia que formó c...
-DETALLE20|Tras un año de intensa actividad actoral, presentó La niña orquesta, su primera novela; en diálogo con LA NACION, habló de la maternidad, su relación de pareja y sus próximos proyectos
+NOTICIA20|La NASA reveló asombrosas imágenes tomadas por el telescopio Nancy Grace Roman
+DETALLE20|El nuevo telescopio fue lanzado en agosto; estudiará la energía oscura, la materia oscura y los planetas fuera de nuestro sistema solar
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
