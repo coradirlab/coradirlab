@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 16:05:38
+ACTUALIZADO|2026-12-08 16:10:50
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
-DETALLE1|Romina Lescano Díaz había sido vista por última vez el 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro,
-FUENTE1|La Nacion
-NOTICIA2|Tras una semana sin rastros, hallaron muerta a la turista que estaba perdida en el cerro Cal...
-DETALLE2|La búsqueda de Romina Lezcano Díaz se concentró en la ladera este del cerro, donde se sumaron un avión y rescatistas especializados
+NOTICIA1|El rearme global llevó a las 100 mayores empresas de armas a facturar un récord de USD 766.0...
+DETALLE1|El informe del SIPRI expone el impacto de los conflictos y los planes de rearme en el sector, con una empresa rusa entre las tres primeras y dos firmas de inteligencia artificial en el ranking
+FUENTE1|Infobae Mundo
+NOTICIA2|Champions League, EN VIVO
+DETALLE2|Se disputa en Europa la sexta fecha, la última del año, con siete partidos en simultáneo
 FUENTE2|La Nacion
-NOTICIA3|Murió Frank Miller, el creador de cómics como Batman: The Dark Knight Returns, Sin City y 300
-DETALLE3|El guionista y dibujante tenía 69 años y era considerado un revolucionario en su arte; padecía una enfermedad cardiovascular
+NOTICIA3|Tras una semana sin rastros, hallaron muerta a la turista que estaba perdida en el cerro Cal...
+DETALLE3|La búsqueda de Romina Lezcano Díaz se concentró en la ladera este del cerro, donde se sumaron un avión y rescatistas especializados
 FUENTE3|La Nacion
-NOTICIA4|León XIV pidió por los gobernantes “sobre cuyos hombros recae el peso de graves y urgentes r...
-DETALLE4|El Pontífice peregrinó como es tradición el 8 de diciembre hasta la Plaza de España; oró por un mundo que “tanto necesita paz y justicia”
+NOTICIA4|La odisea de cruzar a Chile: buscan privatizar el principal paso terrestre y mudar trámites ...
+DETALLE4|El gobierno nacional evalúa concesionar el complejo Cristo Redentor por más de 20 años, mientras Mendoza impulsa concentrar controles aduaneros en Uspallata
 FUENTE4|La Nacion
-NOTICIA5|Stefano Marconi Sgroi, el niño de 9 años que es fan de Colapinto y tiene el coeficiente inte...
-DETALLE5|Vive en Tolosa, La Plata, y en su visita a LN+ dejó en claro su amor por la mecánica automotriz; “Desde muy chiquito que tengo la idea de hacer un vehículo propio”, manifestó
+NOTICIA5|Son 9 pasos, a $400.000. El único restaurante argentino con 2 estrellas Michelin apuesta por...
+DETALLE5|“Hoy la gente está menos atada a la idea de que una cena importante tiene que girar en torno a la carne”, afirma el chef Gonzalo Aramburu
 FUENTE5|La Nacion
-NOTICIA6|Aliados de la OTAN están en desacuerdo sobre los ataques con drones en Ucrania en el mar Bál...
-DETALLE6|Estonia y Finlandia han mostrado posturas divergentes respecto a los ataques con drones que Ucrania lleva a cabo contra buques rusos en aguas neutrales del mar Báltico
-FUENTE6|Infobae Mundo
-NOTICIA7|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE7|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA6|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
+DETALLE6|Romina Lescano Díaz había sido vista por última vez el 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro,
+FUENTE6|La Nacion
+NOTICIA7|Murió Frank Miller, el creador de cómics como Batman: The Dark Knight Returns, Sin City y 300
+DETALLE7|El guionista y dibujante tenía 69 años y era considerado un revolucionario en su arte; padecía una enfermedad cardiovascular
 FUENTE7|La Nacion
-NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE8|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+NOTICIA8|León XIV pidió por los gobernantes “sobre cuyos hombros recae el peso de graves y urgentes r...
+DETALLE8|El Pontífice peregrinó como es tradición el 8 de diciembre hasta la Plaza de España; oró por un mundo que “tanto necesita paz y justicia”
 FUENTE8|La Nacion
-NOTICIA9|Cambio de época: revelan qué se esconde realmente en la primera impresión para determinar po...
-DETALLE9|Un estudio analizó la voz, el lenguaje corporal y la apariencia; qué resultados se obtuvieron y qué cambia sobre lo ya conocido
+NOTICIA9|Stefano Marconi Sgroi, el niño de 9 años que es fan de Colapinto y tiene el coeficiente inte...
+DETALLE9|Vive en Tolosa, La Plata, y en su visita a LN+ dejó en claro su amor por la mecánica automotriz; “Desde muy chiquito que tengo la idea de hacer un vehículo propio”, manifestó
 FUENTE9|La Nacion
-NOTICIA10|Fue el goleador de Inglaterra, acaba de ganar un reality extremo en la selva y viajará al pa...
-DETALLE10|Wayne Rooney se consagró vencedor de un exigente certamen televisivo en Australia; el exfutbolista retornó al mundo exterior y se espera que sea parte del homenaje al Apache en la Bombonera
-FUENTE10|La Nacion
-NOTICIA11|Verano 2027: más vuelos a Brasil y el Caribe y nuevos destinos para los argentinos
-DETALLE11|Las aerolíneas refuerzan sus operaciones de cara a la temporada alta; crece la oferta hacia el nordeste brasileño y se multiplican las conexiones internacionales desde el interior del país
+NOTICIA10|Aliados de la OTAN están en desacuerdo sobre los ataques con drones en Ucrania en el mar Bál...
+DETALLE10|Estonia y Finlandia han mostrado posturas divergentes respecto a los ataques con drones que Ucrania lleva a cabo contra buques rusos en aguas neutrales del mar Báltico
+FUENTE10|Infobae Mundo
+NOTICIA11|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE11|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE11|La Nacion
-NOTICIA12|Kim Kardashian está obsesionadopor el vestuario histórico: ¿va por el “vestido de la venganz...
-DETALLE12|Mañana sale a subasta uno de los trajes icónicos de la Princesa de Gales y la segunda de las hermanas Kardashian aparece entre las candidatas a comprarlo
+NOTICIA12|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE12|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
 FUENTE12|La Nacion
-NOTICIA13|La encuesta que mira el peronismo: empate técnico, segunda vuelta y la condición básica para...
-DETALLE13|Un sondeo de Hugo Haime que circula en reserva le otorga al PJ una posibilidad cierta de derrotar a Milei en 2027; sin embargo, su autor, muy consultado en el partido opositor, piensa que puede perder si no se presenta en unidad
+NOTICIA13|Cambio de época: revelan qué se esconde realmente en la primera impresión para determinar po...
+DETALLE13|Un estudio analizó la voz, el lenguaje corporal y la apariencia; qué resultados se obtuvieron y qué cambia sobre lo ya conocido
 FUENTE13|La Nacion
-NOTICIA14|Megaoperativo en Mar del Plata: 22 allanamientos por lavado de activos y bienes secuestrados...
-DETALLE14|La Prefectura Naval realizó los procedimientos en distintos puntos de la ciudad, entre ellos oficinas del microcentro, una vivienda en un barrio privado de la zona sur y una propiedad en Sierra de los Padres
+NOTICIA14|Fue el goleador de Inglaterra, acaba de ganar un reality extremo en la selva y viajará al pa...
+DETALLE14|Wayne Rooney se consagró vencedor de un exigente certamen televisivo en Australia; el exfutbolista retornó al mundo exterior y se espera que sea parte del homenaje al Apache en la Bombonera
 FUENTE14|La Nacion
-NOTICIA15|A 46 años del asesinato de John Lennon: cinco producciones disponibles en streaming para rec...
-DETALLE15|En el aniversario de su muerte trágica, descubrí los proyectos audiovisuales que mejor describen y grafican cómo fue la vida del integrante de The Beatles
+NOTICIA15|Verano 2027: más vuelos a Brasil y el Caribe y nuevos destinos para los argentinos
+DETALLE15|Las aerolíneas refuerzan sus operaciones de cara a la temporada alta; crece la oferta hacia el nordeste brasileño y se multiplican las conexiones internacionales desde el interior del país
 FUENTE15|La Nacion
-NOTICIA16|Una federación docente se desmarca del frente sindical y activa un paro contra la gestión de...
-DETALLE16|La Federación de Educadores Bonaerenses (FEB), que rechazó el último aumento del 6% propuesto por el gobernador, llamó a una huelga para este miércoles en reclamo de un aumento salarial
+NOTICIA16|Kim Kardashian está obsesionadopor el vestuario histórico: ¿va por el “vestido de la venganz...
+DETALLE16|Mañana sale a subasta uno de los trajes icónicos de la Princesa de Gales y la segunda de las hermanas Kardashian aparece entre las candidatas a comprarlo
 FUENTE16|La Nacion
-NOTICIA17|¿Se reactiva el consumo? La costa tuvo su mejor fin de semana XXL de los últimos cuatro años
-DETALLE17|Según datos oficiales, desde San Clemente a Mar del Plata se movilizaron cerca de medio millón turistas.Fue la mayor cantidad de visitantes desde 2022 para este fin de semana de diciembre. En la Feliz, la ocupación hotelera tuvo picos del 80%.
-FUENTE17|Clarin
-NOTICIA18|Microsoft alerta sobre los riesgos de la IA y pide fijar límites
-DETALLE18|El líder de una importante firma tecnológica solicitó restricciones a la IA para mitigar riesgos, destacando la necesidad de supervisión humana.El avance de modelos que se mejoran solos genera preocupación por su potencial descontrol, pidiendo prohibir usos peligrosos en manos privadas.
-FUENTE18|Clarin
-NOTICIA19|EEUU acusa a CEO chino que trabajaba para Megaspeed de desviar chips de IA de Nvidia a China
-DETALLE19|Un ejecutivo chino es acusado de desviar tecnología avanzada de EE.UU. hacia China, implicando a una empresa de computación en la nube. El caso, vinculado a una relación personal con el CEO de Nvidia, ha generado escrutinio y acciones legales por parte del gobierno estadounidense.
-FUENTE19|Clarin
-NOTICIA20|“Homero es más interesante que sus héroes”: Anne Carson dio un discurso en defensa de la con...
-DETALLE20|En su conferencia “Clases de quién”, la ganadora del Nobel de Literatura enlazó el poema épico la “Ilíada” con la crueldad de los campos de batalla, la vida de las personas comunes y el “orden de las cosas”; este jueves se entregan los premios de la Academia Sueca
+NOTICIA17|La encuesta que mira el peronismo: empate técnico, segunda vuelta y la condición básica para...
+DETALLE17|Un sondeo de Hugo Haime que circula en reserva le otorga al PJ una posibilidad cierta de derrotar a Milei en 2027; sin embargo, su autor, muy consultado en el partido opositor, piensa que puede perder si no se presenta en unidad
+FUENTE17|La Nacion
+NOTICIA18|Megaoperativo en Mar del Plata: 22 allanamientos por lavado de activos y bienes secuestrados...
+DETALLE18|La Prefectura Naval realizó los procedimientos en distintos puntos de la ciudad, entre ellos oficinas del microcentro, una vivienda en un barrio privado de la zona sur y una propiedad en Sierra de los Padres
+FUENTE18|La Nacion
+NOTICIA19|A 46 años del asesinato de John Lennon: cinco producciones disponibles en streaming para rec...
+DETALLE19|En el aniversario de su muerte trágica, descubrí los proyectos audiovisuales que mejor describen y grafican cómo fue la vida del integrante de The Beatles
+FUENTE19|La Nacion
+NOTICIA20|Una federación docente se desmarca del frente sindical y activa un paro contra la gestión de...
+DETALLE20|La Federación de Educadores Bonaerenses (FEB), que rechazó el último aumento del 6% propuesto por el gobernador, llamó a una huelga para este miércoles en reclamo de un aumento salarial
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
