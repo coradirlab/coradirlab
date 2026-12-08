@@ -1,55 +1,55 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 01:45:44
+ACTUALIZADO|2026-12-08 01:50:44
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Artesanos, costumbres y mitos de una tradición que nació entre el fuego y el acero
-DETALLE1|La cuchillería argentina conserva un legado de forjadores, artesanos y coleccionistas que mantienen vigente una de las expresiones más características de la cultura gaucha
-FUENTE1|La Nacion
-NOTICIA2|La difícil tarea de construir la competitividad metro a metro en la agroindustria
-DETALLE2|El avance de los proyectos de ley sobre biocombustibles y cabotaje pone en primer plano la necesidad de impulsar el desarrollo de los mercdos y bajar costos a la producción
-FUENTE2|La Nacion
-NOTICIA3|Gabriel Pinto Cáceres, creador de la ingeniosa expendedora de carne: “A esta primera máquina...
-DETALLE3|Junto con Maximiliano Mure Pacheco llevó adelante esta iniciativa que se encuentra en Córdoba
-FUENTE3|La Nacion
-NOTICIA4|Leche de burra: un emprendimiento argentino quedó entre los más innovadores del planeta
-DETALLE4|Equslac, una firma de Córdoba, es finalista de un programa impulsado por Eatable Adventures y BID Lab para acompañar emprendimientos vinculados con la alimentación; su producto ya lo consumen unos 70 chicos
-FUENTE4|La Nacion
-NOTICIA5|“Ni soñaba con esto”: invirtió US$200.000 con ocho amigos y recuperó una bodega cerrada de l...
-DETALLE5|Miguel Ángel Delgado había estudiado enología, pero durante décadas trabajó en otras actividades; ya jubilado, se sumó a un proyecto en Darwin, Río Negro, y busca abrirse camino con vinos propios
-FUENTE5|La Nacion
-NOTICIA6|Australia, una política exterior multilateral y resiliente
-DETALLE6|El país está consciente de que opera en un mundo cada vez menos estable
-FUENTE6|La Nacion
-NOTICIA7|Clima hoy en Punta Lara, Buenos Aires: el pronóstico del tiempo para este martes 8 diciembre...
-DETALLE7|El SMN anticipa para este martes temperaturas entre 18°C y 26°C.El pronóstico extendido durante la jornada. ¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvias?
+NOTICIA1|Pedro Casteras Aznar, el "genio de las Guillerías" que vivía aislado en un bosque de Girona ...
+DETALLE1|Vivía solo en el establo de una masía abandonada de Cataluña y buscaba empresas que le compraran un motor y una casa antisísmica.Lo encontraron sin vida en mayo de 2021, dentro de su cabaña destruida por el fuego.
+FUENTE1|Clarin
+NOTICIA2|"Gano 5.000 dólares al mes alquilando mi ropa por internet. Antes me daba pavor ir a mi trab...
+DETALLE2|Una mujer que se desempeñó siete años en finanzas, dejó su puesto y encontró en su placard una fuente de ingresos mensuales.Hoy tiene cientos de prendas publicadas en una aplicación y reparte la semana con otro emprendimiento gastronómico.
+FUENTE2|Clarin
+NOTICIA3|Scottie Barnes iguala récord de Raptors con 54 puntos en triunfo 117-111 ante Hornets
+DETALLE3|El conjunto canadiense superó a Charlotte con la destacada actuación de su estrella, quien igualó el récord de anotación del equipo con 54 puntos.El jugador, dos veces All-Star, logró 31 puntos en la primera mitad y estableció una nueva marca de tiros de campo anotados en un juego.
+FUENTE3|Clarin
+NOTICIA4|"La avenida Corrientes, en imaginaria travesía"
+DETALLE4|
+FUENTE4|Clarin
+NOTICIA5|Departamento de Estado de EEUU confirma una violación de ciberseguridad
+DETALLE5|Una brecha en la herramienta de pago del brazo diplomático de EE.UU. afectó el envío de fondos al personal en el extranjero, detectada hace dos semanas.El gobierno estadounidense refuerza su ciberseguridad tras esta intrusión, que sigue a recientes ataques en otras agencias federales.
+FUENTE5|Clarin
+NOTICIA6|Nets ganan partidos seguidos por 1ra vez esta temporada al vencer 118-91 a Bulls
+DETALLE6|Julius Randle lideró con 24 puntos en la victoria de Brooklyn 118-91 sobre un Chicago mermado, logrando dos triunfos seguidos por primera vez este año.Los Nets dominaron el tercer cuarto con un parcial de 25-4, destacando el aporte de Danny Wolf y la ausencia de tres titulares clave en los Bulls.
+FUENTE6|Clarin
+NOTICIA7|Fuerte temporal en varias partes del país: granizo como nieve, árboles caídos y alertas por ...
+DETALLE7|Las lluvias afectaron a Mendoza, Córdoba y Tucumán, donde se reportaron daños en viviendas y calles anegadas.El Servicio Meteorológico Nacional mantiene alertas amarillas y naranjas por tormentas en amplias zonas del centro y norte del país.
 FUENTE7|Clarin
-NOTICIA8|Clima hoy en Maracaibo, Venezuela: el pronóstico del tiempo para este martes 8 diciembre de ...
-DETALLE8|El pronóstico extendido durante la jornada.¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvias?
+NOTICIA8|"Nos mudamos de Nueva York a una ciudad más pequeña en el Medio Oeste para reducir el estrés...
+DETALLE8|Vivieron más de 20 años en Nueva York, se mudaron a una ciudad más económica y a los 15 meses se arrepintieron.
 FUENTE8|Clarin
-NOTICIA9|Clima hoy en Maracay, Venezuela: el pronóstico del tiempo para este martes 8 diciembre de 2026
-DETALLE9|El pronóstico extendido durante la jornada.¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvias?
+NOTICIA9|Benito descubrió que su esposa le era infiel con un stripper por las frases de su hijo de 5 ...
+DETALLE9|Antes de enfrentarla, el hombre siguió a su pareja y encontró gastos en hoteles en la tarjeta de crédito que ella usaba.La mujer se negó a firmar el divorcio y, según el relato, lo amenazó con denunciarlo falsamente.
 FUENTE9|Clarin
-NOTICIA10|Clima hoy en Valencia, Carabobo, Venezuela: el pronóstico del tiempo para este martes 8 dici...
-DETALLE10|El pronóstico extendido durante la jornada.¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvias?
-FUENTE10|Clarin
-NOTICIA11|Clima hoy en Barquisimeto, Venezuela: el pronóstico del tiempo para este martes 8 diciembre ...
-DETALLE11|El pronóstico extendido durante la jornada.¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvias?
-FUENTE11|Clarin
-NOTICIA12|Clima hoy en Caracas, Venezuela: el pronóstico del tiempo para este martes 8 diciembre de 2026
-DETALLE12|El pronóstico extendido durante la jornada.¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvias?
-FUENTE12|Clarin
-NOTICIA13|Clima hoy en Ciudad Guayana, Venezuela: el pronóstico del tiempo para este martes 8 diciembr...
-DETALLE13|El pronóstico extendido durante la jornada.¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvias?
-FUENTE13|Clarin
-NOTICIA14|Clima hoy en Montevideo, Uruguay: el pronóstico del tiempo para este martes 8 diciembre de 2026
-DETALLE14|El pronóstico extendido durante la jornada.¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvias?
-FUENTE14|Clarin
-NOTICIA15|Clima hoy en Lima, Perú: el pronóstico del tiempo para este martes 8 diciembre de 2026
-DETALLE15|El pronóstico extendido durante la jornada.¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvias?
-FUENTE15|Clarin
-NOTICIA16|Clima hoy en Santo Domingo, República Dominicana: el pronóstico del tiempo para este martes ...
-DETALLE16|El pronóstico extendido durante la jornada.¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvias?
+NOTICIA10|Artesanos, costumbres y mitos de una tradición que nació entre el fuego y el acero
+DETALLE10|La cuchillería argentina conserva un legado de forjadores, artesanos y coleccionistas que mantienen vigente una de las expresiones más características de la cultura gaucha
+FUENTE10|La Nacion
+NOTICIA11|La difícil tarea de construir la competitividad metro a metro en la agroindustria
+DETALLE11|El avance de los proyectos de ley sobre biocombustibles y cabotaje pone en primer plano la necesidad de impulsar el desarrollo de los mercdos y bajar costos a la producción
+FUENTE11|La Nacion
+NOTICIA12|Gabriel Pinto Cáceres, creador de la ingeniosa expendedora de carne: “A esta primera máquina...
+DETALLE12|Junto con Maximiliano Mure Pacheco llevó adelante esta iniciativa que se encuentra en Córdoba
+FUENTE12|La Nacion
+NOTICIA13|Leche de burra: un emprendimiento argentino quedó entre los más innovadores del planeta
+DETALLE13|Equslac, una firma de Córdoba, es finalista de un programa impulsado por Eatable Adventures y BID Lab para acompañar emprendimientos vinculados con la alimentación; su producto ya lo consumen unos 70 chicos
+FUENTE13|La Nacion
+NOTICIA14|“Ni soñaba con esto”: invirtió US$200.000 con ocho amigos y recuperó una bodega cerrada de l...
+DETALLE14|Miguel Ángel Delgado había estudiado enología, pero durante décadas trabajó en otras actividades; ya jubilado, se sumó a un proyecto en Darwin, Río Negro, y busca abrirse camino con vinos propios
+FUENTE14|La Nacion
+NOTICIA15|Australia, una política exterior multilateral y resiliente
+DETALLE15|El país está consciente de que opera en un mundo cada vez menos estable
+FUENTE15|La Nacion
+NOTICIA16|Clima hoy en Punta Lara, Buenos Aires: el pronóstico del tiempo para este martes 8 diciembre...
+DETALLE16|El SMN anticipa para este martes temperaturas entre 18°C y 26°C.El pronóstico extendido durante la jornada. ¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvias?
 FUENTE16|Clarin
 NOTICIA17|No necesitamos jueces amigos, sino jueces justos
 DETALLE17|Las ternas y los acuerdos pueden cumplir los requisitos legales, pero producir resultados institucionalmente deplorables si los criterios son la afinidad, la obediencia o la gratitud
@@ -57,11 +57,11 @@ FUENTE17|La Nacion
 NOTICIA18|La disyuntiva entre negacionismo y voluntarismo complica la crisis ambiental
 DETALLE18|Más allá de la discusión, subsiste una necesidad insoslayable: avanzar en medidas de adaptación a las consecuencias del cambio climático
 FUENTE18|La Nacion
-NOTICIA19|Cartas de lectores: Pagar la fiesta, no frustrar a los menores, acceso oriental
-DETALLE19|
+NOTICIA19|Otra situación de bullying, y seguimos llegando tarde
+DETALLE19|El reciente suicidio de una adolescente que había pedido ayuda ante situaciones de acoso escolar nos obliga a pensar, más allá de este caso, qué pasa cuando un chico se anima a pedir ayuda. No alcanza con indignarnos si no asumimos la responsabilidad de educar para prevenirlo e intervenir a tiempo
 FUENTE19|La Nacion
-NOTICIA20|Otra situación de bullying, y seguimos llegando tarde
-DETALLE20|El reciente suicidio de una adolescente que había pedido ayuda ante situaciones de acoso escolar nos obliga a pensar, más allá de este caso, qué pasa cuando un chico se anima a pedir ayuda. No alcanza con indignarnos si no asumimos la responsabilidad de educar para prevenirlo e intervenir a tiempo
+NOTICIA20|Cartas de lectores: Pagar la fiesta, no frustrar a los menores, acceso oriental
+DETALLE20|
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
