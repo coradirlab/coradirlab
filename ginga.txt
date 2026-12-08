@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 02:40:45
+ACTUALIZADO|2026-12-08 02:45:53
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Del trasplante óseo a la cirugía 4.0: cien años del primer servicio de ortopedia y traumatol...
-DETALLE1|El equipo del Hospital Italiano de Buenos Aires lideró la aplicación de técnicas a nivel regional; traduce ideas en dispositivos, instrumentos o desarrollos para incorporar a la atención
+NOTICIA1|Javier Milei, sobre la guerra en Medio Oriente: “Creí que iba a terminar más rápido”
+DETALLE1|El Presidente consideró que cometió un error al prever la duración del conflicto y explicó cómo repercutió en la economía argentina; criticó a la prensa y aseguró que la inteligencia artificial no afectará el mercado laboral
 FUENTE1|La Nacion
-NOTICIA2|Independiente decidió apartar del club a un juvenil que festejó la victoria de River: “Esto ...
-DETALLE2|Neyen Rivarola, jugador de la Séptima División del Rojo, celebró la goleada del Millonario en la semifinal del torneo Clausura a través de su Instagram
+NOTICIA2|Del trasplante óseo a la cirugía 4.0: cien años del primer servicio de ortopedia y traumatol...
+DETALLE2|El equipo del Hospital Italiano de Buenos Aires lideró la aplicación de técnicas a nivel regional; traduce ideas en dispositivos, instrumentos o desarrollos para incorporar a la atención
 FUENTE2|La Nacion
-NOTICIA3|Pedro Casteras Aznar, el "genio de las Guillerías" que vivía aislado en un bosque de Girona ...
-DETALLE3|Vivía solo en el establo de una masía abandonada de Cataluña y buscaba empresas que le compraran un motor y una casa antisísmica.Lo encontraron sin vida en mayo de 2021, dentro de su cabaña destruida por el fuego.
-FUENTE3|Clarin
-NOTICIA4|"Gano 5.000 dólares al mes alquilando mi ropa por internet. Antes me daba pavor ir a mi trab...
-DETALLE4|Una mujer que se desempeñó siete años en finanzas, dejó su puesto y encontró en su placard una fuente de ingresos mensuales.Hoy tiene cientos de prendas publicadas en una aplicación y reparte la semana con otro emprendimiento gastronómico.
+NOTICIA3|Independiente decidió apartar del club a un juvenil que festejó la victoria de River: “Esto ...
+DETALLE3|Neyen Rivarola, jugador de la Séptima División del Rojo, celebró la goleada del Millonario en la semifinal del torneo Clausura a través de su Instagram
+FUENTE3|La Nacion
+NOTICIA4|Pedro Casteras Aznar, el "genio de las Guillerías" que vivía aislado en un bosque de Girona ...
+DETALLE4|Vivía solo en el establo de una masía abandonada de Cataluña y buscaba empresas que le compraran un motor y una casa antisísmica.Lo encontraron sin vida en mayo de 2021, dentro de su cabaña destruida por el fuego.
 FUENTE4|Clarin
-NOTICIA5|Scottie Barnes iguala récord de Raptors con 54 puntos en triunfo 117-111 ante Hornets
-DETALLE5|El conjunto canadiense superó a Charlotte con la destacada actuación de su estrella, quien igualó el récord de anotación del equipo con 54 puntos.El jugador, dos veces All-Star, logró 31 puntos en la primera mitad y estableció una nueva marca de tiros de campo anotados en un juego.
+NOTICIA5|"Gano 5.000 dólares al mes alquilando mi ropa por internet. Antes me daba pavor ir a mi trab...
+DETALLE5|Una mujer que se desempeñó siete años en finanzas, dejó su puesto y encontró en su placard una fuente de ingresos mensuales.Hoy tiene cientos de prendas publicadas en una aplicación y reparte la semana con otro emprendimiento gastronómico.
 FUENTE5|Clarin
-NOTICIA6|"La avenida Corrientes, en imaginaria travesía"
-DETALLE6|
+NOTICIA6|Scottie Barnes iguala récord de Raptors con 54 puntos en triunfo 117-111 ante Hornets
+DETALLE6|El conjunto canadiense superó a Charlotte con la destacada actuación de su estrella, quien igualó el récord de anotación del equipo con 54 puntos.El jugador, dos veces All-Star, logró 31 puntos en la primera mitad y estableció una nueva marca de tiros de campo anotados en un juego.
 FUENTE6|Clarin
-NOTICIA7|Departamento de Estado de EEUU confirma una violación de ciberseguridad
-DETALLE7|Una brecha en la herramienta de pago del brazo diplomático de EE.UU. afectó el envío de fondos al personal en el extranjero, detectada hace dos semanas.El gobierno estadounidense refuerza su ciberseguridad tras esta intrusión, que sigue a recientes ataques en otras agencias federales.
+NOTICIA7|"La avenida Corrientes, en imaginaria travesía"
+DETALLE7|
 FUENTE7|Clarin
-NOTICIA8|Nets ganan partidos seguidos por 1ra vez esta temporada al vencer 118-91 a Bulls
-DETALLE8|Julius Randle lideró con 24 puntos en la victoria de Brooklyn 118-91 sobre un Chicago mermado, logrando dos triunfos seguidos por primera vez este año.Los Nets dominaron el tercer cuarto con un parcial de 25-4, destacando el aporte de Danny Wolf y la ausencia de tres titulares clave en los Bulls.
+NOTICIA8|Departamento de Estado de EEUU confirma una violación de ciberseguridad
+DETALLE8|Una brecha en la herramienta de pago del brazo diplomático de EE.UU. afectó el envío de fondos al personal en el extranjero, detectada hace dos semanas.El gobierno estadounidense refuerza su ciberseguridad tras esta intrusión, que sigue a recientes ataques en otras agencias federales.
 FUENTE8|Clarin
-NOTICIA9|Fuerte temporal en varias partes del país: granizo como nieve, árboles caídos y alertas por ...
-DETALLE9|Las lluvias afectaron a Mendoza, Córdoba y Tucumán, donde se reportaron daños en viviendas y calles anegadas.El Servicio Meteorológico Nacional mantiene alertas amarillas y naranjas por tormentas en amplias zonas del centro y norte del país.
+NOTICIA9|Nets ganan partidos seguidos por 1ra vez esta temporada al vencer 118-91 a Bulls
+DETALLE9|Julius Randle lideró con 24 puntos en la victoria de Brooklyn 118-91 sobre un Chicago mermado, logrando dos triunfos seguidos por primera vez este año.Los Nets dominaron el tercer cuarto con un parcial de 25-4, destacando el aporte de Danny Wolf y la ausencia de tres titulares clave en los Bulls.
 FUENTE9|Clarin
-NOTICIA10|"Nos mudamos de Nueva York a una ciudad más pequeña en el Medio Oeste para reducir el estrés...
-DETALLE10|Vivieron más de 20 años en Nueva York, se mudaron a una ciudad más económica y a los 15 meses se arrepintieron.
+NOTICIA10|Fuerte temporal en varias partes del país: granizo como nieve, árboles caídos y alertas por ...
+DETALLE10|Las lluvias afectaron a Mendoza, Córdoba y Tucumán, donde se reportaron daños en viviendas y calles anegadas.El Servicio Meteorológico Nacional mantiene alertas amarillas y naranjas por tormentas en amplias zonas del centro y norte del país.
 FUENTE10|Clarin
-NOTICIA11|Benito descubrió que su esposa le era infiel con un stripper por las frases de su hijo de 5 ...
-DETALLE11|Antes de enfrentarla, el hombre siguió a su pareja y encontró gastos en hoteles en la tarjeta de crédito que ella usaba.La mujer se negó a firmar el divorcio y, según el relato, lo amenazó con denunciarlo falsamente.
+NOTICIA11|"Nos mudamos de Nueva York a una ciudad más pequeña en el Medio Oeste para reducir el estrés...
+DETALLE11|Vivieron más de 20 años en Nueva York, se mudaron a una ciudad más económica y a los 15 meses se arrepintieron.
 FUENTE11|Clarin
-NOTICIA12|Artesanos, costumbres y mitos de una tradición que nació entre el fuego y el acero
-DETALLE12|La cuchillería argentina conserva un legado de forjadores, artesanos y coleccionistas que mantienen vigente una de las expresiones más características de la cultura gaucha
-FUENTE12|La Nacion
-NOTICIA13|La difícil tarea de construir la competitividad metro a metro en la agroindustria
-DETALLE13|El avance de los proyectos de ley sobre biocombustibles y cabotaje pone en primer plano la necesidad de impulsar el desarrollo de los mercdos y bajar costos a la producción
+NOTICIA12|Benito descubrió que su esposa le era infiel con un stripper por las frases de su hijo de 5 ...
+DETALLE12|Antes de enfrentarla, el hombre siguió a su pareja y encontró gastos en hoteles en la tarjeta de crédito que ella usaba.La mujer se negó a firmar el divorcio y, según el relato, lo amenazó con denunciarlo falsamente.
+FUENTE12|Clarin
+NOTICIA13|Artesanos, costumbres y mitos de una tradición que nació entre el fuego y el acero
+DETALLE13|La cuchillería argentina conserva un legado de forjadores, artesanos y coleccionistas que mantienen vigente una de las expresiones más características de la cultura gaucha
 FUENTE13|La Nacion
-NOTICIA14|Gabriel Pinto Cáceres, creador de la ingeniosa expendedora de carne: “A esta primera máquina...
-DETALLE14|Junto con Maximiliano Mure Pacheco llevó adelante esta iniciativa que se encuentra en Córdoba
+NOTICIA14|La difícil tarea de construir la competitividad metro a metro en la agroindustria
+DETALLE14|El avance de los proyectos de ley sobre biocombustibles y cabotaje pone en primer plano la necesidad de impulsar el desarrollo de los mercdos y bajar costos a la producción
 FUENTE14|La Nacion
-NOTICIA15|Leche de burra: un emprendimiento argentino quedó entre los más innovadores del planeta
-DETALLE15|Equslac, una firma de Córdoba, es finalista de un programa impulsado por Eatable Adventures y BID Lab para acompañar emprendimientos vinculados con la alimentación; su producto ya lo consumen unos 70 chicos
+NOTICIA15|Gabriel Pinto Cáceres, creador de la ingeniosa expendedora de carne: “A esta primera máquina...
+DETALLE15|Junto con Maximiliano Mure Pacheco llevó adelante esta iniciativa que se encuentra en Córdoba
 FUENTE15|La Nacion
-NOTICIA16|“Ni soñaba con esto”: invirtió US$200.000 con ocho amigos y recuperó una bodega cerrada de l...
-DETALLE16|Miguel Ángel Delgado había estudiado enología, pero durante décadas trabajó en otras actividades; ya jubilado, se sumó a un proyecto en Darwin, Río Negro, y busca abrirse camino con vinos propios
+NOTICIA16|Leche de burra: un emprendimiento argentino quedó entre los más innovadores del planeta
+DETALLE16|Equslac, una firma de Córdoba, es finalista de un programa impulsado por Eatable Adventures y BID Lab para acompañar emprendimientos vinculados con la alimentación; su producto ya lo consumen unos 70 chicos
 FUENTE16|La Nacion
-NOTICIA17|Australia, una política exterior multilateral y resiliente
-DETALLE17|El país está consciente de que opera en un mundo cada vez menos estable
+NOTICIA17|“Ni soñaba con esto”: invirtió US$200.000 con ocho amigos y recuperó una bodega cerrada de l...
+DETALLE17|Miguel Ángel Delgado había estudiado enología, pero durante décadas trabajó en otras actividades; ya jubilado, se sumó a un proyecto en Darwin, Río Negro, y busca abrirse camino con vinos propios
 FUENTE17|La Nacion
-NOTICIA18|Clima hoy en Punta Lara, Buenos Aires: el pronóstico del tiempo para este martes 8 diciembre...
-DETALLE18|El SMN anticipa para este martes temperaturas entre 18°C y 26°C.El pronóstico extendido durante la jornada. ¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvias?
-FUENTE18|Clarin
-NOTICIA19|No necesitamos jueces amigos, sino jueces justos
-DETALLE19|Las ternas y los acuerdos pueden cumplir los requisitos legales, pero producir resultados institucionalmente deplorables si los criterios son la afinidad, la obediencia o la gratitud
-FUENTE19|La Nacion
-NOTICIA20|La disyuntiva entre negacionismo y voluntarismo complica la crisis ambiental
-DETALLE20|Más allá de la discusión, subsiste una necesidad insoslayable: avanzar en medidas de adaptación a las consecuencias del cambio climático
+NOTICIA18|Australia, una política exterior multilateral y resiliente
+DETALLE18|El país está consciente de que opera en un mundo cada vez menos estable
+FUENTE18|La Nacion
+NOTICIA19|Clima hoy en Punta Lara, Buenos Aires: el pronóstico del tiempo para este martes 8 diciembre...
+DETALLE19|El SMN anticipa para este martes temperaturas entre 18°C y 26°C.El pronóstico extendido durante la jornada. ¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvias?
+FUENTE19|Clarin
+NOTICIA20|No necesitamos jueces amigos, sino jueces justos
+DETALLE20|Las ternas y los acuerdos pueden cumplir los requisitos legales, pero producir resultados institucionalmente deplorables si los criterios son la afinidad, la obediencia o la gratitud
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
