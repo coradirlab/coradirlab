@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 13:15:50
+ACTUALIZADO|2026-12-08 13:20:47
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Por dónde pasan los partidos de las Leonas y qué canal los transmite en vivo
-DETALLE1|La selección argentina femenina compite desde esta semana en la FIH Pro League 2026-2027, donde ya fue campeón en dos oportunidades
-FUENTE1|La Nacion
-NOTICIA2|El extraño hallazgo en Francia: un hombre apareció muerto con una flecha en el pecho y sospe...
-DETALLE2|El sospechoso portugués, de 48 años, fue imputado y permanece en prisión preventiva tras la muerte de Kiante Dos Santos, de 38 años, en Relecq-Kerhuon, Bretaña
-FUENTE2|Infobae Mundo
-NOTICIA3|Nuevo ataque de Milei a Carlos Pagni, columnista de LA NACION: “Mediocre y mentiroso”
-DETALLE3|El Presidente cuestionó con dureza al periodista durante una entrevista radial; lo acusó de querer “sembrar terror”
+NOTICIA1|El Consejo Central Judío de Alemania criticó a los partidos tradicionales tras la elección d...
+DETALLE1|La designación le permitirá incorporarse al Bundesrat, el órgano que reúne a los gobiernos de los 16 estados alemanes, tras imponerse en una cámara regional de 83 escaños mediante sufragio secreto
+FUENTE1|Infobae Mundo
+NOTICIA2|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE2|La Nacion
+NOTICIA3|Naranja Mandarina: la pyme textil advierte que podría cerrar por un juicio laboral de $190 m...
+DETALLE3|Los dueños de la empresa textil de Junín afirmaron que quedaron al borde del cierre por una condena que superó los $190 millones y el embargo de sus cuentas bancarias; reclaman que la Suprema Corte bonaerense levante la medida
 FUENTE3|La Nacion
-NOTICIA4|Se avecina una “semana cambiante”: después de los 33°C llegan las lluvias y tormentas
-DETALLE4|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
+NOTICIA4|Por dónde pasan los partidos de las Leonas y qué canal los transmite en vivo
+DETALLE4|La selección argentina femenina compite desde esta semana en la FIH Pro League 2026-2027, en la que ya fue campeona en dos oportunidades
 FUENTE4|La Nacion
-NOTICIA5|Calor y lluvias en AMBA: cuándo llegan las tormentas, qué zonas entran en alerta y cuándo vu...
-DETALLE5|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
-FUENTE5|La Nacion
-NOTICIA6|Por dónde pasan la final de Reserva entre Boca y Talleres y qué canal lo transmite en vivo
-DETALLE6|El encuentro entre el equipo dirigido por Mariano Herrón y la T se disputa este martes en el estadio Florencio Sola, con arbitraje de Mauro Trinidad
+NOTICIA5|El extraño hallazgo en Francia: un hombre apareció muerto con una flecha en el pecho y sospe...
+DETALLE5|El sospechoso portugués, de 48 años, fue imputado y permanece en prisión preventiva tras la muerte de Kiante Dos Santos, de 38 años, en Relecq-Kerhuon, Bretaña
+FUENTE5|Infobae Mundo
+NOTICIA6|Nuevo ataque de Milei a Carlos Pagni, columnista de LA NACION: “Mediocre y mentiroso”
+DETALLE6|El Presidente cuestionó con dureza al periodista durante una entrevista radial; lo acusó de querer “sembrar terror”
 FUENTE6|La Nacion
-NOTICIA7|La millonaria caja sindical de la Uatre que fue de Pro y el PJ, y que se volvió casi una obs...
-DETALLE7|La Unión Argentina de Trabajadores Rurales y Estibadores (Uatre) tiene su obra social intervenida por el Gobierno desde la llegada de Milei y ahora una cautelar desplazó a su jefe, acusado de lavado de dinero
+NOTICIA7|Se avecina una “semana cambiante”: después de los 33°C llegan las lluvias y tormentas
+DETALLE7|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
 FUENTE7|La Nacion
-NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE8|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+NOTICIA8|Calor y lluvias en AMBA: cuándo llegan las tormentas, qué zonas entran en alerta y cuándo vu...
+DETALLE8|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
 FUENTE8|La Nacion
-NOTICIA9|Milei volvió a arremeter contra Salvia: “La UCA debería tomar medidas con este impresentable”
-DETALLE9|El Presidente cuestionó una vez más la metodología implementada por el Observatorio de la Deuda Social Argentina; el dato de pobreza arrojó un 43%, un número que el Gobierno rechaza
+NOTICIA9|Por dónde pasan la final de Reserva entre Boca y Talleres y qué canal lo transmite en vivo
+DETALLE9|El encuentro entre el equipo dirigido por Mariano Herrón y la T se disputa este martes en el estadio Florencio Sola, con arbitraje de Mauro Trinidad
 FUENTE9|La Nacion
-NOTICIA10|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE10|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA10|La millonaria caja sindical de la Uatre que fue de Pro y el PJ, y que se volvió casi una obs...
+DETALLE10|La Unión Argentina de Trabajadores Rurales y Estibadores (Uatre) tiene su obra social intervenida por el Gobierno desde la llegada de Milei y ahora una cautelar desplazó a su jefe, acusado de lavado de dinero
 FUENTE10|La Nacion
-NOTICIA11|Hallaron a un jubilado muerto en el baño de su casa en Lanús: estaba maniatado, golpeado y c...
-DETALLE11|Tenía 76 años; la policía encontró pertenencias de la víctima que habían sido preparadas para ser sustraídas
+NOTICIA11|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE11|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
 FUENTE11|La Nacion
-NOTICIA12|Inhabilitan de por vida al automovilista que conducía borracho por la Ruta 2, chocó una para...
-DETALLE12|Lo resolvió el Ministerio de Transporte bonaerense respecto de Demián Héctor Torres Solalindez, que manejaba con 1,64 gramos por litro de alcohol en sangre, cuando en la provincia rige la tolerancia cero
+NOTICIA12|Milei volvió a arremeter contra Salvia: “La UCA debería tomar medidas con este impresentable”
+DETALLE12|El Presidente cuestionó una vez más la metodología implementada por el Observatorio de la Deuda Social Argentina; el dato de pobreza arrojó un 43%, un número que el Gobierno rechaza
 FUENTE12|La Nacion
-NOTICIA13|La isla del Caribe que empieza a recibir inmigrantes deportados por el ICE
-DETALLE13|Jamaica aceptó en octubre el primer vuelo de migrantes de terceros países, bajo un memorando firmado en junio con Washington.
+NOTICIA13|Hallaron a un jubilado muerto en el baño de su casa en Lanús: estaba maniatado, golpeado y c...
+DETALLE13|Tenía 76 años; la policía encontró pertenencias de la víctima que habían sido preparadas para ser sustraídas
 FUENTE13|La Nacion
-NOTICIA14|Un exjugador de Manchester City cuestionó la titularidad de Enzo Fernández por sobre la de u...
-DETALLE14|El francés Samir Nasri, que brilló durante varios años en el conjunto ciudadano, dio su punto de vista sobre la ausencia del equipo titular de Rayan Cherki y lo relacionó directamente al vínculo entre el DT Enzo Maresca y el mediocampista argentino
+NOTICIA14|Inhabilitan de por vida al automovilista que conducía borracho por la Ruta 2, chocó una para...
+DETALLE14|Lo resolvió el Ministerio de Transporte bonaerense respecto de Demián Héctor Torres Solalindez, que manejaba con 1,64 gramos por litro de alcohol en sangre, cuando en la provincia rige la tolerancia cero
 FUENTE14|La Nacion
-NOTICIA15|Martín Gana, consultor, sobre empresas del agro con dificultades: “Lo llamativo es que el pr...
-DETALLE15|Los costos internos en dólares y los gastos de estructura y administración influyen cada vez más en el negocio
+NOTICIA15|La isla del Caribe que empieza a recibir inmigrantes deportados por el ICE
+DETALLE15|Jamaica aceptó en octubre el primer vuelo de migrantes de terceros países, bajo un memorando firmado en junio con Washington.
 FUENTE15|La Nacion
-NOTICIA16|Habló la mujer que vio por última vez a Romina, la turista desaparecida en El Calafate: “Emp...
-DETALLE16|La empleada del complejo de cabañas donde se hospedó la joven de Tigre reveló que dejó sus cosas en la habitación; intensa búsqueda en el cerro Calafate
+NOTICIA16|Un exjugador de Manchester City cuestionó la titularidad de Enzo Fernández por sobre la de u...
+DETALLE16|El francés Samir Nasri, que brilló durante varios años en el conjunto ciudadano, dio su punto de vista sobre la ausencia del equipo titular de Rayan Cherki y lo relacionó directamente al vínculo entre el DT Enzo Maresca y el mediocampista argentino
 FUENTE16|La Nacion
-NOTICIA17|Alemania, ante un quiebre histórico: una extrema derecha radicalizada rompe el “cordón sanit...
-DETALLE17|Con una AfD cada vez más radicalizada y en ascenso en las encuestas, la victoria expone las fisuras de los partidos tradicionales y anticipa una disputa por el poder nacional
+NOTICIA17|Martín Gana, consultor, sobre empresas del agro con dificultades: “Lo llamativo es que el pr...
+DETALLE17|Los costos internos en dólares y los gastos de estructura y administración influyen cada vez más en el negocio
 FUENTE17|La Nacion
-NOTICIA18|Boca vs. Talleres, por la final de Reserva: horario y dónde ver por TV o streaming
-DETALLE18|El encuentro entre el equipo dirigido por Mariano Herrón y la T se disputa este martes en el estadio Florencio Sola, con arbitraje de Mauro Trinidad
+NOTICIA18|Habló la mujer que vio por última vez a Romina, la turista desaparecida en El Calafate: “Emp...
+DETALLE18|La empleada del complejo de cabañas donde se hospedó la joven de Tigre reveló que dejó sus cosas en la habitación; intensa búsqueda en el cerro Calafate
 FUENTE18|La Nacion
-NOTICIA19|Secretario del Tesoro amenaza a Irán con una "respuesta devastadora" si ataca a EEUU o a sus...
-DETALLE19|El responsable del Tesoro de EE.UU. advirtió a Irán de una "respuesta devastadora" si ataca a fuerzas estadounidenses o sus aliados tras nuevas sanciones.Las medidas incluyen sanciones a una red que facilita exportaciones de petróleo iraní, buscando aislar económicamente al régimen de Teherán.
-FUENTE19|Clarin
-NOTICIA20|Fixture de las Leonas en la FIH Pro League 2026-2027
-DETALLE20|La selección argentina buscará su tercer título en el certamen, tras ganar el Mundial 2026; todos los partidos y el formato de competencia
+NOTICIA19|Alemania, ante un quiebre histórico: una extrema derecha radicalizada rompe el “cordón sanit...
+DETALLE19|Con una AfD cada vez más radicalizada y en ascenso en las encuestas, la victoria expone las fisuras de los partidos tradicionales y anticipa una disputa por el poder nacional
+FUENTE19|La Nacion
+NOTICIA20|Boca vs. Talleres, por la final de Reserva: horario y dónde ver por TV o streaming
+DETALLE20|El encuentro entre el equipo dirigido por Mariano Herrón y la T se disputa este martes en el estadio Florencio Sola, con arbitraje de Mauro Trinidad
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
