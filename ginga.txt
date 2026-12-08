@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 18:20:44
+ACTUALIZADO|2026-12-08 18:25:35
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Champions League, EN VIVO: el minuto a minuto de los partidos
 DETALLE1|Se disputa en Europa la sexta fecha, la última del año, con siete partidos en simultáneo
 FUENTE1|La Nacion
-NOTICIA2|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
-DETALLE2|Romina Lescano Díaz había sido vista por última vez el 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
+NOTICIA2|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Operativo Marea Blanca: pacto de silencio tras el secuestro de 105 kilos de cocaína valuados...
-DETALLE3|Cinco de los seis detenidos se negaron a declarar cuando fueron indagados por el juez federal Adrián González Charvay; el restante dijo no tener nada que ver con maniobras de narcotráfico
-FUENTE3|La Nacion
-NOTICIA4|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
-DETALLE4|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
+NOTICIA3|Bessent advirtió a Irán con una respuesta “devastadora” si ataca a fuerzas de Estados Unidos...
+DETALLE3|El Tesoro sancionó una red de transporte de crudo iraní dirigida por un exdiputado ucraniano con nacionalidad rusa y pronosticó que la economía de Irán se contraerá un 25% hasta marzo, el mismo día en que Qatar acusó a Teherán de atacar uno de sus buques metaneros
+FUENTE3|Infobae Mundo
+NOTICIA4|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
+DETALLE4|Romina Lescano Díaz había sido vista por última vez el 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
 FUENTE4|La Nacion
-NOTICIA5|Las autoridades de Reino Unido y otros países detuvieron a 55 sospechosos por redes de agres...
-DETALLE5|La NCA compartió datos con cuerpos de seguridad de Estados Unidos, Canadá, Europa y África, donde se concretaron 30 capturas, mientras que otras 25 tuvieron lugar en territorio británico durante la operación
-FUENTE5|Infobae Mundo
-NOTICIA6|Tres fiestas gratuitas del pan dulce en la provincia de Buenos Aires: cuándo y dónde son
-DETALLE6|Más de 80 expositores se reunirán en Parque La Estación de Avellaneda, mientras que en Morón se elegirá la mejor receta regional y habrá clases de cocina en Suipacha
+NOTICIA5|Operativo Marea Blanca: pacto de silencio tras el secuestro de 105 kilos de cocaína valuados...
+DETALLE5|Cinco de los seis detenidos se negaron a declarar cuando fueron indagados por el juez federal Adrián González Charvay; el restante dijo no tener nada que ver con maniobras de narcotráfico
+FUENTE5|La Nacion
+NOTICIA6|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
+DETALLE6|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
 FUENTE6|La Nacion
-NOTICIA7|Yael Falcón Pérez fue elegido el árbitro para la final entre Rosario Central y River: quiéne...
-DETALLE7|La AFA confirmó el equipo arbitral para la definición del Torneo Clausura 2026, que se disputará este sábado, a las 19, en La Plata; los antecedentes del juez
-FUENTE7|La Nacion
-NOTICIA8|Qué pasa en el organismo cuando consumimos edulcorantes
-DETALLE8|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
+NOTICIA7|Las autoridades de Reino Unido y otros países detuvieron a 55 sospechosos por redes de agres...
+DETALLE7|La NCA compartió datos con cuerpos de seguridad de Estados Unidos, Canadá, Europa y África, donde se concretaron 30 capturas, mientras que otras 25 tuvieron lugar en territorio británico durante la operación
+FUENTE7|Infobae Mundo
+NOTICIA8|Tres fiestas gratuitas del pan dulce en la provincia de Buenos Aires: cuándo y dónde son
+DETALLE8|Más de 80 expositores se reunirán en Parque La Estación de Avellaneda, mientras que en Morón se elegirá la mejor receta regional y habrá clases de cocina en Suipacha
 FUENTE8|La Nacion
-NOTICIA9|Mario Alonso Puig detalló por qué el amor puede ser una clave para alcanzar la felicidad
-DETALLE9|El cirujano y conferencista español reflexionó, en diálogo con LA NACION, sobre el bienestar, el amor y la importancia de aceptar las propias heridas
+NOTICIA9|Yael Falcón Pérez fue elegido el árbitro para la final entre Rosario Central y River: quiéne...
+DETALLE9|La AFA confirmó el equipo arbitral para la definición del Torneo Clausura 2026, que se disputará este sábado, a las 19, en La Plata; los antecedentes del juez
 FUENTE9|La Nacion
-NOTICIA10|Tras una semana sin rastros, hallaron muerta a la turista que estaba perdida en el cerro Cal...
-DETALLE10|La búsqueda de Romina Lezcano Díaz se concentró en la ladera este del cerro, donde se sumaron un avión y rescatistas especializados
+NOTICIA10|Qué pasa en el organismo cuando consumimos edulcorantes
+DETALLE10|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
 FUENTE10|La Nacion
-NOTICIA11|La frase de Gabriel Rolón que invita a pensar cómo nos atraviesan el pasado y el futuro
-DETALLE11|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+NOTICIA11|Mario Alonso Puig detalló por qué el amor puede ser una clave para alcanzar la felicidad
+DETALLE11|El cirujano y conferencista español reflexionó, en diálogo con LA NACION, sobre el bienestar, el amor y la importancia de aceptar las propias heridas
 FUENTE11|La Nacion
-NOTICIA12|Cuánto ejercicio se recomienda para cuidar la salud mental, según Daniel López Rosetti
-DETALLE12|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+NOTICIA12|Tras una semana sin rastros, hallaron muerta a la turista que estaba perdida en el cerro Cal...
+DETALLE12|La búsqueda de Romina Lezcano Díaz se concentró en la ladera este del cerro, donde se sumaron un avión y rescatistas especializados
 FUENTE12|La Nacion
-NOTICIA13|Lionel Messi tendrá su propio muñeco Ken: las fotos del diseño que saldrá a la venta con la ...
-DETALLE13|El excapitán de la selección argentina se suma a la línea Kenbassadors; el producto replica sus tatuajes distintivos y su estética deportiva bajo un estricto control de calidad
+NOTICIA13|La frase de Gabriel Rolón que invita a pensar cómo nos atraviesan el pasado y el futuro
+DETALLE13|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
 FUENTE13|La Nacion
-NOTICIA14|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE14|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA14|Cuánto ejercicio se recomienda para cuidar la salud mental, según Daniel López Rosetti
+DETALLE14|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
 FUENTE14|La Nacion
-NOTICIA15|El truco casero con dos elementos que tenés en tu casa para sacar los pelos del perro del auto
-DETALLE15|Viajar con mascotas se volvió habitual en muchos hogares, pero el tapizado y el baúl suelen llenarse de pelo difícil de quitar
+NOTICIA15|Lionel Messi tendrá su propio muñeco Ken: las fotos del diseño que saldrá a la venta con la ...
+DETALLE15|El excapitán de la selección argentina se suma a la línea Kenbassadors; el producto replica sus tatuajes distintivos y su estética deportiva bajo un estricto control de calidad
 FUENTE15|La Nacion
-NOTICIA16|El Banco Central hace equilibrio para tratar de evitar presiones sobre las tasas
-DETALLE16|En medio del repunte estacional de la demanda de pesos, la entidad retira e inyecta a la vez liquidez a plaza mientras mantiene tutelado al dólar y busca no cortar la compra de reservas
+NOTICIA16|El truco casero con dos elementos que tenés en tu casa para sacar los pelos del perro del auto
+DETALLE16|Viajar con mascotas se volvió habitual en muchos hogares, pero el tapizado y el baúl suelen llenarse de pelo difícil de quitar
 FUENTE16|La Nacion
-NOTICIA17|Motín en un instituto de menores de Lomas de Zamora: hay dos detenidos
-DETALLE17|El episodio transcurre en un establecimiento situado en la intersección de Larroque y 12 de octubre; la Policía montó un operativo para controlar la situación
+NOTICIA17|El Banco Central hace equilibrio para tratar de evitar presiones sobre las tasas
+DETALLE17|En medio del repunte estacional de la demanda de pesos, la entidad retira e inyecta a la vez liquidez a plaza mientras mantiene tutelado al dólar y busca no cortar la compra de reservas
 FUENTE17|La Nacion
-NOTICIA18|La Recopa de Campeones, el primer desaguisado de Tapia con el calendario del fútbol argentin...
-DETALLE18|Ni Boca ni Rosario Central ni Estudiantes aceptan disputarla en enero; ¿se posterga?
+NOTICIA18|Motín en un instituto de menores de Lomas de Zamora: hay dos detenidos
+DETALLE18|El episodio transcurre en un establecimiento situado en la intersección de Larroque y 12 de octubre; la Policía montó un operativo para controlar la situación
 FUENTE18|La Nacion
-NOTICIA19|Se desarma un mito: bajan las retenciones y la recaudación se mantiene en niveles elevados
-DETALLE19|La cosecha récord permitió sostener un importante ingreso por derechos de exportación; el dato no prueba que el alivio fiscal se autofinancie, pero sí que una menor alícuota no implica necesariamente una caída proporcional de recursos
+NOTICIA19|La Recopa de Campeones, el primer desaguisado de Tapia con el calendario del fútbol argentin...
+DETALLE19|Ni Boca ni Rosario Central ni Estudiantes aceptan disputarla en enero; ¿se posterga?
 FUENTE19|La Nacion
-NOTICIA20|Milei redobló su ataque contra el periodismo y apuntó contra Nelson Castro por una opinión s...
-DETALLE20|Además del Presidente, el canciller Pablo Quirno y el asesor presidencial Santiago Caputo también salieron al cruce del conductor; con el miso tono, el ministro de Economía le contestó también a Andrés Oppenheimer
+NOTICIA20|Se desarma un mito: bajan las retenciones y la recaudación se mantiene en niveles elevados
+DETALLE20|La cosecha récord permitió sostener un importante ingreso por derechos de exportación; el dato no prueba que el alivio fiscal se autofinancie, pero sí que una menor alícuota no implica necesariamente una caída proporcional de recursos
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
