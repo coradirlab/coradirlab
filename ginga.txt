@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 10:45:48
+ACTUALIZADO|2026-12-08 10:50:44
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Murió Ricardo “Gato” Handley, un líder del Citibank que tuvo un rol clave en las privatizaci...
-DETALLE1|Tenía 83 años; presidió la filial argentina y la operación regional del banco norteamericano, donde encabezó el proceso de capitalización de la deuda externa; había participado en el histórico plantel de los Pumas de 1965
+NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE1|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
 FUENTE1|La Nacion
-NOTICIA2|Zohran Mamdani, alcalde: “Las familias con hijos pequeños tienen el doble de probabilidades ...
-DETALLE2|Zohran Mamdani advirtió que las familias con hijos pequeños tienen más probabilidades de dejar Nueva York y defendió medidas para hacer más asequible la crianza en la ciudad
+NOTICIA2|Rodrigo Tapari recibió el alta tras la delicada operación a la que se sometió y reveló cómo ...
+DETALLE2|El músico fue intervenido por una peritonitis, pero durante el posoperatorio sufrió una insuficiencia respiratoria que prolongó su internación
 FUENTE2|La Nacion
-NOTICIA3|Enzo Fernández va a Barcelona y juega una pulseada con Rodri: Manchester City busca dar un g...
-DETALLE3|El conjunto inglés visitará tierra catalana en en el partido más atractivo de este martes en el torneo
+NOTICIA3|En el G20, Milei atacará al “proteccionismo” y defenderá la expansión sin límites de la IA
+DETALLE3|En Mar-a-Lago, el Presidente volverá a marcar diferencias con el brasileño Lula da Silva; Malvinas, quedaría fuera de la agenda oficial de la cumbre; expectativas de una foto con Trump
 FUENTE3|La Nacion
-NOTICIA4|Breve historia de la mesa de luz: del comienzo funcional a su lugar actual de verdadero faro...
-DETALLE4|El pequeño mueble junto a la cama nació en Europa medieval con la misión de esconder el orinal y se transformó entre los siglos XVII y el XIX
+NOTICIA4|Murió Ricardo “Gato” Handley, un líder del Citibank que tuvo un rol clave en las privatizaci...
+DETALLE4|Tenía 83 años; presidió la filial argentina y la operación regional del banco norteamericano, donde encabezó el proceso de capitalización de la deuda externa; había participado en el histórico plantel de los Pumas de 1965
 FUENTE4|La Nacion
-NOTICIA5|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA5|Zohran Mamdani, alcalde: “Las familias con hijos pequeños tienen el doble de probabilidades ...
+DETALLE5|Zohran Mamdani advirtió que las familias con hijos pequeños tienen más probabilidades de dejar Nueva York y defendió medidas para hacer más asequible la crianza en la ciudad
 FUENTE5|La Nacion
-NOTICIA6|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE6|Por el feriado de hoy no hay actividad en el mercado financiero y, tanto para el dólar oficial como para el dólar blue se toman como referencia los valores de cierre del último día hábil de la semana
+NOTICIA6|Enzo Fernández va a Barcelona y juega una pulseada con Rodri: Manchester City busca dar un g...
+DETALLE6|El conjunto inglés visitará tierra catalana en en el partido más atractivo de este martes en el torneo
 FUENTE6|La Nacion
-NOTICIA7|Los Interclubes de Primera del tenis argentino entran en la etapa de definición en Vicente L...
-DETALLE7|El tradicional certamen, ahora disputado en superficie dura en el Círculo de la Fuerza Aérea, ya tiene semifinales aseguradas
+NOTICIA7|Breve historia de la mesa de luz: del comienzo funcional a su lugar actual de verdadero faro...
+DETALLE7|El pequeño mueble junto a la cama nació en Europa medieval con la misión de esconder el orinal y se transformó entre los siglos XVII y el XIX
 FUENTE7|La Nacion
-NOTICIA8|La Justicia intervino el gremio de los trabajadores rurales e investiga a su jefe por admini...
-DETALLE8|Un fallo de la justicia federal de Tucumán ordenó apartar a José Voytenco de la Uatre; había elecciones previstas para la semana que viene
+NOTICIA8|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE8|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE8|La Nacion
-NOTICIA9|No siempre llega sin aviso: revelan qué síntomas anteceden a un paro cardíaco y por qué suel...
-DETALLE9|Un estudio publicado en Circulation analizó los testimonios de sobrevivientes tras el alta hospitalaria y reveló que la mayoría subestima los síntomas previos o intenta ir por sus propios medios a una guardia
+NOTICIA9|Los Interclubes de Primera del tenis argentino entran en la etapa de definición en Vicente L...
+DETALLE9|El tradicional certamen, ahora disputado en superficie dura en el Círculo de la Fuerza Aérea, ya tiene semifinales aseguradas
 FUENTE9|La Nacion
-NOTICIA10|Se avecina una “semana cambiante”: después de los 33°C llegan las lluvias y tormentas
-DETALLE10|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
+NOTICIA10|La Justicia intervino el gremio de los trabajadores rurales e investiga a su jefe por admini...
+DETALLE10|Un fallo de la justicia federal de Tucumán ordenó apartar a José Voytenco de la Uatre; había elecciones previstas para la semana que viene
 FUENTE10|La Nacion
-NOTICIA11|Calor y lluvias en AMBA: cuándo llegan las tormentas, qué zonas entran en alerta y cuándo vu...
-DETALLE11|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
+NOTICIA11|No siempre llega sin aviso: revelan qué síntomas anteceden a un paro cardíaco y por qué suel...
+DETALLE11|Un estudio publicado en Circulation analizó los testimonios de sobrevivientes tras el alta hospitalaria y reveló que la mayoría subestima los síntomas previos o intenta ir por sus propios medios a una guardia
 FUENTE11|La Nacion
-NOTICIA12|Caminaba por unas escaleras de Mar del Plata, perdió el equilibrio, se cayó y murió
-DETALLE12|La mujer de 80 años estaba paseando en las inmediaciones de la denominada Banquina de los Pescadores
+NOTICIA12|Se avecina una “semana cambiante”: después de los 33°C llegan las lluvias y tormentas
+DETALLE12|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
 FUENTE12|La Nacion
-NOTICIA13|Un camión y una combi chocaron en la ruta 226: al menos 20 heridos
-DETALLE13|El incidente ocurrió a última hora de este lunes a la altura del kilómetro 104; al parecer, se desprendió el acoplado del vehículo de mayor porte; una de las víctimas permanece internada en terapia intensiva, en tanto que las otras se encuentran estables
+NOTICIA13|Calor y lluvias en AMBA: cuándo llegan las tormentas, qué zonas entran en alerta y cuándo vu...
+DETALLE13|El miércoles concentrará la mayor probabilidad de precipitaciones, antes de una mejora temporaria; el pronóstico anticipa otro período de inestabilidad para el próximo domingo
 FUENTE13|La Nacion
-NOTICIA14|AfD encabezará el primer gobierno regional de ultraderecha en Alemania desde la caída del na...
-DETALLE14|Ulrich Siegmund fue elegido en la segunda votación parlamentaria en Sajonia-Anhalt; el resultado representa un quiebre político para el país y un nuevo revés para el canciller Friedrich Merz
+NOTICIA14|Caminaba por unas escaleras de Mar del Plata, perdió el equilibrio, se cayó y murió
+DETALLE14|La mujer de 80 años estaba paseando en las inmediaciones de la denominada Banquina de los Pescadores
 FUENTE14|La Nacion
-NOTICIA15|Calendario escolar: cuándo empiezan las clases en Córdoba 2027
-DETALLE15|El ministerio de Educación provincial confirmó las fechas de inicio, finalización y vacaciones de invierno
+NOTICIA15|Un camión y una combi chocaron en la ruta 226: al menos 20 heridos
+DETALLE15|El incidente ocurrió a última hora de este lunes a la altura del kilómetro 104; al parecer, se desprendió el acoplado del vehículo de mayor porte; una de las víctimas permanece internada en terapia intensiva, en tanto que las otras se encuentran estables
 FUENTE15|La Nacion
-NOTICIA16|Un partido de ultraderecha gobernará un estado alemán por primera vez desde la era nazi
-DETALLE16|Ulrich Siegmund, de Alternativa para Alemania, quedó al frente de Sajonia-Anhalt. Prometió una “ofensiva de deportación” y sacar a la región de la radiodifusión pública. Es un nuevo golpe para el gobierno de Friedrich Merz
-FUENTE16|Infobae Mundo
-NOTICIA17|La última noche de Los Redondos: la entrevista de 6 horas, lo que dijo el Indio y la llegada...
-DETALLE17|En Una noche de cristal, biodrama protagonizado por los periodistas Martín Correa, Humphrey Inzillo y Pablo Marchetti, se podrá escuchar una conversación histórica entre el Indio, Skay y Poli ocurrida 25 años atrás
-FUENTE17|La Nacion
-NOTICIA18|Las Next Gen ATP Finals: el torneo que presenta al futuro del tenis y tiene un reglamento in...
-DETALLE18|Desde este miércoles, en Italia, comenzará el certamen que reúne a los mejores Sub 20 del tour; Chela y Monachesi, la presencia argentina como entrenadores del estadounidense Blanch
+NOTICIA16|AfD encabezará el primer gobierno regional de ultraderecha en Alemania desde la caída del na...
+DETALLE16|Ulrich Siegmund fue elegido en la segunda votación parlamentaria en Sajonia-Anhalt; el resultado representa un quiebre político para el país y un nuevo revés para el canciller Friedrich Merz
+FUENTE16|La Nacion
+NOTICIA17|"Tomaba mi propia transpiración": el estremecedor relato de uno de los pescadores rescatados...
+DETALLE17|Fue una de las dos personas que lograron separarse del resto del grupo para poder pedir ayuda.Contó que sufrieron la falta de agua y que fueron atacados por un enjambre de abejas.
+FUENTE17|Clarin
+NOTICIA18|Calendario escolar: cuándo empiezan las clases en Córdoba 2027
+DETALLE18|El ministerio de Educación provincial confirmó las fechas de inicio, finalización y vacaciones de invierno
 FUENTE18|La Nacion
-NOTICIA19|Karina Milei levanta el perfil y se muestra como complemento de su hermano
-DETALLE19|La secretaria general visita empresas y busca mostrar un rol “productivista” en medio de las turbulencias económicas; el ida y vuelta con Moria Casán y el rechazo a la Revista Gente
-FUENTE19|La Nacion
-NOTICIA20|El Gobierno apuntó contra Lula tras la cumbre del Mercosur: “Brasil nos quiere de rehenes”
-DETALLE20|El canciller Pablo Quirno se refirió también al futuro de la relación con Israel si sale Netanyahu y pidió acelerar la aprobación del proyecto de Soberanía Nacional
-FUENTE20|La Nacion
+NOTICIA19|Un partido de ultraderecha gobernará un estado alemán por primera vez desde la era nazi
+DETALLE19|Ulrich Siegmund, de Alternativa para Alemania, quedó al frente de Sajonia-Anhalt. Prometió una “ofensiva de deportación” y sacar a la región de la radiodifusión pública. Es un nuevo golpe para el gobierno de Friedrich Merz
+FUENTE19|Infobae Mundo
+NOTICIA20|Manchester United vs RB Leipzig, por la Champions League EN VIVO: a qué hora juegan, formaci...
+DETALLE20|Mauricio Pochettino busca su segunda victoria al frente del conjunto inglés tras cortar la racha negativa el sábado ante Coventry City por la Premier. Martín Demichelis intentará darle otro golpe con el equipo alemán. A las 17, por ESPN 2.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
