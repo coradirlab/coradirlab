@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 17:40:47
+ACTUALIZADO|2026-12-09 17:45:50
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Best Tourism Villages 2026: cuáles son los ocho pueblos argentinos que compiten por estar en...
-DETALLE1|La ceremonia de premiación se realizará este jueves 10 de diciembre en Buenos Aires; historia, gastronomía, naturaleza y tradiciones distinguen a las localidades que representan al país
+NOTICIA1|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
+DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Champions League, EN VIVO: el minuto a minuto de los partidos
-DETALLE2|Se cierra la sexta fecha en Europa, la última del año, en una jornada con nueve partidos, siete en simultáneo
+NOTICIA2|Antes del acto en el BCRA, Milei salió de la Casa Rosada para saludar a los militantes de La...
+DETALLE2|El Presidente les pidió que se movilizaran para celebrar la promulgación de la reforma de la carta orgánica de la autoridad monetaria; Santiago Caputo y Karina Milei también se acercaron
 FUENTE2|La Nacion
-NOTICIA3|Rusia aseguró que sus tropas controlan el 85% de Zaporizhzhia: Ucrania acusó a Moscú de “fab...
-DETALLE3|El jefe del Estado Mayor ruso anunció ante Putin una operación para tomar la ciudad este mes, mientras los mapas independientes sitúan el frente a más de 20 kilómetros y la CIA describe la guerra como un empate estratégico
-FUENTE3|Infobae Mundo
-NOTICIA4|Melconian cuestionó cómo se mide la pobreza en la Argentina: “Es un indicador definitivament...
-DETALLE4|El economista señaló que alguien puede tener déficits en educación, salud, hábitat e infraestructura y quedar por encima de la línea de pobreza por una diferencia mínima
+NOTICIA3|Ucrania lanza un “ataque masivo” en el sur de Rusia mientras crece la tensión con EE.UU.
+DETALLE3|La ofensiva con misiles y drones hizo blanco en Taganrog, mientras continúa la ofensiva aérea rusa en el este de Ucrania; el secretario de Estado Marco Rubio calificó a Zelensky de “desagradecido”
+FUENTE3|La Nacion
+NOTICIA4|Champions League, EN VIVO: el minuto a minuto de los partidos
+DETALLE4|Se cierra la sexta fecha en Europa, la última del año, en una jornada con nueve partidos, siete en simultáneo
 FUENTE4|La Nacion
-NOTICIA5|Leandro Paredes quedó en medio de una pelea en una panchería en San Martín
-DETALLE5|El capitán de Boca paró a comer con amigos y protagonizó un altercado; en un descargo en redes sociales, atribuyó el conflicto a un grupo de personas que les faltó el respeto
+NOTICIA5|Best Tourism Villages 2026: cuáles son los ocho pueblos argentinos que compiten por estar en...
+DETALLE5|La ceremonia de premiación se realizará este jueves 10 de diciembre en Buenos Aires; historia, gastronomía, naturaleza y tradiciones distinguen a las localidades que representan al país
 FUENTE5|La Nacion
-NOTICIA6|Hay alerta naranja y amarilla por tormentas y calor extremo para este miércoles 9 de diciemb...
-DETALLE6|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 27°C
+NOTICIA6|Milei habló en las rejas de Casa Rosada antes del acto en el BCRA: “Hoy se cierra el grifo f...
+DETALLE6|El Presidente respondió preguntas de la prensa y se fotografió con un estandarte de Las Fuerza del Cielo en la previa al evento que, aseguró, “terminará con la estafa de la política”
 FUENTE6|La Nacion
-NOTICIA7|Trágica muerte de un empresario argentino en el temporal de Paraguay: se le cayó un vidrio e...
-DETALLE7|Raúl Alfonso Constantino Tutera, de 62 años, era el presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios; ya son 11 las víctimas fatales
+NOTICIA7|Sorpresa con El Niño: anticipan dos semanas con temperaturas sofocantes y fuertes contrastes...
+DETALLE7|Según la Bolsa de Cereales de Buenos Aires, las precipitaciones más abundantes se concentrarán en el norte y sectores del oeste del área agrícola; se esperan hasta 45°C en el norte
 FUENTE7|La Nacion
-NOTICIA8|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
-DETALLE8|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
-FUENTE8|La Nacion
-NOTICIA9|Milei v. Salvia: una escandalosa cancelación en democracia
-DETALLE9|El director del Odsa, destinatario de la furia presidencial, era alabado hasta hace poco; vuelve tensarse la relación entre el gobierno y la Iglesia, que siente que se ha cruzado un límite
+NOTICIA8|Rusia aseguró que sus tropas controlan el 85% de Zaporizhzhia: Ucrania acusó a Moscú de “fab...
+DETALLE8|El jefe del Estado Mayor ruso anunció ante Putin una operación para tomar la ciudad este mes, mientras los mapas independientes sitúan el frente a más de 20 kilómetros y la CIA describe la guerra como un empate estratégico
+FUENTE8|Infobae Mundo
+NOTICIA9|Melconian cuestionó cómo se mide la pobreza en la Argentina: “Es un indicador definitivament...
+DETALLE9|El economista señaló que alguien puede tener déficits en educación, salud, hábitat e infraestructura y quedar por encima de la línea de pobreza por una diferencia mínima
 FUENTE9|La Nacion
-NOTICIA10|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
-DETALLE10|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA10|Leandro Paredes quedó en medio de una pelea en una panchería en San Martín
+DETALLE10|El capitán de Boca paró a comer con amigos y protagonizó un altercado; en un descargo en redes sociales, atribuyó el conflicto a un grupo de personas que les faltó el respeto
 FUENTE10|La Nacion
-NOTICIA11|Tres años de Milei: qué nos dicen los números
-DETALLE11|El Gobierno equilibró las cuentas públicas y bajó la inflación, pero la economía está en recesión; el empleo cae, la desinflación se estancó, la pobreza vuelve a subir y los mercados dudan de la capacidad de pago del país
+NOTICIA11|Hay alerta naranja y amarilla por tormentas y calor extremo para este miércoles 9 de diciemb...
+DETALLE11|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 27°C
 FUENTE11|La Nacion
-NOTICIA12|Crean en el MIT un microrobot volador que navega con sus propios sensores y computadora a bordo
-DETALLE12|Pesa menos que un clip, tiene cuatro alas impulsadas por músculos artificiales y logró aterrizar con precisión sobre un girasol sin depender de cámaras externas
+NOTICIA12|Trágica muerte de un empresario argentino en el temporal de Paraguay: se le cayó un vidrio e...
+DETALLE12|Raúl Alfonso Constantino Tutera, de 62 años, era el presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios; ya son 11 las víctimas fatales
 FUENTE12|La Nacion
-NOTICIA13|Un adolescente de 16 años le dio un botellazo en la cabeza a un hombre que lo acusaba de rob...
-DETALLE13|La enfrentamiento ocurrió en las inmediaciones de un boliche sobre la avenida 7 y terminó con la víctima hospitalizada; el agresor intentó escapar en colectivo, pero fue arrestado por la policía a pocas cuadras
+NOTICIA13|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
+DETALLE13|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
 FUENTE13|La Nacion
-NOTICIA14|Pancho 46: la panchería donde Riquelme festejó la Libertadores, Videomatch grabó cámaras ocu...
-DETALLE14|El local de Villa Maipú que abrió en 1969 y se hizo famoso en los noventa con las cámaras ocultas de Videomatch
+NOTICIA14|Milei v. Salvia: una escandalosa cancelación en democracia
+DETALLE14|El director del Odsa, destinatario de la furia presidencial, era alabado hasta hace poco; vuelve tensarse la relación entre el gobierno y la Iglesia, que siente que se ha cruzado un límite
 FUENTE14|La Nacion
-NOTICIA15|La Reserva Federal desafía a Trump y sube los tipos de interés por segunda vez en el año
-DETALLE15|En una decisión por unanimidad, aumentaron a un rango de entre el 4% y 4,25% pese al inusual mail del mandatario para que los baje; la medida puede tener repercusiones globales
+NOTICIA15|Tres años de Milei: qué nos dicen los números
+DETALLE15|El Gobierno equilibró las cuentas públicas y bajó la inflación, pero la economía está en recesión; el empleo cae, la desinflación se estancó, la pobreza vuelve a subir y los mercados dudan de la capacidad de pago del país
 FUENTE15|La Nacion
-NOTICIA16|Juicio Hotesur-Los Sauces: para el fiscal, los hoteles de los Kirchner fueron la plataforma ...
-DETALLE16|Según la acusación, el circuito del dinero comenzaba en la obra pública, pasaba por Austral Construcciones y llegaba a Valle Mitre, la firma que administraba los establecimientos
+NOTICIA16|Crean en el MIT un microrobot volador que navega con sus propios sensores y computadora a bordo
+DETALLE16|Pesa menos que un clip, tiene cuatro alas impulsadas por músculos artificiales y logró aterrizar con precisión sobre un girasol sin depender de cámaras externas
 FUENTE16|La Nacion
-NOTICIA17|La Argentina pone el primer caño en el mar para entrar en el mercado de GNL
-DETALLE17|El consorcio que integran PAE, YPF, Pampa, Harbour y Golar avanza con el gasoducto desde Vaca Muerta y el ducto en el mar; busca competir en un mercado dominado por Estados Unidos y Qatar
+NOTICIA17|Un adolescente de 16 años le dio un botellazo en la cabeza a un hombre que lo acusaba de rob...
+DETALLE17|La enfrentamiento ocurrió en las inmediaciones de un boliche sobre la avenida 7 y terminó con la víctima hospitalizada; el agresor intentó escapar en colectivo, pero fue arrestado por la policía a pocas cuadras
 FUENTE17|La Nacion
-NOTICIA18|“Comodoro Tapia”: la pelota se mancha y la Justicia también
-DETALLE18|A un año de las primeras denuncias sobre la corrupción en la AFA, la mayoría de las causas están “planchadas” en un sugestivo laberinto procesal
+NOTICIA18|Pancho 46: la panchería donde Riquelme festejó la Libertadores, Videomatch grabó cámaras ocu...
+DETALLE18|El local de Villa Maipú que abrió en 1969 y se hizo famoso en los noventa con las cámaras ocultas de Videomatch
 FUENTE18|La Nacion
-NOTICIA19|Vuelven los alacranes: qué recomiendan los expertos ante la aparición de uno en el hogar
-DETALLE19|El aumento de la temperatura moviliza a estos arácnidos hacia las viviendas; las autoridades sanitarias aconsejan medidas preventivas para evitar riesgos en la salud
+NOTICIA19|La Reserva Federal desafía a Trump y sube los tipos de interés por segunda vez en el año
+DETALLE19|En una decisión por unanimidad, aumentaron a un rango de entre el 4% y 4,25% pese al inusual mail del mandatario para que los baje; la medida puede tener repercusiones globales
 FUENTE19|La Nacion
-NOTICIA20|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE20|La divisa oficial se comercializó a $1650 para la venta en el Banco Nación, mientras que el dólar informal operó a $1675 para la misma operación; qué decisión tomó la FED
+NOTICIA20|Juicio Hotesur-Los Sauces: para el fiscal, los hoteles de los Kirchner fueron la plataforma ...
+DETALLE20|Según la acusación, el circuito del dinero comenzaba en la obra pública, pasaba por Austral Construcciones y llegaba a Valle Mitre, la firma que administraba los establecimientos
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
