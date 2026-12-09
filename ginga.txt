@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 14:31:12
+ACTUALIZADO|2026-12-09 14:35:36
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Melconian cuestionó cómo se mide la pobreza en la Argentina: “Es un indicador definitivament...
-DETALLE1|El economista señaló que alguien puede tener déficits en educación, salud, hábitat e infraestructura y quedar por encima de la línea de pobreza por una diferencia mínima
+NOTICIA1|Pilar Sordo y la actitud que ayuda a superar cualquier situación incómoda o de crisis: “Mien...
+DETALLE1|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE1|La Nacion
-NOTICIA2|Leandro Paredes quedó en medio de una pelea en una panchería en San Martín
-DETALLE2|El capitán de Boca paró a comer con amigos y protagonizó un altercado; en un descargo en redes sociales, atribuyó el conflicto a un grupo de personas que les faltó el respeto
+NOTICIA2|De las románticas salidas de Shawn Mendes y Emma Watson a los deslumbrantes looks de las est...
+DETALLE2|Lilly Collins y el resto de los protagonistas de la exitosa serie de Netflix brillaron en la alfombra roja con diseños de alta costura
 FUENTE2|La Nacion
-NOTICIA3|Hay alerta naranja y amarilla por tormentas y calor extremo para este miércoles 9 de diciemb...
-DETALLE3|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 27°C
+NOTICIA3|Melconian cuestionó cómo se mide la pobreza en la Argentina: “Es un indicador definitivament...
+DETALLE3|El economista señaló que alguien puede tener déficits en educación, salud, hábitat e infraestructura y quedar por encima de la línea de pobreza por una diferencia mínima
 FUENTE3|La Nacion
-NOTICIA4|Trágica muerte de un empresario argentino en el temporal de Paraguay: se le cayó un vidrio e...
-DETALLE4|Raúl Alfonso Constantino Tutera, de 62 años, era el presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios; ya son 11 las víctimas fatales
+NOTICIA4|Leandro Paredes quedó en medio de una pelea en una panchería en San Martín
+DETALLE4|El capitán de Boca paró a comer con amigos y protagonizó un altercado; en un descargo en redes sociales, atribuyó el conflicto a un grupo de personas que les faltó el respeto
 FUENTE4|La Nacion
-NOTICIA5|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
-DETALLE5|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
+NOTICIA5|Hay alerta naranja y amarilla por tormentas y calor extremo para este miércoles 9 de diciemb...
+DETALLE5|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 27°C
 FUENTE5|La Nacion
-NOTICIA6|¿Por qué consumimos tan poco pescado? En la tierra del asado sigue siendo una cuenta pendien...
-DETALLE6|8 restaurantes que compran pescado todos los días para sus locales nos introducen en el universo de la pesca local y que especies utilizan
+NOTICIA6|Trágica muerte de un empresario argentino en el temporal de Paraguay: se le cayó un vidrio e...
+DETALLE6|Raúl Alfonso Constantino Tutera, de 62 años, era el presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios; ya son 11 las víctimas fatales
 FUENTE6|La Nacion
-NOTICIA7|Más horas de juego, menos libertad: la paradoja que atraviesa la infancia de una generación
-DETALLE7|El patrón confirma una tendencia prolongada y limita las oportunidades de actividades exteriores independientes, vinculadas por los autores con la confianza, la resiliencia y el bienestar
-FUENTE7|Infobae Mundo
-NOTICIA8|Paredes habló sobre la pelea en la puerta de la panchería de San Martín: “No me gusta cuando...
-DETALLE8|El capitán de Boca sostuvo que “se debe a la gente” pero que “no le gustó” la actitud del grupo de hombres involucrado
+NOTICIA7|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
+DETALLE7|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
+FUENTE7|La Nacion
+NOTICIA8|¿Por qué consumimos tan poco pescado? En la tierra del asado sigue siendo una cuenta pendien...
+DETALLE8|8 restaurantes que compran pescado todos los días para sus locales nos introducen en el universo de la pesca local y que especies utilizan
 FUENTE8|La Nacion
-NOTICIA9|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE9|La divisa oficial se comercializa a $1650 para la venta, mientras que el dólar informal opera a $1660 para la misma operación
-FUENTE9|La Nacion
-NOTICIA10|A la espera de la FED, suben las acciones hasta 4% y el dólar oficial alcanza por primera ve...
-DETALLE10|Los bonos soberanos avanzan hasta 2% y el Merval trepa 2,3%, mientras los inversores siguen las declaraciones de Milei sobre recompra de deuda y aguardan la decisión de tasas de Estados Unidos
+NOTICIA9|Más horas de juego, menos libertad: la paradoja que atraviesa la infancia de una generación
+DETALLE9|El patrón confirma una tendencia prolongada y limita las oportunidades de actividades exteriores independientes, vinculadas por los autores con la confianza, la resiliencia y el bienestar
+FUENTE9|Infobae Mundo
+NOTICIA10|Paredes habló sobre la pelea en la puerta de la panchería de San Martín: “No me gusta cuando...
+DETALLE10|El capitán de Boca sostuvo que “se debe a la gente” pero que “no le gustó” la actitud del grupo de hombres involucrado
 FUENTE10|La Nacion
-NOTICIA11|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
-DETALLE11|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA11|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE11|La divisa oficial se comercializa a $1650 para la venta, mientras que el dólar informal opera a $1660 para la misma operación
 FUENTE11|La Nacion
-NOTICIA12|Fine dining. El único restaurante argentino con 2 estrellas Michelin apuesta por un menú 100...
-DETALLE12|“Hoy la gente está menos atada a la idea de que una cena importante tiene que girar en torno a la carne”, afirma el chef Gonzalo Aramburu
+NOTICIA12|A la espera de la FED, suben las acciones hasta 4% y el dólar oficial alcanza por primera ve...
+DETALLE12|Los bonos soberanos avanzan hasta 2% y el Merval trepa 2,3%, mientras los inversores siguen las declaraciones de Milei sobre recompra de deuda y aguardan la decisión de tasas de Estados Unidos
 FUENTE12|La Nacion
-NOTICIA13|La inteligencia artificial abre una nueva batalla por el negocio de las compras online
-DETALLE13|Mientras Mercado Libre desarrolla su propio asistente y mantiene cerrado su catálogo a plataformas externas, Frávega ya permite comprar a través de ChatGPT con MODO; qué cambios se anticipan en los hábitos de consumo
+NOTICIA13|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
+DETALLE13|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE13|La Nacion
-NOTICIA14|Botox, de “veneno” a remedio: cuáles son los usos medicinales que tiene la sustancia y en qu...
-DETALLE14|Jorge Tartaglione, médico, advirtió en LN+ sobre los riesgos de los procedimientos clandestinos y falsificados de la toxina botulínica; enumeró los casos en los que se recomienda utilizar
+NOTICIA14|Fine dining. El único restaurante argentino con 2 estrellas Michelin apuesta por un menú 100...
+DETALLE14|“Hoy la gente está menos atada a la idea de que una cena importante tiene que girar en torno a la carne”, afirma el chef Gonzalo Aramburu
 FUENTE14|La Nacion
-NOTICIA15|Qué hacer para transitar diciembre con menos estrés pese al cansancio acumulado, según un es...
-DETALLE15|En medio de fin de año y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
+NOTICIA15|La inteligencia artificial abre una nueva batalla por el negocio de las compras online
+DETALLE15|Mientras Mercado Libre desarrolla su propio asistente y mantiene cerrado su catálogo a plataformas externas, Frávega ya permite comprar a través de ChatGPT con MODO; qué cambios se anticipan en los hábitos de consumo
 FUENTE15|La Nacion
-NOTICIA16|Arsenal vs. Real Madrid: dónde ver y qué canal transmite en vivo el partido de la Champions ...
-DETALLE16|El encuentro entre los Gunners y el Merenguen se disputa este miércoles a las 17 (horario argentino) en el Emirates Stadium de Londres, Inglaterra
+NOTICIA16|Qué hacer para transitar diciembre con menos estrés pese al cansancio acumulado, según un es...
+DETALLE16|En medio de fin de año y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
 FUENTE16|La Nacion
-NOTICIA17|Anticipan tormentas en AMBA para la madrugada y lanzan alerta amarilla, según el último repo...
-DETALLE17|La mayor probabilidad de precipitaciones se concentra en la noche del miércoles; el jueves comenzará con ráfagas de hasta 59 km/h y una mejora progresiva durante el día
+NOTICIA17|Botox, de “veneno” a remedio: cuáles son los usos medicinales que tiene la sustancia y en qu...
+DETALLE17|Jorge Tartaglione, médico, advirtió en LN+ sobre los riesgos de los procedimientos clandestinos y falsificados de la toxina botulínica; enumeró los casos en los que se recomienda utilizar
 FUENTE17|La Nacion
-NOTICIA18|A qué hora llegan las tormentas a Buenos Aires hoy, miércoles 9 de diciembre
-DETALLE18|El SMN anticipa un aumento de la inestabilidad durante la segunda parte del día; las precipitaciones podrían continuar hasta la madrugada del jueves, cuando también se esperan ráfagas intensas
+NOTICIA18|Arsenal vs. Real Madrid: dónde ver y qué canal transmite en vivo el partido de la Champions ...
+DETALLE18|El encuentro entre los Gunners y el Merenguen se disputa este miércoles a las 17 (horario argentino) en el Emirates Stadium de Londres, Inglaterra
 FUENTE18|La Nacion
-NOTICIA19|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
-DETALLE19|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
+NOTICIA19|Anticipan tormentas en AMBA para la madrugada y lanzan alerta amarilla, según el último repo...
+DETALLE19|La mayor probabilidad de precipitaciones se concentra en la noche del miércoles; el jueves comenzará con ráfagas de hasta 59 km/h y una mejora progresiva durante el día
 FUENTE19|La Nacion
-NOTICIA20|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE20|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA20|A qué hora llegan las tormentas a Buenos Aires hoy, miércoles 9 de diciembre
+DETALLE20|El SMN anticipa un aumento de la inestabilidad durante la segunda parte del día; las precipitaciones podrían continuar hasta la madrugada del jueves, cuando también se esperan ráfagas intensas
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
