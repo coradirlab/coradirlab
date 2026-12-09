@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 00:50:45
+ACTUALIZADO|2026-12-09 00:55:37
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Kushner anunció que “en los próximos días” se celebrarán conversaciones militares entre EEUU...
@@ -60,8 +60,8 @@ FUENTE18|La Nacion
 NOTICIA19|Hay alerta naranja y amarilla por tormentas para este miércoles 9 de diciembre: las provinci...
 DETALLE19|El SMN informó que se esperan lluvias en varias provincias del país; en el AMBA la máxima será de 27°C
 FUENTE19|La Nacion
-NOTICIA20|León XIV, un mes después: el pueblo tiene la palabra
-DETALLE20|Comprender el alcance de la visita del Papa nos invita a mirar más allá de sus repercusiones en los espacios de mayor visibilidad pública. La esperanza que despertó aquel encuentro sigue madurando en la vida cotidiana de nuestra sociedad.
+NOTICIA20|La inmensa historia del decano y la madre que protesta
+DETALLE20|Una colación de grado en una universidad de Córdoba derivó en un acto político. La máxima autoridad de una facultad confundió la pluralidad de las ideas que debe existir en el ámbito universitario con que la política tenga carta blanca para meterse con lo que fuera donde quisiera y a toda hora.
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
