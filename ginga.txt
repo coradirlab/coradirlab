@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 11:25:37
+ACTUALIZADO|2026-12-09 11:31:10
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|A qué hora llegan las tormentas a Buenos Aires hoy, miércoles 9 de diciembre
-DETALLE1|El SMN anticipa un aumento de la inestabilidad durante la segunda parte del día; las precipitaciones podrían continuar hasta la madrugada del jueves, cuando también se esperan ráfagas intensas
+NOTICIA1|Darío Sztajnszrajber explica en detalle para qué sirve la filosofía en la vida cotidiana más...
+DETALLE1|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE1|La Nacion
-NOTICIA2|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
-DETALLE2|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
+NOTICIA2|Leandro Paredes quedó en medio de una pelea en una panchería en San Martín
+DETALLE2|El capitán de Boca paró a comer con amigos y protagonizó un altercado; en un descargo en redes sociales, atribuyó el conflicto a un grupo de personas que les faltó el respeto
 FUENTE2|La Nacion
-NOTICIA3|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE3|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA3|Presupuesto universitario: el Gobierno le envió una propuesta económica a los rectores, que ...
+DETALLE3|Desde el oficialismo señalaron que otorgarían $9,3 billones a las universidades, donde impera todavía la desconfianza y la incertidumbre
 FUENTE3|La Nacion
-NOTICIA4|Darío Sztajnszrajber plantea para qué sirve la filosofía: “Para cuestionar por qué todo tien...
-DETALLE4|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA4|“Bastante cómodo para todos”: el matrimonio “de a tres” que Warren Buffett sostuvo durante c...
+DETALLE4|Cuando su mujer, Susie, empezó una carrera como cantante, contactó a Astrid, una conocida, para que cuidara de Warren y le cocinara; con el tiempo, empezaron un amorío y en un tríangulo amoroso conocido por todos
 FUENTE4|La Nacion
-NOTICIA5|Qué se sabe sobre la muerte de Vitico, el emblemático bajista de Riff
-DETALLE5|El legendario músico falleció el martes 8 de diciembre a los 78 años de edad; el mensaje que compartió su familia
+NOTICIA5|La enseñanza de Pilar Sordo para afrontar situaciones dolorosas (y no negarlas): “Es necesario”
+DETALLE5|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE5|La Nacion
-NOTICIA6|Vacaciones 2027: los precios de los alquileres en Brasil y en la costa argentina
-DETALLE6|A menos de un mes del comienzo de enero, un relevamiento compara cuánto cuesta alquilar durante una semana en los destinos más elegidos por los argentinos
+NOTICIA6|Melconian cuestionó cómo se mide la pobreza en la Argentina: “Es un indicador definitivament...
+DETALLE6|El economista señaló que alguien puede tener déficits en educación, salud, hábitat e infraestructura y quedar por encima de la línea de pobreza por una diferencia mínima
 FUENTE6|La Nacion
-NOTICIA7|El bombero más antiguo de Roma subió 27 metros para honrar a la Virgen con una corona de 20 ...
-DETALLE7|Fulvio Bernardini, el jefe de equipo con mayor antigüedad en el Comando de Roma, abrió las celebraciones del 8 de diciembre en plaza Mignanelli con un ritual que no se interrumpe desde 1949
-FUENTE7|Infobae Mundo
-NOTICIA8|El Gobierno oficializó el llamado a licitación para la remodelación de la estación de Retiro
-DETALLE8|La apertura de la obra representará un cambio en la gestión tras más de 30 años de manejo de la empresa TEBA S.A.; prevén una inversión privada de 79.000.000 de dólares
+NOTICIA7|A qué hora llegan las tormentas a Buenos Aires hoy, miércoles 9 de diciembre
+DETALLE7|El SMN anticipa un aumento de la inestabilidad durante la segunda parte del día; las precipitaciones podrían continuar hasta la madrugada del jueves, cuando también se esperan ráfagas intensas
+FUENTE7|La Nacion
+NOTICIA8|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
+DETALLE8|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
 FUENTE8|La Nacion
-NOTICIA9|Antonela Roccuzzo se adelantó a la Navidad: look festivo, decoración y el regalo perfecto
-DETALLE9|La rosarina compartió con sus seguidores de Instagram cómo vive la que definió como “la época más bonita del año”
+NOTICIA9|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE9|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE9|La Nacion
-NOTICIA10|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE10|Este miércoles, el dólar oficial opera a $1645 para la venta y $1595 para la compra
+NOTICIA10|Darío Sztajnszrajber plantea para qué sirve la filosofía: “Para cuestionar por qué todo tien...
+DETALLE10|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE10|La Nacion
-NOTICIA11|“Bastante cómodo para todos”: el matrimonio “de a tres” que Warren Buffett sostuvo durante c...
-DETALLE11|Cuando su mujer, Susie, empezó una carrera como cantante, contactó a Astrid, una conocida, para que cuidara de Warren y le cocinara; con el tiempo, empezaron un amorío y en un tríangulo amoroso conocido por todos
+NOTICIA11|Qué se sabe sobre la muerte de Vitico, el emblemático bajista de Riff
+DETALLE11|El legendario músico falleció el martes 8 de diciembre a los 78 años de edad; el mensaje que compartió su familia
 FUENTE11|La Nacion
-NOTICIA12|Los hutíes atacaron otro emblemático rascacielos en Arabia Saudita y se recrudece un nuevo f...
-DETALLE12|El impacto contra la Kingdom Tower de Riad, símbolo del poder económico del reino, dejó al menos 13 heridos y puso bajo presión los ambiciosos planes de Bin Salman
+NOTICIA12|Vacaciones 2027: los precios de los alquileres en Brasil y en la costa argentina
+DETALLE12|A menos de un mes del comienzo de enero, un relevamiento compara cuánto cuesta alquilar durante una semana en los destinos más elegidos por los argentinos
 FUENTE12|La Nacion
-NOTICIA13|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
-DETALLE13|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE13|La Nacion
-NOTICIA14|Habló el dueño de Pancho 46 sobre la pelea de Paredes y Merentiel con varias personas
-DETALLE14|“No hubo insultos, no hubo nada”, dijo el responsable del local y aseguró que el futbolista suele comer seguido allí
+NOTICIA13|El bombero más antiguo de Roma subió 27 metros para honrar a la Virgen con una corona de 20 ...
+DETALLE13|Fulvio Bernardini, el jefe de equipo con mayor antigüedad en el Comando de Roma, abrió las celebraciones del 8 de diciembre en plaza Mignanelli con un ritual que no se interrumpe desde 1949
+FUENTE13|Infobae Mundo
+NOTICIA14|El Gobierno oficializó el llamado a licitación para la remodelación de la estación de Retiro
+DETALLE14|La apertura de la obra representará un cambio en la gestión tras más de 30 años de manejo de la empresa TEBA S.A.; prevén una inversión privada de 79.000.000 de dólares
 FUENTE14|La Nacion
-NOTICIA15|Gadi Eisenkot cerró un acuerdo clave con los partidos ortodoxos y se acerca a formar gobiern...
-DETALLE15|El pacto con siete legisladores rompe la alianza que unía a los religiosos con Benjamin Netanyahu. Si no hay deserciones, el ex jefe del Ejército tendrá mayoría en el Parlamento, que votará este jueves para aprobar o rechazar al nuevo gobierno
-FUENTE15|Infobae Mundo
-NOTICIA16|Jubilaciones de Anses: cuánto y cuándo se cobrará este mes, con aguinaldo, y qué pasó este a...
-DETALLE16|Desde mañana y hasta el miércoles 23 se percibirán los haberes con un reajuste de 2,17%; en 2026, los ingresos subieron por movilidad un 33,1%, pero para los ingresos más bajos el alza fue de entre 25,6% y 27,5%, por lo que pierden frente a la inflación
+NOTICIA15|Antonela Roccuzzo se adelantó a la Navidad: look festivo, decoración y el regalo perfecto
+DETALLE15|La rosarina compartió con sus seguidores de Instagram cómo vive la que definió como “la época más bonita del año”
+FUENTE15|La Nacion
+NOTICIA16|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE16|Este miércoles, el dólar oficial opera a $1645 para la venta y $1595 para la compra
 FUENTE16|La Nacion
-NOTICIA17|Cuánto gana el personal de la Policía Federal Argentina en diciembre 2026
-DETALLE17|Este mes impacta el último tramo de aumentos; cuándo se liquida la segunda cuota del aguinaldo
+NOTICIA17|Los hutíes atacaron otro emblemático rascacielos en Arabia Saudita y se recrudece un nuevo f...
+DETALLE17|El impacto contra la Kingdom Tower de Riad, símbolo del poder económico del reino, dejó al menos 13 heridos y puso bajo presión los ambiciosos planes de Bin Salman
 FUENTE17|La Nacion
-NOTICIA18|El Banco Central hace equilibrio para tratar de evitar presiones sobre las tasas
-DETALLE18|En medio del repunte estacional de la demanda de pesos, la entidad retira e inyecta a la vez liquidez a plaza mientras mantiene tutelado al dólar y busca no cortar la compra de reservas
+NOTICIA18|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
+DETALLE18|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE18|La Nacion
-NOTICIA19|Una familia platense, el explorador más famoso del mundo y el misterio de un tesoro inca per...
-DETALLE19|Juan Diego Soldi reconstruye la historia de su bisabuelo, Emilio Franck, quien fue amigo de Percy Fawcett, el explorador que inspiró el personaje de Indiana Jones
+NOTICIA19|Habló el dueño de Pancho 46 sobre la pelea de Paredes y Merentiel con varias personas
+DETALLE19|“No hubo insultos, no hubo nada”, dijo el responsable del local y aseguró que el futbolista suele comer seguido allí
 FUENTE19|La Nacion
-NOTICIA20|Trágica muerte de un empresario argentino en el temporal de Paraguay: se le cayó un vidrio e...
-DETALLE20|Raúl Alfonso Constantino Tutera, de 62 años, era el presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios
-FUENTE20|La Nacion
+NOTICIA20|Gadi Eisenkot cerró un acuerdo clave con los partidos ortodoxos y se acerca a formar gobiern...
+DETALLE20|El pacto con siete legisladores rompe la alianza que unía a los religiosos con Benjamin Netanyahu. Si no hay deserciones, el ex jefe del Ejército tendrá mayoría en el Parlamento, que votará este jueves para aprobar o rechazar al nuevo gobierno
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
