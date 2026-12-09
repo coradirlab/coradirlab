@@ -1,22 +1,22 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 22:35:32
+ACTUALIZADO|2026-12-08 22:40:43
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
-DETALLE1|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
+NOTICIA1|Murió Vitico, histórico bajista de Riff y leyenda del rock argentino
+DETALLE1|El músico fue uno de los máximos exponentes del rock pesado nacional e integró emblemáticas bandas como Billy Bond y La Pesada del Rock and Roll y Riff; la noticia fue confirmada por sus redes sociales
 FUENTE1|La Nacion
-NOTICIA2|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
+DETALLE2|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
 FUENTE2|La Nacion
-NOTICIA3|Romina Lescano Diaz, la mujer que murió en El Calafate, habría caído desde una altura de más...
-DETALLE3|El juez que lleva adelante la investigación confirmó que si bien se espera el resultado de la autopsia hasta ahora se trataría de un accidente
+NOTICIA3|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Cristina Kirchner salió al balcón de San José 1111 para saludar a la militancia y mostró la ...
-DETALLE4|La exmandataria se mostró efusiva al saludar a sus seguidores donde cumple su prisión domiciliaria
+NOTICIA4|Romina Lescano Diaz, la mujer que murió en El Calafate, habría caído desde una altura de más...
+DETALLE4|El juez que lleva adelante la investigación confirmó que si bien se espera el resultado de la autopsia hasta ahora se trataría de un accidente
 FUENTE4|La Nacion
-NOTICIA5|Murió Vitico, histórico bajista de Riff y leyenda del rock argentino
-DETALLE5|El músico fue uno de los máximos exponentes del rock pesado nacional e integró emblemáticas bandas como Billy Bond y La Pesada del Rock and Roll y Riff; la noticia fue confirmada por sus redes sociales
+NOTICIA5|Cristina Kirchner salió al balcón de San José 1111 para saludar a la militancia y mostró la ...
+DETALLE5|La exmandataria se mostró efusiva al saludar a sus seguidores donde cumple su prisión domiciliaria
 FUENTE5|La Nacion
 NOTICIA6|Motín en un instituto de menores de Lomas de Zamora: hay dos detenidos
 DETALLE6|El episodio transcurrió en un establecimiento situado en la intersección de Larroque y 12 de octubre y duró más de cinco horas; la Policía montó un operativo y controló la situación cerca de las 21.30
