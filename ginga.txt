@@ -1,46 +1,46 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 10:10:50
+ACTUALIZADO|2026-12-09 10:15:47
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Detuvieron al autor intelectual de los homicidios de dos narcos uruguayos asesinados en Reco...
-DETALLE1|El sospechoso fue identificado como Matías Omar Ferreira Abilleira, de nacionalidad uruguaya
+NOTICIA1|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
+DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Milei monta un acto con todo el Gabinete en el BCRA y va a sacar la placa que colocó el kirc...
-DETALLE2|El Presidente escenificará la reforma de la Carta Orgánica de la entidad; hay invitaciones para diputados y senadores; el Gordo Dan y su grupo vuelven a escena
+NOTICIA2|Trágica muerte de un empresario en el temporal de Paraguay: se le cayó un vidrio encima
+DETALLE2|Raúl Alfonso Constantino Tutera, de 62 años, era el presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios
 FUENTE2|La Nacion
-NOTICIA3|Trágica muerte de un empresario en el temporal de Paraguay: se le cayó un vidrio encima
-DETALLE3|Raúl Alfonso Constantino Tutera, de 62 años, era el presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios
+NOTICIA3|Detuvieron al autor intelectual de los homicidios de dos narcos uruguayos asesinados en Reco...
+DETALLE3|El sospechoso fue identificado como Matías Omar Ferreira Abilleira, de nacionalidad uruguaya
 FUENTE3|La Nacion
-NOTICIA4|A qué hora llegan las tormentas a Buenos Aires hoy, miércoles 9 de diciembre
-DETALLE4|El SMN anticipa un aumento de la inestabilidad durante la segunda parte del día; las precipitaciones podrían continuar hasta la madrugada del jueves, cuando también se esperan ráfagas intensas
+NOTICIA4|Milei monta un acto con todo el Gabinete en el BCRA y va a sacar la placa que colocó el kirc...
+DETALLE4|El Presidente escenificará la reforma de la Carta Orgánica de la entidad; hay invitaciones para diputados y senadores; el Gordo Dan y su grupo vuelven a escena
 FUENTE4|La Nacion
-NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE5|El viernes 4 de diciembre, última jornada hábil previo al fin de semana largo, el dólar oficial operó a $1645 para la venta y $1565,95 para la compra
+NOTICIA5|A qué hora llegan las tormentas a Buenos Aires hoy, miércoles 9 de diciembre
+DETALLE5|El SMN anticipa un aumento de la inestabilidad durante la segunda parte del día; las precipitaciones podrían continuar hasta la madrugada del jueves, cuando también se esperan ráfagas intensas
 FUENTE5|La Nacion
-NOTICIA6|El emotivo posteo que el equipo de F1 Williams le dedicó a Franco Colapinto: “Un sueño hecho...
-DETALLE6|El argentino disputó nueve Grandes Premios con el equipo británico en la temporada 2024, en los que sumó cinco puntos y finalizó 19.º en el campeonato de pilotos
+NOTICIA6|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE6|El viernes 4 de diciembre, última jornada hábil previo al fin de semana largo, el dólar oficial operó a $1645 para la venta y $1565,95 para la compra
 FUENTE6|La Nacion
-NOTICIA7|El liderazgo según Pablo Aimar, del “ser natural” de Messi, el ejemplo de Jordan y el saber ...
-DETALLE7|El 10 que es admirado por chicos dio una charla en Río Cuarto en la que explicó, entre otras cosas, por qué no reemplazaría a Scaloni si el actual DT decide irse de la selección; los valores con los que se formó, lo que no le gusta del fútbol y un mensaje esperanzador
+NOTICIA7|El emotivo posteo que el equipo de F1 Williams le dedicó a Franco Colapinto: “Un sueño hecho...
+DETALLE7|El argentino disputó nueve Grandes Premios con el equipo británico en la temporada 2024, en los que sumó cinco puntos y finalizó 19.º en el campeonato de pilotos
 FUENTE7|La Nacion
-NOTICIA8|Premios Globo de Oro 2027: dónde ver las películas y las series nominadas en las categorías ...
-DETALLE8|La ceremonia de entrega de los galardones será el 10 de enero próximo; La Odisea es la producción más ternada; la española La bola negra es otra de las favoritas
+NOTICIA8|El liderazgo según Pablo Aimar, del “ser natural” de Messi, el ejemplo de Jordan y el saber ...
+DETALLE8|El 10 que es admirado por chicos dio una charla en Río Cuarto en la que explicó, entre otras cosas, por qué no reemplazaría a Scaloni si el actual DT decide irse de la selección; los valores con los que se formó, lo que no le gusta del fútbol y un mensaje esperanzador
 FUENTE8|La Nacion
-NOTICIA9|Leandro Paredes quedó en medio de una pelea en una panchería en San Martín
-DETALLE9|El capitán de Boca paró a comer con amigos y se vio enfrascado en un altercado; en un descargo en redes sociales, atribuyó el conflicto a un grupo de personas que “les faltó el respeto”
+NOTICIA9|Premios Globo de Oro 2027: dónde ver las películas y las series nominadas en las categorías ...
+DETALLE9|La ceremonia de entrega de los galardones será el 10 de enero próximo; La Odisea es la producción más ternada; la española La bola negra es otra de las favoritas
 FUENTE9|La Nacion
-NOTICIA10|La Recopa de Campeones, el primer papelón de Tapia con el calendario del fútbol argentino pa...
-DETALLE10|Ni Boca ni Rosario Central ni Estudiantes aceptan disputarla en enero; ¿se posterga?
+NOTICIA10|Leandro Paredes quedó en medio de una pelea en una panchería en San Martín
+DETALLE10|El capitán de Boca paró a comer con amigos y se vio enfrascado en un altercado; en un descargo en redes sociales, atribuyó el conflicto a un grupo de personas que “les faltó el respeto”
 FUENTE10|La Nacion
-NOTICIA11|Por qué es peligroso que la IA responda distinto ante la misma pregunta
-DETALLE11|En aplicaciones empresariales, la diversidad de respuestas de la IA puede comprometer la seguridad y las finanzas de las personas
+NOTICIA11|La Recopa de Campeones, el primer papelón de Tapia con el calendario del fútbol argentino pa...
+DETALLE11|Ni Boca ni Rosario Central ni Estudiantes aceptan disputarla en enero; ¿se posterga?
 FUENTE11|La Nacion
-NOTICIA12|ATE amenaza con un paro de 15 días en 24 aeropuertos del país
-DETALLE12|La organización apuntó al Gobierno por “bajos salarios y malas condiciones”; sólo se garantizarán viajes sanitarios, humanitarios, traslado de órganos y oficiales
+NOTICIA12|Por qué es peligroso que la IA responda distinto ante la misma pregunta
+DETALLE12|En aplicaciones empresariales, la diversidad de respuestas de la IA puede comprometer la seguridad y las finanzas de las personas
 FUENTE12|La Nacion
-NOTICIA13|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
-DETALLE13|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA13|ATE amenaza con un paro de 15 días en 24 aeropuertos del país
+DETALLE13|La organización apuntó al Gobierno por “bajos salarios y malas condiciones”; sólo se garantizarán viajes sanitarios, humanitarios, traslado de órganos y oficiales
 FUENTE13|La Nacion
 NOTICIA14|Hay alerta naranja y amarilla por tormentas y calor extremo para este miércoles 9 de diciemb...
 DETALLE14|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 27°C
