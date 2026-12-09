@@ -1,61 +1,61 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 06:25:39
+ACTUALIZADO|2026-12-09 06:31:05
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Cena de Navidad: la receta para hacer la ensalada de pera asada y deslumbrar a tu familia
-DETALLE1|El calendario se aproxima al 24 y 25 de diciembre y las familias ya organizan el menú para la celebración religiosa; conocé esta opción fuera de lo común con la que enamorarás a todos
-FUENTE1|La Nacion
-NOTICIA2|La canción de Navidad de Mariah Carey: esta es la letra completa de All I Want for Christmas...
-DETALLE2|El éxito musical tuvo su estreno en 1994 y desde ese momento se volvió en un ícono en cada Navidad; qué dice exactamente su legra
+NOTICIA1|La guerra les cambió el rostro: cómo las prótesis faciales y oculares ayudan a los soldados ...
+DETALLE1|En Leópolis, una especialista fabrica a mano dispositivos únicos para soldados y civiles con lesiones graves; el programa depende de fondos internacionales y enfrenta una lista de espera que no para de extenderse
+FUENTE1|Infobae Mundo
+NOTICIA2|Cena de Navidad: la receta para hacer la ensalada de pera asada y deslumbrar a tu familia
+DETALLE2|El calendario se aproxima al 24 y 25 de diciembre y las familias ya organizan el menú para la celebración religiosa; conocé esta opción fuera de lo común con la que enamorarás a todos
 FUENTE2|La Nacion
-NOTICIA3|Cambio de época: revelan qué se esconde realmente en la primera impresión para determinar po...
-DETALLE3|Un estudio analizó la voz, el lenguaje corporal y la apariencia; qué resultados se obtuvieron y qué cambia sobre lo ya conocido
+NOTICIA3|La canción de Navidad de Mariah Carey: esta es la letra completa de All I Want for Christmas...
+DETALLE3|El éxito musical tuvo su estreno en 1994 y desde ese momento se volvió en un ícono en cada Navidad; qué dice exactamente su legra
 FUENTE3|La Nacion
-NOTICIA4|Lluís Marimón, 98 años, sobre su longevidad: “Cuando me levanto hago cuatro ejercicios, ando...
-DETALLE4|El atleta federado más longevo de Cataluña mantiene su vitalidad a través de una rutina sencilla; rechaza las fórmulas complejas y prioriza la constancia diaria para alcanzar su meta de los 100 años
+NOTICIA4|Cambio de época: revelan qué se esconde realmente en la primera impresión para determinar po...
+DETALLE4|Un estudio analizó la voz, el lenguaje corporal y la apariencia; qué resultados se obtuvieron y qué cambia sobre lo ya conocido
 FUENTE4|La Nacion
-NOTICIA5|Manel Ruiz, histórico relojero: “El gran error de mucha gente es comprarse un reloj de lujo ...
-DETALLE5|El especialista detalló qué hay detrás de la alta relojería mecánica, la complejidad del escape, los descuidos cotidianos y el futuro del oficio
+NOTICIA5|Lluís Marimón, 98 años, sobre su longevidad: “Cuando me levanto hago cuatro ejercicios, ando...
+DETALLE5|El atleta federado más longevo de Cataluña mantiene su vitalidad a través de una rutina sencilla; rechaza las fórmulas complejas y prioriza la constancia diaria para alcanzar su meta de los 100 años
 FUENTE5|La Nacion
-NOTICIA6|El truco casero con dos elementos que tenés en tu casa para sacar los pelos del perro del auto
-DETALLE6|Viajar con mascotas se volvió habitual en muchos hogares, pero el tapizado y el baúl suelen llenarse de pelo difícil de quitar
+NOTICIA6|Manel Ruiz, histórico relojero: “El gran error de mucha gente es comprarse un reloj de lujo ...
+DETALLE6|El especialista detalló qué hay detrás de la alta relojería mecánica, la complejidad del escape, los descuidos cotidianos y el futuro del oficio
 FUENTE6|La Nacion
-NOTICIA7|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
-DETALLE7|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA7|El truco casero con dos elementos que tenés en tu casa para sacar los pelos del perro del auto
+DETALLE7|Viajar con mascotas se volvió habitual en muchos hogares, pero el tapizado y el baúl suelen llenarse de pelo difícil de quitar
 FUENTE7|La Nacion
-NOTICIA8|Lionel Messi tendrá su propio muñeco Ken: las fotos del diseño que saldrá a la venta con la ...
-DETALLE8|El excapitán de la selección argentina se suma a la línea Kenbassadors; el producto replica sus tatuajes distintivos y su estética deportiva bajo un estricto control de calidad
+NOTICIA8|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
+DETALLE8|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE8|La Nacion
-NOTICIA9|La estafa que le cambió la vida a la Señorita Lee: cómo se reinventó como psicóloga y su vue...
-DETALLE9|Fue una cara popular de la televisión; llegó a la Argentina con su familia cuando tenía 8 años: creyó que se iba a jubilar de azafata pero su camino la llevó por otros rumbos
+NOTICIA9|Lionel Messi tendrá su propio muñeco Ken: las fotos del diseño que saldrá a la venta con la ...
+DETALLE9|El excapitán de la selección argentina se suma a la línea Kenbassadors; el producto replica sus tatuajes distintivos y su estética deportiva bajo un estricto control de calidad
 FUENTE9|La Nacion
-NOTICIA10|Fiestas
-DETALLE10|
+NOTICIA10|La estafa que le cambió la vida a la Señorita Lee: cómo se reinventó como psicóloga y su vue...
+DETALLE10|Fue una cara popular de la televisión; llegó a la Argentina con su familia cuando tenía 8 años: creyó que se iba a jubilar de azafata pero su camino la llevó por otros rumbos
 FUENTE10|La Nacion
-NOTICIA11|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
-DETALLE11|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
+NOTICIA11|Fiestas
+DETALLE11|
 FUENTE11|La Nacion
-NOTICIA12|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE12|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+NOTICIA12|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
+DETALLE12|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
 FUENTE12|La Nacion
-NOTICIA13|Controladores sin control
-DETALLE13|
+NOTICIA13|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE13|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE13|La Nacion
-NOTICIA14|Una mujer recibió un implante auditivo totalmente “invisible” en Francia: “Podré escuchar a ...
-DETALLE14|El dispositivo, de tecnología coclear y comercializado por una empresa austriaca, integra micrófono, procesador y batería bajo la piel, lo que permite una audición continua sin procesador externo; su costo supera los 50.000 euros y aún no cuenta con cobertura del seguro médico francés
-FUENTE14|Infobae Mundo
-NOTICIA15|De ritos celtas por el solsticio a las orillas del Mississippi: así nació la tradición de la...
-DETALLE15|Cada 24 de diciembre la celebración reúne a residentes y visitantes en St. James Parish, Luisiana. Las familias levantan grandes estructuras de madera sobre los diques del río y las encienden para iluminarle el recorrido
+NOTICIA14|Controladores sin control
+DETALLE14|
+FUENTE14|La Nacion
+NOTICIA15|Una mujer recibió un implante auditivo totalmente “invisible” en Francia: “Podré escuchar a ...
+DETALLE15|El dispositivo, de tecnología coclear y comercializado por una empresa austriaca, integra micrófono, procesador y batería bajo la piel, lo que permite una audición continua sin procesador externo; su costo supera los 50.000 euros y aún no cuenta con cobertura del seguro médico francés
 FUENTE15|Infobae Mundo
-NOTICIA16|A 12 años de su desaparición, Malasia retoma la búsqueda del vuelo MH370 en el sur del océan...
-DETALLE16|Ocean Infinity cobrará 70 millones de dólares si localiza los restos del avión, bajo un acuerdo extendido hasta junio de 2027 tras dos intentos previos sin resultados confirmados
+NOTICIA16|De ritos celtas por el solsticio a las orillas del Mississippi: así nació la tradición de la...
+DETALLE16|Cada 24 de diciembre la celebración reúne a residentes y visitantes en St. James Parish, Luisiana. Las familias levantan grandes estructuras de madera sobre los diques del río y las encienden para iluminarle el recorrido
 FUENTE16|Infobae Mundo
-NOTICIA17|La guerra les cambió el rostro: cómo las prótesis faciales y oculares ayudan a los solados h...
-DETALLE17|En Leópolis, una especialista fabrica a mano dispositivos únicos para soldados y civiles con lesiones graves; el programa depende de fondos internacionales y enfrenta una lista de espera que no para de extenderse
+NOTICIA17|A 12 años de su desaparición, Malasia retoma la búsqueda del vuelo MH370 en el sur del océan...
+DETALLE17|Ocean Infinity cobrará 70 millones de dólares si localiza los restos del avión, bajo un acuerdo extendido hasta junio de 2027 tras dos intentos previos sin resultados confirmados
 FUENTE17|Infobae Mundo
-NOTICIA18|Streaming en diciembre: de la esperada serie de Harry Potter, al documental mundialista narr...
-DETALLE18|Un repaso por los principales lanzamientos que llegan a las distintas plataformas antes de fin de año
+NOTICIA18|Los vampiros de Silicon Valley
+DETALLE18|
 FUENTE18|La Nacion
 NOTICIA19|David Vélez, CEO de Nubank: “Queremos ingresar a otros países de América Latina en los próxi...
 DETALLE19|Sin embargo, el cofundador del gigante brasileño señaló que el desembarco en la Argentina aún no está en carpeta por la capacidad de ejecución de la empresa
