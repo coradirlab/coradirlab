@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 13:15:47
+ACTUALIZADO|2026-12-09 13:20:45
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Vuelo MH370: un estudio reveló la pista que podría haber llevado a su localización 20 días d...
-DETALLE1|Doce años más tarde, Malasia reanudó el rastreo submarino del Boeing 777 en el océano Índico, mientras expertos señalan que un fragmento del fuselaje captado por una aeronave militar fue desestimado durante las primeras semanas de la tragedia
-FUENTE1|Infobae Mundo
-NOTICIA2|Plazo fijo: cuál es la tasa de interés banco por banco este miércoles 9 de diciembre
-DETALLE2|El Banco Central de la República Argentina (BCRA) les permite a los ahorristas conocer el rendimiento de estos instrumentos de inversión en pesos con una tabla comparativa de tasas
+NOTICIA1|Plazo fijo: cuál es la tasa de interés banco por banco este miércoles 9 de diciembre
+DETALLE1|El Banco Central de la República Argentina (BCRA) les permite a los ahorristas conocer el rendimiento de estos instrumentos de inversión en pesos con una tabla comparativa de tasas
+FUENTE1|La Nacion
+NOTICIA2|Así es la nueva Honda Biz 110: una moto ideal para principiantes y cómoda para la ciudad
+DETALLE2|La nueva generación de la moto de producción nacional incorpora un motor de 109 cc, caja semiautomática y frenos combinados; cómo se comporta en el tránsito urbano y qué limitaciones presenta a altas velocidades
 FUENTE2|La Nacion
-NOTICIA3|Violento cruce entre Paoloski y Arévalo por el arbitraje del fútbol argentino
-DETALLE3|El debate comenzó cuando analizaban un supuesto penal no sancionado sobre el jugador “millonario” Juan Cruz Meza en la final del Torneo Apertura 2026 entre River y Belgrano
+NOTICIA3|España vs. Senegal y Francia vs. Italia, por las semifinales del Mundial Sub 17 2026: horari...
+DETALLE3|Los partidos se disputarán este jueves en el Complejo Aspire Zone de Doha; los ganadores avanzarán a la final y los perdedores competirán por el tercer puesto
 FUENTE3|La Nacion
-NOTICIA4|ARCA permitirá a las pymes exportadoras usar el 100% de las devoluciones de IVA para pagar i...
-DETALLE4|La medida entrará en vigencia el 11 de enero de 2027 y alcanza a todos los operadores del comercio exterior; las grandes empresas que no sean mipymes tendrán un esquema gradual de hasta el 40%
+NOTICIA4|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
+DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Menem formalizó el pacto por el último lugar del Consejo de la Magistratura y se anticipó a ...
-DETALLE5|El presidente de Diputados designó al cordobés Juan Brügge como titular y a Florencia De Sensi como suplente; en una extensa resolución, justificó el reparto de un mismo lugar entre dos bloques distintos
+NOTICIA5|Por qué las Fiestas se sienten tan agotadoras mentalmente y cómo encontrar algo de alivio
+DETALLE5|Es la época del año más maravillosa y, para algunos, la más desgastante. Les pedimos a expertos que compartieran consejos para sentirse con más energía y menos abrumados
 FUENTE5|La Nacion
-NOTICIA6|Qué se sabe de Raúl Alfonso Constantino Tutera, el empresario argentino que murió durante el...
-DETALLE6|Tenía 62 años, era ingeniero civil y presidía la Cámara Paraguaya de Desarrolladores Inmobiliarios; un ventanal se desprendió en su departamento de Asunción mientras estaba con su familia
+NOTICIA6|Al menos 11 muertos por un fuerte temporal en Paraguay: calles bloqueadas y cortes de luz en...
+DETALLE6|En la capital del país se registraron ráfagas de hasta 120 kilómetros por hora; más de 10 localidades se mantienen bajo alerta meteorológica
 FUENTE6|La Nacion
-NOTICIA7|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
-DETALLE7|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
-FUENTE7|La Nacion
-NOTICIA8|Detuvieron en un country de Cañuelas al poderoso traficante que ordenó ejecutar a dos narcos...
-DETALLE8|El sospechoso fue identificado como Matías Omar Ferreira Abilleira, de nacionalidad uruguaya; las víctimas eran integrantes de su banda
+NOTICIA7|Vuelo MH370: un estudio reveló la pista que podría haber llevado a su localización 20 días d...
+DETALLE7|Doce años más tarde, Malasia reanudó el rastreo submarino del Boeing 777 en el océano Índico, mientras expertos señalan que un fragmento del fuselaje captado por una aeronave militar fue desestimado durante las primeras semanas de la tragedia
+FUENTE7|Infobae Mundo
+NOTICIA8|Violento cruce entre Paoloski y Arévalo por el arbitraje del fútbol argentino
+DETALLE8|El debate comenzó cuando analizaban un supuesto penal no sancionado sobre el jugador “millonario” Juan Cruz Meza en la final del Torneo Apertura 2026 entre River y Belgrano
 FUENTE8|La Nacion
-NOTICIA9|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE9|La divisa oficial se comercializa a $1645 para la venta, mientras que el dólar informal opera a $1660 para la misma operación
+NOTICIA9|ARCA permitirá a las pymes exportadoras usar el 100% de las devoluciones de IVA para pagar i...
+DETALLE9|La medida entrará en vigencia el 11 de enero de 2027 y alcanza a todos los operadores del comercio exterior; las grandes empresas que no sean mipymes tendrán un esquema gradual de hasta el 40%
 FUENTE9|La Nacion
-NOTICIA10|Juicio Hotesur-Los Sauces: para el fiscal, los hoteles de los Kirchner fueron la plataforma ...
-DETALLE10|Según la acusación, el circuito del dinero comenzaba en la obra pública, pasaba por Austral Construcciones y llegaba a Valle Mitre, la firma que administraba los establecimientos
+NOTICIA10|Menem formalizó el pacto por el último lugar del Consejo de la Magistratura y se anticipó a ...
+DETALLE10|El presidente de Diputados designó al cordobés Juan Brügge como titular y a Florencia De Sensi como suplente; en una extensa resolución, justificó el reparto de un mismo lugar entre dos bloques distintos
 FUENTE10|La Nacion
-NOTICIA11|Horas decisivas en Israel: el rival de Netanyahu sella un acuerdo con los ultraortodoxos y s...
-DETALLE11|Gadi Eisenkot hizo concesiones sobre el servicio militar obligatorio para sumar apoyos en el Parlamento; el primer ministro convocó a una protesta para impedir la formación del nuevo gobierno
+NOTICIA11|Qué se sabe de Raúl Alfonso Constantino Tutera, el empresario argentino que murió durante el...
+DETALLE11|Tenía 62 años, era ingeniero civil y presidía la Cámara Paraguaya de Desarrolladores Inmobiliarios; un ventanal se desprendió en su departamento de Asunción mientras estaba con su familia
 FUENTE11|La Nacion
-NOTICIA12|El ministro de Defensa chileno denunció ejercicios militares argentino-italianos en la frontera
-DETALLE12|La situación fue denunciada por el senador Miguel Angel Calisto, que difundió en sus redes un video del ejército argentino, donde detalla sus operaciones con militares italianos
+NOTICIA12|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
+DETALLE12|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
 FUENTE12|La Nacion
-NOTICIA13|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
-DETALLE13|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA13|Detuvieron en un country de Cañuelas al poderoso traficante que ordenó ejecutar a dos narcos...
+DETALLE13|El sospechoso fue identificado como Matías Omar Ferreira Abilleira, de nacionalidad uruguaya; las víctimas eran integrantes de su banda
 FUENTE13|La Nacion
-NOTICIA14|Se fusionarán en 2027: dos jugadores del mercado de capitales avanzan con la integración de ...
-DETALLE14|Banco de Valores y PPI firmaron un nuevo acuerdo para avanzar con la operación anunciada en noviembre
+NOTICIA14|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE14|La divisa oficial se comercializa a $1645 para la venta, mientras que el dólar informal opera a $1660 para la misma operación
 FUENTE14|La Nacion
-NOTICIA15|María Susini se suma a MasterChef Celebrity: cuándo y con quiénes competirá
-DETALLE15|La modelo, que está alejada de la televisión desde hace años, firmó contrato con Telefe y se incorporará al reality de cocina en una instancia decisiva de la competencia
+NOTICIA15|Juicio Hotesur-Los Sauces: para el fiscal, los hoteles de los Kirchner fueron la plataforma ...
+DETALLE15|Según la acusación, el circuito del dinero comenzaba en la obra pública, pasaba por Austral Construcciones y llegaba a Valle Mitre, la firma que administraba los establecimientos
 FUENTE15|La Nacion
-NOTICIA16|Con 2,3 millones de luces y una carta de 130 metros: así es el impactante jardín navideño de...
-DETALLE16|El parque botánico Volčji Potok, situado a 25 kilómetros de Liubliana, propone un paseo nocturno donde túneles, praderas y figuras sobre el lago aprovechan la vegetación y el relieve como escenario
-FUENTE16|Infobae Mundo
-NOTICIA17|Qué dice el informe preliminar de la autopsia al cuerpo de Romina, la turista encontrada mue...
-DETALLE17|El estudio al que accedió el medio local Ahora Calafate permitió establecer que, al caer, la víctima sufrió un severo traumatismo de cráneo que le ocasionó múltiples fracturas; hallaron el celular de la víctima, estaba en uno de los bolsillos de su vestimenta
+NOTICIA16|Horas decisivas en Israel: el rival de Netanyahu sella un acuerdo con los ultraortodoxos y s...
+DETALLE16|Gadi Eisenkot hizo concesiones sobre el servicio militar obligatorio para sumar apoyos en el Parlamento; el primer ministro convocó a una protesta para impedir la formación del nuevo gobierno
+FUENTE16|La Nacion
+NOTICIA17|El ministro de Defensa chileno denunció ejercicios militares argentino-italianos en la frontera
+DETALLE17|La situación fue denunciada por el senador Miguel Angel Calisto, que difundió en sus redes un video del ejército argentino, donde detalla sus operaciones con militares italianos
 FUENTE17|La Nacion
-NOTICIA18|A qué hora llegan las tormentas a Buenos Aires hoy, miércoles 9 de diciembre
-DETALLE18|El SMN anticipa un aumento de la inestabilidad durante la segunda parte del día; las precipitaciones podrían continuar hasta la madrugada del jueves, cuando también se esperan ráfagas intensas
+NOTICIA18|Se fusionarán en 2027: dos jugadores del mercado de capitales avanzan con la integración de ...
+DETALLE18|Banco de Valores y PPI firmaron un nuevo acuerdo para avanzar con la operación anunciada en noviembre
 FUENTE18|La Nacion
-NOTICIA19|Anticipan tormentas en AMBA para la madrugada y lanzan alerta amarilla, según el último repo...
-DETALLE19|La mayor probabilidad de precipitaciones se concentra en la noche del miércoles; el jueves comenzará con ráfagas de hasta 59 km/h y una mejora progresiva durante el día
+NOTICIA19|María Susini se suma a MasterChef Celebrity: cuándo y con quiénes competirá
+DETALLE19|La modelo, que está alejada de la televisión desde hace años, firmó contrato con Telefe y se incorporará al reality de cocina en una instancia decisiva de la competencia
 FUENTE19|La Nacion
-NOTICIA20|Presupuesto universitario: el Gobierno les envió una propuesta económica a los rectores para...
-DETALLE20|La senadora Patricia Bullrich le comunicó a un grupo de rectores, que se reúne hoy, que el Poder Ejecutivo estaría dispuesto a concederle a las universidades $9,3 billones, un 26% más que los $7,4 billones originales
-FUENTE20|La Nacion
+NOTICIA20|Con 2,3 millones de luces y una carta de 130 metros: así es el impactante jardín navideño de...
+DETALLE20|El parque botánico Volčji Potok, situado a 25 kilómetros de Liubliana, propone un paseo nocturno donde túneles, praderas y figuras sobre el lago aprovechan la vegetación y el relieve como escenario
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
