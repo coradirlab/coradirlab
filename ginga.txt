@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 18:45:48
+ACTUALIZADO|2026-12-09 18:50:48
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Champions League, EN VIVO: el minuto a minuto de los partidos
-DETALLE1|Se cierra la sexta fecha en Europa, la última del año, en una jornada con nueve partidos, siete en simultáneo
+NOTICIA1|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
+DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Ingrid Grudke, enamorada otra vez: cómo conoció a su nuevo novio, el primer viaje juntos y s...
-DETALLE2|Desde Miami, la modelo habló con LA NACION sobre su presente sentimental, las consecuencias económicas de su separación y sus nuevos proyectos
+NOTICIA2|El Gobierno ofreció $9,3 billones a las universidades, pero los rectores lo rechazaron y pod...
+DETALLE2|El Consejo Interuniversitario consideró “insuficiente” la propuesta oficial y exigió que se cumplan los $11 billones contemplados en la ley de financiamiento votada por el Congreso
 FUENTE2|La Nacion
-NOTICIA3|Al menos 11 muertos por un fuerte temporal en Paraguay: calles bloqueadas y cortes de luz en...
-DETALLE3|En la capital del país se registraron ráfagas de hasta 120 kilómetros por hora; más de 10 localidades se mantienen bajo alerta meteorológica
+NOTICIA3|Negocio de US$1000 millones: se abrió una puja por la primera cuota para el langostino
+DETALLE3|El Gobierno dio los primeros pasos para asignar cuotas de captura; la iniciativa abrió una discusión sobre los criterios de reparto
 FUENTE3|La Nacion
-NOTICIA4|Silver Fox, el grupo que surgió en China y amplía sus ataques con IA hacia América Latina
-DETALLE4|Los atacantes aprovechan vulnerabilidades de dominios confiables y preparan programas que intentan desactivar antivirus o elevar privilegios
-FUENTE4|Infobae Mundo
-NOTICIA5|Dólar más fuerte y crédito más caro: las consecuencias de la decisión de la Fed para la Arge...
-DETALLE5|Los analistas consideran que habrá un impacto acotado en lo inmediato, pero advierten sobre las dificultades que puede generar un escenario internacional más restrictivo
+NOTICIA4|Champions League, EN VIVO: el minuto a minuto de los partidos
+DETALLE4|Se cierra la sexta fecha en Europa, la última del año, en una jornada con nueve partidos, siete en simultáneo
+FUENTE4|La Nacion
+NOTICIA5|Sobreseyeron a los activistas de Greenpeace que saltaron las rejas del Congreso por una prot...
+DETALLE5|La Sala II de la Cámara Federal revocó los procesamientos por violación de domicilio y desobediencia; “Implicó un ingreso no autorizado, pero de ningún modo un delito”, consideró uno de los camaristas
 FUENTE5|La Nacion
-NOTICIA6|Axel Werner, el arquero de los once clubes en diez años descubrió que su lugar en el mundo e...
-DETALLE6|Con actuaciones destacadas en partidos límites, el rafaelino se adueñó del puesto y disfruta de su segundo ciclo con los canallas; el rol de Di María
+NOTICIA6|Crisis energética en las Islas Vírgenes de EE.UU.: apagones diarios, protestas y reclamos a ...
+DETALLE6|Los cortes de electricidad afectan a miles de habitantes, obligan a cerrar escuelas y comercios y ponen en riesgo la atención sanitaria justo cuando arranca la temporada alta de turismo; en enero cambia el gobierno
 FUENTE6|La Nacion
-NOTICIA7|Mercosur: la oportunidad para algo más que un “service”
-DETALLE7|La tensa relación entre los presidentes de la Argentina y Brasil puede ser vista como una posibilidad de revisar lo que ocurre con el acuerdo comercial que nació en 1991
+NOTICIA7|Navidad en simples pasos: cómo preparar una deliciosa lengua a la vinagreta y sorprender a t...
+DETALLE7|Esta receta es capaz de enamorar a los paladares más exigentes; aprendé cómo hacer el proceso sin cometer errores con ingredientes accesibles y en poco tiempo
 FUENTE7|La Nacion
-NOTICIA8|Atraparon en pleno viaje por la Argentina a dos hermanos que mataron a un estudiante univers...
-DETALLE8|Johnny Alan Ñanco Pérez y Camilo Anyell Ñanco Pérez fueron arrestados en Choele Choel, Río Negro; huían de la capital trasandina y habían ingresado al país a través del paso Batea Mahuida, en Neuquén
+NOTICIA8|Ingrid Grudke, enamorada otra vez: cómo conoció a su nuevo novio, el primer viaje juntos y s...
+DETALLE8|Desde Miami, la modelo habló con LA NACION sobre su presente sentimental, las consecuencias económicas de su separación y sus nuevos proyectos
 FUENTE8|La Nacion
-NOTICIA9|Crearon un peine para combatir la alopecia: “Aumenta significativamente la eficacia de la re...
-DETALLE9|Investigadores desarrollaron un dispositivo bioelectrónico que utiliza impulsos eléctricos y moléculas terapéuticas; logra la recuperación de casi la totalidad del cabello en modelos experimentales
+NOTICIA9|Al menos 11 muertos por un fuerte temporal en Paraguay: calles bloqueadas y cortes de luz en...
+DETALLE9|En la capital del país se registraron ráfagas de hasta 120 kilómetros por hora; más de 10 localidades se mantienen bajo alerta meteorológica
 FUENTE9|La Nacion
-NOTICIA10|Conurbano violento: delante de amigos, balearon en la cabeza a un vecino para robarle la bic...
-DETALLE10|En Bernal, una mujer fue herida al quedar en medio del fuego cruzado entre dos policías y dos ladrones en moto que le dispararon para quitarle el celular
-FUENTE10|La Nacion
-NOTICIA11|Compró un departamento en La Lucila con una cochera donde no entraba el auto y la Justicia o...
-DETALLE11|La Cámara Civil y Comercial de San Isidro condenó a la fiduciaria, la desarrolladora y el director de obra porque el espacio no cumplía las medidas que exige la norma municipal
+NOTICIA10|Silver Fox, el grupo que surgió en China y amplía sus ataques con IA hacia América Latina
+DETALLE10|Los atacantes aprovechan vulnerabilidades de dominios confiables y preparan programas que intentan desactivar antivirus o elevar privilegios
+FUENTE10|Infobae Mundo
+NOTICIA11|Dólar más fuerte y crédito más caro: las consecuencias de la decisión de la Fed para la Arge...
+DETALLE11|Los analistas consideran que habrá un impacto acotado en lo inmediato, pero advierten sobre las dificultades que puede generar un escenario internacional más restrictivo
 FUENTE11|La Nacion
-NOTICIA12|Un chico de 18 años murió acuchillado en una pierna tras una pelea en una fiesta organizada ...
-DETALLE12|Ocurrió en el barrio La Carolina, de Florencio Varela; hay siete detenidos
+NOTICIA12|Axel Werner, el arquero de los once clubes en diez años descubrió que su lugar en el mundo e...
+DETALLE12|Con actuaciones destacadas en partidos límites, el rafaelino se adueñó del puesto y disfruta de su segundo ciclo con los canallas; el rol de Di María
 FUENTE12|La Nacion
-NOTICIA13|Elegido por “mayoría absoluta”: quién es el primer médico que dirigirá una tradicional unive...
-DETALLE13|El oftalmólogo Daniel Horacio Scorsetti asumirá el 1° de marzo el rectorado de la Universidad del Salvador
+NOTICIA13|Mercosur: la oportunidad para algo más que un “service”
+DETALLE13|La tensa relación entre los presidentes de la Argentina y Brasil puede ser vista como una posibilidad de revisar lo que ocurre con el acuerdo comercial que nació en 1991
 FUENTE13|La Nacion
-NOTICIA14|Elon Musk cuestionó el funcionamiento de las democracias y dijo que una monarquía podría ser...
-DETALLE14|En una entrevista con Tim Pool, el empresario sostuvo que el poder real permanece en manos de la burocracia estatal y planteó que un monarca con capacidad de decisión podría gobernar con mayor eficacia
-FUENTE14|Infobae Mundo
-NOTICIA15|Antes de cuestionar a Salvia, el Gobierno utilizó los datos de la UCA sobre pobreza para rei...
-DETALLE15|Milei, Pettovello y Adorni destacaban los informes del Observatorio de la Deuda Social; el brusco giro oficial y las críticas que los propios aliados le destinan al jefe de Estado
+NOTICIA14|Atraparon en pleno viaje por la Argentina a dos hermanos que mataron a un estudiante univers...
+DETALLE14|Johnny Alan Ñanco Pérez y Camilo Anyell Ñanco Pérez fueron arrestados en Choele Choel, Río Negro; huían de la capital trasandina y habían ingresado al país a través del paso Batea Mahuida, en Neuquén
+FUENTE14|La Nacion
+NOTICIA15|Crearon un peine para combatir la alopecia: “Aumenta significativamente la eficacia de la re...
+DETALLE15|Investigadores desarrollaron un dispositivo bioelectrónico que utiliza impulsos eléctricos y moléculas terapéuticas; logra la recuperación de casi la totalidad del cabello en modelos experimentales
 FUENTE15|La Nacion
-NOTICIA16|Un adolescente de 16 años le dio un botellazo en la cabeza a un hombre que lo acusaba de rob...
-DETALLE16|La enfrentamiento ocurrió en las inmediaciones de un boliche sobre la avenida 7 y terminó con la víctima hospitalizada; el agresor intentó escapar en colectivo, pero fue arrestado por la policía a pocas cuadras
-FUENTE16|La Nacion
-NOTICIA17|Antes del acto en el BCRA, Milei salió de la Casa Rosada para saludar a los militantes de La...
-DETALLE17|El Presidente les pidió que se movilizaran para celebrar la promulgación de la reforma de la carta orgánica de la autoridad monetaria; Santiago Caputo y Karina Milei también se acercaron
+NOTICIA16|Asesinaron a tiros a un alcalde brasileño que enfrentaba un juicio político por irregularidades
+DETALLE16|El alcalde de Río Bonito cayó baleado durante su caminata matutina.Su muerte ocurrió días después de que el concejo municipal iniciara su destitución.
+FUENTE16|Clarin
+NOTICIA17|Conurbano violento: delante de amigos, balearon en la cabeza a un vecino para robarle la bic...
+DETALLE17|En Bernal, una mujer fue herida al quedar en medio del fuego cruzado entre dos policías y dos ladrones en moto que le dispararon para quitarle el celular
 FUENTE17|La Nacion
-NOTICIA18|Emergencia sobre emergencia: el temporal que golpeó a Paraguay provocó fuertes daños en Form...
-DETALLE18|La tormenta que dejó al menos 11 muertos en el país vecino provocó inundaciones, cortes de luz y heridos en el noreste argentino; la emergencia afectó especialmente a las zonas que ya vivían una situación de crisis por los efectos de El Niño
+NOTICIA18|Compró un departamento en La Lucila con una cochera donde no entraba el auto y la Justicia o...
+DETALLE18|La Cámara Civil y Comercial de San Isidro condenó a la fiduciaria, la desarrolladora y el director de obra porque el espacio no cumplía las medidas que exige la norma municipal
 FUENTE18|La Nacion
-NOTICIA19|Las definiciones de Milei ante periodistas en la previa del acto en el Banco Central: “Vamos...
-DETALLE19|El Presidente respondió preguntas de la prensa y se fotografió con un estandarte de Las Fuerza del Cielo antes del acto que, aseguró, “terminará con la estafa de la política”
-FUENTE19|La Nacion
-NOTICIA20|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
-DETALLE20|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE20|La Nacion
+NOTICIA19|Quiniela de la Provincia: resultado del sorteo de la Vespertina de hoy, miércoles 09 de dici...
+DETALLE19|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
+FUENTE19|Clarin
+NOTICIA20|Quiniela de Córdoba: resultado del sorteo de la Vespertina de hoy, miércoles 09 de diciembre
+DETALLE20|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
