@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 02:45:51
+ACTUALIZADO|2026-12-09 02:50:45
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Suspendieron a dos profesionales de un club de Salta por la utilización de gorros “gordofóbi...
@@ -15,53 +15,53 @@ FUENTE3|La Nacion
 NOTICIA4|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
 DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|El grupo terrorista Hezbollah llamó a paralizar Líbano este miércoles en rechazo al caso de ...
-DETALLE5|La medida de fuerza, prevista para las 09:00 de este miércoles, cuestiona el “despilfarro, la corrupción y el nepotismo” atribuidos a las autoridades libanesas, tras el envío judicial de una investigación sobre una carga de detonantes
-FUENTE5|Infobae Mundo
-NOTICIA6|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
-DETALLE6|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
-FUENTE6|La Nacion
-NOTICIA7|Se confirmó la venta de entradas para River vs. Rosario Central: cuánto sale ir a ver la fin...
-DETALLE7|La preventa arrancará este miércoles a partir de las 14; las populares para no socios saldrá $180.000
-FUENTE7|La Nacion
-NOTICIA8|Leandro Paredes quedó en medio de una pelea en una panchería en San Martín
-DETALLE8|El capitán de Boca paró a comer con amigos y se vio enfrascado en un altercado; en un descargo en redes sociales, atribuyó el conflicto a un grupo de personas que “les faltó el respeto”
+NOTICIA5|Arnoldo de la Rocha, de albañil a fundador de Pollo Feliz en México, 70 años: "La comodidad ...
+DETALLE5|El emprendedor asegura que todos los días hay que levantarse pensando en cómo crecer. Define que no hay nada más incómodo para quien lidera una empresa que sentirse cómodo.
+FUENTE5|Clarin
+NOTICIA6|El grupo terrorista Hezbollah llamó a paralizar Líbano este miércoles en rechazo al caso de ...
+DETALLE6|La medida de fuerza, prevista para las 09:00 de este miércoles, cuestiona el “despilfarro, la corrupción y el nepotismo” atribuidos a las autoridades libanesas, tras el envío judicial de una investigación sobre una carga de detonantes
+FUENTE6|Infobae Mundo
+NOTICIA7|Comité del Congreso de EEUU dice que la CIA interfirió en hallazgos sobre el "síndrome de La...
+DETALLE7|El Comité de Inteligencia de EE.UU. acusa a funcionarios de interferir en conclusiones sobre el "síndrome de La Habana", minimizando lesiones cerebrales.La CIA y otros desestimaron hallazgos médicos, burlándose de víctimas y priorizando un estudio oficial, sin aclarar el origen del fenómeno.
+FUENTE7|Clarin
+NOTICIA8|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
+DETALLE8|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
 FUENTE8|La Nacion
-NOTICIA9|Mamdani va a fondo con su plan socialista en Nueva York y desafía a la élite económica con n...
-DETALLE9|Busca recaudar más de US$8000 millones anuales con aumentos impositivos a las grandes fortunas y corporaciones
+NOTICIA9|Se confirmó la venta de entradas para River vs. Rosario Central: cuánto sale ir a ver la fin...
+DETALLE9|La preventa arrancará este miércoles a partir de las 14; las populares para no socios saldrá $180.000
 FUENTE9|La Nacion
-NOTICIA10|Las claves de Daniel López Rosetti para desconectarse del trabajo y recuperar la calma
-DETALLE10|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
-FUENTE10|La Nacion
-NOTICIA11|Romina Lescano Diaz, la mujer que murió en El Calafate, habría caído desde una altura de más...
-DETALLE11|El juez que lleva adelante la investigación confirmó que si bien se espera el resultado de la autopsia hasta ahora se trataría de un accidente
-FUENTE11|La Nacion
-NOTICIA12|La Iglesia prepara una respuesta a la ofensiva de Milei contra el índice de pobreza de la UCA
-DETALLE12|El Consejo Superior de la universidad analizará el viernes los cuestionamientos del Gobierno y los ataques al sociólogo e investigador Agustín Salvia, director del Observatorio de la Deuda Social Argentina; los obispos esperarán ese pronunciamiento
-FUENTE12|La Nacion
-NOTICIA13|Presupuesto universitario: el Gobierno evalúa flexibilizar sus números y se acerca al pedido...
-DETALLE13|Desde el oficialismo señalaron que podrían otorgar $9,3 billones a las universidades, donde impera todavía la desconfianza y la incertidumbre
+NOTICIA10|Adiós al ICE: Los arrestos de inmigrantes salvadoreños casi se triplicaron en un año en Esta...
+DETALLE10|Los datos recopilados por investigadores universitarios muestran un incremento de las detenciones de ciudadanos de El Salvador en el marco de la política migratoria del presidente Donald Trump.
+FUENTE10|Clarin
+NOTICIA11|Ni lavandina ni esponja: cómo limpiar una bacha de acero inoxidable y devolverle su brillo
+DETALLE11|Muchas "piletas" de cocina quedan grises y opacas aunque se las friegue todos los días, y en la mayoría de los casos el problema está en los productos que se usan.Una limpiadora profesional de Estados Unidos explicó qué rutina sigue para recuperar el brillo del metal sin rayarlo.
+FUENTE11|Clarin
+NOTICIA12|Tensión en Brasil: un hombre se roció con combustible y amenazó estallar su vehículo frente ...
+DETALLE12|Decenas de empleados públicos fueron evacuados, tras aplicar las medidas de seguridad. Tras poco más de una hora de negociaciones, el agresor fue detenido por las fuerzas de seguridad brasileñas.
+FUENTE12|Clarin
+NOTICIA13|Leandro Paredes quedó en medio de una pelea en una panchería en San Martín
+DETALLE13|El capitán de Boca paró a comer con amigos y se vio enfrascado en un altercado; en un descargo en redes sociales, atribuyó el conflicto a un grupo de personas que “les faltó el respeto”
 FUENTE13|La Nacion
-NOTICIA14|Cristina Kirchner salió al balcón de San José 1111 para saludar a la militancia y mostró la ...
-DETALLE14|La exmandataria se mostró efusiva al saludar a sus seguidores donde cumple su prisión domiciliaria
+NOTICIA14|Mamdani va a fondo con su plan socialista en Nueva York y desafía a la élite económica con n...
+DETALLE14|Busca recaudar más de US$8000 millones anuales con aumentos impositivos a las grandes fortunas y corporaciones
 FUENTE14|La Nacion
-NOTICIA15|Su esposa, hija de unos pastores, le fue infiel con un médico y su familia lo señaló a él: "...
-DETALLE15|El engañado había abandonado sus estudios para financiar la carrera universitaria de medicina de su esposa y mantener a su pequeña hija.Una revelación durante una reunión familiar cambió su vida para siempre.
-FUENTE15|Clarin
-NOTICIA16|El Gobierno oficializó la reforma de la carta orgánica del Banco Central
-DETALLE16|En la previa del acto que hará el Presidente, el Poder Ejecutivo promulgó la ley 27.833 en el Boletín Oficial que establece cambios para la autoridad monetaria
+NOTICIA15|Las claves de Daniel López Rosetti para desconectarse del trabajo y recuperar la calma
+DETALLE15|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+FUENTE15|La Nacion
+NOTICIA16|Romina Lescano Diaz, la mujer que murió en El Calafate, habría caído desde una altura de más...
+DETALLE16|El juez que lleva adelante la investigación confirmó que si bien se espera el resultado de la autopsia hasta ahora se trataría de un accidente
 FUENTE16|La Nacion
-NOTICIA17|Adiós al ICE: demanda de Massachusetts por los arrestos de inmigrantes en tribunales, qué es...
-DETALLE17|Las autoridades estatales sostienen que las detenciones realizadas por agentes federales en dependencias judiciales vulneran la legislación de Massachusetts y afectan el acceso a la Justicia.
-FUENTE17|Clarin
-NOTICIA18|La psicología dice que las personas que rechazan más invitaciones después de jubilarse no se...
-DETALLE18|Después de décadas de responsabilidades laborales y familiares, muchos adultos mayores comienzan a establecer límites y a priorizar los vínculos que les generan bienestar emocional.
-FUENTE18|Clarin
-NOTICIA19|Procuraduría de Honduras denuncia por fraude a expresidente Hernández, indultado por Trump
-DETALLE19|La fiscalía de Honduras acusa a un exmandatario y a dos exfuncionarios de fraude por un contrato vial inconcluso, afectando fondos públicos.El exgobernante niega las acusaciones, alegando motivaciones políticas tras su regreso al país, luego de ser indultado en EE.UU. por narcotráfico.
-FUENTE19|Clarin
-NOTICIA20|Cristina Kirchner dejó ver su tobillera electrónica desde el balcón del departamento donde c...
-DETALLE20|Lo hizo mientras la militancia le cantaba "Cristina presidenta".La exmandataria puso un pie sobre la reja y el sugestivo gesto fue celebrado por sus seguidores.
+NOTICIA17|La Iglesia prepara una respuesta a la ofensiva de Milei contra el índice de pobreza de la UCA
+DETALLE17|El Consejo Superior de la universidad analizará el viernes los cuestionamientos del Gobierno y los ataques al sociólogo e investigador Agustín Salvia, director del Observatorio de la Deuda Social Argentina; los obispos esperarán ese pronunciamiento
+FUENTE17|La Nacion
+NOTICIA18|Presupuesto universitario: el Gobierno evalúa flexibilizar sus números y se acerca al pedido...
+DETALLE18|Desde el oficialismo señalaron que podrían otorgar $9,3 billones a las universidades, donde impera todavía la desconfianza y la incertidumbre
+FUENTE18|La Nacion
+NOTICIA19|Cristina Kirchner salió al balcón de San José 1111 para saludar a la militancia y mostró la ...
+DETALLE19|La exmandataria se mostró efusiva al saludar a sus seguidores donde cumple su prisión domiciliaria
+FUENTE19|La Nacion
+NOTICIA20|La psicología dice que la felicidad no depende de cuánto dinero tenemos, sino de cuánto disf...
+DETALLE20|Un estudio científico reveló que los pequeños gestos de generosidad pueden generar mayor satisfacción emocional. Por qué la cantidad de dinero no es lo más importante.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
