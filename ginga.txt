@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 16:45:49
+ACTUALIZADO|2026-12-09 16:50:46
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Champions League, EN VIVO: el minuto a minuto de los partidos
@@ -39,29 +39,29 @@ FUENTE11|La Nacion
 NOTICIA12|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
 DETALLE12|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE12|La Nacion
-NOTICIA13|Corea del Norte obliga a sus ciudadanos a financiar la fabricación de buques de guerra
-DETALLE13|Radio Free Asia reportó en abril de 2026 que Pyongyang también recurrió a una aplicación móvil de donaciones, una señal de las dificultades económicas para sostener su expansión marítima planificada
-FUENTE13|Infobae Mundo
-NOTICIA14|Griselda Siciliani: del estreno de Felicidades y su dupla con Suar a los límites en la expos...
-DETALLE14|En diálogo con LA NACION, la actriz y bailarina repasa su gran año laboral, menciona los “daños colaterales” de ser una figura pública y cuenta por qué no habla de su hija Margarita
-FUENTE14|La Nacion
-NOTICIA15|Juicio Hotesur-Los Sauces: préstamos, reventas y maniobras de ocultamiento, ejes de la acusa...
-DETALLE15|El tribunal repasa las operaciones que la fiscalía le atribuye a la expresidenta y a su hijo Máximo en la presunta maniobra de lavado a través del empresario Lázaro Báez
-FUENTE15|La Nacion
-NOTICIA16|Con un gol del Flaco López, Palmeiras eliminó al Toluca de Antonio Mohamed y avanzó en la Co...
-DETALLE16|El conjunto brasileño se impuso 2-1 y jugará la semi ante Mamelodi Sundowns; en la final espera PSG
+NOTICIA13|Ni apagar las máquinas ni dejar que nos apaguen
+DETALLE13|Las familias, las escuelas y las instituciones podrían contribuir a desarrollar criterios propios y tolerar el silencio y el aburrimiento.
+FUENTE13|Clarin
+NOTICIA14|El auge de imperios y oligarquías
+DETALLE14|En 1987, el 0,00001 poseía el 3% del Producto Bruto Mundial. Hoy, la concentración de estas tres mil familias se eleva a la increíble cifra de 17%.
+FUENTE14|Clarin
+NOTICIA15|Corea del Norte obliga a sus ciudadanos a financiar la fabricación de buques de guerra
+DETALLE15|Radio Free Asia reportó en abril de 2026 que Pyongyang también recurrió a una aplicación móvil de donaciones, una señal de las dificultades económicas para sostener su expansión marítima planificada
+FUENTE15|Infobae Mundo
+NOTICIA16|Griselda Siciliani: del estreno de Felicidades y su dupla con Suar a los límites en la expos...
+DETALLE16|En diálogo con LA NACION, la actriz y bailarina repasa su gran año laboral, menciona los “daños colaterales” de ser una figura pública y cuenta por qué no habla de su hija Margarita
 FUENTE16|La Nacion
-NOTICIA17|La construcción cayó en octubre 4,3% y la industria subió 0,7%
-DETALLE17|Las fábricas encadenaron tres meses de crecimiento y las obras perdieron parte del repunte de septiembre; ambos sectores quedaron por debajo de los niveles de un año atrás
+NOTICIA17|Juicio Hotesur-Los Sauces: préstamos, reventas y maniobras de ocultamiento, ejes de la acusa...
+DETALLE17|El tribunal repasa las operaciones que la fiscalía le atribuye a la expresidenta y a su hijo Máximo en la presunta maniobra de lavado a través del empresario Lázaro Báez
 FUENTE17|La Nacion
-NOTICIA18|La inflación en China registró un avance de 06% durante el último año ante la debilidad de l...
-DETALLE18|El índice oficial de precios refleja la debilidad de la demanda doméstica, en un contexto de ventas minoristas contenidas, caída de valores residenciales y confianza limitada de los hogares del país
-FUENTE18|Infobae Mundo
-NOTICIA19|La Justicia absolvió a Dani Alves en la causa por agresión sexual: así fue la reacción de su...
-DETALLE19|El Tribunal Supremo confirmó la sentencia absolutoria para el exfutbolista tras el rechazo de los recursos presentados; la modelo compartió un mensaje en redes sociales
+NOTICIA18|Con un gol del Flaco López, Palmeiras eliminó al Toluca de Antonio Mohamed y avanzó en la Co...
+DETALLE18|El conjunto brasileño se impuso 2-1 y jugará la semi ante Mamelodi Sundowns; en la final espera PSG
+FUENTE18|La Nacion
+NOTICIA19|La construcción cayó en octubre 4,3% y la industria subió 0,7%
+DETALLE19|Las fábricas encadenaron tres meses de crecimiento y las obras perdieron parte del repunte de septiembre; ambos sectores quedaron por debajo de los niveles de un año atrás
 FUENTE19|La Nacion
-NOTICIA20|Causa AFA: la Justicia le pidió a Estados Unidos documentos sobre las empresas que cobraban ...
-DETALLE20|La jueza Petazzi destrabó el pedido de la fiscal Russi, luego de una pulseada con la defensa de los denunciados; quieren saber si se desviaron fondos de los amistosos y sponsors del combinado nacional
-FUENTE20|La Nacion
+NOTICIA20|La inflación en China registró un avance de 06% durante el último año ante la debilidad de l...
+DETALLE20|El índice oficial de precios refleja la debilidad de la demanda doméstica, en un contexto de ventas minoristas contenidas, caída de valores residenciales y confianza limitada de los hogares del país
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
