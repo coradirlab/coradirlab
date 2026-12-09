@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 16:40:47
+ACTUALIZADO|2026-12-09 16:41:21
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Sorpresa con El Niño: anticipan dos semanas con fuertes contrastes en las lluvias y temperat...
-DETALLE1|Según la Bolsa de Cereales de Buenos Aires, las precipitaciones más abundantes se concentrarán en el norte y sectores del oeste del área agrícola; se esperan hasta 45°C en el norte
+NOTICIA1|Violento cruce entre Paoloski y Arévalo por el arbitraje del fútbol argentino
+DETALLE1|El debate comenzó cuando analizaban un supuesto penal no sancionado sobre el jugador “millonario” Juan Cruz Meza en la final del Torneo Apertura 2026 entre River y Belgrano
 FUENTE1|La Nacion
-NOTICIA2|La Argentina pone el primer caño en el mar para entrar en el mercado de GNL
-DETALLE2|El consorcio que integran PAE, YPF, Pampa, Harbour y Golar avanza con el gasoducto desde Vaca Muerta y el ducto en el mar; busca competir en un mercado dominado por Estados Unidos y Qatar
+NOTICIA2|Cayó nuevamente la venta de autos usados, pero hay un dato alentador de cara al futuro
+DETALLE2|En noviembre se comercializaron 137.892 vehículos, un 4,39% más que un año atrás; en los 11 meses transcurridos el mercado acumula una baja del 3,45% respecto de 2025
 FUENTE2|La Nacion
-NOTICIA3|Rescate de película en Córdoba: un hombre de 83 años y su caballo cayeron a un pozo de cuatr...
-DETALLE3|Ocurrió ayer en Villa de Pocho tras un desfile por los festejos del pueblo; el jinete había quedado con las piernas aprisionadas debajo del animal y fue liberado en un operativo conjunto de policías, bomberos y vecinos
+NOTICIA3|La Reserva Federal desafía a Trump y sube los tipos de interés por segunda vez en el año
+DETALLE3|En una decisión por unanimidad, aumentaron a un rango de entre el 4% y 4,25% pese al inusual mail del mandatario para que los baje; la medida puede tener repercusiones globales
 FUENTE3|La Nacion
-NOTICIA4|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
-DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA4|Merz niega que su partido haya apoyado a AfD mientras crece el desconcierto en Alemania
+DETALLE4|El canciller afirmó que destituirá a quienes colaboren con el nuevo gobierno; Un grupo de gobiernos estatales buscan impulsar una prohibición del partido de extrema derecha en sus regiones
 FUENTE4|La Nacion
-NOTICIA5|Champions League, EN VIVO: el minuto a minuto de los partidos
-DETALLE5|Se cierra la sexta fecha en Europa, la última del año, en una jornada con nueve partidos, siete en simultáneo
+NOTICIA5|Sorpresa con El Niño: anticipan dos semanas con fuertes contrastes en las lluvias y temperat...
+DETALLE5|Según la Bolsa de Cereales de Buenos Aires, las precipitaciones más abundantes se concentrarán en el norte y sectores del oeste del área agrícola; se esperan hasta 45°C en el norte
 FUENTE5|La Nacion
-NOTICIA6|Corea del Norte obliga a sus ciudadanos a financiar la fabricación de buques de guerra
-DETALLE6|Radio Free Asia reportó en abril de 2026 que Pyongyang también recurrió a una aplicación móvil de donaciones, una señal de las dificultades económicas para sostener su expansión marítima planificada
-FUENTE6|Infobae Mundo
-NOTICIA7|Griselda Siciliani: del estreno de Felicidades y su dupla con Suar a los límites en la expos...
-DETALLE7|En diálogo con LA NACION, la actriz y bailarina repasa su gran año laboral, menciona los “daños colaterales” de ser una figura pública y cuenta por qué no habla de su hija Margarita
+NOTICIA6|La Argentina pone el primer caño en el mar para entrar en el mercado de GNL
+DETALLE6|El consorcio que integran PAE, YPF, Pampa, Harbour y Golar avanza con el gasoducto desde Vaca Muerta y el ducto en el mar; busca competir en un mercado dominado por Estados Unidos y Qatar
+FUENTE6|La Nacion
+NOTICIA7|Rescate de película en Córdoba: un hombre de 83 años y su caballo cayeron a un pozo de cuatr...
+DETALLE7|Ocurrió ayer en Villa de Pocho tras un desfile por los festejos del pueblo; el jinete había quedado con las piernas aprisionadas debajo del animal y fue liberado en un operativo conjunto de policías, bomberos y vecinos
 FUENTE7|La Nacion
-NOTICIA8|Juicio Hotesur-Los Sauces: préstamos, reventas y maniobras de ocultamiento, ejes de la acusa...
-DETALLE8|El tribunal repasa las operaciones que la fiscalía le atribuye a la expresidenta y a su hijo Máximo en la presunta maniobra de lavado a través del empresario Lázaro Báez
+NOTICIA8|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
+DETALLE8|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE8|La Nacion
-NOTICIA9|Con un gol del Flaco López, Palmeiras eliminó al Toluca de Antonio Mohamed y avanzó en la Co...
-DETALLE9|El conjunto brasileño se impuso 2-1 y jugará la semi ante Mamelodi Sundowns; en la final espera PSG
+NOTICIA9|Champions League, EN VIVO: el minuto a minuto de los partidos
+DETALLE9|Se cierra la sexta fecha en Europa, la última del año, en una jornada con nueve partidos, siete en simultáneo
 FUENTE9|La Nacion
-NOTICIA10|La construcción cayó en octubre 4,3% y la industria subió 0,7%
-DETALLE10|Las fábricas encadenaron tres meses de crecimiento y las obras perdieron parte del repunte de septiembre; ambos sectores quedaron por debajo de los niveles de un año atrás
-FUENTE10|La Nacion
-NOTICIA11|La inflación en China registró un avance de 06% durante el último año ante la debilidad de l...
-DETALLE11|El índice oficial de precios refleja la debilidad de la demanda doméstica, en un contexto de ventas minoristas contenidas, caída de valores residenciales y confianza limitada de los hogares del país
-FUENTE11|Infobae Mundo
-NOTICIA12|La Justicia absolvió a Dani Alves en la causa por agresión sexual: así fue la reacción de su...
-DETALLE12|El Tribunal Supremo confirmó la sentencia absolutoria para el exfutbolista tras el rechazo de los recursos presentados; la modelo compartió un mensaje en redes sociales
+NOTICIA10|Corea del Norte obliga a sus ciudadanos a financiar la fabricación de buques de guerra
+DETALLE10|Radio Free Asia reportó en abril de 2026 que Pyongyang también recurrió a una aplicación móvil de donaciones, una señal de las dificultades económicas para sostener su expansión marítima planificada
+FUENTE10|Infobae Mundo
+NOTICIA11|Griselda Siciliani: del estreno de Felicidades y su dupla con Suar a los límites en la expos...
+DETALLE11|En diálogo con LA NACION, la actriz y bailarina repasa su gran año laboral, menciona los “daños colaterales” de ser una figura pública y cuenta por qué no habla de su hija Margarita
+FUENTE11|La Nacion
+NOTICIA12|Juicio Hotesur-Los Sauces: préstamos, reventas y maniobras de ocultamiento, ejes de la acusa...
+DETALLE12|El tribunal repasa las operaciones que la fiscalía le atribuye a la expresidenta y a su hijo Máximo en la presunta maniobra de lavado a través del empresario Lázaro Báez
 FUENTE12|La Nacion
-NOTICIA13|Causa AFA: la Justicia le pidió a Estados Unidos documentos sobre las empresas que cobraban ...
-DETALLE13|La jueza Petazzi destrabó el pedido de la fiscal Russi, luego de una pulseada con la defensa de los denunciados; quieren saber si se desviaron fondos de los amistosos y sponsors del combinado nacional
+NOTICIA13|Con un gol del Flaco López, Palmeiras eliminó al Toluca de Antonio Mohamed y avanzó en la Co...
+DETALLE13|El conjunto brasileño se impuso 2-1 y jugará la semi ante Mamelodi Sundowns; en la final espera PSG
 FUENTE13|La Nacion
-NOTICIA14|Ford Argentina reinauguró una escuela en La Rioja: ahora tendrá comedor para alimentar a más...
-DETALLE14|Ford Argentina lleva más de 50 años construyendo y renovando escuelas rurales en el país; esta semana reinauguró una institución en La Rioja, cuya historia comenzó con la donación de un terreno y la posterior llegada de la automotriz en 1969
+NOTICIA14|La construcción cayó en octubre 4,3% y la industria subió 0,7%
+DETALLE14|Las fábricas encadenaron tres meses de crecimiento y las obras perdieron parte del repunte de septiembre; ambos sectores quedaron por debajo de los niveles de un año atrás
 FUENTE14|La Nacion
-NOTICIA15|Una adolescente sufrió una lesión en el ojo tras un incidente con fuegos artificiales en una...
-DETALLE15|Ocurrió durante el evento que se llevó adelante en el boliche Caix y que reunió a más de mil jóvenes; la familia de la víctima busca determinar cómo ingresó la pirotecnia al establecimiento y quién la encendió
-FUENTE15|La Nacion
-NOTICIA16|Tove Lo vuele a la Argentina: cuándo toca para presentar su nuevo álbum, cuánto cuestan las ...
-DETALLE16|La cantante llegará al país en el marco de su gira sudamericana ESTRUS Tour; las entradas ya están a la venta y se pueden adquirir en seis cuotas sin interés
+NOTICIA15|La inflación en China registró un avance de 06% durante el último año ante la debilidad de l...
+DETALLE15|El índice oficial de precios refleja la debilidad de la demanda doméstica, en un contexto de ventas minoristas contenidas, caída de valores residenciales y confianza limitada de los hogares del país
+FUENTE15|Infobae Mundo
+NOTICIA16|La Justicia absolvió a Dani Alves en la causa por agresión sexual: así fue la reacción de su...
+DETALLE16|El Tribunal Supremo confirmó la sentencia absolutoria para el exfutbolista tras el rechazo de los recursos presentados; la modelo compartió un mensaje en redes sociales
 FUENTE16|La Nacion
-NOTICIA17|Sólo una de cada cinco causas de corrupción fue elevada a juicio, según un estudio de ACIJ s...
-DETALLE17|La ONG especializada en Justicia mostró además que las investigaciones que aún están en etapa de instrucción tienen una antigüedad promedio de 8,7 años, con casos de hasta 28 años
+NOTICIA17|Causa AFA: la Justicia le pidió a Estados Unidos documentos sobre las empresas que cobraban ...
+DETALLE17|La jueza Petazzi destrabó el pedido de la fiscal Russi, luego de una pulseada con la defensa de los denunciados; quieren saber si se desviaron fondos de los amistosos y sponsors del combinado nacional
 FUENTE17|La Nacion
-NOTICIA18|The New York Times demandó a una compañía de Elon Musk por el uso de sus artículos para entr...
-DETALLE18|El diario neyorquino acusa a SpaceX Super Intelligence de copiar millones de textos y de reproducir notas protegidas por un muro de pago en las respuestas del chatbot
+NOTICIA18|Ford Argentina reinauguró una escuela en La Rioja: ahora tendrá comedor para alimentar a más...
+DETALLE18|Ford Argentina lleva más de 50 años construyendo y renovando escuelas rurales en el país; esta semana reinauguró una institución en La Rioja, cuya historia comenzó con la donación de un terreno y la posterior llegada de la automotriz en 1969
 FUENTE18|La Nacion
-NOTICIA19|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE19|La divisa oficial se comercializa a $1650 para la venta, mientras que el dólar informal opera a $1675 para la misma operación
+NOTICIA19|Una adolescente sufrió una lesión en el ojo tras un incidente con fuegos artificiales en una...
+DETALLE19|Ocurrió durante el evento que se llevó adelante en el boliche Caix y que reunió a más de mil jóvenes; la familia de la víctima busca determinar cómo ingresó la pirotecnia al establecimiento y quién la encendió
 FUENTE19|La Nacion
-NOTICIA20|Melconian cuestionó cómo se mide la pobreza en la Argentina: “Es un indicador definitivament...
-DETALLE20|El economista señaló que alguien puede tener déficits en educación, salud, hábitat e infraestructura y quedar por encima de la línea de pobreza por una diferencia mínima
+NOTICIA20|Tove Lo vuele a la Argentina: cuándo toca para presentar su nuevo álbum, cuánto cuestan las ...
+DETALLE20|La cantante llegará al país en el marco de su gira sudamericana ESTRUS Tour; las entradas ya están a la venta y se pueden adquirir en seis cuotas sin interés
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
