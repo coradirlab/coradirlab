@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 09:15:50
+ACTUALIZADO|2026-12-09 09:20:44
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
-DETALLE1|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
+NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE1|El viernes 4 de diciembre, última jornada hábil previo al fin de semana largo, el dólar oficial operó a $1645 para la venta y $1565,95 para la compra
 FUENTE1|La Nacion
-NOTICIA2|Las claves de Daniel López Rosetti para desconectarse del trabajo y recuperar la calma
-DETALLE2|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA2|Escándalo: detuvieron al jefe de una comisaría y a un sargento e investigan si participaban ...
+DETALLE2|La dependencia policial de La Eduvigis, en Chaco, quedó intervenida tras el resonante caso; detectaron irregularidades en las marcas y señales de los animales
 FUENTE2|La Nacion
-NOTICIA3|La TV y streaming del miércoles: Atlético de Madrid, Liverpool, Real Madrid en Champions, Le...
-DETALLE3|Fútbol internacional, tenis y básquetbol completan la actividad
+NOTICIA3|La odisea de cruzar a Chile: buscan privatizar el principal paso terrestre y mudar trámites ...
+DETALLE3|El gobierno nacional evalúa concesionar el complejo Cristo Redentor por más de 20 años, mientras Mendoza impulsa concentrar controles aduaneros en Uspallata
 FUENTE3|La Nacion
-NOTICIA4|Darío Sztajnszrajber y su mirada sobre la función de la filosofía en la vida cotidiana
-DETALLE4|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA4|Trágica muerte de un empresario en el temporal de Paraguay: se le cayó un vidrio encima
+DETALLE4|Raúl Alfonso Constantino Tutera, de 62 años, era el presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios
 FUENTE4|La Nacion
-NOTICIA5|La enseñanza de Pilar Sordo para transitar el dolor: por qué es importante aceptar lo que se...
-DETALLE5|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA5|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
+DETALLE5|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
 FUENTE5|La Nacion
-NOTICIA6|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE6|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA6|Las claves de Daniel López Rosetti para desconectarse del trabajo y recuperar la calma
+DETALLE6|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE6|La Nacion
-NOTICIA7|Darío Sztajnszrajber plantea para qué sirve la filosofía: “Para cuestionar por qué todo tien...
-DETALLE7|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA7|La TV y streaming del miércoles: Atlético de Madrid, Liverpool, Real Madrid en Champions, Le...
+DETALLE7|Fútbol internacional, tenis y básquetbol completan la actividad
 FUENTE7|La Nacion
-NOTICIA8|Ofrece US$10 millones: un grupo inversor propone reactivar una maderera de Celulosa Argentin...
-DETALLE8|La firma Grandis presentó un plan ante la Justicia para explotar durante dos años el complejo industrial correntino de Forestadora Tapebicuá, que había solicitado su propia quiebra
+NOTICIA8|Darío Sztajnszrajber y su mirada sobre la función de la filosofía en la vida cotidiana
+DETALLE8|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE8|La Nacion
-NOTICIA9|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE9|El viernes 4 de diciembre, última jornada hábil previo al fin de semana largo, el dólar oficial operó a $1645 para la venta y $1565,95 para la compra
+NOTICIA9|La enseñanza de Pilar Sordo para transitar el dolor: por qué es importante aceptar lo que se...
+DETALLE9|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE9|La Nacion
-NOTICIA10|Cuatro argentinos murieron tras chocar contra un camión en una ruta de Chile
-DETALLE10|El incidente ocurrió a la altura del kilómetro 88 de la Ruta Internacional 60, cuando el transporte de carga volcó y se cruzó en el camino
+NOTICIA10|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE10|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE10|La Nacion
-NOTICIA11|MasterChef Celebrity: la “confusión” de Grego Roselló que enojó a Wanda Nara
-DETALLE11|Este martes, en la noche de última chance, los concursantes debieron preparar galletitas navideñas
+NOTICIA11|Darío Sztajnszrajber plantea para qué sirve la filosofía: “Para cuestionar por qué todo tien...
+DETALLE11|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE11|La Nacion
-NOTICIA12|Un tigre tiene en vilo a la India: se escapó de un zoológico, no lo pueden encontrar, desple...
-DETALLE12|Las autoridades encomendaron la misión de hallarlo a comandos de la Guardia de Seguridad Nacional, elefantes entrenados y drones térmicos en un bosque de 92 hectáreas. Piden no salir a la calle en la región
-FUENTE12|Infobae Mundo
-NOTICIA13|Qué se sabe sobre la muerte de Vitico, el emblemático bajista de Riff
-DETALLE13|El legendario músico falleció el martes 8 de diciembre a los 78 años de edad
+NOTICIA12|Ofrece US$10 millones: un grupo inversor propone reactivar una maderera de Celulosa Argentin...
+DETALLE12|La firma Grandis presentó un plan ante la Justicia para explotar durante dos años el complejo industrial correntino de Forestadora Tapebicuá, que había solicitado su propia quiebra
+FUENTE12|La Nacion
+NOTICIA13|Cuatro argentinos murieron tras chocar contra un camión en una ruta de Chile
+DETALLE13|El incidente ocurrió a la altura del kilómetro 88 de la Ruta Internacional 60, cuando el transporte de carga volcó y se cruzó en el camino
 FUENTE13|La Nacion
-NOTICIA14|El polémico mensaje de Sebastián Villa para Leandro Paredes por su pelea en la panchería: “L...
-DETALLE14|El futbolista colombiano defendió a su compañero en las redes con un mensaje subido de tono; horas más tarde eliminó el posteo
+NOTICIA14|MasterChef Celebrity: la “confusión” de Grego Roselló que enojó a Wanda Nara
+DETALLE14|Este martes, en la noche de última chance, los concursantes debieron preparar galletitas navideñas
 FUENTE14|La Nacion
-NOTICIA15|ATE amenaza con un paro de 15 días en 24 aeropuertos del país
-DETALLE15|La organización apuntó al Gobierno por “bajos salarios y malas condiciones”; sólo se garantizarán viajes sanitarios, humanitarios, traslado de órganos y oficiales
-FUENTE15|La Nacion
-NOTICIA16|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
-DETALLE16|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA15|Un tigre tiene en vilo a la India: se escapó de un zoológico, no lo pueden encontrar, desple...
+DETALLE15|Las autoridades encomendaron la misión de hallarlo a comandos de la Guardia de Seguridad Nacional, elefantes entrenados y drones térmicos en un bosque de 92 hectáreas. Piden no salir a la calle en la región
+FUENTE15|Infobae Mundo
+NOTICIA16|Qué se sabe sobre la muerte de Vitico, el emblemático bajista de Riff
+DETALLE16|El legendario músico falleció el martes 8 de diciembre a los 78 años de edad
 FUENTE16|La Nacion
-NOTICIA17|Efemérides del 9 de diciembre: ¿qué pasó un día como hoy?
-DETALLE17|Las efemérides de este miércoles incluyen el Día Internacional contra la Corrupción y la victoria de River sobre Boca en la final de la Libertadores, entre otros eventos
+NOTICIA17|El polémico mensaje de Sebastián Villa para Leandro Paredes por su pelea en la panchería: “L...
+DETALLE17|El futbolista colombiano defendió a su compañero en las redes con un mensaje subido de tono; horas más tarde eliminó el posteo
 FUENTE17|La Nacion
-NOTICIA18|“Lu-Pan”: la empresa “melliza” de Real Central, que le facturó $756 millones a la AFA
-DETALLE18|El nombre de esa firma serían las iniciales de Luciano Pantano, el supuesto testaferro de Pablo Toviggino; los dos “fundadores” declararon domicilio en Villa Lugano y uno trabajó para Pantano; además las empresas comparten el mismo contador
+NOTICIA18|ATE amenaza con un paro de 15 días en 24 aeropuertos del país
+DETALLE18|La organización apuntó al Gobierno por “bajos salarios y malas condiciones”; sólo se garantizarán viajes sanitarios, humanitarios, traslado de órganos y oficiales
 FUENTE18|La Nacion
-NOTICIA19|Un visitante raya con una llave una pintura de Guido Reni valuada en 1,3 millones de dólares...
-DETALLE19|Un hombre de 29 años dañó una obra barroca del siglo XVII en la Galería Nacional de Arte de Bolonia durante una jornada de acceso gratuito, alegando que intentaba limpiar una mancha de chocolate
-FUENTE19|Infobae Mundo
-NOTICIA20|Cierra un colegio bilingüe de Recoleta con 46 años de historia: qué pasará con los estudiantes
-DETALLE20|Se trata de Septiembre Jardinar, que tiene nivel inicial y primario; informaron que la medida se tomó después de analizar “en profundidad distintas alternativas”
+NOTICIA19|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
+DETALLE19|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE19|La Nacion
+NOTICIA20|Efemérides del 9 de diciembre: ¿qué pasó un día como hoy?
+DETALLE20|Las efemérides de este miércoles incluyen el Día Internacional contra la Corrupción y la victoria de River sobre Boca en la final de la Libertadores, entre otros eventos
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
