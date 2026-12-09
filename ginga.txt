@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 04:25:37
+ACTUALIZADO|2026-12-09 04:31:04
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Qué dicen las normas de las ciudades santuario en EE.UU. en 2026 y por qué Florida no entra ...
@@ -36,14 +36,14 @@ FUENTE10|La Nacion
 NOTICIA11|Wembanyama aporta 35 puntos y 14 rebotes a Spurs, que vencen a Grizzlies y van a final de Co...
 DETALLE11|El conjunto de San Antonio, liderado por un destacado desempeño del pívot francés, aseguró su pase a la final tras vencer a Memphis.Con una ventaja sólida desde el inicio, los texanos enfrentarán a Boston el viernes, tras superar bajas y una interrupción inesperada.
 FUENTE11|Clarin
-NOTICIA12|“Soy muy afortunado”: Es el hijo de una multipremiada actriz y se convirtió en la nueva estr...
-DETALLE12|Charlie Hall vive un gran presente profesional, con nuevos proyectos, su incorporación a la exitosa serie “The White Lotus” y una sólida historia de amor
+NOTICIA12|La enseñanza de Pilar Sordo para transitar el dolor: por qué es importante aceptar lo que se...
+DETALLE12|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE12|La Nacion
-NOTICIA13|La enseñanza de Pilar Sordo para transitar el dolor: por qué es importante aceptar lo que se...
-DETALLE13|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA13|Es argentina, empezó de abajo, y cuenta como sin contactos ni atajos hoy brilla en Barcelona...
+DETALLE13|Dejó su barrio en la zona oeste bonaerense, empezó como vendedora de medio tiempo en Barcelona y hoy cumple su sueño
 FUENTE13|La Nacion
-NOTICIA14|Es argentina, empezó de abajo, y cuenta como sin contactos ni atajos hoy brilla en Barcelona...
-DETALLE14|Dejó su barrio en la zona oeste bonaerense, empezó como vendedora de medio tiempo en Barcelona y hoy cumple su sueño
+NOTICIA14|“Soy muy afortunado”: Es el hijo de una multipremiada actriz y se convirtió en la nueva estr...
+DETALLE14|Charlie Hall vive un gran presente profesional, con nuevos proyectos, su incorporación a la exitosa serie “The White Lotus” y una sólida historia de amor
 FUENTE14|La Nacion
 NOTICIA15|Murió Vitico, histórico bajista de Riff y leyenda del rock argentino
 DETALLE15|El músico fue uno de los máximos exponentes del rock pesado nacional e integró emblemáticas bandas como Billy Bond y La Pesada del Rock and Roll; la noticia fue confirmada por sus allegados
