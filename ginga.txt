@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 00:40:48
+ACTUALIZADO|2026-12-09 00:45:44
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Enrique Shaw, el beato excepcional. La canonización del exitoso empresario que se hacía tiem...
-DETALLE1|
+NOTICIA1|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
+DETALLE1|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
 FUENTE1|La Nacion
-NOTICIA2|Ambientalistas advierten por la construcción de una megapastera que podría poner en riesgo a...
-DETALLE2|Una planta de celulosa de escala comparable a la de Fray Bentos avanza en Ituzaingó, a las puertas del Iberá. La audiencia pública es el 15 de diciembre, pero diversas ONG plantean la suspensión ante la falta de información sobre el proyecto.
-FUENTE2|La Nacion
-NOTICIA3|Janucá y Navidad: diciembre contra la oscuridad
-DETALLE3|Aunque de distinto significado, ambas festividades comparten una larga tradición y varios componentes simbólicos, sociales y culturales, que ha evolucionado en el tiempo
+NOTICIA2|Un diputado del partido de Gadi Eisenkot renunció a su banca tras rechazar un gobierno en mi...
+DETALLE2|La salida del legislador opositor a Benjamin Netanyahu no reducirá los asientos de la fuerza, porque su renuncia activa la sustitución por el militar retirado Nir Hajbi
+FUENTE2|Infobae Mundo
+NOTICIA3|Enrique Shaw, el beato excepcional. La canonización del exitoso empresario que se hacía tiem...
+DETALLE3|
 FUENTE3|La Nacion
-NOTICIA4|Ficha limpia: delincuentes, abstenerse
-DETALLE4|Es hora de dejar de poner trabas y excusas para impedir, de una vez por todas, que corruptos con doble condena se presenten a elecciones
+NOTICIA4|Ambientalistas advierten por la construcción de una megapastera que podría poner en riesgo a...
+DETALLE4|Una planta de celulosa de escala comparable a la de Fray Bentos avanza en Ituzaingó, a las puertas del Iberá. La audiencia pública es el 15 de diciembre, pero diversas ONG plantean la suspensión ante la falta de información sobre el proyecto.
 FUENTE4|La Nacion
-NOTICIA5|¿Es la globalización una hidra o un camaleón?
-DETALLE5|La política intenta levantar muros arancelarios para un mundo que ya opera en otra dimensión
+NOTICIA5|Janucá y Navidad: diciembre contra la oscuridad
+DETALLE5|Aunque de distinto significado, ambas festividades comparten una larga tradición y varios componentes simbólicos, sociales y culturales, que ha evolucionado en el tiempo
 FUENTE5|La Nacion
-NOTICIA6|Hay alerta naranja y amarilla por tormentas para este miércoles 9 de diciembre: las provinci...
-DETALLE6|El SMN informó que se esperan lluvias en varias provincias del país; en el AMBA la máxima será de 27°C
+NOTICIA6|Ficha limpia: delincuentes, abstenerse
+DETALLE6|Es hora de dejar de poner trabas y excusas para impedir, de una vez por todas, que corruptos con doble condena se presenten a elecciones
 FUENTE6|La Nacion
-NOTICIA7|León XIV, un mes después: el pueblo tiene la palabra
-DETALLE7|Comprender el alcance de la visita del Papa nos invita a mirar más allá de sus repercusiones en los espacios de mayor visibilidad pública. La esperanza que despertó aquel encuentro sigue madurando en la vida cotidiana de nuestra sociedad.
+NOTICIA7|¿Es la globalización una hidra o un camaleón?
+DETALLE7|La política intenta levantar muros arancelarios para un mundo que ya opera en otra dimensión
 FUENTE7|La Nacion
-NOTICIA8|La inmensa historia del decano y la madre que protesta
-DETALLE8|Una colación de grado en una universidad de Córdoba derivó en un acto político. La máxima autoridad de una facultad confundió la pluralidad de las ideas que debe existir en el ámbito universitario con que la política tenga carta blanca para meterse con lo que fuera donde quisiera y a toda hora.
+NOTICIA8|Hay alerta naranja y amarilla por tormentas para este miércoles 9 de diciembre: las provinci...
+DETALLE8|El SMN informó que se esperan lluvias en varias provincias del país; en el AMBA la máxima será de 27°C
 FUENTE8|La Nacion
-NOTICIA9|Cartas de lectores: La pobreza, beneficios del delito, un hombre olvidado
-DETALLE9|
+NOTICIA9|León XIV, un mes después: el pueblo tiene la palabra
+DETALLE9|Comprender el alcance de la visita del Papa nos invita a mirar más allá de sus repercusiones en los espacios de mayor visibilidad pública. La esperanza que despertó aquel encuentro sigue madurando en la vida cotidiana de nuestra sociedad.
 FUENTE9|La Nacion
-NOTICIA10|Adolescencia y finanzas
-DETALLE10|
+NOTICIA10|La inmensa historia del decano y la madre que protesta
+DETALLE10|Una colación de grado en una universidad de Córdoba derivó en un acto político. La máxima autoridad de una facultad confundió la pluralidad de las ideas que debe existir en el ámbito universitario con que la política tenga carta blanca para meterse con lo que fuera donde quisiera y a toda hora.
 FUENTE10|La Nacion
-NOTICIA11|“Tengo tu foto”: a los 14 años, una imagen íntima suya se difundió por toda su ciudad y años...
+NOTICIA11|Cartas de lectores: La pobreza, beneficios del delito, un hombre olvidado
 DETALLE11|
 FUENTE11|La Nacion
-NOTICIA12|El castillo de 90 hectáreas que prometía ser un resort de lujo y terminó en una presunta est...
-DETALLE12|El proyecto ofrecía departamentos exclusivos, una cancha de golf y rentabilidades de hasta el 10% anual
+NOTICIA12|Adolescencia y finanzas
+DETALLE12|
 FUENTE12|La Nacion
-NOTICIA13|Un sistema de salud centrado en el paciente
-DETALLE13|Abordar la organización sanitaria desde la perspectiva de las necesidades del usuario, adoptando criterios de gestión y de prestación racionales, permitiría lograr un uso más eficiente de los recursos
+NOTICIA13|“Tengo tu foto”: a los 14 años, una imagen íntima suya se difundió por toda su ciudad y años...
+DETALLE13|
 FUENTE13|La Nacion
-NOTICIA14|¿Por qué consumimos tan poco pescado? En la tierra del asado sigue siendo una cuenta pendien...
-DETALLE14|8 restaurantes que compran pescado todos los días para sus locales nos introducen en el universo de la pesca local y que especies utilizan
+NOTICIA14|El castillo de 90 hectáreas que prometía ser un resort de lujo y terminó en una presunta est...
+DETALLE14|El proyecto ofrecía departamentos exclusivos, una cancha de golf y rentabilidades de hasta el 10% anual
 FUENTE14|La Nacion
-NOTICIA15|Una pintora transformó una casa sin personalidad en una obra de arte
-DETALLE15|Mientras prepara su casa definitiva, Catalina Ruiz vive en un townhouse; y con grandes obras, piezas heredadas y hallazgos de ferias de Milán y París logró darle su impronta
+NOTICIA15|Un sistema de salud centrado en el paciente
+DETALLE15|Abordar la organización sanitaria desde la perspectiva de las necesidades del usuario, adoptando criterios de gestión y de prestación racionales, permitiría lograr un uso más eficiente de los recursos
 FUENTE15|La Nacion
-NOTICIA16|Presupuesto universitario: el Gobierno evalúa flexibilizar sus números y se acerca al pedido...
-DETALLE16|Desde el oficialismo señalaron que podrían otorgar $9,3 billones a las universidades, donde impera todavía la desconfianza y la incertidumbre
+NOTICIA16|¿Por qué consumimos tan poco pescado? En la tierra del asado sigue siendo una cuenta pendien...
+DETALLE16|8 restaurantes que compran pescado todos los días para sus locales nos introducen en el universo de la pesca local y que especies utilizan
 FUENTE16|La Nacion
-NOTICIA17|Annie Coleman: demostró que vivir más implica también repensar el trabajo, la identidad y el...
-DETALLE17|
+NOTICIA17|Una pintora transformó una casa sin personalidad en una obra de arte
+DETALLE17|Mientras prepara su casa definitiva, Catalina Ruiz vive en un townhouse; y con grandes obras, piezas heredadas y hallazgos de ferias de Milán y París logró darle su impronta
 FUENTE17|La Nacion
-NOTICIA18|Romina Lescano Diaz, la mujer que murió en El Calafate, habría caído desde una altura de más...
-DETALLE18|El juez que lleva adelante la investigación confirmó que si bien se espera el resultado de la autopsia hasta ahora se trataría de un accidente
+NOTICIA18|Presupuesto universitario: el Gobierno evalúa flexibilizar sus números y se acerca al pedido...
+DETALLE18|Desde el oficialismo señalaron que podrían otorgar $9,3 billones a las universidades, donde impera todavía la desconfianza y la incertidumbre
 FUENTE18|La Nacion
-NOTICIA19|Rolando Figueroa anunció que buscará la relección como gobernador en Neuquén
-DETALLE19|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA19|Annie Coleman: demostró que vivir más implica también repensar el trabajo, la identidad y el...
+DETALLE19|
 FUENTE19|La Nacion
-NOTICIA20|Cierra un colegio bilingüe de Recoleta con 46 años de historia: qué pasará con los estudiantes
-DETALLE20|Se trata de Septiembre Jardinar, que tiene nivel inicial y primario; informaron la medida se tomó después de analizar “en profundidad distintas alternativas”
+NOTICIA20|Romina Lescano Diaz, la mujer que murió en El Calafate, habría caído desde una altura de más...
+DETALLE20|El juez que lleva adelante la investigación confirmó que si bien se espera el resultado de la autopsia hasta ahora se trataría de un accidente
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
