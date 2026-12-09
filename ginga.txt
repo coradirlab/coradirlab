@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 17:25:37
+ACTUALIZADO|2026-12-09 17:31:07
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Un adolescente de 16 años le dio un botellazo en la cabeza a un hombre que lo acusaba de rob...
-DETALLE1|La enfrentamiento ocurrió en las inmediaciones de un boliche sobre la avenida 7 y terminó con la víctima hospitalizada; el agresor intentó escapar en colectivo, pero fue arrestado por la policía a pocas cuadras
+NOTICIA1|Tres años de Milei: qué nos dicen los números
+DETALLE1|El Gobierno equilibró las cuentas públicas y bajó la inflación, pero la economía está en recesión; el empleo cae, la desinflación se estancó, la pobreza vuelve a subir y los mercados dudan de la capacidad de pago del país
 FUENTE1|La Nacion
-NOTICIA2|Pancho 46: la panchería donde Riquelme festejó la Libertadores, Videomatch grabó cámaras ocu...
-DETALLE2|El local de Villa Maipú que abrió en 1969 y se hizo famoso en los noventa con las cámaras ocultas de Videomatch
+NOTICIA2|Champions League, EN VIVO: el minuto a minuto de los partidos
+DETALLE2|Se cierra la sexta fecha en Europa, la última del año, en una jornada con nueve partidos, siete en simultáneo
 FUENTE2|La Nacion
-NOTICIA3|Champions League, EN VIVO: el minuto a minuto de los partidos
-DETALLE3|Se cierra la sexta fecha en Europa, la última del año, en una jornada con nueve partidos, siete en simultáneo
+NOTICIA3|Un microrobot volador del MIT ya navega con sus propios sensores y computadora a bordo
+DETALLE3|Pesa menos que un clip, tiene cuatro alas impulsadas por músculos artificiales y logró aterrizar con precisión sobre un girasol sin depender de cámaras externas
 FUENTE3|La Nacion
-NOTICIA4|La Reserva Federal desafía a Trump y sube los tipos de interés por segunda vez en el año
-DETALLE4|En una decisión por unanimidad, aumentaron a un rango de entre el 4% y 4,25% pese al inusual mail del mandatario para que los baje; la medida puede tener repercusiones globales
+NOTICIA4|Un adolescente de 16 años le dio un botellazo en la cabeza a un hombre que lo acusaba de rob...
+DETALLE4|La enfrentamiento ocurrió en las inmediaciones de un boliche sobre la avenida 7 y terminó con la víctima hospitalizada; el agresor intentó escapar en colectivo, pero fue arrestado por la policía a pocas cuadras
 FUENTE4|La Nacion
-NOTICIA5|Juicio Hotesur-Los Sauces: para el fiscal, los hoteles de los Kirchner fueron la plataforma ...
-DETALLE5|Según la acusación, el circuito del dinero comenzaba en la obra pública, pasaba por Austral Construcciones y llegaba a Valle Mitre, la firma que administraba los establecimientos
+NOTICIA5|Pancho 46: la panchería donde Riquelme festejó la Libertadores, Videomatch grabó cámaras ocu...
+DETALLE5|El local de Villa Maipú que abrió en 1969 y se hizo famoso en los noventa con las cámaras ocultas de Videomatch
 FUENTE5|La Nacion
-NOTICIA6|La Argentina pone el primer caño en el mar para entrar en el mercado de GNL
-DETALLE6|El consorcio que integran PAE, YPF, Pampa, Harbour y Golar avanza con el gasoducto desde Vaca Muerta y el ducto en el mar; busca competir en un mercado dominado por Estados Unidos y Qatar
+NOTICIA6|La Reserva Federal desafía a Trump y sube los tipos de interés por segunda vez en el año
+DETALLE6|En una decisión por unanimidad, aumentaron a un rango de entre el 4% y 4,25% pese al inusual mail del mandatario para que los baje; la medida puede tener repercusiones globales
 FUENTE6|La Nacion
-NOTICIA7|“Comodoro Tapia”: la pelota se mancha y la Justicia también
-DETALLE7|A un año de las primeras denuncias sobre la corrupción en la AFA, la mayoría de las causas están “planchadas” en un sugestivo laberinto procesal
+NOTICIA7|Juicio Hotesur-Los Sauces: para el fiscal, los hoteles de los Kirchner fueron la plataforma ...
+DETALLE7|Según la acusación, el circuito del dinero comenzaba en la obra pública, pasaba por Austral Construcciones y llegaba a Valle Mitre, la firma que administraba los establecimientos
 FUENTE7|La Nacion
-NOTICIA8|Vuelven los alacranes: qué recomiendan los expertos ante la aparición de uno en el hogar
-DETALLE8|El aumento de la temperatura moviliza a estos arácnidos hacia las viviendas; las autoridades sanitarias aconsejan medidas preventivas para evitar riesgos en la salud
+NOTICIA8|La Argentina pone el primer caño en el mar para entrar en el mercado de GNL
+DETALLE8|El consorcio que integran PAE, YPF, Pampa, Harbour y Golar avanza con el gasoducto desde Vaca Muerta y el ducto en el mar; busca competir en un mercado dominado por Estados Unidos y Qatar
 FUENTE8|La Nacion
-NOTICIA9|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE9|La divisa oficial se comercializó a $1650 para la venta en el Banco Nación, mientras que el dólar informal operó a $1675 para la misma operación; qué decisión tomó la FED
+NOTICIA9|“Comodoro Tapia”: la pelota se mancha y la Justicia también
+DETALLE9|A un año de las primeras denuncias sobre la corrupción en la AFA, la mayoría de las causas están “planchadas” en un sugestivo laberinto procesal
 FUENTE9|La Nacion
-NOTICIA10|Annie Coleman: experta en longevidad, demostró que vivir más implica también repensar el tra...
-DETALLE10|
+NOTICIA10|Vuelven los alacranes: qué recomiendan los expertos ante la aparición de uno en el hogar
+DETALLE10|El aumento de la temperatura moviliza a estos arácnidos hacia las viviendas; las autoridades sanitarias aconsejan medidas preventivas para evitar riesgos en la salud
 FUENTE10|La Nacion
-NOTICIA11|Investigan a un alumno de la UTN por intentar acceder a 1500 correos electrónicos de la UNC
-DETALLE11|El joven de 22 años se encuentra detenido; el 98% de las cuentas afectadas pertenecen a mujeres
+NOTICIA11|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE11|La divisa oficial se comercializó a $1650 para la venta en el Banco Nación, mientras que el dólar informal operó a $1675 para la misma operación; qué decisión tomó la FED
 FUENTE11|La Nacion
-NOTICIA12|Ataques israelíes abatieron a tres palestinos en Gaza, entre ellos una niña de seis años
-DETALLE12|Los bombardeos llegan tres días después de que Israel matara al jefe del brazo armado de Hamás y mientras la fuerza internacional prevista en el plan de Trump sigue sin entrar en la Franja
-FUENTE12|Infobae Mundo
-NOTICIA13|Uma Granata, a corazón abierto: “Es la vida que me tocó, no decidí tener padres famosos y me...
-DETALLE13|La adolescente de 18 años visitó Puro Show (eltrece) y no solo generó revuelo por el parecido físico con su madre, sino también por la soltura con la que abordó distintos temas
+NOTICIA12|Annie Coleman: experta en longevidad, demostró que vivir más implica también repensar el tra...
+DETALLE12|
+FUENTE12|La Nacion
+NOTICIA13|Investigan a un alumno de la UTN por intentar acceder a 1500 correos electrónicos de la UNC
+DETALLE13|El joven de 22 años se encuentra detenido; el 98% de las cuentas afectadas pertenecen a mujeres
 FUENTE13|La Nacion
-NOTICIA14|Qué provocó el devastador temporal en Paraguay y por qué no pudieron prever su impacto
-DETALLE14|El director de Meteorología descartó que se tratara de un tornado y atribuyó la falta de precisión de las alertas a limitaciones tecnológicas; el saldo de víctimas fatales ascendió a 11
-FUENTE14|La Nacion
-NOTICIA15|Criticó a Messi en el Mundial y ahora jugarán juntos en la despedida de Carlos Tévez: “Lo si...
-DETALLE15|Patrice Evra estará en el último partido de Apache en La Bombonera; los agravios a La Pulga durante la Copa del Mundo
+NOTICIA14|Ataques israelíes abatieron a tres palestinos en Gaza, entre ellos una niña de seis años
+DETALLE14|Los bombardeos llegan tres días después de que Israel matara al jefe del brazo armado de Hamás y mientras la fuerza internacional prevista en el plan de Trump sigue sin entrar en la Franja
+FUENTE14|Infobae Mundo
+NOTICIA15|Uma Granata, a corazón abierto: “Es la vida que me tocó, no decidí tener padres famosos y me...
+DETALLE15|La adolescente de 18 años visitó Puro Show (eltrece) y no solo generó revuelo por el parecido físico con su madre, sino también por la soltura con la que abordó distintos temas
 FUENTE15|La Nacion
-NOTICIA16|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
-DETALLE16|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA16|Qué provocó el devastador temporal en Paraguay y por qué no pudieron prever su impacto
+DETALLE16|El director de Meteorología descartó que se tratara de un tornado y atribuyó la falta de precisión de las alertas a limitaciones tecnológicas; el saldo de víctimas fatales ascendió a 11
 FUENTE16|La Nacion
-NOTICIA17|La Policía Antiterrorista retiró las acciones contra cuatro detenidos cerca de la base RAF F...
-DETALLE17|La pesquisa concluyó que no había pruebas suficientes para establecer que los liberados conocían una supuesta colaboración con los servicios de inteligencia iraníes, tras el abandono de tres furgonetas con gasolina
-FUENTE17|Infobae Mundo
-NOTICIA18|Remate online: se venden camionetas y otros vehículos de importantes empresas
-DETALLE18|Monasterio Tattersall Activos realizará el 15 de diciembre una subasta de equipos de John Deere, Caterpillar, Volvo, JCB, Pauny y Toyota, entre otras marcas; habrá activos de Ledesma, Fondomonte, Horizonte Norte y Saint-Gobain
+NOTICIA17|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
+DETALLE17|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE17|La Nacion
+NOTICIA18|Criticó a Messi en el Mundial y ahora jugarán juntos en la despedida de Carlos Tévez: “Lo si...
+DETALLE18|Patrice Evra estará en el último partido de Apache en La Bombonera; los agravios a La Pulga durante la Copa del Mundo
 FUENTE18|La Nacion
-NOTICIA19|Ariel Merino, odontólogo: “Lo que ocurre en la boca no se queda ahí; las bacterias pueden vi...
-DETALLE19|En diálogo con LA NACION, el especialista detalló diez claves para entender cómo la salud bucal impacta en el sistema inmune, el corazón y la expectativa de vida
-FUENTE19|La Nacion
-NOTICIA20|Melconian cuestionó cómo se mide la pobreza en la Argentina: “Es un indicador definitivament...
-DETALLE20|El economista señaló que alguien puede tener déficits en educación, salud, hábitat e infraestructura y quedar por encima de la línea de pobreza por una diferencia mínima
+NOTICIA19|La Policía Antiterrorista retiró las acciones contra cuatro detenidos cerca de la base RAF F...
+DETALLE19|La pesquisa concluyó que no había pruebas suficientes para establecer que los liberados conocían una supuesta colaboración con los servicios de inteligencia iraníes, tras el abandono de tres furgonetas con gasolina
+FUENTE19|Infobae Mundo
+NOTICIA20|Remate online: se venden camionetas y otros vehículos de importantes empresas
+DETALLE20|Monasterio Tattersall Activos realizará el 15 de diciembre una subasta de equipos de John Deere, Caterpillar, Volvo, JCB, Pauny y Toyota, entre otras marcas; habrá activos de Ledesma, Fondomonte, Horizonte Norte y Saint-Gobain
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
