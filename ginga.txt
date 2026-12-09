@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 10:45:49
+ACTUALIZADO|2026-12-09 10:50:46
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Qué se sabe de Raúl Alfonso Tutera, el empresario argentino que murió durante el violento te...
-DETALLE1|Tenía 62 años, era ingeniero civil y presidía la Cámara Paraguaya de Desarrolladores Inmobiliarios; un ventanal se desprendió en su departamento de Asunción mientras estaba con su familia
+NOTICIA1|Anticipan tormentas en AMBA para la madrugada y lanzan alerta amarilla, según el último repo...
+DETALLE1|La mayor probabilidad de precipitaciones se concentra en la noche del miércoles; el jueves comenzará con ráfagas de hasta 59 km/h y una mejora progresiva durante el día
 FUENTE1|La Nacion
-NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE2|Este miércoles, el dólar oficial opera a $1645 para la venta y $1595 para la compra
+NOTICIA2|A qué hora llegan las tormentas a Buenos Aires hoy, miércoles 9 de diciembre
+DETALLE2|El SMN anticipa un aumento de la inestabilidad durante la segunda parte del día; las precipitaciones podrían continuar hasta la madrugada del jueves, cuando también se esperan ráfagas intensas
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
-DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
+DETALLE3|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
 FUENTE3|La Nacion
-NOTICIA4|Duki anunció su gira por las 23 provincias de la Argentina: cuándo y dónde son los shows y c...
-DETALLE4|El referente del trap argentino recorrerá el país entre marzo y mayo de 2027; la preventa y la venta general se realizarán de manera simultánea para todas las fechas
+NOTICIA4|Las claves de Daniel López Rosetti para desconectarse del trabajo y recuperar la calma
+DETALLE4|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE4|La Nacion
-NOTICIA5|Duki habló de su transformación física y contó su proceso para bajar 20 kilos: “No me reconocí”
-DETALLE5|El músico estuvo en Otro día perdido (eltrece) y reflexionó sobre el cambio que tuvo; también habló de su desintoxicación y el rol de su novia Emilia Mernes
+NOTICIA5|Darío Sztajnszrajber y su mirada sobre la función de la filosofía en la vida cotidiana
+DETALLE5|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE5|La Nacion
-NOTICIA6|El duelo de rap entre Duki y Mario Pergolini: “¿Por qué no aprendés a modular?”
-DETALLE6|El cantante estuvo en Otro día perdido (eltrece) y el conductor lo desafió a una batalla musical; no dudó en aceptar y el resultado final causó furor
+NOTICIA6|La enseñanza de Pilar Sordo para transitar el dolor: por qué es importante aceptar lo que se...
+DETALLE6|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE6|La Nacion
-NOTICIA7|Área Natural Municipal Monte Blanco: cómo llegar, horarios, entrada gratuita y qué hacer en ...
-DETALLE7|Ubicado sobre el arroyo Rama Negra Chico, este espacio protegido ofrece dos circuitos de senderismo, avistaje de fauna y actividades de educación ambiental; cómo llegar en lancha colectiva y cuándo visitarlo
+NOTICIA7|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE7|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE7|La Nacion
-NOTICIA8|Pan dulce de los Bares Notables: cuándo y dónde participar de las degustaciones gratuitas en...
-DETALLE8|La Casa de la Cultura reúne a referentes de emblemáticos establecimientos gastronómicos de la Ciudad en un ciclo que combina relatos, anécdotas y degustaciones; quedan dos encuentros en diciembre
+NOTICIA8|Darío Sztajnszrajber plantea para qué sirve la filosofía: “Para cuestionar por qué todo tien...
+DETALLE8|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE8|La Nacion
-NOTICIA9|El gigante de espionaje chino que opera en las sombras: hackers, informantes e IA al servici...
-DETALLE9|El Ministerio de Seguridad del Estado del régimen combina inteligencia humana, ciberataques y redes de presión para monitorear a ciudadanos chinos y extranjeros. Sus tentáculos llegan hasta universidades y empresas en el exterior
-FUENTE9|Infobae Mundo
-NOTICIA10|Santiago Vera Feld, el punto de equilibrio de Pumas 7s: “Es un proceso que requiere mucho la...
-DETALLE10|En la selección desde 2021, el apertura formado en San Andrés asumió un rol de mayor protagonismo y fue una de las figuras en la conquista en Ciudad del Cabo
+NOTICIA9|Qué se sabe de Raúl Alfonso Tutera, el empresario argentino que murió durante el violento te...
+DETALLE9|Tenía 62 años, era ingeniero civil y presidía la Cámara Paraguaya de Desarrolladores Inmobiliarios; un ventanal se desprendió en su departamento de Asunción mientras estaba con su familia
+FUENTE9|La Nacion
+NOTICIA10|Qué pasó con Leandro Paredes: los videos y las explicaciones del capitán de Boca sobre la pe...
+DETALLE10|El capitán del Xeneize se vio envuelta en una gresca con otras personas; los videos que lo incriminan y su descargo en Instagram
 FUENTE10|La Nacion
-NOTICIA11|A qué hora llegan las tormentas a Buenos Aires hoy, miércoles 9 de diciembre
-DETALLE11|El SMN anticipa un aumento de la inestabilidad durante la segunda parte del día; las precipitaciones podrían continuar hasta la madrugada del jueves, cuando también se esperan ráfagas intensas
+NOTICIA11|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE11|Este miércoles, el dólar oficial opera a $1645 para la venta y $1595 para la compra
 FUENTE11|La Nacion
-NOTICIA12|Cuatro pistas para patinar sobre hielo en Buenos Aires
-DETALLE12|Dónde quedan y hasta cuando están abiertas; conviene llevar gorro, bufanda, campera y guantes: hace frío y las caídas pueden ocurrir, forman parte del juego
+NOTICIA12|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
+DETALLE12|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE12|La Nacion
-NOTICIA13|La Libertad Avanza y Pro buscan limitar el cambio de género en menores de edad en la Ciudad
-DETALLE13|Ambos bloques presentaron proyectos para prohibir las cirugías antes de los 18 años y mitigar los tratamientos hormonales, pero no tienen los votos para aprobarlos; Milei prohibió por decreto estos procedimientos, pero una cautelar frenó ese DNU
+NOTICIA13|Duki anunció su gira por las 23 provincias de la Argentina: cuándo y dónde son los shows y c...
+DETALLE13|El referente del trap argentino recorrerá el país entre marzo y mayo de 2027; la preventa y la venta general se realizarán de manera simultánea para todas las fechas
 FUENTE13|La Nacion
-NOTICIA14|La receta de la auténtica empanada tucumana, según la campeona de la Fiesta Nacional de la E...
-DETALLE14|Este año, Gladys Perea fue la ganadora del certamen gastronómico que lleva 46 ediciones
+NOTICIA14|Duki habló de su transformación física y contó su proceso para bajar 20 kilos: “No me reconocí”
+DETALLE14|El músico estuvo en Otro día perdido (eltrece) y reflexionó sobre el cambio que tuvo; también habló de su desintoxicación y el rol de su novia Emilia Mernes
 FUENTE14|La Nacion
-NOTICIA15|Descubren cientos de grupos en internet donde hombres compartían métodos para drogar y abusa...
-DETALLE15|La investigación internacional, liderada por las autoridades británicas, dejó al menos 55 detenidos e identificó a miles de sospechosos en varios continentes
+NOTICIA15|El duelo de rap entre Duki y Mario Pergolini: “¿Por qué no aprendés a modular?”
+DETALLE15|El cantante estuvo en Otro día perdido (eltrece) y el conductor lo desafió a una batalla musical; no dudó en aceptar y el resultado final causó furor
 FUENTE15|La Nacion
-NOTICIA16|La actriz australiana que revolucionó las redes por su parecido con Luisana Lopilato: “Dios ...
-DETALLE16|La protagonista de The Body llamó la atención de los usuarios, quienes la compararon con la actriz argentina en su época de Rebelde Way
+NOTICIA16|Área Natural Municipal Monte Blanco: cómo llegar, horarios, entrada gratuita y qué hacer en ...
+DETALLE16|Ubicado sobre el arroyo Rama Negra Chico, este espacio protegido ofrece dos circuitos de senderismo, avistaje de fauna y actividades de educación ambiental; cómo llegar en lancha colectiva y cuándo visitarlo
 FUENTE16|La Nacion
-NOTICIA17|Anticipan tormentas en AMBA para la madrugada y lanzan alerta amarilla, según el último repo...
-DETALLE17|La mayor probabilidad de precipitaciones se concentra en la noche del miércoles; el jueves comenzará con ráfagas de hasta 59 km/h y una mejora progresiva durante el día
+NOTICIA17|Pan dulce de los Bares Notables: cuándo y dónde participar de las degustaciones gratuitas en...
+DETALLE17|La Casa de la Cultura reúne a referentes de emblemáticos establecimientos gastronómicos de la Ciudad en un ciclo que combina relatos, anécdotas y degustaciones; quedan dos encuentros en diciembre
 FUENTE17|La Nacion
-NOTICIA18|El juicio por Hotesur-Los Sauces avanza a la mitad del ritmo que el de los Cuadernos de las ...
-DETALLE18|En el mes y medio que lleva de iniciado, el proceso oral tuvo un total de 25 horas de audiencia; en ese mismo lapso, el caso de los cuadernos del chofer centeno llevaba más del doble; los motivos
-FUENTE18|La Nacion
-NOTICIA19|Murió Frank Miller, el creador de cómics como Batman: The Dark Knight Returns, Sin City y 300
-DETALLE19|El guionista y dibujante tenía 69 años y era considerado un revolucionario en su arte; padecía una enfermedad cardiovascular
+NOTICIA18|El gigante de espionaje chino que opera en las sombras: hackers, informantes e IA al servici...
+DETALLE18|El Ministerio de Seguridad del Estado del régimen combina inteligencia humana, ciberataques y redes de presión para monitorear a ciudadanos chinos y extranjeros. Sus tentáculos llegan hasta universidades y empresas en el exterior
+FUENTE18|Infobae Mundo
+NOTICIA19|Santiago Vera Feld, el punto de equilibrio de Pumas 7s: “Es un proceso que requiere mucho la...
+DETALLE19|En la selección desde 2021, el apertura formado en San Andrés asumió un rol de mayor protagonismo y fue una de las figuras en la conquista en Ciudad del Cabo
 FUENTE19|La Nacion
-NOTICIA20|Trágica muerte de un empresario argentino en el temporal de Paraguay: se le cayó un vidrio e...
-DETALLE20|Raúl Alfonso Constantino Tutera, de 62 años, era el presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios
+NOTICIA20|Cuatro pistas para patinar sobre hielo en Buenos Aires
+DETALLE20|Dónde quedan y hasta cuando están abiertas; conviene llevar gorro, bufanda, campera y guantes: hace frío y las caídas pueden ocurrir, forman parte del juego
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
