@@ -1,45 +1,45 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 06:35:36
+ACTUALIZADO|2026-12-09 06:40:46
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El INTA: 70 años de transformaciones
-DETALLE1|Es clave poner de relieve el patrimonio productivo que se construyó con los avances y repensar en lo que se puede generar para las próximas generaciones
+NOTICIA1|Valentín Yankelevich le dedicó un emotivo mensaje a su abuelo Gustavo: “Me diste lo que más ...
+DETALLE1|El hijo de Romina Yan compartió una fotografía familiar por el cumpleaños número 77 del reconocido productor; el mensaje resalta el rol crucial del empresario en su historia personal; los detalles en la nota
 FUENTE1|La Nacion
-NOTICIA2|La guerra les cambió el rostro: cómo las prótesis faciales y oculares ayudan a los soldados ...
-DETALLE2|En Leópolis, una especialista fabrica a mano dispositivos únicos para soldados y civiles con lesiones graves. El programa enfrenta una lista de espera que no para de extenderse
-FUENTE2|Infobae Mundo
-NOTICIA3|Cena de Navidad: la receta para hacer la ensalada de pera asada y deslumbrar a tu familia
-DETALLE3|El calendario se aproxima al 24 y 25 de diciembre y las familias ya organizan el menú para la celebración religiosa; conocé esta opción fuera de lo común con la que enamorarás a todos
-FUENTE3|La Nacion
-NOTICIA4|La canción de Navidad de Mariah Carey: esta es la letra completa de All I Want for Christmas...
-DETALLE4|El éxito musical tuvo su estreno en 1994 y desde ese momento se volvió en un ícono en cada Navidad; qué dice exactamente su legra
+NOTICIA2|El INTA: 70 años de transformaciones
+DETALLE2|Es clave poner de relieve el patrimonio productivo que se construyó con los avances y repensar en lo que se puede generar para las próximas generaciones
+FUENTE2|La Nacion
+NOTICIA3|La guerra les cambió el rostro: cómo las prótesis faciales y oculares ayudan a los soldados ...
+DETALLE3|En Leópolis, una especialista fabrica a mano dispositivos únicos para soldados y civiles con lesiones graves. El programa enfrenta una lista de espera que no para de extenderse
+FUENTE3|Infobae Mundo
+NOTICIA4|Cena de Navidad: la receta para hacer la ensalada de pera asada y deslumbrar a tu familia
+DETALLE4|El calendario se aproxima al 24 y 25 de diciembre y las familias ya organizan el menú para la celebración religiosa; conocé esta opción fuera de lo común con la que enamorarás a todos
 FUENTE4|La Nacion
-NOTICIA5|Cambio de época: revelan qué se esconde realmente en la primera impresión para determinar po...
-DETALLE5|Un estudio analizó la voz, el lenguaje corporal y la apariencia; qué resultados se obtuvieron y qué cambia sobre lo ya conocido
+NOTICIA5|La canción de Navidad de Mariah Carey: esta es la letra completa de All I Want for Christmas...
+DETALLE5|El éxito musical tuvo su estreno en 1994 y desde ese momento se volvió en un ícono en cada Navidad; qué dice exactamente su legra
 FUENTE5|La Nacion
-NOTICIA6|Lluís Marimón, 98 años, sobre su longevidad: “Cuando me levanto hago cuatro ejercicios, ando...
-DETALLE6|El atleta federado más longevo de Cataluña mantiene su vitalidad a través de una rutina sencilla; rechaza las fórmulas complejas y prioriza la constancia diaria para alcanzar su meta de los 100 años
+NOTICIA6|Cambio de época: revelan qué se esconde realmente en la primera impresión para determinar po...
+DETALLE6|Un estudio analizó la voz, el lenguaje corporal y la apariencia; qué resultados se obtuvieron y qué cambia sobre lo ya conocido
 FUENTE6|La Nacion
-NOTICIA7|Manel Ruiz, histórico relojero: “El gran error de mucha gente es comprarse un reloj de lujo ...
-DETALLE7|El especialista detalló qué hay detrás de la alta relojería mecánica, la complejidad del escape, los descuidos cotidianos y el futuro del oficio
+NOTICIA7|Lluís Marimón, 98 años, sobre su longevidad: “Cuando me levanto hago cuatro ejercicios, ando...
+DETALLE7|El atleta federado más longevo de Cataluña mantiene su vitalidad a través de una rutina sencilla; rechaza las fórmulas complejas y prioriza la constancia diaria para alcanzar su meta de los 100 años
 FUENTE7|La Nacion
-NOTICIA8|El truco casero con dos elementos que tenés en tu casa para sacar los pelos del perro del auto
-DETALLE8|Viajar con mascotas se volvió habitual en muchos hogares, pero el tapizado y el baúl suelen llenarse de pelo difícil de quitar
+NOTICIA8|Manel Ruiz, histórico relojero: “El gran error de mucha gente es comprarse un reloj de lujo ...
+DETALLE8|El especialista detalló qué hay detrás de la alta relojería mecánica, la complejidad del escape, los descuidos cotidianos y el futuro del oficio
 FUENTE8|La Nacion
-NOTICIA9|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
-DETALLE9|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA9|El truco casero con dos elementos que tenés en tu casa para sacar los pelos del perro del auto
+DETALLE9|Viajar con mascotas se volvió habitual en muchos hogares, pero el tapizado y el baúl suelen llenarse de pelo difícil de quitar
 FUENTE9|La Nacion
-NOTICIA10|Lionel Messi tendrá su propio muñeco Ken: las fotos del diseño que saldrá a la venta con la ...
-DETALLE10|El excapitán de la selección argentina se suma a la línea Kenbassadors; el producto replica sus tatuajes distintivos y su estética deportiva bajo un estricto control de calidad
+NOTICIA10|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
+DETALLE10|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE10|La Nacion
-NOTICIA11|La estafa que le cambió la vida a la Señorita Lee: cómo se reinventó como psicóloga y su vue...
-DETALLE11|Fue una cara popular de la televisión; llegó a la Argentina con su familia cuando tenía 8 años: creyó que se iba a jubilar de azafata pero su camino la llevó por otros rumbos
+NOTICIA11|Lionel Messi tendrá su propio muñeco Ken: las fotos del diseño que saldrá a la venta con la ...
+DETALLE11|El excapitán de la selección argentina se suma a la línea Kenbassadors; el producto replica sus tatuajes distintivos y su estética deportiva bajo un estricto control de calidad
 FUENTE11|La Nacion
-NOTICIA12|Fiestas
-DETALLE12|
+NOTICIA12|La estafa que le cambió la vida a la Señorita Lee: cómo se reinventó como psicóloga y su vue...
+DETALLE12|Fue una cara popular de la televisión; llegó a la Argentina con su familia cuando tenía 8 años: creyó que se iba a jubilar de azafata pero su camino la llevó por otros rumbos
 FUENTE12|La Nacion
-NOTICIA13|Controladores sin control
+NOTICIA13|Fiestas
 DETALLE13|
 FUENTE13|La Nacion
 NOTICIA14|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
@@ -48,20 +48,20 @@ FUENTE14|La Nacion
 NOTICIA15|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
 DETALLE15|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE15|La Nacion
-NOTICIA16|Una mujer recibió un implante auditivo totalmente “invisible” en Francia: “Podré escuchar a ...
-DETALLE16|El dispositivo, de tecnología coclear y comercializado por una empresa austriaca, integra micrófono, procesador y batería bajo la piel, lo que permite una audición continua sin procesador externo; su costo supera los 50.000 euros y aún no cuenta con cobertura del seguro médico francés
-FUENTE16|Infobae Mundo
-NOTICIA17|De ritos celtas por el solsticio a las orillas del Mississippi: así nació la tradición de la...
-DETALLE17|Cada 24 de diciembre la celebración reúne a residentes y visitantes en St. James Parish, Luisiana. Las familias levantan grandes estructuras de madera sobre los diques del río y las encienden para iluminarle el recorrido
+NOTICIA16|Controladores sin control
+DETALLE16|
+FUENTE16|La Nacion
+NOTICIA17|A 12 años de su desaparición, Malasia retoma la búsqueda del vuelo MH370 en el sur del océan...
+DETALLE17|Ocean Infinity cobrará 70 millones de dólares si localiza los restos del avión, bajo un acuerdo extendido hasta junio de 2027 tras dos intentos previos sin resultados confirmados
 FUENTE17|Infobae Mundo
-NOTICIA18|A 12 años de su desaparición, Malasia retoma la búsqueda del vuelo MH370 en el sur del océan...
-DETALLE18|Ocean Infinity cobrará 70 millones de dólares si localiza los restos del avión, bajo un acuerdo extendido hasta junio de 2027 tras dos intentos previos sin resultados confirmados
+NOTICIA18|Una mujer recibió un implante auditivo totalmente “invisible” en Francia: “Podré escuchar a ...
+DETALLE18|El dispositivo, de tecnología coclear y comercializado por una empresa austriaca, integra micrófono, procesador y batería bajo la piel, lo que permite una audición continua sin procesador externo; su costo supera los 50.000 euros y aún no cuenta con cobertura del seguro médico francés
 FUENTE18|Infobae Mundo
-NOTICIA19|David Vélez, CEO de Nubank: “Queremos ingresar a otros países de América Latina en los próxi...
-DETALLE19|Sin embargo, el cofundador del gigante brasileño señaló que el desembarco en la Argentina aún no está en carpeta por la capacidad de ejecución de la empresa
-FUENTE19|La Nacion
-NOTICIA20|Televisión y streaming: los movimientos que proyecta elnueve tras la compra de Mandarina
-DETALLE20|Además, el fin del ciclo Chicas Pochocleras y el nuevo programa de Débora Plager
+NOTICIA19|De ritos celtas por el solsticio a las orillas del Mississippi: así nació la tradición de la...
+DETALLE19|Cada 24 de diciembre la celebración reúne a residentes y visitantes en St. James Parish, Luisiana. Las familias levantan grandes estructuras de madera sobre los diques del río y las encienden para iluminarle el recorrido
+FUENTE19|Infobae Mundo
+NOTICIA20|Los vampiros de Silicon Valley
+DETALLE20|
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
