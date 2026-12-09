@@ -1,43 +1,43 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 03:20:45
+ACTUALIZADO|2026-12-09 03:25:36
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Texas exige colaborar con el ICE a ciudades santuario de inmigrantes o perderían millones de...
-DETALLE1|Texas exige colaborar con el ICE a ciudades santuario de inmigrantes o perderían millones de dólares en financiación.
+NOTICIA1|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
+DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|El Límite que el IRS aplicará el 1° de enero de 2027 y la regla de los US$37.250 para mayore...
-DETALLE2|El IRS subió US$1.000 el tope del 401(k) para 2027; desde los 50 años se puede sumar más, con un monto mayor entre los 60 y 63, y el límite de las cuentas IRA no cambia
+NOTICIA2|Texas exige colaborar con el ICE a ciudades santuario de inmigrantes o perderían millones de...
+DETALLE2|Texas exige colaborar con el ICE a ciudades santuario de inmigrantes o perderían millones de dólares en financiación.
 FUENTE2|La Nacion
-NOTICIA3|Suspendieron a dos profesionales de un club de Salta por la utilización de gorros “gordofóbi...
-DETALLE3|La polémica tuvo lugar luego de que un grupo de jóvenes realizara un precalentamiento competitivo con prendas que llevaban el dibujo de la silueta de una mujer tachada
+NOTICIA3|El Límite que el IRS aplicará el 1° de enero de 2027 y la regla de los US$37.250 para mayore...
+DETALLE3|El IRS subió US$1.000 el tope del 401(k) para 2027; desde los 50 años se puede sumar más, con un monto mayor entre los 60 y 63, y el límite de las cuentas IRA no cambia
 FUENTE3|La Nacion
-NOTICIA4|“Soy muy afortunado”: Es el hijo de una multipremiada actriz y se convirtió en la nueva estr...
-DETALLE4|Charlie Hall vive un gran presente profesional, con nuevos proyectos, su incorporación a la exitosa serie “The White Lotus” y una sólida historia de amor
+NOTICIA4|Suspendieron a dos profesionales de un club de Salta por la utilización de gorros “gordofóbi...
+DETALLE4|La polémica tuvo lugar luego de que un grupo de jóvenes realizara un precalentamiento competitivo con prendas que llevaban el dibujo de la silueta de una mujer tachada
 FUENTE4|La Nacion
-NOTICIA5|La enseñanza de Pilar Sordo para transitar el dolor: por qué es importante aceptar lo que se...
-DETALLE5|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA5|“Soy muy afortunado”: Es el hijo de una multipremiada actriz y se convirtió en la nueva estr...
+DETALLE5|Charlie Hall vive un gran presente profesional, con nuevos proyectos, su incorporación a la exitosa serie “The White Lotus” y una sólida historia de amor
 FUENTE5|La Nacion
-NOTICIA6|Es argentina, empezó de abajo, y cuenta como sin contactos ni atajos hoy brilla en Barcelona...
-DETALLE6|Dejó su barrio en la zona oeste bonaerense, empezó como vendedora de medio tiempo en Barcelona y hoy cumple su sueño
+NOTICIA6|La enseñanza de Pilar Sordo para transitar el dolor: por qué es importante aceptar lo que se...
+DETALLE6|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE6|La Nacion
-NOTICIA7|Murió Vitico, histórico bajista de Riff y leyenda del rock argentino
-DETALLE7|El músico fue uno de los máximos exponentes del rock pesado nacional e integró emblemáticas bandas como Billy Bond y La Pesada del Rock and Roll; la noticia fue confirmada por sus allegados
+NOTICIA7|Es argentina, empezó de abajo, y cuenta como sin contactos ni atajos hoy brilla en Barcelona...
+DETALLE7|Dejó su barrio en la zona oeste bonaerense, empezó como vendedora de medio tiempo en Barcelona y hoy cumple su sueño
 FUENTE7|La Nacion
-NOTICIA8|Miles de sirios celebraron el segundo aniversario del derrocamiento del dictador Bashar al-A...
-DETALLE8|Las movilizaciones se extendieron el martes por varias ciudades, dos años después del fin del régimen que gobernó durante cinco décadas. El presidente Ahmed al-Sharaa instó a transformar la euforia por la victoria en un sistema sólido basado en la unidad, el trabajo y la producción
-FUENTE8|Infobae Mundo
-NOTICIA9|La Unión Europea destinó USD 40 millones para los ucranianos vulnerables al crudo invierno
-DETALLE9|La Comisión del bloque también destinará recursos a la construcción de refugios en edificios públicos en reconstrucción, ante los ataques diarios del Ejército ruso contra civiles
+NOTICIA8|Murió Vitico, histórico bajista de Riff y leyenda del rock argentino
+DETALLE8|El músico fue uno de los máximos exponentes del rock pesado nacional e integró emblemáticas bandas como Billy Bond y La Pesada del Rock and Roll; la noticia fue confirmada por sus allegados
+FUENTE8|La Nacion
+NOTICIA9|Miles de sirios celebraron el segundo aniversario del derrocamiento del dictador Bashar al-A...
+DETALLE9|Las movilizaciones se extendieron el martes por varias ciudades, dos años después del fin del régimen que gobernó durante cinco décadas. El presidente Ahmed al-Sharaa instó a transformar la euforia por la victoria en un sistema sólido basado en la unidad, el trabajo y la producción
 FUENTE9|Infobae Mundo
-NOTICIA10|La UE prepara un mecanismo para bloquear importaciones con mayor rapidez ante la competencia...
-DETALLE10|La propuesta responde a la presión de Francia y Alemania, las principales potencias industriales del bloque, que reclaman herramientas más contundentes para hacer frente a lo que consideran una competencia desleal de las empresas chinas
+NOTICIA10|La Unión Europea destinó USD 40 millones para los ucranianos vulnerables al crudo invierno
+DETALLE10|La Comisión del bloque también destinará recursos a la construcción de refugios en edificios públicos en reconstrucción, ante los ataques diarios del Ejército ruso contra civiles
 FUENTE10|Infobae Mundo
-NOTICIA11|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
-DETALLE11|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
-FUENTE11|La Nacion
-NOTICIA12|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
-DETALLE12|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA11|La UE prepara un mecanismo para bloquear importaciones con mayor rapidez ante la competencia...
+DETALLE11|La propuesta responde a la presión de Francia y Alemania, las principales potencias industriales del bloque, que reclaman herramientas más contundentes para hacer frente a lo que consideran una competencia desleal de las empresas chinas
+FUENTE11|Infobae Mundo
+NOTICIA12|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
+DETALLE12|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
 FUENTE12|La Nacion
 NOTICIA13|Arnoldo de la Rocha, de albañil a fundador de Pollo Feliz en México, 70 años: "La comodidad ...
 DETALLE13|El emprendedor asegura que todos los días hay que levantarse pensando en cómo crecer. Define que no hay nada más incómodo para quien lidera una empresa que sentirse cómodo.
