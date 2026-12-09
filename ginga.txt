@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 21:15:44
+ACTUALIZADO|2026-12-08 21:20:44
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Arabia Saudita confirmó daños en el rascacielos Kingdom Centre tras un ataque de los hutíes ...
-DETALLE1|Los insurgentes habían exigido la evacuación inmediata del emblemático edificio de 302 metros y pidieron a quienes viven o trabajan en sus inmediaciones que se alejaran por seguridad
-FUENTE1|Infobae Mundo
-NOTICIA2|El Leipzig de Demichelis estuvo cerca de agravar la crisis del Manchester United de Pochettino
-DETALLE2|En Old Trafford empataron 1-1 por la Champions League; el equipo inglés vive días agitados por el puesto de descenso en la Premier League y la rebelión de los hinchas
+NOTICIA1|La Iglesia prepara una respuesta a la ofensiva de Milei contra el índice de pobreza de la UCA
+DETALLE1|El Consejo Superior de la universidad analizará el viernes los cuestionamientos del Gobierno y los ataques al sociólogo e investigador Agustín Salvia, director del Observatorio de la Deuda Social Argentina; los obispos esperarán ese pronunciamiento
+FUENTE1|La Nacion
+NOTICIA2|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
+DETALLE2|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
 FUENTE2|La Nacion
-NOTICIA3|Simpatizantes de Hezbollah chocan con la policía en Beirut después de que el presidente se n...
-DETALLE3|El presidente del Líbano firmó el decreto que envía a un tribunal de seguridad nacional, cuyas sentencias son inapelables, el caso de media tonelada de explosivos incautada a la milicia en octubre. Más de 115 soldados y agentes resultaron heridos en una semana de protestas
+NOTICIA3|Arabia Saudita confirmó daños en el rascacielos Kingdom Centre tras un ataque de los hutíes ...
+DETALLE3|Los insurgentes habían exigido la evacuación inmediata del emblemático edificio de 302 metros y pidieron a quienes viven o trabajan en sus inmediaciones que se alejaran por seguridad
 FUENTE3|Infobae Mundo
-NOTICIA4|Por qué hay personas a las que no les gusta besar: las posibles explicaciones
-DETALLE4|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+NOTICIA4|El Leipzig de Demichelis estuvo cerca de agravar la crisis del Manchester United de Pochettino
+DETALLE4|En Old Trafford empataron 1-1 por la Champions League; el equipo inglés vive días agitados por el puesto de descenso en la Premier League y la rebelión de los hinchas
 FUENTE4|La Nacion
-NOTICIA5|Gabriel Rolón y una pregunta sobre el deseo: ¿Por qué queremos aquello que nos falta?
-DETALLE5|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
-FUENTE5|La Nacion
-NOTICIA6|Diciembre y el estrés de fin de año: los dos hábitos que pueden ayudar a sentirse mejor
-DETALLE6|Ante la acumulación de cansancio y las presiones económicas, Jorge Tartaglione brindó recomendaciones prácticas para transitar el cierre del calendario con mayor calma; dosificar las obligaciones y priorizar el bienestar emocional
+NOTICIA5|Simpatizantes de Hezbollah chocan con la policía en Beirut después de que el presidente se n...
+DETALLE5|El presidente del Líbano firmó el decreto que envía a un tribunal de seguridad nacional, cuyas sentencias son inapelables, el caso de media tonelada de explosivos incautada a la milicia en octubre. Más de 115 soldados y agentes resultaron heridos en una semana de protestas
+FUENTE5|Infobae Mundo
+NOTICIA6|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE7|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA7|Por qué hay personas a las que no les gusta besar: las posibles explicaciones
+DETALLE7|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
 FUENTE7|La Nacion
-NOTICIA8|La agenda de TV y streaming del miércoles: Atlético de Madrid, Liverpool, Real Madrid en Cha...
-DETALLE8|Fútbol internacional, tenis y básquetbol completan la actividad
+NOTICIA8|Gabriel Rolón y una pregunta sobre el deseo: ¿Por qué queremos aquello que nos falta?
+DETALLE8|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
 FUENTE8|La Nacion
-NOTICIA9|Joseph Pilates, creador del método, relaciona los hábitos cotidianos con las dolencias físicas
-DETALLE9|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+NOTICIA9|Diciembre y el estrés de fin de año: los dos hábitos que pueden ayudar a sentirse mejor
+DETALLE9|Ante la acumulación de cansancio y las presiones económicas, Jorge Tartaglione brindó recomendaciones prácticas para transitar el cierre del calendario con mayor calma; dosificar las obligaciones y priorizar el bienestar emocional
 FUENTE9|La Nacion
-NOTICIA10|A meses de las elecciones, el Gobierno francés se expone a una moción de censura tras impone...
-DETALLE10|Sébastien Lecornu usó el artículo 49.3 de la Constitución para aprobar las cuentas de la seguridad social. Socialistas e insumisos presentarán mociones para derribarlo, y la abstención de Marine Le Pen basta para salvarlo a cuatro meses de las presidenciales
-FUENTE10|Infobae Mundo
-NOTICIA11|El gremio ATE Capital homenajeará a Mario Santucho tras la polémica con la UBA
-DETALLE11|El sindicato de estatales convocó a una actividad en reconocimiento al exjefe del ERP para el viernes próximo; los antecedentes de la controversia con la Facultad de Ciencias Sociales
+NOTICIA10|La agenda de TV y streaming del miércoles: Atlético de Madrid, Liverpool, Real Madrid en Cha...
+DETALLE10|Fútbol internacional, tenis y básquetbol completan la actividad
+FUENTE10|La Nacion
+NOTICIA11|Joseph Pilates, creador del método, relaciona los hábitos cotidianos con las dolencias físicas
+DETALLE11|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
 FUENTE11|La Nacion
-NOTICIA12|Niña actriz: protagonizó un éxito de taquilla y a los 10 años fue nominada al Oscar, pero do...
-DETALLE12|A dos décadas del estreno de la exitosa película, los trastornos alimenticios que enfrentó la actriz en su adolescencia y los episodios traumáticos que marcaron su vida personal; descubrí los detalles
-FUENTE12|La Nacion
-NOTICIA13|Sebastián Graviotto realizó un descargo tras las críticas por faltar al acto de su hijo y ge...
-DETALLE13|El instructor de esquí y exmarido de Juana Repetto acudió a sus redes sociales para hacer catarsis sobre lo sucedido y dar su opinión al respecto; descubrí los detalles
+NOTICIA12|A meses de las elecciones, el Gobierno francés se expone a una moción de censura tras impone...
+DETALLE12|Sébastien Lecornu usó el artículo 49.3 de la Constitución para aprobar las cuentas de la seguridad social. Socialistas e insumisos presentarán mociones para derribarlo, y la abstención de Marine Le Pen basta para salvarlo a cuatro meses de las presidenciales
+FUENTE12|Infobae Mundo
+NOTICIA13|El gremio ATE Capital homenajeará a Mario Santucho tras la polémica con la UBA
+DETALLE13|El sindicato de estatales convocó a una actividad en reconocimiento al exjefe del ERP para el viernes próximo; los antecedentes de la controversia con la Facultad de Ciencias Sociales
 FUENTE13|La Nacion
-NOTICIA14|La fiesta de 15 de la hija de Mauro Zárate y Natalie Weber: la emoción del jugador y los fam...
-DETALLE14|Mía vivió una jornada de ensueño rodeado de amigos y seres queridos; el registro en redes por parte de la modelo y el exjugador de fútbol; descubrí los detalles
+NOTICIA14|Niña actriz: protagonizó un éxito de taquilla y a los 10 años fue nominada al Oscar, pero do...
+DETALLE14|A dos décadas del estreno de la exitosa película, los trastornos alimenticios que enfrentó la actriz en su adolescencia y los episodios traumáticos que marcaron su vida personal; descubrí los detalles
 FUENTE14|La Nacion
-NOTICIA15|Buenos Aires enciende las luces del árbol tradicional de Navidad: cuándo y a qué hora
-DETALLE15|Este martes el gobierno porteño oficiará el espectáculo con la convocatoria a todos los vecinos y turistas; habrá invitados especiales y shows en vivo; los detalles en la nota
+NOTICIA15|Sebastián Graviotto realizó un descargo tras las críticas por faltar al acto de su hijo y ge...
+DETALLE15|El instructor de esquí y exmarido de Juana Repetto acudió a sus redes sociales para hacer catarsis sobre lo sucedido y dar su opinión al respecto; descubrí los detalles
 FUENTE15|La Nacion
-NOTICIA16|Wanda Nara y Maxi López se reunieron para la graduación de Valentino y tuvieron una actitud ...
-DETALLE16|La conductora y el exfutbolista estuvieron en River junto a sus respectivas parejas e hijos para celebrar el importante logro de su primogénito; los detalles en la nota
+NOTICIA16|La fiesta de 15 de la hija de Mauro Zárate y Natalie Weber: la emoción del jugador y los fam...
+DETALLE16|Mía vivió una jornada de ensueño rodeado de amigos y seres queridos; el registro en redes por parte de la modelo y el exjugador de fútbol; descubrí los detalles
 FUENTE16|La Nacion
-NOTICIA17|Franco Yankelevich le dedicó un sentido mensaje de cumpleaños a su abuelo Gustavo: “No me al...
-DETALLE17|El productor cumplió 77 años y su nieto mayor se expresó a través de su cuenta de Instagram; “Gracias por ser mi lugar seguro”, le dijo; los detalles en la nota
+NOTICIA17|Buenos Aires enciende las luces del árbol tradicional de Navidad: cuándo y a qué hora
+DETALLE17|Este martes el gobierno porteño oficiará el espectáculo con la convocatoria a todos los vecinos y turistas; habrá invitados especiales y shows en vivo; los detalles en la nota
 FUENTE17|La Nacion
-NOTICIA18|Julieta Zylberberg estuvo en el casamiento de Lamothe y Nishimoto y tuvo una actitud que sor...
-DETALLE18|La actriz, quien tiene un hijo en común con Lamothe, presenció el casamiento de su ex y disfrutó de la fiesta con los demás invitados; los detalles en la nota
+NOTICIA18|Wanda Nara y Maxi López se reunieron para la graduación de Valentino y tuvieron una actitud ...
+DETALLE18|La conductora y el exfutbolista estuvieron en River junto a sus respectivas parejas e hijos para celebrar el importante logro de su primogénito; los detalles en la nota
 FUENTE18|La Nacion
-NOTICIA19|Rodrigo Tapari recibió el alta tras la delicada operación a la que se sometió y reveló cómo ...
-DETALLE19|El músico fue intervenido por una peritonitis, pero durante el posoperatorio sufrió una insuficiencia respiratoria que prolongó su internación; los detalles en la nota
+NOTICIA19|Franco Yankelevich le dedicó un sentido mensaje de cumpleaños a su abuelo Gustavo: “No me al...
+DETALLE19|El productor cumplió 77 años y su nieto mayor se expresó a través de su cuenta de Instagram; “Gracias por ser mi lugar seguro”, le dijo; los detalles en la nota
 FUENTE19|La Nacion
-NOTICIA20|Revelan detalles del reencuentro entre Griselda Siciliani y Luciano Castro a casi un año de ...
-DETALLE20|Los actores asistieron al casamiento de Estaban Lamothe y Débora Nishimoto, y Paula Varela contó en Intrusos (América TV) cómo habría sido su interacción; los detalles en la nota
+NOTICIA20|Julieta Zylberberg estuvo en el casamiento de Lamothe y Nishimoto y tuvo una actitud que sor...
+DETALLE20|La actriz, quien tiene un hijo en común con Lamothe, presenció el casamiento de su ex y disfrutó de la fiesta con los demás invitados; los detalles en la nota
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
