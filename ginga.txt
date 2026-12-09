@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 06:45:47
+ACTUALIZADO|2026-12-09 06:50:45
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
@@ -42,26 +42,26 @@ FUENTE12|La Nacion
 NOTICIA13|La estafa que le cambió la vida a la Señorita Lee: cómo se reinventó como psicóloga y su vue...
 DETALLE13|Fue una cara popular de la televisión; llegó a la Argentina con su familia cuando tenía 8 años: creyó que se iba a jubilar de azafata pero su camino la llevó por otros rumbos
 FUENTE13|La Nacion
-NOTICIA14|Fiestas
+NOTICIA14|Las dos palomas de Barracas
 DETALLE14|
-FUENTE14|La Nacion
-NOTICIA15|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
-DETALLE15|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
-FUENTE15|La Nacion
-NOTICIA16|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE16|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
-FUENTE16|La Nacion
-NOTICIA17|Controladores sin control
-DETALLE17|
-FUENTE17|La Nacion
-NOTICIA18|A 12 años de su desaparición, Malasia retoma la búsqueda del vuelo MH370 en el sur del océan...
-DETALLE18|Ocean Infinity cobrará 70 millones de dólares si localiza los restos del avión, bajo un acuerdo extendido hasta junio de 2027 tras dos intentos previos sin resultados confirmados
-FUENTE18|Infobae Mundo
-NOTICIA19|Una mujer recibió un implante auditivo totalmente “invisible” en Francia: “Podré escuchar a ...
-DETALLE19|El dispositivo, de tecnología coclear y comercializado por una empresa austriaca, integra micrófono, procesador y batería bajo la piel, lo que permite una audición continua sin procesador externo; su costo supera los 50.000 euros y aún no cuenta con cobertura del seguro médico francés
-FUENTE19|Infobae Mundo
-NOTICIA20|De ritos celtas por el solsticio a las orillas del Mississippi: así nació la tradición de la...
-DETALLE20|Cada 24 de diciembre la celebración reúne a residentes y visitantes en St. James Parish, Luisiana. Las familias levantan grandes estructuras de madera sobre los diques del río y las encienden para iluminarle el recorrido
-FUENTE20|Infobae Mundo
+FUENTE14|Clarin
+NOTICIA15|Lionel Messi, entre el duelo por su papá y la necesidad de frenar: la fragilidad detrás del ...
+DETALLE15|Luego de quedar eliminado de la MLS con Inter Miami, el capitán admitió que el último semestre fue muy difícil en el plano personal.Afrontará un período de 84 días sin partidos oficiales para descansar y buscar nuevos desafíos deportivos.
+FUENTE15|Clarin
+NOTICIA16|La otra Villa Gesell: 4 caminatas entre bosques y médanos para descubrir más allá de la playa
+DETALLE16|Los circuitos gratuitos proponen descubrir la rica diversidad de flora y fauna.Además, los sitios históricos que permiten conocer el trabajo del pionero Carlos Gesell.
+FUENTE16|Clarin
+NOTICIA17|Rosario Central vs River, la final con seis campeones del mundo: el récord que no podrán que...
+DETALLE17|El sábado, en La Plata, el Millonario tendrá cinco jugadores que festejaron en Qatar y Central, uno.La diferencia entre el tiempo pasado y el actual.
+FUENTE17|Clarin
+NOTICIA18|El CEO de Nubank, la fintech más grande de la región, ve potencial para desembarcar en la Ar...
+DETALLE18|"Es el país número 1 en demanda de nuestros productos", aseguró David Vélez, uno de los fundadores del banco digital Nu.Creada en Brasil en 2013 opera en México y Colombia y apunta a Estados Unidos.
+FUENTE18|Clarin
+NOTICIA19|La final 28 de Nicolás Otamendi: jerarquía, liderazgo y la ilusión de festejar por primera v...
+DETALLE19|El capitán confirmó que solo sufrió un calambre ante Independiente y estará presente el sábado en La Plata frente a Rosario Central.A los 38 años, el capitán buscará alzar el trofeo número 27 de su trayectoria profesional.
+FUENTE19|Clarin
+NOTICIA20|Jano Martínez, el hermano de Lautaro que eligió otra pelota: "Jugamos al básquetbol dos cont...
+DETALLE20|Es el base de Ferro que este miércoles intentará conducir al equipo en el estreno en la Libertadores del deporte. Debutó a los 14 años en la Primera de Villa Mitre y va por su tercera temporada en Liga Nacional.Su particular método para concentrarse en los momentos donde se va del partido.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
