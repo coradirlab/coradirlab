@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 00:20:45
+ACTUALIZADO|2026-12-09 00:25:35
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Ambientalistas advierten por la construcción de una megapastera que podría poner en riesgo a...
@@ -18,35 +18,35 @@ FUENTE4|La Nacion
 NOTICIA5|Hay alerta naranja y amarilla por tormentas para este miércoles 9 de diciembre: las provinci...
 DETALLE5|El SMN informó que se esperan lluvias en varias provincias del país; en el AMBA la máxima será de 27°C
 FUENTE5|La Nacion
-NOTICIA6|León XIV, un mes después: el pueblo tiene la palabra
-DETALLE6|Comprender el alcance de la visita del Papa nos invita a mirar más allá de sus repercusiones en los espacios de mayor visibilidad pública. La esperanza que despertó aquel encuentro sigue madurando en la vida cotidiana de nuestra sociedad.
+NOTICIA6|La inmensa historia del decano y la madre que protesta
+DETALLE6|Una colación de grado en una universidad de Córdoba derivó en un acto político. La máxima autoridad de una facultad confundió la pluralidad de las ideas que debe existir en el ámbito universitario con que la política tenga carta blanca para meterse con lo que fuera donde quisiera y a toda hora.
 FUENTE6|La Nacion
-NOTICIA7|La inmensa historia del decano y la madre que protesta
-DETALLE7|Una colación de grado en una universidad de Córdoba derivó en un acto político. La máxima autoridad de una facultad confundió la pluralidad de las ideas que debe existir en el ámbito universitario con que la política tenga carta blanca para meterse con lo que fuera donde quisiera y a toda hora.
+NOTICIA7|Cartas de lectores: La pobreza, beneficios del delito, un hombre olvidado
+DETALLE7|
 FUENTE7|La Nacion
-NOTICIA8|Cartas de lectores: La pobreza, beneficios del delito, un hombre olvidado
+NOTICIA8|Adolescencia y finanzas
 DETALLE8|
 FUENTE8|La Nacion
-NOTICIA9|Adolescencia y finanzas
-DETALLE9|
+NOTICIA9|León XIV, un mes después: el pueblo tiene la palabra
+DETALLE9|Comprender el alcance de la visita del Papa nos invita a mirar más allá de sus repercusiones en los espacios de mayor visibilidad pública. La esperanza que despertó aquel encuentro sigue madurando en la vida cotidiana de nuestra sociedad.
 FUENTE9|La Nacion
 NOTICIA10|“Tengo tu foto”: a los 14 años, una imagen íntima suya se difundió por toda su ciudad y años...
 DETALLE10|
 FUENTE10|La Nacion
-NOTICIA11|El castillo de 90 hectáreas que prometía ser un resort de lujo y terminó en una presunta est...
-DETALLE11|El proyecto ofrecía departamentos exclusivos, una cancha de golf y rentabilidades de hasta el 10% anual
+NOTICIA11|Un sistema de salud centrado en el paciente
+DETALLE11|Abordar la organización sanitaria desde la perspectiva de las necesidades del usuario, adoptando criterios de gestión y de prestación racionales, permitiría lograr un uso más eficiente de los recursos
 FUENTE11|La Nacion
-NOTICIA12|Un sistema de salud centrado en el paciente
-DETALLE12|Abordar la organización sanitaria desde la perspectiva de las necesidades del usuario, adoptando criterios de gestión y de prestación racionales, permitiría lograr un uso más eficiente de los recursos
+NOTICIA12|Una pintora transformó una casa sin personalidad en una obra de arte
+DETALLE12|Mientras prepara su casa definitiva, Catalina Ruiz vive en un townhouse; y con grandes obras, piezas heredadas y hallazgos de ferias de Milán y París logró darle su impronta
 FUENTE12|La Nacion
 NOTICIA13|¿Por qué consumimos tan poco pescado? En la tierra del asado sigue siendo una cuenta pendien...
 DETALLE13|8 restaurantes que compran pescado todos los días para sus locales nos introducen en el universo de la pesca local y que especies utilizan
 FUENTE13|La Nacion
-NOTICIA14|Una pintora transformó una casa sin personalidad en una obra de arte
-DETALLE14|Mientras prepara su casa definitiva, Catalina Ruiz vive en un townhouse; y con grandes obras, piezas heredadas y hallazgos de ferias de Milán y París logró darle su impronta
+NOTICIA14|Presupuesto universitario: el Gobierno evalúa flexibilizar sus números y se acerca al pedido...
+DETALLE14|Desde el oficialismo señalaron que podrían otorgar $9,3 billones a las universidades, donde impera todavía la desconfianza y la incertidumbre
 FUENTE14|La Nacion
-NOTICIA15|Presupuesto universitario: el Gobierno evalúa flexibilizar sus números y se acerca al pedido...
-DETALLE15|Desde el oficialismo señalaron que podrían otorgar $9,3 billones a las universidades, donde impera todavía la desconfianza y la incertidumbre
+NOTICIA15|El castillo de 90 hectáreas que prometía ser un resort de lujo y terminó en una presunta est...
+DETALLE15|El proyecto ofrecía departamentos exclusivos, una cancha de golf y rentabilidades de hasta el 10% anual
 FUENTE15|La Nacion
 NOTICIA16|Annie Coleman: demostró que vivir más implica también repensar el trabajo, la identidad y el...
 DETALLE16|
