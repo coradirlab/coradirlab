@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 14:20:51
+ACTUALIZADO|2026-12-09 14:25:37
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Paredes habló sobre la pelea en la puerta de la panchería de San Martín: “No me gusta cuando...
-DETALLE1|El capitán de Boca sostuvo que “se debe a la gente” pero que “no le gustó” la actitud del grupo de hombres involucrado
-FUENTE1|La Nacion
-NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE2|La divisa oficial se comercializa a $1650 para la venta, mientras que el dólar informal opera a $1660 para la misma operación
+NOTICIA1|Más horas de juego, menos libertad: la paradoja que atraviesa la infancia de una generación
+DETALLE1|El patrón confirma una tendencia prolongada y limita las oportunidades de actividades exteriores independientes, vinculadas por los autores con la confianza, la resiliencia y el bienestar
+FUENTE1|Infobae Mundo
+NOTICIA2|Paredes habló sobre la pelea en la puerta de la panchería de San Martín: “No me gusta cuando...
+DETALLE2|El capitán de Boca sostuvo que “se debe a la gente” pero que “no le gustó” la actitud del grupo de hombres involucrado
 FUENTE2|La Nacion
-NOTICIA3|A la espera de la FED, suben las acciones hasta 4% y el dólar oficial alcanza por primera ve...
-DETALLE3|Los bonos soberanos avanzan hasta 2% y el Merval trepa 2,3%, mientras los inversores siguen las declaraciones de Milei sobre recompra de deuda y aguardan la decisión de tasas de Estados Unidos
+NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE3|La divisa oficial se comercializa a $1650 para la venta, mientras que el dólar informal opera a $1660 para la misma operación
 FUENTE3|La Nacion
-NOTICIA4|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
-DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA4|A la espera de la FED, suben las acciones hasta 4% y el dólar oficial alcanza por primera ve...
+DETALLE4|Los bonos soberanos avanzan hasta 2% y el Merval trepa 2,3%, mientras los inversores siguen las declaraciones de Milei sobre recompra de deuda y aguardan la decisión de tasas de Estados Unidos
 FUENTE4|La Nacion
-NOTICIA5|Fine dining. El único restaurante argentino con 2 estrellas Michelin apuesta por un menú 100...
-DETALLE5|“Hoy la gente está menos atada a la idea de que una cena importante tiene que girar en torno a la carne”, afirma el chef Gonzalo Aramburu
+NOTICIA5|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
+DETALLE5|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE5|La Nacion
-NOTICIA6|La inteligencia artificial abre una nueva batalla por el negocio de las compras online
-DETALLE6|Mientras Mercado Libre desarrolla su propio asistente y mantiene cerrado su catálogo a plataformas externas, Frávega ya permite comprar a través de ChatGPT con MODO; qué cambios se anticipan en los hábitos de consumo
+NOTICIA6|Fine dining. El único restaurante argentino con 2 estrellas Michelin apuesta por un menú 100...
+DETALLE6|“Hoy la gente está menos atada a la idea de que una cena importante tiene que girar en torno a la carne”, afirma el chef Gonzalo Aramburu
 FUENTE6|La Nacion
-NOTICIA7|Botox, de “veneno” a remedio: cuáles son los usos medicinales que tiene la sustancia y en qu...
-DETALLE7|Jorge Tartaglione, médico, advirtió en LN+ sobre los riesgos de los procedimientos clandestinos y falsificados de la toxina botulínica; enumeró los casos en los que se recomienda utilizar
+NOTICIA7|La inteligencia artificial abre una nueva batalla por el negocio de las compras online
+DETALLE7|Mientras Mercado Libre desarrolla su propio asistente y mantiene cerrado su catálogo a plataformas externas, Frávega ya permite comprar a través de ChatGPT con MODO; qué cambios se anticipan en los hábitos de consumo
 FUENTE7|La Nacion
-NOTICIA8|Qué hacer para transitar diciembre con menos estrés pese al cansancio acumulado, según un es...
-DETALLE8|En medio de fin de año y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
+NOTICIA8|Botox, de “veneno” a remedio: cuáles son los usos medicinales que tiene la sustancia y en qu...
+DETALLE8|Jorge Tartaglione, médico, advirtió en LN+ sobre los riesgos de los procedimientos clandestinos y falsificados de la toxina botulínica; enumeró los casos en los que se recomienda utilizar
 FUENTE8|La Nacion
-NOTICIA9|Arsenal vs. Real Madrid: dónde ver y qué canal transmite en vivo el partido de la Champions ...
-DETALLE9|El encuentro entre los Gunners y el Merenguen se disputa este miércoles a las 17 (horario argentino) en el Emirates Stadium de Londres, Inglaterra
+NOTICIA9|Qué hacer para transitar diciembre con menos estrés pese al cansancio acumulado, según un es...
+DETALLE9|En medio de fin de año y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
 FUENTE9|La Nacion
-NOTICIA10|Anticipan tormentas en AMBA para la madrugada y lanzan alerta amarilla, según el último repo...
-DETALLE10|La mayor probabilidad de precipitaciones se concentra en la noche del miércoles; el jueves comenzará con ráfagas de hasta 59 km/h y una mejora progresiva durante el día
+NOTICIA10|Arsenal vs. Real Madrid: dónde ver y qué canal transmite en vivo el partido de la Champions ...
+DETALLE10|El encuentro entre los Gunners y el Merenguen se disputa este miércoles a las 17 (horario argentino) en el Emirates Stadium de Londres, Inglaterra
 FUENTE10|La Nacion
-NOTICIA11|A qué hora llegan las tormentas a Buenos Aires hoy, miércoles 9 de diciembre
-DETALLE11|El SMN anticipa un aumento de la inestabilidad durante la segunda parte del día; las precipitaciones podrían continuar hasta la madrugada del jueves, cuando también se esperan ráfagas intensas
+NOTICIA11|Anticipan tormentas en AMBA para la madrugada y lanzan alerta amarilla, según el último repo...
+DETALLE11|La mayor probabilidad de precipitaciones se concentra en la noche del miércoles; el jueves comenzará con ráfagas de hasta 59 km/h y una mejora progresiva durante el día
 FUENTE11|La Nacion
-NOTICIA12|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
-DETALLE12|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
+NOTICIA12|A qué hora llegan las tormentas a Buenos Aires hoy, miércoles 9 de diciembre
+DETALLE12|El SMN anticipa un aumento de la inestabilidad durante la segunda parte del día; las precipitaciones podrían continuar hasta la madrugada del jueves, cuando también se esperan ráfagas intensas
 FUENTE12|La Nacion
-NOTICIA13|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE13|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA13|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
+DETALLE13|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
 FUENTE13|La Nacion
-NOTICIA14|Darío Sztajnszrajber plantea para qué sirve la filosofía: “Para cuestionar por qué todo tien...
-DETALLE14|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA14|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE14|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE14|La Nacion
-NOTICIA15|Darío Sztajnszrajber explica en detalle para qué sirve la filosofía en la vida cotidiana más...
+NOTICIA15|Darío Sztajnszrajber plantea para qué sirve la filosofía: “Para cuestionar por qué todo tien...
 DETALLE15|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE15|La Nacion
-NOTICIA16|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
-DETALLE16|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA16|Darío Sztajnszrajber explica en detalle para qué sirve la filosofía en la vida cotidiana más...
+DETALLE16|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE16|La Nacion
-NOTICIA17|Monitor en tiempo real del avance de El Niño en plena alerta naranja
-DETALLE17|
+NOTICIA17|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
+DETALLE17|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE17|La Nacion
-NOTICIA18|¿Quién es “Mr. Baby”? Maurizio Cattelan volvió a sorprender en Art Basel Miami Beach
-DETALLE18|El artista italiano que captó la atención mundial con una banana pegada a la pared, presentó en la reciente edición de la feria con una versión móvil de sí mismo cuando era niño
+NOTICIA18|Monitor en tiempo real del avance de El Niño en plena alerta naranja
+DETALLE18|
 FUENTE18|La Nacion
-NOTICIA19|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE19|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+NOTICIA19|¿Quién es “Mr. Baby”? Maurizio Cattelan volvió a sorprender en Art Basel Miami Beach
+DETALLE19|El artista italiano que captó la atención mundial con una banana pegada a la pared, presentó en la reciente edición de la feria con una versión móvil de sí mismo cuando era niño
 FUENTE19|La Nacion
-NOTICIA20|La ministra de Seguridad echó a un funcionario por un comentario racista sobre los votantes ...
-DETALLE20|Se trata de Walter Klix, proveniente del riñón de Bullrich y excandidato a intendente de Escobar; Monteoliva le pidió la renuncia
+NOTICIA20|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE20|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
