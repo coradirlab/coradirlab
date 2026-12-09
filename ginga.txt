@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 00:05:36
+ACTUALIZADO|2026-12-09 00:10:45
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Annie Coleman: demostró que vivir más implica también repensar el trabajo, la identidad y el...
-DETALLE1|
+NOTICIA1|Ficha limpia: delincuentes, abstenerse
+DETALLE1|Es hora de dejar de poner trabas y excusas para impedir, de una vez por todas, que corruptos con doble condena se presenten a elecciones
 FUENTE1|La Nacion
-NOTICIA2|Romina Lescano Diaz, la mujer que murió en El Calafate, habría caído desde una altura de más...
-DETALLE2|El juez que lleva adelante la investigación confirmó que si bien se espera el resultado de la autopsia hasta ahora se trataría de un accidente
+NOTICIA2|¿Es la globalización una hidra o un camaleón?
+DETALLE2|La política intenta levantar muros arancelarios para un mundo que ya opera en otra dimensión
 FUENTE2|La Nacion
-NOTICIA3|Rolando Figueroa anunció que buscará la relección como gobernador en Neuquén
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Hay alerta naranja y amarilla por tormentas para este miércoles 9 de diciembre: las provinci...
+DETALLE3|El SMN informó que se esperan lluvias en varias provincias del país; en el AMBA la máxima será de 27°C
 FUENTE3|La Nacion
-NOTICIA4|Cierra un colegio bilingüe de Recoleta con 46 años de historia: qué pasará con los estudiantes
-DETALLE4|Se trata de Septiembre Jardinar, que tiene nivel inicial y primario; informaron la medida se tomó después de analizar “en profundidad distintas alternativas”
+NOTICIA4|León XIV, un mes después: el pueblo tiene la palabra
+DETALLE4|Comprender el alcance de la visita del Papa nos invita a mirar más allá de sus repercusiones en los espacios de mayor visibilidad pública. La esperanza que despertó aquel encuentro sigue madurando en la vida cotidiana de nuestra sociedad.
 FUENTE4|La Nacion
-NOTICIA5|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
-DETALLE5|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
+NOTICIA5|La inmensa historia del decano y la madre que protesta
+DETALLE5|Una colación de grado en una universidad de Córdoba derivó en un acto político. La máxima autoridad de una facultad confundió la pluralidad de las ideas que debe existir en el ámbito universitario con que la política tenga carta blanca para meterse con lo que fuera donde quisiera y a toda hora.
 FUENTE5|La Nacion
-NOTICIA6|Motín y tensión en un instituto de menores de Lomas de Zamora: intento de fuga, incendio y u...
-DETALLE6|El episodio transcurrió en un establecimiento situado en la intersección de Larroque y 12 de octubre y duró más de cinco horas; la Policía montó un operativo y controló la situación cerca de las 21.30
+NOTICIA6|Cartas de lectores: La pobreza, beneficios del delito, un hombre olvidado
+DETALLE6|
 FUENTE6|La Nacion
-NOTICIA7|Calendario Anses: cuándo cobro la AUH en diciembre 2026 si mi DNI termina en 1
-DETALLE7|El calendario de pagos de la Anses para el último mes del año incluye la fecha de cobro de los beneficiarios de la Asignación Universal por Hijo con documento finalizado en 1
+NOTICIA7|Adolescencia y finanzas
+DETALLE7|
 FUENTE7|La Nacion
-NOTICIA8|Leandro Paredes quedó en medio de una pelea en una panchería en San Martín
-DETALLE8|El capitán de Boca paró a comer con amigos y se vio enfrascado en un altercado; en un descargo en redes sociales, atribuyó el conflicto a un grupo de personas que “les faltó el respeto”
+NOTICIA8|“Tengo tu foto”: a los 14 años, una imagen íntima suya se difundió por toda su ciudad y años...
+DETALLE8|
 FUENTE8|La Nacion
-NOTICIA9|“No se fabrica ni se puede comprar”: un hospital de niños de referencia necesita donantes de...
-DETALLE9|El Garrahan requiere aumentar sus reservas para atender la demanda sostenida ante la caída de donaciones durante las fiestas de fin de año y el verano
+NOTICIA9|El castillo de 90 hectáreas que prometía ser un resort de lujo y terminó en una presunta est...
+DETALLE9|El proyecto ofrecía departamentos exclusivos, una cancha de golf y rentabilidades de hasta el 10% anual
 FUENTE9|La Nacion
-NOTICIA10|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
-DETALLE10|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
+NOTICIA10|¿Por qué consumimos tan poco pescado? En la tierra del asado sigue siendo una cuenta pendien...
+DETALLE10|8 restaurantes que compran pescado todos los días para sus locales nos introducen en el universo de la pesca local y que especies utilizan
 FUENTE10|La Nacion
-NOTICIA11|Salvaguardas de ChatGPT fallaron en el caso de una matanza en Canadá, según demanda
-DETALLE11|Una mujer transgénero evadió las salvaguardas de un chatbot y perpetró un ataque en Canadá, matando a ocho personas antes de suicidarse.OpenAI enfrenta demandas por no alertar a las autoridades tras interacciones de la atacante con ChatGPT, alegando que no hubo indicios claros de un ataque.
-FUENTE11|Clarin
-NOTICIA12|Pelosi, primera mujer presidenta de la Cámara de Representantes, dice adiós al Capitolio
-DETALLE12|La influyente líder demócrata se despide del Congreso tras cuatro décadas de servicio, destacando su legado en la Cámara Baja y su papel decisivo en momentos clave. Pelosi, símbolo de resistencia contra Trump y defensora de reformas como el Obamacare, deja una huella imborrable en la política estadounidense.
-FUENTE12|Clarin
-NOTICIA13|EEUU incauta más de 450 toneladas de productos químicos para la fabricación de drogas
-DETALLE13|Funcionarios federales de EE.UU. interceptaron más de 450 toneladas de precursores de metanfetamina provenientes de China, destinados a grupos criminales.Las incautaciones, realizadas en nueve barcos, evitaron la producción de drogas con un valor superior a 500 millones de dólares en el mercado ilícito.
-FUENTE13|Clarin
-NOTICIA14|Pelosi se despide del Congreso de EE.UU. y reivindica su legado y el papel de las mujeres
-DETALLE14|Nancy Pelosi se despidió del Congreso tras casi 40 años, destacando su legado histórico como la primera mujer en liderar la Cámara Baja.Durante su discurso, subrayó logros en salud y educación, y agradeció a colegas y familia, llamando a proteger derechos y democracia.
-FUENTE14|Clarin
-NOTICIA15|Murió Charles O'Rear, el hombre que viajaba por amor, frenó su auto y sacó la foto que millo...
-DETALLE15|Su familia confirmó el fallecimiento, después de semanas batallando contra un cáncer.Los secretos de cómo logró la imagen emblemática de Windows, que desafío al Photoshop y hoy parece hecha con IA.
-FUENTE15|Clarin
-NOTICIA16|Un policía alcoholizado chocó contra dos vehículos que participaban de una peregrinación rel...
-DETALLE16|Ocurrió en Paraguay, donde el agente policial impactó contra dos autos que iban a Caacupé a una ceremonia religiosa.La justicia lo imputó por "exposición al peligro", aunque lo dejó en libertad.
-FUENTE16|Clarin
-NOTICIA17|No solo California: conservadores dejan Texas y buscan otros bastiones republicanos tras el ...
-DETALLE17|Dejar Texas tras la victoria de Hinojosa: qué estados evalúan algunos conservadores, qué dicen los datos y qué reglas de empleo cambian al mudarse.
+NOTICIA11|Presupuesto universitario: el Gobierno evalúa flexibilizar sus números y se acerca al pedido...
+DETALLE11|Desde el oficialismo señalaron que podrían otorgar $9,3 billones a las universidades, donde impera todavía la desconfianza y la incertidumbre
+FUENTE11|La Nacion
+NOTICIA12|Una pintora transformó una casa sin personalidad en una obra de arte
+DETALLE12|Mientras prepara su casa definitiva, Catalina Ruiz vive en un townhouse; y con grandes obras, piezas heredadas y hallazgos de ferias de Milán y París logró darle su impronta
+FUENTE12|La Nacion
+NOTICIA13|Un sistema de salud centrado en el paciente
+DETALLE13|Abordar la organización sanitaria desde la perspectiva de las necesidades del usuario, adoptando criterios de gestión y de prestación racionales, permitiría lograr un uso más eficiente de los recursos
+FUENTE13|La Nacion
+NOTICIA14|Annie Coleman: demostró que vivir más implica también repensar el trabajo, la identidad y el...
+DETALLE14|
+FUENTE14|La Nacion
+NOTICIA15|Romina Lescano Diaz, la mujer que murió en El Calafate, habría caído desde una altura de más...
+DETALLE15|El juez que lleva adelante la investigación confirmó que si bien se espera el resultado de la autopsia hasta ahora se trataría de un accidente
+FUENTE15|La Nacion
+NOTICIA16|Rolando Figueroa anunció que buscará la relección como gobernador en Neuquén
+DETALLE16|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE16|La Nacion
+NOTICIA17|Cierra un colegio bilingüe de Recoleta con 46 años de historia: qué pasará con los estudiantes
+DETALLE17|Se trata de Septiembre Jardinar, que tiene nivel inicial y primario; informaron la medida se tomó después de analizar “en profundidad distintas alternativas”
 FUENTE17|La Nacion
-NOTICIA18|Murió Vitico, histórico bajista de Riff y leyenda del rock argentino
-DETALLE18|El músico fue uno de los máximos exponentes del rock pesado nacional e integró emblemáticas bandas como Billy Bond y La Pesada del Rock and Roll y Riff; la noticia fue confirmada por sus redes sociales
+NOTICIA18|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
+DETALLE18|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
 FUENTE18|La Nacion
-NOTICIA19|Calefacción en casa: qué temperatura recomiendan los especialistas para combinar comodidad y...
-DETALLE19|Claves para mantener la casa confortable sin disparar el consumo de energía.
-FUENTE19|Clarin
-NOTICIA20|Cristina Kirchner salió al balcón de San José 1111 para saludar a la militancia y mostró la ...
-DETALLE20|La exmandataria se mostró efusiva al saludar a sus seguidores donde cumple su prisión domiciliaria
+NOTICIA19|Motín y tensión en un instituto de menores de Lomas de Zamora: intento de fuga, incendio y u...
+DETALLE19|El episodio transcurrió en un establecimiento situado en la intersección de Larroque y 12 de octubre y duró más de cinco horas; la Policía montó un operativo y controló la situación cerca de las 21.30
+FUENTE19|La Nacion
+NOTICIA20|Calendario Anses: cuándo cobro la AUH en diciembre 2026 si mi DNI termina en 1
+DETALLE20|El calendario de pagos de la Anses para el último mes del año incluye la fecha de cobro de los beneficiarios de la Asignación Universal por Hijo con documento finalizado en 1
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
