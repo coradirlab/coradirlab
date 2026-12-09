@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 20:50:45
+ACTUALIZADO|2026-12-09 20:55:38
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Monitor en tiempo real del avance de El Niño en plena alerta naranja
-DETALLE1|
+NOTICIA1|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
+DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Cambio de época: revelan qué se esconde realmente en la primera impresión para determinar po...
-DETALLE2|Un estudio analizó la voz, el lenguaje corporal y la apariencia; qué resultados se obtuvieron y qué cambia sobre lo ya conocido; los detalles en la nota
+NOTICIA2|Investigadores del Conicet y de universidades nacionales y privadas dieron un fuerte respald...
+DETALLE2|Reconocidos especialistas en el área de humanidades y ciencias sociales rechazaron las críticas del Gobierno a las mediciones del Observatorio de la Deuda Social Argentina y una carta de graduados de la UCA que circuló en las redes
 FUENTE2|La Nacion
-NOTICIA3|Lluís Marimón, 98 años, sobre su longevidad: “Cuando me levanto hago cuatro ejercicios, ando...
-DETALLE3|El atleta federado más longevo de Cataluña mantiene su vitalidad a través de una rutina sencilla; rechaza las fórmulas complejas y prioriza la constancia diaria para alcanzar su meta de los 100 años; los detalles en la nota
+NOTICIA3|Oriana Sabatini se hizo un radical cambio de look e impactó a sus seguidores
+DETALLE3|La cantante pasó por la peluquería para decirle adiós al cabello negro; su estilista mostró todo el proceso de transformación y sorprendió a más de uno; los detalles en la nota
 FUENTE3|La Nacion
-NOTICIA4|Manel Ruiz, histórico relojero: “El gran error de mucha gente es comprarse un reloj de lujo ...
-DETALLE4|El especialista detalló qué hay detrás de la alta relojería mecánica, la complejidad del escape, los descuidos cotidianos y el futuro del oficio; los detalles en la nota
+NOTICIA4|Marta Fort habría encontrado el amor: quién es el empresario con el que se la vio en complic...
+DETALLE4|Tras su separación en noviembre del uruguayo Juan Manuel Ramírez, la mediática fue vista con un hombre vinculado al rubro de la carne
 FUENTE4|La Nacion
-NOTICIA5|El truco casero con dos elementos que tenés en tu casa para sacar los pelos del perro del auto
-DETALLE5|Viajar con mascotas se volvió habitual en muchos hogares, pero el tapizado y el baúl suelen llenarse de pelo difícil de quitar; los detalles en la nota
+NOTICIA5|Duki habló de su transformación física y contó su proceso para bajar 20 kilos: “No me reconocí”
+DETALLE5|El músico estuvo en Otro día perdido (eltrece) y reflexionó sobre el cambio que tuvo; también habló de su desintoxicación y el rol de su novia Emilia Mernes
 FUENTE5|La Nacion
-NOTICIA6|Lionel Messi tendrá su propio muñeco Ken: las fotos del diseño que saldrá a la venta con la ...
-DETALLE6|El excapitán de la selección argentina se suma a la línea Kenbassadors; el producto replica sus tatuajes distintivos y su estética deportiva bajo un estricto control de calidad; los detalles en la nota
+NOTICIA6|El polémico mensaje de Sebastián Villa para Leandro Paredes por su pelea en la panchería: “L...
+DETALLE6|El futbolista colombiano defendió a su compañero en las redes con un mensaje subido de tono; horas más tarde eliminó el posteo
 FUENTE6|La Nacion
-NOTICIA7|Graciela, de 67 años, se jubiló como docente y eligió Las Grutas para empezar de nuevo: “Des...
-DETALLE7|Concretó el sueño que postergó durante décadas: dejó el frío de Río Grande para instalarse en el balneario rionegrino, donde desarrolla fórmulas propias con ingredientes naturales y aromatizantes artesanales
+NOTICIA7|Preocupación por la salud de un exfinalista de Gran Hermano: atraviesa un momento crítico y ...
+DETALLE7|Mauricio Guirao, participante de la edición 2016, está internado por una nueva infección, no puede empezar quimioterapia y relata el calvario; “Estoy triste pero vivo”, destaca
 FUENTE7|La Nacion
-NOTICIA8|El pueblo escondido cerca de Carlos Paz con playas en el lago San Roque y menos de cuatro mi...
-DETALLE8|Esta localidad del Valle de Punilla ofrece un refugio serrano con acceso directo al agua; los turistas encuentran allí una alternativa tranquila frente a la oferta comercial de la villa vecina
+NOTICIA8|Antonela Roccuzzo se adelantó a la Navidad: look festivo, decoración y el regalo perfecto
+DETALLE8|La rosarina compartió con sus seguidores de Instagram cómo vive la que definió como “la época más bonita del año”
 FUENTE8|La Nacion
-NOTICIA9|El calvario de Julián Alvarez: falló un gol, luego un pase y a Atlético de Madrid se le fue ...
-DETALLE9|La Araña tuvo el 2-0, pero lo anticipó un defensor y PSV llegó al empate 1-1, que complica al equipo de Diego Simeone en la Champions League
+NOTICIA9|La actriz australiana que revolucionó las redes por su parecido con Luisana Lopilato: “Dios ...
+DETALLE9|La protagonista de The Body llamó la atención de los usuarios, quienes la compararon con la actriz argentina en su época de Rebelde Way
 FUENTE9|La Nacion
-NOTICIA10|Melconian cuestionó cómo se mide la pobreza en la Argentina: “Es un indicador definitivament...
-DETALLE10|El economista señaló que alguien puede tener déficits en educación, salud, hábitat e infraestructura y quedar por encima de la línea de pobreza por una diferencia mínima
+NOTICIA10|El duelo de rap entre Duki y Mario Pergolini: “¿Por qué no aprendés a modular?”
+DETALLE10|El cantante estuvo en Otro día perdido (eltrece) y el conductor lo desafió a una batalla musical; no dudó en aceptar y el resultado final causó furor
 FUENTE10|La Nacion
-NOTICIA11|Leandro Paredes quedó en medio de una pelea en una panchería en San Martín
-DETALLE11|El capitán de Boca paró a comer con amigos y protagonizó un altercado; en un descargo en redes sociales, atribuyó el conflicto a un grupo de personas que les faltó el respeto
+NOTICIA11|Cena de Navidad: la receta para hacer la ensalada de pera asada y deslumbrar a tu familia
+DETALLE11|El calendario se aproxima al 24 y 25 de diciembre y las familias ya organizan el menú para la celebración religiosa; conocé esta opción fuera de lo común con la que enamorarás a todos; los detalles en la nota
 FUENTE11|La Nacion
-NOTICIA12|Hay alerta naranja y amarilla por tormentas y calor extremo para este miércoles 9 de diciemb...
-DETALLE12|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 27°C
+NOTICIA12|Fue el goleador de Inglaterra, acaba de ganar un reality extremo en la selva y viajará al pa...
+DETALLE12|Wayne Rooney se consagró vencedor de un exigente certamen televisivo en Australia; el exfutbolista retornó al mundo exterior y se espera que sea parte del homenaje al Apache en la Bombonera; los detalles en la nota
 FUENTE12|La Nacion
-NOTICIA13|Trágica muerte de un empresario argentino en el temporal de Paraguay: se le cayó un vidrio e...
-DETALLE13|Raúl Alfonso Constantino Tutera, de 62 años, era el presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios; ya son 11 las víctimas fatales
+NOTICIA13|Los detalles de la fiesta de 40 de Wanda Nara: shows en vivo, una condición para los invitad...
+DETALLE13|Según revelaron en Primicias Ya (América TV), la conductora tendrá un megafestejo con 200 personas en un lugar que tiene un significado más que especial para ella y su ex; los detalles en la nota
 FUENTE13|La Nacion
-NOTICIA14|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
-DETALLE14|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
+NOTICIA14|Cambio de líderes y un final abierto en el Emiliano Grillo Junior Open de golf
+DETALLE14|El chileno Diego Serrano, con una excelente vuelta de 67 golpes (-5), tomó el liderazgo entre los caballeros; la bonaerense Martina Oubel está primera entre las mujeres con cuatro de ventaja
 FUENTE14|La Nacion
-NOTICIA15|Lluvia de peluches en Betis vs. Como por la Champions League, donde Nico Paz tiró lujos y sa...
-DETALLE15|En el 0-0 en España, los fanáticos locales recrearon un gesto de la época y el jugador argentino fue una de las figuras
+NOTICIA15|La canción de Navidad de Mariah Carey: esta es la letra completa de All I Want for Christmas...
+DETALLE15|El éxito musical tuvo su estreno en 1994 y desde ese momento se volvió en un ícono en cada Navidad; qué dice exactamente su legra; los detalles en la nota
 FUENTE15|La Nacion
-NOTICIA16|El duro momento de Ricardo Bochini: murió su hermano Dante, que también fue futbolista, e In...
-DETALLE16|A diferencia del "Bocha", su recorrido fue por clubes del Ascenso."Era número 9, fuerte, metedor, de potencia", lo recordó el ídolo del Rojo en su biografía.
-FUENTE16|Clarin
-NOTICIA17|Director de Nvidia acepta salario de un dólar y renuncia a millones en acciones
-DETALLE17|El líder de Nvidia renunció tras acusaciones de conducta indebida y perdió acciones por 189 millones. Aun así, su fortuna sigue siendo inmensa.Restituido por presiones políticas, Huang no recibirá bonificaciones hasta 2028. Nvidia enfrenta cuestionamientos por exportaciones ilegales a China.
-FUENTE17|Clarin
-NOTICIA18|Pensilvania lidera los contagios de sarampión en EE.UU. con más de 1.800 casos y 9 muertes
-DETALLE18|Pensilvania lidera los contagios de sarampión en EE.UU. con 1.864 casos, mientras el país acumula casi 7.000, el mayor número desde 1991.Los CDC registran 43 nuevos brotes este año; 95% de los contagios están ligados a estos focos. Solo 5 afectados en Pensilvania estaban vacunados.
-FUENTE18|Clarin
-NOTICIA19|El "Indec AFA": aumentos de casi 400% en los precios de las entradas entre las finales de 20...
-DETALLE19|La furia de los hinchas del Canalla y el Millonario se hizo saber en las redes sociales, donde recordaron costos para otros eventos.Cuánto salen los tickets y por qué verla en la cancha cuesta lo mismo que ir a un partido de Real Madrid en el Bernabéu.
-FUENTE19|Clarin
-NOTICIA20|Dakota Johnson, sobre Antonio Banderas: “Quiso a mi madre, a mí y a mis hermanos con tanta f...
-DETALLE20|La actriz de 37 años expresó en varias ocasiones su amor hacia el intérprete español, quien estuvo en pareja con su madre durante dos décadas
+NOTICIA16|Valentín Yankelevich le dedicó un emotivo mensaje a su abuelo Gustavo: “Me diste lo que más ...
+DETALLE16|El hijo de Romina Yan compartió una fotografía familiar por el cumpleaños número 77 del reconocido productor; el mensaje resalta el rol crucial del empresario en su historia personal; descubrí los detalles
+FUENTE16|La Nacion
+NOTICIA17|Monitor en tiempo real del avance de El Niño en plena alerta naranja
+DETALLE17|
+FUENTE17|La Nacion
+NOTICIA18|Cambio de época: revelan qué se esconde realmente en la primera impresión para determinar po...
+DETALLE18|Un estudio analizó la voz, el lenguaje corporal y la apariencia; qué resultados se obtuvieron y qué cambia sobre lo ya conocido; los detalles en la nota
+FUENTE18|La Nacion
+NOTICIA19|Lluís Marimón, 98 años, sobre su longevidad: “Cuando me levanto hago cuatro ejercicios, ando...
+DETALLE19|El atleta federado más longevo de Cataluña mantiene su vitalidad a través de una rutina sencilla; rechaza las fórmulas complejas y prioriza la constancia diaria para alcanzar su meta de los 100 años; los detalles en la nota
+FUENTE19|La Nacion
+NOTICIA20|Manel Ruiz, histórico relojero: “El gran error de mucha gente es comprarse un reloj de lujo ...
+DETALLE20|El especialista detalló qué hay detrás de la alta relojería mecánica, la complejidad del escape, los descuidos cotidianos y el futuro del oficio; los detalles en la nota
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
