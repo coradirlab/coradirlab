@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 14:45:48
+ACTUALIZADO|2026-12-09 14:50:45
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Premiaron en España al escritor ítalo-argentino Andrés Palladino
-DETALLE1|El autor, que reside en Noruega, ganó el VII Premio Internacional de Novela de Misterio e Intriga de Las Palmas de Gran Canaria con la novela inédita “El instante inútil”, ambientada en Madrid
+NOTICIA1|Caso $LIBRA: la PIA pidió reabrir la investigación y señaló posibles responsabilidades de fu...
+DETALLE1|La fiscalía anticorrupción presentó dos recursos; consideró que los sobreseimientos pedidos por el fiscal Taiano son prematuros y que el juez Martínez de Giorgi tomó una decisión “sesgada, forzada y parcial”
 FUENTE1|La Nacion
-NOTICIA2|Brian Sarmiento ya tiene rival para el evento de Párense de Manos IV: se enfrentará a un exj...
-DETALLE2|Tras la baja de El Polaco, el exfutbolista medirá fuerzas contra Emiliano Vecchio; la rivalidad entre dos futbolistas con pasado en el clásico rosarino
+NOTICIA2|Nuevo motín en el instituto de menores de Lomas de Zamora: 15 involucrados, un incendio y te...
+DETALLE2|Los internos prendieron fuego elementos en el interior del establecimiento; ayer la negociación con los módulos 3 y 4 llevó más de cinco horas
 FUENTE2|La Nacion
-NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE3|La divisa oficial se comercializa a $1650 para la venta, mientras que el dólar informal opera a $1675 para la misma operación
+NOTICIA3|Premiaron en España al escritor ítalo-argentino Andrés Palladino
+DETALLE3|El autor, que reside en Noruega, ganó el VII Premio Internacional de Novela de Misterio e Intriga de Las Palmas de Gran Canaria con la novela inédita “El instante inútil”, ambientada en Madrid
 FUENTE3|La Nacion
-NOTICIA4|La ciudad de Buenos Aires ya tomó la posta en la Feria del Libro de Guadalajara, donde se lu...
-DETALLE4|Con el traspaso de honores, terminó ayer en México el encuentro editorial donde la capital argentina tendrá su mayor desafío cultural el año próximo
+NOTICIA4|Brian Sarmiento ya tiene rival para el evento de Párense de Manos IV: se enfrentará a un exj...
+DETALLE4|Tras la baja de El Polaco, el exfutbolista medirá fuerzas contra Emiliano Vecchio; la rivalidad entre dos futbolistas con pasado en el clásico rosarino
 FUENTE4|La Nacion
-NOTICIA5|“La que mejor está parada”: pese a menores precios, una actividad ganadera mantiene márgenes...
-DETALLE5|Aunque los valores retrocedieron en los últimos meses, los márgenes de la cría siguen por encima de los registros de los últimos cinco años
+NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE5|La divisa oficial se comercializa a $1650 para la venta, mientras que el dólar informal opera a $1675 para la misma operación
 FUENTE5|La Nacion
-NOTICIA6|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
-DETALLE6|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA6|La ciudad de Buenos Aires ya tomó la posta en la Feria del Libro de Guadalajara, donde se lu...
+DETALLE6|Con el traspaso de honores, terminó ayer en México el encuentro editorial donde la capital argentina tendrá su mayor desafío cultural el año próximo
 FUENTE6|La Nacion
-NOTICIA7|Estuvo en Gran Hermano, realizó un impactante cambio físico y debutó en una competencia de f...
-DETALLE7|El exhermanito mostró el antes y el después de su preparación física y compartió una reflexión sobre el esfuerzo detrás de su transformación
+NOTICIA7|“La que mejor está parada”: pese a menores precios, una actividad ganadera mantiene márgenes...
+DETALLE7|Aunque los valores retrocedieron en los últimos meses, los márgenes de la cría siguen por encima de los registros de los últimos cinco años
 FUENTE7|La Nacion
-NOTICIA8|Pilar Sordo y la actitud que ayuda a superar cualquier situación incómoda o de crisis: “Mien...
-DETALLE8|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA8|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
+DETALLE8|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE8|La Nacion
-NOTICIA9|De las románticas salidas de Shawn Mendes y Emma Watson a los deslumbrantes looks de las est...
-DETALLE9|Lilly Collins y el resto de los protagonistas de la exitosa serie de Netflix brillaron en la alfombra roja con diseños de alta costura
+NOTICIA9|Estuvo en Gran Hermano, realizó un impactante cambio físico y debutó en una competencia de f...
+DETALLE9|El exhermanito mostró el antes y el después de su preparación física y compartió una reflexión sobre el esfuerzo detrás de su transformación
 FUENTE9|La Nacion
-NOTICIA10|Melconian cuestionó cómo se mide la pobreza en la Argentina: “Es un indicador definitivament...
-DETALLE10|El economista señaló que alguien puede tener déficits en educación, salud, hábitat e infraestructura y quedar por encima de la línea de pobreza por una diferencia mínima
+NOTICIA10|Pilar Sordo y la actitud que ayuda a superar cualquier situación incómoda o de crisis: “Mien...
+DETALLE10|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE10|La Nacion
-NOTICIA11|Leandro Paredes quedó en medio de una pelea en una panchería en San Martín
-DETALLE11|El capitán de Boca paró a comer con amigos y protagonizó un altercado; en un descargo en redes sociales, atribuyó el conflicto a un grupo de personas que les faltó el respeto
+NOTICIA11|De las románticas salidas de Shawn Mendes y Emma Watson a los deslumbrantes looks de las est...
+DETALLE11|Lilly Collins y el resto de los protagonistas de la exitosa serie de Netflix brillaron en la alfombra roja con diseños de alta costura
 FUENTE11|La Nacion
-NOTICIA12|Hay alerta naranja y amarilla por tormentas y calor extremo para este miércoles 9 de diciemb...
-DETALLE12|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 27°C
+NOTICIA12|Melconian cuestionó cómo se mide la pobreza en la Argentina: “Es un indicador definitivament...
+DETALLE12|El economista señaló que alguien puede tener déficits en educación, salud, hábitat e infraestructura y quedar por encima de la línea de pobreza por una diferencia mínima
 FUENTE12|La Nacion
-NOTICIA13|Trágica muerte de un empresario argentino en el temporal de Paraguay: se le cayó un vidrio e...
-DETALLE13|Raúl Alfonso Constantino Tutera, de 62 años, era el presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios; ya son 11 las víctimas fatales
+NOTICIA13|Leandro Paredes quedó en medio de una pelea en una panchería en San Martín
+DETALLE13|El capitán de Boca paró a comer con amigos y protagonizó un altercado; en un descargo en redes sociales, atribuyó el conflicto a un grupo de personas que les faltó el respeto
 FUENTE13|La Nacion
-NOTICIA14|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
-DETALLE14|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
+NOTICIA14|Hay alerta naranja y amarilla por tormentas y calor extremo para este miércoles 9 de diciemb...
+DETALLE14|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 27°C
 FUENTE14|La Nacion
-NOTICIA15|¿Por qué consumimos tan poco pescado? En la tierra del asado sigue siendo una cuenta pendien...
-DETALLE15|8 restaurantes que compran pescado todos los días para sus locales nos introducen en el universo de la pesca local y que especies utilizan
+NOTICIA15|Trágica muerte de un empresario argentino en el temporal de Paraguay: se le cayó un vidrio e...
+DETALLE15|Raúl Alfonso Constantino Tutera, de 62 años, era el presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios; ya son 11 las víctimas fatales
 FUENTE15|La Nacion
-NOTICIA16|Más horas de juego, menos libertad: la paradoja que atraviesa la infancia de una generación
-DETALLE16|El patrón confirma una tendencia prolongada y limita las oportunidades de actividades exteriores independientes, vinculadas por los autores con la confianza, la resiliencia y el bienestar
-FUENTE16|Infobae Mundo
-NOTICIA17|Paredes habló sobre la pelea en la puerta de la panchería de San Martín: “No me gusta cuando...
-DETALLE17|El capitán de Boca sostuvo que “se debe a la gente” pero que “no le gustó” la actitud del grupo de hombres involucrado
+NOTICIA16|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
+DETALLE16|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
+FUENTE16|La Nacion
+NOTICIA17|¿Por qué consumimos tan poco pescado? En la tierra del asado sigue siendo una cuenta pendien...
+DETALLE17|8 restaurantes que compran pescado todos los días para sus locales nos introducen en el universo de la pesca local y que especies utilizan
 FUENTE17|La Nacion
-NOTICIA18|A la espera de la FED, suben las acciones hasta 4% y el dólar oficial alcanza por primera ve...
-DETALLE18|Los bonos soberanos avanzan hasta 2% y el Merval trepa 2,3%, mientras los inversores siguen las declaraciones de Milei sobre recompra de deuda y aguardan la decisión de tasas de Estados Unidos
-FUENTE18|La Nacion
-NOTICIA19|Fine dining. El único restaurante argentino con 2 estrellas Michelin apuesta por un menú 100...
-DETALLE19|“Hoy la gente está menos atada a la idea de que una cena importante tiene que girar en torno a la carne”, afirma el chef Gonzalo Aramburu
+NOTICIA18|Más horas de juego, menos libertad: la paradoja que atraviesa la infancia de una generación
+DETALLE18|El patrón confirma una tendencia prolongada y limita las oportunidades de actividades exteriores independientes, vinculadas por los autores con la confianza, la resiliencia y el bienestar
+FUENTE18|Infobae Mundo
+NOTICIA19|Paredes habló sobre la pelea en la puerta de la panchería de San Martín: “No me gusta cuando...
+DETALLE19|El capitán de Boca sostuvo que “se debe a la gente” pero que “no le gustó” la actitud del grupo de hombres involucrado
 FUENTE19|La Nacion
-NOTICIA20|La inteligencia artificial abre una nueva batalla por el negocio de las compras online
-DETALLE20|Mientras Mercado Libre desarrolla su propio asistente y mantiene cerrado su catálogo a plataformas externas, Frávega ya permite comprar a través de ChatGPT con MODO; qué cambios se anticipan en los hábitos de consumo
+NOTICIA20|A la espera de la FED, suben las acciones hasta 4% y el dólar oficial alcanza por primera ve...
+DETALLE20|Los bonos soberanos avanzan hasta 2% y el Merval trepa 2,3%, mientras los inversores siguen las declaraciones de Milei sobre recompra de deuda y aguardan la decisión de tasas de Estados Unidos
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
