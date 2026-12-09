@@ -1,49 +1,49 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 02:40:45
+ACTUALIZADO|2026-12-09 02:45:51
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Murió Vitico, histórico bajista de Riff y leyenda del rock argentino
-DETALLE1|El músico fue uno de los máximos exponentes del rock pesado nacional e integró emblemáticas bandas como Billy Bond y La Pesada del Rock and Roll y Riff; la noticia fue confirmada por sus redes sociales
+NOTICIA1|Suspendieron a dos profesionales de un club de Salta por la utilización de gorros “gordofóbi...
+DETALLE1|La polémica tuvo lugar luego de que un grupo de jóvenes realizara un precalentamiento competitivo con prendas que llevaban el dibujo de la silueta de una mujer tachada
 FUENTE1|La Nacion
-NOTICIA2|Suspendieron a dos profesionales de un club de Salta por la utilización de gorros “gordofóbi...
-DETALLE2|La polémica tuvo lugar luego de que un grupo de jóvenes realizara un precalentamiento competitivo con prendas que llevaban el dibujo de la silueta de una mujer tachada
+NOTICIA2|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
+DETALLE2|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
-DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Murió Vitico, histórico bajista de Riff y leyenda del rock argentino
+DETALLE3|El músico fue uno de los máximos exponentes del rock pesado nacional e integró emblemáticas bandas como Billy Bond y La Pesada del Rock and Roll y Riff; la noticia fue confirmada por sus redes sociales
 FUENTE3|La Nacion
-NOTICIA4|El grupo terrorista Hezbollah llamó a paralizar Líbano este miércoles en rechazo al caso de ...
-DETALLE4|La medida de fuerza, prevista para las 09:00 de este miércoles, cuestiona el “despilfarro, la corrupción y el nepotismo” atribuidos a las autoridades libanesas, tras el envío judicial de una investigación sobre una carga de detonantes
-FUENTE4|Infobae Mundo
-NOTICIA5|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
-DETALLE5|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
-FUENTE5|La Nacion
-NOTICIA6|Se confirmó la venta de entradas para River vs. Rosario Central: cuánto sale ir a ver la fin...
-DETALLE6|La preventa arrancará este miércoles a partir de las 14; las populares para no socios saldrá $180.000
+NOTICIA4|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
+DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE4|La Nacion
+NOTICIA5|El grupo terrorista Hezbollah llamó a paralizar Líbano este miércoles en rechazo al caso de ...
+DETALLE5|La medida de fuerza, prevista para las 09:00 de este miércoles, cuestiona el “despilfarro, la corrupción y el nepotismo” atribuidos a las autoridades libanesas, tras el envío judicial de una investigación sobre una carga de detonantes
+FUENTE5|Infobae Mundo
+NOTICIA6|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
+DETALLE6|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
 FUENTE6|La Nacion
-NOTICIA7|Leandro Paredes quedó en medio de una pelea en una panchería en San Martín
-DETALLE7|El capitán de Boca paró a comer con amigos y se vio enfrascado en un altercado; en un descargo en redes sociales, atribuyó el conflicto a un grupo de personas que “les faltó el respeto”
+NOTICIA7|Se confirmó la venta de entradas para River vs. Rosario Central: cuánto sale ir a ver la fin...
+DETALLE7|La preventa arrancará este miércoles a partir de las 14; las populares para no socios saldrá $180.000
 FUENTE7|La Nacion
-NOTICIA8|Mamdani va a fondo con su plan socialista en Nueva York y desafía a la élite económica con n...
-DETALLE8|Busca recaudar más de US$8000 millones anuales con aumentos impositivos a las grandes fortunas y corporaciones
+NOTICIA8|Leandro Paredes quedó en medio de una pelea en una panchería en San Martín
+DETALLE8|El capitán de Boca paró a comer con amigos y se vio enfrascado en un altercado; en un descargo en redes sociales, atribuyó el conflicto a un grupo de personas que “les faltó el respeto”
 FUENTE8|La Nacion
-NOTICIA9|Las claves de Daniel López Rosetti para desconectarse del trabajo y recuperar la calma
-DETALLE9|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA9|Mamdani va a fondo con su plan socialista en Nueva York y desafía a la élite económica con n...
+DETALLE9|Busca recaudar más de US$8000 millones anuales con aumentos impositivos a las grandes fortunas y corporaciones
 FUENTE9|La Nacion
-NOTICIA10|Romina Lescano Diaz, la mujer que murió en El Calafate, habría caído desde una altura de más...
-DETALLE10|El juez que lleva adelante la investigación confirmó que si bien se espera el resultado de la autopsia hasta ahora se trataría de un accidente
+NOTICIA10|Las claves de Daniel López Rosetti para desconectarse del trabajo y recuperar la calma
+DETALLE10|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE10|La Nacion
-NOTICIA11|La Iglesia prepara una respuesta a la ofensiva de Milei contra el índice de pobreza de la UCA
-DETALLE11|El Consejo Superior de la universidad analizará el viernes los cuestionamientos del Gobierno y los ataques al sociólogo e investigador Agustín Salvia, director del Observatorio de la Deuda Social Argentina; los obispos esperarán ese pronunciamiento
+NOTICIA11|Romina Lescano Diaz, la mujer que murió en El Calafate, habría caído desde una altura de más...
+DETALLE11|El juez que lleva adelante la investigación confirmó que si bien se espera el resultado de la autopsia hasta ahora se trataría de un accidente
 FUENTE11|La Nacion
-NOTICIA12|Presupuesto universitario: el Gobierno evalúa flexibilizar sus números y se acerca al pedido...
-DETALLE12|Desde el oficialismo señalaron que podrían otorgar $9,3 billones a las universidades, donde impera todavía la desconfianza y la incertidumbre
+NOTICIA12|La Iglesia prepara una respuesta a la ofensiva de Milei contra el índice de pobreza de la UCA
+DETALLE12|El Consejo Superior de la universidad analizará el viernes los cuestionamientos del Gobierno y los ataques al sociólogo e investigador Agustín Salvia, director del Observatorio de la Deuda Social Argentina; los obispos esperarán ese pronunciamiento
 FUENTE12|La Nacion
-NOTICIA13|Cristina Kirchner salió al balcón de San José 1111 para saludar a la militancia y mostró la ...
-DETALLE13|La exmandataria se mostró efusiva al saludar a sus seguidores donde cumple su prisión domiciliaria
+NOTICIA13|Presupuesto universitario: el Gobierno evalúa flexibilizar sus números y se acerca al pedido...
+DETALLE13|Desde el oficialismo señalaron que podrían otorgar $9,3 billones a las universidades, donde impera todavía la desconfianza y la incertidumbre
 FUENTE13|La Nacion
-NOTICIA14|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
-DETALLE14|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
+NOTICIA14|Cristina Kirchner salió al balcón de San José 1111 para saludar a la militancia y mostró la ...
+DETALLE14|La exmandataria se mostró efusiva al saludar a sus seguidores donde cumple su prisión domiciliaria
 FUENTE14|La Nacion
 NOTICIA15|Su esposa, hija de unos pastores, le fue infiel con un médico y su familia lo señaló a él: "...
 DETALLE15|El engañado había abandonado sus estudios para financiar la carrera universitaria de medicina de su esposa y mantener a su pequeña hija.Una revelación durante una reunión familiar cambió su vida para siempre.
