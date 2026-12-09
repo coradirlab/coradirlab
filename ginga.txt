@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 13:05:38
+ACTUALIZADO|2026-12-09 13:10:50
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
-DETALLE1|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
-FUENTE1|La Nacion
-NOTICIA2|Vuelo MH370: un estudio reveló la pista que podría haber llevado a su localización 20 días d...
-DETALLE2|Doce años más tarde, Malasia reanudó el rastreo submarino del Boeing 777 en el océano Índico, mientras expertos señalan que un fragmento del fuselaje captado por una aeronave militar fue desestimado durante las primeras semanas de la tragedia
-FUENTE2|Infobae Mundo
-NOTICIA3|Plazo fijo: cuál es la tasa de interés banco por banco este miércoles 9 de diciembre
-DETALLE3|El Banco Central de la República Argentina (BCRA) les permite a los ahorristas conocer el rendimiento de estos instrumentos de inversión en pesos con una tabla comparativa de tasas
+NOTICIA1|Vuelo MH370: un estudio reveló la pista que podría haber llevado a su localización 20 días d...
+DETALLE1|Doce años más tarde, Malasia reanudó el rastreo submarino del Boeing 777 en el océano Índico, mientras expertos señalan que un fragmento del fuselaje captado por una aeronave militar fue desestimado durante las primeras semanas de la tragedia
+FUENTE1|Infobae Mundo
+NOTICIA2|ARCA permitirá a las pymes exportadoras usar el 100% de las devoluciones de IVA para pagar i...
+DETALLE2|La medida entrará en vigencia el 11 de enero de 2027 y alcanza a todos los operadores del comercio exterior; las grandes empresas que no sean mipymes tendrán un esquema gradual de hasta el 40%
+FUENTE2|La Nacion
+NOTICIA3|Menem formalizó el pacto por el último lugar del Consejo de la Magistratura y se anticipó a ...
+DETALLE3|El presidente de Diputados designó al cordobés Juan Brügge como titular y a Florencia De Sensi como suplente; en una extensa resolución, justificó el reparto de un mismo lugar entre dos bloques distintos
 FUENTE3|La Nacion
-NOTICIA4|Detuvieron en un country de Cañuelas al poderoso traficante que ordenó ejecutar a dos narcos...
-DETALLE4|El sospechoso fue identificado como Matías Omar Ferreira Abilleira, de nacionalidad uruguaya; las víctimas eran integrantes de su banda
+NOTICIA4|Qué se sabe de Raúl Alfonso Constantino Tutera, el empresario argentino que murió durante el...
+DETALLE4|Tenía 62 años, era ingeniero civil y presidía la Cámara Paraguaya de Desarrolladores Inmobiliarios; un ventanal se desprendió en su departamento de Asunción mientras estaba con su familia
 FUENTE4|La Nacion
-NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE5|La divisa oficial se comercializa a $1645 para la venta, mientras que el dólar informal opera a $1660 para la misma operación
+NOTICIA5|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
+DETALLE5|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
 FUENTE5|La Nacion
-NOTICIA6|Juicio Hotesur-Los Sauces: para el fiscal, los hoteles de los Kirchner fueron la plataforma ...
-DETALLE6|Según la acusación, el circuito del dinero comenzaba en la obra pública, pasaba por Austral Construcciones y llegaba a Valle Mitre, la firma que administraba los establecimientos
+NOTICIA6|Plazo fijo: cuál es la tasa de interés banco por banco este miércoles 9 de diciembre
+DETALLE6|El Banco Central de la República Argentina (BCRA) les permite a los ahorristas conocer el rendimiento de estos instrumentos de inversión en pesos con una tabla comparativa de tasas
 FUENTE6|La Nacion
-NOTICIA7|Horas decisivas en Israel: el rival de Netanyahu sella un acuerdo con los ultraortodoxos y s...
-DETALLE7|Gadi Eisenkot hizo concesiones sobre el servicio militar obligatorio para sumar apoyos en el Parlamento; el primer ministro convocó a una protesta para impedir la formación del nuevo gobierno
+NOTICIA7|Detuvieron en un country de Cañuelas al poderoso traficante que ordenó ejecutar a dos narcos...
+DETALLE7|El sospechoso fue identificado como Matías Omar Ferreira Abilleira, de nacionalidad uruguaya; las víctimas eran integrantes de su banda
 FUENTE7|La Nacion
-NOTICIA8|El ministro de Defensa chileno denunció ejercicios militares argentino-italianos en la frontera
-DETALLE8|La situación fue denunciada por el senador Miguel Angel Calisto, que difundió en sus redes un video del ejército argentino, donde detalla sus operaciones con militares italianos
+NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE8|La divisa oficial se comercializa a $1645 para la venta, mientras que el dólar informal opera a $1660 para la misma operación
 FUENTE8|La Nacion
-NOTICIA9|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
-DETALLE9|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA9|Juicio Hotesur-Los Sauces: para el fiscal, los hoteles de los Kirchner fueron la plataforma ...
+DETALLE9|Según la acusación, el circuito del dinero comenzaba en la obra pública, pasaba por Austral Construcciones y llegaba a Valle Mitre, la firma que administraba los establecimientos
 FUENTE9|La Nacion
-NOTICIA10|Se fusionarán en 2027: dos jugadores del mercado de capitales avanzan con la integración de ...
-DETALLE10|Banco de Valores y PPI firmaron un nuevo acuerdo para avanzar con la operación anunciada en noviembre
+NOTICIA10|Horas decisivas en Israel: el rival de Netanyahu sella un acuerdo con los ultraortodoxos y s...
+DETALLE10|Gadi Eisenkot hizo concesiones sobre el servicio militar obligatorio para sumar apoyos en el Parlamento; el primer ministro convocó a una protesta para impedir la formación del nuevo gobierno
 FUENTE10|La Nacion
-NOTICIA11|María Susini se suma a MasterChef Celebrity: cuándo y con quiénes competirá
-DETALLE11|La modelo, que está alejada de la televisión desde hace años, firmó contrato con Telefe y se incorporará al reality de cocina en una instancia decisiva de la competencia
+NOTICIA11|El ministro de Defensa chileno denunció ejercicios militares argentino-italianos en la frontera
+DETALLE11|La situación fue denunciada por el senador Miguel Angel Calisto, que difundió en sus redes un video del ejército argentino, donde detalla sus operaciones con militares italianos
 FUENTE11|La Nacion
-NOTICIA12|Con 2,3 millones de luces y una carta de 130 metros: así es el impactante jardín navideño de...
-DETALLE12|El parque botánico Volčji Potok, situado a 25 kilómetros de Liubliana, propone un paseo nocturno donde túneles, praderas y figuras sobre el lago aprovechan la vegetación y el relieve como escenario
-FUENTE12|Infobae Mundo
-NOTICIA13|Qué dice el informe preliminar de la autopsia al cuerpo de Romina, la turista encontrada mue...
-DETALLE13|El estudio al que accedió el medio local Ahora Calafate permitió establecer que, al caer, la víctima sufrió un severo traumatismo de cráneo que le ocasionó múltiples fracturas; hallaron el celular de la víctima, estaba en uno de los bolsillos de su vestimenta
+NOTICIA12|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
+DETALLE12|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE12|La Nacion
+NOTICIA13|Se fusionarán en 2027: dos jugadores del mercado de capitales avanzan con la integración de ...
+DETALLE13|Banco de Valores y PPI firmaron un nuevo acuerdo para avanzar con la operación anunciada en noviembre
 FUENTE13|La Nacion
-NOTICIA14|A qué hora llegan las tormentas a Buenos Aires hoy, miércoles 9 de diciembre
-DETALLE14|El SMN anticipa un aumento de la inestabilidad durante la segunda parte del día; las precipitaciones podrían continuar hasta la madrugada del jueves, cuando también se esperan ráfagas intensas
+NOTICIA14|María Susini se suma a MasterChef Celebrity: cuándo y con quiénes competirá
+DETALLE14|La modelo, que está alejada de la televisión desde hace años, firmó contrato con Telefe y se incorporará al reality de cocina en una instancia decisiva de la competencia
 FUENTE14|La Nacion
-NOTICIA15|Anticipan tormentas en AMBA para la madrugada y lanzan alerta amarilla, según el último repo...
-DETALLE15|La mayor probabilidad de precipitaciones se concentra en la noche del miércoles; el jueves comenzará con ráfagas de hasta 59 km/h y una mejora progresiva durante el día
-FUENTE15|La Nacion
-NOTICIA16|Presupuesto universitario: el Gobierno les envió una propuesta económica a los rectores para...
-DETALLE16|La senadora Patricia Bullrich le comunicó a un grupo de rectores, que se reúne hoy, que el Poder Ejecutivo estaría dispuesto a concederle a las universidades $9,3 billones, un 26% más que los $7,4 billones originales
+NOTICIA15|Con 2,3 millones de luces y una carta de 130 metros: así es el impactante jardín navideño de...
+DETALLE15|El parque botánico Volčji Potok, situado a 25 kilómetros de Liubliana, propone un paseo nocturno donde túneles, praderas y figuras sobre el lago aprovechan la vegetación y el relieve como escenario
+FUENTE15|Infobae Mundo
+NOTICIA16|Qué dice el informe preliminar de la autopsia al cuerpo de Romina, la turista encontrada mue...
+DETALLE16|El estudio al que accedió el medio local Ahora Calafate permitió establecer que, al caer, la víctima sufrió un severo traumatismo de cráneo que le ocasionó múltiples fracturas; hallaron el celular de la víctima, estaba en uno de los bolsillos de su vestimenta
 FUENTE16|La Nacion
-NOTICIA17|Encontraron a una mujer asesinada a puñaladas junto a un contenedor de residuos: detuvieron ...
-DETALLE17|Luciana Gabriela Ramírez tenía 32 años y vivía en Misiones; los dos imputados son hermanos y fueron arrestados pocas horas después del hallazgo del cuerpo
+NOTICIA17|A qué hora llegan las tormentas a Buenos Aires hoy, miércoles 9 de diciembre
+DETALLE17|El SMN anticipa un aumento de la inestabilidad durante la segunda parte del día; las precipitaciones podrían continuar hasta la madrugada del jueves, cuando también se esperan ráfagas intensas
 FUENTE17|La Nacion
-NOTICIA18|Griselda Siciliani: del estreno de Felicidades y su dupla con Suar a los límites en la expos...
-DETALLE18|En diálogo con LA NACION, la actriz y bailarina repasa su gran año laboral, menciona los “daños colaterales” de ser una figura pública y cuenta por qué no habla de su hija Margarita
+NOTICIA18|Anticipan tormentas en AMBA para la madrugada y lanzan alerta amarilla, según el último repo...
+DETALLE18|La mayor probabilidad de precipitaciones se concentra en la noche del miércoles; el jueves comenzará con ráfagas de hasta 59 km/h y una mejora progresiva durante el día
 FUENTE18|La Nacion
-NOTICIA19|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
-DETALLE19|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA19|Presupuesto universitario: el Gobierno les envió una propuesta económica a los rectores para...
+DETALLE19|La senadora Patricia Bullrich le comunicó a un grupo de rectores, que se reúne hoy, que el Poder Ejecutivo estaría dispuesto a concederle a las universidades $9,3 billones, un 26% más que los $7,4 billones originales
 FUENTE19|La Nacion
-NOTICIA20|Darío Sztajnszrajber explica en detalle para qué sirve la filosofía en la vida cotidiana más...
-DETALLE20|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA20|Encontraron a una mujer asesinada a puñaladas junto a un contenedor de residuos: detuvieron ...
+DETALLE20|Luciana Gabriela Ramírez tenía 32 años y vivía en Misiones; los dos imputados son hermanos y fueron arrestados pocas horas después del hallazgo del cuerpo
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
