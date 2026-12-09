@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 05:15:50
+ACTUALIZADO|2026-12-09 05:20:45
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|La fiebre del Mundial, la inteligencia artificial, Messi y Mirtha, entre lo más buscado en G...
@@ -60,8 +60,8 @@ FUENTE18|La Nacion
 NOTICIA19|Suspendieron a dos profesionales de un club de Salta por la utilización de gorros “gordofóbi...
 DETALLE19|La polémica tuvo lugar luego de que un grupo de jóvenes realizara un precalentamiento competitivo con prendas que llevaban el dibujo de la silueta de una mujer tachada
 FUENTE19|La Nacion
-NOTICIA20|“Soy muy afortunado”: Es el hijo de una multipremiada actriz y se convirtió en la nueva estr...
-DETALLE20|Charlie Hall vive un gran presente profesional, con nuevos proyectos, su incorporación a la exitosa serie “The White Lotus” y una sólida historia de amor
+NOTICIA20|La enseñanza de Pilar Sordo para transitar el dolor: por qué es importante aceptar lo que se...
+DETALLE20|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
