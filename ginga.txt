@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 11:50:50
+ACTUALIZADO|2026-12-09 11:55:37
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Christian Eriksen anunció su retiro del fútbol profesional a los 34 años
-DETALLE1|Tras el segundo episodio cardíaco que sufrió en junio último durante un partido con la selección de Dinamarca, el mediocampista comunicó el final de su carrera deportiva
+NOTICIA1|A qué hora llegan las tormentas a Buenos Aires hoy, miércoles 9 de diciembre
+DETALLE1|El SMN anticipa un aumento de la inestabilidad durante la segunda parte del día; las precipitaciones podrían continuar hasta la madrugada del jueves, cuando también se esperan ráfagas intensas
 FUENTE1|La Nacion
-NOTICIA2|Qué dice el informe preliminar de la autopsia al cuerpo de Romina, la turista encontrada mue...
-DETALLE2|El estudio al que accedió el medio local Ahora Calafate permitió establecer que, al caer , la víctima sufrió un severo traumatismo de cráneo que le ocasionó múltiples fracturas
+NOTICIA2|Anticipan tormentas en AMBA para la madrugada y lanzan alerta amarilla, según el último repo...
+DETALLE2|La mayor probabilidad de precipitaciones se concentra en la noche del miércoles; el jueves comenzará con ráfagas de hasta 59 km/h y una mejora progresiva durante el día
 FUENTE2|La Nacion
-NOTICIA3|Cuba autoriza la operación de fintech y agentes financieros privados
-DETALLE3|El Banco Central lo oficializó mediante dos resoluciones que entran en vigor la semana próxima; buscan descomprimir las sucursales estatales
+NOTICIA3|Qué se sabe de Raúl Alfonso Constantino Tutera, el empresario argentino que murió durante el...
+DETALLE3|Tenía 62 años, era ingeniero civil y presidía la Cámara Paraguaya de Desarrolladores Inmobiliarios; un ventanal se desprendió en su departamento de Asunción mientras estaba con su familia
 FUENTE3|La Nacion
-NOTICIA4|Duki reveló si irá con Emilia Mernes al casamiento de Tini Stoessel y Rodrigo de Paul
-DETALLE4|El artista protagonizó un divertido ida y vuelta cuando le preguntaron por su presencia en la boda de la cantante y el futbolista
+NOTICIA4|Presupuesto universitario: el Gobierno les envió una propuesta económica a los rectores para...
+DETALLE4|La senadora Patricia Bullrich le comunicó a un grupo de rectores, que se reúne hoy, que el Poder Ejecutivo estaría dispuesto a concederle a las universidades $9,3 billones, un 26% más que los $7,4 billones originales
 FUENTE4|La Nacion
-NOTICIA5|Gadi Eisenkot cerró un acuerdo clave con los partidos ortodoxos y se acerca a formar gobiern...
-DETALLE5|El pacto con siete legisladores rompe la alianza que unía a los religiosos con Benjamin Netanyahu. Si no hay deserciones, el ex jefe del Ejército tendrá mayoría en el Parlamento, que votará este jueves para aprobar o rechazar al nuevo gobierno
-FUENTE5|Infobae Mundo
-NOTICIA6|Milei volvió a atacar a Salvia por la pobreza: lo llamó “delincuente” y se preguntó quién es...
-DETALLE6|El Presidente sigue con su embestida hacia la cúpula de la UCA; el dato que arrojó el informe es del 43%
+NOTICIA5|“Bastante cómodo para todos”: el matrimonio “de a tres” que Warren Buffett sostuvo durante c...
+DETALLE5|Cuando su mujer, Susie, empezó una carrera como cantante, contactó a Astrid, una conocida, para que cuidara de Warren y le cocinara; con el tiempo, empezaron un amorío y en un tríangulo amoroso conocido por todos
+FUENTE5|La Nacion
+NOTICIA6|Qué dice el informe preliminar de la autopsia al cuerpo de Romina, la turista encontrada mue...
+DETALLE6|El estudio al que accedió el medio local Ahora Calafate permitió establecer que, al caer, la víctima sufrió un severo traumatismo de cráneo que le ocasionó múltiples fracturas; hallaron el celular de la víctima, estaba en uno de los bolsillos de su vestimenta
 FUENTE6|La Nacion
-NOTICIA7|Preocupación por la salud del exfinalista de Gran Hermano Mauricio Guirao: está internado y ...
-DETALLE7|El participante de la edición 2016 se volvió famoso por haber llegado a la última instancia del reality; 10 años después enfrente un delicado estado de salud
+NOTICIA7|Christian Eriksen anunció su retiro del fútbol profesional a los 34 años
+DETALLE7|Tras el segundo episodio cardíaco que sufrió en junio último durante un partido con la selección de Dinamarca, el mediocampista comunicó el final de su carrera deportiva
 FUENTE7|La Nacion
-NOTICIA8|Detuvieron al autor intelectual de los homicidios de dos narcos uruguayos asesinados en Reco...
-DETALLE8|El sospechoso fue identificado como Matías Omar Ferreira Abilleira, de nacionalidad uruguaya; las víctimas eran integrantes de su banda
+NOTICIA8|Cuba autoriza la operación de fintech y agentes financieros privados
+DETALLE8|El Banco Central lo oficializó mediante dos resoluciones que entran en vigor la semana próxima; buscan descomprimir las sucursales estatales
 FUENTE8|La Nacion
-NOTICIA9|Ecuador: la ONU pidió revisar la sentencia contra el expresidente Rafael Correa y restablece...
-DETALLE9|El Comité de Derechos Humanos consideró que el exmandatario no tuvo un juicio justo; fue condenado a ocho años de prisión por el caso Sobornos
+NOTICIA9|Duki reveló si irá con Emilia Mernes al casamiento de Tini Stoessel y Rodrigo de Paul
+DETALLE9|El artista protagonizó un divertido ida y vuelta cuando le preguntaron por su presencia en la boda de la cantante y el futbolista
 FUENTE9|La Nacion
-NOTICIA10|El comunicado de Leandro Paredes luego de la pelea en una panchería en San Martín
-DETALLE10|El capitán de Boca se refirió a la trifulca callejera, donde participaron sus amigos y otras personas que lo increparon
-FUENTE10|La Nacion
-NOTICIA11|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
-DETALLE11|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA10|Gadi Eisenkot cerró un acuerdo clave con los partidos ortodoxos y se acerca a formar gobiern...
+DETALLE10|El pacto con siete legisladores rompe la alianza que unía a los religiosos con Benjamin Netanyahu. Si no hay deserciones, el ex jefe del Ejército tendrá mayoría en el Parlamento, que votará este jueves para aprobar o rechazar al nuevo gobierno
+FUENTE10|Infobae Mundo
+NOTICIA11|Milei volvió a atacar a Salvia por la pobreza: lo llamó “delincuente” y se preguntó quién es...
+DETALLE11|El Presidente sigue con su embestida hacia la cúpula de la UCA; el dato que arrojó el informe es del 43%
 FUENTE11|La Nacion
-NOTICIA12|Presupuesto universitario: el Gobierno les envió una propuesta económica a los rectores, que...
-DETALLE12|Desde el oficialismo señalaron que otorgarían $9,3 billones a las universidades, donde impera todavía la desconfianza y la incertidumbre
+NOTICIA12|Preocupación por la salud del exfinalista de Gran Hermano Mauricio Guirao: está internado y ...
+DETALLE12|El participante de la edición 2016 se volvió famoso por haber llegado a la última instancia del reality; 10 años después enfrente un delicado estado de salud
 FUENTE12|La Nacion
-NOTICIA13|El “Canciller Vitico”, el hombre que abrazó la causa de Pappo cuando el rock local quería “a...
-DETALLE13|El histórico bajista de Riff y Viticus deja una estela imborrable en el rock local; sus años en Inglaterra, su etapa con su gran amigo y la banda que formó con su familia que le dio tantas alegrías
+NOTICIA13|Detuvieron al autor intelectual de los homicidios de dos narcos uruguayos asesinados en Reco...
+DETALLE13|El sospechoso fue identificado como Matías Omar Ferreira Abilleira, de nacionalidad uruguaya; las víctimas eran integrantes de su banda
 FUENTE13|La Nacion
-NOTICIA14|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
-DETALLE14|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA14|Ecuador: la ONU pidió revisar la sentencia contra el expresidente Rafael Correa y restablece...
+DETALLE14|El Comité de Derechos Humanos consideró que el exmandatario no tuvo un juicio justo; fue condenado a ocho años de prisión por el caso Sobornos
 FUENTE14|La Nacion
-NOTICIA15|Trump intensificó su presión a la Fed para que baje los tipos de interés con un inusual correo
-DETALLE15|El presidente envió un mensaje a la Junta de Gobernadores el fin de semana, antes de le reunión de hoy que tendrá la entidad en la que se prevé anuncia una suba de un cuarto de punto
+NOTICIA15|El comunicado de Leandro Paredes luego de la pelea en una panchería en San Martín
+DETALLE15|El capitán de Boca se refirió a la trifulca callejera, donde participaron sus amigos y otras personas que lo increparon
 FUENTE15|La Nacion
-NOTICIA16|La advertencia del DHS contra las ciudades santuario: “Las políticas siguen teniendo consecu...
-DETALLE16|El DHS advirtió a las ciudades santuario que sus políticas pueden tener consecuencias fatales y reforzó sus críticas tras un crimen atribuido a un inmigrante mexicano
+NOTICIA16|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
+DETALLE16|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE16|La Nacion
-NOTICIA17|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE17|Este miércoles, el dólar oficial opera a $1645 para la venta y $1595 para la compra
+NOTICIA17|Presupuesto universitario: el Gobierno les envió una propuesta económica a los rectores, que...
+DETALLE17|Desde el oficialismo señalaron que otorgarían $9,3 billones a las universidades, donde impera todavía la desconfianza y la incertidumbre
 FUENTE17|La Nacion
-NOTICIA18|Instagram for TV llega a la Argentina para ver Reels en pantalla grande
-DETALLE18|La plataforma habilitó esta nueva función, disponible en varias familias de dispositivos, que permiten ver el contenido de Instagram en un televisor
+NOTICIA18|El “Canciller Vitico”, el hombre que abrazó la causa de Pappo cuando el rock local quería “a...
+DETALLE18|El histórico bajista de Riff y Viticus deja una estela imborrable en el rock local; sus años en Inglaterra, su etapa con su gran amigo y la banda que formó con su familia que le dio tantas alegrías
 FUENTE18|La Nacion
-NOTICIA19|Qué se sabe de Raúl Alfonso Constantino Tutera, el empresario argentino que murió durante el...
-DETALLE19|Tenía 62 años, era ingeniero civil y presidía la Cámara Paraguaya de Desarrolladores Inmobiliarios; un ventanal se desprendió en su departamento de Asunción mientras estaba con su familia
+NOTICIA19|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
+DETALLE19|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE19|La Nacion
-NOTICIA20|Darío Sztajnszrajber explica en detalle para qué sirve la filosofía en la vida cotidiana más...
-DETALLE20|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA20|Trump intensificó su presión a la Fed para que baje los tipos de interés con un inusual correo
+DETALLE20|El presidente envió un mensaje a la Junta de Gobernadores el fin de semana, antes de le reunión de hoy que tendrá la entidad en la que se prevé anuncia una suba de un cuarto de punto
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
