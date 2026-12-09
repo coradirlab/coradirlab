@@ -1,62 +1,62 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 23:50:42
+ACTUALIZADO|2026-12-08 23:55:34
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Cierra un colegio bilingüe de Recoleta con 46 años de historia: qué pasará con los estudiantes
-DETALLE1|Se trata de Septiembre Jardinar, que tiene nivel inicial y primario; informaron la medida se tomó después de analizar “en profundidad distintas alternativas”
+NOTICIA1|Romina Lescano Diaz, la mujer que murió en El Calafate, habría caído desde una altura de más...
+DETALLE1|El juez que lleva adelante la investigación confirmó que si bien se espera el resultado de la autopsia hasta ahora se trataría de un accidente
 FUENTE1|La Nacion
-NOTICIA2|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
-DETALLE2|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
+NOTICIA2|Rolando Figueroa anunció que buscará la relección como gobernador en Neuquén
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Motín y tensión en un instituto de menores de Lomas de Zamora: intento de fuga, incendio y u...
-DETALLE3|El episodio transcurrió en un establecimiento situado en la intersección de Larroque y 12 de octubre y duró más de cinco horas; la Policía montó un operativo y controló la situación cerca de las 21.30
+NOTICIA3|Cierra un colegio bilingüe de Recoleta con 46 años de historia: qué pasará con los estudiantes
+DETALLE3|Se trata de Septiembre Jardinar, que tiene nivel inicial y primario; informaron la medida se tomó después de analizar “en profundidad distintas alternativas”
 FUENTE3|La Nacion
-NOTICIA4|Calendario Anses: cuándo cobro la AUH en diciembre 2026 si mi DNI termina en 1
-DETALLE4|El calendario de pagos de la Anses para el último mes del año incluye la fecha de cobro de los beneficiarios de la Asignación Universal por Hijo con documento finalizado en 1
+NOTICIA4|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
+DETALLE4|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
 FUENTE4|La Nacion
-NOTICIA5|Leandro Paredes quedó en medio de una pelea en una panchería en San Martín
-DETALLE5|El capitán de Boca paró a comer con amigos y se vio enfrascado en un altercado; en un descargo en redes sociales, atribuyó el conflicto a un grupo de personas que “les faltó el respeto”
+NOTICIA5|Motín y tensión en un instituto de menores de Lomas de Zamora: intento de fuga, incendio y u...
+DETALLE5|El episodio transcurrió en un establecimiento situado en la intersección de Larroque y 12 de octubre y duró más de cinco horas; la Policía montó un operativo y controló la situación cerca de las 21.30
 FUENTE5|La Nacion
-NOTICIA6|“No se fabrica ni se puede comprar”: un hospital de niños de referencia necesita donantes de...
-DETALLE6|El Garrahan requiere aumentar sus reservas para atender la demanda sostenida ante la caída de donaciones durante las fiestas de fin de año y el verano
+NOTICIA6|Calendario Anses: cuándo cobro la AUH en diciembre 2026 si mi DNI termina en 1
+DETALLE6|El calendario de pagos de la Anses para el último mes del año incluye la fecha de cobro de los beneficiarios de la Asignación Universal por Hijo con documento finalizado en 1
 FUENTE6|La Nacion
-NOTICIA7|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE7|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA7|Leandro Paredes quedó en medio de una pelea en una panchería en San Martín
+DETALLE7|El capitán de Boca paró a comer con amigos y se vio enfrascado en un altercado; en un descargo en redes sociales, atribuyó el conflicto a un grupo de personas que “les faltó el respeto”
 FUENTE7|La Nacion
-NOTICIA8|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
-DETALLE8|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
+NOTICIA8|“No se fabrica ni se puede comprar”: un hospital de niños de referencia necesita donantes de...
+DETALLE8|El Garrahan requiere aumentar sus reservas para atender la demanda sostenida ante la caída de donaciones durante las fiestas de fin de año y el verano
 FUENTE8|La Nacion
-NOTICIA9|Salvaguardas de ChatGPT fallaron en el caso de una matanza en Canadá, según demanda
-DETALLE9|Una mujer transgénero evadió las salvaguardas de un chatbot y perpetró un ataque en Canadá, matando a ocho personas antes de suicidarse.OpenAI enfrenta demandas por no alertar a las autoridades tras interacciones de la atacante con ChatGPT, alegando que no hubo indicios claros de un ataque.
-FUENTE9|Clarin
-NOTICIA10|Pelosi, primera mujer presidenta de la Cámara de Representantes, dice adiós al Capitolio
-DETALLE10|La influyente líder demócrata se despide del Congreso tras cuatro décadas de servicio, destacando su legado en la Cámara Baja y su papel decisivo en momentos clave. Pelosi, símbolo de resistencia contra Trump y defensora de reformas como el Obamacare, deja una huella imborrable en la política estadounidense.
+NOTICIA9|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
+DETALLE9|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
+FUENTE9|La Nacion
+NOTICIA10|Salvaguardas de ChatGPT fallaron en el caso de una matanza en Canadá, según demanda
+DETALLE10|Una mujer transgénero evadió las salvaguardas de un chatbot y perpetró un ataque en Canadá, matando a ocho personas antes de suicidarse.OpenAI enfrenta demandas por no alertar a las autoridades tras interacciones de la atacante con ChatGPT, alegando que no hubo indicios claros de un ataque.
 FUENTE10|Clarin
-NOTICIA11|EEUU incauta más de 450 toneladas de productos químicos para la fabricación de drogas
-DETALLE11|Funcionarios federales de EE.UU. interceptaron más de 450 toneladas de precursores de metanfetamina provenientes de China, destinados a grupos criminales.Las incautaciones, realizadas en nueve barcos, evitaron la producción de drogas con un valor superior a 500 millones de dólares en el mercado ilícito.
+NOTICIA11|Pelosi, primera mujer presidenta de la Cámara de Representantes, dice adiós al Capitolio
+DETALLE11|La influyente líder demócrata se despide del Congreso tras cuatro décadas de servicio, destacando su legado en la Cámara Baja y su papel decisivo en momentos clave. Pelosi, símbolo de resistencia contra Trump y defensora de reformas como el Obamacare, deja una huella imborrable en la política estadounidense.
 FUENTE11|Clarin
-NOTICIA12|Pelosi se despide del Congreso de EE.UU. y reivindica su legado y el papel de las mujeres
-DETALLE12|Nancy Pelosi se despidió del Congreso tras casi 40 años, destacando su legado histórico como la primera mujer en liderar la Cámara Baja.Durante su discurso, subrayó logros en salud y educación, y agradeció a colegas y familia, llamando a proteger derechos y democracia.
+NOTICIA12|EEUU incauta más de 450 toneladas de productos químicos para la fabricación de drogas
+DETALLE12|Funcionarios federales de EE.UU. interceptaron más de 450 toneladas de precursores de metanfetamina provenientes de China, destinados a grupos criminales.Las incautaciones, realizadas en nueve barcos, evitaron la producción de drogas con un valor superior a 500 millones de dólares en el mercado ilícito.
 FUENTE12|Clarin
-NOTICIA13|Murió Charles O'Rear, el hombre que viajaba por amor, frenó su auto y sacó la foto que millo...
-DETALLE13|Su familia confirmó el fallecimiento, después de semanas batallando contra un cáncer.Los secretos de cómo logró la imagen emblemática de Windows, que desafío al Photoshop y hoy parece hecha con IA.
+NOTICIA13|Pelosi se despide del Congreso de EE.UU. y reivindica su legado y el papel de las mujeres
+DETALLE13|Nancy Pelosi se despidió del Congreso tras casi 40 años, destacando su legado histórico como la primera mujer en liderar la Cámara Baja.Durante su discurso, subrayó logros en salud y educación, y agradeció a colegas y familia, llamando a proteger derechos y democracia.
 FUENTE13|Clarin
-NOTICIA14|Un policía alcoholizado chocó contra dos vehículos que participaban de una peregrinación rel...
-DETALLE14|Ocurrió en Paraguay, donde el agente policial impactó contra dos autos que iban a Caacupé a una ceremonia religiosa.La justicia lo imputó por "exposición al peligro", aunque lo dejó en libertad.
+NOTICIA14|Murió Charles O'Rear, el hombre que viajaba por amor, frenó su auto y sacó la foto que millo...
+DETALLE14|Su familia confirmó el fallecimiento, después de semanas batallando contra un cáncer.Los secretos de cómo logró la imagen emblemática de Windows, que desafío al Photoshop y hoy parece hecha con IA.
 FUENTE14|Clarin
-NOTICIA15|No solo California: conservadores dejan Texas y buscan otros bastiones republicanos tras el ...
-DETALLE15|Dejar Texas tras la victoria de Hinojosa: qué estados evalúan algunos conservadores, qué dicen los datos y qué reglas de empleo cambian al mudarse.
-FUENTE15|La Nacion
-NOTICIA16|Murió Vitico, histórico bajista de Riff y leyenda del rock argentino
-DETALLE16|El músico fue uno de los máximos exponentes del rock pesado nacional e integró emblemáticas bandas como Billy Bond y La Pesada del Rock and Roll y Riff; la noticia fue confirmada por sus redes sociales
+NOTICIA15|Un policía alcoholizado chocó contra dos vehículos que participaban de una peregrinación rel...
+DETALLE15|Ocurrió en Paraguay, donde el agente policial impactó contra dos autos que iban a Caacupé a una ceremonia religiosa.La justicia lo imputó por "exposición al peligro", aunque lo dejó en libertad.
+FUENTE15|Clarin
+NOTICIA16|No solo California: conservadores dejan Texas y buscan otros bastiones republicanos tras el ...
+DETALLE16|Dejar Texas tras la victoria de Hinojosa: qué estados evalúan algunos conservadores, qué dicen los datos y qué reglas de empleo cambian al mudarse.
 FUENTE16|La Nacion
-NOTICIA17|Calefacción en casa: qué temperatura recomiendan los especialistas para combinar comodidad y...
-DETALLE17|Claves para mantener la casa confortable sin disparar el consumo de energía.
-FUENTE17|Clarin
-NOTICIA18|Romina Lescano Diaz, la mujer que murió en El Calafate, habría caído desde una altura de más...
-DETALLE18|El juez que lleva adelante la investigación confirmó que si bien se espera el resultado de la autopsia hasta ahora se trataría de un accidente
-FUENTE18|La Nacion
+NOTICIA17|Murió Vitico, histórico bajista de Riff y leyenda del rock argentino
+DETALLE17|El músico fue uno de los máximos exponentes del rock pesado nacional e integró emblemáticas bandas como Billy Bond y La Pesada del Rock and Roll y Riff; la noticia fue confirmada por sus redes sociales
+FUENTE17|La Nacion
+NOTICIA18|Calefacción en casa: qué temperatura recomiendan los especialistas para combinar comodidad y...
+DETALLE18|Claves para mantener la casa confortable sin disparar el consumo de energía.
+FUENTE18|Clarin
 NOTICIA19|Cristina Kirchner salió al balcón de San José 1111 para saludar a la militancia y mostró la ...
 DETALLE19|La exmandataria se mostró efusiva al saludar a sus seguidores donde cumple su prisión domiciliaria
 FUENTE19|La Nacion
