@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 06:05:36
+ACTUALIZADO|2026-12-09 06:10:47
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|La estafa que le cambió la vida a la Señorita Lee: cómo se reinventó como psicóloga y su vue...
@@ -18,50 +18,50 @@ FUENTE4|La Nacion
 NOTICIA5|Controladores sin control
 DETALLE5|
 FUENTE5|La Nacion
-NOTICIA6|Streaming en diciembre: de la esperada serie de Harry Potter, al documental mundialista narr...
-DETALLE6|Un repaso por los principales lanzamientos que llegan a las distintas plataformas antes de fin de año
-FUENTE6|La Nacion
-NOTICIA7|Los vampiros de Silicon Valley
-DETALLE7|
-FUENTE7|La Nacion
-NOTICIA8|David Vélez, CEO de Nubank: “Queremos ingresar a otros países de América Latina en los próxi...
-DETALLE8|Sin embargo, el cofundador del gigante brasileño señaló que el desembarco en la Argentina aún no está en carpeta por la capacidad de ejecución de la empresa
-FUENTE8|La Nacion
-NOTICIA9|Televisión y streaming: los movimientos que proyecta elnueve tras la compra de Mandarina
-DETALLE9|Además, el fin del ciclo Chicas Pochocleras y el nuevo programa de Débora Plager
-FUENTE9|La Nacion
-NOTICIA10|Crearon una empresa del sector de la construcción y en un año de crisis pasaron de vender US...
-DETALLE10|La empresa nació como un marketplace de materiales, pero cambió su modus operandi cuando sus creadores identificaron que el principal obstáculo eran los plazos para pagar
+NOTICIA6|A 12 años de su desaparición, Malasia retoma la búsqueda del vuelo MH370 en el sur del océan...
+DETALLE6|Ocean Infinity cobrará 70 millones de dólares si localiza los restos del avión, bajo un acuerdo extendido hasta junio de 2027 tras dos intentos previos sin resultados confirmados
+FUENTE6|Infobae Mundo
+NOTICIA7|Una mujer recibió un implante auditivo totalmente “invisible” en Francia: “Podré escuchar a ...
+DETALLE7|El dispositivo, de tecnología coclear y comercializado por una empresa austriaca, integra micrófono, procesador y batería bajo la piel, lo que permite una audición continua sin procesador externo; su costo supera los 50.000 euros y aún no cuenta con cobertura del seguro médico francés
+FUENTE7|Infobae Mundo
+NOTICIA8|De ritos celtas por el solsticio a las orillas del Mississippi: así nació la tradición de la...
+DETALLE8|Cada 24 de diciembre la celebración reúne a residentes y visitantes en St. James Parish, Luisiana. Las familias levantan grandes estructuras de madera sobre los diques del río y las encienden para iluminarle el recorrido
+FUENTE8|Infobae Mundo
+NOTICIA9|La guerra les cambió el rostro: cómo las prótesis faciales y oculares ayudan a los solados h...
+DETALLE9|En Leópolis, una especialista fabrica a mano dispositivos únicos para soldados y civiles con lesiones graves; el programa depende de fondos internacionales y enfrenta una lista de espera que no para de extenderse
+FUENTE9|Infobae Mundo
+NOTICIA10|Streaming en diciembre: de la esperada serie de Harry Potter, al documental mundialista narr...
+DETALLE10|Un repaso por los principales lanzamientos que llegan a las distintas plataformas antes de fin de año
 FUENTE10|La Nacion
-NOTICIA11|Tres argentinos emprendieron en Valencia y cuentan cuánto invirtieron para abrir sus negocio...
-DETALLE11|Pusieron una cafetería, una boutique de mate y un estudio de pilates. Todos destacan que hay que tener confianza en uno mismo, resistir las malas y mucha pasión por lo que se hace.
-FUENTE11|Clarin
-NOTICIA12|Jonathan Haidt, psicólogo social de NYU: “hemos sobreprotegido a nuestros hijos en el mundo ...
-DETALLE12|El especialista propone recuperar el juego libre, retrasar el acceso a los teléfonos inteligentes y promover acuerdos entre las familias y las escuelas.
-FUENTE12|Clarin
-NOTICIA13|Un videojuego argentino fue elegido juego del año en el Latin American Games Showcase
-DETALLE13|Se trata de Tenebris Somnia, un survival horror en 2D que combina el estilo pixel art con secuencias filmadas con actores de carne y hueso.Su director creativo, guionista y encargado de las filmaciones es Andrés Borghi, quien además de ser escritor de terror fue el realizador de los efectos especiales de la película...
-FUENTE13|Clarin
-NOTICIA14|El gobierno de Trump quiere quitar la elegibilidad de la asistencia alimentaria con SNAP a m...
-DETALLE14|Los beneficiarios del programa TANF accedían automáticamente a los cupones de alimentos.Esto podría cambiar de aplicarse la modificación propuesta.
-FUENTE14|Clarin
-NOTICIA15|Irán cierra oficinas públicas y comercios para ahorrar combustible ante escasez por la guerra
-DETALLE15|Irán decretó feriado nacional para ahorrar energía debido a la escasez de gas, afectando escuelas y oficinas públicas. El país enfrenta un déficit crítico de combustible.La crisis energética se agrava por conflictos con potencias extranjeras, que han dañado infraestructuras clave y han intensificado las sanciones ec...
+NOTICIA11|Los vampiros de Silicon Valley
+DETALLE11|
+FUENTE11|La Nacion
+NOTICIA12|David Vélez, CEO de Nubank: “Queremos ingresar a otros países de América Latina en los próxi...
+DETALLE12|Sin embargo, el cofundador del gigante brasileño señaló que el desembarco en la Argentina aún no está en carpeta por la capacidad de ejecución de la empresa
+FUENTE12|La Nacion
+NOTICIA13|Televisión y streaming: los movimientos que proyecta elnueve tras la compra de Mandarina
+DETALLE13|Además, el fin del ciclo Chicas Pochocleras y el nuevo programa de Débora Plager
+FUENTE13|La Nacion
+NOTICIA14|Crearon una empresa del sector de la construcción y en un año de crisis pasaron de vender US...
+DETALLE14|La empresa nació como un marketplace de materiales, pero cambió su modus operandi cuando sus creadores identificaron que el principal obstáculo eran los plazos para pagar
+FUENTE14|La Nacion
+NOTICIA15|Tres argentinos emprendieron en Valencia y cuentan cuánto invirtieron para abrir sus negocio...
+DETALLE15|Pusieron una cafetería, una boutique de mate y un estudio de pilates. Todos destacan que hay que tener confianza en uno mismo, resistir las malas y mucha pasión por lo que se hace.
 FUENTE15|Clarin
-NOTICIA16|China rechaza las disposiciones sobre chips del proyecto de ley de defensa de EE.UU.
-DETALLE16|China critica las restricciones de EE.UU. a la exportación de semiconductores, alegando que afectan la cooperación tecnológica bilateral.Acusa a EE.UU. de usar la tecnología como arma económica y denuncia espionaje industrial, resaltando la tensión en el desarrollo de IA.
+NOTICIA16|Jonathan Haidt, psicólogo social de NYU: “hemos sobreprotegido a nuestros hijos en el mundo ...
+DETALLE16|El especialista propone recuperar el juego libre, retrasar el acceso a los teléfonos inteligentes y promover acuerdos entre las familias y las escuelas.
 FUENTE16|Clarin
-NOTICIA17|Guía para hombres que se quieren tapar las canas: pelo, barba, mitos sobre la caída y qué pr...
-DETALLE17|Especialistas explican cómo cuidar el pelo y cuándo consultar con un profesional.Por qué es clave leer las etiquetas.
+NOTICIA17|Un videojuego argentino fue elegido juego del año en el Latin American Games Showcase
+DETALLE17|Se trata de Tenebris Somnia, un survival horror en 2D que combina el estilo pixel art con secuencias filmadas con actores de carne y hueso.Su director creativo, guionista y encargado de las filmaciones es Andrés Borghi, quien además de ser escritor de terror fue el realizador de los efectos especiales de la película...
 FUENTE17|Clarin
-NOTICIA18|Viajes de egresados para solteros: la propuesta que recupera la nostalgia adolescente y busc...
-DETALLE18|Ante el cansancio de las aplicaciones de citas, surgen nuevas propuestas para conocer gente cara a cara.Cómo funcionan estos viajes, qué actividades ofrecen y quiénes se animan a sumarse.
+NOTICIA18|El gobierno de Trump quiere quitar la elegibilidad de la asistencia alimentaria con SNAP a m...
+DETALLE18|Los beneficiarios del programa TANF accedían automáticamente a los cupones de alimentos.Esto podría cambiar de aplicarse la modificación propuesta.
 FUENTE18|Clarin
-NOTICIA19|Marta Molina, especialista en traumatología, explica por qué no conviene correr siempre con ...
-DETALLE19|Una traumatóloga revela el error más común entre corredores populares.Tiene que ver con algo que usas en cada entrenamiento.
+NOTICIA19|Irán cierra oficinas públicas y comercios para ahorrar combustible ante escasez por la guerra
+DETALLE19|Irán decretó feriado nacional para ahorrar energía debido a la escasez de gas, afectando escuelas y oficinas públicas. El país enfrenta un déficit crítico de combustible.La crisis energética se agrava por conflictos con potencias extranjeras, que han dañado infraestructuras clave y han intensificado las sanciones ec...
 FUENTE19|Clarin
-NOTICIA20|La fiebre del Mundial, la inteligencia artificial, Messi y Mirtha, entre lo más buscado en G...
-DETALLE20|
-FUENTE20|La Nacion
+NOTICIA20|China rechaza las disposiciones sobre chips del proyecto de ley de defensa de EE.UU.
+DETALLE20|China critica las restricciones de EE.UU. a la exportación de semiconductores, alegando que afectan la cooperación tecnológica bilateral.Acusa a EE.UU. de usar la tecnología como arma económica y denuncia espionaje industrial, resaltando la tensión en el desarrollo de IA.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
