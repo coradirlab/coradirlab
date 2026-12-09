@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 08:25:35
+ACTUALIZADO|2026-12-09 08:31:06
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
-DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Cuatro argentinos murieron tras chocar contra un camión en una ruta de Chile
+DETALLE1|El incidente ocurrió a la altura del kilómetro 88 de la Ruta Internacional 60
 FUENTE1|La Nacion
-NOTICIA2|Fecha de cobro de Anses: el cronograma de pagos para este miércoles 9 de diciembre
-DETALLE2|El organismo previsional comienza con el calendario de pagos de jubilaciones mínimas y AUH, entre otras asignaciones sociales
+NOTICIA2|Efemérides del 9 de diciembre: ¿qué pasó un día como hoy?
+DETALLE2|Las efemérides de este martes incluyen el Día Internacional contra la Corrupción, la victoria de River sobre Boca en la final de Copa Libertadores, entre otros eventos y aniversarios asociados a la fecha
 FUENTE2|La Nacion
-NOTICIA3|Un fuerte temporal azotó Paraguay: Asunción se quedó sin luz, hubo calles bloqueadas y árbol...
-DETALLE3|En la capital del país se registraron ráfagas de hasta 120 kilómetros por hora; al menos 11 localidades se mantienen bajo alerta meteorológica
+NOTICIA3|ATE anunció un paro en 24 aeropuertos del país por 15 días
+DETALLE3|La organización apuntó al Gobierno por “bajos salarios y malas condiciones”; sólo se garantizarán viajes sanitarios, humanitarios, traslado de órganos y oficiales
 FUENTE3|La Nacion
-NOTICIA4|Cuatro argentinos murieron tras chocar contra un camión en una ruta de Chile
-DETALLE4|El incidente ocurrió a la altura del kilómetro 88 de la Ruta Internacional 60
+NOTICIA4|Fecha de cobro de Anses: el cronograma de pagos para este miércoles 9 de diciembre
+DETALLE4|El organismo previsional comienza con el calendario de pagos de jubilaciones mínimas y AUH, entre otras asignaciones sociales
 FUENTE4|La Nacion
-NOTICIA5|Murió Vitico, histórico bajista de Riff y leyenda del rock argentino
-DETALLE5|El músico fue uno de los máximos exponentes del rock pesado nacional e integró emblemáticas bandas como Billy Bond y La Pesada del Rock and Roll; la noticia fue confirmada por sus allegados
+NOTICIA5|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
+DETALLE5|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE5|La Nacion
-NOTICIA6|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE6|El viernes 4 de diciembre, última jornada hábil previo al fin de semana largo, el dólar oficial operó a $1645 para la venta y $1565,95 para la compra
+NOTICIA6|Un fuerte temporal azotó Paraguay: Asunción se quedó sin luz, hubo calles bloqueadas y árbol...
+DETALLE6|En la capital del país se registraron ráfagas de hasta 120 kilómetros por hora; al menos 11 localidades se mantienen bajo alerta meteorológica
 FUENTE6|La Nacion
-NOTICIA7|Por qué los españoles se besan tanto en todas partes
-DETALLE7|Una explicación podría residir en la forma en que los españoles utilizan los espacios públicos; enterate de todos los detalles en la nota
+NOTICIA7|Murió Vitico, histórico bajista de Riff y leyenda del rock argentino
+DETALLE7|El músico fue uno de los máximos exponentes del rock pesado nacional e integró emblemáticas bandas como Billy Bond y La Pesada del Rock and Roll; la noticia fue confirmada por sus allegados
 FUENTE7|La Nacion
-NOTICIA8|Las claves de Daniel López Rosetti para desconectarse del trabajo y recuperar la calma
-DETALLE8|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE8|El viernes 4 de diciembre, última jornada hábil previo al fin de semana largo, el dólar oficial operó a $1645 para la venta y $1565,95 para la compra
 FUENTE8|La Nacion
-NOTICIA9|Darío Sztajnszrajber y su mirada sobre la función de la filosofía en la vida cotidiana
-DETALLE9|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA9|Por qué los españoles se besan tanto en todas partes
+DETALLE9|Una explicación podría residir en la forma en que los españoles utilizan los espacios públicos; enterate de todos los detalles en la nota
 FUENTE9|La Nacion
-NOTICIA10|La enseñanza de Pilar Sordo para transitar el dolor: por qué es importante aceptar lo que se...
-DETALLE10|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA10|Las claves de Daniel López Rosetti para desconectarse del trabajo y recuperar la calma
+DETALLE10|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE10|La Nacion
-NOTICIA11|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE11|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA11|Darío Sztajnszrajber y su mirada sobre la función de la filosofía en la vida cotidiana
+DETALLE11|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE11|La Nacion
-NOTICIA12|Darío Sztajnszrajber plantea para qué sirve la filosofía: “Para cuestionar por qué todo tien...
-DETALLE12|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA12|La enseñanza de Pilar Sordo para transitar el dolor: por qué es importante aceptar lo que se...
+DETALLE12|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE12|La Nacion
-NOTICIA13|El emotivo posteo que Williams le dedicó a Franco Colapinto: “Un sueño hecho realidad”
-DETALLE13|El argentino disputó nueve Grandes Premios con el equipo británico en la temporada 2024, en los que sumó cinco puntos y finalizó 19.º en el campeonato de pilotos
+NOTICIA13|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE13|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE13|La Nacion
-NOTICIA14|ATE anunció un paro en 24 aeropuertos del país por 15 días
-DETALLE14|La organización apuntó al Gobierno por “bajos salarios y malas condiciones”; sólo se garantizarán viajes sanitarios, humanitarios, traslado de órganos y oficiales
+NOTICIA14|Darío Sztajnszrajber plantea para qué sirve la filosofía: “Para cuestionar por qué todo tien...
+DETALLE14|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE14|La Nacion
-NOTICIA15|Josué Ayala, el arquero campeón con Boca que a los 38 años sigue jugando al fútbol, pero en ...
-DETALLE15|Da clases en su centro de entrenamiento, participa de torneos amateurs por plata y su nombre crece en algunos barrios del conurbano bonaerense
+NOTICIA15|El emotivo posteo que Williams le dedicó a Franco Colapinto: “Un sueño hecho realidad”
+DETALLE15|El argentino disputó nueve Grandes Premios con el equipo británico en la temporada 2024, en los que sumó cinco puntos y finalizó 19.º en el campeonato de pilotos
 FUENTE15|La Nacion
-NOTICIA16|Hay alerta naranja y amarilla por tormentas y calor extremo para este miércoles 9 de diciemb...
-DETALLE16|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 27°C
+NOTICIA16|Josué Ayala, el arquero campeón con Boca que a los 38 años sigue jugando al fútbol, pero en ...
+DETALLE16|Da clases en su centro de entrenamiento, participa de torneos amateurs por plata y su nombre crece en algunos barrios del conurbano bonaerense
 FUENTE16|La Nacion
-NOTICIA17|Estaba con sus hermanos en la casa, entraron a robar y se metió en el armario para llamar a ...
-DETALLE17|La comunicación tuvo lugar cuando dos delincuentes sorprendieron a cuatro hermanos que estaban en su vivienda mientras su madre trabajaba
+NOTICIA17|Hay alerta naranja y amarilla por tormentas y calor extremo para este miércoles 9 de diciemb...
+DETALLE17|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 27°C
 FUENTE17|La Nacion
-NOTICIA18|Arabia Saudita confirmó 13 heridos y daños en el rascacielos Kingdom Centre tras un ataque d...
-DETALLE18|Los insurgentes habían exigido la evacuación inmediata del emblemático edificio de 302 metros y pidieron a quienes viven o trabajan en sus inmediaciones que se alejaran por seguridad
-FUENTE18|Infobae Mundo
-NOTICIA19|Oriana Sabatini se hizo un radical cambio de look e impactó a sus seguidores
-DETALLE19|La cantante pasó por la peluquería para decirle adiós al cabello negro; su estilista mostró todo el proceso de transformación y sorprendió a más de uno; los detalles en la nota
-FUENTE19|La Nacion
-NOTICIA20|Marta Fort habría encontrado el amor: quién es el empresario con el que se la vio en complic...
-DETALLE20|Tras su separación en noviembre del uruguayo Juan Manuel Ramírez, la mediática fue vista con un hombre vinculado al rubro de la carne
+NOTICIA18|Estaba con sus hermanos en la casa, entraron a robar y se metió en el armario para llamar a ...
+DETALLE18|La comunicación tuvo lugar cuando dos delincuentes sorprendieron a cuatro hermanos que estaban en su vivienda mientras su madre trabajaba
+FUENTE18|La Nacion
+NOTICIA19|Arabia Saudita confirmó 13 heridos y daños en el rascacielos Kingdom Centre tras un ataque d...
+DETALLE19|Los insurgentes habían exigido la evacuación inmediata del emblemático edificio de 302 metros y pidieron a quienes viven o trabajan en sus inmediaciones que se alejaran por seguridad
+FUENTE19|Infobae Mundo
+NOTICIA20|Oriana Sabatini se hizo un radical cambio de look e impactó a sus seguidores
+DETALLE20|La cantante pasó por la peluquería para decirle adiós al cabello negro; su estilista mostró todo el proceso de transformación y sorprendió a más de uno; los detalles en la nota
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
