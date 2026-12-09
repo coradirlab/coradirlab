@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 17:50:50
+ACTUALIZADO|2026-12-09 17:55:36
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Un especialista en meteorología explicó en detalle por qué ocurrió el temporal de Paraguay y...
-DETALLE1|En diálogo con LN+, Julián Báez Benítez, analizó las consecuencias de las tormentas extremas en la región; señaló que el fenómeno sigue siendo intenso y fuera de todo registro histórico
+NOTICIA1|Champions League, EN VIVO: el minuto a minuto de los partidos
+DETALLE1|Se cierra la sexta fecha en Europa, la última del año, en una jornada con nueve partidos, siete en simultáneo
 FUENTE1|La Nacion
-NOTICIA2|Champions League, EN VIVO: el minuto a minuto de los partidos
-DETALLE2|Se cierra la sexta fecha en Europa, la última del año, en una jornada con nueve partidos, siete en simultáneo
+NOTICIA2|Clint Eastwood, sin filtro: “Nunca hay que confiar en nadie en el rodaje de una película ita...
+DETALLE2|Antes de filmar El bueno, el feo y el malo, el actor le dejó una advertencia a Eli Wallach sobre los riesgos y el caos de los rodajes europeos tras su paso por la Trilogía del dólar
 FUENTE2|La Nacion
-NOTICIA3|Un chico de 18 años murió acuchillado en una pierna tras una pelea en una fiesta organizada ...
-DETALLE3|Ocurrió en el barrio La Carolina, de Florencio Varela; hay siete detenidos
+NOTICIA3|Antes de cuestionar a Salvia, el Gobierno había utilizado los datos de la UCA para reivindic...
+DETALLE3|Milei, Pettovello y Adorni destacaban los informes sobre pobreza del Observatorio de la Deuda Social; el giro oficial y las críticas de los propios aliados al jefe de Estado
 FUENTE3|La Nacion
-NOTICIA4|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
-DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA4|Best Tourism Villages 2026: cuáles son los ocho pueblos argentinos que compiten por estar en...
+DETALLE4|La ceremonia de premiación se realizará este jueves 10 de diciembre en Buenos Aires; historia, gastronomía, naturaleza y tradiciones distinguen a las localidades que representan al país
 FUENTE4|La Nacion
-NOTICIA5|Ucrania lanza un “ataque masivo” en el sur de Rusia mientras crece la tensión con EE.UU.
-DETALLE5|La ofensiva con misiles y drones en Taganrog dejó por lo menos ocho muertos; el secretario de Estado Marco Rubio calificó a Zelensky de “desagradecido”
+NOTICIA5|Antes del acto en el BCRA, Milei salió de la Casa Rosada para saludar a los militantes de La...
+DETALLE5|El Presidente les pidió que se movilizaran para celebrar la promulgación de la reforma de la carta orgánica de la autoridad monetaria; Santiago Caputo y Karina Milei también se acercaron
 FUENTE5|La Nacion
-NOTICIA6|La minería creció 1,4% en octubre y acumuló una suba de 7,8% en el año
-DETALLE6|La producción de petróleo y gas no convencionales superó la de 2025; también creció la de carbonato de litio, mientras que retrocedió la extracción de minerales metalíferos
+NOTICIA6|Un especialista en meteorología explicó en detalle por qué ocurrió el temporal de Paraguay y...
+DETALLE6|En diálogo con LN+, Julián Báez Benítez, analizó las consecuencias de las tormentas extremas en la región; señaló que el fenómeno sigue siendo intenso y fuera de todo registro histórico
 FUENTE6|La Nacion
-NOTICIA7|Antes del acto en el BCRA, Milei salió de la Casa Rosada para saludar a los militantes de La...
-DETALLE7|El Presidente les pidió que se movilizaran para celebrar la promulgación de la reforma de la carta orgánica de la autoridad monetaria; Santiago Caputo y Karina Milei también se acercaron
+NOTICIA7|Un chico de 18 años murió acuchillado en una pierna tras una pelea en una fiesta organizada ...
+DETALLE7|Ocurrió en el barrio La Carolina, de Florencio Varela; hay siete detenidos
 FUENTE7|La Nacion
-NOTICIA8|Best Tourism Villages 2026: cuáles son los ocho pueblos argentinos que compiten por estar en...
-DETALLE8|La ceremonia de premiación se realizará este jueves 10 de diciembre en Buenos Aires; historia, gastronomía, naturaleza y tradiciones distinguen a las localidades que representan al país
+NOTICIA8|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
+DETALLE8|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE8|La Nacion
-NOTICIA9|Milei habló en las rejas de Casa Rosada antes del acto en el BCRA: “Hoy se cierra el grifo f...
-DETALLE9|El Presidente respondió preguntas de la prensa y se fotografió con un estandarte de Las Fuerza del Cielo en la previa al evento que, aseguró, “terminará con la estafa de la política”
+NOTICIA9|Ucrania lanza un “ataque masivo” en el sur de Rusia mientras crece la tensión con EE.UU.
+DETALLE9|La ofensiva con misiles y drones en Taganrog dejó por lo menos ocho muertos; el secretario de Estado Marco Rubio calificó a Zelensky de “desagradecido”
 FUENTE9|La Nacion
-NOTICIA10|Sorpresa con El Niño: anticipan dos semanas con temperaturas sofocantes y fuertes contrastes...
-DETALLE10|Según la Bolsa de Cereales de Buenos Aires, las precipitaciones más abundantes se concentrarán en el norte y sectores del oeste del área agrícola; se esperan hasta 45°C en el norte
+NOTICIA10|La minería creció 1,4% en octubre y acumuló una suba de 7,8% en el año
+DETALLE10|La producción de petróleo y gas no convencionales superó la de 2025; también creció la de carbonato de litio, mientras que retrocedió la extracción de minerales metalíferos
 FUENTE10|La Nacion
-NOTICIA11|Rusia aseguró que sus tropas controlan el 85% de Zaporizhzhia: Ucrania acusó a Moscú de “fab...
-DETALLE11|El jefe del Estado Mayor ruso anunció ante Putin una operación para tomar la ciudad este mes, mientras los mapas independientes sitúan el frente a más de 20 kilómetros y la CIA describe la guerra como un empate estratégico
-FUENTE11|Infobae Mundo
-NOTICIA12|Melconian cuestionó cómo se mide la pobreza en la Argentina: “Es un indicador definitivament...
-DETALLE12|El economista señaló que alguien puede tener déficits en educación, salud, hábitat e infraestructura y quedar por encima de la línea de pobreza por una diferencia mínima
+NOTICIA11|Las definiciones de Milei ante periodistas antes del acto en el BCRA: “Vamos a ganar en prim...
+DETALLE11|El Presidente respondió preguntas de la prensa y se fotografió con un estandarte de Las Fuerza del Cielo en la previa al evento que, aseguró, “terminará con la estafa de la política”
+FUENTE11|La Nacion
+NOTICIA12|Sorpresa con El Niño: anticipan dos semanas con temperaturas sofocantes y fuertes contrastes...
+DETALLE12|Según la Bolsa de Cereales de Buenos Aires, las precipitaciones más abundantes se concentrarán en el norte y sectores del oeste del área agrícola; se esperan hasta 45°C en el norte
 FUENTE12|La Nacion
-NOTICIA13|Leandro Paredes quedó en medio de una pelea en una panchería en San Martín
-DETALLE13|El capitán de Boca paró a comer con amigos y protagonizó un altercado; en un descargo en redes sociales, atribuyó el conflicto a un grupo de personas que les faltó el respeto
-FUENTE13|La Nacion
-NOTICIA14|Hay alerta naranja y amarilla por tormentas y calor extremo para este miércoles 9 de diciemb...
-DETALLE14|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 27°C
+NOTICIA13|Rusia aseguró que sus tropas controlan el 85% de Zaporizhzhia: Ucrania acusó a Moscú de “fab...
+DETALLE13|El jefe del Estado Mayor ruso anunció ante Putin una operación para tomar la ciudad este mes, mientras los mapas independientes sitúan el frente a más de 20 kilómetros y la CIA describe la guerra como un empate estratégico
+FUENTE13|Infobae Mundo
+NOTICIA14|Melconian cuestionó cómo se mide la pobreza en la Argentina: “Es un indicador definitivament...
+DETALLE14|El economista señaló que alguien puede tener déficits en educación, salud, hábitat e infraestructura y quedar por encima de la línea de pobreza por una diferencia mínima
 FUENTE14|La Nacion
-NOTICIA15|Trágica muerte de un empresario argentino en el temporal de Paraguay: se le cayó un vidrio e...
-DETALLE15|Raúl Alfonso Constantino Tutera, de 62 años, era el presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios; ya son 11 las víctimas fatales
+NOTICIA15|Leandro Paredes quedó en medio de una pelea en una panchería en San Martín
+DETALLE15|El capitán de Boca paró a comer con amigos y protagonizó un altercado; en un descargo en redes sociales, atribuyó el conflicto a un grupo de personas que les faltó el respeto
 FUENTE15|La Nacion
-NOTICIA16|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
-DETALLE16|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
+NOTICIA16|Hay alerta naranja y amarilla por tormentas y calor extremo para este miércoles 9 de diciemb...
+DETALLE16|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 27°C
 FUENTE16|La Nacion
-NOTICIA17|Milei v. Salvia: una escandalosa cancelación en democracia
-DETALLE17|El director del Odsa, destinatario de la furia presidencial, era alabado hasta hace poco; vuelve tensarse la relación entre el gobierno y la Iglesia, que siente que se ha cruzado un límite
+NOTICIA17|Trágica muerte de un empresario argentino en el temporal de Paraguay: se le cayó un vidrio e...
+DETALLE17|Raúl Alfonso Constantino Tutera, de 62 años, era el presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios; ya son 11 las víctimas fatales
 FUENTE17|La Nacion
-NOTICIA18|Tres años de Milei: qué nos dicen los números
-DETALLE18|El Gobierno equilibró las cuentas públicas y bajó la inflación, pero la economía está en recesión; el empleo cae, la desinflación se estancó, la pobreza vuelve a subir y los mercados dudan de la capacidad de pago del país
+NOTICIA18|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
+DETALLE18|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
 FUENTE18|La Nacion
-NOTICIA19|Crean en el MIT un microrobot volador que navega con sus propios sensores y computadora a bordo
-DETALLE19|Pesa menos que un clip, tiene cuatro alas impulsadas por músculos artificiales y logró aterrizar con precisión sobre un girasol sin depender de cámaras externas
+NOTICIA19|Milei v. Salvia: una escandalosa cancelación en democracia
+DETALLE19|El director del Odsa, destinatario de la furia presidencial, era alabado hasta hace poco; vuelve tensarse la relación entre el gobierno y la Iglesia, que siente que se ha cruzado un límite
 FUENTE19|La Nacion
-NOTICIA20|Un adolescente de 16 años le dio un botellazo en la cabeza a un hombre que lo acusaba de rob...
-DETALLE20|La enfrentamiento ocurrió en las inmediaciones de un boliche sobre la avenida 7 y terminó con la víctima hospitalizada; el agresor intentó escapar en colectivo, pero fue arrestado por la policía a pocas cuadras
+NOTICIA20|Tres años de Milei: qué nos dicen los números
+DETALLE20|El Gobierno equilibró las cuentas públicas y bajó la inflación, pero la economía está en recesión; el empleo cae, la desinflación se estancó, la pobreza vuelve a subir y los mercados dudan de la capacidad de pago del país
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
