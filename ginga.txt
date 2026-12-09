@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 18:25:38
+ACTUALIZADO|2026-12-09 18:31:07
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Champions League, EN VIVO: el minuto a minuto de los partidos
-DETALLE1|Se cierra la sexta fecha en Europa, la última del año, en una jornada con nueve partidos, siete en simultáneo
+NOTICIA1|Un chico de 18 años murió acuchillado en una pierna tras una pelea en una fiesta organizada ...
+DETALLE1|Ocurrió en el barrio La Carolina, de Florencio Varela; hay siete detenidos
 FUENTE1|La Nacion
-NOTICIA2|Antes de cuestionar a Salvia, el Gobierno utilizó los datos de la UCA sobre pobreza para rei...
-DETALLE2|Milei, Pettovello y Adorni destacaban los informes del Observatorio de la Deuda Social; el giro oficial y las críticas que los propios aliados le destinan al jefe de Estado
+NOTICIA2|Champions League, EN VIVO: el minuto a minuto de los partidos
+DETALLE2|Se cierra la sexta fecha en Europa, la última del año, en una jornada con nueve partidos, siete en simultáneo
 FUENTE2|La Nacion
-NOTICIA3|Un adolescente de 16 años le dio un botellazo en la cabeza a un hombre que lo acusaba de rob...
-DETALLE3|La enfrentamiento ocurrió en las inmediaciones de un boliche sobre la avenida 7 y terminó con la víctima hospitalizada; el agresor intentó escapar en colectivo, pero fue arrestado por la policía a pocas cuadras
+NOTICIA3|Elegido por “mayoría absoluta”: quién es el primer médico que dirigirá una tradicional unive...
+DETALLE3|El oftalmólogo Daniel Horacio Scorsetti asumirá el 1° de marzo el rectorado de la Universidad del Salvador
 FUENTE3|La Nacion
-NOTICIA4|Antes del acto en el BCRA, Milei salió de la Casa Rosada para saludar a los militantes de La...
-DETALLE4|El Presidente les pidió que se movilizaran para celebrar la promulgación de la reforma de la carta orgánica de la autoridad monetaria; Santiago Caputo y Karina Milei también se acercaron
-FUENTE4|La Nacion
-NOTICIA5|Emergencia sobre emergencia: el temporal que golpeó a Paraguay provocó fuertes daños en Form...
-DETALLE5|La tormenta que dejó al menos 11 muertos en el país vecino provocó inundaciones, cortes de luz y heridos en el noreste argentino; la emergencia afectó especialmente a las zonas que ya vivían una situación de crisis por los efectos de El Niño
+NOTICIA4|Elon Musk cuestionó el funcionamiento de las democracias y dijo que una monarquía podría ser...
+DETALLE4|En una entrevista con Tim Pool, el empresario sostuvo que el poder real permanece en manos de la burocracia estatal y planteó que un monarca con capacidad de decisión podría gobernar con mayor eficacia
+FUENTE4|Infobae Mundo
+NOTICIA5|Antes de cuestionar a Salvia, el Gobierno utilizó los datos de la UCA sobre pobreza para rei...
+DETALLE5|Milei, Pettovello y Adorni destacaban los informes del Observatorio de la Deuda Social; el brusco giro oficial y las críticas que los propios aliados le destinan al jefe de Estado
 FUENTE5|La Nacion
-NOTICIA6|Las definiciones de Milei ante periodistas en la previa del acto en el Banco Central: “Vamos...
-DETALLE6|El Presidente respondió preguntas de la prensa y se fotografió con un estandarte de Las Fuerza del Cielo antes del acto que, aseguró, “terminará con la estafa de la política”
+NOTICIA6|Un adolescente de 16 años le dio un botellazo en la cabeza a un hombre que lo acusaba de rob...
+DETALLE6|La enfrentamiento ocurrió en las inmediaciones de un boliche sobre la avenida 7 y terminó con la víctima hospitalizada; el agresor intentó escapar en colectivo, pero fue arrestado por la policía a pocas cuadras
 FUENTE6|La Nacion
-NOTICIA7|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
-DETALLE7|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA7|Antes del acto en el BCRA, Milei salió de la Casa Rosada para saludar a los militantes de La...
+DETALLE7|El Presidente les pidió que se movilizaran para celebrar la promulgación de la reforma de la carta orgánica de la autoridad monetaria; Santiago Caputo y Karina Milei también se acercaron
 FUENTE7|La Nacion
-NOTICIA8|Así es la experiencia de nadar entre la fauna marina en una playa de la Argentina: “Aparecen...
-DETALLE8|Diferentes experiencias para principiantes y buzos certificados en Puerto Pirámides; las propuestas incluyen bautismos submarinos y encuentros con fauna silvestre durante todo el año
+NOTICIA8|Emergencia sobre emergencia: el temporal que golpeó a Paraguay provocó fuertes daños en Form...
+DETALLE8|La tormenta que dejó al menos 11 muertos en el país vecino provocó inundaciones, cortes de luz y heridos en el noreste argentino; la emergencia afectó especialmente a las zonas que ya vivían una situación de crisis por los efectos de El Niño
 FUENTE8|La Nacion
-NOTICIA9|Construían un estadio de cricket en Pakistán y descubrieron una ciudad perdida destruida por...
-DETALLE9|La misión arqueológica italiana excava en Mingora calles y murallas de época kushán; investigadores ya relacionaron la zona con Massaga, la plaza que sitió Alejandro Magno
+NOTICIA9|Las definiciones de Milei ante periodistas en la previa del acto en el Banco Central: “Vamos...
+DETALLE9|El Presidente respondió preguntas de la prensa y se fotografió con un estandarte de Las Fuerza del Cielo antes del acto que, aseguró, “terminará con la estafa de la política”
 FUENTE9|La Nacion
-NOTICIA10|Un chico de 18 años murió acuchillado en una pierna tras una pelea en una fiesta organizada ...
-DETALLE10|Ocurrió en el barrio La Carolina, de Florencio Varela; hay siete detenidos
+NOTICIA10|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
+DETALLE10|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE10|La Nacion
-NOTICIA11|Fibromialgia: qué es, cuáles son sus síntomas y por qué afecta más a las mujeres
-DETALLE11|Jorge Tartaglione detalló en LN+ el impacto del diagnóstico en la vida diaria de las pacientes; señaló que el abordaje de esta patología debe ser multidisciplinario para mejorar la calidad de vida
+NOTICIA11|Así es la experiencia de nadar entre la fauna marina en una playa de la Argentina: “Aparecen...
+DETALLE11|Diferentes experiencias para principiantes y buzos certificados en Puerto Pirámides; las propuestas incluyen bautismos submarinos y encuentros con fauna silvestre durante todo el año
 FUENTE11|La Nacion
-NOTICIA12|Darío Sztajnszrajber explica en detalle para qué sirve la filosofía en la vida cotidiana más...
-DETALLE12|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA12|Construían un estadio de cricket en Pakistán y descubrieron una ciudad perdida destruida por...
+DETALLE12|La misión arqueológica italiana excava en Mingora calles y murallas de época kushán; investigadores ya relacionaron la zona con Massaga, la plaza que sitió Alejandro Magno
 FUENTE12|La Nacion
-NOTICIA13|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
-DETALLE13|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
+NOTICIA13|Fibromialgia: qué es, cuáles son sus síntomas y por qué afecta más a las mujeres
+DETALLE13|Jorge Tartaglione detalló en LN+ el impacto del diagnóstico en la vida diaria de las pacientes; señaló que el abordaje de esta patología debe ser multidisciplinario para mejorar la calidad de vida
 FUENTE13|La Nacion
-NOTICIA14|Un tribunal ruso ratificó la prisión preventiva del periodista japonés Yuki Imai
-DETALLE14|La medida ordena que el corresponsal de Hokkaido Shimbun siga bajo custodia tres meses más, mientras avanza en Moscú una pesquisa por presunto espionaje iniciada tras su captura en Sajalín en octubre
-FUENTE14|Infobae Mundo
-NOTICIA15|Pilar Sordo y la actitud que ayuda a superar cualquier situación incómoda o de crisis: “Mien...
-DETALLE15|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA14|Darío Sztajnszrajber explica en detalle para qué sirve la filosofía en la vida cotidiana más...
+DETALLE14|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+FUENTE14|La Nacion
+NOTICIA15|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
+DETALLE15|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
 FUENTE15|La Nacion
-NOTICIA16|Botox, de “veneno” a remedio: cuáles son los usos medicinales que tiene la sustancia y en qu...
-DETALLE16|Jorge Tartaglione, médico, advirtió en LN+ sobre los riesgos de los procedimientos clandestinos y falsificados de la toxina botulínica; enumeró los casos en los que se recomienda utilizar
-FUENTE16|La Nacion
-NOTICIA17|Qué hacer para transitar diciembre con menos estrés pese al cansancio acumulado, según un es...
-DETALLE17|En medio de fin de año y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
+NOTICIA16|Un tribunal ruso ratificó la prisión preventiva del periodista japonés Yuki Imai
+DETALLE16|La medida ordena que el corresponsal de Hokkaido Shimbun siga bajo custodia tres meses más, mientras avanza en Moscú una pesquisa por presunto espionaje iniciada tras su captura en Sajalín en octubre
+FUENTE16|Infobae Mundo
+NOTICIA17|Pilar Sordo y la actitud que ayuda a superar cualquier situación incómoda o de crisis: “Mien...
+DETALLE17|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE17|La Nacion
-NOTICIA18|Anticipan tormentas en AMBA para la madrugada y lanzan alerta amarilla, según el último repo...
-DETALLE18|La mayor probabilidad de precipitaciones se concentra en la noche del miércoles; el jueves comenzará con ráfagas de hasta 59 km/h y una mejora progresiva durante el día
+NOTICIA18|Botox, de “veneno” a remedio: cuáles son los usos medicinales que tiene la sustancia y en qu...
+DETALLE18|Jorge Tartaglione, médico, advirtió en LN+ sobre los riesgos de los procedimientos clandestinos y falsificados de la toxina botulínica; enumeró los casos en los que se recomienda utilizar
 FUENTE18|La Nacion
-NOTICIA19|A qué hora llegan las tormentas a Buenos Aires hoy, miércoles 9 de diciembre
-DETALLE19|El SMN anticipa un aumento de la inestabilidad durante la segunda parte del día; las precipitaciones podrían continuar hasta la madrugada del jueves, cuando también se esperan ráfagas intensas
+NOTICIA19|Qué hacer para transitar diciembre con menos estrés pese al cansancio acumulado, según un es...
+DETALLE19|En medio de fin de año y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
 FUENTE19|La Nacion
-NOTICIA20|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE20|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA20|Anticipan tormentas en AMBA para la madrugada y lanzan alerta amarilla, según el último repo...
+DETALLE20|La mayor probabilidad de precipitaciones se concentra en la noche del miércoles; el jueves comenzará con ráfagas de hasta 59 km/h y una mejora progresiva durante el día
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
