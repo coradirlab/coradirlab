@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 17:01:19
+ACTUALIZADO|2026-12-09 17:05:36
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Remate online: se venden camionetas y otros vehículos de importantes empresas
-DETALLE1|Monasterio Tattersall Activos realizará el 15 de diciembre una subasta de equipos de John Deere, Caterpillar, Volvo, JCB, Pauny y Toyota, entre otras marcas; habrá activos de Ledesma, Fondomonte, Horizonte Norte y Saint-Gobain
+NOTICIA1|Qué provocó el devastador temporal en Paraguay y por qué no pudieron prever su impacto
+DETALLE1|El director de Meteorología descartó que se tratara de un tornado y atribuyó la falta de precisión de las alertas a limitaciones tecnológicas; el saldo de víctimas fatales ascendió a 11
 FUENTE1|La Nacion
-NOTICIA2|Ariel Merino, odontólogo: “Lo que ocurre en la boca no se queda ahí; las bacterias pueden vi...
-DETALLE2|En diálogo con LA NACION, el especialista detalló diez claves para entender cómo la salud bucal impacta en el sistema inmune, el corazón y la expectativa de vida
+NOTICIA2|Champions League, EN VIVO: el minuto a minuto de los partidos
+DETALLE2|Se cierra la sexta fecha en Europa, la última del año, en una jornada con nueve partidos, siete en simultáneo
 FUENTE2|La Nacion
-NOTICIA3|La Reserva Federal desafía a Trump y sube los tipos de interés por segunda vez en el año
-DETALLE3|En una decisión por unanimidad, aumentaron a un rango de entre el 4% y 4,25% pese al inusual mail del mandatario para que los baje; la medida puede tener repercusiones globales
+NOTICIA3|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
+DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Melconian cuestionó cómo se mide la pobreza en la Argentina: “Es un indicador definitivament...
-DETALLE4|El economista señaló que alguien puede tener déficits en educación, salud, hábitat e infraestructura y quedar por encima de la línea de pobreza por una diferencia mínima
+NOTICIA4|Criticó a Messi en el Mundial y ahora jugarán juntos en la despedida de Carlos Tévez: “Lo si...
+DETALLE4|Patrice Evra estará en el último partido de Apache en La Bombonera; los agravios a La Pulga durante la Copa del Mundo
 FUENTE4|La Nacion
-NOTICIA5|Leandro Paredes quedó en medio de una pelea en una panchería en San Martín
-DETALLE5|El capitán de Boca paró a comer con amigos y protagonizó un altercado; en un descargo en redes sociales, atribuyó el conflicto a un grupo de personas que les faltó el respeto
+NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE5|La divisa oficial se comercializa a $1650 para la venta en el Banco Nación, mientras que el dólar informal opera a $1675 para la misma operación; qué decisión tomó la FED
 FUENTE5|La Nacion
-NOTICIA6|Hay alerta naranja y amarilla por tormentas y calor extremo para este miércoles 9 de diciemb...
-DETALLE6|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 27°C
-FUENTE6|La Nacion
-NOTICIA7|Trágica muerte de un empresario argentino en el temporal de Paraguay: se le cayó un vidrio e...
-DETALLE7|Raúl Alfonso Constantino Tutera, de 62 años, era el presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios; ya son 11 las víctimas fatales
+NOTICIA6|La Policía Antiterrorista retiró las acciones contra cuatro detenidos cerca de la base RAF F...
+DETALLE6|La pesquisa concluyó que no había pruebas suficientes para establecer que los liberados conocían una supuesta colaboración con los servicios de inteligencia iraníes, tras el abandono de tres furgonetas con gasolina
+FUENTE6|Infobae Mundo
+NOTICIA7|La Reserva Federal desafía a Trump y sube los tipos de interés por segunda vez en el año
+DETALLE7|En una decisión por unanimidad, aumentaron a un rango de entre el 4% y 4,25% pese al inusual mail del mandatario para que los baje; la medida puede tener repercusiones globales
 FUENTE7|La Nacion
-NOTICIA8|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
-DETALLE8|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
+NOTICIA8|Remate online: se venden camionetas y otros vehículos de importantes empresas
+DETALLE8|Monasterio Tattersall Activos realizará el 15 de diciembre una subasta de equipos de John Deere, Caterpillar, Volvo, JCB, Pauny y Toyota, entre otras marcas; habrá activos de Ledesma, Fondomonte, Horizonte Norte y Saint-Gobain
 FUENTE8|La Nacion
-NOTICIA9|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE9|La divisa oficial se comercializa a $1650 para la venta, mientras que el dólar informal opera a $1675 para la misma operación
+NOTICIA9|Ariel Merino, odontólogo: “Lo que ocurre en la boca no se queda ahí; las bacterias pueden vi...
+DETALLE9|En diálogo con LA NACION, el especialista detalló diez claves para entender cómo la salud bucal impacta en el sistema inmune, el corazón y la expectativa de vida
 FUENTE9|La Nacion
-NOTICIA10|Darío Sztajnszrajber explica en detalle para qué sirve la filosofía en la vida cotidiana más...
-DETALLE10|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA10|Melconian cuestionó cómo se mide la pobreza en la Argentina: “Es un indicador definitivament...
+DETALLE10|El economista señaló que alguien puede tener déficits en educación, salud, hábitat e infraestructura y quedar por encima de la línea de pobreza por una diferencia mínima
 FUENTE10|La Nacion
-NOTICIA11|Pilar Sordo y la actitud que ayuda a superar cualquier situación incómoda o de crisis: “Mien...
-DETALLE11|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA11|Leandro Paredes quedó en medio de una pelea en una panchería en San Martín
+DETALLE11|El capitán de Boca paró a comer con amigos y protagonizó un altercado; en un descargo en redes sociales, atribuyó el conflicto a un grupo de personas que les faltó el respeto
 FUENTE11|La Nacion
-NOTICIA12|Botox, de “veneno” a remedio: cuáles son los usos medicinales que tiene la sustancia y en qu...
-DETALLE12|Jorge Tartaglione, médico, advirtió en LN+ sobre los riesgos de los procedimientos clandestinos y falsificados de la toxina botulínica; enumeró los casos en los que se recomienda utilizar
+NOTICIA12|Hay alerta naranja y amarilla por tormentas y calor extremo para este miércoles 9 de diciemb...
+DETALLE12|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 27°C
 FUENTE12|La Nacion
-NOTICIA13|Qué hacer para transitar diciembre con menos estrés pese al cansancio acumulado, según un es...
-DETALLE13|En medio de fin de año y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
+NOTICIA13|Trágica muerte de un empresario argentino en el temporal de Paraguay: se le cayó un vidrio e...
+DETALLE13|Raúl Alfonso Constantino Tutera, de 62 años, era el presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios; ya son 11 las víctimas fatales
 FUENTE13|La Nacion
-NOTICIA14|Anticipan tormentas en AMBA para la madrugada y lanzan alerta amarilla, según el último repo...
-DETALLE14|La mayor probabilidad de precipitaciones se concentra en la noche del miércoles; el jueves comenzará con ráfagas de hasta 59 km/h y una mejora progresiva durante el día
+NOTICIA14|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
+DETALLE14|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
 FUENTE14|La Nacion
-NOTICIA15|A qué hora llegan las tormentas a Buenos Aires hoy, miércoles 9 de diciembre
-DETALLE15|El SMN anticipa un aumento de la inestabilidad durante la segunda parte del día; las precipitaciones podrían continuar hasta la madrugada del jueves, cuando también se esperan ráfagas intensas
+NOTICIA15|Darío Sztajnszrajber explica en detalle para qué sirve la filosofía en la vida cotidiana más...
+DETALLE15|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE15|La Nacion
-NOTICIA16|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
-DETALLE16|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
+NOTICIA16|Pilar Sordo y la actitud que ayuda a superar cualquier situación incómoda o de crisis: “Mien...
+DETALLE16|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE16|La Nacion
-NOTICIA17|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE17|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA17|Botox, de “veneno” a remedio: cuáles son los usos medicinales que tiene la sustancia y en qu...
+DETALLE17|Jorge Tartaglione, médico, advirtió en LN+ sobre los riesgos de los procedimientos clandestinos y falsificados de la toxina botulínica; enumeró los casos en los que se recomienda utilizar
 FUENTE17|La Nacion
-NOTICIA18|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
-DETALLE18|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA18|Qué hacer para transitar diciembre con menos estrés pese al cansancio acumulado, según un es...
+DETALLE18|En medio de fin de año y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
 FUENTE18|La Nacion
-NOTICIA19|Qué se sabe de Raúl Alfonso Constantino Tutera, el empresario argentino que murió durante el...
-DETALLE19|Tenía 62 años, era ingeniero civil y presidía la Cámara Paraguaya de Desarrolladores Inmobiliarios; un ventanal se desprendió en su departamento de Asunción mientras estaba con su familia
+NOTICIA19|Anticipan tormentas en AMBA para la madrugada y lanzan alerta amarilla, según el último repo...
+DETALLE19|La mayor probabilidad de precipitaciones se concentra en la noche del miércoles; el jueves comenzará con ráfagas de hasta 59 km/h y una mejora progresiva durante el día
 FUENTE19|La Nacion
-NOTICIA20|Champions League, EN VIVO: el minuto a minuto de los partidos
-DETALLE20|Se cierra la sexta fecha en Europa, la última del año, en una jornada con nueve partidos, siete en simultáneo
+NOTICIA20|A qué hora llegan las tormentas a Buenos Aires hoy, miércoles 9 de diciembre
+DETALLE20|El SMN anticipa un aumento de la inestabilidad durante la segunda parte del día; las precipitaciones podrían continuar hasta la madrugada del jueves, cuando también se esperan ráfagas intensas
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
