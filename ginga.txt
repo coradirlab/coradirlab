@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 19:45:47
+ACTUALIZADO|2026-12-09 19:50:49
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Las bajas civiles en Ucrania alcanzan el nivel más alto desde la invasión de 2022
-DETALLE1|El informe de Naciones Unidas contabilizó 2.087 muertos y 12.390 lesionados en áreas bajo control gubernamental entre junio y noviembre, un alza interanual del 76% vinculada a la escalada aérea de Moscú
-FUENTE1|Infobae Mundo
-NOTICIA2|Son exrugbiers y crearon una herramienta para prevenir el abandono deportivo juvenil: “Es mu...
-DETALLE2|Mariano Noceti y Federico Díaz desarrollaron ArgoMethod para decodificar las necesidades de los atletas jóvenes; según revelaron a LA NACION, el sistema busca reducir la tasa de deserción que alcanza al 70% antes de los 13 años
-FUENTE2|La Nacion
-NOTICIA3|Monitor en tiempo real del avance de El Niño en plena alerta naranja
-DETALLE3|
+NOTICIA1|Las perlitas del acto de Milei en el Banco Central: del pogo entre los funcionarios al “look...
+DETALLE1|El Presidente retiró un cartel de la entrada de la entidad monetaria, entonó cánticos con militantes libertarios y cuestionó al kirchnerismo durante su discurso
+FUENTE1|La Nacion
+NOTICIA2|Rusia aseguró que sus tropas controlan el 85% de Zaporizhzhia: Ucrania acusó a Moscú de fabr...
+DETALLE2|El jefe del Estado Mayor ruso anunció ante Putin una operación para tomar la ciudad este mes, mientras los mapas independientes sitúan el frente a más de 20 kilómetros y la CIA describe la guerra como un empate estratégico
+FUENTE2|Infobae Mundo
+NOTICIA3|Milei quitó la placa del ingreso al BCRA y apuntó contra el kirchnerismo: “Le ponemos un cep...
+DETALLE3|Bajo la lluvia, el Presidente encabezó un acto para celebrar la reforma de la carta orgánica de la autoridad monetaria; eufórico, hizo pogo con sus ministros y cantó con la militancia libertaria
 FUENTE3|La Nacion
-NOTICIA4|Melconian cuestionó cómo se mide la pobreza en la Argentina: “Es un indicador definitivament...
-DETALLE4|El economista señaló que alguien puede tener déficits en educación, salud, hábitat e infraestructura y quedar por encima de la línea de pobreza por una diferencia mínima
-FUENTE4|La Nacion
-NOTICIA5|Leandro Paredes quedó en medio de una pelea en una panchería en San Martín
-DETALLE5|El capitán de Boca paró a comer con amigos y protagonizó un altercado; en un descargo en redes sociales, atribuyó el conflicto a un grupo de personas que les faltó el respeto
+NOTICIA4|Las bajas civiles en Ucrania alcanzan el nivel más alto desde la invasión de 2022
+DETALLE4|El informe de Naciones Unidas contabilizó 2.087 muertos y 12.390 lesionados en áreas bajo control gubernamental entre junio y noviembre, un alza interanual del 76% vinculada a la escalada aérea de Moscú
+FUENTE4|Infobae Mundo
+NOTICIA5|Son exrugbiers y crearon una herramienta para prevenir el abandono deportivo juvenil: “Es mu...
+DETALLE5|Mariano Noceti y Federico Díaz desarrollaron ArgoMethod para decodificar las necesidades de los atletas jóvenes; según revelaron a LA NACION, el sistema busca reducir la tasa de deserción que alcanza al 70% antes de los 13 años
 FUENTE5|La Nacion
-NOTICIA6|Hay alerta naranja y amarilla por tormentas y calor extremo para este miércoles 9 de diciemb...
-DETALLE6|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 27°C
+NOTICIA6|Monitor en tiempo real del avance de El Niño en plena alerta naranja
+DETALLE6|
 FUENTE6|La Nacion
-NOTICIA7|Trágica muerte de un empresario argentino en el temporal de Paraguay: se le cayó un vidrio e...
-DETALLE7|Raúl Alfonso Constantino Tutera, de 62 años, era el presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios; ya son 11 las víctimas fatales
+NOTICIA7|Melconian cuestionó cómo se mide la pobreza en la Argentina: “Es un indicador definitivament...
+DETALLE7|El economista señaló que alguien puede tener déficits en educación, salud, hábitat e infraestructura y quedar por encima de la línea de pobreza por una diferencia mínima
 FUENTE7|La Nacion
-NOTICIA8|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
-DETALLE8|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
+NOTICIA8|Leandro Paredes quedó en medio de una pelea en una panchería en San Martín
+DETALLE8|El capitán de Boca paró a comer con amigos y protagonizó un altercado; en un descargo en redes sociales, atribuyó el conflicto a un grupo de personas que les faltó el respeto
 FUENTE8|La Nacion
-NOTICIA9|Seguirán presos los sospechosos de haber colaborado con la fuga del exterrorista italiano Le...
-DETALLE9|La decisión fue tomada por mayoría por la Sala II de la Cámara Criminal y Correccional Federal; una de las detenidas es la esposa del prófugo
+NOTICIA9|Hay alerta naranja y amarilla por tormentas y calor extremo para este miércoles 9 de diciemb...
+DETALLE9|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 27°C
 FUENTE9|La Nacion
-NOTICIA10|Las perlitas del acto de Milei en el Banco Central: del pogo entre los funcionarios al “look...
-DETALLE10|El Presidente retiró un cartel de la entrada de la entidad monetaria, entonó cánticos con militantes libertarios y cuestionó al kirchnerismo durante su discurso
+NOTICIA10|Trágica muerte de un empresario argentino en el temporal de Paraguay: se le cayó un vidrio e...
+DETALLE10|Raúl Alfonso Constantino Tutera, de 62 años, era el presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios; ya son 11 las víctimas fatales
 FUENTE10|La Nacion
-NOTICIA11|Milei quitó la placa del ingreso al BCRA y apuntó contra el kirchnerismo: “Le ponemos un cep...
-DETALLE11|Bajo la lluvia, el Presidente encabezó un acto para celebrar la reforma de la carta orgánica de la autoridad monetaria; eufórico, hizo pogo con sus ministros y cantó con la militancia libertaria
+NOTICIA11|Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Ca...
+DETALLE11|Su paradero era desconocido hace una semana, luego de que partiera de una cabaña en la ciudad hacia el cerro Calafate, situado detrás del casco urbano
 FUENTE11|La Nacion
-NOTICIA12|“Hallazgo central”: pata de gallina le pelea el primer puesto al sorgo de Alepo en un rankin...
-DETALLE12|Según un relevamiento, es la gramínea que más asesores identificaron como principal problema en soja; los especialistas advierten sobre el riesgo de generar resistencia por el uso reiterado de un mismo grupo de herbicidas
+NOTICIA12|Seguirán presos los sospechosos de haber colaborado con la fuga del exterrorista italiano Le...
+DETALLE12|La decisión fue tomada por mayoría por la Sala II de la Cámara Criminal y Correccional Federal; una de las detenidas es la esposa del prófugo
 FUENTE12|La Nacion
-NOTICIA13|El Niño: trasladaron 482 bovinos de cinco familias productoras en Formosa
-DETALLE13|Los operativos se realizaron en las islas Guayacantí y La Punta, en la zona de Banco Payaguá; para este miércoles está prevista la salida de hacienda de otras dos familias
+NOTICIA13|“Hallazgo central”: pata de gallina le pelea el primer puesto al sorgo de Alepo en un rankin...
+DETALLE13|Según un relevamiento, es la gramínea que más asesores identificaron como principal problema en soja; los especialistas advierten sobre el riesgo de generar resistencia por el uso reiterado de un mismo grupo de herbicidas
 FUENTE13|La Nacion
-NOTICIA14|Sorpresa con El Niño: anticipan dos semanas con temperaturas sofocantes y fuertes contrastes...
-DETALLE14|Según la Bolsa de Cereales de Buenos Aires, las precipitaciones más abundantes se concentrarán en el norte y sectores del oeste del área agrícola; se esperan hasta 45°C en el norte
+NOTICIA14|El Niño: trasladaron 482 bovinos de cinco familias productoras en Formosa
+DETALLE14|Los operativos se realizaron en las islas Guayacantí y La Punta, en la zona de Banco Payaguá; para este miércoles está prevista la salida de hacienda de otras dos familias
 FUENTE14|La Nacion
-NOTICIA15|“Un Kuitca desconocido”: el Moderno exhibirá un millar de obras del artista
-DETALLE15|Desde el 8 de mayo próximo, la primera retrospectiva de sus dibujos y su obra gráfica ocupará durante casi un año las salas principales de la sede del museo en San Telmo
+NOTICIA15|Sorpresa con El Niño: anticipan dos semanas con temperaturas sofocantes y fuertes contrastes...
+DETALLE15|Según la Bolsa de Cereales de Buenos Aires, las precipitaciones más abundantes se concentrarán en el norte y sectores del oeste del área agrícola; se esperan hasta 45°C en el norte
 FUENTE15|La Nacion
-NOTICIA16|Champions League: Real Madrid venció a Arsenal en un partidazo de seis goles y Liverpool suf...
-DETALLE16|Se cerró la sexta fecha en Europa, la última del año, en una jornada con varios argentinos protagonistas
+NOTICIA16|“Un Kuitca desconocido”: el Moderno exhibirá un millar de obras del artista
+DETALLE16|Desde el 8 de mayo próximo, la primera retrospectiva de sus dibujos y su obra gráfica ocupará durante casi un año las salas principales de la sede del museo en San Telmo
 FUENTE16|La Nacion
-NOTICIA17|Elon Musk cuestionó el funcionamiento de las democracias y dijo que una monarquía podría ser...
-DETALLE17|En una entrevista con Tim Pool, el empresario sostuvo que el poder real permanece en manos de la burocracia estatal y planteó que un monarca con capacidad de decisión podría gobernar con mayor eficacia
-FUENTE17|Infobae Mundo
-NOTICIA18|US$1000 millones en juego: se abrió una polémica por la primera cuota para el langostino
-DETALLE18|El Gobierno dio los primeros pasos para asignar cuotas de captura; la iniciativa abrió una discusión sobre los criterios de reparto
-FUENTE18|La Nacion
-NOTICIA19|Séneca, filósofo romano: “Sufrimos más a menudo en la imaginación que en la realidad”
-DETALLE19|Hace casi dos mil años, el pensador estoico advirtió en sus Cartas a Lucilio sobre el desgaste emocional de anticipar problemas que todavía no ocurrieron y dejó claves vigentes para frenar la ansiedad cotidiana
+NOTICIA17|Champions League: Real Madrid venció a Arsenal en un partidazo de seis goles y Liverpool suf...
+DETALLE17|Se cerró la sexta fecha en Europa, la última del año, en una jornada con varios argentinos protagonistas
+FUENTE17|La Nacion
+NOTICIA18|Elon Musk cuestionó el funcionamiento de las democracias y dijo que una monarquía podría ser...
+DETALLE18|En una entrevista con Tim Pool, el empresario sostuvo que el poder real permanece en manos de la burocracia estatal y planteó que un monarca con capacidad de decisión podría gobernar con mayor eficacia
+FUENTE18|Infobae Mundo
+NOTICIA19|US$1000 millones en juego: se abrió una polémica por la primera cuota para el langostino
+DETALLE19|El Gobierno dio los primeros pasos para asignar cuotas de captura; la iniciativa abrió una discusión sobre los criterios de reparto
 FUENTE19|La Nacion
-NOTICIA20|Los detalles de la megainversión de US$8700 millones en cobre que fue presentada hoy en la C...
-DETALLE20|El CEO de Vicuña se reunió con Milei; en 2027 se invertirán unos US$2000 millones para empezar a construir una mina a más de 3700 metros de altura, cuyo concentrado saldrá por Chile
+NOTICIA20|Séneca, filósofo romano: “Sufrimos más a menudo en la imaginación que en la realidad”
+DETALLE20|Hace casi dos mil años, el pensador estoico advirtió en sus Cartas a Lucilio sobre el desgaste emocional de anticipar problemas que todavía no ocurrieron y dejó claves vigentes para frenar la ansiedad cotidiana
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
