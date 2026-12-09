@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 18:55:38
+ACTUALIZADO|2026-12-09 19:01:17
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Flavio Mendoza reveló que sufre un extraño problema de salud y habló de que aún busca un dia...
-DETALLE1|El coreógrafo contó que sufre intensos dolores musculares y que los médicos investigan si padece el síndrome de la persona rígida, la misma afección que tiene Céline Dion
+NOTICIA1|Champions League, EN VIVO: el minuto a minuto de los partidos
+DETALLE1|Se cierra la sexta fecha en Europa, la última del año, en una jornada con nueve partidos, siete en simultáneo
 FUENTE1|La Nacion
-NOTICIA2|Champions League, EN VIVO: el minuto a minuto de los partidos
-DETALLE2|Se cierra la sexta fecha en Europa, la última del año, en una jornada con nueve partidos, siete en simultáneo
+NOTICIA2|¿Adelanto del verano? Inesperado boom de viajes a un país vecino durante el fin de semana XL...
+DETALLE2|Pese a la caída de los desplazamientos este 2026, los mendocinos aprovecharon el feriado para cruzar a Chile a hacer compras navideñas y disfrutar unos días de descanso
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei encabeza un acto para celebrar la reforma de la carta orgánica del BCRA
-DETALLE3|El Presidente sacó la inscripción que está instalada en el hall del edificio donde funciona la autoridad monetaria; asisten la juventud libertaria y el sector de la militancia que responde a Santiago Caputo
+NOTICIA3|El ex NBA Malik Beasley se declaró culpable de alterar su juego por apuestas
+DETALLE3|Reconoció que atenuó su rendimiento a cambio de beneficios económicos; “Sabía que lo que estaba haciendo estaba mal”
 FUENTE3|La Nacion
-NOTICIA4|¿Adelanto del verano? Inesperado boom de viajes a un país vecino durante el fin de semana XL...
-DETALLE4|Pese a la caída de los desplazamientos este 2026, los mendocinos aprovecharon el feriado para cruzar a Chile a hacer compras navideñas y disfrutar unos días de descanso
+NOTICIA4|Felisa González, 102 años: “Desayuno leche con galletas María todos los días”
+DETALLE4|Vive y trabaja en el campo desde que tiene uso de razón; su vida transcurre entre la familia y lo que aporta la tierra, fundamentos que según ella la mantienen con vitalidad
 FUENTE4|La Nacion
-NOTICIA5|Crisis energética en las Islas Vírgenes de EE.UU.: apagones diarios, protestas y reclamos a ...
-DETALLE5|Los cortes de electricidad afectan a miles de habitantes, obligan a cerrar escuelas y comercios y ponen en riesgo la atención sanitaria justo cuando arranca la temporada alta de turismo; en enero cambia el gobierno
+NOTICIA5|Flavio Mendoza reveló que sufre un extraño problema de salud y habló de que aún busca un dia...
+DETALLE5|El coreógrafo contó que sufre intensos dolores musculares y que los médicos investigan si padece el síndrome de la persona rígida, la misma afección que tiene Céline Dion
 FUENTE5|La Nacion
-NOTICIA6|El Gobierno aclaró que activará “por tramos” el swap con China, en caso de ser necesario
-DETALLE6|El secretario de Finanzas, Federico Furiase, explicó que el acuerdo de monedas serviría de respaldo si el Tesoro no consigue colocar deuda en el mercado local en 2027; el uso gradual permitirá limitar el costo financiero
+NOTICIA6|Milei quitó la placa del ingreso al BCRA y apuntó contra el kirchnerismo: “Le ponemos un cep...
+DETALLE6|El Presidente encabeza un acto para celebrar la reforma de la carta orgánica de la autoridad monetaria; asisten la juventud libertaria y el sector de la militancia que responde a Santiago Caputo
 FUENTE6|La Nacion
-NOTICIA7|La Reserva Federal desafía a Trump y sube los tipos de interés por segunda vez en el año
-DETALLE7|En una decisión por unanimidad, aumentaron a un rango de entre el 4% y 4,25% pese al inusual mail del mandatario para que los baje; la medida puede tener repercusiones globales
+NOTICIA7|Crisis energética en las Islas Vírgenes de EE.UU.: apagones diarios, protestas y reclamos a ...
+DETALLE7|Los cortes de electricidad afectan a miles de habitantes, obligan a cerrar escuelas y comercios y ponen en riesgo la atención sanitaria justo cuando arranca la temporada alta de turismo; en enero cambia el gobierno
 FUENTE7|La Nacion
-NOTICIA8|Ofrece US$10 millones: un grupo inversor propone reactivar una maderera de Celulosa Argentin...
-DETALLE8|La firma Grandis presentó un plan ante la Justicia para explotar durante dos años el complejo industrial correntino de Forestadora Tapebicuá, que había solicitado su propia quiebra
+NOTICIA8|El Gobierno aclaró que activará “por tramos” el swap con China, en caso de ser necesario
+DETALLE8|El secretario de Finanzas, Federico Furiase, explicó que el acuerdo de monedas serviría de respaldo si el Tesoro no consigue colocar deuda en el mercado local en 2027; el uso gradual permitirá limitar el costo financiero
 FUENTE8|La Nacion
-NOTICIA9|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
-DETALLE9|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA9|La Reserva Federal desafía a Trump y sube los tipos de interés por segunda vez en el año
+DETALLE9|En una decisión por unanimidad, aumentaron a un rango de entre el 4% y 4,25% pese al inusual mail del mandatario para que los baje; la medida puede tener repercusiones globales
 FUENTE9|La Nacion
-NOTICIA10|El Gobierno ofreció $9,3 billones a las universidades, pero los rectores lo rechazaron y pod...
-DETALLE10|El Consejo Interuniversitario consideró “insuficiente” la propuesta oficial y exigió que se cumplan los $11 billones contemplados en la ley de financiamiento votada por el Congreso
+NOTICIA10|Ofrece US$10 millones: un grupo inversor propone reactivar una maderera de Celulosa Argentin...
+DETALLE10|La firma Grandis presentó un plan ante la Justicia para explotar durante dos años el complejo industrial correntino de Forestadora Tapebicuá, que había solicitado su propia quiebra
 FUENTE10|La Nacion
-NOTICIA11|Negocio de US$1000 millones: se abrió una polémica por la primera cuota para el langostino
-DETALLE11|El Gobierno dio los primeros pasos para asignar cuotas de captura; la iniciativa abrió una discusión sobre los criterios de reparto
+NOTICIA11|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
+DETALLE11|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE11|La Nacion
-NOTICIA12|Sobreseyeron a los activistas de Greenpeace que saltaron las rejas del Congreso por una prot...
-DETALLE12|La Sala II de la Cámara Federal revocó los procesamientos por violación de domicilio y desobediencia; “Implicó un ingreso no autorizado, pero de ningún modo un delito”, consideró uno de los camaristas
+NOTICIA12|El Gobierno ofreció $9,3 billones a las universidades, pero los rectores lo rechazaron y pod...
+DETALLE12|El Consejo Interuniversitario consideró “insuficiente” la propuesta oficial y exigió que se cumplan los $11 billones contemplados en la ley de financiamiento votada por el Congreso
 FUENTE12|La Nacion
-NOTICIA13|Navidad en simples pasos: cómo preparar una deliciosa lengua a la vinagreta y sorprender a t...
-DETALLE13|Esta receta es capaz de enamorar a los paladares más exigentes; aprendé cómo hacer el proceso sin cometer errores con ingredientes accesibles y en poco tiempo
+NOTICIA13|Negocio de US$1000 millones: se abrió una polémica por la primera cuota para el langostino
+DETALLE13|El Gobierno dio los primeros pasos para asignar cuotas de captura; la iniciativa abrió una discusión sobre los criterios de reparto
 FUENTE13|La Nacion
-NOTICIA14|Ingrid Grudke, enamorada otra vez: cómo conoció a su nuevo novio, el primer viaje juntos y s...
-DETALLE14|Desde Miami, la modelo habló con LA NACION sobre su presente sentimental, las consecuencias económicas de su separación y sus nuevos proyectos
+NOTICIA14|Sobreseyeron a los activistas de Greenpeace que saltaron las rejas del Congreso por una prot...
+DETALLE14|La Sala II de la Cámara Federal revocó los procesamientos por violación de domicilio y desobediencia; “Implicó un ingreso no autorizado, pero de ningún modo un delito”, consideró uno de los camaristas
 FUENTE14|La Nacion
-NOTICIA15|Al menos 11 muertos por un fuerte temporal en Paraguay: calles bloqueadas y cortes de luz en...
-DETALLE15|En la capital del país se registraron ráfagas de hasta 120 kilómetros por hora; más de 10 localidades se mantienen bajo alerta meteorológica
+NOTICIA15|Navidad en simples pasos: cómo preparar una deliciosa lengua a la vinagreta y sorprender a t...
+DETALLE15|Esta receta es capaz de enamorar a los paladares más exigentes; aprendé cómo hacer el proceso sin cometer errores con ingredientes accesibles y en poco tiempo
 FUENTE15|La Nacion
-NOTICIA16|Silver Fox, el grupo que surgió en China y amplía sus ataques con IA hacia América Latina
-DETALLE16|Los atacantes aprovechan vulnerabilidades de dominios confiables y preparan programas que intentan desactivar antivirus o elevar privilegios
-FUENTE16|Infobae Mundo
-NOTICIA17|Dólar más fuerte y crédito más caro: las consecuencias de la decisión de la Fed para la Arge...
-DETALLE17|Los analistas consideran que habrá un impacto acotado en lo inmediato, pero advierten sobre las dificultades que puede generar un escenario internacional más restrictivo
+NOTICIA16|Ingrid Grudke, enamorada otra vez: cómo conoció a su nuevo novio, el primer viaje juntos y s...
+DETALLE16|Desde Miami, la modelo habló con LA NACION sobre su presente sentimental, las consecuencias económicas de su separación y sus nuevos proyectos
+FUENTE16|La Nacion
+NOTICIA17|Al menos 11 muertos por un fuerte temporal en Paraguay: calles bloqueadas y cortes de luz en...
+DETALLE17|En la capital del país se registraron ráfagas de hasta 120 kilómetros por hora; más de 10 localidades se mantienen bajo alerta meteorológica
 FUENTE17|La Nacion
-NOTICIA18|Axel Werner, el arquero de los once clubes en diez años descubrió que su lugar en el mundo e...
-DETALLE18|Con actuaciones destacadas en partidos límites, el rafaelino se adueñó del puesto y disfruta de su segundo ciclo con los canallas; el rol de Di María
-FUENTE18|La Nacion
-NOTICIA19|Mercosur: la oportunidad para algo más que un “service”
-DETALLE19|La tensa relación entre los presidentes de la Argentina y Brasil puede ser vista como una posibilidad de revisar lo que ocurre con el acuerdo comercial que nació en 1991
+NOTICIA18|Silver Fox, el grupo que surgió en China y amplía sus ataques con IA hacia América Latina
+DETALLE18|Los atacantes aprovechan vulnerabilidades de dominios confiables y preparan programas que intentan desactivar antivirus o elevar privilegios
+FUENTE18|Infobae Mundo
+NOTICIA19|Dólar más fuerte y crédito más caro: las consecuencias de la decisión de la Fed para la Arge...
+DETALLE19|Los analistas consideran que habrá un impacto acotado en lo inmediato, pero advierten sobre las dificultades que puede generar un escenario internacional más restrictivo
 FUENTE19|La Nacion
-NOTICIA20|Atraparon en pleno viaje por la Argentina a dos hermanos que mataron a un estudiante univers...
-DETALLE20|Johnny Alan Ñanco Pérez y Camilo Anyell Ñanco Pérez fueron arrestados en Choele Choel, Río Negro; huían de la capital trasandina y habían ingresado al país a través del paso Batea Mahuida, en Neuquén
+NOTICIA20|Axel Werner, el arquero de los once clubes en diez años descubrió que su lugar en el mundo e...
+DETALLE20|Con actuaciones destacadas en partidos límites, el rafaelino se adueñó del puesto y disfruta de su segundo ciclo con los canallas; el rol de Di María
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
