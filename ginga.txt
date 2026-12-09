@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 09:01:21
+ACTUALIZADO|2026-12-09 09:05:36
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Qué se sabe sobre la muerte de Vitico, el emblemático bajista de Riff
-DETALLE1|El legendario músico falleció el martes 8 de diciembre a los 78 años de edad
+NOTICIA1|MasterChef Celebrity: la “confusión” de Grego Roselló que enojó a Wanda Nara
+DETALLE1|Este martes, en la noche de última chance, los concursantes debieron preparar galletitas navideñas
 FUENTE1|La Nacion
-NOTICIA2|El polémico mensaje de Sebastián Villa para Leandro Paredes por su pelea en la panchería: “L...
-DETALLE2|El futbolista colombiano defendió a su compañero en las redes con un mensaje subido de tono; horas más tarde eliminó el posteo
-FUENTE2|La Nacion
-NOTICIA3|ATE amenaza con un paro de 15 días en 24 aeropuertos del país
-DETALLE3|La organización apuntó al Gobierno por “bajos salarios y malas condiciones”; sólo se garantizarán viajes sanitarios, humanitarios, traslado de órganos y oficiales
+NOTICIA2|Un tigre tiene en vilo a la India: se escapó de un zoológico, no lo pueden encontrar, desple...
+DETALLE2|Las autoridades encomendaron la misión de hallarlo a comandos de la Guardia de Seguridad Nacional, elefantes entrenados y drones térmicos en un bosque de 92 hectáreas. Piden no salir a la calle en la región
+FUENTE2|Infobae Mundo
+NOTICIA3|Qué se sabe sobre la muerte de Vitico, el emblemático bajista de Riff
+DETALLE3|El legendario músico falleció el martes 8 de diciembre a los 78 años de edad
 FUENTE3|La Nacion
-NOTICIA4|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
-DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA4|El polémico mensaje de Sebastián Villa para Leandro Paredes por su pelea en la panchería: “L...
+DETALLE4|El futbolista colombiano defendió a su compañero en las redes con un mensaje subido de tono; horas más tarde eliminó el posteo
 FUENTE4|La Nacion
-NOTICIA5|Efemérides del 9 de diciembre: ¿qué pasó un día como hoy?
-DETALLE5|Las efemérides de este miércoles incluyen el Día Internacional contra la Corrupción y la victoria de River sobre Boca en la final de la Libertadores, entre otros eventos
+NOTICIA5|ATE amenaza con un paro de 15 días en 24 aeropuertos del país
+DETALLE5|La organización apuntó al Gobierno por “bajos salarios y malas condiciones”; sólo se garantizarán viajes sanitarios, humanitarios, traslado de órganos y oficiales
 FUENTE5|La Nacion
-NOTICIA6|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE6|El viernes 4 de diciembre, última jornada hábil previo al fin de semana largo, el dólar oficial operó a $1645 para la venta y $1565,95 para la compra
+NOTICIA6|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
+DETALLE6|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|“Lu-Pan”: la empresa “melliza” de Real Central, que le facturó $756 millones a la AFA
-DETALLE7|El nombre de esa firma serían las iniciales de Luciano Pantano, el supuesto testaferro de Pablo Toviggino; los dos “fundadores” declararon domicilio en Villa Lugano y uno trabajó para Pantano; además las empresas comparten el mismo contador
+NOTICIA7|Efemérides del 9 de diciembre: ¿qué pasó un día como hoy?
+DETALLE7|Las efemérides de este miércoles incluyen el Día Internacional contra la Corrupción y la victoria de River sobre Boca en la final de la Libertadores, entre otros eventos
 FUENTE7|La Nacion
-NOTICIA8|Un visitante raya con una llave una pintura de Guido Reni valuada en 1,3 millones de dólares...
-DETALLE8|Un hombre de 29 años dañó una obra barroca del siglo XVII en la Galería Nacional de Arte de Bolonia durante una jornada de acceso gratuito, alegando que intentaba limpiar una mancha de chocolate
-FUENTE8|Infobae Mundo
-NOTICIA9|Cierra un colegio bilingüe de Recoleta con 46 años de historia: qué pasará con los estudiantes
-DETALLE9|Se trata de Septiembre Jardinar, que tiene nivel inicial y primario; informaron que la medida se tomó después de analizar “en profundidad distintas alternativas”
+NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE8|El viernes 4 de diciembre, última jornada hábil previo al fin de semana largo, el dólar oficial operó a $1645 para la venta y $1565,95 para la compra
+FUENTE8|La Nacion
+NOTICIA9|“Lu-Pan”: la empresa “melliza” de Real Central, que le facturó $756 millones a la AFA
+DETALLE9|El nombre de esa firma serían las iniciales de Luciano Pantano, el supuesto testaferro de Pablo Toviggino; los dos “fundadores” declararon domicilio en Villa Lugano y uno trabajó para Pantano; además las empresas comparten el mismo contador
 FUENTE9|La Nacion
-NOTICIA10|Cuatro argentinos murieron tras chocar contra un camión en una ruta de Chile
-DETALLE10|El incidente ocurrió a la altura del kilómetro 88 de la Ruta Internacional 60, cuando el transporte de carga volcó y se cruzó en el camino
-FUENTE10|La Nacion
-NOTICIA11|La estafa que le cambió la vida a la Señorita Lee: cómo se reinventó como psicóloga y su vue...
-DETALLE11|Fue una cara popular de la televisión; llegó a la Argentina con su familia cuando tenía 8 años: creyó que se iba a jubilar de azafata pero su camino la llevó por otros rumbos
+NOTICIA10|Un visitante raya con una llave una pintura de Guido Reni valuada en 1,3 millones de dólares...
+DETALLE10|Un hombre de 29 años dañó una obra barroca del siglo XVII en la Galería Nacional de Arte de Bolonia durante una jornada de acceso gratuito, alegando que intentaba limpiar una mancha de chocolate
+FUENTE10|Infobae Mundo
+NOTICIA11|Cierra un colegio bilingüe de Recoleta con 46 años de historia: qué pasará con los estudiantes
+DETALLE11|Se trata de Septiembre Jardinar, que tiene nivel inicial y primario; informaron que la medida se tomó después de analizar “en profundidad distintas alternativas”
 FUENTE11|La Nacion
-NOTICIA12|La Iglesia prepara una réplica a Milei por la medición de la pobreza; murió Vitico, leyenda ...
-DETALLE12|Además, cierra la escuela Septiembre Jardinar; la turista que murió en Calafate se habría caído por una grieta; Zohran Mamdani apura su impuesto a los más ricos. Estas son las noticias de la mañana del 9 de diciembre de 2026
+NOTICIA12|Cuatro argentinos murieron tras chocar contra un camión en una ruta de Chile
+DETALLE12|El incidente ocurrió a la altura del kilómetro 88 de la Ruta Internacional 60, cuando el transporte de carga volcó y se cruzó en el camino
 FUENTE12|La Nacion
-NOTICIA13|Streaming en diciembre: de la esperada serie de Harry Potter, al documental mundialista narr...
-DETALLE13|Un repaso por los principales lanzamientos que llegan a las distintas plataformas antes de fin de año
+NOTICIA13|La estafa que le cambió la vida a la Señorita Lee: cómo se reinventó como psicóloga y su vue...
+DETALLE13|Fue una cara popular de la televisión; llegó a la Argentina con su familia cuando tenía 8 años: creyó que se iba a jubilar de azafata pero su camino la llevó por otros rumbos
 FUENTE13|La Nacion
-NOTICIA14|Al menos ocho muertos por un fuerte temporal en Paraguay: calles bloqueadas y cortes de luz ...
-DETALLE14|En la capital del país se registraron ráfagas de hasta 120 kilómetros por hora; al menos 11 localidades se mantienen bajo alerta meteorológica
+NOTICIA14|La Iglesia prepara una réplica a Milei por la medición de la pobreza; murió Vitico, leyenda ...
+DETALLE14|Además, cierra la escuela Septiembre Jardinar; la turista que murió en Calafate se habría caído por una grieta; Zohran Mamdani apura su impuesto a los más ricos. Estas son las noticias de la mañana del 9 de diciembre de 2026
 FUENTE14|La Nacion
-NOTICIA15|El Ejército libanés reabrió las rutas bloqueadas por el grupo terrorista Hezbollah en Beirut
-DETALLE15|Las fuerzas de seguridad retiraron barricadas de tierra y neumáticos incendiados tras una jornada de cortes que alcanzó el centro, Hamra, suburbios cristianos y rutas del valle de la Bekaa
-FUENTE15|Infobae Mundo
-NOTICIA16|El escándalo de Cole Palmer y Morgan Rogers en un lujoso hotel de Londres: una noche de fies...
-DETALLE16|Los futbolistas ingleses intentaron alojarse de madrugada junto a un grupo de 16 personas, entre ellas 12 mujeres.Según reveló el diario británico The Sun, hubo una discusión con los empleados y los agentes debieron intervenir.
-FUENTE16|Clarin
-NOTICIA17|El nominado a los Globos de Oro Guitarricadelafuente compuso "La Nieve" como una catársis
-DETALLE17|El cantautor español, emergente en el cine, logra nominación a los Globos de Oro por su balada "La Nieve", inspirada en el drama "La Bola Negra".La cinta, que conecta historias queer en el contexto de la Guerra Civil, resuena en festivales y explora el legado de Lorca y la memoria histórica.
-FUENTE17|Clarin
-NOTICIA18|Fecha de cobro de Anses: el cronograma de pagos para este miércoles 9 de diciembre
-DETALLE18|El organismo previsional comienza con el calendario de pagos de jubilaciones mínimas y AUH, entre otras asignaciones sociales
-FUENTE18|La Nacion
-NOTICIA19|Murió Vitico, histórico bajista de Riff y leyenda del rock argentino
-DETALLE19|El músico fue uno de los máximos exponentes del rock pesado nacional e integró emblemáticas bandas como Billy Bond y La Pesada del Rock and Roll; la noticia fue confirmada por sus allegados
-FUENTE19|La Nacion
-NOTICIA20|Cuatro argentinos murieron en una ruta de Chile en un choque entre una camioneta y un camión...
-DETALLE20|Ocurrió en el Camino Internacional Los Andes-Mendoza esta madrugada.Un camión de cargas perdió el control e impactó contra una camioneta. Hay un herido de gravedad.
-FUENTE20|Clarin
+NOTICIA15|Streaming en diciembre: de la esperada serie de Harry Potter, al documental mundialista narr...
+DETALLE15|Un repaso por los principales lanzamientos que llegan a las distintas plataformas antes de fin de año
+FUENTE15|La Nacion
+NOTICIA16|Al menos ocho muertos por un fuerte temporal en Paraguay: calles bloqueadas y cortes de luz ...
+DETALLE16|En la capital del país se registraron ráfagas de hasta 120 kilómetros por hora; al menos 11 localidades se mantienen bajo alerta meteorológica
+FUENTE16|La Nacion
+NOTICIA17|El Ejército libanés reabrió las rutas bloqueadas por el grupo terrorista Hezbollah en Beirut
+DETALLE17|Las fuerzas de seguridad retiraron barricadas de tierra y neumáticos incendiados tras una jornada de cortes que alcanzó el centro, Hamra, suburbios cristianos y rutas del valle de la Bekaa
+FUENTE17|Infobae Mundo
+NOTICIA18|El escándalo de Cole Palmer y Morgan Rogers en un lujoso hotel de Londres: una noche de fies...
+DETALLE18|Los futbolistas ingleses intentaron alojarse de madrugada junto a un grupo de 16 personas, entre ellas 12 mujeres.Según reveló el diario británico The Sun, hubo una discusión con los empleados y los agentes debieron intervenir.
+FUENTE18|Clarin
+NOTICIA19|El nominado a los Globos de Oro Guitarricadelafuente compuso "La Nieve" como una catársis
+DETALLE19|El cantautor español, emergente en el cine, logra nominación a los Globos de Oro por su balada "La Nieve", inspirada en el drama "La Bola Negra".La cinta, que conecta historias queer en el contexto de la Guerra Civil, resuena en festivales y explora el legado de Lorca y la memoria histórica.
+FUENTE19|Clarin
+NOTICIA20|Fecha de cobro de Anses: el cronograma de pagos para este miércoles 9 de diciembre
+DETALLE20|El organismo previsional comienza con el calendario de pagos de jubilaciones mínimas y AUH, entre otras asignaciones sociales
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
