@@ -1,64 +1,64 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 09:20:44
+ACTUALIZADO|2026-12-09 09:25:35
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE1|El viernes 4 de diciembre, última jornada hábil previo al fin de semana largo, el dólar oficial operó a $1645 para la venta y $1565,95 para la compra
+NOTICIA1|Trágica muerte de un empresario en el temporal de Paraguay: se le cayó un vidrio encima
+DETALLE1|Raúl Alfonso Constantino Tutera, de 62 años, era el presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios
 FUENTE1|La Nacion
-NOTICIA2|Escándalo: detuvieron al jefe de una comisaría y a un sargento e investigan si participaban ...
-DETALLE2|La dependencia policial de La Eduvigis, en Chaco, quedó intervenida tras el resonante caso; detectaron irregularidades en las marcas y señales de los animales
+NOTICIA2|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
+DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|La odisea de cruzar a Chile: buscan privatizar el principal paso terrestre y mudar trámites ...
-DETALLE3|El gobierno nacional evalúa concesionar el complejo Cristo Redentor por más de 20 años, mientras Mendoza impulsa concentrar controles aduaneros en Uspallata
+NOTICIA3|ATE amenaza con un paro de 15 días en 24 aeropuertos del país
+DETALLE3|La organización apuntó al Gobierno por “bajos salarios y malas condiciones”; sólo se garantizarán viajes sanitarios, humanitarios, traslado de órganos y oficiales
 FUENTE3|La Nacion
-NOTICIA4|Trágica muerte de un empresario en el temporal de Paraguay: se le cayó un vidrio encima
-DETALLE4|Raúl Alfonso Constantino Tutera, de 62 años, era el presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios
+NOTICIA4|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE4|El viernes 4 de diciembre, última jornada hábil previo al fin de semana largo, el dólar oficial operó a $1645 para la venta y $1565,95 para la compra
 FUENTE4|La Nacion
-NOTICIA5|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
-DETALLE5|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
+NOTICIA5|Escándalo: detuvieron al jefe de una comisaría y a un sargento e investigan si participaban ...
+DETALLE5|La dependencia policial de La Eduvigis, en Chaco, quedó intervenida tras el resonante caso; detectaron irregularidades en las marcas y señales de los animales
 FUENTE5|La Nacion
-NOTICIA6|Las claves de Daniel López Rosetti para desconectarse del trabajo y recuperar la calma
-DETALLE6|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA6|La odisea de cruzar a Chile: buscan privatizar el principal paso terrestre y mudar trámites ...
+DETALLE6|El gobierno nacional evalúa concesionar el complejo Cristo Redentor por más de 20 años, mientras Mendoza impulsa concentrar controles aduaneros en Uspallata
 FUENTE6|La Nacion
-NOTICIA7|La TV y streaming del miércoles: Atlético de Madrid, Liverpool, Real Madrid en Champions, Le...
-DETALLE7|Fútbol internacional, tenis y básquetbol completan la actividad
+NOTICIA7|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
+DETALLE7|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
 FUENTE7|La Nacion
-NOTICIA8|Darío Sztajnszrajber y su mirada sobre la función de la filosofía en la vida cotidiana
-DETALLE8|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA8|Las claves de Daniel López Rosetti para desconectarse del trabajo y recuperar la calma
+DETALLE8|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE8|La Nacion
-NOTICIA9|La enseñanza de Pilar Sordo para transitar el dolor: por qué es importante aceptar lo que se...
-DETALLE9|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA9|La TV y streaming del miércoles: Atlético de Madrid, Liverpool, Real Madrid en Champions, Le...
+DETALLE9|Fútbol internacional, tenis y básquetbol completan la actividad
 FUENTE9|La Nacion
-NOTICIA10|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE10|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA10|Darío Sztajnszrajber y su mirada sobre la función de la filosofía en la vida cotidiana
+DETALLE10|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE10|La Nacion
-NOTICIA11|Darío Sztajnszrajber plantea para qué sirve la filosofía: “Para cuestionar por qué todo tien...
-DETALLE11|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA11|La enseñanza de Pilar Sordo para transitar el dolor: por qué es importante aceptar lo que se...
+DETALLE11|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE11|La Nacion
-NOTICIA12|Ofrece US$10 millones: un grupo inversor propone reactivar una maderera de Celulosa Argentin...
-DETALLE12|La firma Grandis presentó un plan ante la Justicia para explotar durante dos años el complejo industrial correntino de Forestadora Tapebicuá, que había solicitado su propia quiebra
+NOTICIA12|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE12|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE12|La Nacion
-NOTICIA13|Cuatro argentinos murieron tras chocar contra un camión en una ruta de Chile
-DETALLE13|El incidente ocurrió a la altura del kilómetro 88 de la Ruta Internacional 60, cuando el transporte de carga volcó y se cruzó en el camino
+NOTICIA13|Darío Sztajnszrajber plantea para qué sirve la filosofía: “Para cuestionar por qué todo tien...
+DETALLE13|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE13|La Nacion
-NOTICIA14|MasterChef Celebrity: la “confusión” de Grego Roselló que enojó a Wanda Nara
-DETALLE14|Este martes, en la noche de última chance, los concursantes debieron preparar galletitas navideñas
+NOTICIA14|Ofrece US$10 millones: un grupo inversor propone reactivar una maderera de Celulosa Argentin...
+DETALLE14|La firma Grandis presentó un plan ante la Justicia para explotar durante dos años el complejo industrial correntino de Forestadora Tapebicuá, que había solicitado su propia quiebra
 FUENTE14|La Nacion
-NOTICIA15|Un tigre tiene en vilo a la India: se escapó de un zoológico, no lo pueden encontrar, desple...
-DETALLE15|Las autoridades encomendaron la misión de hallarlo a comandos de la Guardia de Seguridad Nacional, elefantes entrenados y drones térmicos en un bosque de 92 hectáreas. Piden no salir a la calle en la región
-FUENTE15|Infobae Mundo
-NOTICIA16|Qué se sabe sobre la muerte de Vitico, el emblemático bajista de Riff
-DETALLE16|El legendario músico falleció el martes 8 de diciembre a los 78 años de edad
+NOTICIA15|Cuatro argentinos murieron tras chocar contra un camión en una ruta de Chile
+DETALLE15|El incidente ocurrió a la altura del kilómetro 88 de la Ruta Internacional 60, cuando el transporte de carga volcó y se cruzó en el camino
+FUENTE15|La Nacion
+NOTICIA16|MasterChef Celebrity: la “confusión” de Grego Roselló que enojó a Wanda Nara
+DETALLE16|Este martes, en la noche de última chance, los concursantes debieron preparar galletitas navideñas
 FUENTE16|La Nacion
-NOTICIA17|El polémico mensaje de Sebastián Villa para Leandro Paredes por su pelea en la panchería: “L...
-DETALLE17|El futbolista colombiano defendió a su compañero en las redes con un mensaje subido de tono; horas más tarde eliminó el posteo
-FUENTE17|La Nacion
-NOTICIA18|ATE amenaza con un paro de 15 días en 24 aeropuertos del país
-DETALLE18|La organización apuntó al Gobierno por “bajos salarios y malas condiciones”; sólo se garantizarán viajes sanitarios, humanitarios, traslado de órganos y oficiales
+NOTICIA17|Un tigre tiene en vilo a la India: se escapó de un zoológico, no lo pueden encontrar, desple...
+DETALLE17|Las autoridades encomendaron la misión de hallarlo a comandos de la Guardia de Seguridad Nacional, elefantes entrenados y drones térmicos en un bosque de 92 hectáreas. Piden no salir a la calle en la región
+FUENTE17|Infobae Mundo
+NOTICIA18|Qué se sabe sobre la muerte de Vitico, el emblemático bajista de Riff
+DETALLE18|El legendario músico falleció el martes 8 de diciembre a los 78 años de edad
 FUENTE18|La Nacion
-NOTICIA19|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
-DETALLE19|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA19|El polémico mensaje de Sebastián Villa para Leandro Paredes por su pelea en la panchería: “L...
+DETALLE19|El futbolista colombiano defendió a su compañero en las redes con un mensaje subido de tono; horas más tarde eliminó el posteo
 FUENTE19|La Nacion
 NOTICIA20|Efemérides del 9 de diciembre: ¿qué pasó un día como hoy?
 DETALLE20|Las efemérides de este miércoles incluyen el Día Internacional contra la Corrupción y la victoria de River sobre Boca en la final de la Libertadores, entre otros eventos
