@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 08:45:47
+ACTUALIZADO|2026-12-09 08:50:46
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Cuatro argentinos murieron tras chocar contra un camión en una ruta de Chile
-DETALLE1|El incidente ocurrió a la altura del kilómetro 88 de la Ruta Internacional 60, cuando el transporte de carga volcó y se cruzó en el camino
+NOTICIA1|“Lu-Pan”: la empresa “melliza” de Real Central, que le facturó $756 millones a la AFA
+DETALLE1|El nombre de esa firma serían las iniciales de Luciano Pantano, el supuesto testaferro de Pablo Toviggino; los dos “fundadores” declararon domicilio en Villa Lugano y uno trabajó para Pantano; además las empresas comparten el mismo contador
 FUENTE1|La Nacion
-NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE2|El viernes 4 de diciembre, última jornada hábil previo al fin de semana largo, el dólar oficial operó a $1645 para la venta y $1565,95 para la compra
-FUENTE2|La Nacion
-NOTICIA3|La estafa que le cambió la vida a la Señorita Lee: cómo se reinventó como psicóloga y su vue...
-DETALLE3|Fue una cara popular de la televisión; llegó a la Argentina con su familia cuando tenía 8 años: creyó que se iba a jubilar de azafata pero su camino la llevó por otros rumbos
+NOTICIA2|Un visitante raya con una llave una pintura de Guido Reni valuada en 1,3 millones de dólares...
+DETALLE2|Un hombre de 29 años dañó una obra barroca del siglo XVII en la Galería Nacional de Arte de Bolonia durante una jornada de acceso gratuito, alegando que intentaba limpiar una mancha de chocolate
+FUENTE2|Infobae Mundo
+NOTICIA3|Cierra un colegio bilingüe de Recoleta con 46 años de historia: qué pasará con los estudiantes
+DETALLE3|Se trata de Septiembre Jardinar, que tiene nivel inicial y primario; informaron que la medida se tomó después de analizar “en profundidad distintas alternativas”
 FUENTE3|La Nacion
-NOTICIA4|La Iglesia prepara una réplica a Milei por la medición de la pobreza; murió Vitico, leyenda ...
-DETALLE4|Además, cierra la escuela Septiembre Jardinar; la turista que murió en Calafate se habría caído por una grieta; Zohran Mamdani apura su impuesto a los más ricos. Estas son las noticias de la mañana del 9 de diciembre de 2026
+NOTICIA4|Cuatro argentinos murieron tras chocar contra un camión en una ruta de Chile
+DETALLE4|El incidente ocurrió a la altura del kilómetro 88 de la Ruta Internacional 60, cuando el transporte de carga volcó y se cruzó en el camino
 FUENTE4|La Nacion
-NOTICIA5|Streaming en diciembre: de la esperada serie de Harry Potter, al documental mundialista narr...
-DETALLE5|Un repaso por los principales lanzamientos que llegan a las distintas plataformas antes de fin de año
+NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE5|El viernes 4 de diciembre, última jornada hábil previo al fin de semana largo, el dólar oficial operó a $1645 para la venta y $1565,95 para la compra
 FUENTE5|La Nacion
-NOTICIA6|Al menos ocho muertos por un fuerte temporal en Paraguay: calles bloqueadas y cortes de luz ...
-DETALLE6|En la capital del país se registraron ráfagas de hasta 120 kilómetros por hora; al menos 11 localidades se mantienen bajo alerta meteorológica
+NOTICIA6|La estafa que le cambió la vida a la Señorita Lee: cómo se reinventó como psicóloga y su vue...
+DETALLE6|Fue una cara popular de la televisión; llegó a la Argentina con su familia cuando tenía 8 años: creyó que se iba a jubilar de azafata pero su camino la llevó por otros rumbos
 FUENTE6|La Nacion
-NOTICIA7|El Ejército libanés reabrió las rutas bloqueadas por el grupo terrorista Hezbollah en Beirut
-DETALLE7|Las fuerzas de seguridad retiraron barricadas de tierra y neumáticos incendiados tras una jornada de cortes que alcanzó el centro, Hamra, suburbios cristianos y rutas del valle de la Bekaa
-FUENTE7|Infobae Mundo
-NOTICIA8|Efemérides del 9 de diciembre: ¿qué pasó un día como hoy?
-DETALLE8|Las efemérides de este martes incluyen el Día Internacional contra la Corrupción, la victoria de River sobre Boca en la final de Copa Libertadores, entre otros eventos y aniversarios asociados a la fecha
+NOTICIA7|La Iglesia prepara una réplica a Milei por la medición de la pobreza; murió Vitico, leyenda ...
+DETALLE7|Además, cierra la escuela Septiembre Jardinar; la turista que murió en Calafate se habría caído por una grieta; Zohran Mamdani apura su impuesto a los más ricos. Estas son las noticias de la mañana del 9 de diciembre de 2026
+FUENTE7|La Nacion
+NOTICIA8|Streaming en diciembre: de la esperada serie de Harry Potter, al documental mundialista narr...
+DETALLE8|Un repaso por los principales lanzamientos que llegan a las distintas plataformas antes de fin de año
 FUENTE8|La Nacion
-NOTICIA9|ATE anunció un paro en 24 aeropuertos del país por 15 días
-DETALLE9|La organización apuntó al Gobierno por “bajos salarios y malas condiciones”; sólo se garantizarán viajes sanitarios, humanitarios, traslado de órganos y oficiales
+NOTICIA9|Al menos ocho muertos por un fuerte temporal en Paraguay: calles bloqueadas y cortes de luz ...
+DETALLE9|En la capital del país se registraron ráfagas de hasta 120 kilómetros por hora; al menos 11 localidades se mantienen bajo alerta meteorológica
 FUENTE9|La Nacion
-NOTICIA10|Fecha de cobro de Anses: el cronograma de pagos para este miércoles 9 de diciembre
-DETALLE10|El organismo previsional comienza con el calendario de pagos de jubilaciones mínimas y AUH, entre otras asignaciones sociales
-FUENTE10|La Nacion
-NOTICIA11|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
-DETALLE11|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE11|La Nacion
-NOTICIA12|Murió Vitico, histórico bajista de Riff y leyenda del rock argentino
-DETALLE12|El músico fue uno de los máximos exponentes del rock pesado nacional e integró emblemáticas bandas como Billy Bond y La Pesada del Rock and Roll; la noticia fue confirmada por sus allegados
+NOTICIA10|El Ejército libanés reabrió las rutas bloqueadas por el grupo terrorista Hezbollah en Beirut
+DETALLE10|Las fuerzas de seguridad retiraron barricadas de tierra y neumáticos incendiados tras una jornada de cortes que alcanzó el centro, Hamra, suburbios cristianos y rutas del valle de la Bekaa
+FUENTE10|Infobae Mundo
+NOTICIA11|El escándalo de Cole Palmer y Morgan Rogers en un lujoso hotel de Londres: una noche de fies...
+DETALLE11|Los futbolistas ingleses intentaron alojarse de madrugada junto a un grupo de 16 personas, entre ellas 12 mujeres.Según reveló el diario británico The Sun, hubo una discusión con los empleados y los agentes debieron intervenir.
+FUENTE11|Clarin
+NOTICIA12|Efemérides del 9 de diciembre: ¿qué pasó un día como hoy?
+DETALLE12|Las efemérides de este martes incluyen el Día Internacional contra la Corrupción, la victoria de River sobre Boca en la final de Copa Libertadores, entre otros eventos y aniversarios asociados a la fecha
 FUENTE12|La Nacion
-NOTICIA13|Por qué los españoles se besan tanto en todas partes
-DETALLE13|Una explicación podría residir en la forma en que los españoles utilizan los espacios públicos; enterate de todos los detalles en la nota
+NOTICIA13|ATE anunció un paro en 24 aeropuertos del país por 15 días
+DETALLE13|La organización apuntó al Gobierno por “bajos salarios y malas condiciones”; sólo se garantizarán viajes sanitarios, humanitarios, traslado de órganos y oficiales
 FUENTE13|La Nacion
-NOTICIA14|Las claves de Daniel López Rosetti para desconectarse del trabajo y recuperar la calma
-DETALLE14|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
-FUENTE14|La Nacion
-NOTICIA15|Darío Sztajnszrajber y su mirada sobre la función de la filosofía en la vida cotidiana
-DETALLE15|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA14|El nominado a los Globos de Oro Guitarricadelafuente compuso "La Nieve" como una catársis
+DETALLE14|El cantautor español, emergente en el cine, logra nominación a los Globos de Oro por su balada "La Nieve", inspirada en el drama "La Bola Negra".La cinta, que conecta historias queer en el contexto de la Guerra Civil, resuena en festivales y explora el legado de Lorca y la memoria histórica.
+FUENTE14|Clarin
+NOTICIA15|Fecha de cobro de Anses: el cronograma de pagos para este miércoles 9 de diciembre
+DETALLE15|El organismo previsional comienza con el calendario de pagos de jubilaciones mínimas y AUH, entre otras asignaciones sociales
 FUENTE15|La Nacion
-NOTICIA16|La enseñanza de Pilar Sordo para transitar el dolor: por qué es importante aceptar lo que se...
-DETALLE16|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA16|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
+DETALLE16|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE16|La Nacion
-NOTICIA17|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE17|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA17|Murió Vitico, histórico bajista de Riff y leyenda del rock argentino
+DETALLE17|El músico fue uno de los máximos exponentes del rock pesado nacional e integró emblemáticas bandas como Billy Bond y La Pesada del Rock and Roll; la noticia fue confirmada por sus allegados
 FUENTE17|La Nacion
-NOTICIA18|Darío Sztajnszrajber plantea para qué sirve la filosofía: “Para cuestionar por qué todo tien...
-DETALLE18|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
-FUENTE18|La Nacion
-NOTICIA19|El emotivo posteo que Williams le dedicó a Franco Colapinto: “Un sueño hecho realidad”
-DETALLE19|El argentino disputó nueve Grandes Premios con el equipo británico en la temporada 2024, en los que sumó cinco puntos y finalizó 19.º en el campeonato de pilotos
-FUENTE19|La Nacion
-NOTICIA20|Josué Ayala, el arquero campeón con Boca que a los 38 años sigue jugando al fútbol, pero en ...
-DETALLE20|Da clases en su centro de entrenamiento, participa de torneos amateurs por plata y su nombre crece en algunos barrios del conurbano bonaerense
+NOTICIA18|Cuatro argentinos murieron en una ruta de Chile en un choque entre una camioneta y un camión...
+DETALLE18|Ocurrió en el Camino Internacional Los Andes-Mendoza esta madrugada.Un camión de cargas perdió el control e impactó contra una camioneta. Hay un herido de gravedad.
+FUENTE18|Clarin
+NOTICIA19|Nuevo complejo de usos mixtos en la bahía del megabarrio de Costantini, en Escobar
+DETALLE19|En Puertos, Cerca del museo Malba, Dome Paseo Bahía está compuesto por tres módulos aterrazados. El nuevo complejo de usos mixtos posee amenities de primer nivel y locales en planta baja.
+FUENTE19|Clarin
+NOTICIA20|Por qué los españoles se besan tanto en todas partes
+DETALLE20|Una explicación podría residir en la forma en que los españoles utilizan los espacios públicos; enterate de todos los detalles en la nota
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
