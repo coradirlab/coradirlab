@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-08 21:20:44
+ACTUALIZADO|2026-12-08 21:25:35
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|La Iglesia prepara una respuesta a la ofensiva de Milei contra el índice de pobreza de la UCA
@@ -18,17 +18,17 @@ FUENTE4|La Nacion
 NOTICIA5|Simpatizantes de Hezbollah chocan con la policía en Beirut después de que el presidente se n...
 DETALLE5|El presidente del Líbano firmó el decreto que envía a un tribunal de seguridad nacional, cuyas sentencias son inapelables, el caso de media tonelada de explosivos incautada a la milicia en octubre. Más de 115 soldados y agentes resultaron heridos en una semana de protestas
 FUENTE5|Infobae Mundo
-NOTICIA6|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
-DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA6|Por qué hay personas a las que no les gusta besar: las posibles explicaciones
+DETALLE6|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
 FUENTE6|La Nacion
-NOTICIA7|Por qué hay personas a las que no les gusta besar: las posibles explicaciones
-DETALLE7|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+NOTICIA7|Gabriel Rolón y una pregunta sobre el deseo: ¿Por qué queremos aquello que nos falta?
+DETALLE7|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
 FUENTE7|La Nacion
-NOTICIA8|Gabriel Rolón y una pregunta sobre el deseo: ¿Por qué queremos aquello que nos falta?
-DETALLE8|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
+NOTICIA8|Diciembre y el estrés de fin de año: los dos hábitos que pueden ayudar a sentirse mejor
+DETALLE8|Ante la acumulación de cansancio y las presiones económicas, Jorge Tartaglione brindó recomendaciones prácticas para transitar el cierre del calendario con mayor calma; dosificar las obligaciones y priorizar el bienestar emocional
 FUENTE8|La Nacion
-NOTICIA9|Diciembre y el estrés de fin de año: los dos hábitos que pueden ayudar a sentirse mejor
-DETALLE9|Ante la acumulación de cansancio y las presiones económicas, Jorge Tartaglione brindó recomendaciones prácticas para transitar el cierre del calendario con mayor calma; dosificar las obligaciones y priorizar el bienestar emocional
+NOTICIA9|Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del ...
+DETALLE9|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE9|La Nacion
 NOTICIA10|La agenda de TV y streaming del miércoles: Atlético de Madrid, Liverpool, Real Madrid en Cha...
 DETALLE10|Fútbol internacional, tenis y básquetbol completan la actividad
