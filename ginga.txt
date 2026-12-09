@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 14:01:26
+ACTUALIZADO|2026-12-09 14:05:37
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Arsenal vs. Real Madrid: dónde ver y qué canal transmite en vivo el partido de la Champions ...
-DETALLE1|El encuentro entre los Gunners y el Merenguen se disputa este miércoles a las 17 (horario argentino) en el Emirates Stadium de Londres, Inglaterra
+NOTICIA1|Fine dining. El único restaurante argentino con 2 estrellas Michelin apuesta por un menú 100...
+DETALLE1|“Hoy la gente está menos atada a la idea de que una cena importante tiene que girar en torno a la carne”, afirma el chef Gonzalo Aramburu
 FUENTE1|La Nacion
-NOTICIA2|Anticipan tormentas en AMBA para la madrugada y lanzan alerta amarilla, según el último repo...
-DETALLE2|La mayor probabilidad de precipitaciones se concentra en la noche del miércoles; el jueves comenzará con ráfagas de hasta 59 km/h y una mejora progresiva durante el día
+NOTICIA2|La inteligencia artificial abre una nueva batalla por el negocio de las compras online
+DETALLE2|Mientras Mercado Libre desarrolla su propio asistente y mantiene cerrado su catálogo a plataformas externas, Frávega ya permite comprar a través de ChatGPT con MODO; qué cambios se anticipan en los hábitos de consumo
 FUENTE2|La Nacion
-NOTICIA3|A qué hora llegan las tormentas a Buenos Aires hoy, miércoles 9 de diciembre
-DETALLE3|El SMN anticipa un aumento de la inestabilidad durante la segunda parte del día; las precipitaciones podrían continuar hasta la madrugada del jueves, cuando también se esperan ráfagas intensas
+NOTICIA3|Botox, de “veneno” a remedio: cuáles son los usos medicinales que tiene la sustancia y en qu...
+DETALLE3|Jorge Tartaglione, médico, advirtió en LN+ sobre los riesgos de los procedimientos clandestinos y falsificados de la toxina botulínica; enumeró los casos en los que se recomienda utilizar
 FUENTE3|La Nacion
-NOTICIA4|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
-DETALLE4|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
+NOTICIA4|Qué hacer para transitar diciembre con menos estrés pese al cansancio acumulado, según un es...
+DETALLE4|En medio de fin de año y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
 FUENTE4|La Nacion
-NOTICIA5|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE5|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA5|Arsenal vs. Real Madrid: dónde ver y qué canal transmite en vivo el partido de la Champions ...
+DETALLE5|El encuentro entre los Gunners y el Merenguen se disputa este miércoles a las 17 (horario argentino) en el Emirates Stadium de Londres, Inglaterra
 FUENTE5|La Nacion
-NOTICIA6|Darío Sztajnszrajber plantea para qué sirve la filosofía: “Para cuestionar por qué todo tien...
-DETALLE6|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA6|Anticipan tormentas en AMBA para la madrugada y lanzan alerta amarilla, según el último repo...
+DETALLE6|La mayor probabilidad de precipitaciones se concentra en la noche del miércoles; el jueves comenzará con ráfagas de hasta 59 km/h y una mejora progresiva durante el día
 FUENTE6|La Nacion
-NOTICIA7|Darío Sztajnszrajber explica en detalle para qué sirve la filosofía en la vida cotidiana más...
-DETALLE7|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA7|A qué hora llegan las tormentas a Buenos Aires hoy, miércoles 9 de diciembre
+DETALLE7|El SMN anticipa un aumento de la inestabilidad durante la segunda parte del día; las precipitaciones podrían continuar hasta la madrugada del jueves, cuando también se esperan ráfagas intensas
 FUENTE7|La Nacion
-NOTICIA8|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
-DETALLE8|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA8|Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Cal...
+DETALLE8|Romina Lescano Díaz había sido vista por última vez el lunes 30 de noviembre; fue hallada en las últimas horas en una grieta en la zona del cerro
 FUENTE8|La Nacion
-NOTICIA9|Monitor en tiempo real del avance de El Niño en plena alerta naranja
-DETALLE9|
+NOTICIA9|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE9|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE9|La Nacion
-NOTICIA10|¿Quién es “Mr. Baby”? Maurizio Cattelan volvió a sorprender en Art Basel Miami Beach
-DETALLE10|El artista italiano que captó la atención mundial con una banana pegada a la pared, presentó en la reciente edición de la feria con una versión móvil de sí mismo cuando era niño
+NOTICIA10|Darío Sztajnszrajber plantea para qué sirve la filosofía: “Para cuestionar por qué todo tien...
+DETALLE10|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE10|La Nacion
-NOTICIA11|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE11|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+NOTICIA11|Darío Sztajnszrajber explica en detalle para qué sirve la filosofía en la vida cotidiana más...
+DETALLE11|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE11|La Nacion
-NOTICIA12|La ministra de Seguridad echó a un funcionario por un comentario racista sobre los votantes ...
-DETALLE12|Se trata de Walter Klix, proveniente del riñón de Bullrich y excandidato a intendente de Escobar; Monteoliva le pidió la renuncia
+NOTICIA12|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
+DETALLE12|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE12|La Nacion
-NOTICIA13|Por qué las Fiestas se sienten tan agotadoras mentalmente y cómo encontrar algo de alivio
-DETALLE13|Es la época del año más maravillosa y, para algunos, la más desgastante. Les pedimos a expertos que compartieran consejos para sentirse con más energía y menos abrumados
+NOTICIA13|Monitor en tiempo real del avance de El Niño en plena alerta naranja
+DETALLE13|
 FUENTE13|La Nacion
-NOTICIA14|Ángela Torres: fantasía pop, grandes invitados de la cumbia y la sorprendente interpretación...
-DETALLE14|La cantante debutó en el Movistar Arena y sorprendió con un show con múltiples estímulos
+NOTICIA14|¿Quién es “Mr. Baby”? Maurizio Cattelan volvió a sorprender en Art Basel Miami Beach
+DETALLE14|El artista italiano que captó la atención mundial con una banana pegada a la pared, presentó en la reciente edición de la feria con una versión móvil de sí mismo cuando era niño
 FUENTE14|La Nacion
-NOTICIA15|Por qué decenas de personas revisaron la basura en Miami en busca de un bitcoin
-DETALLE15|Un estudio de arte congregó a varias personas para hacer una obra de arte, que consistía en revisar la basura y encontrar un bitcoin escondido
+NOTICIA15|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE15|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE15|La Nacion
-NOTICIA16|Es argentina, empezó de abajo, y cuenta cómo sin contactos ni atajos hoy brilla en Barcelona...
-DETALLE16|Dejó su barrio en la zona oeste bonaerense, empezó como vendedora de medio tiempo en Barcelona y hoy cumple su sueño
+NOTICIA16|La ministra de Seguridad echó a un funcionario por un comentario racista sobre los votantes ...
+DETALLE16|Se trata de Walter Klix, proveniente del riñón de Bullrich y excandidato a intendente de Escobar; Monteoliva le pidió la renuncia
 FUENTE16|La Nacion
-NOTICIA17|ICE en Florida: Doral podría terminar el acuerdo 287(g) a pesar de no ser “ciudad santuario”...
-DETALLE17|La Sección legal que permitiría a Doral poner fin a su acuerdo con el ICE. Un abogado de inmigración explica las herramientas disponibles para rescindir el convenio
+NOTICIA17|Por qué las Fiestas se sienten tan agotadoras mentalmente y cómo encontrar algo de alivio
+DETALLE17|Es la época del año más maravillosa y, para algunos, la más desgastante. Les pedimos a expertos que compartieran consejos para sentirse con más energía y menos abrumados
 FUENTE17|La Nacion
-NOTICIA18|Tensión y denuncias de presiones en las horas previas al tratamiento de la ley de ludopatía ...
-DETALLE18|La iniciativa avanzó en Diputados, pero se trabó en el Senado provincial; La Cámpora advirtió sobre condicionamientos de empresarios del juego; el gremio está en estado de “alerta y movilización”
+NOTICIA18|Ángela Torres: fantasía pop, grandes invitados de la cumbia y la sorprendente interpretación...
+DETALLE18|La cantante debutó en el Movistar Arena y sorprendió con un show con múltiples estímulos
 FUENTE18|La Nacion
-NOTICIA19|Javier Milei y sus medidas, en vivo: el mandatario dijo que la medición de la pobreza de la ...
-DETALLE19|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA19|Por qué decenas de personas revisaron la basura en Miami en busca de un bitcoin
+DETALLE19|Un estudio de arte congregó a varias personas para hacer una obra de arte, que consistía en revisar la basura y encontrar un bitcoin escondido
 FUENTE19|La Nacion
-NOTICIA20|Los detalles de la megainversión de US$8700 millones en cobre que será presentada hoy en la ...
-DETALLE20|El CEO de Vicuña se reúne hoy con Milei; en 2027 se invertirán unos US$2000 millones para empezar a construir una mina a más de 3700 metros de altura, cuyo concentrado saldrá por Chile
+NOTICIA20|Es argentina, empezó de abajo, y cuenta cómo sin contactos ni atajos hoy brilla en Barcelona...
+DETALLE20|Dejó su barrio en la zona oeste bonaerense, empezó como vendedora de medio tiempo en Barcelona y hoy cumple su sueño
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
