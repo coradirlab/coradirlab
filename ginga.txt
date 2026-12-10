@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 11:10:49
+ACTUALIZADO|2026-12-10 11:15:50
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Qué se sabe de la trágica excursión en Córdoba donde murieron una monja y una niña de 9 años...
-DETALLE1|El fenómeno sorprendió a un contingente religioso que realizaba una salida con niñas en la localidad de Anisacate; los cuerpos fueron encontrados este jueves y otras 11 menores recibieron asistencia sanitaria
+NOTICIA1|El Consejo Superior de la UCA se reúne hoy y podría adelantar una definición sobre el caso S...
+DETALLE1|El máximo cuerpo académico de la universidad deliberará a partir de las 15 en Puerto Madero; inicialmente, la agenda contemplaba analizar mañana los cuestionamientos del Presidente a las mediciones de la pobreza, pero el debate podría realizarse hoy
 FUENTE1|La Nacion
 NOTICIA2|Flor Vigna se lució a puro físico en un reality extremo de Estados Unidos: conductas antidep...
 DETALLE2|Tras un intenso entrenamiento, la influencer debutó en el programa Exatlón Estados Unidos y superó las exigentes pruebas
 FUENTE2|La Nacion
-NOTICIA3|Qué se sabe del estudiante de la UTN detenido por acceder a más de 1400 cuentas de correo el...
-DETALLE3|El acusado tiene 22 años y es investigado por presuntos delitos informáticos; el 98% de las cuentas vulneradas pertenecen a alumnas y la UNC dispuso un cambio obligatorio de contraseñas
-FUENTE3|La Nacion
-NOTICIA4|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE4|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA3|La revista TIME eligió a Dario Amodei como Persona del Año 2026 por su influencia en la inte...
+DETALLE3|La distinción sitúa al cofundador de Anthropic en el debate sobre el crecimiento y los riesgos de los sistemas de inteligencia artificial, tras un año marcado por la aceleración tecnológica
+FUENTE3|Infobae Mundo
+NOTICIA4|Las lecciones de El Principito sobre el amor propio y las emociones que siguen vigentes
+DETALLE4|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE4|La Nacion
-NOTICIA5|La historia de la niña de 10 años que sobrevivió a una cirugía de riesgo tras un tumor en la...
-DETALLE5|Jorge Tartaglione, médico cardiólogo, relató en LN+ la intervención quirúrgica de la menor en una zona crítica; los especialistas del Garrahan utilizaron una técnica endonasal asistida por un sistema de geolocalización de alta precisión
+NOTICIA5|Murieron una monja y una niña de 9 años que habían salido de excursión al río con un grupo e...
+DETALLE5|Las víctimas habían viajado junto a un contingente religioso por el día a un merendero en la localidad de Anisacate cuando fueron sorprendidas por la tormenta
 FUENTE5|La Nacion
-NOTICIA6|La inflación en la Ciudad desaceleró al 1,6% en noviembre
-DETALLE6|Es una baja de 0,3 puntos frente al 1,9% de octubre; Alimentos y bebidas no alcohólicas subió 0,1%, frente al 2,2% de octubre
+NOTICIA6|Qué se sabe de la trágica excursión en Córdoba donde murieron una monja y una niña de 9 años...
+DETALLE6|El fenómeno sorprendió a un contingente religioso que realizaba una salida con niñas en la localidad de Anisacate; los cuerpos fueron encontrados este jueves y otras 11 menores recibieron asistencia sanitaria
 FUENTE6|La Nacion
-NOTICIA7|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
-DETALLE7|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA7|Qué se sabe del estudiante de la UTN detenido por acceder a más de 1400 cuentas de correo el...
+DETALLE7|El acusado tiene 22 años y es investigado por presuntos delitos informáticos; el 98% de las cuentas vulneradas pertenecen a alumnas y la UNC dispuso un cambio obligatorio de contraseñas
 FUENTE7|La Nacion
-NOTICIA8|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
-DETALLE8|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA8|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE8|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE8|La Nacion
-NOTICIA9|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
-DETALLE9|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
+NOTICIA9|La historia de la niña de 10 años que sobrevivió a una cirugía de riesgo tras un tumor en la...
+DETALLE9|Jorge Tartaglione, médico cardiólogo, relató en LN+ la intervención quirúrgica de la menor en una zona crítica; los especialistas del Garrahan utilizaron una técnica endonasal asistida por un sistema de geolocalización de alta precisión
 FUENTE9|La Nacion
-NOTICIA10|Julieta Prandi mostró el lugar seguro que encontró a dos meses de su separación de Emanuel O...
-DETALLE10|La modelo compartió en sus redes sociales las mejores postales de su día al aire libre y rodeada de caballos y dejó una reflexión
+NOTICIA10|La inflación en la Ciudad desaceleró al 1,6% en noviembre
+DETALLE10|Es una baja de 0,3 puntos frente al 1,9% de octubre; Alimentos y bebidas no alcohólicas subió 0,1%, frente al 2,2% de octubre
 FUENTE10|La Nacion
-NOTICIA11|Brote de virus Nipah en India: cinco muertos y casi 700 personas aisladas
-DETALLE11|Los análisis sitúan el origen del foco en una reunión en noviembre, donde los asistentes consumieron “toddy” contaminado por exposiciones a saliva y orina de murciélagos frugívoros, reservorios naturales del patógeno
-FUENTE11|Infobae Mundo
-NOTICIA12|Árboles caídos y destrozos en la Ciudad tras las fuertes tormentas que afectaron al AMBA
-DETALLE12|Los vientos, que se exacerbaron durante la tarde y noche, provocaron daños en varios barrios porteños y del conurbano
+NOTICIA11|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
+DETALLE11|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+FUENTE11|La Nacion
+NOTICIA12|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE12|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE12|La Nacion
-NOTICIA13|Patricia Bullrich convocó a los rectores por los fondos a las universidades, pero el acuerdo...
-DETALLE13|La senadora llamó al titular del Consejo Interuniversitario Nacional (CIN), Franco Bartolacci, y al titular de la Universidad Nacional de San Martín, Carlos Greco, para revisar la propuesta que hizo ayer el Gobierno
+NOTICIA13|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
+DETALLE13|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
 FUENTE13|La Nacion
-NOTICIA14|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE14|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
+NOTICIA14|Julieta Prandi mostró el lugar seguro que encontró a dos meses de su separación de Emanuel O...
+DETALLE14|La modelo compartió en sus redes sociales las mejores postales de su día al aire libre y rodeada de caballos y dejó una reflexión
 FUENTE14|La Nacion
-NOTICIA15|Carlos Gutiérrez, veterinario: “Cuando un gato se acerca con la cola levantada, eso es un si...
-DETALLE15|A través de pequeños gestos cotidianos, los felinos transmiten mensajes que muchas veces pasan desapercibidos para sus dueños
-FUENTE15|La Nacion
-NOTICIA16|Paritaria de empleo doméstico: cuánto cobran los supervisores en diciembre de 2026 con el au...
-DETALLE16|La primera categoría de trabajadores del sector tiene un incremento salarial del 1,6%; cuándo se cobra el aguinaldo
+NOTICIA15|Brote de virus Nipah en India: cinco muertos y casi 700 personas aisladas
+DETALLE15|Los análisis sitúan el origen del foco en una reunión en noviembre, donde los asistentes consumieron “toddy” contaminado por exposiciones a saliva y orina de murciélagos frugívoros, reservorios naturales del patógeno
+FUENTE15|Infobae Mundo
+NOTICIA16|Árboles caídos y destrozos en la Ciudad tras las fuertes tormentas que afectaron al AMBA
+DETALLE16|Los vientos, que se exacerbaron durante la tarde y noche, provocaron daños en varios barrios porteños y del conurbano
 FUENTE16|La Nacion
-NOTICIA17|Santiago Espíndola y otras figuras nacidas en River: ni campeones del mundo ni el derroche d...
-DETALLE17|La resurrección del equipo millonario está basada en protagonistas que surgieron de sus divisiones menores, desde el joven número 5
+NOTICIA17|Patricia Bullrich convocó a los rectores por los fondos a las universidades, pero el acuerdo...
+DETALLE17|La senadora llamó al titular del Consejo Interuniversitario Nacional (CIN), Franco Bartolacci, y al titular de la Universidad Nacional de San Martín, Carlos Greco, para revisar la propuesta que hizo ayer el Gobierno
 FUENTE17|La Nacion
-NOTICIA18|Un auto chocó contra una garita de seguridad una estación de servicio YPF en pleno Palermo
-DETALLE18|Ocurrió en la sucursal de Godoy Cruz al 3111, entre las calles Sinclair y Demaría
+NOTICIA18|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE18|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
 FUENTE18|La Nacion
-NOTICIA19|La NASA y la Agencia Espacial Italiana firman un acuerdo clave para construir un módulo que ...
-DETALLE19|El acuerdo prevé desarrollar una estructura presurizada en Turín, donde los astronautas podrán vivir hasta 30 días
+NOTICIA19|Carlos Gutiérrez, veterinario: “Cuando un gato se acerca con la cola levantada, eso es un si...
+DETALLE19|A través de pequeños gestos cotidianos, los felinos transmiten mensajes que muchas veces pasan desapercibidos para sus dueños
 FUENTE19|La Nacion
-NOTICIA20|Salió de una fiesta, robó una ambulancia, manejó alcoholizado y chocó contra un árbol en Cór...
-DETALLE20|El hombre se llevó el vehículo del Hospital Municipal de La Paz, que tenía las llaves colocadas y la puerta sin seguro; quedó detenido
+NOTICIA20|Paritaria de empleo doméstico: cuánto cobran los supervisores en diciembre de 2026 con el au...
+DETALLE20|La primera categoría de trabajadores del sector tiene un incremento salarial del 1,6%; cuándo se cobra el aguinaldo
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
