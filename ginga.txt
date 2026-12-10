@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 10:20:51
+ACTUALIZADO|2026-12-10 10:25:35
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Los mensajes de despedida tras la muerte del empresario argentino en el temporal de Paraguay
-DETALLE1|Raúl Alfonso Constantino, de 62 años, falleció cuando un vidrio cayó sobre él, en el momento en que había ráfagas de viento que superaban los 100 kilómetros por hora
-FUENTE1|La Nacion
-NOTICIA2|Murieron una monja y una niña de 9 años que habían salido de excursión al río con un grupo e...
-DETALLE2|Las víctimas habían viajado junto a un contingente religioso por el día a un merendero en la localidad de Anisacate cuando fueron sorprendidas por la tormenta
-FUENTE2|La Nacion
-NOTICIA3|Julieta Prandi mostró el lugar seguro que encontró a dos meses de su separación de Emanuel O...
-DETALLE3|La modelo compartió en sus redes sociales las mejores postales de su día al aire libre y rodeada de caballos y dejó una reflexión
+NOTICIA1|Adiós al ICE: partidarios de Trump unen esfuerzos para liberar a un hombre de El Salvador de...
+DETALLE1|El caso generó una inusual alianza entre republicanos y demócratas en una pequeña comunidad rural.
+FUENTE1|Clarin
+NOTICIA2|El régimen de Corea del Norte disparó varios misiles de corto alcance por segundo día consec...
+DETALLE2|El Estado Mayor surcoreano informó que los proyectiles partieron desde la zona capitalina hacia las aguas orientales y que las fuerzas armadas reforzaron su vigilancia tras la nueva prueba militar
+FUENTE2|Infobae Mundo
+NOTICIA3|Los mensajes de despedida tras la muerte del empresario argentino en el temporal de Paraguay
+DETALLE3|Raúl Alfonso Constantino, de 62 años, falleció cuando un vidrio cayó sobre él, en el momento en que había ráfagas de viento que superaban los 100 kilómetros por hora
 FUENTE3|La Nacion
-NOTICIA4|A qué hora de Argentina son los Game Awards 2026 y dónde ver en vivo
-DETALLE4|El show de premios de la industria de gaming tendrá lugar este jueves 10 de diciembre; GTA 6 el máximo favorito
+NOTICIA4|Murieron una monja y una niña de 9 años que habían salido de excursión al río con un grupo e...
+DETALLE4|Las víctimas habían viajado junto a un contingente religioso por el día a un merendero en la localidad de Anisacate cuando fueron sorprendidas por la tormenta
 FUENTE4|La Nacion
-NOTICIA5|Dejó la actuación en Buenos Aires, se reinventó en Nueva York y hoy brilla en un musical de ...
-DETALLE5|Stefania Bulbarella tiene 34 años y es la diseñadora de proyecciones de Wanted, una obra que desde el mes pasado llena el teatro en los Estados Unidos; en una charla con LA NACION repasa toda su carrera
+NOTICIA5|Julieta Prandi mostró el lugar seguro que encontró a dos meses de su separación de Emanuel O...
+DETALLE5|La modelo compartió en sus redes sociales las mejores postales de su día al aire libre y rodeada de caballos y dejó una reflexión
 FUENTE5|La Nacion
-NOTICIA6|Qué se sabe del estudiante de la UTN detenido por acceder a más de 1400 cuentas de correo el...
-DETALLE6|El acusado tiene 22 años y es investigado por presuntos delitos informáticos; el 98% de las cuentas vulneradas pertenecen a alumnas y la UNC dispuso un cambio obligatorio de contraseñas
+NOTICIA6|A qué hora de Argentina son los Game Awards 2026 y dónde ver en vivo
+DETALLE6|El show de premios de la industria de gaming tendrá lugar este jueves 10 de diciembre; GTA 6 el máximo favorito
 FUENTE6|La Nacion
-NOTICIA7|Anses: cuándo cobro la jubilación de diciembre si mi DNI termina en 2, con aumento y aguinaldo
-DETALLE7|El organismo previsional paga las jubilaciones a los DNI terminados en 2 en fechas diferentes, según cobren el haber mínimo, superior o una pensión
+NOTICIA7|Dejó la actuación en Buenos Aires, se reinventó en Nueva York y hoy brilla en un musical de ...
+DETALLE7|Stefania Bulbarella tiene 34 años y es la diseñadora de proyecciones de Wanted, una obra que desde el mes pasado llena el teatro en los Estados Unidos; en una charla con LA NACION repasa toda su carrera
 FUENTE7|La Nacion
-NOTICIA8|El error más común al armar el arbolito de Navidad y el truco para lograr la decoración perf...
-DETALLE8|Aunque parece una tarea sencilla, existe un orden recomendado para colocar los adornos y conseguir una decoración más armoniosa
+NOTICIA8|Qué se sabe del estudiante de la UTN detenido por acceder a más de 1400 cuentas de correo el...
+DETALLE8|El acusado tiene 22 años y es investigado por presuntos delitos informáticos; el 98% de las cuentas vulneradas pertenecen a alumnas y la UNC dispuso un cambio obligatorio de contraseñas
 FUENTE8|La Nacion
-NOTICIA9|Habló la hija de Leonardo Bertulazzi: “Mi padre no se fugó por motivos ideológicos sino prác...
-DETALLE9|Claudia tiene 52 años y vive en Génova con su pareja y su hija de casi 7 años; había visitado en la Argentina a su padre, exintegrante de las Brigas Rojas italianas
+NOTICIA9|Anses: cuándo cobro la jubilación de diciembre si mi DNI termina en 2, con aumento y aguinaldo
+DETALLE9|El organismo previsional paga las jubilaciones a los DNI terminados en 2 en fechas diferentes, según cobren el haber mínimo, superior o una pensión
 FUENTE9|La Nacion
-NOTICIA10|El Parlamento de Israel vota si Gadi Eisenkot se convierte en primer ministro y pone fin a l...
-DETALLE10|Los legisladores definirán esta tarde si el exjefe militar alcanza los votos para formar gobierno, aunque dependerá de una frágil y diversa coalición
+NOTICIA10|El error más común al armar el arbolito de Navidad y el truco para lograr la decoración perf...
+DETALLE10|Aunque parece una tarea sencilla, existe un orden recomendado para colocar los adornos y conseguir una decoración más armoniosa
 FUENTE10|La Nacion
-NOTICIA11|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE11|La divisa oficial se comercializa a $1650 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
+NOTICIA11|Habló la hija de Leonardo Bertulazzi: “Mi padre no se fugó por motivos ideológicos sino prác...
+DETALLE11|Claudia tiene 52 años y vive en Génova con su pareja y su hija de casi 7 años; había visitado en la Argentina a su padre, exintegrante de las Brigas Rojas italianas
 FUENTE11|La Nacion
-NOTICIA12|Árboles caídos y destrozos en la Ciudad tras las fuertes tormentas que afectaron al AMBA
-DETALLE12|Los vientos, que se exacerbaron durante la tarde y noche, provocaron daños en varios barrios porteños y del conurbano
+NOTICIA12|El Parlamento de Israel vota si Gadi Eisenkot se convierte en primer ministro y pone fin a l...
+DETALLE12|Los legisladores definirán esta tarde si el exjefe militar alcanza los votos para formar gobierno, aunque dependerá de una frágil y diversa coalición
 FUENTE12|La Nacion
-NOTICIA13|En ocho de los once meses de 2026, el precio de la carne vacuna subió menos que la inflación
-DETALLE13|Según un informe del Ipcva, la desaceleración se acentuó en el último tramo del año y, en noviembre, el valor promedio de los cortes registró incluso una baja del 0,3% respecto del mes anterior
+NOTICIA13|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE13|La divisa oficial se comercializa a $1650 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
 FUENTE13|La Nacion
-NOTICIA14|La Unión Europea logró un acuerdo para acelerar el traslado militar entre los Estados miembros
-DETALLE14|El pacto provisional aún debe recibir el respaldo del Consejo y del Parlamento, y unificará licencias, controles aduaneros y utilización de infraestructuras para operaciones dentro del bloque comunitario de defensa
-FUENTE14|Infobae Mundo
-NOTICIA15|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
-DETALLE15|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA14|Embajador de Estados Unidos: “Trump apoya al Gobierno de Milei, no a otro”
+DETALLE14|Peter Lamelas aseguró que el Gobierno de Estados Unidos mantiene su apoyo a Milei y la administración libertaria. Dardos contra China y el desafío de transformar estabilidad por desarrollo.
+FUENTE14|Clarin
+NOTICIA15|Árboles caídos y destrozos en la Ciudad tras las fuertes tormentas que afectaron al AMBA
+DETALLE15|Los vientos, que se exacerbaron durante la tarde y noche, provocaron daños en varios barrios porteños y del conurbano
 FUENTE15|La Nacion
-NOTICIA16|Mimi Maura: de cómo es trabajar con su ex y tener a su hijo en su banda a su particular vers...
-DETALLE16|La artista puertorriqueña inicia una nueva etapa en su carrera de la mano de Bailaré, su álbum más reciente; este sábado lo presenta en Niceto Club
+NOTICIA16|En ocho de los once meses de 2026, el precio de la carne vacuna subió menos que la inflación
+DETALLE16|Según un informe del Ipcva, la desaceleración se acentuó en el último tramo del año y, en noviembre, el valor promedio de los cortes registró incluso una baja del 0,3% respecto del mes anterior
 FUENTE16|La Nacion
-NOTICIA17|Cirujana ortopédica, experta en longevidad: “Salga a caminar después de su comida más abunda...
-DETALLE17|Caminar después de comer reduce los picos de glucosa a partir de los 60 años. Qué recomienda una experta en longevidad y cuántos minutos alcanzan.
-FUENTE17|La Nacion
-NOTICIA18|Una palabra secreta, una comida familiar y la idea con la que un argentino conquistó Las Vegas
-DETALLE18|Matías Kreder y su equipo crearon en cuatro horas un juego para recuperar las conversaciones familiares y ganaron un hackaton por el que fueron premiados económicamente
+NOTICIA17|La Unión Europea logró un acuerdo para acelerar el traslado militar entre los Estados miembros
+DETALLE17|El pacto provisional aún debe recibir el respaldo del Consejo y del Parlamento, y unificará licencias, controles aduaneros y utilización de infraestructuras para operaciones dentro del bloque comunitario de defensa
+FUENTE17|Infobae Mundo
+NOTICIA18|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE18|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE18|La Nacion
-NOTICIA19|La guerra de los siete minutos: el Reino Unido podría quedar paralizado antes de que su Gobi...
-DETALLE19|Anthony Reeves, alto funcionario del Ministerio de Defensa británico describió un escenario donde energía, banca y transporte colapsan casi al mismo tiempo. La amenaza no busca destruir, sino inmovilizar
-FUENTE19|Infobae Mundo
-NOTICIA20|Develan la charla de alta tensión entre Oscar Piastri y su ingeniero en el cierre del Gran P...
-DETALLE20|El australiano perdió el control mientras luchaba por proteger su primer puesto; en el final, Max Verstappen lo relegó al segundo lugar y el de McLaren estalló contra su equipo
-FUENTE20|La Nacion
+NOTICIA19|Mimi Maura: de cómo es trabajar con su ex y tener a su hijo en su banda a su particular vers...
+DETALLE19|La artista puertorriqueña inicia una nueva etapa en su carrera de la mano de Bailaré, su álbum más reciente; este sábado lo presenta en Niceto Club
+FUENTE19|La Nacion
+NOTICIA20|Arranca la reunión del Consejo Superior de la UCA, en medio de la presión de Milei para que ...
+DETALLE20|Las autoridades de la Universidad Católica Argentina comenzarán a sesionar esta tarde y seguirán mañana, cuando está previsto que se aborde la controversia.El Presidente trató al investigador de "impresentable" y "delincuente", y reclamó que se tomen medidas contra él.El cruce se desató por el informe que mostró un ...
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
