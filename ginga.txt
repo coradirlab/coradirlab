@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 10:41:29
+ACTUALIZADO|2026-12-10 10:45:47
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Los mensajes de despedida tras la muerte del empresario argentino en el temporal de Paraguay
-DETALLE1|Raúl Alfonso Constantino, de 62 años, falleció cuando un vidrio cayó sobre él, en el momento en que había ráfagas de viento que superaban los 100 kilómetros por hora
+NOTICIA1|Qué se sabe de la trágica excursión en Córdoba donde murieron una monja y una niña de 9 años...
+DETALLE1|El fenómeno sorprendió a un contingente religioso que realizaba una salida con niñas en la localidad de Anisacate; los cuerpos fueron encontrados este jueves y otras 11 menores recibieron asistencia sanitaria
 FUENTE1|La Nacion
-NOTICIA2|Qué se sabe del estudiante de la UTN detenido por acceder a más de 1400 cuentas de correo el...
-DETALLE2|El acusado tiene 22 años y es investigado por presuntos delitos informáticos; el 98% de las cuentas vulneradas pertenecen a alumnas y la UNC dispuso un cambio obligatorio de contraseñas
+NOTICIA2|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
+DETALLE2|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
-DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Salió de una fiesta, robó una ambulancia, manejó alcoholizado y chocó contra un árbol en Cór...
+DETALLE3|El hombre se llevó el vehículo del Hospital Municipal de La Paz, que tenía las llaves colocadas y la puerta sin seguro; quedó detenido
 FUENTE3|La Nacion
-NOTICIA4|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE4|La divisa oficial se comercializa a $1650 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
+NOTICIA4|Festival de Doma y Folklore de Jesús María 2027: así es la grilla completa del tradicional e...
+DETALLE4|El evento se celebrará del 7 al 17 de enero en la ciudad de Jesús María; quiénes son los artistas convocados
 FUENTE4|La Nacion
-NOTICIA5|Últimos días para acceder a un reintegro de hasta $150.000 para viajar a Salta
-DETALLE5|Hasta el domingo 13 de diciembre se pueden contratar alojamientos, paquetes y excursiones con PreSalta; el programa devuelve el 50% de las compras en crédito para usar durante el verano
+NOTICIA5|Trasladaron a 350 presos de las alcaidías y comisarías porteñas al nuevo penal de Marcos Paz
+DETALLE5|La semana próxima será enviada una cantidad similar de reclusos
 FUENTE5|La Nacion
-NOTICIA6|El robo de 800 kilos de cocaína y la caída de Gafas, el capo narco detrás del sicario que ma...
-DETALLE6|Matías Omar Ferreira Abilleira, un uruguayo de 40 años, está acusado de ser el autor intelectual de los homicidios de dos integrantes de su organización criminal
+NOTICIA6|Los mensajes de despedida tras la muerte del empresario argentino en el temporal de Paraguay
+DETALLE6|Raúl Alfonso Constantino, de 62 años, falleció cuando un vidrio cayó sobre él, en el momento en que había ráfagas de viento que superaban los 100 kilómetros por hora
 FUENTE6|La Nacion
-NOTICIA7|“No puedo culpar a los chinos”: Lamelas volvió a respaldar a Milei ante empresarios industri...
-DETALLE7|El embajador de Estados Unidos aseguró que Trump, Rubio y Vance apoyan “100%” al gobierno argentino; Ternium advirtió que los recursos naturales no alcanzan para generar empleo
+NOTICIA7|Qué se sabe del estudiante de la UTN detenido por acceder a más de 1400 cuentas de correo el...
+DETALLE7|El acusado tiene 22 años y es investigado por presuntos delitos informáticos; el 98% de las cuentas vulneradas pertenecen a alumnas y la UNC dispuso un cambio obligatorio de contraseñas
 FUENTE7|La Nacion
-NOTICIA8|Boca después del Consejo de Fútbol: el poder de Riquelme y Arruabarrena y el rol de los exin...
-DETALLE8|El presidente y el técnico avanzan en el armado del plantel; el grupo de asesores se disolvió en 2025, aunque sus exintegrantes siguen ligados al club
+NOTICIA8|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE8|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE8|La Nacion
-NOTICIA9|Adiós al ICE: partidarios de Trump unen esfuerzos para liberar a un hombre de El Salvador de...
-DETALLE9|El caso generó una inusual alianza entre republicanos y demócratas en una pequeña comunidad rural.
-FUENTE9|Clarin
-NOTICIA10|El régimen de Corea del Norte disparó varios misiles de corto alcance por segundo día consec...
-DETALLE10|El Estado Mayor surcoreano informó que los proyectiles partieron desde la zona capitalina hacia las aguas orientales y que las fuerzas armadas reforzaron su vigilancia tras la nueva prueba militar
-FUENTE10|Infobae Mundo
-NOTICIA11|Tras el temporal de lluvias intensas y fuertes vientos en el AMBA: cómo seguirá el tiempo el...
-DETALLE11|El SMN anticipa jornadas nubladas, aunque sin lluvias, para la Ciudad y el Conurbano
+NOTICIA9|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE9|La divisa oficial se comercializa a $1650 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
+FUENTE9|La Nacion
+NOTICIA10|Últimos días para acceder a un reintegro de hasta $150.000 para viajar a Salta
+DETALLE10|Hasta el domingo 13 de diciembre se pueden contratar alojamientos, paquetes y excursiones con PreSalta; el programa devuelve el 50% de las compras en crédito para usar durante el verano
+FUENTE10|La Nacion
+NOTICIA11|El robo de 800 kilos de cocaína y la caída de Gafas, el capo narco detrás del sicario que ma...
+DETALLE11|Matías Omar Ferreira Abilleira, un uruguayo de 40 años, está acusado de ser el autor intelectual de los homicidios de dos integrantes de su organización criminal
 FUENTE11|La Nacion
-NOTICIA12|Dejó la actuación en Buenos Aires, se reinventó en Nueva York y hoy brilla en un musical de ...
-DETALLE12|Stefania Bulbarella tiene 34 años y es la diseñadora de proyecciones de Wanted, una obra que desde el mes pasado llena el teatro en los Estados Unidos; en una charla con LA NACION repasa toda su carrera
+NOTICIA12|“No puedo culpar a los chinos”: Lamelas volvió a respaldar a Milei ante empresarios industri...
+DETALLE12|El embajador de Estados Unidos aseguró que Trump, Rubio y Vance apoyan “100%” al gobierno argentino; Ternium advirtió que los recursos naturales no alcanzan para generar empleo
 FUENTE12|La Nacion
-NOTICIA13|Murieron una monja y una niña de 9 años que habían salido de excursión al río con un grupo e...
-DETALLE13|Las víctimas habían viajado junto a un contingente religioso por el día a un merendero en la localidad de Anisacate cuando fueron sorprendidas por la tormenta
+NOTICIA13|Boca después del Consejo de Fútbol: el poder de Riquelme y Arruabarrena y el rol de los exin...
+DETALLE13|El presidente y el técnico avanzan en el armado del plantel; el grupo de asesores se disolvió en 2025, aunque sus exintegrantes siguen ligados al club
 FUENTE13|La Nacion
-NOTICIA14|Julieta Prandi mostró el lugar seguro que encontró a dos meses de su separación de Emanuel O...
-DETALLE14|La modelo compartió en sus redes sociales las mejores postales de su día al aire libre y rodeada de caballos y dejó una reflexión
-FUENTE14|La Nacion
-NOTICIA15|A qué hora de Argentina son los Game Awards 2026 y dónde ver en vivo
-DETALLE15|El show de premios de la industria de gaming tendrá lugar este jueves 10 de diciembre; GTA 6 el máximo favorito
-FUENTE15|La Nacion
-NOTICIA16|Anses: cuándo cobro la jubilación de diciembre si mi DNI termina en 2, con aumento y aguinaldo
-DETALLE16|El organismo previsional paga las jubilaciones a los DNI terminados en 2 en fechas diferentes, según cobren el haber mínimo, superior o una pensión
+NOTICIA14|Adiós al ICE: partidarios de Trump unen esfuerzos para liberar a un hombre de El Salvador de...
+DETALLE14|El caso generó una inusual alianza entre republicanos y demócratas en una pequeña comunidad rural.
+FUENTE14|Clarin
+NOTICIA15|El régimen de Corea del Norte disparó varios misiles de corto alcance por segundo día consec...
+DETALLE15|El Estado Mayor surcoreano informó que los proyectiles partieron desde la zona capitalina hacia las aguas orientales y que las fuerzas armadas reforzaron su vigilancia tras la nueva prueba militar
+FUENTE15|Infobae Mundo
+NOTICIA16|Tras el temporal de lluvias intensas y fuertes vientos en el AMBA: cómo seguirá el tiempo el...
+DETALLE16|El SMN anticipa jornadas nubladas, aunque sin lluvias, para la Ciudad y el Conurbano
 FUENTE16|La Nacion
-NOTICIA17|El error más común al armar el arbolito de Navidad y el truco para lograr la decoración perf...
-DETALLE17|Aunque parece una tarea sencilla, existe un orden recomendado para colocar los adornos y conseguir una decoración más armoniosa
+NOTICIA17|Dejó la actuación en Buenos Aires, se reinventó en Nueva York y hoy brilla en un musical de ...
+DETALLE17|Stefania Bulbarella tiene 34 años y es la diseñadora de proyecciones de Wanted, una obra que desde el mes pasado llena el teatro en los Estados Unidos; en una charla con LA NACION repasa toda su carrera
 FUENTE17|La Nacion
-NOTICIA18|Habló la hija de Leonardo Bertulazzi: “Mi padre no se fugó por motivos ideológicos sino prác...
-DETALLE18|Claudia tiene 52 años y vive en Génova con su pareja y su hija de casi 7 años; había visitado en la Argentina a su padre, exintegrante de las Brigas Rojas italianas
+NOTICIA18|Murieron una monja y una niña de 9 años que habían salido de excursión al río con un grupo e...
+DETALLE18|Las víctimas habían viajado junto a un contingente religioso por el día a un merendero en la localidad de Anisacate cuando fueron sorprendidas por la tormenta
 FUENTE18|La Nacion
-NOTICIA19|El Parlamento de Israel vota si Gadi Eisenkot se convierte en primer ministro y pone fin a l...
-DETALLE19|Los legisladores definirán esta tarde si el exjefe militar alcanza los votos para formar gobierno, aunque dependerá de una frágil y diversa coalición
+NOTICIA19|Julieta Prandi mostró el lugar seguro que encontró a dos meses de su separación de Emanuel O...
+DETALLE19|La modelo compartió en sus redes sociales las mejores postales de su día al aire libre y rodeada de caballos y dejó una reflexión
 FUENTE19|La Nacion
-NOTICIA20|Embajador de Estados Unidos: “Trump apoya al Gobierno de Milei, no a otro”
-DETALLE20|Peter Lamelas aseguró que el Gobierno de Estados Unidos mantiene su apoyo a Milei y la administración libertaria. Dardos contra China y el desafío de transformar estabilidad por desarrollo.
-FUENTE20|Clarin
+NOTICIA20|A qué hora de Argentina son los Game Awards 2026 y dónde ver en vivo
+DETALLE20|El show de premios de la industria de gaming tendrá lugar este jueves 10 de diciembre; GTA 6 el máximo favorito
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
