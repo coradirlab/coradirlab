@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.6 C - Llovizna - Viento 12.8 km/h E
-ACTUALIZADO|2026-12-10 13:55:36
+CLIMA|16.5 C - Llovizna - Viento 13.3 km/h E
+ACTUALIZADO|2026-12-10 14:01:33
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Llegó a la Argentina como turista y ahora está preso por violar a “acompañantes VIP” en hote...
-DETALLE1|El sospechoso, identificado como José David Garzón Obando, fue detenido en un spa situado a 300 metros del Obelisco
+NOTICIA1|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE2|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
+NOTICIA2|Dolor lumbar: qué es, por qué ocurre con más frecuencia de la que pensamos y cómo mejorarlo
+DETALLE2|Jorge Tartaglione, médico cardiólogo, abordó en LN+ las causas y los hábitos asociados a esta molestia; qué medidas pueden aliviarla y cuáles son las señales que requieren una consulta urgente
 FUENTE2|La Nacion
-NOTICIA3|Bienes Personales 2026: cómo reducir la carga fiscal antes de fin de año
-DETALLE3|Quedan alcanzados quienes tengan bienes valuados en al menos $512 millones; la vivienda no tributará hasta un valor de $1792 millones
+NOTICIA3|Intervinieron el PAMI de Santa Cruz tras la muerte de Maximiliano Kruger, investigado por co...
+DETALLE3|
 FUENTE3|La Nacion
-NOTICIA4|Fecha de las elecciones en Independiente: cuándo son y todos los candidatos
-DETALLE4|Los comicios para elegir al sucesor de Néstor Grindetti tendrán lugar este fin de semana en la sede que el club tiene en Avellaneda
+NOTICIA4|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
+DETALLE4|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
 FUENTE4|La Nacion
-NOTICIA5|Murió Maximiliano Kruger, funcionario del PAMI de Santa Cruz: investigado por corrupción
-DETALLE5|El funcionario cayó desde un balcón de un sexto piso; el miércoles la Justicia allanó la sede del organismo y le secuestró el celular
+NOTICIA5|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
+DETALLE5|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
 FUENTE5|La Nacion
-NOTICIA6|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
-DETALLE6|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
+NOTICIA6|Llegó a la Argentina como turista y ahora está preso por violar a “acompañantes VIP” en hote...
+DETALLE6|El sospechoso, identificado como José David Garzón Obando, fue detenido en un spa situado a 300 metros del Obelisco
 FUENTE6|La Nacion
-NOTICIA7|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
-DETALLE7|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
-FUENTE7|La Nacion
-NOTICIA8|Tres años de Javier Milei: el vínculo entre el Presidente y los gobernadores estuvo marcado ...
-DETALLE8|En el inicio del último tramo de su mandato, el primer mandatario dejó de catalogarlos como “casta” y buscó un acercamiento; un balance de los momentos clave de la relación con las provincias
+NOTICIA7|Gadi Eisenkot presentó su gobierno ante el Parlamento de Israel: prometió unión y una invest...
+DETALLE7|El primer ministro designado habló entre gritos de la coalición saliente, que fue expulsada del recinto en parte. Prometió reclutar más soldados y crear una comisión estatal sobre el ataque de Hamas de 2023. La votación de confianza no se espera antes de las 20:00 locales
+FUENTE7|Infobae Mundo
+NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE8|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
 FUENTE8|La Nacion
-NOTICIA9|La libertad de elegir en la era de la inteligencia artificial
-DETALLE9|La IA puede influir deliberadamente sobre nuestras preferencias electorales al intervenir en algo anterior al voto: la formación de nuestras opiniones
+NOTICIA9|Bienes Personales 2026: cómo reducir la carga fiscal antes de fin de año
+DETALLE9|Quedan alcanzados quienes tengan bienes valuados en al menos $512 millones; la vivienda no tributará hasta un valor de $1792 millones
 FUENTE9|La Nacion
-NOTICIA10|Apoyo a Milei y fuerte crítica a China del embajador de Estados Unidos
-DETALLE10|Peter Lamelas aseguró que Trump, Rubio y Vance apoyan “100%” al gobierno argentino; Ternium advirtió que los recursos naturales no alcanzan para generar empleo
+NOTICIA10|Fecha de las elecciones en Independiente: cuándo son y todos los candidatos
+DETALLE10|Los comicios para elegir al sucesor de Néstor Grindetti tendrán lugar este fin de semana en la sede que el club tiene en Avellaneda
 FUENTE10|La Nacion
-NOTICIA11|La Justicia designó como interventor del gremio de los ruralistas a un funcionario de la Sec...
-DETALLE11|Gastón Alejandro Martín fue ubicado a través de un fallo como delegado normalizador de la Uatre; hasta la designación, se desempeñaba bajo las órbita de Julio Cordero, que en 2025 había pedido intervenir el sindicato
+NOTICIA11|Murió Maximiliano Kruger, funcionario del PAMI de Santa Cruz: investigado por corrupción
+DETALLE11|El funcionario cayó desde un balcón de un sexto piso; el miércoles la Justicia allanó la sede del organismo y le secuestró el celular
 FUENTE11|La Nacion
-NOTICIA12|Carlos Gutiérrez, veterinario: “Cuando un gato se acerca con la cola levantada, eso es un si...
-DETALLE12|A través de pequeños gestos cotidianos, los felinos transmiten mensajes que muchas veces pasan desapercibidos para sus dueños
+NOTICIA12|Tres años de Javier Milei: el vínculo entre el Presidente y los gobernadores estuvo marcado ...
+DETALLE12|En el inicio del último tramo de su mandato, el primer mandatario dejó de catalogarlos como “casta” y buscó un acercamiento; un balance de los momentos clave de la relación con las provincias
 FUENTE12|La Nacion
-NOTICIA13|Mario Pergolini fue lapidario con Wanda Nara por su excéntrica fiesta de cumpleaños de 40: “...
-DETALLE13|El conductor se enteró del megafestejo para 200 personas que se estaría organizando en el Palacio Sans Souci y no se guardó sus opiniones
+NOTICIA13|La libertad de elegir en la era de la inteligencia artificial
+DETALLE13|La IA puede influir deliberadamente sobre nuestras preferencias electorales al intervenir en algo anterior al voto: la formación de nuestras opiniones
 FUENTE13|La Nacion
-NOTICIA14|Cómo hacer el postre brasileño de frutillas y chocolate blanco que se volvió viral y es idea...
-DETALLE14|Con pocos ingredientes y sin necesidad de encender el horno, esta receta es una alternativa para sorprender a los invitados durante las fiestas
+NOTICIA14|Apoyo a Milei y fuerte crítica a China del embajador de Estados Unidos
+DETALLE14|Peter Lamelas aseguró que Trump, Rubio y Vance apoyan “100%” al gobierno argentino; Ternium advirtió que los recursos naturales no alcanzan para generar empleo
 FUENTE14|La Nacion
-NOTICIA15|La reina Máxima impactó en su visita a Qatar al lucir la pieza de joyería más valiosa de su ...
-DETALLE15|Los reyes de los Países Bajos asistieron a un banquete en el Palacio de Lusail y la monarca se robó todas las miradas con su elegante e histórico look
+NOTICIA15|La Justicia designó como interventor del gremio de los ruralistas a un funcionario de la Sec...
+DETALLE15|Gastón Alejandro Martín fue ubicado a través de un fallo como delegado normalizador de la Uatre; hasta la designación, se desempeñaba bajo las órbita de Julio Cordero, que en 2025 había pedido intervenir el sindicato
 FUENTE15|La Nacion
-NOTICIA16|El Senado bonaerense aprobó la ley provincial contra la ludopatía
-DETALLE16|La iniciativa consiguió apoyo unánime de los bloques; la oposición votó a favor en general y rechazó algunos artículos en la evaluación en particular
+NOTICIA16|Carlos Gutiérrez, veterinario: “Cuando un gato se acerca con la cola levantada, eso es un si...
+DETALLE16|A través de pequeños gestos cotidianos, los felinos transmiten mensajes que muchas veces pasan desapercibidos para sus dueños
 FUENTE16|La Nacion
-NOTICIA17|La chicana de la China Suárez desde México el día del cumpleaños de Wanda Nara
-DETALLE17|Este 10 de diciembre la conductora celebra sus 40 años y la actriz, que está de vacaciones con Mauro Icardi, tuvo un gesto que no pasó inadvertido
+NOTICIA17|Mario Pergolini fue lapidario con Wanda Nara por su excéntrica fiesta de cumpleaños de 40: “...
+DETALLE17|El conductor se enteró del megafestejo para 200 personas que se estaría organizando en el Palacio Sans Souci y no se guardó sus opiniones
 FUENTE17|La Nacion
-NOTICIA18|Li Ping, experta en medicina china: “La siesta está buenísima, pero no es de dos horas, es d...
-DETALLE18|La especialista ahondó en diferentes temáticas que preocupan o influyen en el individuo moderno; al mismo tiempo destacó qué hábitos pueden mejorar nuestra rutina
+NOTICIA18|Cómo hacer el postre brasileño de frutillas y chocolate blanco que se volvió viral y es idea...
+DETALLE18|Con pocos ingredientes y sin necesidad de encender el horno, esta receta es una alternativa para sorprender a los invitados durante las fiestas
 FUENTE18|La Nacion
-NOTICIA19|Le entregaron el resultado de la biopsia de otro paciente, temió tener un tumor y la Justici...
-DETALLE19|Le entregaron la biopsia de otro paciente y temió tener un tumor durante meses. La Cámara de Mercedes condenó a la clínica y al patólogo a indemnizarlo.
+NOTICIA19|La reina Máxima impactó en su visita a Qatar al lucir la pieza de joyería más valiosa de su ...
+DETALLE19|Los reyes de los Países Bajos asistieron a un banquete en el Palacio de Lusail y la monarca se robó todas las miradas con su elegante e histórico look
 FUENTE19|La Nacion
-NOTICIA20|Franco Yankelevich le dedicó un sentido mensaje de cumpleaños a su abuelo Gustavo: “No me al...
-DETALLE20|El productor cumplió 77 años y su nieto mayor se expresó a través de su cuenta de Instagram; “Gracias por ser mi lugar seguro”, le dijo; los detalles en la nota
+NOTICIA20|El Senado bonaerense aprobó la ley provincial contra la ludopatía
+DETALLE20|La iniciativa consiguió apoyo unánime de los bloques; la oposición votó a favor en general y rechazó algunos artículos en la evaluación en particular
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
