@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.9 C - Llovizna - Viento 14.7 km/h E
-ACTUALIZADO|2026-12-10 15:10:48
+CLIMA|15.9 C - Llovizna intensa - Viento 14.1 km/h E
+ACTUALIZADO|2026-12-10 15:15:49
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Murió Maximiliano Kruger, funcionario del PAMI de Santa Cruz: investigado por presunta corru...
-DETALLE1|El funcionario cayó desde un balcón de un sexto piso; el miércoles la Justicia allanó la sede del organismo y le secuestró el celular; intervinieron la seccional del PAMI
-FUENTE1|La Nacion
-NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE2|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
-FUENTE2|La Nacion
-NOTICIA3|España eliminó a Senegal por penales y va por el Mundial Sub 17, otro capítulo de su dominio...
-DETALLE3|El conjunto europeo igualó 0-0 y se impuso por 4-2 en la definición, con el mismo arquero que fue verdugo de la Argentina; el domingo, la final ante Italia en Doha
+NOTICIA1|Arabia Saudita bombardeó Saná tras el ataque de los hutíes contra un rascacielos de Riad
+DETALLE1|Las incursiones aéreas se extendieron a Hodeida, Taiz, Hajja y Dhamar, un día después de que un proyectil impactara un rascacielos situado en el centro financiero de la capital del reino
+FUENTE1|Infobae Mundo
+NOTICIA2|Por más de 2.200 años, el Danubio ocultó el mayor tesoro de hierro de la prehistoria europea
+DETALLE2|Trabajadores de una planta de extracción de grava detectaron por accidente, en Austria, un cargamento de casi 500 barras metálicas que superaba la tonelada de peso y que redefinió la escala del comercio celta
+FUENTE2|Infobae Mundo
+NOTICIA3|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Condenaron a 12 años de prisión al hombre que apuñaló a dos bailarinas en un estudio de danz...
-DETALLE4|La pena a Sebastián Villarreal fue impuesta por el Tribunal Oral en lo Criminal y Correccional N° 11, a cargo del debate
+NOTICIA4|España eliminó a Senegal por penales y va por el Mundial Sub 17, otro capítulo de su dominio...
+DETALLE4|El conjunto europeo igualó 0-0 y se impuso por 4-2 en la definición, con el mismo arquero que fue verdugo de la Argentina; el domingo, la final ante Italia en Doha
 FUENTE4|La Nacion
-NOTICIA5|Así es la experiencia de nadar entre la fauna marina en una playa de la Argentina: “Aparecen...
-DETALLE5|Diferentes experiencias para principiantes y buzos certificados en Puerto Pirámides; las propuestas incluyen bautismos submarinos y encuentros con fauna silvestre durante todo el año
+NOTICIA5|Murió Maximiliano Kruger, funcionario del PAMI de Santa Cruz: investigado por presunta corru...
+DETALLE5|El funcionario cayó desde un balcón de un sexto piso; el miércoles la Justicia allanó la sede del organismo y le secuestró el celular; intervinieron la seccional del PAMI
 FUENTE5|La Nacion
-NOTICIA6|Conrado Estol advierte por qué dormirse muy rápido puede ser una señal de falta de sueño
-DETALLE6|El neurólogo subrayó la importancia de tener una conducta adecuada a la hora de dormir para poder descansar y rendir mejor al día siguiente
+NOTICIA6|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE6|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
 FUENTE6|La Nacion
-NOTICIA7|“Una hermosa lluvia”: el agua llegó en un momento clave para los maíces y permitirá acelerar...
-DETALLE7|Con acumulados que en algunas localidades superaron los 80 milímetros, las precipitaciones ayudarán a recomponer las reservas de agua en los suelos; en cambio, podrían demorar el avance de la cosecha de trigo
+NOTICIA7|Condenaron a 12 años de prisión al hombre que apuñaló a dos bailarinas en un estudio de danz...
+DETALLE7|La pena a Sebastián Villarreal fue impuesta por el Tribunal Oral en lo Criminal y Correccional N° 11, a cargo del debate
 FUENTE7|La Nacion
-NOTICIA8|Los psicólogos coinciden: el error más común es pensar la jubilación únicamente desde lo fin...
-DETALLE8|Dejar de trabajar suele idealizarse como el inicio de un descanso eterno, pero la falta de rutina y de un proyecto claro puede desencadenar aislamiento
+NOTICIA8|Así es la experiencia de nadar entre la fauna marina en una playa de la Argentina: “Aparecen...
+DETALLE8|Diferentes experiencias para principiantes y buzos certificados en Puerto Pirámides; las propuestas incluyen bautismos submarinos y encuentros con fauna silvestre durante todo el año
 FUENTE8|La Nacion
-NOTICIA9|Elio Marchi: de la charla final con Lino Patalano a los caprichos de Julio Bocca y el abrazo...
-DETALLE9|El reconocido gestor cultural recibió a LA NACION en su caserón colonial de San Telmo para repasar su vida, un recorrido atípico que atraviesa la historia dorada del espectáculo argentino
+NOTICIA9|Conrado Estol advierte por qué dormirse muy rápido puede ser una señal de falta de sueño
+DETALLE9|El neurólogo subrayó la importancia de tener una conducta adecuada a la hora de dormir para poder descansar y rendir mejor al día siguiente
 FUENTE9|La Nacion
-NOTICIA10|El Parlamento de Israel vota si Gadi Eisenkot se convierte en primer ministro y pone fin a l...
-DETALLE10|Los legisladores definirán esta tarde si el exjefe militar alcanza los votos para formar gobierno, aunque dependerá de una frágil y diversa coalición
+NOTICIA10|“Una hermosa lluvia”: el agua llegó en un momento clave para los maíces y permitirá acelerar...
+DETALLE10|Con acumulados que en algunas localidades superaron los 80 milímetros, las precipitaciones ayudarán a recomponer las reservas de agua en los suelos; en cambio, podrían demorar el avance de la cosecha de trigo
 FUENTE10|La Nacion
-NOTICIA11|Best Tourism Villages 2026: cuáles son los ocho pueblos argentinos que compiten por estar en...
-DETALLE11|La ceremonia de premiación se realizará este jueves 10 de diciembre en Buenos Aires; historia, gastronomía, naturaleza y tradiciones distinguen a las localidades que representan al país
+NOTICIA11|Los psicólogos coinciden: el error más común es pensar la jubilación únicamente desde lo fin...
+DETALLE11|Dejar de trabajar suele idealizarse como el inicio de un descanso eterno, pero la falta de rutina y de un proyecto claro puede desencadenar aislamiento
 FUENTE11|La Nacion
-NOTICIA12|Intervinieron el PAMI de Santa Cruz tras la muerte de Maximiliano Kruger, investigado por co...
-DETALLE12|El funcionario de 30 años cayó desde un balcón de un sexto piso; el miércoles, la Justicia allanó la sede del organismo y secuestró el celular de la víctima
+NOTICIA12|Elio Marchi: de la charla final con Lino Patalano a los caprichos de Julio Bocca y el abrazo...
+DETALLE12|El reconocido gestor cultural recibió a LA NACION en su caserón colonial de San Telmo para repasar su vida, un recorrido atípico que atraviesa la historia dorada del espectáculo argentino
 FUENTE12|La Nacion
-NOTICIA13|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
-DETALLE13|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA13|El Parlamento de Israel vota si Gadi Eisenkot se convierte en primer ministro y pone fin a l...
+DETALLE13|Los legisladores definirán esta tarde si el exjefe militar alcanza los votos para formar gobierno, aunque dependerá de una frágil y diversa coalición
 FUENTE13|La Nacion
-NOTICIA14|Qué es el virus Nipah: el brote en India ya dejó al menos cinco muertes
-DETALLE14|La infección se transmite de los animales a los seres humanos y también puede propagarse a través de alimentos contaminados o por contacto estrecho con personas infectadas
-FUENTE14|Infobae Mundo
-NOTICIA15|Hackeo masivo en Texas: qué se sabe del ataque con IA a sistemas de desempleo y cómo afecta ...
-DETALLE15|Hackeo masivo en Texas: qué se sabe del ataque con IA que afectó los sistemas de desempleo, dejó portales fuera de servicio y complicó los trámites de los beneficiarios
+NOTICIA14|Best Tourism Villages 2026: cuáles son los ocho pueblos argentinos que compiten por estar en...
+DETALLE14|La ceremonia de premiación se realizará este jueves 10 de diciembre en Buenos Aires; historia, gastronomía, naturaleza y tradiciones distinguen a las localidades que representan al país
+FUENTE14|La Nacion
+NOTICIA15|Intervinieron el PAMI de Santa Cruz tras la muerte de Maximiliano Kruger, investigado por co...
+DETALLE15|El funcionario de 30 años cayó desde un balcón de un sexto piso; el miércoles, la Justicia allanó la sede del organismo y secuestró el celular de la víctima
 FUENTE15|La Nacion
-NOTICIA16|Cómo podría cambiar el trabajo en la Argentina en la próxima década
-DETALLE16|Un estudio analiza cómo podría cambiar el mercado laboral argentino en los próximos diez años
-FUENTE16|La Nacion
-NOTICIA17|Eisenkot presentó su gobierno en el Parlamento israelí: “Abrimos un nuevo capítulo”
-DETALLE17|El primer ministro designado prometió cerrar “el capítulo de la discordia”, crear una comisión estatal sobre el ataque de Hamas de 2023 y reclutar más soldados. Habló interrumpido por diputados de Netanyahu, algunos de los cuales fueron expulsados del recinto
-FUENTE17|Infobae Mundo
-NOTICIA18|La IA es más persuasiva que los humanos y genera cada vez más dependencia, según un estudio
-DETALLE18|Un estudio de 2 años en el que participaron 80.000 personas encontró que la capacidad de la IA de presentar datos como contrastables le da gran influencia a sus argumentos, pero con un límite notable en su precisión
+NOTICIA16|Qué es el virus Nipah: el brote en India ya dejó al menos cinco muertes
+DETALLE16|La infección se transmite de los animales a los seres humanos y también puede propagarse a través de alimentos contaminados o por contacto estrecho con personas infectadas
+FUENTE16|Infobae Mundo
+NOTICIA17|Hackeo masivo en Texas: qué se sabe del ataque con IA a sistemas de desempleo y cómo afecta ...
+DETALLE17|Hackeo masivo en Texas: qué se sabe del ataque con IA que afectó los sistemas de desempleo, dejó portales fuera de servicio y complicó los trámites de los beneficiarios
+FUENTE17|La Nacion
+NOTICIA18|Cómo podría cambiar el trabajo en la Argentina en la próxima década
+DETALLE18|Un estudio analiza cómo podría cambiar el mercado laboral argentino en los próximos diez años
 FUENTE18|La Nacion
-NOTICIA19|La Justicia designó como interventor del gremio de los ruralistas a un funcionario de la Sec...
-DETALLE19|Gastón Alejandro Martín fue ubicado a través de un fallo como delegado normalizador de la Uatre; hasta la designación, se desempeñaba bajo las órbita de Julio Cordero, que en 2025 había pedido intervenir el sindicato
-FUENTE19|La Nacion
-NOTICIA20|La TV dice adiós: cuándo son los últimos programas de Andy Kusnetzoff, Mario Pergolini y Mir...
-DETALLE20|A un mes del final del año, muchos ciclos se preparan para cerrar sus propuestas; además, esta noche en el ciclo de Otro día perdido estará Lali Espósito
+NOTICIA19|Eisenkot presentó su gobierno en el Parlamento israelí: “Abrimos un nuevo capítulo”
+DETALLE19|El primer ministro designado prometió cerrar “el capítulo de la discordia”, crear una comisión estatal sobre el ataque de Hamas de 2023 y reclutar más soldados. Habló interrumpido por diputados de Netanyahu, algunos de los cuales fueron expulsados del recinto
+FUENTE19|Infobae Mundo
+NOTICIA20|La IA es más persuasiva que los humanos y genera cada vez más dependencia, según un estudio
+DETALLE20|Un estudio de 2 años en el que participaron 80.000 personas encontró que la capacidad de la IA de presentar datos como contrastables le da gran influencia a sus argumentos, pero con un límite notable en su precisión
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
