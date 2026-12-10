@@ -1,67 +1,62 @@
-CANAL|CoradirLab TV
-CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 13:31:09
-FUENTES_OK|4
-TOTAL_NOTICIAS|20
-NOTICIA1|Murió Maximiliano Kruger, funcionario del PAMI de Santa Cruz: estaba investigado por corrupción
-DETALLE1|El funcionario cayó desde un balcón de un sexto piso; el miércoles la Justicia allanó la sede del organismo y le secuestró el celular
+NOTICIA1|El Senado bonaerense aprobó la ley provincial contra la ludopatía
+DETALLE1|La iniciativa consiguió apoyo unánime de los bloques; la oposición apoyó en la votación en general y rechazó algunos artículos en la evaluación en particular
 FUENTE1|La Nacion
-NOTICIA2|Cómo hacer el postre brasileño de frutillas y chocolate blanco que se volvió viral y es idea...
-DETALLE2|Con pocos ingredientes y sin necesidad de encender el horno, esta receta es una alternativa para sorprender a los invitados durante las fiestas
+NOTICIA2|La chicana de la China Suárez desde México el día del cumpleaños de Wanda Nara
+DETALLE2|Este 10 de diciembre la conductora celebra sus 40 años y la actriz, que está de vacaciones con Mauro Icardi, tuvo un gesto que no pasó inadvertido
 FUENTE2|La Nacion
-NOTICIA3|Quién era Maximiliano Kruger, el funcionario del PAMI de Santa Cruz que era investigado por ...
-DETALLE3|El jefe de Administración del organismo y militante de La Libertad Avanza tenía 30 años
+NOTICIA3|Li Ping, experta en medicina china: “La siesta está buenísima, pero no es de dos horas, es d...
+DETALLE3|La especialista ahondó en diferentes temáticas que preocupan o influyen en el individuo moderno; al mismo tiempo destacó qué hábitos pueden mejorar nuestra rutina
 FUENTE3|La Nacion
-NOTICIA4|Gadi Eisenkot presentó su gobierno ante el Parlamento de Israel: prometió unión y una invest...
-DETALLE4|El primer ministro designado habló entre gritos de la coalición saliente, que fue expulsada del recinto en parte. Prometió reclutar más soldados y crear una comisión estatal sobre el ataque de Hamas de 2023. La votación de confianza no se espera antes de las 20:00 locales
-FUENTE4|Infobae Mundo
-NOTICIA5|España eliminó a Senegal por penales y va por el Mundial Sub 17, otro capítulo de su dominio...
-DETALLE5|El conjunto europeo igualó 0-0 y se impuso por 4-2 en la definición, con el mismo arquero que fue verdugo de la Argentina
+NOTICIA4|Le entregaron el resultado de la biopsia de otro paciente, temió tener un tumor y la Justici...
+DETALLE4|Le entregaron la biopsia de otro paciente y temió tener un tumor durante meses. La Cámara de Mercedes condenó a la clínica y al patólogo a indemnizarlo.
+FUENTE4|La Nacion
+NOTICIA5|Franco Yankelevich le dedicó un sentido mensaje de cumpleaños a su abuelo Gustavo: “No me al...
+DETALLE5|El productor cumplió 77 años y su nieto mayor se expresó a través de su cuenta de Instagram; “Gracias por ser mi lugar seguro”, le dijo; los detalles en la nota
 FUENTE5|La Nacion
-NOTICIA6|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE6|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
+NOTICIA6|Carlos Gutiérrez, veterinario: “Cuando un gato se acerca con la cola levantada, eso es un si...
+DETALLE6|A través de pequeños gestos cotidianos, los felinos transmiten mensajes que muchas veces pasan desapercibidos para sus dueños
 FUENTE6|La Nacion
-NOTICIA7|Trump afirmó que Eisenkot “hará un gran trabajo” como primer ministro de Israel
-DETALLE7|El mandatario estadounidense expresó su respaldo al exjefe militar antes del debate parlamentario y recordó que habló con él la semana pasada. Durante la campaña había apoyado a Benjamín Netanyahu
-FUENTE7|Infobae Mundo
-NOTICIA8|La reina Máxima impactó en su visita a Qatar al lucir la pieza de joyería más valiosa de su ...
-DETALLE8|Los reyes de los Países Bajos asistieron a un banquete en el Palacio de Lusail y la monarca se robó todas las miradas con su elegante e histórico look
+NOTICIA7|El error más común al armar el arbolito de Navidad y el truco para lograr la decoración perf...
+DETALLE7|Aunque parece una tarea sencilla, existe un orden recomendado para colocar los adornos y conseguir una decoración más armoniosa
+FUENTE7|La Nacion
+NOTICIA8|Julieta Prandi mostró el lugar seguro que encontró a dos meses de su separación de Emanuel O...
+DETALLE8|La modelo compartió en sus redes sociales las mejores postales de su día al aire libre y rodeada de caballos y dejó una reflexión
 FUENTE8|La Nacion
-NOTICIA9|Una palabra secreta, una comida familiar y la idea con la que un argentino conquistó Las Vegas
-DETALLE9|Matías Kreder y su equipo crearon en cuatro horas un juego para recuperar las conversaciones familiares y ganaron un hackaton por el que fueron premiados económicamente
+NOTICIA9|Uma, la hija de Amalia Granata y el “Ogro” Fabbiani, reveló a qué se dedica
+DETALLE9|La joven de 18 años dejó la carrera de periodismo deportivo tras sufrir una lesión y empezó a dar sus primeros pasos en el mundo laboral
 FUENTE9|La Nacion
-NOTICIA10|Atacado por Milei, Salvia dijo que afronta una “ola de terrorismo político y psicológico”, p...
-DETALLE10|El director del Observatorio de la Deuda Social Argentina anunció que “de ninguna manera” se plantea dejar su puesto; el Consejo Superior de la UCA se reúne hoy y podría adelantar una definición sobre el tema
+NOTICIA10|Murió Maximiliano Kruger, funcionario del PAMI de Santa Cruz: estaba investigado por corrupción
+DETALLE10|El funcionario cayó desde un balcón de un sexto piso; el miércoles la Justicia allanó la sede del organismo y le secuestró el celular
 FUENTE10|La Nacion
-NOTICIA11|Las lecciones de El Principito sobre el amor propio y las emociones que siguen vigentes
-DETALLE11|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA11|El truco de los chefs para servir el vitel toné en versión finger food sin que se desarme
+DETALLE11|Ideal para mesas navideñas descontracturadas y reuniones de pie; a diferencia de los arrollados tradicionales que suelen humedecerse, esta técnica de sellado conserva la textura firme y suma un contraste fresco
 FUENTE11|La Nacion
-NOTICIA12|Qué se sabe de la trágica excursión en Córdoba donde murieron una monja y una niña de 9 años...
-DETALLE12|El fenómeno sorprendió a un contingente religioso que realizaba una salida con niñas en la localidad de Anisacate; los cuerpos fueron encontrados este jueves y otras 11 menores recibieron asistencia sanitaria
+NOTICIA12|Duki habló de su transformación física y contó su proceso para bajar 20 kilos: “No me reconocí”
+DETALLE12|El músico estuvo en Otro día perdido (eltrece) y reflexionó sobre el cambio que tuvo; también habló de su desintoxicación y el rol de su novia Emilia Mernes
 FUENTE12|La Nacion
-NOTICIA13|Qué se sabe del estudiante de la UTN detenido por acceder a más de 1400 cuentas de correo el...
-DETALLE13|El acusado tiene 22 años y es investigado por presuntos delitos informáticos; el 98% de las cuentas vulneradas pertenecen a alumnas y la UNC dispuso un cambio obligatorio de contraseñas
+NOTICIA13|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE13|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE13|La Nacion
-NOTICIA14|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE14|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA14|Felisa González, 102 años: “Desayuno leche con galletas María todos los días”
+DETALLE14|Vive y trabaja en el campo desde que tiene uso de razón; su vida transcurre entre la familia y lo que aporta la tierra, fundamentos que según ella la mantienen con vitalidad
 FUENTE14|La Nacion
-NOTICIA15|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
-DETALLE15|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
+NOTICIA15|Antonela Roccuzzo se adelantó a la Navidad: look festivo, decoración y el regalo perfecto
+DETALLE15|La rosarina compartió con sus seguidores de Instagram cómo vive la que definió como “la época más bonita del año”
 FUENTE15|La Nacion
-NOTICIA16|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
-DETALLE16|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
+NOTICIA16|El proyecto de Brad Pitt en África: creó un refugio de siete hectáreas que hoy resguarda a e...
+DETALLE16|El actor respaldó la iniciativa mediante su fundación y permitió ampliar las instalaciones destinadas a la protección de felinos en Namibia; los detalles en la nota
 FUENTE16|La Nacion
-NOTICIA17|La historia de la niña de 10 años que sobrevivió a una cirugía de riesgo tras un tumor en la...
-DETALLE17|Jorge Tartaglione, médico cardiólogo, relató en LN+ la intervención quirúrgica de la menor en una zona crítica; los especialistas del Garrahan utilizaron una técnica endonasal asistida por un sistema de geolocalización de alta precisión
+NOTICIA17|Las fotos de la celebración de Nicolás Cabré y Rocío Pardo por su primer aniversario de casados
+DETALLE17|Los actores decidieron honrar aquella fecha especial de sus vidas con una fiesta en Córdoba, provincia de la que ella es oriunda
 FUENTE17|La Nacion
-NOTICIA18|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
-DETALLE18|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA18|Crearon un peine para combatir la alopecia: “Aumenta significativamente la eficacia de la re...
+DETALLE18|Investigadores desarrollaron un dispositivo bioelectrónico que utiliza impulsos eléctricos y moléculas terapéuticas; logra la recuperación de casi la totalidad del cabello en modelos experimentales
 FUENTE18|La Nacion
-NOTICIA19|La Recopa de Campeones quedó suspendida: la AFA creó un torneo que ahora no sabe cuándo jugar
-DETALLE19|El argumento fue el escaso descanso que podría tener Central, aunque Boca y Estudiantes tampoco querían jugar en enero
+NOTICIA19|Vuelven los alacranes: qué recomiendan los expertos ante la aparición de uno en el hogar
+DETALLE19|El aumento de la temperatura moviliza a estos arácnidos hacia las viviendas; las autoridades sanitarias aconsejan medidas preventivas para evitar riesgos en la salud
 FUENTE19|La Nacion
-NOTICIA20|El falso diplomático que seducía a mujeres y las llevaba a escondidas a la residencia del em...
-DETALLE20|El funcionario se presentaba en aplicaciones de citas con una identidad ficticia y decía ser la mano derecha del jefe de la misión; la Cancillería abrió una investigación por el presunto uso indebido de recursos públicos
+NOTICIA20|El pueblo escondido cerca de Carlos Paz con playas en el lago San Roque y menos de cuatro mi...
+DETALLE20|Esta localidad del Valle de Punilla ofrece un refugio serrano con acceso directo al agua; los turistas encuentran allí una alternativa tranquila frente a la oferta comercial de la villa vecina
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
