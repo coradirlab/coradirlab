@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 08:40:49
+ACTUALIZADO|2026-12-10 08:45:48
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Créditos hipotecarios: el Gobierno aumenta los fondos de la Anses para los bancos en medio d...
-DETALLE1|Este jueves se realizará la cuarta licitación del FGS, con un monto 25% superior al de las anteriores
+NOTICIA1|Vacaciones 2027: los precios de los alquileres en Brasil y en la costa argentina
+DETALLE1|A menos de un mes del comienzo de enero, un relevamiento compara cuánto cuesta alquilar durante una semana en los destinos más elegidos por los argentinos
 FUENTE1|La Nacion
-NOTICIA2|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
-DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE2|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE2|La Nacion
-NOTICIA3|Kaliningrado, el exclave ruso rodeado por la OTAN que fue parte de Alemania y ahora Putin qu...
-DETALLE3|Sede de la Flota del Báltico y con misiles que los expertos consideran capaces de portar armas nucleares, el territorio es uno de los puntos más sensibles de la tensión entre Moscú y la alianza atlántica
-FUENTE3|Infobae Mundo
-NOTICIA4|WhatsApp: cómo saber si alguien te bloqueó, archivó o silenció
-DETALLE4|La aplicación de mensajería cuenta con diversas herramientas de gestión de conversaciones; conocer las diferencias técnicas entre estas funciones permite comprender con precisión el estado de un contacto
+NOTICIA3|WhatsApp: cómo saber si alguien te bloqueó, archivó o silenció
+DETALLE3|La aplicación de mensajería cuenta con diversas herramientas de gestión de conversaciones; conocer las diferencias técnicas entre estas funciones permite comprender con precisión el estado de un contacto
+FUENTE3|La Nacion
+NOTICIA4|El castillo de 90 hectáreas que prometía ser un resort de lujo y terminó en una presunta est...
+DETALLE4|El proyecto ofrecía departamentos exclusivos, una cancha de golf y rentabilidades de hasta el 10% anual
 FUENTE4|La Nacion
-NOTICIA5|Árboles caídos y destrozos en la Ciudad tras las fuertes tormentas que afectaron al AMBA
-DETALLE5|Los vientos, que se exacerbaron durante la tarde y noche, provocaron daños en varios barrios porteños y del conurbano
+NOTICIA5|Ricardo Martino: hace 49 años empezó como boletero y hoy es una pieza clave en la temporada ...
+DETALLE5|Trabaja en las salas que Carlos Rottemberg tiene en esa ciudad; no tiene fotos con los famosos, no suele ver las obras, pero sabe cuándo un espectáculo será un éxito
 FUENTE5|La Nacion
-NOTICIA6|Licencia de conducir vencida en vacaciones: hasta cuándo se puede manejar y cómo renovarla r...
-DETALLE6|Si el registro vence durante la estadía conviene hacer el trámite antes de salir; cuánto se puede adelantar en la Ciudad y la provincia de Buenos Aires y cuándo sirve la versión digital
+NOTICIA6|Murió una monja que había salido de excursión al río con un grupo de niñas en Córdoba: busca...
+DETALLE6|La mujer había viajado junto a un contingente religioso por el día a un merendero en la localidad de Anisacate cuando fue sorprendida por las fuertes tormentas
 FUENTE6|La Nacion
-NOTICIA7|Uma, la hija de Amalia Granata y el “Ogro” Fabbiani, reveló a qué se dedica
-DETALLE7|La joven de 18 años dejó la carrera de periodismo deportivo tras sufrir una lesión y empezó a dar sus primeros pasos en el mundo laboral
+NOTICIA7|Créditos hipotecarios: el Gobierno aumenta los fondos de la Anses para los bancos en medio d...
+DETALLE7|Este jueves se realizará la cuarta licitación del FGS, con un monto 25% superior al de las anteriores
 FUENTE7|La Nacion
-NOTICIA8|Lo peor podría no haber pasado: alertan por nuevas tormentas fuertes en el Litoral y la mira...
-DETALLE8|Prevén lluvias de hasta 100 milímetros, ráfagas cercanas a los 90 km/h y riesgo de nuevas crecidas; en el país vecino advierten que el temporal podría repetirse con intensidad similar a la del martes
+NOTICIA8|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE8|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE8|La Nacion
-NOTICIA9|Nuestra Señora de Loreto: cuál es su historia y qué oración rezar para pedir su ayuda
-DETALLE9|Es la patrona de la aviación y considerada la protectora de la Fuerza Aérea Argentina
-FUENTE9|La Nacion
-NOTICIA10|Calendario Anses: cuándo cobro la AUH en diciembre 2026 si mi DNI termina en 2
-DETALLE10|El calendario de pagos de la Anses para el último mes del año incluye la fecha de cobro de los beneficiarios de la Asignación Universal por Hijo con documento finalizado en 2
+NOTICIA9|Kaliningrado, el exclave ruso rodeado por la OTAN que fue parte de Alemania y ahora Putin qu...
+DETALLE9|Sede de la Flota del Báltico y con misiles que los expertos consideran capaces de portar armas nucleares, el territorio es uno de los puntos más sensibles de la tensión entre Moscú y la alianza atlántica
+FUENTE9|Infobae Mundo
+NOTICIA10|Árboles caídos y destrozos en la Ciudad tras las fuertes tormentas que afectaron al AMBA
+DETALLE10|Los vientos, que se exacerbaron durante la tarde y noche, provocaron daños en varios barrios porteños y del conurbano
 FUENTE10|La Nacion
-NOTICIA11|Javier Milei quitó la placa de ingreso al BCRA; hay 416 personas en observación por un caso ...
-DETALLE11|Además, sigue la puja por el financiamiento universitario; EE.UU. volvió a subir las tasas de interés; solo el 20% de las causas por corrupción pasan a juicio oral. Estas son las noticias de la mañana del jueves 10 de diciembre de 2026
+NOTICIA11|Licencia de conducir vencida en vacaciones: hasta cuándo se puede manejar y cómo renovarla r...
+DETALLE11|Si el registro vence durante la estadía conviene hacer el trámite antes de salir; cuánto se puede adelantar en la Ciudad y la provincia de Buenos Aires y cuándo sirve la versión digital
 FUENTE11|La Nacion
-NOTICIA12|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE12|Ayer, la divisa oficial se cerró a $1650 para la venta en el Banco Nación; en tanto, el paralelo lo hizo a $1675
+NOTICIA12|Uma, la hija de Amalia Granata y el “Ogro” Fabbiani, reveló a qué se dedica
+DETALLE12|La joven de 18 años dejó la carrera de periodismo deportivo tras sufrir una lesión y empezó a dar sus primeros pasos en el mundo laboral
 FUENTE12|La Nacion
-NOTICIA13|Una palabra secreta, una comida familiar y la idea con la que un argentino conquistó Las Vegas
-DETALLE13|Matías Kreder y su equipo crearon en cuatro horas un juego para recuperar las conversaciones familiares y ganaron un hackaton por el que fueron premiados económicamente
+NOTICIA13|Lo peor podría no haber pasado: alertan por nuevas tormentas fuertes en el Litoral y la mira...
+DETALLE13|Prevén lluvias de hasta 100 milímetros, ráfagas cercanas a los 90 km/h y riesgo de nuevas crecidas; en el país vecino advierten que el temporal podría repetirse con intensidad similar a la del martes
 FUENTE13|La Nacion
-NOTICIA14|Resultados del Quini 6 del miércoles 9 de diciembre: cuáles fueron los números de la suerte ...
-DETALLE14|El primer premio de la modalidad tradicional quedó vacante; hubo nueve ganadores en “Siempre Sale”; a continuación, los números sorteados
+NOTICIA14|Nuestra Señora de Loreto: cuál es su historia y qué oración rezar para pedir su ayuda
+DETALLE14|Es la patrona de la aviación y considerada la protectora de la Fuerza Aérea Argentina
 FUENTE14|La Nacion
-NOTICIA15|Santiago Espíndola y otras figuras nacidas en River: ni campeones del mundo ni el derroche d...
-DETALLE15|La resurrección del equipo millonario está basada en protagonistas que surgieron de sus divisiones menores, desde el joven número 5
+NOTICIA15|Calendario Anses: cuándo cobro la AUH en diciembre 2026 si mi DNI termina en 2
+DETALLE15|El calendario de pagos de la Anses para el último mes del año incluye la fecha de cobro de los beneficiarios de la Asignación Universal por Hijo con documento finalizado en 2
 FUENTE15|La Nacion
-NOTICIA16|Murió una monja que había salido de excursión al río con un grupo de niñas en Córdoba: busca...
-DETALLE16|La mujer había viajado junto a un contingente religioso por el día a un merendero en la localidad de Anisacate cuando fue sorprendida por las fuertes tormentas
+NOTICIA16|Javier Milei quitó la placa de ingreso al BCRA; hay 416 personas en observación por un caso ...
+DETALLE16|Además, sigue la puja por el financiamiento universitario; EE.UU. volvió a subir las tasas de interés; solo el 20% de las causas por corrupción pasan a juicio oral. Estas son las noticias de la mañana del jueves 10 de diciembre de 2026
 FUENTE16|La Nacion
-NOTICIA17|Senadores hispanos fijan la Dream Act como primera meta migratoria del nuevo Congreso y le p...
-DETALLE17|Los senadores Padilla, Cortez Masto, Luján y Gallego priorizan el Dream Act y ofrecen negociar con Trump. Qué propone el proyecto y qué falta definir.
+NOTICIA17|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE17|Ayer, la divisa oficial se cerró a $1650 para la venta en el Banco Nación; en tanto, el paralelo lo hizo a $1675
 FUENTE17|La Nacion
-NOTICIA18|Putin reforzará la defensa en Kaliningrado y comparó el arsenal nuclear ruso con el de la OT...
-DETALLE18|El jefe del Kremlin hizo alarde de la capacidad militar de su país en la tradicional conferencia anual. Sostuvo que Moscú posee más armamento táctico y aseguró que sus recursos estratégicos modernizados podrían destruir a cualquier eventual adversario
-FUENTE18|Infobae Mundo
-NOTICIA19|Quién se fue de MasterChef Celebrity ayer, miércoles 9 de diciembre
-DETALLE19|Un nuevo participante abandonó las cocinas del certamen; la definición estuvo entre Sebastián Presta y Elizabeth Vernaci
+NOTICIA18|Una palabra secreta, una comida familiar y la idea con la que un argentino conquistó Las Vegas
+DETALLE18|Matías Kreder y su equipo crearon en cuatro horas un juego para recuperar las conversaciones familiares y ganaron un hackaton por el que fueron premiados económicamente
+FUENTE18|La Nacion
+NOTICIA19|Resultados del Quini 6 del miércoles 9 de diciembre: cuáles fueron los números de la suerte ...
+DETALLE19|El primer premio de la modalidad tradicional quedó vacante; hubo nueve ganadores en “Siempre Sale”; a continuación, los números sorteados
 FUENTE19|La Nacion
-NOTICIA20|¿Adelanto del verano? Inesperado boom de viajes a Chile durante el fin de semana XL, pese a ...
-DETALLE20|Pese a la caída de los desplazamientos este 2026, los mendocinos aprovecharon el feriado para cruzar a Chile a hacer compras navideñas y disfrutar unos días de descanso
+NOTICIA20|Santiago Espíndola y otras figuras nacidas en River: ni campeones del mundo ni el derroche d...
+DETALLE20|La resurrección del equipo millonario está basada en protagonistas que surgieron de sus divisiones menores, desde el joven número 5
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
