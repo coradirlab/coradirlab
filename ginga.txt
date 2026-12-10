@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|16 C - Llovizna - Viento 14.7 km/h E
-ACTUALIZADO|2026-12-10 14:50:48
+ACTUALIZADO|2026-12-10 14:55:37
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Intervinieron el PAMI de Santa Cruz tras la muerte de Maximiliano Kruger, investigado por co...
-DETALLE1|El funcionario de 30 años cayó desde un balcón de un sexto piso; el miércoles, la Justicia allanó la sede del organismo y secuestró el celular de la víctima
+NOTICIA1|Best Tourism Villages 2026: cuáles son los ocho pueblos argentinos que compiten por estar en...
+DETALLE1|La ceremonia de premiación se realizará este jueves 10 de diciembre en Buenos Aires; historia, gastronomía, naturaleza y tradiciones distinguen a las localidades que representan al país
 FUENTE1|La Nacion
-NOTICIA2|“Una hermosa lluvia”: el agua llegó en un momento clave para los maíces y permitirán acelera...
-DETALLE2|Con acumulados que en algunas localidades superaron los 80 milímetros, las precipitaciones ayudarán a recomponer las reservas de agua en los suelos; en cambio, podrían demorar el avance de la cosecha de trigo
+NOTICIA2|Intervinieron el PAMI de Santa Cruz tras la muerte de Maximiliano Kruger, investigado por co...
+DETALLE2|El funcionario de 30 años cayó desde un balcón de un sexto piso; el miércoles, la Justicia allanó la sede del organismo y secuestró el celular de la víctima
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
-DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|“Una hermosa lluvia”: el agua llegó en un momento clave para los maíces y permitirán acelera...
+DETALLE3|Con acumulados que en algunas localidades superaron los 80 milímetros, las precipitaciones ayudarán a recomponer las reservas de agua en los suelos; en cambio, podrían demorar el avance de la cosecha de trigo
 FUENTE3|La Nacion
-NOTICIA4|Qué es el virus Nipah: el brote en India ya dejó al menos cinco muertes
-DETALLE4|La infección se transmite de los animales a los seres humanos y también puede propagarse a través de alimentos contaminados o por contacto estrecho con personas infectadas
-FUENTE4|Infobae Mundo
-NOTICIA5|Hackeo masivo en Texas: qué se sabe del ataque con IA a sistemas de desempleo y cómo afecta ...
-DETALLE5|Hackeo masivo en Texas: qué se sabe del ataque con IA que afectó los sistemas de desempleo, dejó portales fuera de servicio y complicó los trámites de los beneficiarios
-FUENTE5|La Nacion
-NOTICIA6|El Parlamento de Israel vota si Gadi Eisenkot se convierte en primer ministro y pone fin a l...
-DETALLE6|Los legisladores definirán esta tarde si el exjefe militar alcanza los votos para formar gobierno, aunque dependerá de una frágil y diversa coalición
+NOTICIA4|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE4|La Nacion
+NOTICIA5|Qué es el virus Nipah: el brote en India ya dejó al menos cinco muertes
+DETALLE5|La infección se transmite de los animales a los seres humanos y también puede propagarse a través de alimentos contaminados o por contacto estrecho con personas infectadas
+FUENTE5|Infobae Mundo
+NOTICIA6|Hackeo masivo en Texas: qué se sabe del ataque con IA a sistemas de desempleo y cómo afecta ...
+DETALLE6|Hackeo masivo en Texas: qué se sabe del ataque con IA que afectó los sistemas de desempleo, dejó portales fuera de servicio y complicó los trámites de los beneficiarios
 FUENTE6|La Nacion
-NOTICIA7|Cómo podría cambiar el trabajo en la Argentina en la próxima década
-DETALLE7|Un estudio analiza cómo podría cambiar el mercado laboral argentino en los próximos diez años
+NOTICIA7|El Parlamento de Israel vota si Gadi Eisenkot se convierte en primer ministro y pone fin a l...
+DETALLE7|Los legisladores definirán esta tarde si el exjefe militar alcanza los votos para formar gobierno, aunque dependerá de una frágil y diversa coalición
 FUENTE7|La Nacion
-NOTICIA8|Eisenkot presentó su gobierno en el Parlamento israelí: “Abrimos un nuevo capítulo”
-DETALLE8|El primer ministro designado prometió cerrar “el capítulo de la discordia”, crear una comisión estatal sobre el ataque de Hamas de 2023 y reclutar más soldados. Habló interrumpido por diputados de Netanyahu, algunos de los cuales fueron expulsados del recinto
-FUENTE8|Infobae Mundo
-NOTICIA9|La IA es más persuasiva que los humanos y genera cada vez más dependencia, según un estudio
-DETALLE9|Un estudio de 2 años en el que participaron 80.000 personas encontró que la capacidad de la IA de presentar datos como contrastables le da gran influencia a sus argumentos, pero con un límite notable en su precisión
-FUENTE9|La Nacion
-NOTICIA10|España eliminó a Senegal por penales y va por el Mundial Sub 17, otro capítulo de su dominio...
-DETALLE10|El conjunto europeo igualó 0-0 y se impuso por 4-2 en la definición, con el mismo arquero que fue verdugo de la Argentina; el domingo, la final ante Italia en Doha
+NOTICIA8|Cómo podría cambiar el trabajo en la Argentina en la próxima década
+DETALLE8|Un estudio analiza cómo podría cambiar el mercado laboral argentino en los próximos diez años
+FUENTE8|La Nacion
+NOTICIA9|Eisenkot presentó su gobierno en el Parlamento israelí: “Abrimos un nuevo capítulo”
+DETALLE9|El primer ministro designado prometió cerrar “el capítulo de la discordia”, crear una comisión estatal sobre el ataque de Hamas de 2023 y reclutar más soldados. Habló interrumpido por diputados de Netanyahu, algunos de los cuales fueron expulsados del recinto
+FUENTE9|Infobae Mundo
+NOTICIA10|La IA es más persuasiva que los humanos y genera cada vez más dependencia, según un estudio
+DETALLE10|Un estudio de 2 años en el que participaron 80.000 personas encontró que la capacidad de la IA de presentar datos como contrastables le da gran influencia a sus argumentos, pero con un límite notable en su precisión
 FUENTE10|La Nacion
-NOTICIA11|La Justicia designó como interventor del gremio de los ruralistas a un funcionario de la Sec...
-DETALLE11|Gastón Alejandro Martín fue ubicado a través de un fallo como delegado normalizador de la Uatre; hasta la designación, se desempeñaba bajo las órbita de Julio Cordero, que en 2025 había pedido intervenir el sindicato
+NOTICIA11|España eliminó a Senegal por penales y va por el Mundial Sub 17, otro capítulo de su dominio...
+DETALLE11|El conjunto europeo igualó 0-0 y se impuso por 4-2 en la definición, con el mismo arquero que fue verdugo de la Argentina; el domingo, la final ante Italia en Doha
 FUENTE11|La Nacion
-NOTICIA12|La TV dice adiós: cuándo son los últimos programas de Andy Kusnetzoff, Mario Pergolini y Mir...
-DETALLE12|A un mes del final del año, muchos ciclos se preparan para cerrar sus propuestas; además, esta noche en el ciclo de Otro día perdido estará Lali Espósito
+NOTICIA12|La Justicia designó como interventor del gremio de los ruralistas a un funcionario de la Sec...
+DETALLE12|Gastón Alejandro Martín fue ubicado a través de un fallo como delegado normalizador de la Uatre; hasta la designación, se desempeñaba bajo las órbita de Julio Cordero, que en 2025 había pedido intervenir el sindicato
 FUENTE12|La Nacion
-NOTICIA13|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE13|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
+NOTICIA13|La TV dice adiós: cuándo son los últimos programas de Andy Kusnetzoff, Mario Pergolini y Mir...
+DETALLE13|A un mes del final del año, muchos ciclos se preparan para cerrar sus propuestas; además, esta noche en el ciclo de Otro día perdido estará Lali Espósito
 FUENTE13|La Nacion
-NOTICIA14|¿Es feriado? Cuándo cae Reyes en la Argentina 2027
-DETALLE14|La celebración religiosa e infantil tiene su fecha en los primeros días de enero; qué dice el calendario oficial de feriados al respecto
+NOTICIA14|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE14|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
 FUENTE14|La Nacion
-NOTICIA15|La Fórmula 1 anunció su calendario 2027 con los horarios y los días de todos los Grandes Pre...
-DETALLE15|El Gran Circo programó 34 carreras con 10 sprint; luego de los tests de puesta a punto, la temporada iniciará en Bahréin con la competencia del 14 de marzo
+NOTICIA15|¿Es feriado? Cuándo cae Reyes en la Argentina 2027
+DETALLE15|La celebración religiosa e infantil tiene su fecha en los primeros días de enero; qué dice el calendario oficial de feriados al respecto
 FUENTE15|La Nacion
-NOTICIA16|Danny Pardo, el actor argentino que se luce con el personaje de un simpático cubano en el GT...
-DETALLE16|El intérprete, que vive en los Estados Unidos desde 2001, le cuenta a LA NACION cómo es ponerle la voz a uno de los personajes que nutren el universo del popular videojuego, en un ambiente de absoluta confidencialidad
+NOTICIA16|La Fórmula 1 anunció su calendario 2027 con los horarios y los días de todos los Grandes Pre...
+DETALLE16|El Gran Circo programó 34 carreras con 10 sprint; luego de los tests de puesta a punto, la temporada iniciará en Bahréin con la competencia del 14 de marzo
 FUENTE16|La Nacion
-NOTICIA17|Detuvieron a cuatro comisarios de la bonaerense por quedarse con el dinero de las horas extr...
-DETALLE17|Se trata de una investigación que se inició tras una denuncia anónima
+NOTICIA17|Danny Pardo, el actor argentino que se luce con el personaje de un simpático cubano en el GT...
+DETALLE17|El intérprete, que vive en los Estados Unidos desde 2001, le cuenta a LA NACION cómo es ponerle la voz a uno de los personajes que nutren el universo del popular videojuego, en un ambiente de absoluta confidencialidad
 FUENTE17|La Nacion
-NOTICIA18|Mauricio Macri dijo que el acuerdo electoral con La Libertad Avanza está en “stand by”
-DETALLE18|Destacó las “buenas conversaciones” entre Pro y el Gobierno, y adelantó que la definición llegará entre marzo y abril de 2027; anticipó que incluirán en la mesa de negociación las candidaturas para la ciudad
+NOTICIA18|Detuvieron a cuatro comisarios de la bonaerense por quedarse con el dinero de las horas extr...
+DETALLE18|Se trata de una investigación que se inició tras una denuncia anónima
 FUENTE18|La Nacion
-NOTICIA19|Cuánto cuesta renovar el arbolito de Navidad en 2026: precios de luces, adornos y trucos par...
-DETALLE19|La decoración navideña vuelve a ocupar un lugar central en los hogares, pero los aumentos obligan a mirar el bolsillo. Cuáles son las mejores opciones para gastar menos.
-FUENTE19|Clarin
-NOTICIA20|Sigue la sangría en Racing pero ya tiene fecha el "Día G": Milito limpia a otro histórico y ...
-DETALLE20|Tras las salidas de Sebastián Saja, Javier Wainer y Franco Zuculini, la dirigencia encabezada por Diego Milito encara una profunda reestructuración institucional.Guillermo y Gustavo Barros Schelotto asumirán la conducción técnica con un contrato hasta 2029.
+NOTICIA19|Mauricio Macri dijo que el acuerdo electoral con La Libertad Avanza está en “stand by”
+DETALLE19|Destacó las “buenas conversaciones” entre Pro y el Gobierno, y adelantó que la definición llegará entre marzo y abril de 2027; anticipó que incluirán en la mesa de negociación las candidaturas para la ciudad
+FUENTE19|La Nacion
+NOTICIA20|Cuánto cuesta renovar el arbolito de Navidad en 2026: precios de luces, adornos y trucos par...
+DETALLE20|La decoración navideña vuelve a ocupar un lugar central en los hogares, pero los aumentos obligan a mirar el bolsillo. Cuáles son las mejores opciones para gastar menos.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
