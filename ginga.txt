@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 01:10:48
+ACTUALIZADO|2026-12-10 01:15:45
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El G7 acordó nuevas metas para reducir su dependencia de China en el sector de los minerales...
-DETALLE1|La reunión aprobó medidas de reciclaje, extracción y refinado para reforzar las cadenas de materias primas estratégicas en sectores industriales y tecnológicos de sus miembros
-FUENTE1|Infobae Mundo
-NOTICIA2|Reino Unido convocó al embajador de Irán tras la imputación de un iraní por espionaje a la C...
-DETALLE2|La decisión fue ordenada por el ministro Ed Miliband luego de que un ciudadano fuera acusado de presuntas operaciones contra funcionarios de la cartera de Exteriores británica
+NOTICIA1|Lautaro Gómez de Banfield fue descubierto por el club luego de jugar un torneo amateur por $...
+DETALLE1|El jugador del Taladro participó de una competencia regional en la localidad bonaerense de Flores; tras el episodio, publicó su descargo en redes sociales
+FUENTE1|La Nacion
+NOTICIA2|El G7 acordó nuevas metas para reducir su dependencia de China en el sector de los minerales...
+DETALLE2|La reunión aprobó medidas de reciclaje, extracción y refinado para reforzar las cadenas de materias primas estratégicas en sectores industriales y tecnológicos de sus miembros
 FUENTE2|Infobae Mundo
-NOTICIA3|El proyecto que encabeza Gastón Pauls sobre una problemática que crece en el país
-DETALLE3|El actor explicó en diálogo con José Del Rio, por LN+, los seis puntos que contempla la iniciativa que busca el respaldo del Presidente, los 23 gobernadores y el jefe de Gobierno porteño
-FUENTE3|La Nacion
-NOTICIA4|Rating: cuánto midió la gala de eliminación de Masterchef Celebrity
-DETALLE4|El programa número cincuenta del reality de Telefe fue seguido por más de 910.000 televidentes, en AMBA, según la medidora Ibope
+NOTICIA3|Reino Unido convocó al embajador de Irán tras la imputación de un iraní por espionaje a la C...
+DETALLE3|La decisión fue ordenada por el ministro Ed Miliband luego de que un ciudadano fuera acusado de presuntas operaciones contra funcionarios de la cartera de Exteriores británica
+FUENTE3|Infobae Mundo
+NOTICIA4|El proyecto que encabeza Gastón Pauls sobre una problemática que crece en el país
+DETALLE4|El actor explicó en diálogo con José Del Rio, por LN+, los seis puntos que contempla la iniciativa que busca el respaldo del Presidente, los 23 gobernadores y el jefe de Gobierno porteño
 FUENTE4|La Nacion
-NOTICIA5|Después de 14 años, llega a su fin el ciclo Aire de noticias en Mitre
-DETALLE5|El programa de los domingos conducido por Sandra Borghi y Gonzalo Aziz cumplió una larga etapa en esa emisora
+NOTICIA5|Rating: cuánto midió la gala de eliminación de Masterchef Celebrity
+DETALLE5|El programa número cincuenta del reality de Telefe fue seguido por más de 910.000 televidentes, en AMBA, según la medidora Ibope
 FUENTE5|La Nacion
-NOTICIA6|Karina Milei y Santiago Caputo se mostraron juntos en Casa Rosada antes del acto que el Pres...
-DETALLE6|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA6|Después de 14 años, llega a su fin el ciclo Aire de noticias en Mitre
+DETALLE6|El programa de los domingos conducido por Sandra Borghi y Gonzalo Aziz cumplió una larga etapa en esa emisora
 FUENTE6|La Nacion
-NOTICIA7|Hotel boutique con encanto: siguió el legado de su madre y remodeló la casa de su infancia p...
-DETALLE7|Entre viñas y con vista a la montaña, integran la Guía Michelin y se fusionaron con una bodega y restaurante de primer nivel
+NOTICIA7|Karina Milei y Santiago Caputo se mostraron juntos en Casa Rosada antes del acto que el Pres...
+DETALLE7|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE7|La Nacion
-NOTICIA8|“Comodoro Tapia”: la pelota se mancha y la Justicia también
-DETALLE8|A un año de las primeras denuncias sobre la corrupción en la AFA, la mayoría de las causas están “planchadas” en un sugestivo laberinto procesal
+NOTICIA8|Hotel boutique con encanto: siguió el legado de su madre y remodeló la casa de su infancia p...
+DETALLE8|Entre viñas y con vista a la montaña, integran la Guía Michelin y se fusionaron con una bodega y restaurante de primer nivel
 FUENTE8|La Nacion
-NOTICIA9|La controversia por la medición de la pobreza
-DETALLE9|Las estadísticas sociales, tan útiles y necesarias, no pueden ser objeto de manipulaciones ni condicionadas por preconceptos ideológicos
+NOTICIA9|“Comodoro Tapia”: la pelota se mancha y la Justicia también
+DETALLE9|A un año de las primeras denuncias sobre la corrupción en la AFA, la mayoría de las causas están “planchadas” en un sugestivo laberinto procesal
 FUENTE9|La Nacion
-NOTICIA10|Cartas de lectores: Conciencia; Milei, en Georgia; basta de peleas
-DETALLE10|
+NOTICIA10|La controversia por la medición de la pobreza
+DETALLE10|Las estadísticas sociales, tan útiles y necesarias, no pueden ser objeto de manipulaciones ni condicionadas por preconceptos ideológicos
 FUENTE10|La Nacion
-NOTICIA11|Pastera en Ituzaingó: más dudas que certezas
-DETALLE11|El martes próximo se debatirá sobre el posible impacto ambiental de un proyecto de planta de celulosa. En el estudio publicado no se evalúan sus efectos directos sobre el río Paraná y no se incluyen consultas con Paraguay, con quien se comparte el río. Tampoco qué efectos ambientales tendrá producir la madera necesa...
+NOTICIA11|Cartas de lectores: Conciencia; Milei, en Georgia; basta de peleas
+DETALLE11|
 FUENTE11|La Nacion
-NOTICIA12|Impresentable
-DETALLE12|
+NOTICIA12|Pastera en Ituzaingó: más dudas que certezas
+DETALLE12|El martes próximo se debatirá sobre el posible impacto ambiental de un proyecto de planta de celulosa. En el estudio publicado no se evalúan sus efectos directos sobre el río Paraná y no se incluyen consultas con Paraguay, con quien se comparte el río. Tampoco qué efectos ambientales tendrá producir la madera necesa...
 FUENTE12|La Nacion
-NOTICIA13|Pobreza: el problema es la intolerancia de Milei, no la medición de la UCA
-DETALLE13|¿Lo que molesta al Presidente es la verdad? ¿o es una medición prestigiosa que expone las dudas del éxito de su gestión?
+NOTICIA13|Impresentable
+DETALLE13|
 FUENTE13|La Nacion
-NOTICIA14|Malvinas: la soberanía también se defiende gobernando el océano
-DETALLE14|La Argentina necesita asumirse plenamente como una nación marítima, lo cual conlleva derechos y obligaciones. Esa doble dimensión resulta indispensable para evaluar nuestra actuación internacional respecto de las islas.
+NOTICIA14|Pobreza: el problema es la intolerancia de Milei, no la medición de la UCA
+DETALLE14|¿Lo que molesta al Presidente es la verdad? ¿o es una medición prestigiosa que expone las dudas del éxito de su gestión?
 FUENTE14|La Nacion
-NOTICIA15|A los 17 años, cuando su familia no llegaba a fin de mes, escribió un mail para pedir una be...
-DETALLE15|Martín Espeleta, hijo de una empleada doméstica, pudo estudiar gracias al apoyo económico de dos fundaciones; en un texto escrito por él, habla de las oportunidades que cambiaron su vida
+NOTICIA15|Malvinas: la soberanía también se defiende gobernando el océano
+DETALLE15|La Argentina necesita asumirse plenamente como una nación marítima, lo cual conlleva derechos y obligaciones. Esa doble dimensión resulta indispensable para evaluar nuestra actuación internacional respecto de las islas.
 FUENTE15|La Nacion
-NOTICIA16|Carpinchos
-DETALLE16|
+NOTICIA16|A los 17 años, cuando su familia no llegaba a fin de mes, escribió un mail para pedir una be...
+DETALLE16|Martín Espeleta, hijo de una empleada doméstica, pudo estudiar gracias al apoyo económico de dos fundaciones; en un texto escrito por él, habla de las oportunidades que cambiaron su vida
 FUENTE16|La Nacion
-NOTICIA17|Yendo: un relato coral que no pasa de las buenas intenciones
-DETALLE17|Dirigida por Ezequiel Tronconi, la película técnicamente es correcta y cuenta con buenas actuaciones, sin embargo falla en la amalgama
+NOTICIA17|Carpinchos
+DETALLE17|
 FUENTE17|La Nacion
-NOTICIA18|Hay alerta naranja y amarilla por tormentas y vientos para este jueves 10 de diciembre: las ...
-DETALLE18|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 29°C
+NOTICIA18|Yendo: un relato coral que no pasa de las buenas intenciones
+DETALLE18|Dirigida por Ezequiel Tronconi, la película técnicamente es correcta y cuenta con buenas actuaciones, sin embargo falla en la amalgama
 FUENTE18|La Nacion
-NOTICIA19|El ángel guardián es un anacrónico thriller de acción con un héroe que invoca a Dios
-DETALLE19|Jim Caviezel, conocido por La pasión de Cristo y su activo compromiso religioso, encarna a un impasible héroe experto en complejas operaciones militares
+NOTICIA19|Hay alerta naranja y amarilla por tormentas y vientos para este jueves 10 de diciembre: las ...
+DETALLE19|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 29°C
 FUENTE19|La Nacion
-NOTICIA20|Licencia de conducir vencida en vacaciones: hasta cuándo se puede manejar y cómo renovarla r...
-DETALLE20|Si el registro vence durante la estadía conviene hacer el trámite antes de salir; cuánto se puede adelantar en la Ciudad y la provincia de Buenos Aires y cuándo sirve la versión digital
+NOTICIA20|El ángel guardián es un anacrónico thriller de acción con un héroe que invoca a Dios
+DETALLE20|Jim Caviezel, conocido por La pasión de Cristo y su activo compromiso religioso, encarna a un impasible héroe experto en complejas operaciones militares
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
