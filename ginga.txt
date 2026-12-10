@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 07:55:35
+ACTUALIZADO|2026-12-10 08:01:21
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Murió una monja que había salido de excursión al río con un grupo de niñas en Córdoba: busca...
-DETALLE1|La mujer había viajado junto a un contingente religioso por el día a un merendero en la localidad de Anisacate cuando fue sorprendida por las fuertes tormentas
-FUENTE1|La Nacion
-NOTICIA2|¿Adelanto del verano? Inesperado boom de viajes a Chile durante el fin de semana XL, pese a ...
-DETALLE2|Pese a la caída de los desplazamientos este 2026, los mendocinos aprovecharon el feriado para cruzar a Chile a hacer compras navideñas y disfrutar unos días de descanso
+NOTICIA1|Putin reforzará la defensa en Kaliningrado y comparó el arsenal nuclear ruso con el de la OT...
+DETALLE1|El jefe del Kremlin hizo alarde de la capacidad militar de su país en la tradicional conferencia anual. Sostuvo que Moscú posee más armamento táctico y aseguró que sus recursos estratégicos modernizados podrían destruir a cualquier eventual adversario
+FUENTE1|Infobae Mundo
+NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE2|Ayer, la divisa oficial se cerró a $1650 para la venta en el Banco Nación; en tanto, el paralelo lo hizo a $1675
 FUENTE2|La Nacion
-NOTICIA3|Un policía de Jujuy se acercó a un auto y comenzó a disparar: mató a un hombre e hirió a una...
-DETALLE3|El tiroteo ocurrió este miércoles por la mañana en la intersección de las calles Lavalle y Alvear; el efectivo, que estaba vestido de civil, atacó a las víctimas dentro de un vehículo
+NOTICIA3|Quién se fue de MasterChef Celebrity ayer, miércoles 9 de diciembre
+DETALLE3|Un nuevo participante abandonó las cocinas del certamen; la definición estuvo entre Sebastián Presta y Elizabeth Vernaci
 FUENTE3|La Nacion
-NOTICIA4|Hay alerta amarilla por tormentas y vientos fuertes para este jueves 10 de diciembre: las pr...
-DETALLE4|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 29°C
+NOTICIA4|Murió una monja que había salido de excursión al río con un grupo de niñas en Córdoba: busca...
+DETALLE4|La mujer había viajado junto a un contingente religioso por el día a un merendero en la localidad de Anisacate cuando fue sorprendida por las fuertes tormentas
 FUENTE4|La Nacion
-NOTICIA5|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
-DETALLE5|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA5|¿Adelanto del verano? Inesperado boom de viajes a Chile durante el fin de semana XL, pese a ...
+DETALLE5|Pese a la caída de los desplazamientos este 2026, los mendocinos aprovecharon el feriado para cruzar a Chile a hacer compras navideñas y disfrutar unos días de descanso
 FUENTE5|La Nacion
-NOTICIA6|Calendario SUAF: cuándo cobro la Asignación Familiar de diciembre 2026
-DETALLE6|Los beneficiarios de esta prestación ya pueden consultar el cronograma para este mes y el monto; las asignaciones de la Anses tienen un aumento del 2,17% este mes
+NOTICIA6|Un policía de Jujuy se acercó a un auto y comenzó a disparar: mató a un hombre e hirió a una...
+DETALLE6|El tiroteo ocurrió este miércoles por la mañana en la intersección de las calles Lavalle y Alvear; el efectivo, que estaba vestido de civil, atacó a las víctimas dentro de un vehículo
 FUENTE6|La Nacion
-NOTICIA7|Anses: cuándo cobro en diciembre 2026 según el número de DNI
-DETALLE7|El organismo previsional dio a conocer su esquema de pagos del mes, con la exclusión de los días feriados; cuándo se acredita cada prestación
+NOTICIA7|Hay alerta amarilla por tormentas y vientos fuertes para este jueves 10 de diciembre: las pr...
+DETALLE7|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 29°C
 FUENTE7|La Nacion
-NOTICIA8|Calendario AUH de Anses: cuándo se cobra la Asignación Universal por Hijo en diciembre 2026
-DETALLE8|Ya se puede consultar el esquema de pagos y las cifras para el último mes del año, según la terminación del DNI; este mes, el incremento en la prestación es del 2,17%
+NOTICIA8|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE8|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE8|La Nacion
-NOTICIA9|Pensiones no Contributivas: cuándo se cobra en diciembre de 2026 según el calendario de pago...
-DETALLE9|El organismo previsional dio a conocer el cronograma del mes; de cuánto es el aumento para esta prestación
+NOTICIA9|Calendario SUAF: cuándo cobro la Asignación Familiar de diciembre 2026
+DETALLE9|Los beneficiarios de esta prestación ya pueden consultar el cronograma para este mes y el monto; las asignaciones de la Anses tienen un aumento del 2,17% este mes
 FUENTE9|La Nacion
-NOTICIA10|El Gobierno oficializó un monto adicional: de cuánto es la Tarjeta Alimentar en diciembre 20...
-DETALLE10|Por única vez, en el último mes del año se añade un complemento adicional extraordinario, según la conformación del grupo familiar
+NOTICIA10|Anses: cuándo cobro en diciembre 2026 según el número de DNI
+DETALLE10|El organismo previsional dio a conocer su esquema de pagos del mes, con la exclusión de los días feriados; cuándo se acredita cada prestación
 FUENTE10|La Nacion
-NOTICIA11|A cuánto llega la jubilación mínima en diciembre de 2026
-DETALLE11|Los haberes previsionales se ajustan en un 2,17%; cuál es la cifra final con la segunda cuota del aguinaldo
+NOTICIA11|Calendario AUH de Anses: cuándo se cobra la Asignación Universal por Hijo en diciembre 2026
+DETALLE11|Ya se puede consultar el esquema de pagos y las cifras para el último mes del año, según la terminación del DNI; este mes, el incremento en la prestación es del 2,17%
 FUENTE11|La Nacion
-NOTICIA12|SUAF de Anses: el monto de las asignaciones familiares en diciembre de 2026
-DETALLE12|Los titulares de esta prestación tienen un aumento del 2,17%; cuál es la cifra que se acredita en el último mes del año
+NOTICIA12|Pensiones no Contributivas: cuándo se cobra en diciembre de 2026 según el calendario de pago...
+DETALLE12|El organismo previsional dio a conocer el cronograma del mes; de cuánto es el aumento para esta prestación
 FUENTE12|La Nacion
-NOTICIA13|Pagos Anses: a cuánto llega la PUAM en diciembre de 2026 con el aumento, el bono confirmado ...
-DETALLE13|Los haberes tienen una suba del 2,17%; cuáles son los valores exactos para este mes, junto al bono y la segunda cuota del aguinaldo
+NOTICIA13|El Gobierno oficializó un monto adicional: de cuánto es la Tarjeta Alimentar en diciembre 20...
+DETALLE13|Por única vez, en el último mes del año se añade un complemento adicional extraordinario, según la conformación del grupo familiar
 FUENTE13|La Nacion
-NOTICIA14|PNC de Anses: cuál es el monto de las Pensiones No Contributivas en diciembre de 2026 con el...
-DETALLE14|Las pensiones aumentan un 2,17%; cuáles son las cifras con el bono y la segunda cuota del aguinaldo
+NOTICIA14|A cuánto llega la jubilación mínima en diciembre de 2026
+DETALLE14|Los haberes previsionales se ajustan en un 2,17%; cuál es la cifra final con la segunda cuota del aguinaldo
 FUENTE14|La Nacion
-NOTICIA15|Monto de la Asignación Universal por Hijo: de cuánto es la AUH en diciembre 2026, con el aum...
-DETALLE15|Este mes, el incremento en la prestación es del 2,17%, cuáles son los nuevos valores, según el caso
+NOTICIA15|SUAF de Anses: el monto de las asignaciones familiares en diciembre de 2026
+DETALLE15|Los titulares de esta prestación tienen un aumento del 2,17%; cuál es la cifra que se acredita en el último mes del año
 FUENTE15|La Nacion
-NOTICIA16|Jubilaciones de Anses: cuánto cobro en diciembre 2026 con el aumento, el bono y el aguinaldo
-DETALLE16|Para la actualización de haberes se toma el 2,17%, del último índice de inflación que publicó el Indec; cuáles son las cifras para el último mes del año
+NOTICIA16|Pagos Anses: a cuánto llega la PUAM en diciembre de 2026 con el aumento, el bono confirmado ...
+DETALLE16|Los haberes tienen una suba del 2,17%; cuáles son los valores exactos para este mes, junto al bono y la segunda cuota del aguinaldo
 FUENTE16|La Nacion
-NOTICIA17|Cuándo cobro Anses: el calendario completo de diciembre 2026
-DETALLE17|El organismo nacional difundió el cronograma de pagos de todas las prestaciones sociales del último mes del año, según la terminación del DNI
+NOTICIA17|PNC de Anses: cuál es el monto de las Pensiones No Contributivas en diciembre de 2026 con el...
+DETALLE17|Las pensiones aumentan un 2,17%; cuáles son las cifras con el bono y la segunda cuota del aguinaldo
 FUENTE17|La Nacion
-NOTICIA18|Cuándo es el Año Nuevo Chino 2027: el animal y su significado
-DETALLE18|El próximo 6 de febrero comenzará un nuevo ciclo en el calendario lunisolar; las características del animal que protagonizará el ciclo
+NOTICIA18|Monto de la Asignación Universal por Hijo: de cuánto es la AUH en diciembre 2026, con el aum...
+DETALLE18|Este mes, el incremento en la prestación es del 2,17%, cuáles son los nuevos valores, según el caso
 FUENTE18|La Nacion
-NOTICIA19|Empleadas domésticas: a cuánto quedó el mínimo oficial por hora en diciembre 2026
-DETALLE19|En el último mes del año se ajustan los salarios para todas las categorías y modalidades de contratación; cuál es la fecha límite para el cobro del aguinaldo
+NOTICIA19|Jubilaciones de Anses: cuánto cobro en diciembre 2026 con el aumento, el bono y el aguinaldo
+DETALLE19|Para la actualización de haberes se toma el 2,17%, del último índice de inflación que publicó el Indec; cuáles son las cifras para el último mes del año
 FUENTE19|La Nacion
-NOTICIA20|Paritaria: cuánto gana el personal de las Fuerzas Armadas Argentinas en diciembre de 2026 co...
-DETALLE20|Las distintas categorías reciben un nuevo incremento este mes; cuáles son las cifras exactas para cada cargo jerárquico
+NOTICIA20|Cuándo cobro Anses: el calendario completo de diciembre 2026
+DETALLE20|El organismo nacional difundió el cronograma de pagos de todas las prestaciones sociales del último mes del año, según la terminación del DNI
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
