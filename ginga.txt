@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 12:20:47
+ACTUALIZADO|2026-12-10 12:25:38
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
-DETALLE1|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
+NOTICIA1|Gwyneth Paltrow reveló el momento más difícil de su empresa: “Casi nos quedamos sin dinero”
+DETALLE1|La actriz repasó los momentos más difíciles de su marca de bienestar, desde una línea de productos que fracasó hasta la quiebra del banco donde tenía depositados todos los fondos de la compañía
 FUENTE1|La Nacion
-NOTICIA2|Murió Maximiliano Kruger, funcionario del PAMI de Santa Cruz: estaba investigado por corrupción
-DETALLE2|El funcionario cayó desde un balcón de un sexto piso; el miércoles la Justicia allanó la sede del organismo y le secuestró el celular
+NOTICIA2|Ante la ola de ciberataques con IA, Kodak revive el microfilm: promete datos inmunes al hack...
+DETALLE2|La compañía volverá a fabricar rollos analógicos en 2027 para gobiernos, universidades y bibliotecas; el microfilm será parte de un sistema híbrido que busca blindar la información crítica frente al ransomware y la obsolescencia digital
 FUENTE2|La Nacion
-NOTICIA3|Dario Amodei, el CEO de Anthropic, es la personalidad del año de la revista Time
-DETALLE3|La publicación norteamericana eligió al ejecutivo por ser “el artífice de este momento vertiginoso” y un “profeta de la era de la IA”
+NOTICIA3|Salta: la Cámara Federal rechazó apartar al juez Bavio de la causa por lavado que involucra ...
+DETALLE3|La pesquisa tiene como protagonista al exsecretario de Hacienda, sospechado de protagonizar una trama de facturas truchas y blanqueo
 FUENTE3|La Nacion
-NOTICIA4|Se viene una ola de frío en Florida y confirman a cuánto llegarían las temperaturas en Miami...
-DETALLE4|Se acerca una ola de frío a Florida: conoce cuánto bajarán las temperaturas en Miami y Tampa Bay este fin de semana y qué zonas sentirán con más fuerza el aire ártico
+NOTICIA4|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
+DETALLE4|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
 FUENTE4|La Nacion
-NOTICIA5|Las lecciones de El Principito sobre el amor propio y las emociones que siguen vigentes
-DETALLE5|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA5|Murió Maximiliano Kruger, funcionario del PAMI de Santa Cruz: estaba investigado por corrupción
+DETALLE5|El funcionario cayó desde un balcón de un sexto piso; el miércoles la Justicia allanó la sede del organismo y le secuestró el celular
 FUENTE5|La Nacion
-NOTICIA6|Qué se sabe de la trágica excursión en Córdoba donde murieron una monja y una niña de 9 años...
-DETALLE6|El fenómeno sorprendió a un contingente religioso que realizaba una salida con niñas en la localidad de Anisacate; los cuerpos fueron encontrados este jueves y otras 11 menores recibieron asistencia sanitaria
+NOTICIA6|Dario Amodei, el CEO de Anthropic, es la personalidad del año de la revista Time
+DETALLE6|La publicación norteamericana eligió al ejecutivo por ser “el artífice de este momento vertiginoso” y un “profeta de la era de la IA”
 FUENTE6|La Nacion
-NOTICIA7|Qué se sabe del estudiante de la UTN detenido por acceder a más de 1400 cuentas de correo el...
-DETALLE7|El acusado tiene 22 años y es investigado por presuntos delitos informáticos; el 98% de las cuentas vulneradas pertenecen a alumnas y la UNC dispuso un cambio obligatorio de contraseñas
+NOTICIA7|Se viene una ola de frío en Florida y confirman a cuánto llegarían las temperaturas en Miami...
+DETALLE7|Se acerca una ola de frío a Florida: conoce cuánto bajarán las temperaturas en Miami y Tampa Bay este fin de semana y qué zonas sentirán con más fuerza el aire ártico
 FUENTE7|La Nacion
-NOTICIA8|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE8|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA8|Las lecciones de El Principito sobre el amor propio y las emociones que siguen vigentes
+DETALLE8|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE8|La Nacion
-NOTICIA9|La historia de la niña de 10 años que sobrevivió a una cirugía de riesgo tras un tumor en la...
-DETALLE9|Jorge Tartaglione, médico cardiólogo, relató en LN+ la intervención quirúrgica de la menor en una zona crítica; los especialistas del Garrahan utilizaron una técnica endonasal asistida por un sistema de geolocalización de alta precisión
+NOTICIA9|Qué se sabe de la trágica excursión en Córdoba donde murieron una monja y una niña de 9 años...
+DETALLE9|El fenómeno sorprendió a un contingente religioso que realizaba una salida con niñas en la localidad de Anisacate; los cuerpos fueron encontrados este jueves y otras 11 menores recibieron asistencia sanitaria
 FUENTE9|La Nacion
-NOTICIA10|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
-DETALLE10|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA10|Qué se sabe del estudiante de la UTN detenido por acceder a más de 1400 cuentas de correo el...
+DETALLE10|El acusado tiene 22 años y es investigado por presuntos delitos informáticos; el 98% de las cuentas vulneradas pertenecen a alumnas y la UNC dispuso un cambio obligatorio de contraseñas
 FUENTE10|La Nacion
-NOTICIA11|La inflación en la Ciudad desaceleró al 1,6% en noviembre
-DETALLE11|Es una baja de 0,3 puntos frente al 1,9% de octubre; Alimentos y bebidas no alcohólicas subió 0,1%, versus el 2,2% del mes anterior
+NOTICIA11|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE11|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE11|La Nacion
-NOTICIA12|Plazo fijo: cuál es la tasa de interés banco por banco este jueves 10 de diciembre
-DETALLE12|El Banco Central de la República Argentina (BCRA) les permite a los ahorristas conocer el rendimiento de estos instrumentos de inversión en pesos con una tabla comparativa de tasas
+NOTICIA12|La historia de la niña de 10 años que sobrevivió a una cirugía de riesgo tras un tumor en la...
+DETALLE12|Jorge Tartaglione, médico cardiólogo, relató en LN+ la intervención quirúrgica de la menor en una zona crítica; los especialistas del Garrahan utilizaron una técnica endonasal asistida por un sistema de geolocalización de alta precisión
 FUENTE12|La Nacion
-NOTICIA13|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
-DETALLE13|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA13|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
+DETALLE13|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE13|La Nacion
-NOTICIA14|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE14|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
+NOTICIA14|La inflación en la Ciudad desaceleró al 1,6% en noviembre
+DETALLE14|Es una baja de 0,3 puntos frente al 1,9% de octubre; Alimentos y bebidas no alcohólicas subió 0,1%, versus el 2,2% del mes anterior
 FUENTE14|La Nacion
-NOTICIA15|El Consejo Superior de la UCA se reúne hoy y podría adelantar una definición sobre el caso S...
-DETALLE15|El máximo cuerpo académico de la universidad deliberará a partir de las 15 en Puerto Madero; inicialmente, la agenda contemplaba analizar mañana los cuestionamientos del Presidente a las mediciones de la pobreza, pero el debate podría realizarse hoy
+NOTICIA15|Plazo fijo: cuál es la tasa de interés banco por banco este jueves 10 de diciembre
+DETALLE15|El Banco Central de la República Argentina (BCRA) les permite a los ahorristas conocer el rendimiento de estos instrumentos de inversión en pesos con una tabla comparativa de tasas
 FUENTE15|La Nacion
-NOTICIA16|La chicana de la China Suárez desde México el día del cumpleaños de Wanda Nara
-DETALLE16|Este 10 de diciembre la conductora celebra sus 40 años y la actriz, que está de vacaciones con Mauro Icardi, tuvo un gesto que no pasó inadvertido
+NOTICIA16|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE16|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE16|La Nacion
-NOTICIA17|Descubrieron que un jugador de Primera División jugó un torneo amateur por $300.000
-DETALLE17|El jugador del Taladro participó de una competencia regional en la localidad bonaerense de Flores; tras el episodio, publicó su descargo en redes sociales
+NOTICIA17|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE17|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
 FUENTE17|La Nacion
-NOTICIA18|Flor Vigna se lució a puro físico en un reality extremo de Estados Unidos: conductas antidep...
-DETALLE18|Tras un intenso entrenamiento, la influencer debutó en el programa Exatlón Estados Unidos y superó las exigentes pruebas
+NOTICIA18|El Consejo Superior de la UCA se reúne hoy y podría adelantar una definición sobre el caso S...
+DETALLE18|El máximo cuerpo académico de la universidad deliberará a partir de las 15 en Puerto Madero; inicialmente, la agenda contemplaba analizar mañana los cuestionamientos del Presidente a las mediciones de la pobreza, pero el debate podría realizarse hoy
 FUENTE18|La Nacion
-NOTICIA19|Deudas, changas y saltearse comidas: un estudio revela el esfuerzo de las madres para criar ...
-DETALLE19|Lo realizaron UNICEF Argentina y el Instituto Universitario CIAS en ocho lugares del AMBA. Reconstruyeron las experiencias de 65 familias, donde la mayoría de las que llevan adelante el hogar son mujeres. El miedo por la violencia y el reclamo de más espacios de contención. .
-FUENTE19|Clarin
-NOTICIA20|Puertas adentro y sin hombres: el drama que crece entre las madres que crían a sus hijos en ...
-DETALLE20|Una investigación identificó el deterioro de las redes de crianza en los barrios populares; la sobrecarga a las madres “solas” y el miedo a salir a la calle, entre las principales problemáticas
+NOTICIA19|La chicana de la China Suárez desde México el día del cumpleaños de Wanda Nara
+DETALLE19|Este 10 de diciembre la conductora celebra sus 40 años y la actriz, que está de vacaciones con Mauro Icardi, tuvo un gesto que no pasó inadvertido
+FUENTE19|La Nacion
+NOTICIA20|Descubrieron que un jugador de Primera División jugó un torneo amateur por $300.000
+DETALLE20|El jugador del Taladro participó de una competencia regional en la localidad bonaerense de Flores; tras el episodio, publicó su descargo en redes sociales
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
