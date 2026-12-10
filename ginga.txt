@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.1 C - Llovizna intensa - Viento 13.2 km/h E
-ACTUALIZADO|2026-12-10 15:40:47
+CLIMA|16.3 C - Llovizna intensa - Viento 12.6 km/h NE
+ACTUALIZADO|2026-12-10 15:45:49
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Thalía vendió su mansión por casi US$17 millones y marcó un récord inmobiliario en Miami
-DETALLE1|La cantante mexicana y su marido, Tommy Mottola, se desprendieron de una propiedad de más de 750 m2 en Bal Harbour, una de las zonas más exclusivas del sur de Florida
+NOTICIA1|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Pan dulce de los Bares Notables: cuándo y dónde participar de las degustaciones gratuitas en...
-DETALLE2|La Casa de la Cultura reúne a referentes de emblemáticos establecimientos gastronómicos de la Ciudad en un ciclo que combina relatos, anécdotas y degustaciones; quedan dos encuentros en diciembre
+NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE2|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
 FUENTE2|La Nacion
-NOTICIA3|Duki anunció su gira por las 23 provincias de la Argentina: cuándo y dónde son los shows y c...
-DETALLE3|El referente del trap argentino recorrerá el país entre marzo y mayo de 2027; la preventa y la venta general se realizarán de manera simultánea para todas las fechas
+NOTICIA3|Hoteles, restaurantes, comercios y empresas de construcción, los más expuestos a la mora
+DETALLE3|Un informe del IES sobre las cifras que reporta el propio Banco Central dejó a la vista que los problemas de pago aumentan en el sector corporativo
 FUENTE3|La Nacion
-NOTICIA4|Un convoy ruso dio media vuelta en el Mediterráneo tras los ataques ucranianos contra sus ba...
-DETALLE4|Una fragata y tres cargueros bajo sanciones occidentales regresaron hacia el Báltico sin descargar después de que Kiev llevara su guerra naval al Mediterráneo con el hundimiento de una corbeta en Bengasi. Las marinas de Reino Unido, Bélgica y Países Bajos los vigilaron en el canal de la Mancha
-FUENTE4|Infobae Mundo
-NOTICIA5|Así es la aventura de nadar entre la fauna marina en una playa de la Argentina: “Aparecen lo...
-DETALLE5|Diferentes experiencias para principiantes y buzos certificados en Puerto Pirámides; las propuestas incluyen bautismos submarinos y encuentros con fauna silvestre durante todo el año
+NOTICIA4|Thalía vendió su mansión por casi US$17 millones y marcó un récord inmobiliario en Miami
+DETALLE4|La cantante mexicana y su marido, Tommy Mottola, se desprendieron de una propiedad de más de 750 m2 en Bal Harbour, una de las zonas más exclusivas del sur de Florida
+FUENTE4|La Nacion
+NOTICIA5|Pan dulce de los Bares Notables: cuándo y dónde participar de las degustaciones gratuitas en...
+DETALLE5|La Casa de la Cultura reúne a referentes de emblemáticos establecimientos gastronómicos de la Ciudad en un ciclo que combina relatos, anécdotas y degustaciones; quedan dos encuentros en diciembre
 FUENTE5|La Nacion
-NOTICIA6|Trump anunció que extenderá la tregua comercial con China antes de reunirse con Xi Jinping e...
-DETALLE6|El presidente estadounidense confirmó que mantendrá suspendida la escalada arancelaria con Beijing después del 10 de enero de 2027 y anticipó que espera un incremento de las compras chinas de productos agrícolas
-FUENTE6|Infobae Mundo
-NOTICIA7|Las lecciones de El Principito sobre el amor propio y las emociones que siguen vigentes
-DETALLE7|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
-FUENTE7|La Nacion
-NOTICIA8|Qué se sabe de la trágica excursión en Córdoba donde murieron una monja y una niña de 9 años...
-DETALLE8|El fenómeno sorprendió a un contingente religioso que realizaba una salida con niñas en la localidad de Anisacate; los cuerpos fueron encontrados este jueves y otras 11 menores recibieron asistencia sanitaria
+NOTICIA6|Duki anunció su gira por las 23 provincias de la Argentina: cuándo y dónde son los shows y c...
+DETALLE6|El referente del trap argentino recorrerá el país entre marzo y mayo de 2027; la preventa y la venta general se realizarán de manera simultánea para todas las fechas
+FUENTE6|La Nacion
+NOTICIA7|Un convoy ruso dio media vuelta en el Mediterráneo tras los ataques ucranianos contra sus ba...
+DETALLE7|Una fragata y tres cargueros bajo sanciones occidentales regresaron hacia el Báltico sin descargar después de que Kiev llevara su guerra naval al Mediterráneo con el hundimiento de una corbeta en Bengasi. Las marinas de Reino Unido, Bélgica y Países Bajos los vigilaron en el canal de la Mancha
+FUENTE7|Infobae Mundo
+NOTICIA8|Así es la aventura de nadar entre la fauna marina en una playa de la Argentina: “Aparecen lo...
+DETALLE8|Diferentes experiencias para principiantes y buzos certificados en Puerto Pirámides; las propuestas incluyen bautismos submarinos y encuentros con fauna silvestre durante todo el año
 FUENTE8|La Nacion
-NOTICIA9|Qué se sabe del estudiante de la UTN detenido por acceder a más de 1400 cuentas de correo el...
-DETALLE9|El acusado tiene 22 años y es investigado por presuntos delitos informáticos; el 98% de las cuentas vulneradas pertenecen a alumnas y la UNC dispuso un cambio obligatorio de contraseñas
-FUENTE9|La Nacion
-NOTICIA10|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE10|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA9|Trump anunció que extenderá la tregua comercial con China antes de reunirse con Xi Jinping e...
+DETALLE9|El presidente estadounidense confirmó que mantendrá suspendida la escalada arancelaria con Beijing después del 10 de enero de 2027 y anticipó que espera un incremento de las compras chinas de productos agrícolas
+FUENTE9|Infobae Mundo
+NOTICIA10|Las lecciones de El Principito sobre el amor propio y las emociones que siguen vigentes
+DETALLE10|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE10|La Nacion
-NOTICIA11|La historia de la niña de 10 años que sobrevivió a una cirugía de riesgo tras un tumor en la...
-DETALLE11|Jorge Tartaglione, médico cardiólogo, relató en LN+ la intervención quirúrgica de la menor en una zona crítica; los especialistas del Garrahan utilizaron una técnica endonasal asistida por un sistema de geolocalización de alta precisión
+NOTICIA11|Qué se sabe de la trágica excursión en Córdoba donde murieron una monja y una niña de 9 años...
+DETALLE11|El fenómeno sorprendió a un contingente religioso que realizaba una salida con niñas en la localidad de Anisacate; los cuerpos fueron encontrados este jueves y otras 11 menores recibieron asistencia sanitaria
 FUENTE11|La Nacion
-NOTICIA12|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
-DETALLE12|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA12|Qué se sabe del estudiante de la UTN detenido por acceder a más de 1400 cuentas de correo el...
+DETALLE12|El acusado tiene 22 años y es investigado por presuntos delitos informáticos; el 98% de las cuentas vulneradas pertenecen a alumnas y la UNC dispuso un cambio obligatorio de contraseñas
 FUENTE12|La Nacion
-NOTICIA13|Mauricio Macri dijo que el acuerdo electoral con La Libertad Avanza está en “stand by”
-DETALLE13|Destacó las “buenas conversaciones” entre Pro y el Gobierno, y adelantó que la definición llegará entre marzo y abril de 2027; anticipó que incluirán en la mesa de negociación las candidaturas para la ciudad
+NOTICIA13|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE13|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE13|La Nacion
-NOTICIA14|Murió Maximiliano Kruger, funcionario del PAMI de Santa Cruz: investigado por presunta corru...
-DETALLE14|El funcionario cayó desde un balcón de un sexto piso; el miércoles la Justicia allanó la sede del organismo y le secuestró el celular; intervinieron la seccional del PAMI
+NOTICIA14|La historia de la niña de 10 años que sobrevivió a una cirugía de riesgo tras un tumor en la...
+DETALLE14|Jorge Tartaglione, médico cardiólogo, relató en LN+ la intervención quirúrgica de la menor en una zona crítica; los especialistas del Garrahan utilizaron una técnica endonasal asistida por un sistema de geolocalización de alta precisión
 FUENTE14|La Nacion
-NOTICIA15|Después de 87 años abren la escuela de gladiadores que estuvo sepultada junto al Coliseo Romano
-DETALLE15|Los trabajos de restauración del sitio arqueológico demoraron su apertura hasta el 2026; descubrí cómo es por dentro
+NOTICIA15|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
+DETALLE15|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE15|La Nacion
-NOTICIA16|La Justicia designó como interventor del gremio de los ruralistas a un funcionario de la Sec...
-DETALLE16|Gastón Alejandro Martín fue ubicado a través de un fallo como delegado normalizador de la Uatre; hasta la designación, se desempeñaba bajo las órbita de Julio Cordero, que en 2025 había pedido intervenir el sindicato
+NOTICIA16|Mauricio Macri dijo que el acuerdo electoral con La Libertad Avanza está en “stand by”
+DETALLE16|Destacó las “buenas conversaciones” entre Pro y el Gobierno, y adelantó que la definición llegará entre marzo y abril de 2027; anticipó que incluirán en la mesa de negociación las candidaturas para la ciudad
 FUENTE16|La Nacion
-NOTICIA17|Riquelme habló de su futuro en Boca: “Yo voy a estar acá hasta que el hincha quiera”
-DETALLE17|El presidente del Xeneize respaldó el proyecto del club, destacó el aporte de Leandro Paredes y se mostró optimista de cara a la próxima temporada; se refirió además a la postergación de la Recopa de Campeones y a su vínculo con Rodolfo Arruabarrena
+NOTICIA17|Murió Maximiliano Kruger, funcionario del PAMI de Santa Cruz: investigado por presunta corru...
+DETALLE17|El funcionario cayó desde un balcón de un sexto piso; el miércoles la Justicia allanó la sede del organismo y le secuestró el celular; intervinieron la seccional del PAMI
 FUENTE17|La Nacion
-NOTICIA18|“Póker de ases”: el economista que les anticipó a los industriales 12 meses de mucho ruido
-DETALLE18|El economista Esteban Domecq advirtió sobre la suba de tasas a nivel global, la devaluación del real y la tensión en los sectores expuestos a la apertura; igual cree que el país tiene una oportunidad única
+NOTICIA18|Después de 87 años abren la escuela de gladiadores que estuvo sepultada junto al Coliseo Romano
+DETALLE18|Los trabajos de restauración del sitio arqueológico demoraron su apertura hasta el 2026; descubrí cómo es por dentro
 FUENTE18|La Nacion
-NOTICIA19|“Muy por debajo del costo”: crecieron las exportaciones de vino, pero los productores de uva...
-DETALLE19|Pese al aumento de los despachos externos, los viñateros enfrentan una fuerte brecha entre los precios que reciben y los costos de producción; las heladas tardías, los problemas de riego y la presión impositiva agravan el escenario
+NOTICIA19|La Justicia designó como interventor del gremio de los ruralistas a un funcionario de la Sec...
+DETALLE19|Gastón Alejandro Martín fue ubicado a través de un fallo como delegado normalizador de la Uatre; hasta la designación, se desempeñaba bajo las órbita de Julio Cordero, que en 2025 había pedido intervenir el sindicato
 FUENTE19|La Nacion
-NOTICIA20|Arabia Saudita bombardeó Saná tras el ataque de los hutíes contra un rascacielos de Riad
-DETALLE20|Las incursiones aéreas se extendieron a Hodeida, Taiz, Hajja y Dhamar, un día después de que un proyectil impactara un rascacielos situado en el centro financiero de la capital del reino
-FUENTE20|Infobae Mundo
+NOTICIA20|Riquelme habló de su futuro en Boca: “Yo voy a estar acá hasta que el hincha quiera”
+DETALLE20|El presidente del Xeneize respaldó el proyecto del club, destacó el aporte de Leandro Paredes y se mostró optimista de cara a la próxima temporada; se refirió además a la postergación de la Recopa de Campeones y a su vínculo con Rodolfo Arruabarrena
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
