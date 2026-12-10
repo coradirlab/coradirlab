@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 06:35:37
+ACTUALIZADO|2026-12-10 06:40:47
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Movilizaron a 147 efectivos: fuerte operativo policial en Chaco tras una escalada de robos d...
-DETALLE1|El refuerzo llega en medio del reclamo de los productores y luego de que apartaran a dos policías sospechados de usar un patrullero para trasladar ganado
+NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE1|Ayer, la divisa oficial se comercializó a $1650 para la venta en el Banco Nación, qué ocurrió con el informal
 FUENTE1|La Nacion
-NOTICIA2|Las fotos de la celebración de Nicolás Cabré y Rocío Pardo por su primer aniversario de casados
-DETALLE2|Los actores decidieron honrar aquella fecha especial de sus vidas con una fiesta en Córdoba, provincia de la que ella es oriunda
+NOTICIA2|Duki habló de su transformación física y contó su proceso para bajar 20 kilos: “No me reconocí”
+DETALLE2|El músico estuvo en Otro día perdido (eltrece) y reflexionó sobre el cambio que tuvo; también habló de su desintoxicación y el rol de su novia Emilia Mernes
 FUENTE2|La Nacion
-NOTICIA3|Crearon un peine para combatir la alopecia: “Aumenta significativamente la eficacia de la re...
-DETALLE3|Investigadores desarrollaron un dispositivo bioelectrónico que utiliza impulsos eléctricos y moléculas terapéuticas; logra la recuperación de casi la totalidad del cabello en modelos experimentales
+NOTICIA3|Felisa González, 102 años: “Desayuno leche con galletas María todos los días”
+DETALLE3|Vive y trabaja en el campo desde que tiene uso de razón; su vida transcurre entre la familia y lo que aporta la tierra, fundamentos que según ella la mantienen con vitalidad
 FUENTE3|La Nacion
-NOTICIA4|Vuelven los alacranes: qué recomiendan los expertos ante la aparición de uno en el hogar
-DETALLE4|El aumento de la temperatura moviliza a estos arácnidos hacia las viviendas; las autoridades sanitarias aconsejan medidas preventivas para evitar riesgos en la salud
+NOTICIA4|Antonela Roccuzzo se adelantó a la Navidad: look festivo, decoración y el regalo perfecto
+DETALLE4|La rosarina compartió con sus seguidores de Instagram cómo vive la que definió como “la época más bonita del año”
 FUENTE4|La Nacion
-NOTICIA5|El pueblo escondido cerca de Carlos Paz con playas en el lago San Roque y menos de cuatro mi...
-DETALLE5|Esta localidad del Valle de Punilla ofrece un refugio serrano con acceso directo al agua; los turistas encuentran allí una alternativa tranquila frente a la oferta comercial de la villa vecina
+NOTICIA5|El proyecto de Brad Pitt en África: creó un refugio de siete hectáreas que hoy resguarda a e...
+DETALLE5|El actor respaldó la iniciativa mediante su fundación y permitió ampliar las instalaciones destinadas a la protección de felinos en Namibia; los detalles en la nota
 FUENTE5|La Nacion
-NOTICIA6|Navidad en simples pasos: cómo preparar una deliciosa lengua a la vinagreta y sorprender a t...
-DETALLE6|Esta receta es capaz de enamorar a los paladares más exigentes; aprendé cómo hacer el proceso sin cometer errores con ingredientes accesibles y en poco tiempo
+NOTICIA6|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE6|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|Dakota Johnson, sobre Antonio Banderas: “Quiso a mi madre, a mí y a mis hermanos con tanta f...
-DETALLE7|La actriz de 37 años expresó en varias ocasiones su amor hacia el intérprete español, quien estuvo en pareja con su madre durante dos décadas
+NOTICIA7|Movilizaron a 147 efectivos: fuerte operativo policial en Chaco tras una escalada de robos d...
+DETALLE7|El refuerzo llega en medio del reclamo de los productores y luego de que apartaran a dos policías sospechados de usar un patrullero para trasladar ganado
 FUENTE7|La Nacion
-NOTICIA8|Clint Eastwood, sin filtro: “Nunca hay que confiar en nadie en el rodaje de una película ita...
-DETALLE8|Antes de filmar El bueno, el feo y el malo, el actor le dejó una advertencia a Eli Wallach sobre los riesgos y el caos de los rodajes europeos tras su paso por la Trilogía del dólar
+NOTICIA8|Las fotos de la celebración de Nicolás Cabré y Rocío Pardo por su primer aniversario de casados
+DETALLE8|Los actores decidieron honrar aquella fecha especial de sus vidas con una fiesta en Córdoba, provincia de la que ella es oriunda
 FUENTE8|La Nacion
-NOTICIA9|Lluís Marimón, 98 años, sobre su longevidad: “Cuando me levanto hago cuatro ejercicios, ando...
-DETALLE9|El atleta federado más longevo de Cataluña mantiene su vitalidad a través de una rutina sencilla; rechaza las fórmulas complejas y prioriza la constancia diaria para alcanzar su meta de los 100 años; los detalles en la nota
+NOTICIA9|Crearon un peine para combatir la alopecia: “Aumenta significativamente la eficacia de la re...
+DETALLE9|Investigadores desarrollaron un dispositivo bioelectrónico que utiliza impulsos eléctricos y moléculas terapéuticas; logra la recuperación de casi la totalidad del cabello en modelos experimentales
 FUENTE9|La Nacion
-NOTICIA10|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
-DETALLE10|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA10|Vuelven los alacranes: qué recomiendan los expertos ante la aparición de uno en el hogar
+DETALLE10|El aumento de la temperatura moviliza a estos arácnidos hacia las viviendas; las autoridades sanitarias aconsejan medidas preventivas para evitar riesgos en la salud
 FUENTE10|La Nacion
-NOTICIA11|Lo que nadie dice sobre qué está pasando con los precios de los terrenos y las razones por l...
-DETALLE11|En Belgrano, Palermo y Caballito los valores del suelo por m² a edificar bajaron apenas 3,4% entre 2025 y 2026 y permanecen prácticamente en el nivel de 2024
+NOTICIA11|El pueblo escondido cerca de Carlos Paz con playas en el lago San Roque y menos de cuatro mi...
+DETALLE11|Esta localidad del Valle de Punilla ofrece un refugio serrano con acceso directo al agua; los turistas encuentran allí una alternativa tranquila frente a la oferta comercial de la villa vecina
 FUENTE11|La Nacion
-NOTICIA12|7 recomendados de arte y cultura para esta semana
-DETALLE12|La agenda del 10 al 16 de diciembre en Buenos Aires
+NOTICIA12|Navidad en simples pasos: cómo preparar una deliciosa lengua a la vinagreta y sorprender a t...
+DETALLE12|Esta receta es capaz de enamorar a los paladares más exigentes; aprendé cómo hacer el proceso sin cometer errores con ingredientes accesibles y en poco tiempo
 FUENTE12|La Nacion
-NOTICIA13|Por qué viajar en vacaciones estimula el cerebro, y cómo la tecnología puede alterar ese efecto
-DETALLE13|Los asistentes de IA ya son capaces de organizar un viaje de principio a fin. Sin embargo, la neurociencia advierte que tanta comodidad tiene un impacto en la función cognitiva del turista
+NOTICIA13|Dakota Johnson, sobre Antonio Banderas: “Quiso a mi madre, a mí y a mis hermanos con tanta f...
+DETALLE13|La actriz de 37 años expresó en varias ocasiones su amor hacia el intérprete español, quien estuvo en pareja con su madre durante dos décadas
 FUENTE13|La Nacion
-NOTICIA14|El Festival Internacional de Poesía de Rosario convoca a poetas de trayectoria consolidada y...
-DETALLE14|Desde hoy al sábado se realiza la 34ª edición del encuentro rosarino; habrá lecturas, debates, entrevistas, presentaciones de libros, feria de editoriales, trasnoches de poesía y música en vivo
+NOTICIA14|Clint Eastwood, sin filtro: “Nunca hay que confiar en nadie en el rodaje de una película ita...
+DETALLE14|Antes de filmar El bueno, el feo y el malo, el actor le dejó una advertencia a Eli Wallach sobre los riesgos y el caos de los rodajes europeos tras su paso por la Trilogía del dólar
 FUENTE14|La Nacion
-NOTICIA15|El robo de 800 kilos de cocaína y el juramento de Gafas, el capo narco detrás del sicario qu...
-DETALLE15|Matías Omar Ferreira Abilleira, un uruguayo de 40 años, está acusado de ser el autor intelectual de los homicidios de dos integrantes de su organización criminal
+NOTICIA15|Lluís Marimón, 98 años, sobre su longevidad: “Cuando me levanto hago cuatro ejercicios, ando...
+DETALLE15|El atleta federado más longevo de Cataluña mantiene su vitalidad a través de una rutina sencilla; rechaza las fórmulas complejas y prioriza la constancia diaria para alcanzar su meta de los 100 años; los detalles en la nota
 FUENTE15|La Nacion
-NOTICIA16|La nueva rutina de los atletas bálticos: entrenar para competir y defender a sus países
-DETALLE16|La invasión rusa a Ucrania modificó las prioridades de corredores, jugadores de hockey y tiradoras de Letonia, Lituania y Estonia, que hoy combinan la competencia con formación castrense o voluntariados
-FUENTE16|Infobae Mundo
-NOTICIA17|Con 1.280 casas de jengibre y 8.000 láminas horneadas: así es el pueblo australiano se convi...
-DETALLE17|El proyecto surgió como una iniciativa de la municipalidad para unir a los 700 habitantes antes del festival de diciembre, y terminó certificado por un adjudicador internacional que validó el conteo de estructuras durante la celebración navideña de Pingelly
-FUENTE17|Infobae Mundo
-NOTICIA18|Los gases de efecto invernadero podrían triplicar los días de calor húmedo en India hacia 2100
-DETALLE18|Un estudio de la Universidad de Reading revela que desde 1975 este fenómeno crece más rápido que las temperaturas secas, y proyecta condiciones peligrosas para finales de siglo
-FUENTE18|Infobae Mundo
-NOTICIA19|6 continentes, 3 disciplinas y más de 1.300 kilómetros en IRONMAN: así Giovanni Junqueira Ga...
-DETALLE19|El atleta brasileño de 23 años tomó como referencia la hazaña de Connor Emeny para lanzarse a un proyecto que combinó competencias internacionales, estudios de nutrición y una planificación cuidadosa de los descansos
-FUENTE19|Infobae Mundo
-NOTICIA20|Buen viaje, querido chofer
-DETALLE20|
+NOTICIA16|Lo que nadie dice sobre qué está pasando con los precios de los terrenos y las razones por l...
+DETALLE16|En Belgrano, Palermo y Caballito los valores del suelo por m² a edificar bajaron apenas 3,4% entre 2025 y 2026 y permanecen prácticamente en el nivel de 2024
+FUENTE16|La Nacion
+NOTICIA17|7 recomendados de arte y cultura para esta semana
+DETALLE17|La agenda del 10 al 16 de diciembre en Buenos Aires
+FUENTE17|La Nacion
+NOTICIA18|El robo de 800 kilos de cocaína y el juramento de Gafas, el capo narco detrás del sicario qu...
+DETALLE18|Matías Omar Ferreira Abilleira, un uruguayo de 40 años, está acusado de ser el autor intelectual de los homicidios de dos integrantes de su organización criminal
+FUENTE18|La Nacion
+NOTICIA19|Por qué viajar en vacaciones estimula el cerebro, y cómo la tecnología puede alterar ese efecto
+DETALLE19|Los asistentes de IA ya son capaces de organizar un viaje de principio a fin. Sin embargo, la neurociencia advierte que tanta comodidad tiene un impacto en la función cognitiva del turista
+FUENTE19|La Nacion
+NOTICIA20|El Festival Internacional de Poesía de Rosario convoca a poetas de trayectoria consolidada y...
+DETALLE20|Desde hoy al sábado se realiza la 34ª edición del encuentro rosarino; habrá lecturas, debates, entrevistas, presentaciones de libros, feria de editoriales, trasnoches de poesía y música en vivo
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
