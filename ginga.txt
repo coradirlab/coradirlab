@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 00:01:19
+ACTUALIZADO|2026-12-10 00:05:36
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Mariano Bosch: el hombre que sembró en la crisis y cosechó futuro
-DETALLE1|
+NOTICIA1|A los 17 años, cuando su familia no llegaba a fin de mes, escribió un mail para pedir una be...
+DETALLE1|Martín Espeleta, hijo de una empleada doméstica, pudo estudiar gracias al apoyo económico de dos fundaciones; en un texto escrito por él, habla de las oportunidades que cambiaron su vida
 FUENTE1|La Nacion
-NOTICIA2|El proyecto que encabeza Gastón Pauls sobre una problemática que crece en el país
-DETALLE2|El actor explicó en diálogo con José Del Rio, por LN+, los seis puntos que contempla la iniciativa que busca el respaldo del Presidente, los 23 gobernadores y el jefe de Gobierno porteño
+NOTICIA2|Yendo: un relato coral que no pasa de las buenas intenciones
+DETALLE2|Dirigida por Ezequiel Tronconi, la película técnicamente es correcta y cuenta con buenas actuaciones, sin embargo falla en la amalgama
 FUENTE2|La Nacion
-NOTICIA3|La maldición del tercer año. Las cifras que muestran las dificultades que atraviesa el plan ...
-DETALLE3|De la estabilización al estancamiento: a un año de terminar el mandato el balance económico del Gobierno muestra claroscuros
+NOTICIA3|Hay alerta naranja y amarilla por tormentas y vientos para este jueves 10 de diciembre: las ...
+DETALLE3|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 29°C
 FUENTE3|La Nacion
-NOTICIA4|Trump dejó abierta la posibilidad de una nueva ofensiva contra la central nuclear de Irán en...
-DETALLE4|Durante un acto por Janucá en la Casa Blanca, el mandatario estadounidense sostuvo que Washington ya eliminó completamente las capacidades atómicas de Teherán, aunque no descartó un ataque a la instalación del régimen
-FUENTE4|Infobae Mundo
-NOTICIA5|EEUU y Corea del Sur dicen compartir objetivo de desnuclearización del Norte
-DETALLE5|Washington y Seúl reafirman su meta común de desmantelar el potencial nuclear norcoreano, a pesar de las recientes tensiones por lanzamientos balísticos.Los aliados buscan reforzar la disuasión y ampliar la cooperación militar, tras simular crisis nucleares en reuniones recientes.
-FUENTE5|Clarin
-NOTICIA6|Qué decía la placa de ingreso al Banco Central que Milei y sus ministros tiraron abajo
-DETALLE6|El Presidente se mostró exultante tras la remoción del letrero que había sido modificado por el kirchnerismo; “Hoy le estamos poniendo un cepo a la decadencia”, expresó
+NOTICIA4|El ángel guardián es un anacrónico thriller de acción con un héroe que invoca a Dios
+DETALLE4|Jim Caviezel, conocido por La pasión de Cristo y su activo compromiso religioso, encarna a un impasible héroe experto en complejas operaciones militares
+FUENTE4|La Nacion
+NOTICIA5|Licencia de conducir vencida en vacaciones: hasta cuándo se puede manejar y cómo renovarla r...
+DETALLE5|Si el registro vence durante la estadía conviene hacer el trámite antes de salir; cuánto se puede adelantar en la Ciudad y la provincia de Buenos Aires y cuándo sirve la versión digital
+FUENTE5|La Nacion
+NOTICIA6|Tiene 52 años, es fanático de los autos y convirtió dos modelos de los 60 en vehículos eléct...
+DETALLE6|Los vehículos clásicos están cobrando nueva vida con motores eléctricos y está surgiendo una industria para ayudar a los fanáticos del bricolaje más decididos a realizar las conversiones por sí mismos
 FUENTE6|La Nacion
-NOTICIA7|Matan a puñaladas a un joven de 18 años en una fiesta clandestina en Florencio Varela: hay s...
-DETALLE7|El joven falleció desangrado en un centro de salud tras recibir puntazos en una pierna y en un brazo mientras intentaba auxiliar a un amigo.El análisis de las cámaras de seguridad reveló que los patovicas formaron parte activa de la pelea y la Justicia ordenó sus detenciones.
-FUENTE7|Clarin
-NOTICIA8|Faustino Oro ganó en el Argentino de ajedrez y, a los 13, puede ser el campeón más joven de ...
-DETALLE8|El chico lleva 1,5 puntos de ventaja y quedan 2 en juego; este jueves afrontará el desafío crucial, contra Diego Flores
+NOTICIA7|Esperó diez años, pero logró su sueño: vivir en el icónico Palacio de los Patos
+DETALLE7|Poniendo enorme atención en el interiorismo, Lautaro Scotto honra el giro afortunado que lo trajo a vivir en el mismísimo departamento que lo fascinó hace una década
+FUENTE7|La Nacion
+NOTICIA8|Arte de insultar
+DETALLE8|Tal vez porque sabía que acarrea una secreta confesión de impotencia, Schopenhauer no era un entusiasta del insulto, así que solo aconseja usarlo “cuando se cae en la cuenta de que el adversario es superior y de que uno no conseguirá llevar razón”
 FUENTE8|La Nacion
-NOTICIA9|La fiesta de Las Leonas en casa: la emoción del reencuentro después de conquistar el mundo
-DETALLE9|En Córdoba, la selección femenina de hockey sobre césped vivió con fervor el regreso a la competencia, con un triunfo ante China
+NOTICIA9|Mariano Bosch: el hombre que sembró en la crisis y cosechó futuro
+DETALLE9|
 FUENTE9|La Nacion
-NOTICIA10|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
-DETALLE10|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA10|El proyecto que encabeza Gastón Pauls sobre una problemática que crece en el país
+DETALLE10|El actor explicó en diálogo con José Del Rio, por LN+, los seis puntos que contempla la iniciativa que busca el respaldo del Presidente, los 23 gobernadores y el jefe de Gobierno porteño
 FUENTE10|La Nacion
-NOTICIA11|Súper Niño: una tromba marina se formó en el río Paraná e impactó en un buque carguero en Ro...
-DETALLE11|El fenómeno fue registrado en video por un testigo que iba en una embarcación cercana.Además, un temporal dejó voladura de techos y corte de luz en algunos barrios de esa ciudad santafesina.
-FUENTE11|Clarin
-NOTICIA12|Entra en vigor en 2027 en Nueva York: una nueva ley prohíbe cobrar suscripciones por usar fu...
-DETALLE12|Los fabricantes ya no podrán exigir suscripciones para utilizar determinados dispositivos incluidos en los vehículos.La medida busca proteger a los consumidores de gastos adicionales después de comprar un automóvil.
-FUENTE12|Clarin
-NOTICIA13|Se viene una ola de frío en Florida y confirman a cuánto llegarían las temperaturas en Miami...
-DETALLE13|Se acerca una ola de frío a Florida: conoce cuánto bajarán las temperaturas en Miami y Tampa Bay este fin de semana y qué zonas sentirán con más fuerza el aire ártico
-FUENTE13|La Nacion
-NOTICIA14|Una tromba marina sorprendió a un buque en el río Paraná
-DETALLE14|El fenómeno se registró cerca de las localidades santafesinas de General Lagos y Arroyo Seco, en medio de una jornada marcada por alertas meteorológicas
+NOTICIA11|La maldición del tercer año. Las cifras que muestran las dificultades que atraviesa el plan ...
+DETALLE11|De la estabilización al estancamiento: a un año de terminar el mandato el balance económico del Gobierno muestra claroscuros
+FUENTE11|La Nacion
+NOTICIA12|Trump dejó abierta la posibilidad de una nueva ofensiva contra la central nuclear de Irán en...
+DETALLE12|Durante un acto por Janucá en la Casa Blanca, el mandatario estadounidense sostuvo que Washington ya eliminó completamente las capacidades atómicas de Teherán, aunque no descartó un ataque a la instalación del régimen
+FUENTE12|Infobae Mundo
+NOTICIA13|EEUU y Corea del Sur dicen compartir objetivo de desnuclearización del Norte
+DETALLE13|Washington y Seúl reafirman su meta común de desmantelar el potencial nuclear norcoreano, a pesar de las recientes tensiones por lanzamientos balísticos.Los aliados buscan reforzar la disuasión y ampliar la cooperación militar, tras simular crisis nucleares en reuniones recientes.
+FUENTE13|Clarin
+NOTICIA14|Qué decía la placa de ingreso al Banco Central que Milei y sus ministros tiraron abajo
+DETALLE14|El Presidente se mostró exultante tras la remoción del letrero que había sido modificado por el kirchnerismo; “Hoy le estamos poniendo un cepo a la decadencia”, expresó
 FUENTE14|La Nacion
-NOTICIA15|Al menos 17 estados de EEUU afectados por ciberataques a sistemas de desempleo, dice fuente ...
-DETALLE15|Ciberataques impactaron sistemas de desempleo en EE.UU., llevando a siete estados a desactivar sus portales. Los ataques comenzaron el viernes.Solicitudes a nombre de fallecidos y cambios inusuales en datos bancarios fueron detectados. Al menos nueve estados afectados, sin confirmar relación.
+NOTICIA15|Matan a puñaladas a un joven de 18 años en una fiesta clandestina en Florencio Varela: hay s...
+DETALLE15|El joven falleció desangrado en un centro de salud tras recibir puntazos en una pierna y en un brazo mientras intentaba auxiliar a un amigo.El análisis de las cámaras de seguridad reveló que los patovicas formaron parte activa de la pelea y la Justicia ordenó sus detenciones.
 FUENTE15|Clarin
-NOTICIA16|La formación de River para la final del Torneo Clausura: la idea de Leonardo Ponzio es repet...
-DETALLE16|El ciclo del entrenador que reemplazó a Marcelo Gallardo está en su mejor momento.No hay dudas sobre que Nicolás Otamendi será titular.
-FUENTE16|Clarin
-NOTICIA17|Una foto filtrada agita el cierre de listas en Neuquén: Nadia Márquez apareció anotada como ...
-DETALLE17|El nombre de la senadora nacional fue cargado en el "sistema de prevalidación" para las elecciones a gobernador del 14 de febrero.Incluso apareció el nombre de un eventual candidato a vice. La reacción de Márquez y los guiños que necesita.
-FUENTE17|Clarin
-NOTICIA18|La formación de Rosario Central para la final contra River: la buena noticia que recibió el ...
-DETALLE18|El mediocampista había encendido las alarmas al pedir el cambio en la semifinal contra Boca por un dolor en la rodilla.El Canalla jugará lejos de Arroyito, pero le sienta bien: solo perdió un partido en este semestre.
-FUENTE18|Clarin
-NOTICIA19|Horóscopo de hoy, jueves 10 de diciembre: las predicciones para la salud, el amor y el dinero
-DETALLE19|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
+NOTICIA16|Faustino Oro ganó en el Argentino de ajedrez y, a los 13, puede ser el campeón más joven de ...
+DETALLE16|El chico lleva 1,5 puntos de ventaja y quedan 2 en juego; este jueves afrontará el desafío crucial, contra Diego Flores
+FUENTE16|La Nacion
+NOTICIA17|La fiesta de Las Leonas en casa: la emoción del reencuentro después de conquistar el mundo
+DETALLE17|En Córdoba, la selección femenina de hockey sobre césped vivió con fervor el regreso a la competencia, con un triunfo ante China
+FUENTE17|La Nacion
+NOTICIA18|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
+DETALLE18|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE18|La Nacion
+NOTICIA19|Súper Niño: una tromba marina se formó en el río Paraná e impactó en un buque carguero en Ro...
+DETALLE19|El fenómeno fue registrado en video por un testigo que iba en una embarcación cercana.Además, un temporal dejó voladura de techos y corte de luz en algunos barrios de esa ciudad santafesina.
 FUENTE19|Clarin
-NOTICIA20|Horóscopo Acuario de hoy, 10 de diciembre de 2026: las predicciones para la salud, el amor y...
-DETALLE20|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
+NOTICIA20|Entra en vigor en 2027 en Nueva York: una nueva ley prohíbe cobrar suscripciones por usar fu...
+DETALLE20|Los fabricantes ya no podrán exigir suscripciones para utilizar determinados dispositivos incluidos en los vehículos.La medida busca proteger a los consumidores de gastos adicionales después de comprar un automóvil.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
