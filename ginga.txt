@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 06:25:34
+ACTUALIZADO|2026-12-10 06:31:07
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Las fotos de la celebración de Nicolás Cabré y Rocío Pardo por su primer aniversario de casados
@@ -45,17 +45,17 @@ FUENTE13|La Nacion
 NOTICIA14|El robo de 800 kilos de cocaína y el juramento de Gafas, el capo narco detrás del sicario qu...
 DETALLE14|Matías Omar Ferreira Abilleira, un uruguayo de 40 años, está acusado de ser el autor intelectual de los homicidios de dos integrantes de su organización criminal
 FUENTE14|La Nacion
-NOTICIA15|Los gases de efecto invernadero podrían triplicar los días de calor húmedo en India hacia 2100
-DETALLE15|Un estudio de la Universidad de Reading revela que desde 1975 este fenómeno crece más rápido que las temperaturas secas, y proyecta condiciones peligrosas para finales de siglo
+NOTICIA15|La nueva rutina de los atletas bálticos: entrenar para competir y defender a sus países
+DETALLE15|La invasión rusa a Ucrania modificó las prioridades de corredores, jugadores de hockey y tiradoras de Letonia, Lituania y Estonia, que hoy combinan la competencia con formación castrense o voluntariados
 FUENTE15|Infobae Mundo
-NOTICIA16|6 continentes, 3 disciplinas y más de 1.300 kilómetros en IRONMAN: así Giovanni Junqueira Ga...
-DETALLE16|El atleta brasileño de 23 años tomó como referencia la hazaña de Connor Emeny para lanzarse a un proyecto que combinó competencias internacionales, estudios de nutrición y una planificación cuidadosa de los descansos
+NOTICIA16|Con 1.280 casas de jengibre y 8.000 láminas horneadas: así es el pueblo australiano se convi...
+DETALLE16|El proyecto surgió como una iniciativa de la municipalidad para unir a los 700 habitantes antes del festival de diciembre, y terminó certificado por un adjudicador internacional que validó el conteo de estructuras durante la celebración navideña de Pingelly
 FUENTE16|Infobae Mundo
-NOTICIA17|La nueva rutina de los atletas bálticos: entrenar para competir y defender a sus países
-DETALLE17|La invasión rusa a Ucrania modificó las prioridades de corredores, jugadores de hockey y tiradoras de Letonia, Lituania y Estonia, que hoy combinan la competencia con formación castrense o voluntariados
+NOTICIA17|Los gases de efecto invernadero podrían triplicar los días de calor húmedo en India hacia 2100
+DETALLE17|Un estudio de la Universidad de Reading revela que desde 1975 este fenómeno crece más rápido que las temperaturas secas, y proyecta condiciones peligrosas para finales de siglo
 FUENTE17|Infobae Mundo
-NOTICIA18|Con 1.280 casas de jengibre y 8.000 láminas horneadas: así es el pueblo australiano se convi...
-DETALLE18|El proyecto surgió como una iniciativa de la municipalidad para unir a los 700 habitantes antes del festival de diciembre, y terminó certificado por un adjudicador internacional que validó el conteo de estructuras durante la celebración navideña de Pingelly
+NOTICIA18|6 continentes, 3 disciplinas y más de 1.300 kilómetros en IRONMAN: así Giovanni Junqueira Ga...
+DETALLE18|El atleta brasileño de 23 años tomó como referencia la hazaña de Connor Emeny para lanzarse a un proyecto que combinó competencias internacionales, estudios de nutrición y una planificación cuidadosa de los descansos
 FUENTE18|Infobae Mundo
 NOTICIA19|Buen viaje, querido chofer
 DETALLE19|
