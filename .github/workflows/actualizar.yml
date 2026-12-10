@@ -50,5 +50,5 @@ jobs:
           protocol: ftp
           port: 21
           local-dir: ./deploy/
-          server-dir: /htdocs/
+          server-dir: /coradirlab.42web.io/htdocs/
           dangerous-clean-slate: false
