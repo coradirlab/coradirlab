@@ -1,19 +1,19 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 00:50:46
+ACTUALIZADO|2026-12-10 00:55:35
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Rating: cuánto midió la gala de eliminación de Masterchef Celebrity
-DETALLE1|El programa número cincuenta del reality de Telefe fue seguido por más de 910.000 televidentes, en AMBA, según la medidora Ibope
+NOTICIA1|El proyecto que encabeza Gastón Pauls sobre una problemática que crece en el país
+DETALLE1|El actor explicó en diálogo con José Del Rio, por LN+, los seis puntos que contempla la iniciativa que busca el respaldo del Presidente, los 23 gobernadores y el jefe de Gobierno porteño
 FUENTE1|La Nacion
-NOTICIA2|Después de 14 años, llega a su fin el ciclo Aire de noticias en Mitre
-DETALLE2|El programa de los domingos conducido por Sandra Borghi y Gonzalo Aziz cumplió una larga etapa en esa emisora
+NOTICIA2|Rating: cuánto midió la gala de eliminación de Masterchef Celebrity
+DETALLE2|El programa número cincuenta del reality de Telefe fue seguido por más de 910.000 televidentes, en AMBA, según la medidora Ibope
 FUENTE2|La Nacion
-NOTICIA3|Karina Milei y Santiago Caputo se mostraron juntos en Casa Rosada antes del acto que el Pres...
-DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Después de 14 años, llega a su fin el ciclo Aire de noticias en Mitre
+DETALLE3|El programa de los domingos conducido por Sandra Borghi y Gonzalo Aziz cumplió una larga etapa en esa emisora
 FUENTE3|La Nacion
-NOTICIA4|El proyecto que encabeza Gastón Pauls sobre una problemática que crece en el país
-DETALLE4|El actor explicó en diálogo con José Del Rio, por LN+, los seis puntos que contempla la iniciativa que busca el respaldo del Presidente, los 23 gobernadores y el jefe de Gobierno porteño
+NOTICIA4|Karina Milei y Santiago Caputo se mostraron juntos en Casa Rosada antes del acto que el Pres...
+DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
 NOTICIA5|Hotel boutique con encanto: siguió el legado de su madre y remodeló la casa de su infancia p...
 DETALLE5|Entre viñas y con vista a la montaña, integran la Guía Michelin y se fusionaron con una bodega y restaurante de primer nivel
@@ -30,14 +30,14 @@ FUENTE8|La Nacion
 NOTICIA9|Pastera en Ituzaingó: más dudas que certezas
 DETALLE9|El martes próximo se debatirá sobre el posible impacto ambiental de un proyecto de planta de celulosa. En el estudio publicado no se evalúan sus efectos directos sobre el río Paraná y no se incluyen consultas con Paraguay, con quien se comparte el río. Tampoco qué efectos ambientales tendrá producir la madera necesa...
 FUENTE9|La Nacion
-NOTICIA10|Impresentable
-DETALLE10|
+NOTICIA10|Pobreza: el problema es la intolerancia de Milei, no la medición de la UCA
+DETALLE10|¿Lo que molesta al Presidente es la verdad? ¿o es una medición prestigiosa que expone las dudas del éxito de su gestión?
 FUENTE10|La Nacion
-NOTICIA11|Pobreza: el problema es la intolerancia de Milei, no la medición de la UCA
-DETALLE11|¿Lo que molesta al Presidente es la verdad? ¿o es una medición prestigiosa que expone las dudas del éxito de su gestión?
+NOTICIA11|Malvinas: la soberanía también se defiende gobernando el océano
+DETALLE11|La Argentina necesita asumirse plenamente como una nación marítima, lo cual conlleva derechos y obligaciones. Esa doble dimensión resulta indispensable para evaluar nuestra actuación internacional respecto de las islas.
 FUENTE11|La Nacion
-NOTICIA12|Malvinas: la soberanía también se defiende gobernando el océano
-DETALLE12|La Argentina necesita asumirse plenamente como una nación marítima, lo cual conlleva derechos y obligaciones. Esa doble dimensión resulta indispensable para evaluar nuestra actuación internacional respecto de las islas.
+NOTICIA12|Impresentable
+DETALLE12|
 FUENTE12|La Nacion
 NOTICIA13|A los 17 años, cuando su familia no llegaba a fin de mes, escribió un mail para pedir una be...
 DETALLE13|Martín Espeleta, hijo de una empleada doméstica, pudo estudiar gracias al apoyo económico de dos fundaciones; en un texto escrito por él, habla de las oportunidades que cambiaron su vida
