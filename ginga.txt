@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 10:05:35
+ACTUALIZADO|2026-12-10 10:10:46
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|En ocho de los once meses de 2026, el precio de la carne vacuna subió menos que la inflación
-DETALLE1|Según un informe del Ipcva, la desaceleración se acentuó en el último tramo del año y, en noviembre, el valor promedio de los cortes registró incluso una baja del 0,3% respecto del mes anterior
+NOTICIA1|Murieron una monja y una niña de 9 años que habían salido de excursión al río con un grupo e...
+DETALLE1|Las víctimas habían viajado junto a un contingente religioso por el día a un merendero en la localidad de Anisacate cuando fueron sorprendidas por la tormenta
 FUENTE1|La Nacion
-NOTICIA2|El error más común al armar el arbolito de Navidad y el truco para lograr la decoración perf...
-DETALLE2|Aunque parece una tarea sencilla, existe un orden recomendado para colocar los adornos y conseguir una decoración más armoniosa
+NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE2|La divisa oficial se comercializa a $1650 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
 FUENTE2|La Nacion
-NOTICIA3|El Parlamento de Israel vota si Gadi Eisenkot se convierte en primer ministro y pone fin a l...
-DETALLE3|Los legisladores definirán esta tarde si el exjefe militar alcanza los votos para formar gobierno, aunque dependerá de una frágil y diversa coalición
+NOTICIA3|Árboles caídos y destrozos en la Ciudad tras las fuertes tormentas que afectaron al AMBA
+DETALLE3|Los vientos, que se exacerbaron durante la tarde y noche, provocaron daños en varios barrios porteños y del conurbano
 FUENTE3|La Nacion
-NOTICIA4|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
-DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA4|En ocho de los once meses de 2026, el precio de la carne vacuna subió menos que la inflación
+DETALLE4|Según un informe del Ipcva, la desaceleración se acentuó en el último tramo del año y, en noviembre, el valor promedio de los cortes registró incluso una baja del 0,3% respecto del mes anterior
 FUENTE4|La Nacion
-NOTICIA5|Mimi Maura: de cómo es trabajar con su ex y tener a su hijo en su banda a su particular vers...
-DETALLE5|La artista puertorriqueña inicia una nueva etapa en su carrera de la mano de Bailaré, su álbum más reciente; este sábado lo presenta en Niceto Club
-FUENTE5|La Nacion
-NOTICIA6|Cirujana ortopédica, experta en longevidad: “Salga a caminar después de su comida más abunda...
-DETALLE6|Caminar después de comer reduce los picos de glucosa a partir de los 60 años. Qué recomienda una experta en longevidad y cuántos minutos alcanzan.
+NOTICIA5|La Unión Europea logró un acuerdo para acelerar el traslado militar entre los Estados miembros
+DETALLE5|El pacto provisional aún debe recibir el respaldo del Consejo y del Parlamento, y unificará licencias, controles aduaneros y utilización de infraestructuras para operaciones dentro del bloque comunitario de defensa
+FUENTE5|Infobae Mundo
+NOTICIA6|El error más común al armar el arbolito de Navidad y el truco para lograr la decoración perf...
+DETALLE6|Aunque parece una tarea sencilla, existe un orden recomendado para colocar los adornos y conseguir una decoración más armoniosa
 FUENTE6|La Nacion
-NOTICIA7|Una palabra secreta, una comida familiar y la idea con la que un argentino conquistó Las Vegas
-DETALLE7|Matías Kreder y su equipo crearon en cuatro horas un juego para recuperar las conversaciones familiares y ganaron un hackaton por el que fueron premiados económicamente
+NOTICIA7|El Parlamento de Israel vota si Gadi Eisenkot se convierte en primer ministro y pone fin a l...
+DETALLE7|Los legisladores definirán esta tarde si el exjefe militar alcanza los votos para formar gobierno, aunque dependerá de una frágil y diversa coalición
 FUENTE7|La Nacion
-NOTICIA8|La guerra de los siete minutos: el Reino Unido podría quedar paralizado antes de que su Gobi...
-DETALLE8|Anthony Reeves, alto funcionario del Ministerio de Defensa británico describió un escenario donde energía, banca y transporte colapsan casi al mismo tiempo. La amenaza no busca destruir, sino inmovilizar
-FUENTE8|Infobae Mundo
-NOTICIA9|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE9|La divisa oficial se comercializa a $1650 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
+NOTICIA8|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE8|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE8|La Nacion
+NOTICIA9|Mimi Maura: de cómo es trabajar con su ex y tener a su hijo en su banda a su particular vers...
+DETALLE9|La artista puertorriqueña inicia una nueva etapa en su carrera de la mano de Bailaré, su álbum más reciente; este sábado lo presenta en Niceto Club
 FUENTE9|La Nacion
-NOTICIA10|Develan la charla de alta tensión entre Oscar Piastri y su ingeniero en el cierre del Gran P...
-DETALLE10|El australiano perdió el control mientras luchaba por proteger su primer puesto; en el final, Max Verstappen lo relegó al segundo lugar y el de McLaren estalló contra su equipo
+NOTICIA10|Cirujana ortopédica, experta en longevidad: “Salga a caminar después de su comida más abunda...
+DETALLE10|Caminar después de comer reduce los picos de glucosa a partir de los 60 años. Qué recomienda una experta en longevidad y cuántos minutos alcanzan.
 FUENTE10|La Nacion
-NOTICIA11|Patricia Bullrich convocó a los rectores antes del tratamiento en comisión del Presupuesto
-DETALLE11|La senadora llamó al titular del Consejo Interuniversitario Nacional (CIN), Franco Bartolacci, y al titular de la Universidad Nacional de San Martín, Carlos Greco, para “revisar” la propuesta que hizo ayer el Gobierno
+NOTICIA11|Una palabra secreta, una comida familiar y la idea con la que un argentino conquistó Las Vegas
+DETALLE11|Matías Kreder y su equipo crearon en cuatro horas un juego para recuperar las conversaciones familiares y ganaron un hackaton por el que fueron premiados económicamente
 FUENTE11|La Nacion
-NOTICIA12|En qué canal pasan España vs. Senegal y Francia vs. Italia, por las semifinales del Mundial ...
-DETALLE12|Los partidos se disputan este jueves en diferentes canchas del Complejo Aspire Zone de Doha, Qatar; los ganadores competirán por el título tres días después
-FUENTE12|La Nacion
-NOTICIA13|Rescataron a 148 víctimas de trata en una operación coordinada por Interpol
-DETALLE13|Además hubo 140 arrestos por cargos como presunto tráfico de personas y tráfico ilícito de migrantes en América
-FUENTE13|Infobae Mundo
-NOTICIA14|Con un gol del Flaco López, Palmeiras eliminó al Toluca de Antonio Mohamed y avanzó en la Co...
-DETALLE14|El conjunto brasileño se impuso 2-1 y jugará la semi ante Mamelodi Sundowns; en la final espera PSG
+NOTICIA12|La guerra de los siete minutos: el Reino Unido podría quedar paralizado antes de que su Gobi...
+DETALLE12|Anthony Reeves, alto funcionario del Ministerio de Defensa británico describió un escenario donde energía, banca y transporte colapsan casi al mismo tiempo. La amenaza no busca destruir, sino inmovilizar
+FUENTE12|Infobae Mundo
+NOTICIA13|Develan la charla de alta tensión entre Oscar Piastri y su ingeniero en el cierre del Gran P...
+DETALLE13|El australiano perdió el control mientras luchaba por proteger su primer puesto; en el final, Max Verstappen lo relegó al segundo lugar y el de McLaren estalló contra su equipo
+FUENTE13|La Nacion
+NOTICIA14|Patricia Bullrich convocó a los rectores antes del tratamiento en comisión del Presupuesto
+DETALLE14|La senadora llamó al titular del Consejo Interuniversitario Nacional (CIN), Franco Bartolacci, y al titular de la Universidad Nacional de San Martín, Carlos Greco, para “revisar” la propuesta que hizo ayer el Gobierno
 FUENTE14|La Nacion
-NOTICIA15|Santiago Espíndola y otras figuras nacidas en River: ni campeones del mundo ni el derroche d...
-DETALLE15|La resurrección del equipo millonario está basada en protagonistas que surgieron de sus divisiones menores, desde el joven número 5
+NOTICIA15|En qué canal pasan España vs. Senegal y Francia vs. Italia, por las semifinales del Mundial ...
+DETALLE15|Los partidos se disputan este jueves en diferentes canchas del Complejo Aspire Zone de Doha, Qatar; los ganadores competirán por el título tres días después
 FUENTE15|La Nacion
-NOTICIA16|Cómo evolucionó la imagen de Milei en sus tres años de gobierno y cómo cambiaron las inquiet...
-DETALLE16|Según la consultora Opinaia, la percepción favorable pasó del 58% al principio de su gestión, al 43% actualmente; el desempleo desplazó a la inflación como problema principal
-FUENTE16|La Nacion
-NOTICIA17|El Niño: trasladaron 482 bovinos de cinco familias productoras en Formosa
-DETALLE17|Los operativos se realizaron en las islas Guayacantí y La Punta, en la zona de Banco Payaguá; para este miércoles está prevista la salida de hacienda de otras dos familias
+NOTICIA16|Rescataron a 148 víctimas de trata en una operación coordinada por Interpol
+DETALLE16|Además hubo 140 arrestos por cargos como presunto tráfico de personas y tráfico ilícito de migrantes en América
+FUENTE16|Infobae Mundo
+NOTICIA17|Con un gol del Flaco López, Palmeiras eliminó al Toluca de Antonio Mohamed y avanzó en la Co...
+DETALLE17|El conjunto brasileño se impuso 2-1 y jugará la semi ante Mamelodi Sundowns; en la final espera PSG
 FUENTE17|La Nacion
-NOTICIA18|“Las puertas sí se abren”: tiene 25 años, no heredó un campo y busca que más jóvenes se anim...
-DETALLE18|Francisco Flores Iglesias es tucumano y produce maíz y sorgo en campos alquilados; desde marzo preside el Ateneo CRA y busca transmitirles a otros jóvenes que no es necesario tener tierras propias para dedicarse a la actividad agropecuaria
+NOTICIA18|Santiago Espíndola y otras figuras nacidas en River: ni campeones del mundo ni el derroche d...
+DETALLE18|La resurrección del equipo millonario está basada en protagonistas que surgieron de sus divisiones menores, desde el joven número 5
 FUENTE18|La Nacion
-NOTICIA19|Los rusos piden el fin de la guerra, pero Putin revela su obsesión: “Cuando tomemos Donetsk,...
-DETALLE19|Los moderadores de la conferencia anual se animaron a plantearle la mayor inquietud de los ciudadanos, pero el jefe del Kremlin advirtió que antes de finalizar el conflicto quiere controlar el territorio del este en el que Ucrania aún resiste
-FUENTE19|Infobae Mundo
-NOTICIA20|La historia de la niña de 10 años que sobrevivió a una cirugía de riesgo tras un tumor en la...
-DETALLE20|Jorge Tartaglione, médico cardiólogo, relató en LN+ la intervención quirúrgica de la menor en una zona crítica; los especialistas del Garrahan utilizaron una técnica endonasal asistida por un sistema de geolocalización de alta precisión
+NOTICIA19|Cómo evolucionó la imagen de Milei en sus tres años de gobierno y cómo cambiaron las inquiet...
+DETALLE19|Según la consultora Opinaia, la percepción favorable pasó del 58% al principio de su gestión, al 43% actualmente; el desempleo desplazó a la inflación como problema principal
+FUENTE19|La Nacion
+NOTICIA20|El Niño: trasladaron 482 bovinos de cinco familias productoras en Formosa
+DETALLE20|Los operativos se realizaron en las islas Guayacantí y La Punta, en la zona de Banco Payaguá; para este miércoles está prevista la salida de hacienda de otras dos familias
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
