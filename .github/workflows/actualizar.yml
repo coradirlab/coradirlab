@@ -1,3 +1,4 @@
+
 name: Actualizacion automatica Ginga
 
 on:
@@ -34,3 +35,20 @@ jobs:
             git commit -m "Actualizacion automatica Ginga"
             git push
           )
+
+      - name: Preparar archivo para publicar
+        run: |
+          mkdir -p deploy
+          cp ginga.txt deploy/ginga.txt
+
+      - name: Publicar Ginga TXT por FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftp
+          port: 21
+          local-dir: ./deploy/
+          server-dir: /htdocs/
+          dangerous-clean-slate: false
