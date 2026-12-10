@@ -1,25 +1,25 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 23:25:38
+ACTUALIZADO|2026-12-09 23:31:10
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Faustino Oro ganó en el Argentino de ajedrez y, a los 13, puede ser el campeón más joven de ...
-DETALLE1|El chico lleva 1,5 puntos de ventaja y quedan 2 en juego; este jueves afrontará el desafío crucial, contra Diego Flores
+NOTICIA1|Qué decía la placa de ingreso al Banco Central que Milei y sus ministros tiraron abajo
+DETALLE1|El Presidente se mostró exultante tras la remoción del letrero que había sido modificado por el kirchnerismo; “Hoy le estamos poniendo un cepo a la decadencia”, expresó
 FUENTE1|La Nacion
-NOTICIA2|La fiesta de Las Leonas en casa: la emoción del reencuentro después de conquistar el mundo
-DETALLE2|En Córdoba, la selección femenina de hockey sobre césped vivió con fervor el regreso a la competencia, con un triunfo ante China
+NOTICIA2|Faustino Oro ganó en el Argentino de ajedrez y, a los 13, puede ser el campeón más joven de ...
+DETALLE2|El chico lleva 1,5 puntos de ventaja y quedan 2 en juego; este jueves afrontará el desafío crucial, contra Diego Flores
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
-DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|La fiesta de Las Leonas en casa: la emoción del reencuentro después de conquistar el mundo
+DETALLE3|En Córdoba, la selección femenina de hockey sobre césped vivió con fervor el regreso a la competencia, con un triunfo ante China
 FUENTE3|La Nacion
-NOTICIA4|Se viene una ola de frío en Florida y confirman a cuánto llegarían las temperaturas en Miami...
-DETALLE4|Se acerca una ola de frío a Florida: conoce cuánto bajarán las temperaturas en Miami y Tampa Bay este fin de semana y qué zonas sentirán con más fuerza el aire ártico
+NOTICIA4|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
+DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Una tromba marina sorprendió a un buque en el río Paraná
-DETALLE5|El fenómeno se registró cerca de las localidades santafesinas de General Lagos y Arroyo Seco, en medio de una jornada marcada por alertas meteorológicas
+NOTICIA5|Se viene una ola de frío en Florida y confirman a cuánto llegarían las temperaturas en Miami...
+DETALLE5|Se acerca una ola de frío a Florida: conoce cuánto bajarán las temperaturas en Miami y Tampa Bay este fin de semana y qué zonas sentirán con más fuerza el aire ártico
 FUENTE5|La Nacion
-NOTICIA6|Qué decía la placa de ingreso al Banco Central que Milei y sus ministros tiraron abajo
-DETALLE6|El Presidente se mostró exultante tras la remoción del letrero que había sido modificado por el kirchnerismo; “Hoy le estamos poniendo un cepo a la decadencia”, expresó
+NOTICIA6|Una tromba marina sorprendió a un buque en el río Paraná
+DETALLE6|El fenómeno se registró cerca de las localidades santafesinas de General Lagos y Arroyo Seco, en medio de una jornada marcada por alertas meteorológicas
 FUENTE6|La Nacion
 NOTICIA7|Al menos 17 estados de EEUU afectados por ciberataques a sistemas de desempleo, dice fuente ...
 DETALLE7|Ciberataques impactaron sistemas de desempleo en EE.UU., llevando a siete estados a desactivar sus portales. Los ataques comenzaron el viernes.Solicitudes a nombre de fallecidos y cambios inusuales en datos bancarios fueron detectados. Al menos nueve estados afectados, sin confirmar relación.
