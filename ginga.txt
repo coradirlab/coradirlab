@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 08:50:45
+ACTUALIZADO|2026-12-10 08:55:35
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El Niño: trasladaron 482 bovinos de cinco familias productoras en Formosa
-DETALLE1|Los operativos se realizaron en las islas Guayacantí y La Punta, en la zona de Banco Payaguá; para este miércoles está prevista la salida de hacienda de otras dos familias
+NOTICIA1|Conocé tu horóscopo: ¿qué dice tu ascendente para hoy y el fin de semana del 11 de diciembre?
+DETALLE1|Saturno y Neptuno retoman su marcha directa en Aries y su energía impacta de forma particular a cada ascendente; los detalles, a continuación
 FUENTE1|La Nacion
-NOTICIA2|MasterChef Celebrity: dos participantes no quisieron besarse en la noche en la que uno de lo...
-DETALLE2|En la gala de expulsión, los participantes tuvieron que replicar uno de los platos más famosos de la gastronomía francesa
+NOTICIA2|Sorpresa con El Niño: anticipan dos semanas con temperaturas sofocantes y fuertes contrastes...
+DETALLE2|Según la Bolsa de Cereales de Buenos Aires, las precipitaciones más abundantes se concentrarán en el norte y sectores del oeste del área agrícola; se esperan hasta 45°C en el norte
 FUENTE2|La Nacion
-NOTICIA3|Una jugada cambió todo: reinventaron un campo forestal de 1000 hectáreas y hoy producen much...
-DETALLE3|Nuevos sistemas de cultivo, que utilizan tecnologías que incluyen clones y drones, apuntan a producir más rápido la madera de calidad que demanda el mercado; el caso de La Escondida en Corrientes
+NOTICIA3|El Niño: trasladaron 482 bovinos de cinco familias productoras en Formosa
+DETALLE3|Los operativos se realizaron en las islas Guayacantí y La Punta, en la zona de Banco Payaguá; para este miércoles está prevista la salida de hacienda de otras dos familias
 FUENTE3|La Nacion
-NOTICIA4|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE4|La divisa oficial se comercializa a $1650 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
+NOTICIA4|MasterChef Celebrity: dos participantes no quisieron besarse en la noche en la que uno de lo...
+DETALLE4|En la gala de expulsión, los participantes tuvieron que replicar uno de los platos más famosos de la gastronomía francesa
 FUENTE4|La Nacion
-NOTICIA5|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
-DETALLE5|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
+NOTICIA5|Una jugada cambió todo: reinventaron un campo forestal de 1000 hectáreas y hoy producen much...
+DETALLE5|Nuevos sistemas de cultivo, que utilizan tecnologías que incluyen clones y drones, apuntan a producir más rápido la madera de calidad que demanda el mercado; el caso de La Escondida en Corrientes
 FUENTE5|La Nacion
-NOTICIA6|Vacaciones 2027: los precios de los alquileres en Brasil y en la costa argentina
-DETALLE6|A menos de un mes del comienzo de enero, un relevamiento compara cuánto cuesta alquilar durante una semana en los destinos más elegidos por los argentinos
+NOTICIA6|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE6|La divisa oficial se comercializa a $1650 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
 FUENTE6|La Nacion
-NOTICIA7|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
-DETALLE7|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
+NOTICIA7|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
+DETALLE7|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
 FUENTE7|La Nacion
-NOTICIA8|WhatsApp: cómo saber si alguien te bloqueó, archivó o silenció
-DETALLE8|La aplicación de mensajería cuenta con diversas herramientas de gestión de conversaciones; conocer las diferencias técnicas entre estas funciones permite comprender con precisión el estado de un contacto
+NOTICIA8|Vacaciones 2027: los precios de los alquileres en Brasil y en la costa argentina
+DETALLE8|A menos de un mes del comienzo de enero, un relevamiento compara cuánto cuesta alquilar durante una semana en los destinos más elegidos por los argentinos
 FUENTE8|La Nacion
-NOTICIA9|El castillo de 90 hectáreas que prometía ser un resort de lujo y terminó en una presunta est...
-DETALLE9|El proyecto ofrecía departamentos exclusivos, una cancha de golf y rentabilidades de hasta el 10% anual
+NOTICIA9|Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes
+DETALLE9|En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberinto vegetal
 FUENTE9|La Nacion
-NOTICIA10|Ricardo Martino: hace 49 años empezó como boletero y hoy es una pieza clave en la temporada ...
-DETALLE10|Trabaja en las salas que Carlos Rottemberg tiene en esa ciudad; no tiene fotos con los famosos, no suele ver las obras, pero sabe cuándo un espectáculo será un éxito
+NOTICIA10|WhatsApp: cómo saber si alguien te bloqueó, archivó o silenció
+DETALLE10|La aplicación de mensajería cuenta con diversas herramientas de gestión de conversaciones; conocer las diferencias técnicas entre estas funciones permite comprender con precisión el estado de un contacto
 FUENTE10|La Nacion
-NOTICIA11|Murió una monja que había salido de excursión al río con un grupo de niñas en Córdoba: busca...
-DETALLE11|La mujer había viajado junto a un contingente religioso por el día a un merendero en la localidad de Anisacate cuando fue sorprendida por las fuertes tormentas
+NOTICIA11|El castillo de 90 hectáreas que prometía ser un resort de lujo y terminó en una presunta est...
+DETALLE11|El proyecto ofrecía departamentos exclusivos, una cancha de golf y rentabilidades de hasta el 10% anual
 FUENTE11|La Nacion
-NOTICIA12|Créditos hipotecarios: el Gobierno aumenta los fondos de la Anses para los bancos en medio d...
-DETALLE12|Este jueves se realizará la cuarta licitación del FGS, con un monto 25% superior al de las anteriores
+NOTICIA12|Ricardo Martino: hace 49 años empezó como boletero y hoy es una pieza clave en la temporada ...
+DETALLE12|Trabaja en las salas que Carlos Rottemberg tiene en esa ciudad; no tiene fotos con los famosos, no suele ver las obras, pero sabe cuándo un espectáculo será un éxito
 FUENTE12|La Nacion
-NOTICIA13|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
-DETALLE13|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA13|Murió una monja que había salido de excursión al río con un grupo de niñas en Córdoba: busca...
+DETALLE13|La mujer había viajado junto a un contingente religioso por el día a un merendero en la localidad de Anisacate cuando fue sorprendida por las fuertes tormentas
 FUENTE13|La Nacion
-NOTICIA14|Kaliningrado, el exclave ruso rodeado por la OTAN que fue parte de Alemania y ahora Putin qu...
-DETALLE14|Sede de la Flota del Báltico y con misiles que los expertos consideran capaces de portar armas nucleares, el territorio es uno de los puntos más sensibles de la tensión entre Moscú y la alianza atlántica
-FUENTE14|Infobae Mundo
-NOTICIA15|Quiniela de la Provincia: resultado del sorteo de la Primera de hoy, jueves 10 de diciembre
-DETALLE15|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
-FUENTE15|Clarin
-NOTICIA16|Árboles caídos y destrozos en la Ciudad tras las fuertes tormentas que afectaron al AMBA
-DETALLE16|Los vientos, que se exacerbaron durante la tarde y noche, provocaron daños en varios barrios porteños y del conurbano
-FUENTE16|La Nacion
-NOTICIA17|Licencia de conducir vencida en vacaciones: hasta cuándo se puede manejar y cómo renovarla r...
-DETALLE17|Si el registro vence durante la estadía conviene hacer el trámite antes de salir; cuánto se puede adelantar en la Ciudad y la provincia de Buenos Aires y cuándo sirve la versión digital
-FUENTE17|La Nacion
-NOTICIA18|Uma, la hija de Amalia Granata y el “Ogro” Fabbiani, reveló a qué se dedica
-DETALLE18|La joven de 18 años dejó la carrera de periodismo deportivo tras sufrir una lesión y empezó a dar sus primeros pasos en el mundo laboral
+NOTICIA14|Créditos hipotecarios: el Gobierno aumenta los fondos de la Anses para los bancos en medio d...
+DETALLE14|Este jueves se realizará la cuarta licitación del FGS, con un monto 25% superior al de las anteriores
+FUENTE14|La Nacion
+NOTICIA15|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE15|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE15|La Nacion
+NOTICIA16|Kaliningrado, el exclave ruso rodeado por la OTAN que fue parte de Alemania y ahora Putin qu...
+DETALLE16|Sede de la Flota del Báltico y con misiles que los expertos consideran capaces de portar armas nucleares, el territorio es uno de los puntos más sensibles de la tensión entre Moscú y la alianza atlántica
+FUENTE16|Infobae Mundo
+NOTICIA17|Quiniela de la Provincia: resultado del sorteo de la Primera de hoy, jueves 10 de diciembre
+DETALLE17|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
+FUENTE17|Clarin
+NOTICIA18|Árboles caídos y destrozos en la Ciudad tras las fuertes tormentas que afectaron al AMBA
+DETALLE18|Los vientos, que se exacerbaron durante la tarde y noche, provocaron daños en varios barrios porteños y del conurbano
 FUENTE18|La Nacion
-NOTICIA19|Lo peor podría no haber pasado: alertan por nuevas tormentas fuertes en el Litoral y la mira...
-DETALLE19|Prevén lluvias de hasta 100 milímetros, ráfagas cercanas a los 90 km/h y riesgo de nuevas crecidas; en el país vecino advierten que el temporal podría repetirse con intensidad similar a la del martes
+NOTICIA19|Licencia de conducir vencida en vacaciones: hasta cuándo se puede manejar y cómo renovarla r...
+DETALLE19|Si el registro vence durante la estadía conviene hacer el trámite antes de salir; cuánto se puede adelantar en la Ciudad y la provincia de Buenos Aires y cuándo sirve la versión digital
 FUENTE19|La Nacion
-NOTICIA20|Milei, EN VIVO: tras promulgar la reforma del BCRA, el Presidente prepara su discurso en el ...
-DETALLE20|La cumbre partidaria del oficialismo se realizará este jueves en Pilar, y contará con la presencia de Karina Milei y Martín Menem, junto a miembros del Gabinete, dirigentes y representantes libertarios de la provincia de Buenos Aires.
-FUENTE20|Clarin
+NOTICIA20|Uma, la hija de Amalia Granata y el “Ogro” Fabbiani, reveló a qué se dedica
+DETALLE20|La joven de 18 años dejó la carrera de periodismo deportivo tras sufrir una lesión y empezó a dar sus primeros pasos en el mundo laboral
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
