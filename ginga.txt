@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 21:20:46
+ACTUALIZADO|2026-12-09 21:25:33
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Sebastián Saja no sigue en Racing: un hombre clave de Diego Milito, afuera del proyecto 2027
@@ -27,11 +27,11 @@ FUENTE7|La Nacion
 NOTICIA8|Darío Sztajnszrajber plantea para qué sirve la filosofía: “Para cuestionar por qué todo tien...
 DETALLE8|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE8|La Nacion
-NOTICIA9|A qué hora llegan las tormentas a Buenos Aires hoy, miércoles 9 de diciembre
-DETALLE9|El SMN anticipa un aumento de la inestabilidad durante la segunda parte del día; las precipitaciones podrían continuar hasta la madrugada del jueves, cuando también se esperan ráfagas intensas
+NOTICIA9|Qué hacer para transitar diciembre con menos estrés pese al cansancio acumulado, según un es...
+DETALLE9|En medio de fin de año y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
 FUENTE9|La Nacion
-NOTICIA10|Qué hacer para transitar diciembre con menos estrés pese al cansancio acumulado, según un es...
-DETALLE10|En medio de fin de año y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
+NOTICIA10|A qué hora llegan las tormentas a Buenos Aires hoy, miércoles 9 de diciembre
+DETALLE10|El SMN anticipa un aumento de la inestabilidad durante la segunda parte del día; las precipitaciones podrían continuar hasta la madrugada del jueves, cuando también se esperan ráfagas intensas
 FUENTE10|La Nacion
 NOTICIA11|El calvario de Julián Alvarez: falló un gol, luego un pase y a Atlético de Madrid se le fue ...
 DETALLE11|La Araña tuvo el 2-0, pero lo anticipó un defensor y PSV llegó al empate 1-1, que complica al equipo de Diego Simeone en la Champions League
