@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 06:10:46
+ACTUALIZADO|2026-12-10 06:15:47
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Lo que nadie dice sobre qué está pasando con los precios de los terrenos y las razones por l...
-DETALLE1|En Belgrano, Palermo y Caballito los valores del suelo por m² a edificar bajaron apenas 3,4% entre 2025 y 2026 y permanecen prácticamente en el nivel de 2024
+NOTICIA1|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|El Festival Internacional de Poesía de Rosario convoca a poetas de trayectoria consolidada y...
-DETALLE2|Desde hoy al sábado se realiza la 34ª edición del encuentro rosarino; habrá lecturas, debates, entrevistas, presentaciones de libros, feria de editoriales, trasnoches de poesía y música en vivo
+NOTICIA2|Lo que nadie dice sobre qué está pasando con los precios de los terrenos y las razones por l...
+DETALLE2|En Belgrano, Palermo y Caballito los valores del suelo por m² a edificar bajaron apenas 3,4% entre 2025 y 2026 y permanecen prácticamente en el nivel de 2024
 FUENTE2|La Nacion
-NOTICIA3|El robo de 800 kilos de cocaína y el juramento de Gafas, el capo narco detrás del sicario qu...
-DETALLE3|Matías Omar Ferreira Abilleira, un uruguayo de 40 años, está acusado de ser el autor intelectual de los homicidios de dos integrantes de su organización criminal
+NOTICIA3|7 recomendados de arte y cultura para esta semana
+DETALLE3|La agenda del 10 al 16 de diciembre en Buenos Aires
 FUENTE3|La Nacion
-NOTICIA4|7 recomendados de arte y cultura para esta semana
-DETALLE4|La agenda del 10 al 16 de diciembre en Buenos Aires
+NOTICIA4|Por qué viajar en vacaciones estimula el cerebro, y cómo la tecnología puede alterar ese efecto
+DETALLE4|Los asistentes de IA ya son capaces de organizar un viaje de principio a fin. Sin embargo, la neurociencia advierte que tanta comodidad tiene un impacto en la función cognitiva del turista
 FUENTE4|La Nacion
-NOTICIA5|Por qué viajar en vacaciones estimula el cerebro, y cómo la tecnología puede alterar ese efecto
-DETALLE5|Los asistentes de IA ya son capaces de organizar un viaje de principio a fin. Sin embargo, la neurociencia advierte que tanta comodidad tiene un impacto en la función cognitiva del turista
+NOTICIA5|El Festival Internacional de Poesía de Rosario convoca a poetas de trayectoria consolidada y...
+DETALLE5|Desde hoy al sábado se realiza la 34ª edición del encuentro rosarino; habrá lecturas, debates, entrevistas, presentaciones de libros, feria de editoriales, trasnoches de poesía y música en vivo
 FUENTE5|La Nacion
-NOTICIA6|Los gases de efecto invernadero podrían triplicar los días de calor húmedo en India hacia 2100
-DETALLE6|Un estudio de la Universidad de Reading revela que desde 1975 este fenómeno crece más rápido que las temperaturas secas, y proyecta condiciones peligrosas para finales de siglo
-FUENTE6|Infobae Mundo
-NOTICIA7|6 continentes, 3 disciplinas y más de 1.300 kilómetros en IRONMAN: así Giovanni Junqueira Ga...
-DETALLE7|El atleta brasileño de 23 años tomó como referencia la hazaña de Connor Emeny para lanzarse a un proyecto que combinó competencias internacionales, estudios de nutrición y una planificación cuidadosa de los descansos
+NOTICIA6|El robo de 800 kilos de cocaína y el juramento de Gafas, el capo narco detrás del sicario qu...
+DETALLE6|Matías Omar Ferreira Abilleira, un uruguayo de 40 años, está acusado de ser el autor intelectual de los homicidios de dos integrantes de su organización criminal
+FUENTE6|La Nacion
+NOTICIA7|La nueva rutina de los atletas bálticos: entrenar para competir y defender a sus países
+DETALLE7|La invasión rusa a Ucrania modificó las prioridades de corredores, jugadores de hockey y tiradoras de Letonia, Lituania y Estonia, que hoy combinan la competencia con formación castrense o voluntariados
 FUENTE7|Infobae Mundo
-NOTICIA8|La nueva rutina de los atletas bálticos: entrenar para competir y defender a sus países
-DETALLE8|La invasión rusa a Ucrania modificó las prioridades de corredores, jugadores de hockey y tiradoras de Letonia, Lituania y Estonia, que hoy combinan la competencia con formación castrense o voluntariados
+NOTICIA8|Con 1.280 casas de jengibre y 8.000 láminas horneadas: así es el pueblo australiano se convi...
+DETALLE8|El proyecto surgió como una iniciativa de la municipalidad para unir a los 700 habitantes antes del festival de diciembre, y terminó certificado por un adjudicador internacional que validó el conteo de estructuras durante la celebración navideña de Pingelly
 FUENTE8|Infobae Mundo
-NOTICIA9|Con 1.280 casas de jengibre y 8.000 láminas horneadas: así es el pueblo australiano se convi...
-DETALLE9|El proyecto surgió como una iniciativa de la municipalidad para unir a los 700 habitantes antes del festival de diciembre, y terminó certificado por un adjudicador internacional que validó el conteo de estructuras durante la celebración navideña de Pingelly
+NOTICIA9|Los gases de efecto invernadero podrían triplicar los días de calor húmedo en India hacia 2100
+DETALLE9|Un estudio de la Universidad de Reading revela que desde 1975 este fenómeno crece más rápido que las temperaturas secas, y proyecta condiciones peligrosas para finales de siglo
 FUENTE9|Infobae Mundo
-NOTICIA10|Buen viaje, querido chofer
-DETALLE10|
-FUENTE10|La Nacion
-NOTICIA11|CFMoto lanzó tres nuevas motos para el mercado argentino por menos de $7 millones
-DETALLE11|La nueva línea CFLITE desembarca en la Argentina con tres modelos: una naked, una deportiva y una doble propósito
+NOTICIA10|6 continentes, 3 disciplinas y más de 1.300 kilómetros en IRONMAN: así Giovanni Junqueira Ga...
+DETALLE10|El atleta brasileño de 23 años tomó como referencia la hazaña de Connor Emeny para lanzarse a un proyecto que combinó competencias internacionales, estudios de nutrición y una planificación cuidadosa de los descansos
+FUENTE10|Infobae Mundo
+NOTICIA11|Buen viaje, querido chofer
+DETALLE11|
 FUENTE11|La Nacion
-NOTICIA12|Ricardo Martino: hace 49 años empezó como boletero y hoy es una pieza clave en la temporada ...
-DETALLE12|Trabaja en las salas que Carlos Rottemberg tiene en esa ciudad; no tiene fotos con los famosos, no suele ver las obras, pero sabe cuándo un espectáculo será un éxito
+NOTICIA12|CFMoto lanzó tres nuevas motos para el mercado argentino por menos de $7 millones
+DETALLE12|La nueva línea CFLITE desembarca en la Argentina con tres modelos: una naked, una deportiva y una doble propósito
 FUENTE12|La Nacion
-NOTICIA13|Nathan Fielder: de la comedia incómoda al documental que aspira a cambiar la historia de los...
-DETALLE13|Luego de un extenso paso por la televisión, este humorista logró un verdadero hito a través de un film tan fascinante como inclasificable
+NOTICIA13|Ricardo Martino: hace 49 años empezó como boletero y hoy es una pieza clave en la temporada ...
+DETALLE13|Trabaja en las salas que Carlos Rottemberg tiene en esa ciudad; no tiene fotos con los famosos, no suele ver las obras, pero sabe cuándo un espectáculo será un éxito
 FUENTE13|La Nacion
-NOTICIA14|Ohitorisama, la tendencia japonesa que cambia la forma de comer solo y transforma los restau...
-DETALLE14|Más del 41% de los hogares en ese país son unipersonales. Lo que antes generaba incomodidad social hoy impulsa un mercado gastronómico que adapta cabinas, barras y menús a una nueva forma de disfrutar
-FUENTE14|Infobae Mundo
-NOTICIA15|El enunciado del juez que falló en contra del DHS: “Al dejar sin efecto una prórroga del TPS...
-DETALLE15|Un juez volvió a declarar ilegal la cancelación del TPS para Venezuela y advirtió sobre las graves consecuencias para miles de beneficiarios, como la pérdida de empleo y vivienda
-FUENTE15|La Nacion
-NOTICIA16|Córdoba: buscan a una niña y a una monja que fueron arrastradas por la creciente del río Ani...
-DETALLE16|Ambas formaban parte de un grupo religioso de la capital provincial que había ido a pasar el día en el Valle de Paravachasca.Los brigadistas rescataron a otras dos personas que las acompañaban.
-FUENTE16|Clarin
-NOTICIA17|China exporta por primera vez más de 10 millones de automóviles en un año
-DETALLE17|China superó los 10 millones de autos exportados en 2026, con más de la mitad siendo de nuevas energías. Esto generó preocupación en Occidente.Las exportaciones crecieron, pero el mercado interno cayó un 20%. EE.UU. aprobó una ley contra las importaciones chinas, y Europa busca regularlas.
+NOTICIA14|Nathan Fielder: de la comedia incómoda al documental que aspira a cambiar la historia de los...
+DETALLE14|Luego de un extenso paso por la televisión, este humorista logró un verdadero hito a través de un film tan fascinante como inclasificable
+FUENTE14|La Nacion
+NOTICIA15|Ohitorisama, la tendencia japonesa que cambia la forma de comer solo y transforma los restau...
+DETALLE15|Más del 41% de los hogares en ese país son unipersonales. Lo que antes generaba incomodidad social hoy impulsa un mercado gastronómico que adapta cabinas, barras y menús a una nueva forma de disfrutar
+FUENTE15|Infobae Mundo
+NOTICIA16|El enunciado del juez que falló en contra del DHS: “Al dejar sin efecto una prórroga del TPS...
+DETALLE16|Un juez volvió a declarar ilegal la cancelación del TPS para Venezuela y advirtió sobre las graves consecuencias para miles de beneficiarios, como la pérdida de empleo y vivienda
+FUENTE16|La Nacion
+NOTICIA17|Córdoba: buscan a una niña y a una monja que fueron arrastradas por la creciente del río Ani...
+DETALLE17|Ambas formaban parte de un grupo religioso de la capital provincial que había ido a pasar el día en el Valle de Paravachasca.Los brigadistas rescataron a otras dos personas que las acompañaban.
 FUENTE17|Clarin
-NOTICIA18|IRS: qué número de identificación fiscal necesitás para declarar impuestos en Estados Unidos...
-DETALLE18|La denominación TIN abarca varios números que los contribuyentes deben registrar en sus presentaciones.El Servicio de Impuestos Internos destaca cinco categorías diferentes.
+NOTICIA18|China exporta por primera vez más de 10 millones de automóviles en un año
+DETALLE18|China superó los 10 millones de autos exportados en 2026, con más de la mitad siendo de nuevas energías. Esto generó preocupación en Occidente.Las exportaciones crecieron, pero el mercado interno cayó un 20%. EE.UU. aprobó una ley contra las importaciones chinas, y Europa busca regularlas.
 FUENTE18|Clarin
-NOTICIA19|Alba Vilches, tras más de 15 años trabajando en RRHH: "Si mañana tuviera que buscar trabajo,...
-DETALLE19|Completar el currículum no siempre suma: a veces, menos información abre más puertas.Una especialista explicó qué eliminar para que el CV realmente trabaje a tu favor.
+NOTICIA19|IRS: qué número de identificación fiscal necesitás para declarar impuestos en Estados Unidos...
+DETALLE19|La denominación TIN abarca varios números que los contribuyentes deben registrar en sus presentaciones.El Servicio de Impuestos Internos destaca cinco categorías diferentes.
 FUENTE19|Clarin
-NOTICIA20|IRS y robo de identidad en EE.UU.: cómo funciona el PIN de protección para blindar tus decla...
-DETALLE20|Un código de seis dígitos puede bloquear una declaración presentada por otra persona.El IRS recomienda pedirlo antes de que comience la temporada de 2027.
+NOTICIA20|Alba Vilches, tras más de 15 años trabajando en RRHH: "Si mañana tuviera que buscar trabajo,...
+DETALLE20|Completar el currículum no siempre suma: a veces, menos información abre más puertas.Una especialista explicó qué eliminar para que el CV realmente trabaje a tu favor.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
