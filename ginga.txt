@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 22:05:40
+ACTUALIZADO|2026-12-09 22:10:48
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE1|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA1|Qué decía la placa de ingreso al Banco Central que Milei y sus ministros tiraron abajo
+DETALLE1|El Presidente se mostró exultante tras la remoción del letrero que había sido modificado por el kirchnerismo; “Hoy le estamos poniendo un cepo a la decadencia”, expresó
 FUENTE1|La Nacion
-NOTICIA2|A días de una reunión clave entre Trump y Xi Jinping, China juzgó en secreto a un sismólogo ...
-DETALLE2|La audiencia se realizó a puertas cerradas y sin permitir el ingreso de representantes de la embajada estadounidense. Washington reclama su liberación desde hace meses
-FUENTE2|Infobae Mundo
-NOTICIA3|Purga en China: ejecutaron a un ex funcionario que cobró USD 325 millones en sobornos durant...
-DETALLE3|Yang Youlin, exnúmero dos de la zona de desarrollo económico de Nanjing, murió un año exacto después de que Beijing ejecutara a otro condenado por cohecho, en un sistema donde las grandes causas de corrupción suelen terminar en cadena perpetua
-FUENTE3|Infobae Mundo
-NOTICIA4|El Gobierno ofreció $9,3 billones a las universidades, pero los rectores lo rechazaron y pod...
-DETALLE4|El Consejo Interuniversitario no aceptó la propuesta oficial y exigió que se cumplan los $11 billones contemplados en la ley de financiamiento votada por el Congreso; el posible veto de Milei
+NOTICIA2|Las lecciones de El Principito sobre el amor propio y las emociones que siguen vigentes
+DETALLE2|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+FUENTE2|La Nacion
+NOTICIA3|El origen y el significado de “Pienso, luego existo”, la célebre frase de Descartes
+DETALLE3|El filósofo analizó el vínculo entre el pensamiento y la vida cotidiana y sostuvo que cuestionar la realidad permite alcanzar una forma superior de libertad
+FUENTE3|La Nacion
+NOTICIA4|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
+DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|De un préstamo familiar a la cima global de la publicidad: la historia del argentino detrás ...
-DETALLE5|Gastón Bigio y el brasileño Anselmo Ramos fundaron hace nueve años una agencia con un préstamo garantizado por propiedades familiares en Miami; hoy, con 12 oficinas y más de 700 empleados, acaba de ser elegida por Adweek la mejor red creativa del mundo
+NOTICIA5|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE5|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE5|La Nacion
-NOTICIA6|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
-DETALLE6|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE6|La Nacion
-NOTICIA7|OpenAI publica estudio detallado sobre el consumo de agua y de electricidad de ChatGPT
-DETALLE7|OpenAI revela el consumo de recursos de ChatGPT, comparando una consulta con ver dos minutos de TV. El estudio detalla uso de agua y electricidad.La divulgación es la más completa hasta ahora sobre IA, pero aún se desconoce el impacto ambiental total. El informe detalla diferencias entre media y promedio.
-FUENTE7|Clarin
-NOTICIA8|Racing empezó la reestructuración: la renuncia de Sebastián Saja como director deportivo y s...
-DETALLE8|El "Chino" había desembarcado junto a la presidencia de Diego Milito.Su salida se suma a la del secretario técnico Javier Wainer, en medio del rearmado para una temporada 2027 sin margen de error.
-FUENTE8|Clarin
-NOTICIA9|El truco de los chefs para servir el vitel toné en versión finger food sin que se desarme
-DETALLE9|Ideal para mesas navideñas descontracturadas y reuniones de pie; a diferencia de los arrollados tradicionales que suelen humedecerse, esta técnica de sellado conserva la textura firme y suma un contraste fresco
+NOTICIA6|A días de una reunión clave entre Trump y Xi Jinping, China juzgó en secreto a un sismólogo ...
+DETALLE6|La audiencia se realizó a puertas cerradas y sin permitir el ingreso de representantes de la embajada estadounidense. Washington reclama su liberación desde hace meses
+FUENTE6|Infobae Mundo
+NOTICIA7|Purga en China: ejecutaron a un ex funcionario que cobró USD 325 millones en sobornos durant...
+DETALLE7|Yang Youlin, exnúmero dos de la zona de desarrollo económico de Nanjing, murió un año exacto después de que Beijing ejecutara a otro condenado por cohecho, en un sistema donde las grandes causas de corrupción suelen terminar en cadena perpetua
+FUENTE7|Infobae Mundo
+NOTICIA8|El Gobierno ofreció $9,3 billones a las universidades, pero los rectores lo rechazaron y pod...
+DETALLE8|El Consejo Interuniversitario no aceptó la propuesta oficial y exigió que se cumplan los $11 billones contemplados en la ley de financiamiento votada por el Congreso; el posible veto de Milei
+FUENTE8|La Nacion
+NOTICIA9|De un préstamo familiar a la cima global de la publicidad: la historia del argentino detrás ...
+DETALLE9|Gastón Bigio y el brasileño Anselmo Ramos fundaron hace nueve años una agencia con un préstamo garantizado por propiedades familiares en Miami; hoy, con 12 oficinas y más de 700 empleados, acaba de ser elegida por Adweek la mejor red creativa del mundo
 FUENTE9|La Nacion
-NOTICIA10|Asfura celebra el retorno de Honduras, tras veintiún años, a la Cuenta del Milenio de EEUU
-DETALLE10|Honduras retoma acceso a fondos del Desafío del Milenio tras 21 años, impulsando inversión y empleo. Asfura destaca esfuerzo del equipo económico. El nuevo programa de la MCC, aún sin monto definido, refuerza transparencia y gestión pública. Asfura prevé mejoras económicas para 2027.
+NOTICIA10|OpenAI publica estudio detallado sobre el consumo de agua y de electricidad de ChatGPT
+DETALLE10|OpenAI revela el consumo de recursos de ChatGPT, comparando una consulta con ver dos minutos de TV. El estudio detalla uso de agua y electricidad.La divulgación es la más completa hasta ahora sobre IA, pero aún se desconoce el impacto ambiental total. El informe detalla diferencias entre media y promedio.
 FUENTE10|Clarin
-NOTICIA11|Quiniela de la Provincia: resultado del sorteo de la Nocturna de hoy, miércoles 09 de diciembre
-DETALLE11|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
+NOTICIA11|Racing empezó la reestructuración: la renuncia de Sebastián Saja como director deportivo y s...
+DETALLE11|El "Chino" había desembarcado junto a la presidencia de Diego Milito.Su salida se suma a la del secretario técnico Javier Wainer, en medio del rearmado para una temporada 2027 sin margen de error.
 FUENTE11|Clarin
-NOTICIA12|Milei apuntó a los shocks externos y advirtió que habrá "nuevas tempestades"
-DETALLE12|Fue al celebrar la promulgación de la nueva carta orgánica del Banco Central. El Presidente bajó el cartel de la entidad lo reemplazó por otro que señala que "la misión primaria y fundamental del Banco Central es preservar el valor de la moneda".Reconoció que bajar la inflación "exige un esfuerzo enorme".
-FUENTE12|Clarin
-NOTICIA13|Por los agravios de Milei, la Iglesia se abroquela detrás de Agustín Salvia
-DETALLE13|En la cúpula eclesiástica interpretan que los ataques del Presidente apuntan en realidad a Jorge Ignacio García Cuerva por sus continuas críticas a la situación social.El Episcopado respaldó la labor y honestidad del director del Observatorio mientras el Consejo Superior de la UCA define su postura este viernes.
+NOTICIA12|El truco de los chefs para servir el vitel toné en versión finger food sin que se desarme
+DETALLE12|Ideal para mesas navideñas descontracturadas y reuniones de pie; a diferencia de los arrollados tradicionales que suelen humedecerse, esta técnica de sellado conserva la textura firme y suma un contraste fresco
+FUENTE12|La Nacion
+NOTICIA13|Asfura celebra el retorno de Honduras, tras veintiún años, a la Cuenta del Milenio de EEUU
+DETALLE13|Honduras retoma acceso a fondos del Desafío del Milenio tras 21 años, impulsando inversión y empleo. Asfura destaca esfuerzo del equipo económico. El nuevo programa de la MCC, aún sin monto definido, refuerza transparencia y gestión pública. Asfura prevé mejoras económicas para 2027.
 FUENTE13|Clarin
-NOTICIA14|Sebastián Saja no sigue en Racing: un hombre clave de Diego Milito, afuera del proyecto 2027
-DETALLE14|Después de cuatro mercados de pases como director deportivo, el ex arquero y amigo del presidente de la Academia se desvinculó del club
-FUENTE14|La Nacion
-NOTICIA15|Gadi Eisenkot presentó su futuro gabinete en Israel: Liberman dirigirá Defensa y Yair Lapid ...
-DETALLE15|La propuesta incluye a dirigentes de derecha, centro e izquierda, y contempla un cambio de conducción en áreas estratégicas como la seguridad interna y la política económica
-FUENTE15|Infobae Mundo
-NOTICIA16|Un "Pensador" inédito de Rodin se subasta en USD 7,8 millones en Ginebra
-DETALLE16|Una escultura en bronce de "El pensador", mantenida por una familia durante casi cien años, fue vendida en Ginebra por 7,8 millones de dólares. La pieza, parte de una colección heredada, fue adquirida por un coleccionista estadounidense, marcando un récord para la casa de subastas Piguet.
+NOTICIA14|Quiniela de la Provincia: resultado del sorteo de la Nocturna de hoy, miércoles 09 de diciembre
+DETALLE14|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
+FUENTE14|Clarin
+NOTICIA15|Milei apuntó a los shocks externos y advirtió que habrá "nuevas tempestades"
+DETALLE15|Fue al celebrar la promulgación de la nueva carta orgánica del Banco Central. El Presidente bajó el cartel de la entidad lo reemplazó por otro que señala que "la misión primaria y fundamental del Banco Central es preservar el valor de la moneda".Reconoció que bajar la inflación "exige un esfuerzo enorme".
+FUENTE15|Clarin
+NOTICIA16|Por los agravios de Milei, la Iglesia se abroquela detrás de Agustín Salvia
+DETALLE16|En la cúpula eclesiástica interpretan que los ataques del Presidente apuntan en realidad a Jorge Ignacio García Cuerva por sus continuas críticas a la situación social.El Episcopado respaldó la labor y honestidad del director del Observatorio mientras el Consejo Superior de la UCA define su postura este viernes.
 FUENTE16|Clarin
-NOTICIA17|Canadá presenta una nueva política exterior para reducir la dependencia de Estados Unidos
-DETALLE17|La iniciativa North Star, primera hoja de ruta integral de Ottawa en más de dos décadas, propone diversificar mercados, reforzar alianzas en defensa y minerales críticos, y crear coaliciones entre potencias intermedias
-FUENTE17|Infobae Mundo
-NOTICIA18|¿Qué pasa si una ciudad de Florida rompe su acuerdo con ICE? La advertencia legal que recibi...
-DETALLE18|Un dictamen jurídico abrió el debate sobre las obligaciones de los municipios en materia migratoria.
-FUENTE18|Clarin
-NOTICIA19|Cambios para usar SNAP: el gobierno presenta un plan federal para tarjetas EBT con chip y nu...
-DETALLE19|Una modalidad de fraude puso bajo la lupa el sistema que millones de hogares usan para comprar alimentos.Ahora, el Gobierno busca introducir cambios que podrían modificar la forma de acceder a esa asistencia.
+NOTICIA17|Sebastián Saja no sigue en Racing: un hombre clave de Diego Milito, afuera del proyecto 2027
+DETALLE17|Después de cuatro mercados de pases como director deportivo, el ex arquero y amigo del presidente de la Academia se desvinculó del club
+FUENTE17|La Nacion
+NOTICIA18|Gadi Eisenkot presentó su futuro gabinete en Israel: Liberman dirigirá Defensa y Yair Lapid ...
+DETALLE18|La propuesta incluye a dirigentes de derecha, centro e izquierda, y contempla un cambio de conducción en áreas estratégicas como la seguridad interna y la política económica
+FUENTE18|Infobae Mundo
+NOTICIA19|Un "Pensador" inédito de Rodin se subasta en USD 7,8 millones en Ginebra
+DETALLE19|Una escultura en bronce de "El pensador", mantenida por una familia durante casi cien años, fue vendida en Ginebra por 7,8 millones de dólares. La pieza, parte de una colección heredada, fue adquirida por un coleccionista estadounidense, marcando un récord para la casa de subastas Piguet.
 FUENTE19|Clarin
-NOTICIA20|La frase de Stephen King que explica por qué nos cuesta expresar lo que sentimos: “Las cosas...
-DETALLE20|El escritor estadounidense incluyó esta reflexión en "The Body", la novela corta que publicó en 1982 y que, años después, Hollywood adaptó en la película "Stand by Me".
-FUENTE20|Clarin
+NOTICIA20|Canadá presenta una nueva política exterior para reducir la dependencia de Estados Unidos
+DETALLE20|La iniciativa North Star, primera hoja de ruta integral de Ottawa en más de dos décadas, propone diversificar mercados, reforzar alianzas en defensa y minerales críticos, y crear coaliciones entre potencias intermedias
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
