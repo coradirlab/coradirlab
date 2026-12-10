@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 08:25:34
+ACTUALIZADO|2026-12-10 08:31:08
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Uma, la hija de Amalia Granata y el “Ogro” Fabbiani, reveló a qué se dedica
-DETALLE1|La joven de 18 años dejó la carrera de periodismo deportivo tras sufrir una lesión y empezó a dar sus primeros pasos en el mundo laboral
+NOTICIA1|Árboles caídos y destrozos en la Ciudad tras las fuertes tormentas que afectaron al AMBA
+DETALLE1|Los vientos, que se exacerbaron durante la tarde y noche, provocaron daños en varios barrios porteños y del conurbano
 FUENTE1|La Nacion
-NOTICIA2|Nuestra Señora de Loreto: cuál es su historia y qué oración rezar para pedir su ayuda
-DETALLE2|Es la patrona de la aviación y considerada la protectora de la Fuerza Aérea Argentina
+NOTICIA2|Licencia de conducir vencida en vacaciones: hasta cuándo se puede manejar y cómo renovarla r...
+DETALLE2|Si el registro vence durante la estadía conviene hacer el trámite antes de salir; cuánto se puede adelantar en la Ciudad y la provincia de Buenos Aires y cuándo sirve la versión digital
 FUENTE2|La Nacion
-NOTICIA3|Calendario Anses: cuándo cobro la AUH en diciembre 2026 si mi DNI termina en 2
-DETALLE3|El calendario de pagos de la Anses para el último mes del año incluye la fecha de cobro de los beneficiarios de la Asignación Universal por Hijo con documento finalizado en 2
+NOTICIA3|Uma, la hija de Amalia Granata y el “Ogro” Fabbiani, reveló a qué se dedica
+DETALLE3|La joven de 18 años dejó la carrera de periodismo deportivo tras sufrir una lesión y empezó a dar sus primeros pasos en el mundo laboral
 FUENTE3|La Nacion
-NOTICIA4|Javier Milei quitó la placa de ingreso al BCRA; hay 416 personas en observación por un caso ...
-DETALLE4|Además, sigue la puja por el financiamiento universitario; EE.UU. volvió a subir las tasas de interés; solo el 20% de las causas por corrupción pasan a juicio oral. Estas son las noticias de la mañana del jueves 10 de diciembre de 2026
+NOTICIA4|Lo peor podría no haber pasado: alertan por nuevas tormentas fuertes en el Litoral y la mira...
+DETALLE4|Prevén lluvias de hasta 100 milímetros, ráfagas cercanas a los 90 km/h y riesgo de nuevas crecidas; en el país vecino advierten que el temporal podría repetirse con intensidad similar a la del martes
 FUENTE4|La Nacion
-NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE5|Ayer, la divisa oficial se cerró a $1650 para la venta en el Banco Nación; en tanto, el paralelo lo hizo a $1675
+NOTICIA5|Nuestra Señora de Loreto: cuál es su historia y qué oración rezar para pedir su ayuda
+DETALLE5|Es la patrona de la aviación y considerada la protectora de la Fuerza Aérea Argentina
 FUENTE5|La Nacion
-NOTICIA6|Árboles caídos y destrozos en la Ciudad tras las fuertes tormentas que afectaron al AMBA
-DETALLE6|Los vientos, que se exacerbaron durante la tarde y noche, provocaron daños en varios barrios porteños y del conurbano
+NOTICIA6|Calendario Anses: cuándo cobro la AUH en diciembre 2026 si mi DNI termina en 2
+DETALLE6|El calendario de pagos de la Anses para el último mes del año incluye la fecha de cobro de los beneficiarios de la Asignación Universal por Hijo con documento finalizado en 2
 FUENTE6|La Nacion
-NOTICIA7|Una palabra secreta, una comida familiar y la idea con la que un argentino conquistó Las Vegas
-DETALLE7|Matías Kreder y su equipo crearon en cuatro horas un juego para recuperar las conversaciones familiares y ganaron un hackaton por el que fueron premiados económicamente
+NOTICIA7|Javier Milei quitó la placa de ingreso al BCRA; hay 416 personas en observación por un caso ...
+DETALLE7|Además, sigue la puja por el financiamiento universitario; EE.UU. volvió a subir las tasas de interés; solo el 20% de las causas por corrupción pasan a juicio oral. Estas son las noticias de la mañana del jueves 10 de diciembre de 2026
 FUENTE7|La Nacion
-NOTICIA8|Resultados del Quini 6 del miércoles 9 de diciembre: cuáles fueron los números de la suerte ...
-DETALLE8|El primer premio de la modalidad tradicional quedó vacante; hubo nueve ganadores en “Siempre Sale”; a continuación, los números sorteados
+NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE8|Ayer, la divisa oficial se cerró a $1650 para la venta en el Banco Nación; en tanto, el paralelo lo hizo a $1675
 FUENTE8|La Nacion
-NOTICIA9|Santiago Espíndola y otras figuras nacidas en River: ni campeones del mundo ni el derroche d...
-DETALLE9|La resurrección del equipo millonario está basada en protagonistas que surgieron de sus divisiones menores, desde el joven número 5
+NOTICIA9|Una palabra secreta, una comida familiar y la idea con la que un argentino conquistó Las Vegas
+DETALLE9|Matías Kreder y su equipo crearon en cuatro horas un juego para recuperar las conversaciones familiares y ganaron un hackaton por el que fueron premiados económicamente
 FUENTE9|La Nacion
-NOTICIA10|Murió una monja que había salido de excursión al río con un grupo de niñas en Córdoba: busca...
-DETALLE10|La mujer había viajado junto a un contingente religioso por el día a un merendero en la localidad de Anisacate cuando fue sorprendida por las fuertes tormentas
+NOTICIA10|Resultados del Quini 6 del miércoles 9 de diciembre: cuáles fueron los números de la suerte ...
+DETALLE10|El primer premio de la modalidad tradicional quedó vacante; hubo nueve ganadores en “Siempre Sale”; a continuación, los números sorteados
 FUENTE10|La Nacion
-NOTICIA11|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
-DETALLE11|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA11|Santiago Espíndola y otras figuras nacidas en River: ni campeones del mundo ni el derroche d...
+DETALLE11|La resurrección del equipo millonario está basada en protagonistas que surgieron de sus divisiones menores, desde el joven número 5
 FUENTE11|La Nacion
-NOTICIA12|Senadores hispanos fijan la Dream Act como primera meta migratoria del nuevo Congreso y le p...
-DETALLE12|Los senadores Padilla, Cortez Masto, Luján y Gallego priorizan el Dream Act y ofrecen negociar con Trump. Qué propone el proyecto y qué falta definir.
+NOTICIA12|Murió una monja que había salido de excursión al río con un grupo de niñas en Córdoba: busca...
+DETALLE12|La mujer había viajado junto a un contingente religioso por el día a un merendero en la localidad de Anisacate cuando fue sorprendida por las fuertes tormentas
 FUENTE12|La Nacion
-NOTICIA13|Putin reforzará la defensa en Kaliningrado y comparó el arsenal nuclear ruso con el de la OT...
-DETALLE13|El jefe del Kremlin hizo alarde de la capacidad militar de su país en la tradicional conferencia anual. Sostuvo que Moscú posee más armamento táctico y aseguró que sus recursos estratégicos modernizados podrían destruir a cualquier eventual adversario
-FUENTE13|Infobae Mundo
-NOTICIA14|Quién se fue de MasterChef Celebrity ayer, miércoles 9 de diciembre
-DETALLE14|Un nuevo participante abandonó las cocinas del certamen; la definición estuvo entre Sebastián Presta y Elizabeth Vernaci
+NOTICIA13|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE13|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE13|La Nacion
+NOTICIA14|Senadores hispanos fijan la Dream Act como primera meta migratoria del nuevo Congreso y le p...
+DETALLE14|Los senadores Padilla, Cortez Masto, Luján y Gallego priorizan el Dream Act y ofrecen negociar con Trump. Qué propone el proyecto y qué falta definir.
 FUENTE14|La Nacion
-NOTICIA15|¿Adelanto del verano? Inesperado boom de viajes a Chile durante el fin de semana XL, pese a ...
-DETALLE15|Pese a la caída de los desplazamientos este 2026, los mendocinos aprovecharon el feriado para cruzar a Chile a hacer compras navideñas y disfrutar unos días de descanso
-FUENTE15|La Nacion
-NOTICIA16|Un policía de Jujuy se acercó a un auto y comenzó a disparar: mató a un hombre e hirió a una...
-DETALLE16|El tiroteo ocurrió este miércoles por la mañana en la intersección de las calles Lavalle y Alvear; el efectivo, que estaba vestido de civil, atacó a las víctimas dentro de un vehículo
+NOTICIA15|Putin reforzará la defensa en Kaliningrado y comparó el arsenal nuclear ruso con el de la OT...
+DETALLE15|El jefe del Kremlin hizo alarde de la capacidad militar de su país en la tradicional conferencia anual. Sostuvo que Moscú posee más armamento táctico y aseguró que sus recursos estratégicos modernizados podrían destruir a cualquier eventual adversario
+FUENTE15|Infobae Mundo
+NOTICIA16|Quién se fue de MasterChef Celebrity ayer, miércoles 9 de diciembre
+DETALLE16|Un nuevo participante abandonó las cocinas del certamen; la definición estuvo entre Sebastián Presta y Elizabeth Vernaci
 FUENTE16|La Nacion
-NOTICIA17|Hay alerta amarilla por tormentas y vientos fuertes para este jueves 10 de diciembre: las pr...
-DETALLE17|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 29°C
+NOTICIA17|¿Adelanto del verano? Inesperado boom de viajes a Chile durante el fin de semana XL, pese a ...
+DETALLE17|Pese a la caída de los desplazamientos este 2026, los mendocinos aprovecharon el feriado para cruzar a Chile a hacer compras navideñas y disfrutar unos días de descanso
 FUENTE17|La Nacion
-NOTICIA18|Calendario SUAF: cuándo cobro la Asignación Familiar de diciembre 2026
-DETALLE18|Los beneficiarios de esta prestación ya pueden consultar el cronograma para este mes y el monto; las asignaciones de la Anses tienen un aumento del 2,17% este mes
+NOTICIA18|Un policía de Jujuy se acercó a un auto y comenzó a disparar: mató a un hombre e hirió a una...
+DETALLE18|El tiroteo ocurrió este miércoles por la mañana en la intersección de las calles Lavalle y Alvear; el efectivo, que estaba vestido de civil, atacó a las víctimas dentro de un vehículo
 FUENTE18|La Nacion
-NOTICIA19|Anses: cuándo cobro en diciembre 2026 según el número de DNI
-DETALLE19|El organismo previsional dio a conocer su esquema de pagos del mes, con la exclusión de los días feriados; cuándo se acredita cada prestación
+NOTICIA19|Hay alerta amarilla por tormentas y vientos fuertes para este jueves 10 de diciembre: las pr...
+DETALLE19|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 29°C
 FUENTE19|La Nacion
-NOTICIA20|Calendario AUH de Anses: cuándo se cobra la Asignación Universal por Hijo en diciembre 2026
-DETALLE20|Ya se puede consultar el esquema de pagos y las cifras para el último mes del año, según la terminación del DNI; este mes, el incremento en la prestación es del 2,17%
+NOTICIA20|Calendario SUAF: cuándo cobro la Asignación Familiar de diciembre 2026
+DETALLE20|Los beneficiarios de esta prestación ya pueden consultar el cronograma para este mes y el monto; las asignaciones de la Anses tienen un aumento del 2,17% este mes
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
