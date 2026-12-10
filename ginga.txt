@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 13:25:37
+ACTUALIZADO|2026-12-10 13:31:09
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Gadi Eisenkot presentó su gobierno ante el Parlamento de Israel: prometió unión y una invest...
-DETALLE1|El primer ministro designado habló entre gritos de la coalición saliente, que fue expulsada del recinto en parte. Prometió reclutar más soldados y crear una comisión estatal sobre el ataque de Hamas de 2023. La votación de confianza no se espera antes de las 20:00 locales
-FUENTE1|Infobae Mundo
-NOTICIA2|España eliminó a Senegal por penales y va por el Mundial Sub 17, otro capítulo de su dominio...
-DETALLE2|El conjunto europeo igualó 0-0 y se impuso por 4-2 en la definición, con el mismo arquero que fue verdugo de la Argentina
+NOTICIA1|Murió Maximiliano Kruger, funcionario del PAMI de Santa Cruz: estaba investigado por corrupción
+DETALLE1|El funcionario cayó desde un balcón de un sexto piso; el miércoles la Justicia allanó la sede del organismo y le secuestró el celular
+FUENTE1|La Nacion
+NOTICIA2|Cómo hacer el postre brasileño de frutillas y chocolate blanco que se volvió viral y es idea...
+DETALLE2|Con pocos ingredientes y sin necesidad de encender el horno, esta receta es una alternativa para sorprender a los invitados durante las fiestas
 FUENTE2|La Nacion
-NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE3|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
+NOTICIA3|Quién era Maximiliano Kruger, el funcionario del PAMI de Santa Cruz que era investigado por ...
+DETALLE3|El jefe de Administración del organismo y militante de La Libertad Avanza tenía 30 años
 FUENTE3|La Nacion
-NOTICIA4|Morango cravejado na travessa: cómo hacer el postre brasileño de frutillas y chocolate blanc...
-DETALLE4|Con pocos ingredientes y sin necesidad de encender el horno, esta receta es una alternativa para sorprender a los invitados durante las fiestas
-FUENTE4|La Nacion
-NOTICIA5|Murió Maximiliano Kruger, funcionario del PAMI de Santa Cruz: estaba investigado por corrupción
-DETALLE5|El funcionario cayó desde un balcón de un sexto piso; el miércoles la Justicia allanó la sede del organismo y le secuestró el celular
+NOTICIA4|Gadi Eisenkot presentó su gobierno ante el Parlamento de Israel: prometió unión y una invest...
+DETALLE4|El primer ministro designado habló entre gritos de la coalición saliente, que fue expulsada del recinto en parte. Prometió reclutar más soldados y crear una comisión estatal sobre el ataque de Hamas de 2023. La votación de confianza no se espera antes de las 20:00 locales
+FUENTE4|Infobae Mundo
+NOTICIA5|España eliminó a Senegal por penales y va por el Mundial Sub 17, otro capítulo de su dominio...
+DETALLE5|El conjunto europeo igualó 0-0 y se impuso por 4-2 en la definición, con el mismo arquero que fue verdugo de la Argentina
 FUENTE5|La Nacion
-NOTICIA6|Trump afirmó que Eisenkot “hará un gran trabajo” como primer ministro de Israel
-DETALLE6|El mandatario estadounidense expresó su respaldo al exjefe militar antes del debate parlamentario y recordó que habló con él la semana pasada. Durante la campaña había apoyado a Benjamín Netanyahu
-FUENTE6|Infobae Mundo
-NOTICIA7|La reina Máxima impactó en su visita a Qatar al lucir la pieza de joyería más valiosa de su ...
-DETALLE7|Los reyes de los Países Bajos asistieron a un banquete en el Palacio de Lusail y la monarca se robó todas las miradas con su elegante e histórico look
-FUENTE7|La Nacion
-NOTICIA8|Una palabra secreta, una comida familiar y la idea con la que un argentino conquistó Las Vegas
-DETALLE8|Matías Kreder y su equipo crearon en cuatro horas un juego para recuperar las conversaciones familiares y ganaron un hackaton por el que fueron premiados económicamente
+NOTICIA6|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE6|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
+FUENTE6|La Nacion
+NOTICIA7|Trump afirmó que Eisenkot “hará un gran trabajo” como primer ministro de Israel
+DETALLE7|El mandatario estadounidense expresó su respaldo al exjefe militar antes del debate parlamentario y recordó que habló con él la semana pasada. Durante la campaña había apoyado a Benjamín Netanyahu
+FUENTE7|Infobae Mundo
+NOTICIA8|La reina Máxima impactó en su visita a Qatar al lucir la pieza de joyería más valiosa de su ...
+DETALLE8|Los reyes de los Países Bajos asistieron a un banquete en el Palacio de Lusail y la monarca se robó todas las miradas con su elegante e histórico look
 FUENTE8|La Nacion
-NOTICIA9|Atacado por Milei, Salvia dijo que afronta una “ola de terrorismo político y psicológico”, p...
-DETALLE9|El director del Observatorio de la Deuda Social Argentina anunció que “de ninguna manera” se plantea dejar su puesto; el Consejo Superior de la UCA se reúne hoy y podría adelantar una definición sobre el tema
+NOTICIA9|Una palabra secreta, una comida familiar y la idea con la que un argentino conquistó Las Vegas
+DETALLE9|Matías Kreder y su equipo crearon en cuatro horas un juego para recuperar las conversaciones familiares y ganaron un hackaton por el que fueron premiados económicamente
 FUENTE9|La Nacion
-NOTICIA10|Las lecciones de El Principito sobre el amor propio y las emociones que siguen vigentes
-DETALLE10|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA10|Atacado por Milei, Salvia dijo que afronta una “ola de terrorismo político y psicológico”, p...
+DETALLE10|El director del Observatorio de la Deuda Social Argentina anunció que “de ninguna manera” se plantea dejar su puesto; el Consejo Superior de la UCA se reúne hoy y podría adelantar una definición sobre el tema
 FUENTE10|La Nacion
-NOTICIA11|Qué se sabe de la trágica excursión en Córdoba donde murieron una monja y una niña de 9 años...
-DETALLE11|El fenómeno sorprendió a un contingente religioso que realizaba una salida con niñas en la localidad de Anisacate; los cuerpos fueron encontrados este jueves y otras 11 menores recibieron asistencia sanitaria
+NOTICIA11|Las lecciones de El Principito sobre el amor propio y las emociones que siguen vigentes
+DETALLE11|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE11|La Nacion
-NOTICIA12|Qué se sabe del estudiante de la UTN detenido por acceder a más de 1400 cuentas de correo el...
-DETALLE12|El acusado tiene 22 años y es investigado por presuntos delitos informáticos; el 98% de las cuentas vulneradas pertenecen a alumnas y la UNC dispuso un cambio obligatorio de contraseñas
+NOTICIA12|Qué se sabe de la trágica excursión en Córdoba donde murieron una monja y una niña de 9 años...
+DETALLE12|El fenómeno sorprendió a un contingente religioso que realizaba una salida con niñas en la localidad de Anisacate; los cuerpos fueron encontrados este jueves y otras 11 menores recibieron asistencia sanitaria
 FUENTE12|La Nacion
-NOTICIA13|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE13|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA13|Qué se sabe del estudiante de la UTN detenido por acceder a más de 1400 cuentas de correo el...
+DETALLE13|El acusado tiene 22 años y es investigado por presuntos delitos informáticos; el 98% de las cuentas vulneradas pertenecen a alumnas y la UNC dispuso un cambio obligatorio de contraseñas
 FUENTE13|La Nacion
-NOTICIA14|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
-DETALLE14|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
+NOTICIA14|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE14|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE14|La Nacion
-NOTICIA15|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
-DETALLE15|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
+NOTICIA15|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
+DETALLE15|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
 FUENTE15|La Nacion
-NOTICIA16|La historia de la niña de 10 años que sobrevivió a una cirugía de riesgo tras un tumor en la...
-DETALLE16|Jorge Tartaglione, médico cardiólogo, relató en LN+ la intervención quirúrgica de la menor en una zona crítica; los especialistas del Garrahan utilizaron una técnica endonasal asistida por un sistema de geolocalización de alta precisión
+NOTICIA16|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
+DETALLE16|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
 FUENTE16|La Nacion
-NOTICIA17|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
-DETALLE17|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA17|La historia de la niña de 10 años que sobrevivió a una cirugía de riesgo tras un tumor en la...
+DETALLE17|Jorge Tartaglione, médico cardiólogo, relató en LN+ la intervención quirúrgica de la menor en una zona crítica; los especialistas del Garrahan utilizaron una técnica endonasal asistida por un sistema de geolocalización de alta precisión
 FUENTE17|La Nacion
-NOTICIA18|La Recopa de Campeones quedó suspendida: la AFA creó un torneo que ahora no sabe cuándo jugar
-DETALLE18|El argumento fue el escaso descanso que podría tener Central, aunque Boca y Estudiantes tampoco querían jugar en enero
+NOTICIA18|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
+DETALLE18|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE18|La Nacion
-NOTICIA19|El falso diplomático que seducía a mujeres y las llevaba a escondidas a la residencia del em...
-DETALLE19|El funcionario se presentaba en aplicaciones de citas con una identidad ficticia y decía ser la mano derecha del jefe de la misión; la Cancillería abrió una investigación por el presunto uso indebido de recursos públicos
+NOTICIA19|La Recopa de Campeones quedó suspendida: la AFA creó un torneo que ahora no sabe cuándo jugar
+DETALLE19|El argumento fue el escaso descanso que podría tener Central, aunque Boca y Estudiantes tampoco querían jugar en enero
 FUENTE19|La Nacion
-NOTICIA20|Robots soldados, drones kamikaze y cazas furtivos: China exhibe su nueva generación de armas...
-DETALLE20|En su mayor feria aeronáutica, Pekín presentó avances en inteligencia artificial, robótica y sistemas no tripulados; algunas tecnologías todavía están lejos de llegar al campo de batalla
+NOTICIA20|El falso diplomático que seducía a mujeres y las llevaba a escondidas a la residencia del em...
+DETALLE20|El funcionario se presentaba en aplicaciones de citas con una identidad ficticia y decía ser la mano derecha del jefe de la misión; la Cancillería abrió una investigación por el presunto uso indebido de recursos públicos
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
