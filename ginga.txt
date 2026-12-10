@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 12:50:51
+ACTUALIZADO|2026-12-10 12:55:36
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La compra de autos en cuotas crece en la Argentina, aunque sigue la deuda en el mercado de u...
-DETALLE1|En comparación con noviembre del año anterior, las ventas financiadas crecieron tanto en el mercado de 0km como en el de segunda mano; sin embargo, en el acumulado anual ambos segmentos registran números negativos
+NOTICIA1|Vitico: familiares, amigos y colegas despiden al músico en el Cementerio de la Chacarita
+DETALLE1|El músico tenía 78 años y junto a Pappo había creado Riff, banda referente del rock pesado argentino
 FUENTE1|La Nacion
-NOTICIA2|Expectativa: el Gobierno abrió la inscripción para la cuota de 20.000 toneladas de carne a E...
-DETALLE2|La Secretaría de Agricultura reglamentó el acceso a la cuota tradicional para 2027 y modificó las exigencias para los exportadores; el próximo 31 de diciembre vence el contingente extra de 80.000 toneladas que concedió Donald Trump
+NOTICIA2|Yendo: un relato coral que no pasa de las buenas intenciones
+DETALLE2|Dirigida por Ezequiel Tronconi, la película técnicamente es correcta y cuenta con buenas actuaciones, sin embargo falla en la amalgama
 FUENTE2|La Nacion
-NOTICIA3|Expectativa e incertidumbre en Israel: Eisenkot busca asegurarse los últimos votos clave par...
-DETALLE3|El ex jefe del Ejército, que lidera el partido Yashar, necesita más sufragios a favor que en contra para poner fin a la gestión de Benjamin Netanyahu, en una sesión que se retrasó dos horas y cuya definición se espera para la noche en Jerusalén
-FUENTE3|Infobae Mundo
-NOTICIA4|Luis Miguel en la Argentina: se agotó la preventa para sus shows en Vélez y ya comenzó la ve...
-DETALLE4|El cantante mexicano se presentará en Buenos Aires el 4 y 5 de diciembre de 2027, en el marco de su nueva gira; cómo conseguir las entradas y qué beneficios hay disponibles
+NOTICIA3|El ángel guardián es un anacrónico thriller de acción con un héroe que invoca a Dios
+DETALLE3|Jim Caviezel, conocido por La pasión de Cristo y su activo compromiso religioso, encarna a un impasible héroe experto en complejas operaciones militares
+FUENTE3|La Nacion
+NOTICIA4|La TV dice adiós: cuándo son los últimos programas de Andy Kusnetzoff, Mario Pergolini y Mir...
+DETALLE4|A un mes del final del año, muchos ciclos se preparan para cerrar sus propuestas; además, esta noche en el ciclo de Otro día perdido estará Lali Espósito
 FUENTE4|La Nacion
-NOTICIA5|El incómodo presente de Vinicius en Real Madrid: de figura indiscutida a suplente con Mourinho
-DETALLE5|El brasileño no sumó minutos en el triunfo por 4-2 ante Arsenal, por la Champions League; en España ya se habla de un posible traspaso
+NOTICIA5|El Senado bonaerense aprobó la ley provincial contra la ludopatía
+DETALLE5|La iniciativa consiguió apoyo unánime de los bloques; la oposición apoyó en la votación en general y rechazó algunos artículos en la evaluación en particular
 FUENTE5|La Nacion
-NOTICIA6|Gustavo Carrara defendió a Salvia y crece el conflicto con Milei por el informe de pobreza d...
-DETALLE6|En medio de la ofensiva del Presidente, el arzobispo de La Plata y titular de Cáritas apoyó el trabajo del sociólogo y reclamó “bajar los niveles de agresividad”
-FUENTE6|La Nacion
-NOTICIA7|Un “Pensador” de Rodin inédito, descubierto en un departamento en Ginebra, se vendió por US$...
-DETALLE7|Versión de una de las esculturas más famosas del mundo, se fundió en 1919, dos años después de la muerte del artista; pertenece a la familia Reuter
+NOTICIA6|Expectativa e incertidumbre en Israel: el parlamento vota si acepta a Eisenkot como nuevo pr...
+DETALLE6|El ex jefe del Ejército, que lidera el partido Yashar, necesita más sufragios a favor que en contra para poner fin a la gestión de Benjamin Netanyahu, en una sesión que se retrasó dos horas y cuya definición se espera para la noche en Jerusalén
+FUENTE6|Infobae Mundo
+NOTICIA7|La compra de autos en cuotas crece en la Argentina, aunque sigue la deuda en el mercado de u...
+DETALLE7|En comparación con noviembre del año anterior, las ventas financiadas crecieron tanto en el mercado de 0km como en el de segunda mano; sin embargo, en el acumulado anual ambos segmentos registran números negativos
 FUENTE7|La Nacion
-NOTICIA8|El mensaje del jugador de Banfield que fue descubierto jugando un partido de fútbol amateur ...
-DETALLE8|Ante la consulta de LA NACION, desde la institución indicaron que todavía analizan qué sanción se le impondrá al volante, sobre todo porque “se expuso a una lesión”
+NOTICIA8|Expectativa: el Gobierno abrió la inscripción para la cuota de 20.000 toneladas de carne a E...
+DETALLE8|La Secretaría de Agricultura reglamentó el acceso a la cuota tradicional para 2027 y modificó las exigencias para los exportadores; el próximo 31 de diciembre vence el contingente extra de 80.000 toneladas que concedió Donald Trump
 FUENTE8|La Nacion
-NOTICIA9|Murió Maximiliano Kruger, funcionario del PAMI de Santa Cruz: estaba investigado por corrupción
-DETALLE9|El funcionario cayó desde un balcón de un sexto piso; el miércoles la Justicia allanó la sede del organismo y le secuestró el celular
+NOTICIA9|Luis Miguel en la Argentina: se agotó la preventa para sus shows en Vélez y ya comenzó la ve...
+DETALLE9|El cantante mexicano se presentará en Buenos Aires el 4 y 5 de diciembre de 2027, en el marco de su nueva gira; cómo conseguir las entradas y qué beneficios hay disponibles
 FUENTE9|La Nacion
-NOTICIA10|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE10|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
+NOTICIA10|El incómodo presente de Vinicius en Real Madrid: de figura indiscutida a suplente con Mourinho
+DETALLE10|El brasileño no sumó minutos en el triunfo por 4-2 ante Arsenal, por la Champions League; en España ya se habla de un posible traspaso
 FUENTE10|La Nacion
-NOTICIA11|Maru Botana recibió a una estrella de High School Musical y le enseñó a preparar un rogel
-DETALLE11|Bart Johnson, recordado por interpretar al padre de Troy Bolton en la saga de Disney, compartió una tarde de cocina junto a la pastelera y sus familias
+NOTICIA11|Gustavo Carrara defendió a Salvia y crece el conflicto con Milei por el informe de pobreza d...
+DETALLE11|En medio de la ofensiva del Presidente, el arzobispo de La Plata y titular de Cáritas apoyó el trabajo del sociólogo y reclamó “bajar los niveles de agresividad”
 FUENTE11|La Nacion
-NOTICIA12|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
-DETALLE12|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA12|Un “Pensador” de Rodin inédito, descubierto en un departamento en Ginebra, se vendió por US$...
+DETALLE12|Versión de una de las esculturas más famosas del mundo, se fundió en 1919, dos años después de la muerte del artista; pertenece a la familia Reuter
 FUENTE12|La Nacion
-NOTICIA13|River Plate vs. Rosario Central, por la final del Torneo Clausura 2026: día, horario, TV y c...
-DETALLE13|El partido tendrá lugar este sábado en el estadio de La Plata con arbitraje de Leandro Rey Hilfer y se transmitirá en vivo por televisión y streaming
+NOTICIA13|El mensaje del jugador de Banfield que fue descubierto jugando un partido de fútbol amateur ...
+DETALLE13|Ante la consulta de LA NACION, desde la institución indicaron que todavía analizan qué sanción se le impondrá al volante, sobre todo porque “se expuso a una lesión”
 FUENTE13|La Nacion
-NOTICIA14|Gwyneth Paltrow reveló el momento más difícil de su empresa: “Casi nos quedamos sin dinero”
-DETALLE14|La actriz repasó los momentos más difíciles de su marca de bienestar, desde una línea de productos que fracasó hasta la quiebra del banco donde tenía depositados todos los fondos de la compañía
+NOTICIA14|Murió Maximiliano Kruger, funcionario del PAMI de Santa Cruz: estaba investigado por corrupción
+DETALLE14|El funcionario cayó desde un balcón de un sexto piso; el miércoles la Justicia allanó la sede del organismo y le secuestró el celular
 FUENTE14|La Nacion
-NOTICIA15|Ante la ola de ciberataques con IA, Kodak revive el microfilm: promete datos inmunes al hack...
-DETALLE15|La compañía volverá a fabricar rollos analógicos en 2027 para gobiernos, universidades y bibliotecas; el microfilm será parte de un sistema híbrido que busca blindar la información crítica frente al ransomware y la obsolescencia digital
+NOTICIA15|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE15|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
 FUENTE15|La Nacion
-NOTICIA16|Salta: la Cámara Federal rechazó apartar al juez Bavio de la causa por lavado que involucra ...
-DETALLE16|La pesquisa tiene como protagonista al exsecretario de Hacienda, sospechado de protagonizar una trama de facturas truchas y blanqueo
+NOTICIA16|Maru Botana recibió a una estrella de High School Musical y le enseñó a preparar un rogel
+DETALLE16|Bart Johnson, recordado por interpretar al padre de Troy Bolton en la saga de Disney, compartió una tarde de cocina junto a la pastelera y sus familias
 FUENTE16|La Nacion
-NOTICIA17|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
-DETALLE17|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
+NOTICIA17|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE17|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE17|La Nacion
-NOTICIA18|Dario Amodei, el CEO de Anthropic, es la personalidad del año de la revista Time
-DETALLE18|La publicación norteamericana eligió al ejecutivo por ser “el artífice de este momento vertiginoso” y un “profeta de la era de la IA”
+NOTICIA18|River Plate vs. Rosario Central, por la final del Torneo Clausura 2026: día, horario, TV y c...
+DETALLE18|El partido tendrá lugar este sábado en el estadio de La Plata con arbitraje de Leandro Rey Hilfer y se transmitirá en vivo por televisión y streaming
 FUENTE18|La Nacion
-NOTICIA19|Se viene una ola de frío en Florida y confirman a cuánto llegarían las temperaturas en Miami...
-DETALLE19|Se acerca una ola de frío a Florida: conoce cuánto bajarán las temperaturas en Miami y Tampa Bay este fin de semana y qué zonas sentirán con más fuerza el aire ártico
+NOTICIA19|Gwyneth Paltrow reveló el momento más difícil de su empresa: “Casi nos quedamos sin dinero”
+DETALLE19|La actriz repasó los momentos más difíciles de su marca de bienestar, desde una línea de productos que fracasó hasta la quiebra del banco donde tenía depositados todos los fondos de la compañía
 FUENTE19|La Nacion
-NOTICIA20|Las lecciones de El Principito sobre el amor propio y las emociones que siguen vigentes
-DETALLE20|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA20|Ante la ola de ciberataques con IA, Kodak revive el microfilm: promete datos inmunes al hack...
+DETALLE20|La compañía volverá a fabricar rollos analógicos en 2027 para gobiernos, universidades y bibliotecas; el microfilm será parte de un sistema híbrido que busca blindar la información crítica frente al ransomware y la obsolescencia digital
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
