@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 00:31:04
+ACTUALIZADO|2026-12-10 00:35:34
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Después de 14 años, llega a su fin el ciclo Aire de noticias en Mitre
@@ -27,14 +27,14 @@ FUENTE7|La Nacion
 NOTICIA8|Pastera en Ituzaingó: más dudas que certezas
 DETALLE8|El martes próximo se debatirá sobre el posible impacto ambiental de un proyecto de planta de celulosa. En el estudio publicado no se evalúan sus efectos directos sobre el río Paraná y no se incluyen consultas con Paraguay, con quien se comparte el río. Tampoco qué efectos ambientales tendrá producir la madera necesa...
 FUENTE8|La Nacion
-NOTICIA9|Pobreza: el problema es la intolerancia de Milei, no la medición de la UCA
-DETALLE9|¿Lo que molesta al Presidente es la verdad? ¿o es una medición prestigiosa que expone las dudas del éxito de su gestión?
+NOTICIA9|Impresentable
+DETALLE9|
 FUENTE9|La Nacion
-NOTICIA10|Malvinas: la soberanía también se defiende gobernando el océano
-DETALLE10|La Argentina necesita asumirse plenamente como una nación marítima, lo cual conlleva derechos y obligaciones. Esa doble dimensión resulta indispensable para evaluar nuestra actuación internacional respecto de las islas.
+NOTICIA10|Pobreza: el problema es la intolerancia de Milei, no la medición de la UCA
+DETALLE10|¿Lo que molesta al Presidente es la verdad? ¿o es una medición prestigiosa que expone las dudas del éxito de su gestión?
 FUENTE10|La Nacion
-NOTICIA11|Impresentable
-DETALLE11|
+NOTICIA11|Malvinas: la soberanía también se defiende gobernando el océano
+DETALLE11|La Argentina necesita asumirse plenamente como una nación marítima, lo cual conlleva derechos y obligaciones. Esa doble dimensión resulta indispensable para evaluar nuestra actuación internacional respecto de las islas.
 FUENTE11|La Nacion
 NOTICIA12|A los 17 años, cuando su familia no llegaba a fin de mes, escribió un mail para pedir una be...
 DETALLE12|Martín Espeleta, hijo de una empleada doméstica, pudo estudiar gracias al apoyo económico de dos fundaciones; en un texto escrito por él, habla de las oportunidades que cambiaron su vida
@@ -57,11 +57,11 @@ FUENTE17|La Nacion
 NOTICIA18|Tiene 52 años, es fanático de los autos y convirtió dos modelos de los 60 en vehículos eléct...
 DETALLE18|Los vehículos clásicos están cobrando nueva vida con motores eléctricos y está surgiendo una industria para ayudar a los fanáticos del bricolaje más decididos a realizar las conversiones por sí mismos
 FUENTE18|La Nacion
-NOTICIA19|Arte de insultar
-DETALLE19|Tal vez porque sabía que acarrea una secreta confesión de impotencia, Schopenhauer no era un entusiasta del insulto, así que solo aconseja usarlo “cuando se cae en la cuenta de que el adversario es superior y de que uno no conseguirá llevar razón”
+NOTICIA19|Esperó diez años, pero logró su sueño: vivir en el icónico Palacio de los Patos
+DETALLE19|Poniendo enorme atención en el interiorismo, Lautaro Scotto honra el giro afortunado que lo trajo a vivir en el mismísimo departamento que lo fascinó hace una década
 FUENTE19|La Nacion
-NOTICIA20|Esperó diez años, pero logró su sueño: vivir en el icónico Palacio de los Patos
-DETALLE20|Poniendo enorme atención en el interiorismo, Lautaro Scotto honra el giro afortunado que lo trajo a vivir en el mismísimo departamento que lo fascinó hace una década
+NOTICIA20|Arte de insultar
+DETALLE20|Tal vez porque sabía que acarrea una secreta confesión de impotencia, Schopenhauer no era un entusiasta del insulto, así que solo aconseja usarlo “cuando se cae en la cuenta de que el adversario es superior y de que uno no conseguirá llevar razón”
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
