@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 13:10:48
+ACTUALIZADO|2026-12-10 13:15:50
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La Recopa de Campeones quedó suspendida: la AFA creó un torneo que ahora no sabe cuándo jugar
-DETALLE1|El argumento fue el escaso descanso que podría tener Central, aunque Boca y Estudiantes tampoco querían jugar en enero
+NOTICIA1|Las lecciones de El Principito sobre el amor propio y las emociones que siguen vigentes
+DETALLE1|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE1|La Nacion
-NOTICIA2|El falso diplomático que seducía a mujeres y las llevaba a escondidas a la residencia del em...
-DETALLE2|El funcionario se presentaba en aplicaciones de citas con una identidad ficticia y decía ser la mano derecha del jefe de la misión; la Cancillería abrió una investigación por el presunto uso indebido de recursos públicos
+NOTICIA2|Qué se sabe de la trágica excursión en Córdoba donde murieron una monja y una niña de 9 años...
+DETALLE2|El fenómeno sorprendió a un contingente religioso que realizaba una salida con niñas en la localidad de Anisacate; los cuerpos fueron encontrados este jueves y otras 11 menores recibieron asistencia sanitaria
 FUENTE2|La Nacion
-NOTICIA3|Robots soldados, drones kamikaze y cazas furtivos: China exhibe su nueva generación de armas...
-DETALLE3|En su mayor feria aeronáutica, Pekín presentó avances en inteligencia artificial, robótica y sistemas no tripulados; algunas tecnologías todavía están lejos de llegar al campo de batalla
+NOTICIA3|Qué se sabe del estudiante de la UTN detenido por acceder a más de 1400 cuentas de correo el...
+DETALLE3|El acusado tiene 22 años y es investigado por presuntos delitos informáticos; el 98% de las cuentas vulneradas pertenecen a alumnas y la UNC dispuso un cambio obligatorio de contraseñas
 FUENTE3|La Nacion
-NOTICIA4|Bukele mostró las “nuevas técnicas” de sus tropas en Carrefour, epicentro de la ofensiva con...
-DETALLE4|El presidente de El Salvador denunció que las bandas “están usando civiles como escudos” en la comunidad ubicada a las afueras de Puerto Príncipe y mostró cómo vigilan y atacan a los presuntos criminales
+NOTICIA4|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE4|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE4|La Nacion
-NOTICIA5|El FMI pidió “mitigar los riesgos de refinanciación”, pero esquivó consultas sobre temas cla...
-DETALLE5|La vocera del organismo limitó sus respuestas dada la proximidad de la publicación del staff report, que ofrecerá detalles “mucho más exhaustivos sobre la evaluación” del Fondo de la economía del país; el board destrabaría un desembolso de US$900 millones la semana próxima
+NOTICIA5|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
+DETALLE5|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
 FUENTE5|La Nacion
-NOTICIA6|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
-DETALLE6|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA6|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
+DETALLE6|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
 FUENTE6|La Nacion
-NOTICIA7|Tigre suelto y elefantes rebeldes en India: un paquidermo que debía ayudar en la captura hir...
-DETALLE7|El felino de 12 años, que se fugó de un zoológico y sospechado de matar a dos agricultores, sigue prófugo desde el 5 de diciembre pese a un despliegue de cientos de efectivos
-FUENTE7|Infobae Mundo
-NOTICIA8|Puerto Rico: la medicina veterinaria logró un avance inédito con el primer implante de marca...
-DETALLE8|Chispi, una perra de 14 años con arritmia severa, recibió el dispositivo el 26 de agosto de 2026 en el Centro de Especialistas Veterinarios de Puerto Rico, tras una intervención coordinada por dos especialistas
-FUENTE8|Infobae Mundo
-NOTICIA9|Luis Miguel en la Argentina: se agotó la preventa para sus shows en Vélez y ya comenzó la ve...
-DETALLE9|El cantante mexicano se presentará en Buenos Aires el 4 y 5 de diciembre de 2027, en el marco de su nueva gira; cómo conseguir las entradas y qué beneficios hay disponibles
+NOTICIA7|La historia de la niña de 10 años que sobrevivió a una cirugía de riesgo tras un tumor en la...
+DETALLE7|Jorge Tartaglione, médico cardiólogo, relató en LN+ la intervención quirúrgica de la menor en una zona crítica; los especialistas del Garrahan utilizaron una técnica endonasal asistida por un sistema de geolocalización de alta precisión
+FUENTE7|La Nacion
+NOTICIA8|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
+DETALLE8|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+FUENTE8|La Nacion
+NOTICIA9|La Recopa de Campeones quedó suspendida: la AFA creó un torneo que ahora no sabe cuándo jugar
+DETALLE9|El argumento fue el escaso descanso que podría tener Central, aunque Boca y Estudiantes tampoco querían jugar en enero
 FUENTE9|La Nacion
-NOTICIA10|Vitico: familiares, amigos y colegas despiden al músico en el Cementerio de la Chacarita
-DETALLE10|El músico tenía 78 años y junto a Pappo había creado Riff, banda referente del rock pesado argentino
+NOTICIA10|El falso diplomático que seducía a mujeres y las llevaba a escondidas a la residencia del em...
+DETALLE10|El funcionario se presentaba en aplicaciones de citas con una identidad ficticia y decía ser la mano derecha del jefe de la misión; la Cancillería abrió una investigación por el presunto uso indebido de recursos públicos
 FUENTE10|La Nacion
-NOTICIA11|Yendo: un relato coral que no pasa de las buenas intenciones
-DETALLE11|Dirigida por Ezequiel Tronconi, la película técnicamente es correcta y cuenta con buenas actuaciones, sin embargo falla en la amalgama
+NOTICIA11|Robots soldados, drones kamikaze y cazas furtivos: China exhibe su nueva generación de armas...
+DETALLE11|En su mayor feria aeronáutica, Pekín presentó avances en inteligencia artificial, robótica y sistemas no tripulados; algunas tecnologías todavía están lejos de llegar al campo de batalla
 FUENTE11|La Nacion
-NOTICIA12|El ángel guardián es un anacrónico thriller de acción con un héroe que invoca a Dios
-DETALLE12|Jim Caviezel, conocido por La pasión de Cristo y su activo compromiso religioso, encarna a un impasible héroe experto en complejas operaciones militares
+NOTICIA12|Bukele mostró las “nuevas técnicas” de sus tropas en Carrefour, epicentro de la ofensiva con...
+DETALLE12|El presidente de El Salvador denunció que las bandas “están usando civiles como escudos” en la comunidad ubicada a las afueras de Puerto Príncipe y mostró cómo vigilan y atacan a los presuntos criminales
 FUENTE12|La Nacion
-NOTICIA13|La TV dice adiós: cuándo son los últimos programas de Andy Kusnetzoff, Mario Pergolini y Mir...
-DETALLE13|A un mes del final del año, muchos ciclos se preparan para cerrar sus propuestas; además, esta noche en el ciclo de Otro día perdido estará Lali Espósito
+NOTICIA13|El FMI pidió “mitigar los riesgos de refinanciación”, pero esquivó consultas sobre temas cla...
+DETALLE13|La vocera del organismo limitó sus respuestas dada la proximidad de la publicación del staff report, que ofrecerá detalles “mucho más exhaustivos sobre la evaluación” del Fondo de la economía del país; el board destrabaría un desembolso de US$900 millones la semana próxima
 FUENTE13|La Nacion
-NOTICIA14|El Senado bonaerense aprobó la ley provincial contra la ludopatía
-DETALLE14|La iniciativa consiguió apoyo unánime de los bloques; la oposición apoyó en la votación en general y rechazó algunos artículos en la evaluación en particular
+NOTICIA14|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE14|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE14|La Nacion
-NOTICIA15|Expectativa e incertidumbre en Israel: el parlamento vota si acepta a Eisenkot como nuevo pr...
-DETALLE15|El ex jefe del Ejército, que lidera el partido Yashar, necesita más sufragios a favor que en contra para poner fin a la gestión de Benjamin Netanyahu, en una sesión que se retrasó dos horas y cuya definición se espera para la noche en Jerusalén
+NOTICIA15|Tigre suelto y elefantes rebeldes en India: un paquidermo que debía ayudar en la captura hir...
+DETALLE15|El felino de 12 años, que se fugó de un zoológico y sospechado de matar a dos agricultores, sigue prófugo desde el 5 de diciembre pese a un despliegue de cientos de efectivos
 FUENTE15|Infobae Mundo
-NOTICIA16|La compra de autos en cuotas crece en la Argentina, aunque sigue la deuda en el mercado de u...
-DETALLE16|En comparación con noviembre del año anterior, las ventas financiadas crecieron tanto en el mercado de 0km como en el de segunda mano; sin embargo, en el acumulado anual ambos segmentos registran números negativos
-FUENTE16|La Nacion
-NOTICIA17|Expectativa: el Gobierno abrió la inscripción para la cuota de 20.000 toneladas de carne a E...
-DETALLE17|La Secretaría de Agricultura reglamentó el acceso a la cuota tradicional para 2027 y modificó las exigencias para los exportadores; el próximo 31 de diciembre vence el contingente extra de 80.000 toneladas que concedió Donald Trump
+NOTICIA16|Puerto Rico: la medicina veterinaria logró un avance inédito con el primer implante de marca...
+DETALLE16|Chispi, una perra de 14 años con arritmia severa, recibió el dispositivo el 26 de agosto de 2026 en el Centro de Especialistas Veterinarios de Puerto Rico, tras una intervención coordinada por dos especialistas
+FUENTE16|Infobae Mundo
+NOTICIA17|Luis Miguel en la Argentina: se agotó la preventa para sus shows en Vélez y ya comenzó la ve...
+DETALLE17|El cantante mexicano se presentará en Buenos Aires el 4 y 5 de diciembre de 2027, en el marco de su nueva gira; cómo conseguir las entradas y qué beneficios hay disponibles
 FUENTE17|La Nacion
-NOTICIA18|El incómodo presente de Vinicius en Real Madrid: de figura indiscutida a suplente con Mourinho
-DETALLE18|El brasileño no sumó minutos en el triunfo por 4-2 ante Arsenal, por la Champions League; en España ya se habla de un posible traspaso
+NOTICIA18|Vitico: familiares, amigos y colegas despiden al músico en el Cementerio de la Chacarita
+DETALLE18|El músico tenía 78 años y junto a Pappo había creado Riff, banda referente del rock pesado argentino
 FUENTE18|La Nacion
-NOTICIA19|Gustavo Carrara defendió a Salvia y crece el conflicto con Milei por el informe de pobreza d...
-DETALLE19|En medio de la ofensiva del Presidente, el arzobispo de La Plata y titular de Cáritas apoyó el trabajo del sociólogo y reclamó “bajar los niveles de agresividad”
+NOTICIA19|Yendo: un relato coral que no pasa de las buenas intenciones
+DETALLE19|Dirigida por Ezequiel Tronconi, la película técnicamente es correcta y cuenta con buenas actuaciones, sin embargo falla en la amalgama
 FUENTE19|La Nacion
-NOTICIA20|Un “Pensador” de Rodin inédito, descubierto en un departamento en Ginebra, se vendió por US$...
-DETALLE20|Versión de una de las esculturas más famosas del mundo, se fundió en 1919, dos años después de la muerte del artista; pertenece a la familia Reuter
+NOTICIA20|El ángel guardián es un anacrónico thriller de acción con un héroe que invoca a Dios
+DETALLE20|Jim Caviezel, conocido por La pasión de Cristo y su activo compromiso religioso, encarna a un impasible héroe experto en complejas operaciones militares
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
