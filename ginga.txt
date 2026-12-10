@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 13:15:50
+ACTUALIZADO|2026-12-10 13:20:48
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Las lecciones de El Principito sobre el amor propio y las emociones que siguen vigentes
-DETALLE1|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE1|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
 FUENTE1|La Nacion
-NOTICIA2|Qué se sabe de la trágica excursión en Córdoba donde murieron una monja y una niña de 9 años...
-DETALLE2|El fenómeno sorprendió a un contingente religioso que realizaba una salida con niñas en la localidad de Anisacate; los cuerpos fueron encontrados este jueves y otras 11 menores recibieron asistencia sanitaria
+NOTICIA2|Morango cravejado na travessa: cómo hacer el postre brasileño de frutillas y chocolate blanc...
+DETALLE2|Con pocos ingredientes y sin necesidad de encender el horno, esta receta es una alternativa para sorprender a los invitados durante las fiestas
 FUENTE2|La Nacion
-NOTICIA3|Qué se sabe del estudiante de la UTN detenido por acceder a más de 1400 cuentas de correo el...
-DETALLE3|El acusado tiene 22 años y es investigado por presuntos delitos informáticos; el 98% de las cuentas vulneradas pertenecen a alumnas y la UNC dispuso un cambio obligatorio de contraseñas
+NOTICIA3|Murió Maximiliano Kruger, funcionario del PAMI de Santa Cruz: estaba investigado por corrupción
+DETALLE3|El funcionario cayó desde un balcón de un sexto piso; el miércoles la Justicia allanó la sede del organismo y le secuestró el celular
 FUENTE3|La Nacion
-NOTICIA4|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE4|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
-FUENTE4|La Nacion
-NOTICIA5|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
-DETALLE5|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
+NOTICIA4|Trump afirmó que Eisenkot “hará un gran trabajo” como primer ministro de Israel
+DETALLE4|El mandatario estadounidense expresó su respaldo al exjefe militar antes del debate parlamentario y recordó que habló con él la semana pasada. Durante la campaña había apoyado a Benjamín Netanyahu
+FUENTE4|Infobae Mundo
+NOTICIA5|La reina Máxima impactó en su visita a Qatar al lucir la pieza de joyería más valiosa de su ...
+DETALLE5|Los reyes de los Países Bajos asistieron a un banquete en el Palacio de Lusail y la monarca se robó todas las miradas con su elegante e histórico look
 FUENTE5|La Nacion
-NOTICIA6|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
-DETALLE6|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
+NOTICIA6|Una palabra secreta, una comida familiar y la idea con la que un argentino conquistó Las Vegas
+DETALLE6|Matías Kreder y su equipo crearon en cuatro horas un juego para recuperar las conversaciones familiares y ganaron un hackaton por el que fueron premiados económicamente
 FUENTE6|La Nacion
-NOTICIA7|La historia de la niña de 10 años que sobrevivió a una cirugía de riesgo tras un tumor en la...
-DETALLE7|Jorge Tartaglione, médico cardiólogo, relató en LN+ la intervención quirúrgica de la menor en una zona crítica; los especialistas del Garrahan utilizaron una técnica endonasal asistida por un sistema de geolocalización de alta precisión
+NOTICIA7|Atacado por Milei, Salvia dijo que afronta una “ola de terrorismo político y psicológico”, p...
+DETALLE7|El director del Observatorio de la Deuda Social Argentina anunció que “de ninguna manera” se plantea dejar su puesto; el Consejo Superior de la UCA se reúne hoy y podría adelantar una definición sobre el tema
 FUENTE7|La Nacion
-NOTICIA8|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
-DETALLE8|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA8|Las lecciones de El Principito sobre el amor propio y las emociones que siguen vigentes
+DETALLE8|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE8|La Nacion
-NOTICIA9|La Recopa de Campeones quedó suspendida: la AFA creó un torneo que ahora no sabe cuándo jugar
-DETALLE9|El argumento fue el escaso descanso que podría tener Central, aunque Boca y Estudiantes tampoco querían jugar en enero
+NOTICIA9|Qué se sabe de la trágica excursión en Córdoba donde murieron una monja y una niña de 9 años...
+DETALLE9|El fenómeno sorprendió a un contingente religioso que realizaba una salida con niñas en la localidad de Anisacate; los cuerpos fueron encontrados este jueves y otras 11 menores recibieron asistencia sanitaria
 FUENTE9|La Nacion
-NOTICIA10|El falso diplomático que seducía a mujeres y las llevaba a escondidas a la residencia del em...
-DETALLE10|El funcionario se presentaba en aplicaciones de citas con una identidad ficticia y decía ser la mano derecha del jefe de la misión; la Cancillería abrió una investigación por el presunto uso indebido de recursos públicos
+NOTICIA10|Qué se sabe del estudiante de la UTN detenido por acceder a más de 1400 cuentas de correo el...
+DETALLE10|El acusado tiene 22 años y es investigado por presuntos delitos informáticos; el 98% de las cuentas vulneradas pertenecen a alumnas y la UNC dispuso un cambio obligatorio de contraseñas
 FUENTE10|La Nacion
-NOTICIA11|Robots soldados, drones kamikaze y cazas furtivos: China exhibe su nueva generación de armas...
-DETALLE11|En su mayor feria aeronáutica, Pekín presentó avances en inteligencia artificial, robótica y sistemas no tripulados; algunas tecnologías todavía están lejos de llegar al campo de batalla
+NOTICIA11|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE11|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE11|La Nacion
-NOTICIA12|Bukele mostró las “nuevas técnicas” de sus tropas en Carrefour, epicentro de la ofensiva con...
-DETALLE12|El presidente de El Salvador denunció que las bandas “están usando civiles como escudos” en la comunidad ubicada a las afueras de Puerto Príncipe y mostró cómo vigilan y atacan a los presuntos criminales
+NOTICIA12|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
+DETALLE12|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
 FUENTE12|La Nacion
-NOTICIA13|El FMI pidió “mitigar los riesgos de refinanciación”, pero esquivó consultas sobre temas cla...
-DETALLE13|La vocera del organismo limitó sus respuestas dada la proximidad de la publicación del staff report, que ofrecerá detalles “mucho más exhaustivos sobre la evaluación” del Fondo de la economía del país; el board destrabaría un desembolso de US$900 millones la semana próxima
+NOTICIA13|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
+DETALLE13|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
 FUENTE13|La Nacion
-NOTICIA14|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
-DETALLE14|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA14|La historia de la niña de 10 años que sobrevivió a una cirugía de riesgo tras un tumor en la...
+DETALLE14|Jorge Tartaglione, médico cardiólogo, relató en LN+ la intervención quirúrgica de la menor en una zona crítica; los especialistas del Garrahan utilizaron una técnica endonasal asistida por un sistema de geolocalización de alta precisión
 FUENTE14|La Nacion
-NOTICIA15|Tigre suelto y elefantes rebeldes en India: un paquidermo que debía ayudar en la captura hir...
-DETALLE15|El felino de 12 años, que se fugó de un zoológico y sospechado de matar a dos agricultores, sigue prófugo desde el 5 de diciembre pese a un despliegue de cientos de efectivos
-FUENTE15|Infobae Mundo
-NOTICIA16|Puerto Rico: la medicina veterinaria logró un avance inédito con el primer implante de marca...
-DETALLE16|Chispi, una perra de 14 años con arritmia severa, recibió el dispositivo el 26 de agosto de 2026 en el Centro de Especialistas Veterinarios de Puerto Rico, tras una intervención coordinada por dos especialistas
-FUENTE16|Infobae Mundo
-NOTICIA17|Luis Miguel en la Argentina: se agotó la preventa para sus shows en Vélez y ya comenzó la ve...
-DETALLE17|El cantante mexicano se presentará en Buenos Aires el 4 y 5 de diciembre de 2027, en el marco de su nueva gira; cómo conseguir las entradas y qué beneficios hay disponibles
+NOTICIA15|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
+DETALLE15|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+FUENTE15|La Nacion
+NOTICIA16|La Recopa de Campeones quedó suspendida: la AFA creó un torneo que ahora no sabe cuándo jugar
+DETALLE16|El argumento fue el escaso descanso que podría tener Central, aunque Boca y Estudiantes tampoco querían jugar en enero
+FUENTE16|La Nacion
+NOTICIA17|El falso diplomático que seducía a mujeres y las llevaba a escondidas a la residencia del em...
+DETALLE17|El funcionario se presentaba en aplicaciones de citas con una identidad ficticia y decía ser la mano derecha del jefe de la misión; la Cancillería abrió una investigación por el presunto uso indebido de recursos públicos
 FUENTE17|La Nacion
-NOTICIA18|Vitico: familiares, amigos y colegas despiden al músico en el Cementerio de la Chacarita
-DETALLE18|El músico tenía 78 años y junto a Pappo había creado Riff, banda referente del rock pesado argentino
+NOTICIA18|Robots soldados, drones kamikaze y cazas furtivos: China exhibe su nueva generación de armas...
+DETALLE18|En su mayor feria aeronáutica, Pekín presentó avances en inteligencia artificial, robótica y sistemas no tripulados; algunas tecnologías todavía están lejos de llegar al campo de batalla
 FUENTE18|La Nacion
-NOTICIA19|Yendo: un relato coral que no pasa de las buenas intenciones
-DETALLE19|Dirigida por Ezequiel Tronconi, la película técnicamente es correcta y cuenta con buenas actuaciones, sin embargo falla en la amalgama
+NOTICIA19|Bukele mostró las “nuevas técnicas” de sus tropas en Carrefour, epicentro de la ofensiva con...
+DETALLE19|El presidente de El Salvador denunció que las bandas “están usando civiles como escudos” en la comunidad ubicada a las afueras de Puerto Príncipe y mostró cómo vigilan y atacan a los presuntos criminales
 FUENTE19|La Nacion
-NOTICIA20|El ángel guardián es un anacrónico thriller de acción con un héroe que invoca a Dios
-DETALLE20|Jim Caviezel, conocido por La pasión de Cristo y su activo compromiso religioso, encarna a un impasible héroe experto en complejas operaciones militares
+NOTICIA20|El FMI pidió “mitigar los riesgos de refinanciación”, pero esquivó consultas sobre temas cla...
+DETALLE20|La vocera del organismo limitó sus respuestas dada la proximidad de la publicación del staff report, que ofrecerá detalles “mucho más exhaustivos sobre la evaluación” del Fondo de la economía del país; el board destrabaría un desembolso de US$900 millones la semana próxima
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
