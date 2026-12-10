@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 23:35:34
+ACTUALIZADO|2026-12-09 23:40:46
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Qué decía la placa de ingreso al Banco Central que Milei y sus ministros tiraron abajo
-DETALLE1|El Presidente se mostró exultante tras la remoción del letrero que había sido modificado por el kirchnerismo; “Hoy le estamos poniendo un cepo a la decadencia”, expresó
+NOTICIA1|El proyecto que encabeza Gastón Pauls sobre una problemática que crece en el país
+DETALLE1|El actor explicó en diálogo con José Del Rio, por LN+, los seis puntos que contempla la iniciativa que busca el respaldo del Presidente, los 23 gobernadores y el jefe de Gobierno porteño
 FUENTE1|La Nacion
-NOTICIA2|Faustino Oro ganó en el Argentino de ajedrez y, a los 13, puede ser el campeón más joven de ...
-DETALLE2|El chico lleva 1,5 puntos de ventaja y quedan 2 en juego; este jueves afrontará el desafío crucial, contra Diego Flores
+NOTICIA2|Qué decía la placa de ingreso al Banco Central que Milei y sus ministros tiraron abajo
+DETALLE2|El Presidente se mostró exultante tras la remoción del letrero que había sido modificado por el kirchnerismo; “Hoy le estamos poniendo un cepo a la decadencia”, expresó
 FUENTE2|La Nacion
-NOTICIA3|La fiesta de Las Leonas en casa: la emoción del reencuentro después de conquistar el mundo
-DETALLE3|En Córdoba, la selección femenina de hockey sobre césped vivió con fervor el regreso a la competencia, con un triunfo ante China
+NOTICIA3|Faustino Oro ganó en el Argentino de ajedrez y, a los 13, puede ser el campeón más joven de ...
+DETALLE3|El chico lleva 1,5 puntos de ventaja y quedan 2 en juego; este jueves afrontará el desafío crucial, contra Diego Flores
 FUENTE3|La Nacion
-NOTICIA4|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
-DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA4|La fiesta de Las Leonas en casa: la emoción del reencuentro después de conquistar el mundo
+DETALLE4|En Córdoba, la selección femenina de hockey sobre césped vivió con fervor el regreso a la competencia, con un triunfo ante China
 FUENTE4|La Nacion
-NOTICIA5|Se viene una ola de frío en Florida y confirman a cuánto llegarían las temperaturas en Miami...
-DETALLE5|Se acerca una ola de frío a Florida: conoce cuánto bajarán las temperaturas en Miami y Tampa Bay este fin de semana y qué zonas sentirán con más fuerza el aire ártico
+NOTICIA5|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
+DETALLE5|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE5|La Nacion
-NOTICIA6|Una tromba marina sorprendió a un buque en el río Paraná
-DETALLE6|El fenómeno se registró cerca de las localidades santafesinas de General Lagos y Arroyo Seco, en medio de una jornada marcada por alertas meteorológicas
+NOTICIA6|Se viene una ola de frío en Florida y confirman a cuánto llegarían las temperaturas en Miami...
+DETALLE6|Se acerca una ola de frío a Florida: conoce cuánto bajarán las temperaturas en Miami y Tampa Bay este fin de semana y qué zonas sentirán con más fuerza el aire ártico
 FUENTE6|La Nacion
-NOTICIA7|Al menos 17 estados de EEUU afectados por ciberataques a sistemas de desempleo, dice fuente ...
-DETALLE7|Ciberataques impactaron sistemas de desempleo en EE.UU., llevando a siete estados a desactivar sus portales. Los ataques comenzaron el viernes.Solicitudes a nombre de fallecidos y cambios inusuales en datos bancarios fueron detectados. Al menos nueve estados afectados, sin confirmar relación.
-FUENTE7|Clarin
-NOTICIA8|La formación de River para la final del Torneo Clausura: la idea de Leonardo Ponzio es repet...
-DETALLE8|El ciclo del entrenador que reemplazó a Marcelo Gallardo está en su mejor momento.No hay dudas sobre que Nicolás Otamendi será titular.
+NOTICIA7|Una tromba marina sorprendió a un buque en el río Paraná
+DETALLE7|El fenómeno se registró cerca de las localidades santafesinas de General Lagos y Arroyo Seco, en medio de una jornada marcada por alertas meteorológicas
+FUENTE7|La Nacion
+NOTICIA8|Al menos 17 estados de EEUU afectados por ciberataques a sistemas de desempleo, dice fuente ...
+DETALLE8|Ciberataques impactaron sistemas de desempleo en EE.UU., llevando a siete estados a desactivar sus portales. Los ataques comenzaron el viernes.Solicitudes a nombre de fallecidos y cambios inusuales en datos bancarios fueron detectados. Al menos nueve estados afectados, sin confirmar relación.
 FUENTE8|Clarin
-NOTICIA9|Una foto filtrada agita el cierre de listas en Neuquén: Nadia Márquez apareció anotada como ...
-DETALLE9|El nombre de la senadora nacional fue cargado en el "sistema de prevalidación" para las elecciones a gobernador del 14 de febrero.Incluso apareció el nombre de un eventual candidato a vice. La reacción de Márquez y los guiños que necesita.
+NOTICIA9|La formación de River para la final del Torneo Clausura: la idea de Leonardo Ponzio es repet...
+DETALLE9|El ciclo del entrenador que reemplazó a Marcelo Gallardo está en su mejor momento.No hay dudas sobre que Nicolás Otamendi será titular.
 FUENTE9|Clarin
-NOTICIA10|La formación de Rosario Central para la final contra River: la buena noticia que recibió el ...
-DETALLE10|El mediocampista había encendido las alarmas al pedir el cambio en la semifinal contra Boca por un dolor en la rodilla.El Canalla jugará lejos de Arroyito, pero le sienta bien: solo perdió un partido en este semestre.
+NOTICIA10|Una foto filtrada agita el cierre de listas en Neuquén: Nadia Márquez apareció anotada como ...
+DETALLE10|El nombre de la senadora nacional fue cargado en el "sistema de prevalidación" para las elecciones a gobernador del 14 de febrero.Incluso apareció el nombre de un eventual candidato a vice. La reacción de Márquez y los guiños que necesita.
 FUENTE10|Clarin
-NOTICIA11|Horóscopo de hoy, jueves 10 de diciembre: las predicciones para la salud, el amor y el dinero
-DETALLE11|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
+NOTICIA11|La formación de Rosario Central para la final contra River: la buena noticia que recibió el ...
+DETALLE11|El mediocampista había encendido las alarmas al pedir el cambio en la semifinal contra Boca por un dolor en la rodilla.El Canalla jugará lejos de Arroyito, pero le sienta bien: solo perdió un partido en este semestre.
 FUENTE11|Clarin
-NOTICIA12|Horóscopo Acuario de hoy, 10 de diciembre de 2026: las predicciones para la salud, el amor y...
-DETALLE12|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
+NOTICIA12|Horóscopo de hoy, jueves 10 de diciembre: las predicciones para la salud, el amor y el dinero
+DETALLE12|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
 FUENTE12|Clarin
-NOTICIA13|Horóscopo Piscis de hoy, 10 de diciembre de 2026: las predicciones para la salud, el amor y ...
-DETALLE13|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
+NOTICIA13|Horóscopo Acuario de hoy, 10 de diciembre de 2026: las predicciones para la salud, el amor y...
+DETALLE13|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
 FUENTE13|Clarin
-NOTICIA14|Horóscopo Sagitario de hoy, 10 de diciembre de 2026: las predicciones para la salud, el amor...
-DETALLE14|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
+NOTICIA14|Horóscopo Piscis de hoy, 10 de diciembre de 2026: las predicciones para la salud, el amor y ...
+DETALLE14|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
 FUENTE14|Clarin
-NOTICIA15|Horóscopo Capricornio de hoy, 10 de diciembre de 2026: las predicciones para la salud, el am...
-DETALLE15|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
+NOTICIA15|Horóscopo Sagitario de hoy, 10 de diciembre de 2026: las predicciones para la salud, el amor...
+DETALLE15|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
 FUENTE15|Clarin
-NOTICIA16|Horóscopo Libra de hoy, 10 de diciembre de 2026: las predicciones para la salud, el amor y e...
-DETALLE16|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de septiembre y el 23 de octubre en este día de la semana.
+NOTICIA16|Horóscopo Capricornio de hoy, 10 de diciembre de 2026: las predicciones para la salud, el am...
+DETALLE16|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
 FUENTE16|Clarin
-NOTICIA17|Las lecciones de El Principito sobre el amor propio y las emociones que siguen vigentes
-DETALLE17|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
-FUENTE17|La Nacion
-NOTICIA18|El origen y el significado de “Pienso, luego existo”, la célebre frase de Descartes
-DETALLE18|El filósofo analizó el vínculo entre el pensamiento y la vida cotidiana y sostuvo que cuestionar la realidad permite alcanzar una forma superior de libertad
+NOTICIA17|Horóscopo Libra de hoy, 10 de diciembre de 2026: las predicciones para la salud, el amor y e...
+DETALLE17|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de septiembre y el 23 de octubre en este día de la semana.
+FUENTE17|Clarin
+NOTICIA18|Las lecciones de El Principito sobre el amor propio y las emociones que siguen vigentes
+DETALLE18|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE18|La Nacion
-NOTICIA19|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE19|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA19|El origen y el significado de “Pienso, luego existo”, la célebre frase de Descartes
+DETALLE19|El filósofo analizó el vínculo entre el pensamiento y la vida cotidiana y sostuvo que cuestionar la realidad permite alcanzar una forma superior de libertad
 FUENTE19|La Nacion
-NOTICIA20|A días de una reunión clave entre Trump y Xi Jinping, China juzgó en secreto a un sismólogo ...
-DETALLE20|La audiencia se realizó a puertas cerradas y sin permitir el ingreso de representantes de la embajada estadounidense. Washington reclama su liberación desde hace meses
-FUENTE20|Infobae Mundo
+NOTICIA20|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE20|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
