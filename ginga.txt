@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 21:45:51
+ACTUALIZADO|2026-12-09 21:50:44
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El Gobierno ofreció $9,3 billones a las universidades, pero los rectores lo rechazaron y pod...
-DETALLE1|El Consejo Interuniversitario no aceptó la propuesta oficial y exigió que se cumplan los $11 billones contemplados en la ley de financiamiento votada por el Congreso; el posible veto de Milei
-FUENTE1|La Nacion
-NOTICIA2|De un préstamo familiar a la cima global de la publicidad: la historia del argentino detrás ...
-DETALLE2|Gastón Bigio y el brasileño Anselmo Ramos fundaron hace nueve años una agencia con un préstamo garantizado por propiedades familiares en Miami; hoy, con 12 oficinas y más de 700 empleados, acaba de ser elegida por Adweek la mejor red creativa del mundo
+NOTICIA1|Purga en China: ejecutaron a un ex funcionario que cobró USD 325 millones en sobornos durant...
+DETALLE1|Yang Youlin, exnúmero dos de la zona de desarrollo económico de Nanjing, murió un año exacto después de que Beijing ejecutara a otro condenado por cohecho, en un sistema donde las grandes causas de corrupción suelen terminar en cadena perpetua
+FUENTE1|Infobae Mundo
+NOTICIA2|El Gobierno ofreció $9,3 billones a las universidades, pero los rectores lo rechazaron y pod...
+DETALLE2|El Consejo Interuniversitario no aceptó la propuesta oficial y exigió que se cumplan los $11 billones contemplados en la ley de financiamiento votada por el Congreso; el posible veto de Milei
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
-DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|De un préstamo familiar a la cima global de la publicidad: la historia del argentino detrás ...
+DETALLE3|Gastón Bigio y el brasileño Anselmo Ramos fundaron hace nueve años una agencia con un préstamo garantizado por propiedades familiares en Miami; hoy, con 12 oficinas y más de 700 empleados, acaba de ser elegida por Adweek la mejor red creativa del mundo
 FUENTE3|La Nacion
-NOTICIA4|El truco de los chefs para servir el vitel toné en versión finger food sin que se desarme
-DETALLE4|Ideal para mesas navideñas descontracturadas y reuniones de pie; a diferencia de los arrollados tradicionales que suelen humedecerse, esta técnica de sellado conserva la textura firme y suma un contraste fresco
+NOTICIA4|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
+DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Sebastián Saja no sigue en Racing: un hombre clave de Diego Milito, afuera del proyecto 2027
-DETALLE5|Después de cuatro mercados de pases como director deportivo, el ex arquero y amigo del presidente de la Academia se desvinculó del club
-FUENTE5|La Nacion
-NOTICIA6|Gadi Eisenkot presentó su futuro gabinete en Israel: Liberman dirigirá Defensa y Yair Lapid ...
-DETALLE6|La propuesta incluye a dirigentes de derecha, centro e izquierda, y contempla un cambio de conducción en áreas estratégicas como la seguridad interna y la política económica
-FUENTE6|Infobae Mundo
-NOTICIA7|Canadá presenta una nueva política exterior para reducir la dependencia de Estados Unidos
-DETALLE7|La iniciativa North Star, primera hoja de ruta integral de Ottawa en más de dos décadas, propone diversificar mercados, reforzar alianzas en defensa y minerales críticos, y crear coaliciones entre potencias intermedias
-FUENTE7|Infobae Mundo
-NOTICIA8|Envejecimiento activo: los beneficios de mantenerse en movimiento, según Conrado Estol
-DETALLE8|En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable
-FUENTE8|La Nacion
-NOTICIA9|Por qué aferrarse al pasado puede impedirnos disfrutar el presente, según Gabriel Rolón
-DETALLE9|El escritor reflexionó sobre la felicidad, el peso de los recuerdos y la dificultad de vivir el presente en una entrevista con LA NACION
-FUENTE9|La Nacion
-NOTICIA10|Bernardo Stamateas, doctor en psicología, sobre los patrones familiares: “Hay que permitirse...
-DETALLE10|En una entrevista exclusiva con Cristina Pérez para LN+, el especialista sostuvo que la sanación reside en interrumpir los mandatos recibidos
-FUENTE10|La Nacion
-NOTICIA11|Poner límites sin miedo a decepcionar a los demás: el desafío que plantea la psiquiatra Mari...
-DETALLE11|La especialista española reflexionó sobre la dificultad para aceptar que no siempre es posible responder a todas las exigencias; cómo elegir qué necesita mayor atención en cada etapa
-FUENTE11|La Nacion
-NOTICIA12|Darío Sztajnszrajber plantea para qué sirve la filosofía: “Para cuestionar por qué todo tien...
-DETALLE12|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA5|OpenAI publica estudio detallado sobre el consumo de agua y de electricidad de ChatGPT
+DETALLE5|OpenAI revela el consumo de recursos de ChatGPT, comparando una consulta con ver dos minutos de TV. El estudio detalla uso de agua y electricidad.La divulgación es la más completa hasta ahora sobre IA, pero aún se desconoce el impacto ambiental total. El informe detalla diferencias entre media y promedio.
+FUENTE5|Clarin
+NOTICIA6|Racing empezó la reestructuración: la renuncia de Sebastián Saja como director deportivo y s...
+DETALLE6|El "Chino" había desembarcado junto a la presidencia de Diego Milito.Su salida se suma a la del secretario técnico Javier Wainer, en medio del rearmado para una temporada 2027 sin margen de error.
+FUENTE6|Clarin
+NOTICIA7|El truco de los chefs para servir el vitel toné en versión finger food sin que se desarme
+DETALLE7|Ideal para mesas navideñas descontracturadas y reuniones de pie; a diferencia de los arrollados tradicionales que suelen humedecerse, esta técnica de sellado conserva la textura firme y suma un contraste fresco
+FUENTE7|La Nacion
+NOTICIA8|Asfura celebra el retorno de Honduras, tras veintiún años, a la Cuenta del Milenio de EEUU
+DETALLE8|Honduras retoma acceso a fondos del Desafío del Milenio tras 21 años, impulsando inversión y empleo. Asfura destaca esfuerzo del equipo económico. El nuevo programa de la MCC, aún sin monto definido, refuerza transparencia y gestión pública. Asfura prevé mejoras económicas para 2027.
+FUENTE8|Clarin
+NOTICIA9|Quiniela de la Provincia: resultado del sorteo de la Nocturna de hoy, miércoles 09 de diciembre
+DETALLE9|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
+FUENTE9|Clarin
+NOTICIA10|Milei apuntó a los shocks externos y advirtió que habrá "nuevas tempestades"
+DETALLE10|Fue al celebrar la promulgación de la nueva carta orgánica del Banco Central. El Presidente bajó el cartel de la entidad lo reemplazó por otro que señala que "la misión primaria y fundamental del Banco Central es preservar el valor de la moneda".Reconoció que bajar la inflación "exige un esfuerzo enorme".
+FUENTE10|Clarin
+NOTICIA11|Por los agravios de Milei, la Iglesia se abroquela detrás de Agustín Salvia
+DETALLE11|En la cúpula eclesiástica interpretan que los ataques del Presidente apuntan en realidad a Jorge Ignacio García Cuerva por sus continuas críticas a la situación social.El Episcopado respaldó la labor y honestidad del director del Observatorio mientras el Consejo Superior de la UCA define su postura este viernes.
+FUENTE11|Clarin
+NOTICIA12|Sebastián Saja no sigue en Racing: un hombre clave de Diego Milito, afuera del proyecto 2027
+DETALLE12|Después de cuatro mercados de pases como director deportivo, el ex arquero y amigo del presidente de la Academia se desvinculó del club
 FUENTE12|La Nacion
-NOTICIA13|Qué hacer para transitar diciembre con menos estrés pese al cansancio acumulado, según un es...
-DETALLE13|En medio de fin de año y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
-FUENTE13|La Nacion
-NOTICIA14|A qué hora llegan las tormentas a Buenos Aires hoy, miércoles 9 de diciembre
-DETALLE14|El SMN anticipa un aumento de la inestabilidad durante la segunda parte del día; las precipitaciones podrían continuar hasta la madrugada del jueves, cuando también se esperan ráfagas intensas
-FUENTE14|La Nacion
-NOTICIA15|El calvario de Julián Alvarez: falló un gol, luego un pase y a Atlético de Madrid se le fue ...
-DETALLE15|La Araña tuvo el 2-0, pero lo anticipó un defensor y PSV llegó al empate 1-1, que complica al equipo de Diego Simeone en la Champions League
-FUENTE15|La Nacion
-NOTICIA16|Dos revueltas en menos de 24 horas causaron preocupación dentro y fuera de un centro de dete...
-DETALLE16|Luego del motín protagonizado por 37 adolescentes detenidos, los integrantes de otro pabellón provocaron incidentes; inquietud entre los vecinos de Villa Centenario
-FUENTE16|La Nacion
-NOTICIA17|Jorge Fernández Díaz vuelve con Remil: espías, operaciones clandestinas y los sótanos del po...
-DETALLE17|En su nueva novela, “El hombre que quería matar a Pérez-Reverte y otras misiones de Remil”, el escritor retoma a uno de sus personajes más reconocibles para internarse en las zonas opacas de la política nacional; entre la ficción y la realidad, el columnista de LA NACION construye un relato apasionante
-FUENTE17|La Nacion
-NOTICIA18|Investigadores del Conicet y de universidades nacionales y privadas dieron un fuerte respald...
-DETALLE18|Reconocidos especialistas en el área de humanidades y ciencias sociales rechazaron las críticas del Gobierno a las mediciones del Observatorio de la Deuda Social Argentina y una carta de graduados de la UCA que circuló en las redes
-FUENTE18|La Nacion
-NOTICIA19|Oriana Sabatini se hizo un radical cambio de look e impactó a sus seguidores
-DETALLE19|La cantante pasó por la peluquería para decirle adiós al cabello negro; su estilista mostró todo el proceso de transformación y sorprendió a más de uno; los detalles en la nota
+NOTICIA13|Gadi Eisenkot presentó su futuro gabinete en Israel: Liberman dirigirá Defensa y Yair Lapid ...
+DETALLE13|La propuesta incluye a dirigentes de derecha, centro e izquierda, y contempla un cambio de conducción en áreas estratégicas como la seguridad interna y la política económica
+FUENTE13|Infobae Mundo
+NOTICIA14|Un "Pensador" inédito de Rodin se subasta en USD 7,8 millones en Ginebra
+DETALLE14|Una escultura en bronce de "El pensador", mantenida por una familia durante casi cien años, fue vendida en Ginebra por 7,8 millones de dólares. La pieza, parte de una colección heredada, fue adquirida por un coleccionista estadounidense, marcando un récord para la casa de subastas Piguet.
+FUENTE14|Clarin
+NOTICIA15|Canadá presenta una nueva política exterior para reducir la dependencia de Estados Unidos
+DETALLE15|La iniciativa North Star, primera hoja de ruta integral de Ottawa en más de dos décadas, propone diversificar mercados, reforzar alianzas en defensa y minerales críticos, y crear coaliciones entre potencias intermedias
+FUENTE15|Infobae Mundo
+NOTICIA16|¿Qué pasa si una ciudad de Florida rompe su acuerdo con ICE? La advertencia legal que recibi...
+DETALLE16|Un dictamen jurídico abrió el debate sobre las obligaciones de los municipios en materia migratoria.
+FUENTE16|Clarin
+NOTICIA17|Cambios para usar SNAP: el gobierno presenta un plan federal para tarjetas EBT con chip y nu...
+DETALLE17|Una modalidad de fraude puso bajo la lupa el sistema que millones de hogares usan para comprar alimentos.Ahora, el Gobierno busca introducir cambios que podrían modificar la forma de acceder a esa asistencia.
+FUENTE17|Clarin
+NOTICIA18|La frase de Stephen King que explica por qué nos cuesta expresar lo que sentimos: “Las cosas...
+DETALLE18|El escritor estadounidense incluyó esta reflexión en "The Body", la novela corta que publicó en 1982 y que, años después, Hollywood adaptó en la película "Stand by Me".
+FUENTE18|Clarin
+NOTICIA19|Envejecimiento activo: los beneficios de mantenerse en movimiento, según Conrado Estol
+DETALLE19|En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable
 FUENTE19|La Nacion
-NOTICIA20|Marta Fort habría encontrado el amor: quién es el empresario con el que se la vio en complic...
-DETALLE20|Tras su separación en noviembre del uruguayo Juan Manuel Ramírez, la mediática fue vista con un hombre vinculado al rubro de la carne
+NOTICIA20|Por qué aferrarse al pasado puede impedirnos disfrutar el presente, según Gabriel Rolón
+DETALLE20|El escritor reflexionó sobre la felicidad, el peso de los recuerdos y la dificultad de vivir el presente en una entrevista con LA NACION
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
