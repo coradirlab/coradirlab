@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 11:35:37
+ACTUALIZADO|2026-12-10 11:40:49
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Expectativa e incertidumbre en Israel: Eisenkot busca asegurarse los últimos votos clave par...
-DETALLE1|El ex jefe del Ejército, que lidera el partido Yashar, necesita más sufragios a favor que en contra para poner fin a la gestión de Benjamin Netanyahu, en una sesión que se retrasó dos horas y cuya definición se espera para la noche en Jerusalén
-FUENTE1|Infobae Mundo
-NOTICIA2|Le entregaron el resultado de la biopsia de otro paciente, temió tener un tumor y la Justici...
-DETALLE2|Le entregaron la biopsia de otro paciente y temió tener un tumor durante meses. La Cámara de Mercedes condenó a la clínica y al patólogo a indemnizarlo.
+NOTICIA1|Apoyo a Milei y fuerte crítica a China del embajador de Estados Unidos
+DETALLE1|El embajador de Estados Unidos aseguró que Trump, Rubio y Vance apoyan “100%” al gobierno argentino; Ternium advirtió que los recursos naturales no alcanzan para generar empleo
+FUENTE1|La Nacion
+NOTICIA2|Jugadores de los equipos de básquet de Ferro y Peñarol de Montevideo se pelearon: el hermano...
+DETALLE2|En el estadio Héctor Etchart, en Caballito, se registraron incidentes adentro y afuera de la cancha
 FUENTE2|La Nacion
-NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE3|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
+NOTICIA3|La TV dice adiós: cuándo son los últimos programas de Andy Kusnetzoff, Mario Pergolini y Mir...
+DETALLE3|A un mes del final del año, muchos ciclos se preparan para cerrar sus propuestas; además, esta noche en el ciclo de Otro día perdido estará Lali Espósito
 FUENTE3|La Nacion
-NOTICIA4|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
-DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA4|57 árboles caídos y destrozos en la Ciudad tras las fuertes tormentas que afectaron al AMBA
+DETALLE4|Los vientos, que se exacerbaron durante la tarde y noche, provocaron daños en varios barrios porteños y del conurbano
 FUENTE4|La Nacion
-NOTICIA5|Kicillof habilita gestiones en la Legislatura para revertir la ley que limita los mandatos d...
-DETALLE5|Aliados del gobernador buscan que avance un dictamen de mayoría en el Senado para habilitar las reelecciones indefinidas; hay actualmente 80 jefes comunales que no están en condiciones de competir
+NOTICIA5|Por la crisis de Plus Ultra, hay más de 25.000 argentinos afectados por la suspensión de los...
+DETALLE5|Faevyt estimó el alcance de la medida a partir de la venta anticipada a nueve meses, las frecuencias programadas y el nivel de ocupación
 FUENTE5|La Nacion
-NOTICIA6|Franco Yankelevich le dedicó un sentido mensaje de cumpleaños a su abuelo Gustavo: “No me al...
-DETALLE6|El productor cumplió 77 años y su nieto mayor se expresó a través de su cuenta de Instagram; “Gracias por ser mi lugar seguro”, le dijo; los detalles en la nota
-FUENTE6|La Nacion
-NOTICIA7|Declara a Calvete, pieza clave del caso Andis, señalado como el que le pagaba las coimas a S...
-DETALLE7|Está procesado por supuesta asociación ilícita y lo acusan de nuevos delitos; la indagatoria será por videoconferencia; las insólitas pruebas que lo complican y su presunto vínculo con la droguería Suizo Argentina
+NOTICIA6|Expectativa e incertidumbre en Israel: Eisenkot busca asegurarse los últimos votos clave par...
+DETALLE6|El ex jefe del Ejército, que lidera el partido Yashar, necesita más sufragios a favor que en contra para poner fin a la gestión de Benjamin Netanyahu, en una sesión que se retrasó dos horas y cuya definición se espera para la noche en Jerusalén
+FUENTE6|Infobae Mundo
+NOTICIA7|Le entregaron el resultado de la biopsia de otro paciente, temió tener un tumor y la Justici...
+DETALLE7|Le entregaron la biopsia de otro paciente y temió tener un tumor durante meses. La Cámara de Mercedes condenó a la clínica y al patólogo a indemnizarlo.
 FUENTE7|La Nacion
-NOTICIA8|Putin presume de su poder y se niega a poner fecha al final de la guerra en su tradicional c...
-DETALLE8|El mandatario aseguró que sus tropas tienen la “iniciativa estratégica” en el campo de batalla y que el ritmo de la ofensiva se acelera; también defendió el desempeño económico del país
+NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE8|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
 FUENTE8|La Nacion
-NOTICIA9|Apoyo a Milei y fuerte crítica a China del embajador de Estados Unidos
-DETALLE9|El embajador de Estados Unidos aseguró que Trump, Rubio y Vance apoyan “100%” al gobierno argentino; Ternium advirtió que los recursos naturales no alcanzan para generar empleo
+NOTICIA9|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE9|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE9|La Nacion
-NOTICIA10|57 árboles caídos y destrozos en la Ciudad tras las fuertes tormentas que afectaron al AMBA
-DETALLE10|Los vientos, que se exacerbaron durante la tarde y noche, provocaron daños en varios barrios porteños y del conurbano
+NOTICIA10|Kicillof habilita gestiones en la Legislatura para revertir la ley que limita los mandatos d...
+DETALLE10|Aliados del gobernador buscan que avance un dictamen de mayoría en el Senado para habilitar las reelecciones indefinidas; hay actualmente 80 jefes comunales que no están en condiciones de competir
 FUENTE10|La Nacion
-NOTICIA11|Los mensajes de despedida tras la muerte del empresario argentino en el temporal de Paraguay
-DETALLE11|Raúl Alfonso Constantino, de 62 años, falleció cuando un vidrio cayó sobre él, en el momento en que había ráfagas de viento que superaban los 100 kilómetros por hora
+NOTICIA11|Franco Yankelevich le dedicó un sentido mensaje de cumpleaños a su abuelo Gustavo: “No me al...
+DETALLE11|El productor cumplió 77 años y su nieto mayor se expresó a través de su cuenta de Instagram; “Gracias por ser mi lugar seguro”, le dijo; los detalles en la nota
 FUENTE11|La Nacion
-NOTICIA12|Wanda Nara celebra sus 40 años: look sensual, saludos virtuales y los preparativos de su meg...
-DETALLE12|La conductora le dio la bienvenida a sus cuatro décadas de una forma especial
+NOTICIA12|Declara a Calvete, pieza clave del caso Andis, señalado como el que le pagaba las coimas a S...
+DETALLE12|Está procesado por supuesta asociación ilícita y lo acusan de nuevos delitos; la indagatoria será por videoconferencia; las insólitas pruebas que lo complican y su presunto vínculo con la droguería Suizo Argentina
 FUENTE12|La Nacion
-NOTICIA13|Bienes personales 2026: cuál es el mínimo no imponible y cómo se consigue la valuación de au...
-DETALLE13|Las autoridades de la Agencia de Recaudación y Control Aduanero establecieron un monto a partir del cual los contribuyentes deberán tributar
+NOTICIA13|Putin presume de su poder y se niega a poner fecha al final de la guerra en su tradicional c...
+DETALLE13|El mandatario aseguró que sus tropas tienen la “iniciativa estratégica” en el campo de batalla y que el ritmo de la ofensiva se acelera; también defendió el desempeño económico del país
 FUENTE13|La Nacion
-NOTICIA14|Los rusos piden el fin de la guerra, pero Putin revela su obsesión: “Cuando tomemos Donetsk,...
-DETALLE14|Los moderadores de la conferencia anual se animaron a plantearle la mayor inquietud de los ciudadanos, pero el jefe del Kremlin advirtió que antes de finalizar el conflicto quiere controlar el territorio del este en el que Ucrania aún resiste
-FUENTE14|Infobae Mundo
-NOTICIA15|Concesión por 30 años y más de 84.000 m2 renovados en la Terminal de Retiro: licitan una meg...
-DETALLE15|La convocatoria busca un concesionario para la transformación, puesta en valor, operación, administración y explotación comercial
+NOTICIA14|Los mensajes de despedida tras la muerte del empresario argentino en el temporal de Paraguay
+DETALLE14|Raúl Alfonso Constantino, de 62 años, falleció cuando un vidrio cayó sobre él, en el momento en que había ráfagas de viento que superaban los 100 kilómetros por hora
+FUENTE14|La Nacion
+NOTICIA15|Wanda Nara celebra sus 40 años: look sensual, saludos virtuales y los preparativos de su meg...
+DETALLE15|La conductora le dio la bienvenida a sus cuatro décadas de una forma especial
 FUENTE15|La Nacion
-NOTICIA16|Thalía vendió su mansión por casi US$17 millones y marcó un récord inmobiliario en Miami
-DETALLE16|La cantante mexicana y su marido, Tommy Mottola, se desprendieron de una propiedad de más de 750 m2 en Bal Harbour, una de las zonas más exclusivas del sur de Florida
+NOTICIA16|Bienes personales 2026: cuál es el mínimo no imponible y cómo se consigue la valuación de au...
+DETALLE16|Las autoridades de la Agencia de Recaudación y Control Aduanero establecieron un monto a partir del cual los contribuyentes deberán tributar
 FUENTE16|La Nacion
-NOTICIA17|Es oficial: nueva regla del Uscis que reduce plazos y suma requisitos para cambiar domicilio...
-DETALLE17|Es oficial: una nueva regla de Uscis reducirá plazos y añadirá requisitos para que los inmigrantes cambien su domicilio. La medida entrará en vigor el 8 de enero de 2027
-FUENTE17|La Nacion
-NOTICIA18|Navi Pillay recibió el Nobel de la Paz: arremetió contra Trump y defendió su denuncia de gen...
-DETALLE18|La jurista sudafricana respondió a las críticas del presidente estadounidense y pidió a Europa que apoye a la CPI tras las sanciones impuestas por Washington
+NOTICIA17|Los rusos piden el fin de la guerra, pero Putin revela su obsesión: “Cuando tomemos Donetsk,...
+DETALLE17|Los moderadores de la conferencia anual se animaron a plantearle la mayor inquietud de los ciudadanos, pero el jefe del Kremlin advirtió que antes de finalizar el conflicto quiere controlar el territorio del este en el que Ucrania aún resiste
+FUENTE17|Infobae Mundo
+NOTICIA18|Concesión por 30 años y más de 84.000 m2 renovados en la Terminal de Retiro: licitan una meg...
+DETALLE18|La convocatoria busca un concesionario para la transformación, puesta en valor, operación, administración y explotación comercial
 FUENTE18|La Nacion
-NOTICIA19|El IVA de los exportadores: un paso hacia la recuperación del capital de trabajo
-DETALLE19|La nueva operatoria permitirá aplicar los créditos provenientes de devoluciones de IVA por exportaciones a la cancelación del propio IVA de importación y de las percepciones de IVA y del impuesto a las ganancias originadas en dichas operaciones
+NOTICIA19|Thalía vendió su mansión por casi US$17 millones y marcó un récord inmobiliario en Miami
+DETALLE19|La cantante mexicana y su marido, Tommy Mottola, se desprendieron de una propiedad de más de 750 m2 en Bal Harbour, una de las zonas más exclusivas del sur de Florida
 FUENTE19|La Nacion
-NOTICIA20|El Consejo Superior de la UCA se reúne hoy y podría adelantar una definición sobre el caso S...
-DETALLE20|El máximo cuerpo académico de la universidad deliberará a partir de las 15 en Puerto Madero; inicialmente, la agenda contemplaba analizar mañana los cuestionamientos del Presidente a las mediciones de la pobreza, pero el debate podría realizarse hoy
+NOTICIA20|Es oficial: nueva regla del Uscis que reduce plazos y suma requisitos para cambiar domicilio...
+DETALLE20|Es oficial: una nueva regla de Uscis reducirá plazos y añadirá requisitos para que los inmigrantes cambien su domicilio. La medida entrará en vigor el 8 de enero de 2027
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
