@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.4 C - Llovizna - Viento 13.8 km/h E
-ACTUALIZADO|2026-12-10 14:25:38
+CLIMA|16.2 C - Llovizna - Viento 14.3 km/h E
+ACTUALIZADO|2026-12-10 14:31:08
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|¿Es feriado? Cuándo cae Reyes en la Argentina 2027
-DETALLE1|La celebración religiosa e infantil tiene su fecha en los primeros días de enero; qué dice el calendario oficial de feriados al respecto
+NOTICIA1|España eliminó a Senegal por penales y va por el Mundial Sub 17, otro capítulo de su dominio...
+DETALLE1|El conjunto europeo igualó 0-0 y se impuso por 4-2 en la definición, con el mismo arquero que fue verdugo de la Argentina
 FUENTE1|La Nacion
-NOTICIA2|La Fórmula 1 anunció su calendario 2027 con los horarios y los días de todos los Grandes Pre...
-DETALLE2|El Gran Circo programó 34 carreras con 10 sprint; luego de los tests de puesta a punto, la temporada iniciará en Bahréin con la competencia del 14 de marzo
+NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE2|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
 FUENTE2|La Nacion
-NOTICIA3|Danny Pardo, el actor argentino que se luce con el personaje de un simpático cubano en el GT...
-DETALLE3|El intérprete, que vive en los Estados Unidos desde 2001, le cuenta a LA NACION cómo es ponerle la voz a uno de los personajes que nutren el universo del popular videojuego, en un ambiente de absoluta confidencialidad
+NOTICIA3|¿Es feriado? Cuándo cae Reyes en la Argentina 2027
+DETALLE3|La celebración religiosa e infantil tiene su fecha en los primeros días de enero; qué dice el calendario oficial de feriados al respecto
 FUENTE3|La Nacion
-NOTICIA4|Detuvieron a cuatro comisarios de la bonaerense por quedarse con el dinero de las horas extr...
-DETALLE4|Se trata de una investigación que se inició tras una denuncia anónima
+NOTICIA4|La Fórmula 1 anunció su calendario 2027 con los horarios y los días de todos los Grandes Pre...
+DETALLE4|El Gran Circo programó 34 carreras con 10 sprint; luego de los tests de puesta a punto, la temporada iniciará en Bahréin con la competencia del 14 de marzo
 FUENTE4|La Nacion
-NOTICIA5|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
-DETALLE5|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA5|Danny Pardo, el actor argentino que se luce con el personaje de un simpático cubano en el GT...
+DETALLE5|El intérprete, que vive en los Estados Unidos desde 2001, le cuenta a LA NACION cómo es ponerle la voz a uno de los personajes que nutren el universo del popular videojuego, en un ambiente de absoluta confidencialidad
 FUENTE5|La Nacion
-NOTICIA6|Mauricio Macri dijo que el acuerdo electoral con La Libertad Avanza está en “stand by”
-DETALLE6|Destacó las “buenas conversaciones” entre Pro y el Gobierno, y adelantó que la definición llegará entre marzo y abril de 2027; anticipó que incluirán en la mesa de negociación las candidaturas para la ciudad
+NOTICIA6|Detuvieron a cuatro comisarios de la bonaerense por quedarse con el dinero de las horas extr...
+DETALLE6|Se trata de una investigación que se inició tras una denuncia anónima
 FUENTE6|La Nacion
-NOTICIA7|Cuánto cuesta renovar el arbolito de Navidad en 2026: precios de luces, adornos y trucos par...
-DETALLE7|La decoración navideña vuelve a ocupar un lugar central en los hogares, pero los aumentos obligan a mirar el bolsillo. Cuáles son las mejores opciones para gastar menos.
-FUENTE7|Clarin
-NOTICIA8|Sigue la sangría en Racing pero ya tiene fecha el "Día G": Milito limpia a otro histórico y ...
-DETALLE8|Tras las salidas de Sebastián Saja, Javier Wainer y Franco Zuculini, la dirigencia encabezada por Diego Milito encara una profunda reestructuración institucional.Guillermo y Gustavo Barros Schelotto asumirán la conducción técnica con un contrato hasta 2029.
-FUENTE8|Clarin
-NOTICIA9|Entra en vigor en Colorado una nueva normativa: qué equipos de jardinería a gasolina deberán...
-DETALLE9|Abarcan a las empresas que ofrecen este servicio en dos regiones del estado.Es parte de la transición hacia el uso de herramientas eléctricas.
+NOTICIA7|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE7|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE7|La Nacion
+NOTICIA8|Mauricio Macri dijo que el acuerdo electoral con La Libertad Avanza está en “stand by”
+DETALLE8|Destacó las “buenas conversaciones” entre Pro y el Gobierno, y adelantó que la definición llegará entre marzo y abril de 2027; anticipó que incluirán en la mesa de negociación las candidaturas para la ciudad
+FUENTE8|La Nacion
+NOTICIA9|Cuánto cuesta renovar el arbolito de Navidad en 2026: precios de luces, adornos y trucos par...
+DETALLE9|La decoración navideña vuelve a ocupar un lugar central en los hogares, pero los aumentos obligan a mirar el bolsillo. Cuáles son las mejores opciones para gastar menos.
 FUENTE9|Clarin
-NOTICIA10|Amazon desafía a Nvidia: cómo son los chips con los que busca cambiar las reglas del negocio...
-DETALLE10|El gigante del comercio electrónico presentó nuevos desarrollos de su familia de procesadores Trainium.Su estrategia apunta a reducir los costos y acelerar la generación de respuestas de los modelos de IA.Qué ventajas tiene su tecnología y en qué aspectos sigue por detrás del líder del mercado.
+NOTICIA10|Sigue la sangría en Racing pero ya tiene fecha el "Día G": Milito limpia a otro histórico y ...
+DETALLE10|Tras las salidas de Sebastián Saja, Javier Wainer y Franco Zuculini, la dirigencia encabezada por Diego Milito encara una profunda reestructuración institucional.Guillermo y Gustavo Barros Schelotto asumirán la conducción técnica con un contrato hasta 2029.
 FUENTE10|Clarin
-NOTICIA11|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE11|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
-FUENTE11|La Nacion
-NOTICIA12|Calendario escolar: cuándo empiezan las clases en Mendoza 2027
-DETALLE12|Se confirmó el ciclo lectivo con las fechas de inicio, vacaciones de invierno y el cierre de las clases; los detalles, a continuación
-FUENTE12|La Nacion
-NOTICIA13|Con la presencia de Karina Milei y los Menem, la Corte les tomó juramento a los nuevos miemb...
-DETALLE13|Legisladores de La Libertad Avanza, Unión por la Patria, la UCR y Provincias Unidas comenzaron su mandato en el organismo que selecciona y controla a los jueces nacionales y federales
+NOTICIA11|Entra en vigor en Colorado una nueva normativa: qué equipos de jardinería a gasolina deberán...
+DETALLE11|Abarcan a las empresas que ofrecen este servicio en dos regiones del estado.Es parte de la transición hacia el uso de herramientas eléctricas.
+FUENTE11|Clarin
+NOTICIA12|Amazon desafía a Nvidia: cómo son los chips con los que busca cambiar las reglas del negocio...
+DETALLE12|El gigante del comercio electrónico presentó nuevos desarrollos de su familia de procesadores Trainium.Su estrategia apunta a reducir los costos y acelerar la generación de respuestas de los modelos de IA.Qué ventajas tiene su tecnología y en qué aspectos sigue por detrás del líder del mercado.
+FUENTE12|Clarin
+NOTICIA13|Calendario escolar: cuándo empiezan las clases en Mendoza 2027
+DETALLE13|Se confirmó el ciclo lectivo con las fechas de inicio, vacaciones de invierno y el cierre de las clases; los detalles, a continuación
 FUENTE13|La Nacion
-NOTICIA14|Intervinieron el PAMI de Santa Cruz tras la muerte de Maximiliano Kruger, investigado por co...
-DETALLE14|El funcionario cayó desde un balcón de un sexto piso; el miércoles la Justicia allanó la sede del organismo y le secuestró el celular
+NOTICIA14|Con la presencia de Karina Milei y los Menem, la Corte les tomó juramento a los nuevos miemb...
+DETALLE14|Legisladores de La Libertad Avanza, Unión por la Patria, la UCR y Provincias Unidas comenzaron su mandato en el organismo que selecciona y controla a los jueces nacionales y federales
 FUENTE14|La Nacion
-NOTICIA15|Adiós al ICE: liberan a la niña de 7 años que le escribió a Trump desde un centro de detenci...
-DETALLE15|El caso de una madre venezolana y su hija, residentes de Nueva Orleans, que pasaron más de seis semanas detenidas en un centro de Texas.El pedido de la nena: un dibujo de su familia separada, se hizo viral en redes y despertó indignación.
-FUENTE15|Clarin
-NOTICIA16|El pueblo de Tucumán con cascadas, montañas y vestigios arqueológicos de más de 2.000 años n...
-DETALLE16|Este destino se destaca por sus antiguos monolitos de piedra, sus artesanías y sus construcciones históricas.Además, en esta localidad se llevan a cabo celebraciones populares como la Fiesta Nacional del Queso o la Fiesta Provincial del Yerbiao.
+NOTICIA15|Intervinieron el PAMI de Santa Cruz tras la muerte de Maximiliano Kruger, investigado por co...
+DETALLE15|El funcionario cayó desde un balcón de un sexto piso; el miércoles la Justicia allanó la sede del organismo y le secuestró el celular
+FUENTE15|La Nacion
+NOTICIA16|Adiós al ICE: liberan a la niña de 7 años que le escribió a Trump desde un centro de detenci...
+DETALLE16|El caso de una madre venezolana y su hija, residentes de Nueva Orleans, que pasaron más de seis semanas detenidas en un centro de Texas.El pedido de la nena: un dibujo de su familia separada, se hizo viral en redes y despertó indignación.
 FUENTE16|Clarin
-NOTICIA17|Dolor lumbar: qué es, por qué ocurre con más frecuencia de la que pensamos y cómo mejorarlo
-DETALLE17|Jorge Tartaglione, médico cardiólogo, abordó en LN+ las causas y los hábitos asociados a esta molestia; qué medidas pueden aliviarla y cuáles son las señales que requieren una consulta urgente
-FUENTE17|La Nacion
-NOTICIA18|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
-DETALLE18|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
+NOTICIA17|El pueblo de Tucumán con cascadas, montañas y vestigios arqueológicos de más de 2.000 años n...
+DETALLE17|Este destino se destaca por sus antiguos monolitos de piedra, sus artesanías y sus construcciones históricas.Además, en esta localidad se llevan a cabo celebraciones populares como la Fiesta Nacional del Queso o la Fiesta Provincial del Yerbiao.
+FUENTE17|Clarin
+NOTICIA18|Dolor lumbar: qué es, por qué ocurre con más frecuencia de la que pensamos y cómo mejorarlo
+DETALLE18|Jorge Tartaglione, médico cardiólogo, abordó en LN+ las causas y los hábitos asociados a esta molestia; qué medidas pueden aliviarla y cuáles son las señales que requieren una consulta urgente
 FUENTE18|La Nacion
-NOTICIA19|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
-DETALLE19|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
+NOTICIA19|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
+DETALLE19|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
 FUENTE19|La Nacion
-NOTICIA20|Un falso piloto estafó a tres compañías aéreas y voló 245 veces gratis alrededor del mundo
-DETALLE20|Dallas Pokornik, de 34 años, usó una identificación falsa para abordar vuelos a múltiples destinos.Quién es el estafador, el argumento con el que se defendió y la sentencia por fraude.
-FUENTE20|Clarin
+NOTICIA20|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
+DETALLE20|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
