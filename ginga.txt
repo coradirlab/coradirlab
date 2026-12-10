@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 12:10:49
+ACTUALIZADO|2026-12-10 12:15:48
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE1|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
+NOTICIA1|Las lecciones de El Principito sobre el amor propio y las emociones que siguen vigentes
+DETALLE1|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE1|La Nacion
-NOTICIA2|El Consejo Superior de la UCA se reúne hoy y podría adelantar una definición sobre el caso S...
-DETALLE2|El máximo cuerpo académico de la universidad deliberará a partir de las 15 en Puerto Madero; inicialmente, la agenda contemplaba analizar mañana los cuestionamientos del Presidente a las mediciones de la pobreza, pero el debate podría realizarse hoy
+NOTICIA2|Qué se sabe de la trágica excursión en Córdoba donde murieron una monja y una niña de 9 años...
+DETALLE2|El fenómeno sorprendió a un contingente religioso que realizaba una salida con niñas en la localidad de Anisacate; los cuerpos fueron encontrados este jueves y otras 11 menores recibieron asistencia sanitaria
 FUENTE2|La Nacion
-NOTICIA3|La chicana de la China Suárez desde México el día del cumpleaños de Wanda Nara
-DETALLE3|Este 10 de diciembre la conductora celebra sus 40 años y la actriz, que está de vacaciones con Mauro Icardi, tuvo un gesto que no pasó inadvertido
+NOTICIA3|Qué se sabe del estudiante de la UTN detenido por acceder a más de 1400 cuentas de correo el...
+DETALLE3|El acusado tiene 22 años y es investigado por presuntos delitos informáticos; el 98% de las cuentas vulneradas pertenecen a alumnas y la UNC dispuso un cambio obligatorio de contraseñas
 FUENTE3|La Nacion
-NOTICIA4|Descubrieron que un jugador de Primera División jugó un torneo amateur por $300.000
-DETALLE4|El jugador del Taladro participó de una competencia regional en la localidad bonaerense de Flores; tras el episodio, publicó su descargo en redes sociales
+NOTICIA4|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE4|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE4|La Nacion
-NOTICIA5|Flor Vigna se lució a puro físico en un reality extremo de Estados Unidos: conductas antidep...
-DETALLE5|Tras un intenso entrenamiento, la influencer debutó en el programa Exatlón Estados Unidos y superó las exigentes pruebas
+NOTICIA5|La historia de la niña de 10 años que sobrevivió a una cirugía de riesgo tras un tumor en la...
+DETALLE5|Jorge Tartaglione, médico cardiólogo, relató en LN+ la intervención quirúrgica de la menor en una zona crítica; los especialistas del Garrahan utilizaron una técnica endonasal asistida por un sistema de geolocalización de alta precisión
 FUENTE5|La Nacion
-NOTICIA6|Deudas, changas y saltearse comidas: un estudio revela el esfuerzo de las madres para criar ...
-DETALLE6|Lo realizaron UNICEF Argentina y el Instituto Universitario CIAS en ocho lugares del AMBA. Reconstruyeron las experiencias de 65 familias, donde la mayoría de las que llevan adelante el hogar son mujeres. El miedo por la violencia y el reclamo de más espacios de contención. .
-FUENTE6|Clarin
-NOTICIA7|Puertas adentro y sin hombres: el drama que crece entre las madres que crían a sus hijos en ...
-DETALLE7|Una investigación identificó el deterioro de las redes de crianza en los barrios populares; la sobrecarga a las madres “solas” y el miedo a salir a la calle, entre las principales problemáticas
+NOTICIA6|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
+DETALLE6|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+FUENTE6|La Nacion
+NOTICIA7|La inflación en la Ciudad desaceleró al 1,6% en noviembre
+DETALLE7|Es una baja de 0,3 puntos frente al 1,9% de octubre; Alimentos y bebidas no alcohólicas subió 0,1%, versus el 2,2% del mes anterior
 FUENTE7|La Nacion
-NOTICIA8|Rita Moreno cumple 95 años: sus reflexiones sobre la vejez, sus proyectos y lo que desea par...
-DETALLE8|La legendaria actriz habló sobre el paso del tiempo y sus proyectos más allá de la edad
+NOTICIA8|Plazo fijo: cuál es la tasa de interés banco por banco este jueves 10 de diciembre
+DETALLE8|El Banco Central de la República Argentina (BCRA) les permite a los ahorristas conocer el rendimiento de estos instrumentos de inversión en pesos con una tabla comparativa de tasas
 FUENTE8|La Nacion
-NOTICIA9|Li Ping, experta en medicina china: “La siesta está buenísima, pero no es de dos horas, es d...
-DETALLE9|La especialista ahondó en diferentes temáticas que preocupan o influyen en el individuo moderno; al mismo tiempo destacó qué hábitos pueden mejorar nuestra rutina
+NOTICIA9|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE9|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE9|La Nacion
-NOTICIA10|La Biblioteca Pública de Nueva York compró el archivo de Isabel Allende, con borradores manu...
-DETALLE10|
+NOTICIA10|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE10|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
 FUENTE10|La Nacion
-NOTICIA11|Crece por primera vez en 5 meses la venta de materiales para la construcción en noviembre
-DETALLE11|El indicador que reúne las ventas de empresas de ladrillos, cemento, cerámicas y otros insumos para el sector, saltó más de 12% tanto frente a octubre como contra el año pasado.
-FUENTE11|Clarin
-NOTICIA12|Estos son los signos del Zodíaco más peleadores y cuándo es importante alejarse de ellos
-DETALLE12|
+NOTICIA11|El Consejo Superior de la UCA se reúne hoy y podría adelantar una definición sobre el caso S...
+DETALLE11|El máximo cuerpo académico de la universidad deliberará a partir de las 15 en Puerto Madero; inicialmente, la agenda contemplaba analizar mañana los cuestionamientos del Presidente a las mediciones de la pobreza, pero el debate podría realizarse hoy
+FUENTE11|La Nacion
+NOTICIA12|La chicana de la China Suárez desde México el día del cumpleaños de Wanda Nara
+DETALLE12|Este 10 de diciembre la conductora celebra sus 40 años y la actriz, que está de vacaciones con Mauro Icardi, tuvo un gesto que no pasó inadvertido
 FUENTE12|La Nacion
-NOTICIA13|Más de 3.000 investigadores respaldaron a Agustín Salvia y repudiaron los ataques del Gobierno
-DETALLE13|Investigadores del Conicet y de universidades públicas y privadas firmaron una declaración en defensa del titular del Observatorio de la Deuda Social Argentina de la UCA. Cuestionaron las descalificaciones de Javier Milei y reclamaron una retractación de los funcionarios involucrados.
-FUENTE13|Clarin
-NOTICIA14|Organizaciones civiles advierten por una “ola de cancelación de voces críticas”
-DETALLE14|Un documento de firmado por Poder Ciudadano, Fopea, Amnistía Internacional y otra decena de entidades alertó contra las restricciones al disenso y al acceso a la información pública
+NOTICIA13|Descubrieron que un jugador de Primera División jugó un torneo amateur por $300.000
+DETALLE13|El jugador del Taladro participó de una competencia regional en la localidad bonaerense de Flores; tras el episodio, publicó su descargo en redes sociales
+FUENTE13|La Nacion
+NOTICIA14|Flor Vigna se lució a puro físico en un reality extremo de Estados Unidos: conductas antidep...
+DETALLE14|Tras un intenso entrenamiento, la influencer debutó en el programa Exatlón Estados Unidos y superó las exigentes pruebas
 FUENTE14|La Nacion
-NOTICIA15|Un hombre con licencia de conducir vencida fue multado por enseñarle a manejar a su hijo de ...
-DETALLE15|El operativo ocurrió en Bariloche, donde los agentes vieron que el adulto intentó cambiar de lugar con el adolescente antes de llegar al puesto de control
-FUENTE15|La Nacion
-NOTICIA16|Cobre, Vaca Muerta y urea: los números de los sectores ganadores en el gobierno de Milei
-DETALLE16|En la reunión de ProPymes del Grupo Techint, ejecutivos de la minería, el petróleo y el agro repasaron proyectos por miles de millones de dólares; el desafío es sumar a las pymes a esas cadenas
+NOTICIA15|Deudas, changas y saltearse comidas: un estudio revela el esfuerzo de las madres para criar ...
+DETALLE15|Lo realizaron UNICEF Argentina y el Instituto Universitario CIAS en ocho lugares del AMBA. Reconstruyeron las experiencias de 65 familias, donde la mayoría de las que llevan adelante el hogar son mujeres. El miedo por la violencia y el reclamo de más espacios de contención. .
+FUENTE15|Clarin
+NOTICIA16|Puertas adentro y sin hombres: el drama que crece entre las madres que crían a sus hijos en ...
+DETALLE16|Una investigación identificó el deterioro de las redes de crianza en los barrios populares; la sobrecarga a las madres “solas” y el miedo a salir a la calle, entre las principales problemáticas
 FUENTE16|La Nacion
-NOTICIA17|Maru Botana recibió a una estrella de High School Musical y le enseñó a preparar un rogel
-DETALLE17|Bart Johnson, recordado por interpretar al padre de Troy Bolton en la saga de Disney, compartió una tarde de cocina junto a la pastelera y sus familias
+NOTICIA17|Rita Moreno cumple 95 años: sus reflexiones sobre la vejez, sus proyectos y lo que desea par...
+DETALLE17|La legendaria actriz habló sobre el paso del tiempo y sus proyectos más allá de la edad
 FUENTE17|La Nacion
-NOTICIA18|Amazon prueba con robots en sus camionetas de reparto para acelerar la entrega de paquetes
-DETALLE18|La compañía comenzó a realizar pruebas a una pequeña escala en Austin, Texas; el desafío es lograr que las máquinas operen sin intervención humana
+NOTICIA18|Li Ping, experta en medicina china: “La siesta está buenísima, pero no es de dos horas, es d...
+DETALLE18|La especialista ahondó en diferentes temáticas que preocupan o influyen en el individuo moderno; al mismo tiempo destacó qué hábitos pueden mejorar nuestra rutina
 FUENTE18|La Nacion
-NOTICIA19|River Plate vs. Rosario Central, por la final del Torneo Clausura 2026: día, horario, TV y c...
-DETALLE19|El partido tendrá lugar este sábado en el estadio de La Plata con arbitraje de Leandro Rey Hilfer y se transmitirá en vivo por televisión y streaming
+NOTICIA19|La Biblioteca Pública de Nueva York compró el archivo de Isabel Allende, con borradores manu...
+DETALLE19|
 FUENTE19|La Nacion
-NOTICIA20|Los padres que mantienen una relación cercana con sus hijos adultos no siempre son los que m...
-DETALLE20|Mantener una relación cercana con los hijos cuando llegan a la adultez representa un desafío para muchos padres. Las responsabilidades, la independencia y los cambios de intereses pueden transformar la dinámica familiar.
+NOTICIA20|Crece por primera vez en 5 meses la venta de materiales para la construcción en noviembre
+DETALLE20|El indicador que reúne las ventas de empresas de ladrillos, cemento, cerámicas y otros insumos para el sector, saltó más de 12% tanto frente a octubre como contra el año pasado.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
