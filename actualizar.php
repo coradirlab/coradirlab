@@ -168,14 +168,111 @@ usort($noticias, function($a, $b) {
 $noticias = array_slice($noticias, 0, 20);
 
 // Construir archivo Ginga
-$contenido = "";
 
-$contenido .= "CANAL|CoradirLab TV\n";
-$contenido .= "CLIMA|18 C - Despejado - Viento 35 km/h SO\n";
+/* ==========================================
+   CORADIRLAB - CLIMA OPEN-METEO
+   Comodoro Rivadavia
+========================================== */
 
-$contenido .= "ACTUALIZADO|" . date('Y-m-d H:i:s') . "\n";
-$contenido .= "FUENTES_OK|" . $fuentesOK . "\n";
-$contenido .= "TOTAL_NOTICIAS|" . count($noticias) . "\n";
+// Conservar el ultimo clima guardado
+$climaTexto = "Clima no disponible";
+
+$ruta = __DIR__ . "/ginga.txt";
+
+if (file_exists($ruta)) {
+
+    $anterior = file_get_contents($ruta);
+
+    if (preg_match('/^CLIMA\|(.+)$/m', $anterior, $coincidencia)) {
+        $climaTexto = trim($coincidencia[1]);
+    }
+}
+
+// Consultar Open-Meteo
+$urlClima = 'https://api.open-meteo.com/v1/forecast?latitude=-45.864&longitude=-67.496&current=temperature_2m,relative_humidity_2m,precipitation,weather_code,wind_speed_10m,wind_direction_10m&timezone=America%2FArgentina%2FBuenos_Aires';
+
+$ch = curl_init();
+
+curl_setopt_array($ch, [
+    CURLOPT_URL => $urlClima,
+    CURLOPT_RETURNTRANSFER => true,
+    CURLOPT_CONNECTTIMEOUT => 10,
+    CURLOPT_TIMEOUT => 20,
+    CURLOPT_USERAGENT => 'CoradirLab/1.0'
+]);
+
+$respuestaClima = curl_exec($ch);
+$codigoClima = curl_getinfo($ch, CURLINFO_HTTP_CODE);
+
+curl_close($ch);
+
+if ($respuestaClima !== false && $codigoClima == 200) {
+
+    $datosClima = json_decode($respuestaClima, true);
+
+    if (isset($datosClima['current'])) {
+
+        $c = $datosClima['current'];
+
+        $temperatura = $c['temperature_2m'];
+        $codigoTiempo = $c['weather_code'];
+        $viento = $c['wind_speed_10m'];
+        $direccion = $c['wind_direction_10m'];
+
+        // Descripcion meteorologica
+        $descripciones = [
+            0 => "Despejado",
+            1 => "Mayormente despejado",
+            2 => "Parcialmente nublado",
+            3 => "Nublado",
+            45 => "Niebla",
+            48 => "Niebla",
+            51 => "Llovizna",
+            53 => "Llovizna",
+            55 => "Llovizna intensa",
+            56 => "Llovizna helada",
+            57 => "Llovizna helada",
+            61 => "Lluvia",
+            63 => "Lluvia moderada",
+            65 => "Lluvia intensa",
+            66 => "Lluvia helada",
+            67 => "Lluvia helada intensa",
+            71 => "Nevada",
+            73 => "Nieve moderada",
+            75 => "Nieve intensa",
+            77 => "Granizo de nieve",
+            80 => "Chubascos",
+            81 => "Chubascos moderados",
+            82 => "Chubascos intensos",
+            85 => "Chubascos de nieve",
+            86 => "Chubascos de nieve intensos",
+            95 => "Tormenta",
+            96 => "Tormenta con granizo",
+            99 => "Tormenta intensa con granizo"
+        ];
+
+        $descripcion = isset($descripciones[$codigoTiempo])
+            ? $descripciones[$codigoTiempo]
+            : "Tiempo variable";
+
+        // Direccion del viento
+        $puntosCardinales = [
+            "N", "NE", "E", "SE",
+            "S", "SO", "O", "NO"
+        ];
+
+        $indiceDireccion = (int) round($direccion / 45) % 8;
+        $direccionTexto = $puntosCardinales[$indiceDireccion];
+
+        // Construir texto para Ginga
+        $climaTexto =
+            $temperatura . " C - " .
+            $descripcion . " - Viento " .
+            $viento . " km/h " .
+            $direccionTexto;
+    }
+}
+
 
 // Generar titulares
 if (count($noticias) > 0) {
