@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 10:15:48
+ACTUALIZADO|2026-12-10 10:20:51
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Qué se sabe del estudiante de la UTN detenido por acceder a más de 1400 cuentas de correo el...
-DETALLE1|El acusado tiene 22 años y es investigado por presuntos delitos informáticos; el 98% de las cuentas vulneradas pertenecen a alumnas y la UNC dispuso un cambio obligatorio de contraseñas
+NOTICIA1|Los mensajes de despedida tras la muerte del empresario argentino en el temporal de Paraguay
+DETALLE1|Raúl Alfonso Constantino, de 62 años, falleció cuando un vidrio cayó sobre él, en el momento en que había ráfagas de viento que superaban los 100 kilómetros por hora
 FUENTE1|La Nacion
-NOTICIA2|Anses: cuándo cobro la jubilación de diciembre si mi DNI termina en 2, con aumento y aguinaldo
-DETALLE2|El organismo previsional paga las jubilaciones a los DNI terminados en 2 en fechas diferentes, según cobren el haber mínimo, superior o una pensión
+NOTICIA2|Murieron una monja y una niña de 9 años que habían salido de excursión al río con un grupo e...
+DETALLE2|Las víctimas habían viajado junto a un contingente religioso por el día a un merendero en la localidad de Anisacate cuando fueron sorprendidas por la tormenta
 FUENTE2|La Nacion
-NOTICIA3|Dejó la actuación en Buenos Aires, se reinventó en Nueva York y hoy brilla en un musical de ...
-DETALLE3|Stefania Bulbarella tiene 34 años y es la diseñadora de proyecciones de Wanted, una obra que desde el mes pasado llena el teatro en los Estados Unidos; en una charla con LA NACION repasa toda su carrera
+NOTICIA3|Julieta Prandi mostró el lugar seguro que encontró a dos meses de su separación de Emanuel O...
+DETALLE3|La modelo compartió en sus redes sociales las mejores postales de su día al aire libre y rodeada de caballos y dejó una reflexión
 FUENTE3|La Nacion
-NOTICIA4|Los mensajes de despedida tras la muerte del empresario argentino en el temporal de Paraguay
-DETALLE4|Raúl Alfonso Constantino, de 62 años, falleció cuando un vidrio cayó sobre él, en el momento en que había ráfagas de viento que superaban los 100 kilómetros por hora
+NOTICIA4|A qué hora de Argentina son los Game Awards 2026 y dónde ver en vivo
+DETALLE4|El show de premios de la industria de gaming tendrá lugar este jueves 10 de diciembre; GTA 6 el máximo favorito
 FUENTE4|La Nacion
-NOTICIA5|El error más común al armar el arbolito de Navidad y el truco para lograr la decoración perf...
-DETALLE5|Aunque parece una tarea sencilla, existe un orden recomendado para colocar los adornos y conseguir una decoración más armoniosa
+NOTICIA5|Dejó la actuación en Buenos Aires, se reinventó en Nueva York y hoy brilla en un musical de ...
+DETALLE5|Stefania Bulbarella tiene 34 años y es la diseñadora de proyecciones de Wanted, una obra que desde el mes pasado llena el teatro en los Estados Unidos; en una charla con LA NACION repasa toda su carrera
 FUENTE5|La Nacion
-NOTICIA6|Habló la hija de Leonardo Bertulazzi: “Mi padre no se fugó por motivos ideológicos sino prác...
-DETALLE6|Claudia tiene 52 años y vive en Génova con su pareja y su hija de casi 7 años; había visitado en la Argentina a su padre, exintegrante de las Brigas Rojas italianas
+NOTICIA6|Qué se sabe del estudiante de la UTN detenido por acceder a más de 1400 cuentas de correo el...
+DETALLE6|El acusado tiene 22 años y es investigado por presuntos delitos informáticos; el 98% de las cuentas vulneradas pertenecen a alumnas y la UNC dispuso un cambio obligatorio de contraseñas
 FUENTE6|La Nacion
-NOTICIA7|El Parlamento de Israel vota si Gadi Eisenkot se convierte en primer ministro y pone fin a l...
-DETALLE7|Los legisladores definirán esta tarde si el exjefe militar alcanza los votos para formar gobierno, aunque dependerá de una frágil y diversa coalición
+NOTICIA7|Anses: cuándo cobro la jubilación de diciembre si mi DNI termina en 2, con aumento y aguinaldo
+DETALLE7|El organismo previsional paga las jubilaciones a los DNI terminados en 2 en fechas diferentes, según cobren el haber mínimo, superior o una pensión
 FUENTE7|La Nacion
-NOTICIA8|Murieron una monja y una niña de 9 años que habían salido de excursión al río con un grupo e...
-DETALLE8|Las víctimas habían viajado junto a un contingente religioso por el día a un merendero en la localidad de Anisacate cuando fueron sorprendidas por la tormenta
+NOTICIA8|El error más común al armar el arbolito de Navidad y el truco para lograr la decoración perf...
+DETALLE8|Aunque parece una tarea sencilla, existe un orden recomendado para colocar los adornos y conseguir una decoración más armoniosa
 FUENTE8|La Nacion
-NOTICIA9|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE9|La divisa oficial se comercializa a $1650 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
+NOTICIA9|Habló la hija de Leonardo Bertulazzi: “Mi padre no se fugó por motivos ideológicos sino prác...
+DETALLE9|Claudia tiene 52 años y vive en Génova con su pareja y su hija de casi 7 años; había visitado en la Argentina a su padre, exintegrante de las Brigas Rojas italianas
 FUENTE9|La Nacion
-NOTICIA10|Árboles caídos y destrozos en la Ciudad tras las fuertes tormentas que afectaron al AMBA
-DETALLE10|Los vientos, que se exacerbaron durante la tarde y noche, provocaron daños en varios barrios porteños y del conurbano
+NOTICIA10|El Parlamento de Israel vota si Gadi Eisenkot se convierte en primer ministro y pone fin a l...
+DETALLE10|Los legisladores definirán esta tarde si el exjefe militar alcanza los votos para formar gobierno, aunque dependerá de una frágil y diversa coalición
 FUENTE10|La Nacion
-NOTICIA11|En ocho de los once meses de 2026, el precio de la carne vacuna subió menos que la inflación
-DETALLE11|Según un informe del Ipcva, la desaceleración se acentuó en el último tramo del año y, en noviembre, el valor promedio de los cortes registró incluso una baja del 0,3% respecto del mes anterior
+NOTICIA11|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE11|La divisa oficial se comercializa a $1650 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
 FUENTE11|La Nacion
-NOTICIA12|La Unión Europea logró un acuerdo para acelerar el traslado militar entre los Estados miembros
-DETALLE12|El pacto provisional aún debe recibir el respaldo del Consejo y del Parlamento, y unificará licencias, controles aduaneros y utilización de infraestructuras para operaciones dentro del bloque comunitario de defensa
-FUENTE12|Infobae Mundo
-NOTICIA13|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
-DETALLE13|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA12|Árboles caídos y destrozos en la Ciudad tras las fuertes tormentas que afectaron al AMBA
+DETALLE12|Los vientos, que se exacerbaron durante la tarde y noche, provocaron daños en varios barrios porteños y del conurbano
+FUENTE12|La Nacion
+NOTICIA13|En ocho de los once meses de 2026, el precio de la carne vacuna subió menos que la inflación
+DETALLE13|Según un informe del Ipcva, la desaceleración se acentuó en el último tramo del año y, en noviembre, el valor promedio de los cortes registró incluso una baja del 0,3% respecto del mes anterior
 FUENTE13|La Nacion
-NOTICIA14|Mimi Maura: de cómo es trabajar con su ex y tener a su hijo en su banda a su particular vers...
-DETALLE14|La artista puertorriqueña inicia una nueva etapa en su carrera de la mano de Bailaré, su álbum más reciente; este sábado lo presenta en Niceto Club
-FUENTE14|La Nacion
-NOTICIA15|Cirujana ortopédica, experta en longevidad: “Salga a caminar después de su comida más abunda...
-DETALLE15|Caminar después de comer reduce los picos de glucosa a partir de los 60 años. Qué recomienda una experta en longevidad y cuántos minutos alcanzan.
+NOTICIA14|La Unión Europea logró un acuerdo para acelerar el traslado militar entre los Estados miembros
+DETALLE14|El pacto provisional aún debe recibir el respaldo del Consejo y del Parlamento, y unificará licencias, controles aduaneros y utilización de infraestructuras para operaciones dentro del bloque comunitario de defensa
+FUENTE14|Infobae Mundo
+NOTICIA15|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE15|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE15|La Nacion
-NOTICIA16|Una palabra secreta, una comida familiar y la idea con la que un argentino conquistó Las Vegas
-DETALLE16|Matías Kreder y su equipo crearon en cuatro horas un juego para recuperar las conversaciones familiares y ganaron un hackaton por el que fueron premiados económicamente
+NOTICIA16|Mimi Maura: de cómo es trabajar con su ex y tener a su hijo en su banda a su particular vers...
+DETALLE16|La artista puertorriqueña inicia una nueva etapa en su carrera de la mano de Bailaré, su álbum más reciente; este sábado lo presenta en Niceto Club
 FUENTE16|La Nacion
-NOTICIA17|La guerra de los siete minutos: el Reino Unido podría quedar paralizado antes de que su Gobi...
-DETALLE17|Anthony Reeves, alto funcionario del Ministerio de Defensa británico describió un escenario donde energía, banca y transporte colapsan casi al mismo tiempo. La amenaza no busca destruir, sino inmovilizar
-FUENTE17|Infobae Mundo
-NOTICIA18|Develan la charla de alta tensión entre Oscar Piastri y su ingeniero en el cierre del Gran P...
-DETALLE18|El australiano perdió el control mientras luchaba por proteger su primer puesto; en el final, Max Verstappen lo relegó al segundo lugar y el de McLaren estalló contra su equipo
+NOTICIA17|Cirujana ortopédica, experta en longevidad: “Salga a caminar después de su comida más abunda...
+DETALLE17|Caminar después de comer reduce los picos de glucosa a partir de los 60 años. Qué recomienda una experta en longevidad y cuántos minutos alcanzan.
+FUENTE17|La Nacion
+NOTICIA18|Una palabra secreta, una comida familiar y la idea con la que un argentino conquistó Las Vegas
+DETALLE18|Matías Kreder y su equipo crearon en cuatro horas un juego para recuperar las conversaciones familiares y ganaron un hackaton por el que fueron premiados económicamente
 FUENTE18|La Nacion
-NOTICIA19|Patricia Bullrich convocó a los rectores antes del tratamiento en comisión del Presupuesto
-DETALLE19|La senadora llamó al titular del Consejo Interuniversitario Nacional (CIN), Franco Bartolacci, y al titular de la Universidad Nacional de San Martín, Carlos Greco, para “revisar” la propuesta que hizo ayer el Gobierno
-FUENTE19|La Nacion
-NOTICIA20|En qué canal pasan España vs. Senegal y Francia vs. Italia, por las semifinales del Mundial ...
-DETALLE20|Los partidos se disputan este jueves en diferentes canchas del Complejo Aspire Zone de Doha, Qatar; los ganadores competirán por el título tres días después
+NOTICIA19|La guerra de los siete minutos: el Reino Unido podría quedar paralizado antes de que su Gobi...
+DETALLE19|Anthony Reeves, alto funcionario del Ministerio de Defensa británico describió un escenario donde energía, banca y transporte colapsan casi al mismo tiempo. La amenaza no busca destruir, sino inmovilizar
+FUENTE19|Infobae Mundo
+NOTICIA20|Develan la charla de alta tensión entre Oscar Piastri y su ingeniero en el cierre del Gran P...
+DETALLE20|El australiano perdió el control mientras luchaba por proteger su primer puesto; en el final, Max Verstappen lo relegó al segundo lugar y el de McLaren estalló contra su equipo
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
