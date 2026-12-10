@@ -1,19 +1,19 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-09 22:20:47
+ACTUALIZADO|2026-12-09 22:25:35
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Qué decía la placa de ingreso al Banco Central que Milei y sus ministros tiraron abajo
-DETALLE1|El Presidente se mostró exultante tras la remoción del letrero que había sido modificado por el kirchnerismo; “Hoy le estamos poniendo un cepo a la decadencia”, expresó
+NOTICIA1|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
+DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Las lecciones de El Principito sobre el amor propio y las emociones que siguen vigentes
-DETALLE2|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA2|Qué decía la placa de ingreso al Banco Central que Milei y sus ministros tiraron abajo
+DETALLE2|El Presidente se mostró exultante tras la remoción del letrero que había sido modificado por el kirchnerismo; “Hoy le estamos poniendo un cepo a la decadencia”, expresó
 FUENTE2|La Nacion
-NOTICIA3|El origen y el significado de “Pienso, luego existo”, la célebre frase de Descartes
-DETALLE3|El filósofo analizó el vínculo entre el pensamiento y la vida cotidiana y sostuvo que cuestionar la realidad permite alcanzar una forma superior de libertad
+NOTICIA3|Las lecciones de El Principito sobre el amor propio y las emociones que siguen vigentes
+DETALLE3|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE3|La Nacion
-NOTICIA4|Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la p...
-DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA4|El origen y el significado de “Pienso, luego existo”, la célebre frase de Descartes
+DETALLE4|El filósofo analizó el vínculo entre el pensamiento y la vida cotidiana y sostuvo que cuestionar la realidad permite alcanzar una forma superior de libertad
 FUENTE4|La Nacion
 NOTICIA5|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
 DETALLE5|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
