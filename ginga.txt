@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 01:40:45
+ACTUALIZADO|2026-12-10 01:45:44
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Europa vive un auge de su industria aeroespacial y de defensa en medio del temor de un avanc...
@@ -51,14 +51,14 @@ FUENTE15|La Nacion
 NOTICIA16|Pastera en Ituzaingó: más dudas que certezas
 DETALLE16|El martes próximo se debatirá sobre el posible impacto ambiental de un proyecto de planta de celulosa. En el estudio publicado no se evalúan sus efectos directos sobre el río Paraná y no se incluyen consultas con Paraguay, con quien se comparte el río. Tampoco qué efectos ambientales tendrá producir la madera necesa...
 FUENTE16|La Nacion
-NOTICIA17|Pobreza: el problema es la intolerancia de Milei, no la medición de la UCA
-DETALLE17|¿Lo que molesta al Presidente es la verdad? ¿o es una medición prestigiosa que expone las dudas del éxito de su gestión?
+NOTICIA17|Impresentable
+DETALLE17|
 FUENTE17|La Nacion
-NOTICIA18|Malvinas: la soberanía también se defiende gobernando el océano
-DETALLE18|La Argentina necesita asumirse plenamente como una nación marítima, lo cual conlleva derechos y obligaciones. Esa doble dimensión resulta indispensable para evaluar nuestra actuación internacional respecto de las islas.
+NOTICIA18|Pobreza: el problema es la intolerancia de Milei, no la medición de la UCA
+DETALLE18|¿Lo que molesta al Presidente es la verdad? ¿o es una medición prestigiosa que expone las dudas del éxito de su gestión?
 FUENTE18|La Nacion
-NOTICIA19|Impresentable
-DETALLE19|
+NOTICIA19|Malvinas: la soberanía también se defiende gobernando el océano
+DETALLE19|La Argentina necesita asumirse plenamente como una nación marítima, lo cual conlleva derechos y obligaciones. Esa doble dimensión resulta indispensable para evaluar nuestra actuación internacional respecto de las islas.
 FUENTE19|La Nacion
 NOTICIA20|A los 17 años, cuando su familia no llegaba a fin de mes, escribió un mail para pedir una be...
 DETALLE20|Martín Espeleta, hijo de una empleada doméstica, pudo estudiar gracias al apoyo económico de dos fundaciones; en un texto escrito por él, habla de las oportunidades que cambiaron su vida
