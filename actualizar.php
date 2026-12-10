@@ -273,6 +273,14 @@ if ($respuestaClima !== false && $codigoClima == 200) {
     }
 }
 
+$contenido = "";
+
+$contenido .= "CANAL|CoradirLab TV\n";
+$contenido .= "CLIMA|" . $climaTexto . "\n";
+
+$contenido .= "ACTUALIZADO|" . date('Y-m-d H:i:s') . "\n";
+$contenido .= "FUENTES_OK|" . $fuentesOK . "\n";
+$contenido .= "TOTAL_NOTICIAS|" . count($noticias) . "\n";
 
 // Generar titulares
 if (count($noticias) > 0) {
