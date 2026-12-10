@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.2 C - Llovizna - Viento 14.3 km/h E
-ACTUALIZADO|2026-12-10 14:40:47
+CLIMA|16 C - Llovizna - Viento 14.7 km/h E
+ACTUALIZADO|2026-12-10 14:45:48
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Intervinieron el PAMI de Santa Cruz tras la muerte de Maximiliano Kruger, investigado por co...
-DETALLE1|El funcionario cayó desde un balcón de un sexto piso; el miércoles la Justicia allanó la sede del organismo y le secuestró el celular
+DETALLE1|El funcionario de 30 años cayó desde un balcón de un sexto piso; el miércoles, la Justicia allanó la sede del organismo y secuestró el celular de la víctima
 FUENTE1|La Nacion
-NOTICIA2|España eliminó a Senegal por penales y va por el Mundial Sub 17, otro capítulo de su dominio...
-DETALLE2|El conjunto europeo igualó 0-0 y se impuso por 4-2 en la definición, con el mismo arquero que fue verdugo de la Argentina
+NOTICIA2|“Una hermosa lluvia”: el agua llegó en un momento clave para los maíces y permitirán acelera...
+DETALLE2|Con acumulados que en algunas localidades superaron los 80 milímetros, las precipitaciones ayudarán a recomponer las reservas de agua en los suelos; en cambio, podrían demorar el avance de la cosecha de trigo
 FUENTE2|La Nacion
-NOTICIA3|La TV dice adiós: cuándo son los últimos programas de Andy Kusnetzoff, Mario Pergolini y Mir...
-DETALLE3|A un mes del final del año, muchos ciclos se preparan para cerrar sus propuestas; además, esta noche en el ciclo de Otro día perdido estará Lali Espósito
+NOTICIA3|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE4|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
-FUENTE4|La Nacion
-NOTICIA5|¿Es feriado? Cuándo cae Reyes en la Argentina 2027
-DETALLE5|La celebración religiosa e infantil tiene su fecha en los primeros días de enero; qué dice el calendario oficial de feriados al respecto
+NOTICIA4|Qué es el virus Nipah: el brote en India ya dejó al menos cinco muertes
+DETALLE4|La infección se transmite de los animales a los seres humanos y también puede propagarse a través de alimentos contaminados o por contacto estrecho con personas infectadas
+FUENTE4|Infobae Mundo
+NOTICIA5|Hackeo masivo en Texas: qué se sabe del ataque con IA a sistemas de desempleo y cómo afecta ...
+DETALLE5|Hackeo masivo en Texas: qué se sabe del ataque con IA que afectó los sistemas de desempleo, dejó portales fuera de servicio y complicó los trámites de los beneficiarios
 FUENTE5|La Nacion
-NOTICIA6|La Fórmula 1 anunció su calendario 2027 con los horarios y los días de todos los Grandes Pre...
-DETALLE6|El Gran Circo programó 34 carreras con 10 sprint; luego de los tests de puesta a punto, la temporada iniciará en Bahréin con la competencia del 14 de marzo
+NOTICIA6|El Parlamento de Israel vota si Gadi Eisenkot se convierte en primer ministro y pone fin a l...
+DETALLE6|Los legisladores definirán esta tarde si el exjefe militar alcanza los votos para formar gobierno, aunque dependerá de una frágil y diversa coalición
 FUENTE6|La Nacion
-NOTICIA7|Danny Pardo, el actor argentino que se luce con el personaje de un simpático cubano en el GT...
-DETALLE7|El intérprete, que vive en los Estados Unidos desde 2001, le cuenta a LA NACION cómo es ponerle la voz a uno de los personajes que nutren el universo del popular videojuego, en un ambiente de absoluta confidencialidad
+NOTICIA7|Cómo podría cambiar el trabajo en la Argentina en la próxima década
+DETALLE7|Un estudio analiza cómo podría cambiar el mercado laboral argentino en los próximos diez años
 FUENTE7|La Nacion
-NOTICIA8|Detuvieron a cuatro comisarios de la bonaerense por quedarse con el dinero de las horas extr...
-DETALLE8|Se trata de una investigación que se inició tras una denuncia anónima
-FUENTE8|La Nacion
-NOTICIA9|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
-DETALLE9|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA8|Eisenkot presentó su gobierno en el Parlamento israelí: “Abrimos un nuevo capítulo”
+DETALLE8|El primer ministro designado prometió cerrar “el capítulo de la discordia”, crear una comisión estatal sobre el ataque de Hamas de 2023 y reclutar más soldados. Habló interrumpido por diputados de Netanyahu, algunos de los cuales fueron expulsados del recinto
+FUENTE8|Infobae Mundo
+NOTICIA9|La IA es más persuasiva que los humanos y genera cada vez más dependencia, según un estudio
+DETALLE9|Un estudio de 2 años en el que participaron 80.000 personas encontró que la capacidad de la IA de presentar datos como contrastables le da gran influencia a sus argumentos, pero con un límite notable en su precisión
 FUENTE9|La Nacion
-NOTICIA10|Mauricio Macri dijo que el acuerdo electoral con La Libertad Avanza está en “stand by”
-DETALLE10|Destacó las “buenas conversaciones” entre Pro y el Gobierno, y adelantó que la definición llegará entre marzo y abril de 2027; anticipó que incluirán en la mesa de negociación las candidaturas para la ciudad
+NOTICIA10|España eliminó a Senegal por penales y va por el Mundial Sub 17, otro capítulo de su dominio...
+DETALLE10|El conjunto europeo igualó 0-0 y se impuso por 4-2 en la definición, con el mismo arquero que fue verdugo de la Argentina; el domingo, la final ante Italia en Doha
 FUENTE10|La Nacion
-NOTICIA11|Cuánto cuesta renovar el arbolito de Navidad en 2026: precios de luces, adornos y trucos par...
-DETALLE11|La decoración navideña vuelve a ocupar un lugar central en los hogares, pero los aumentos obligan a mirar el bolsillo. Cuáles son las mejores opciones para gastar menos.
-FUENTE11|Clarin
-NOTICIA12|Sigue la sangría en Racing pero ya tiene fecha el "Día G": Milito limpia a otro histórico y ...
-DETALLE12|Tras las salidas de Sebastián Saja, Javier Wainer y Franco Zuculini, la dirigencia encabezada por Diego Milito encara una profunda reestructuración institucional.Guillermo y Gustavo Barros Schelotto asumirán la conducción técnica con un contrato hasta 2029.
-FUENTE12|Clarin
-NOTICIA13|Entra en vigor en Colorado una nueva normativa: qué equipos de jardinería a gasolina deberán...
-DETALLE13|Abarcan a las empresas que ofrecen este servicio en dos regiones del estado.Es parte de la transición hacia el uso de herramientas eléctricas.
-FUENTE13|Clarin
-NOTICIA14|Amazon desafía a Nvidia: cómo son los chips con los que busca cambiar las reglas del negocio...
-DETALLE14|El gigante del comercio electrónico presentó nuevos desarrollos de su familia de procesadores Trainium.Su estrategia apunta a reducir los costos y acelerar la generación de respuestas de los modelos de IA.Qué ventajas tiene su tecnología y en qué aspectos sigue por detrás del líder del mercado.
-FUENTE14|Clarin
-NOTICIA15|Calendario escolar: cuándo empiezan las clases en Mendoza 2027
-DETALLE15|Se confirmó el ciclo lectivo con las fechas de inicio, vacaciones de invierno y el cierre de las clases; los detalles, a continuación
+NOTICIA11|La Justicia designó como interventor del gremio de los ruralistas a un funcionario de la Sec...
+DETALLE11|Gastón Alejandro Martín fue ubicado a través de un fallo como delegado normalizador de la Uatre; hasta la designación, se desempeñaba bajo las órbita de Julio Cordero, que en 2025 había pedido intervenir el sindicato
+FUENTE11|La Nacion
+NOTICIA12|La TV dice adiós: cuándo son los últimos programas de Andy Kusnetzoff, Mario Pergolini y Mir...
+DETALLE12|A un mes del final del año, muchos ciclos se preparan para cerrar sus propuestas; además, esta noche en el ciclo de Otro día perdido estará Lali Espósito
+FUENTE12|La Nacion
+NOTICIA13|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE13|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
+FUENTE13|La Nacion
+NOTICIA14|¿Es feriado? Cuándo cae Reyes en la Argentina 2027
+DETALLE14|La celebración religiosa e infantil tiene su fecha en los primeros días de enero; qué dice el calendario oficial de feriados al respecto
+FUENTE14|La Nacion
+NOTICIA15|La Fórmula 1 anunció su calendario 2027 con los horarios y los días de todos los Grandes Pre...
+DETALLE15|El Gran Circo programó 34 carreras con 10 sprint; luego de los tests de puesta a punto, la temporada iniciará en Bahréin con la competencia del 14 de marzo
 FUENTE15|La Nacion
-NOTICIA16|Con la presencia de Karina Milei y los Menem, la Corte les tomó juramento a los nuevos miemb...
-DETALLE16|Legisladores de La Libertad Avanza, Unión por la Patria, la UCR y Provincias Unidas comenzaron su mandato en el organismo que selecciona y controla a los jueces nacionales y federales
+NOTICIA16|Danny Pardo, el actor argentino que se luce con el personaje de un simpático cubano en el GT...
+DETALLE16|El intérprete, que vive en los Estados Unidos desde 2001, le cuenta a LA NACION cómo es ponerle la voz a uno de los personajes que nutren el universo del popular videojuego, en un ambiente de absoluta confidencialidad
 FUENTE16|La Nacion
-NOTICIA17|Adiós al ICE: liberan a la niña de 7 años que le escribió a Trump desde un centro de detenci...
-DETALLE17|El caso de una madre venezolana y su hija, residentes de Nueva Orleans, que pasaron más de seis semanas detenidas en un centro de Texas.El pedido de la nena: un dibujo de su familia separada, se hizo viral en redes y despertó indignación.
-FUENTE17|Clarin
-NOTICIA18|El pueblo de Tucumán con cascadas, montañas y vestigios arqueológicos de más de 2.000 años n...
-DETALLE18|Este destino se destaca por sus antiguos monolitos de piedra, sus artesanías y sus construcciones históricas.Además, en esta localidad se llevan a cabo celebraciones populares como la Fiesta Nacional del Queso o la Fiesta Provincial del Yerbiao.
-FUENTE18|Clarin
-NOTICIA19|Dolor lumbar: qué es, por qué ocurre con más frecuencia de la que pensamos y cómo mejorarlo
-DETALLE19|Jorge Tartaglione, médico cardiólogo, abordó en LN+ las causas y los hábitos asociados a esta molestia; qué medidas pueden aliviarla y cuáles son las señales que requieren una consulta urgente
-FUENTE19|La Nacion
-NOTICIA20|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
-DETALLE20|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
-FUENTE20|La Nacion
+NOTICIA17|Detuvieron a cuatro comisarios de la bonaerense por quedarse con el dinero de las horas extr...
+DETALLE17|Se trata de una investigación que se inició tras una denuncia anónima
+FUENTE17|La Nacion
+NOTICIA18|Mauricio Macri dijo que el acuerdo electoral con La Libertad Avanza está en “stand by”
+DETALLE18|Destacó las “buenas conversaciones” entre Pro y el Gobierno, y adelantó que la definición llegará entre marzo y abril de 2027; anticipó que incluirán en la mesa de negociación las candidaturas para la ciudad
+FUENTE18|La Nacion
+NOTICIA19|Cuánto cuesta renovar el arbolito de Navidad en 2026: precios de luces, adornos y trucos par...
+DETALLE19|La decoración navideña vuelve a ocupar un lugar central en los hogares, pero los aumentos obligan a mirar el bolsillo. Cuáles son las mejores opciones para gastar menos.
+FUENTE19|Clarin
+NOTICIA20|Sigue la sangría en Racing pero ya tiene fecha el "Día G": Milito limpia a otro histórico y ...
+DETALLE20|Tras las salidas de Sebastián Saja, Javier Wainer y Franco Zuculini, la dirigencia encabezada por Diego Milito encara una profunda reestructuración institucional.Guillermo y Gustavo Barros Schelotto asumirán la conducción técnica con un contrato hasta 2029.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
