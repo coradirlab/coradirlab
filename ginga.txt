@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18 C - Despejado - Viento 35 km/h SO
-ACTUALIZADO|2026-12-10 10:55:36
+ACTUALIZADO|2026-12-10 11:01:22
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE1|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
-FUENTE1|La Nacion
-NOTICIA2|Carlos Gutiérrez, veterinario: “Cuando un gato se acerca con la cola levantada, eso es un si...
-DETALLE2|A través de pequeños gestos cotidianos, los felinos transmiten mensajes que muchas veces pasan desapercibidos para sus dueños
+NOTICIA1|Brote de virus Nipah en India: cinco muertos y casi 700 personas aisladas
+DETALLE1|Los análisis sitúan el origen del foco en una reunión en noviembre, donde los asistentes consumieron “toddy” contaminado por exposiciones a saliva y orina de murciélagos frugívoros, reservorios naturales del patógeno
+FUENTE1|Infobae Mundo
+NOTICIA2|Julieta Prandi mostró el lugar seguro que encontró a dos meses de su separación de Emanuel O...
+DETALLE2|La modelo compartió en sus redes sociales las mejores postales de su día al aire libre y rodeada de caballos y dejó una reflexión
 FUENTE2|La Nacion
-NOTICIA3|Paritaria de empleo doméstico: cuánto cobran los supervisores en diciembre de 2026 con el au...
-DETALLE3|La primera categoría de trabajadores del sector tiene un incremento salarial del 1,6%; cuándo se cobra el aguinaldo
+NOTICIA3|Árboles caídos y destrozos en la Ciudad tras las fuertes tormentas que afectaron al AMBA
+DETALLE3|Los vientos, que se exacerbaron durante la tarde y noche, provocaron daños en varios barrios porteños y del conurbano
 FUENTE3|La Nacion
-NOTICIA4|Santiago Espíndola y otras figuras nacidas en River: ni campeones del mundo ni el derroche d...
-DETALLE4|La resurrección del equipo millonario está basada en protagonistas que surgieron de sus divisiones menores, desde el joven número 5
+NOTICIA4|Patricia Bullrich convocó a los rectores por los fondos a las universidades, pero el acuerdo...
+DETALLE4|La senadora llamó al titular del Consejo Interuniversitario Nacional (CIN), Franco Bartolacci, y al titular de la Universidad Nacional de San Martín, Carlos Greco, para revisar la propuesta que hizo ayer el Gobierno
 FUENTE4|La Nacion
-NOTICIA5|Un auto chocó contra una garita de una estación de servicio YPF en pleno Palermo
-DETALLE5|Ocurrió en la sucursal de Godoy Cruz al 3111, entre las calles Sinclair y Demaría
+NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE5|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675
 FUENTE5|La Nacion
-NOTICIA6|Qué se sabe de la trágica excursión en Córdoba donde murieron una monja y una niña de 9 años...
-DETALLE6|El fenómeno sorprendió a un contingente religioso que realizaba una salida con niñas en la localidad de Anisacate; los cuerpos fueron encontrados este jueves y otras 11 menores recibieron asistencia sanitaria
+NOTICIA6|Carlos Gutiérrez, veterinario: “Cuando un gato se acerca con la cola levantada, eso es un si...
+DETALLE6|A través de pequeños gestos cotidianos, los felinos transmiten mensajes que muchas veces pasan desapercibidos para sus dueños
 FUENTE6|La Nacion
-NOTICIA7|La NASA y la Agencia Espacial Italiana firman un acuerdo clave para construir un módulo que ...
-DETALLE7|El acuerdo prevé desarrollar una estructura presurizada en Turín, donde los astronautas podrán vivir hasta 30 días
+NOTICIA7|Paritaria de empleo doméstico: cuánto cobran los supervisores en diciembre de 2026 con el au...
+DETALLE7|La primera categoría de trabajadores del sector tiene un incremento salarial del 1,6%; cuándo se cobra el aguinaldo
 FUENTE7|La Nacion
-NOTICIA8|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
-DETALLE8|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA8|Santiago Espíndola y otras figuras nacidas en River: ni campeones del mundo ni el derroche d...
+DETALLE8|La resurrección del equipo millonario está basada en protagonistas que surgieron de sus divisiones menores, desde el joven número 5
 FUENTE8|La Nacion
-NOTICIA9|Salió de una fiesta, robó una ambulancia, manejó alcoholizado y chocó contra un árbol en Cór...
-DETALLE9|El hombre se llevó el vehículo del Hospital Municipal de La Paz, que tenía las llaves colocadas y la puerta sin seguro; quedó detenido
+NOTICIA9|Un auto chocó contra una garita de una estación de servicio YPF en pleno Palermo
+DETALLE9|Ocurrió en la sucursal de Godoy Cruz al 3111, entre las calles Sinclair y Demaría
 FUENTE9|La Nacion
-NOTICIA10|Festival de Doma y Folklore de Jesús María 2027: así es la grilla completa del tradicional e...
-DETALLE10|El evento se celebrará del 7 al 17 de enero en la ciudad de Jesús María; quiénes son los artistas convocados
+NOTICIA10|Qué se sabe de la trágica excursión en Córdoba donde murieron una monja y una niña de 9 años...
+DETALLE10|El fenómeno sorprendió a un contingente religioso que realizaba una salida con niñas en la localidad de Anisacate; los cuerpos fueron encontrados este jueves y otras 11 menores recibieron asistencia sanitaria
 FUENTE10|La Nacion
-NOTICIA11|Trasladaron a 350 presos de las alcaidías y comisarías porteñas al nuevo penal de Marcos Paz
-DETALLE11|La semana próxima será enviada una cantidad similar de reclusos
+NOTICIA11|La NASA y la Agencia Espacial Italiana firman un acuerdo clave para construir un módulo que ...
+DETALLE11|El acuerdo prevé desarrollar una estructura presurizada en Turín, donde los astronautas podrán vivir hasta 30 días
 FUENTE11|La Nacion
-NOTICIA12|Los mensajes de despedida tras la muerte del empresario argentino en el temporal de Paraguay
-DETALLE12|Raúl Alfonso Constantino, de 62 años, falleció cuando un vidrio cayó sobre él, en el momento en que había ráfagas de viento que superaban los 100 kilómetros por hora
+NOTICIA12|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
+DETALLE12|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE12|La Nacion
-NOTICIA13|Qué se sabe del estudiante de la UTN detenido por acceder a más de 1400 cuentas de correo el...
-DETALLE13|El acusado tiene 22 años y es investigado por presuntos delitos informáticos; el 98% de las cuentas vulneradas pertenecen a alumnas y la UNC dispuso un cambio obligatorio de contraseñas
+NOTICIA13|Salió de una fiesta, robó una ambulancia, manejó alcoholizado y chocó contra un árbol en Cór...
+DETALLE13|El hombre se llevó el vehículo del Hospital Municipal de La Paz, que tenía las llaves colocadas y la puerta sin seguro; quedó detenido
 FUENTE13|La Nacion
-NOTICIA14|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
-DETALLE14|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA14|Festival de Doma y Folklore de Jesús María 2027: así es la grilla completa del tradicional e...
+DETALLE14|El evento se celebrará del 7 al 17 de enero en la ciudad de Jesús María; quiénes son los artistas convocados
 FUENTE14|La Nacion
-NOTICIA15|Últimos días para acceder a un reintegro de hasta $150.000 para viajar a Salta
-DETALLE15|Hasta el domingo 13 de diciembre se pueden contratar alojamientos, paquetes y excursiones con PreSalta; el programa devuelve el 50% de las compras en crédito para usar durante el verano
+NOTICIA15|Trasladaron a 350 presos de las alcaidías y comisarías porteñas al nuevo penal de Marcos Paz
+DETALLE15|La semana próxima será enviada una cantidad similar de reclusos
 FUENTE15|La Nacion
-NOTICIA16|El robo de 800 kilos de cocaína y la caída de Gafas, el capo narco detrás del sicario que ma...
-DETALLE16|Matías Omar Ferreira Abilleira, un uruguayo de 40 años, está acusado de ser el autor intelectual de los homicidios de dos integrantes de su organización criminal
+NOTICIA16|Los mensajes de despedida tras la muerte del empresario argentino en el temporal de Paraguay
+DETALLE16|Raúl Alfonso Constantino, de 62 años, falleció cuando un vidrio cayó sobre él, en el momento en que había ráfagas de viento que superaban los 100 kilómetros por hora
 FUENTE16|La Nacion
-NOTICIA17|“No puedo culpar a los chinos”: Lamelas volvió a respaldar a Milei ante empresarios industri...
-DETALLE17|El embajador de Estados Unidos aseguró que Trump, Rubio y Vance apoyan “100%” al gobierno argentino; Ternium advirtió que los recursos naturales no alcanzan para generar empleo
+NOTICIA17|Qué se sabe del estudiante de la UTN detenido por acceder a más de 1400 cuentas de correo el...
+DETALLE17|El acusado tiene 22 años y es investigado por presuntos delitos informáticos; el 98% de las cuentas vulneradas pertenecen a alumnas y la UNC dispuso un cambio obligatorio de contraseñas
 FUENTE17|La Nacion
-NOTICIA18|Boca después del Consejo de Fútbol: el poder de Riquelme y Arruabarrena y el rol de los exin...
-DETALLE18|El presidente y el técnico avanzan en el armado del plantel; el grupo de asesores se disolvió en 2025, aunque sus exintegrantes siguen ligados al club
+NOTICIA18|Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatari...
+DETALLE18|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE18|La Nacion
-NOTICIA19|Adiós al ICE: partidarios de Trump unen esfuerzos para liberar a un hombre de El Salvador de...
-DETALLE19|El caso generó una inusual alianza entre republicanos y demócratas en una pequeña comunidad rural.
-FUENTE19|Clarin
-NOTICIA20|El régimen de Corea del Norte disparó varios misiles de corto alcance por segundo día consec...
-DETALLE20|El Estado Mayor surcoreano informó que los proyectiles partieron desde la zona capitalina hacia las aguas orientales y que las fuerzas armadas reforzaron su vigilancia tras la nueva prueba militar
-FUENTE20|Infobae Mundo
+NOTICIA19|Últimos días para acceder a un reintegro de hasta $150.000 para viajar a Salta
+DETALLE19|Hasta el domingo 13 de diciembre se pueden contratar alojamientos, paquetes y excursiones con PreSalta; el programa devuelve el 50% de las compras en crédito para usar durante el verano
+FUENTE19|La Nacion
+NOTICIA20|El robo de 800 kilos de cocaína y la caída de Gafas, el capo narco detrás del sicario que ma...
+DETALLE20|Matías Omar Ferreira Abilleira, un uruguayo de 40 años, está acusado de ser el autor intelectual de los homicidios de dos integrantes de su organización criminal
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
