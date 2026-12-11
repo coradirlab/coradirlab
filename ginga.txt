@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|17 C - Llovizna - Viento 16.1 km/h NE
-ACTUALIZADO|2026-12-11 14:01:24
+ACTUALIZADO|2026-12-11 14:07:45
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Recambio en la UBA: un dirigente radical que se enfrentó con el Gobierno fue electo como nue...
-DETALLE1|Con el respaldo mayoritario de los espacios reformistas, el actual vicerrector, Emilio Yacobitti, fue electo para suceder a Ricardo Gelpi
+NOTICIA1|Recambio en la UBA: Emilio Yacobitti fue electo como nuevo rector
+DETALLE1|Con el respaldo mayoritario de los espacios reformistas, el actual vicerrector y dirigente radical fue electo para suceder a Ricardo Gelpi
 FUENTE1|La Nacion
-NOTICIA2|Javier Milei y sus medidas, en vivo: “Ganamos la batalla cultural”, dijo el Presidente en Ma...
-DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, de las reacciones de la oposición y de las declaraciones de los funcionarios
+NOTICIA2|Qué se sabe sobre el consumo de café y sus posibles riesgos para la salud cardiovascular
+DETALLE2|Jorge Tartaglione explicó en LN+ cómo se relaciona el consumo de esta bebida con las arritmias y las enfermedades cardíacas; qué cantidad aconsejó y por qué destacó la importancia del filtrado
 FUENTE2|La Nacion
-NOTICIA3|Cuánto hay que ganar para ser de “clase media” en la Ciudad de Buenos Aires
-DETALLE3|El ingreso mínimo que necesitó una familia tipo en noviembre aumentó apenas $3.134,74 en un mes y se ubicó por debajo de la inflación general, según el Instituto de Estadística y Censos porteño
+NOTICIA3|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
+DETALLE3|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
 FUENTE3|La Nacion
-NOTICIA4|A qué hora llegan las lluvias a Buenos Aires hoy, según el SMN
-DETALLE4|El pronóstico contempla precipitaciones durante la mañana y la tarde de este viernes; cómo seguirá el tiempo el fin de semana y cuándo aparece una nueva posibilidad de lluvias
+NOTICIA4|Javier Milei y sus medidas, en vivo: “Ganamos la batalla cultural”, dijo el Presidente en Ma...
+DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, de las reacciones de la oposición y de las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
-DETALLE5|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
+NOTICIA5|Cuánto hay que ganar para ser de “clase media” en la Ciudad de Buenos Aires
+DETALLE5|El ingreso mínimo que necesitó una familia tipo en noviembre aumentó apenas $3.134,74 en un mes y se ubicó por debajo de la inflación general, según el Instituto de Estadística y Censos porteño
 FUENTE5|La Nacion
-NOTICIA6|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE6|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA6|A qué hora llegan las lluvias a Buenos Aires hoy, según el SMN
+DETALLE6|El pronóstico contempla precipitaciones durante la mañana y la tarde de este viernes; cómo seguirá el tiempo el fin de semana y cuándo aparece una nueva posibilidad de lluvias
 FUENTE6|La Nacion
-NOTICIA7|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
-DETALLE7|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
+NOTICIA7|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE7|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE7|La Nacion
-NOTICIA8|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
-DETALLE8|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA8|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
+DETALLE8|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
 FUENTE8|La Nacion
-NOTICIA9|Darío Sztajnszrajber explica en detalle para qué sirve la filosofía en la vida cotidiana más...
-DETALLE9|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA9|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
+DETALLE9|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE9|La Nacion
-NOTICIA10|Durante su visita a Mar del Plata, Milei fustigó al peronismo y enfrentó una protesta social
-DETALLE10|El Presidente encabezó la inauguración del Centro de Formación Capital Humano-Unzué y criticó al kirchnerismo por el manejo de la política social; hubo incidentes en la previa del acto
+NOTICIA10|Darío Sztajnszrajber explica en detalle para qué sirve la filosofía en la vida cotidiana más...
+DETALLE10|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE10|La Nacion
-NOTICIA11|Wallis Simpson, la mujer que desafió a la Corona y por la que un rey abdicó a su trono
-DETALLE11|Hace 90 años, el rey Eduardo VIII renunció al trono británico para casarse con una mujer norteamericana dos veces divorciada
+NOTICIA11|Durante su visita a Mar del Plata, Milei fustigó al peronismo y enfrentó una protesta social
+DETALLE11|El Presidente encabezó la inauguración del Centro de Formación Capital Humano-Unzué y criticó al kirchnerismo por el manejo de la política social; hubo incidentes en la previa del acto
 FUENTE11|La Nacion
-NOTICIA12|Pan dulce de los Bares Notables: cuándo y dónde participar de las degustaciones gratuitas en...
-DETALLE12|La Casa de la Cultura reúne a referentes de emblemáticos establecimientos gastronómicos de la Ciudad en un ciclo que combina relatos, anécdotas y degustaciones; quedan dos encuentros en diciembre
+NOTICIA12|Wallis Simpson, la mujer que desafió a la Corona y por la que un rey abdicó a su trono
+DETALLE12|Hace 90 años, el rey Eduardo VIII renunció al trono británico para casarse con una mujer norteamericana dos veces divorciada
 FUENTE12|La Nacion
-NOTICIA13|Homenaje: una calle lindera a los tribunales de Comodoro Py fue nombrada “Fiscal Alberto Nis...
-DETALLE13|La ceremonia contó con la presencia de una de sus hijas, su madre y jueces y fiscales federales
+NOTICIA13|Pan dulce de los Bares Notables: cuándo y dónde participar de las degustaciones gratuitas en...
+DETALLE13|La Casa de la Cultura reúne a referentes de emblemáticos establecimientos gastronómicos de la Ciudad en un ciclo que combina relatos, anécdotas y degustaciones; quedan dos encuentros en diciembre
 FUENTE13|La Nacion
-NOTICIA14|La reacción de la novia de Agustín “Soy Rada” Aristarán al video de él con Pampita: “La bron...
-DETALLE14|El actor y la modelo se mostraron cómplices durante una sesión de fotos.Frente a los rumores, Fer Metilli compartió su respuesta en redes sociales.
-FUENTE14|Clarin
-NOTICIA15|Dos divas en una noche muy especial: Mirtha Legrand se prepara para recibir a Susana Giménez
-DETALLE15|La conductora de eltrece regresará a su mesaza para despedir el año con una emisión diferente de su programa del que participarán su familia y su querida amiga
-FUENTE15|La Nacion
-NOTICIA16|En fotos. Todos los invitados al homenaje a Bruno Gelber y al cóctel de Amigos del Palacio L...
-DETALLE16|La Asociación Amigos del Palacio Libertad Centro Cultural Domingo Faustino Sarmiento cerró el año con un cóctel en la Cúpula del lugar y con la distinción al músico Bruno Gelber como Personalidad Emérita de la Cultura de la Nación
+NOTICIA14|Homenaje: una calle lindera a los tribunales de Comodoro Py fue nombrada “Fiscal Alberto Nis...
+DETALLE14|La ceremonia contó con la presencia de una de sus hijas, su madre y jueces y fiscales federales
+FUENTE14|La Nacion
+NOTICIA15|La reacción de la novia de Agustín “Soy Rada” Aristarán al video de él con Pampita: “La bron...
+DETALLE15|El actor y la modelo se mostraron cómplices durante una sesión de fotos.Frente a los rumores, Fer Metilli compartió su respuesta en redes sociales.
+FUENTE15|Clarin
+NOTICIA16|Dos divas en una noche muy especial: Mirtha Legrand se prepara para recibir a Susana Giménez
+DETALLE16|La conductora de eltrece regresará a su mesaza para despedir el año con una emisión diferente de su programa del que participarán su familia y su querida amiga
 FUENTE16|La Nacion
-NOTICIA17|Así es la aventura de nadar entre la fauna marina en una playa de la Argentina: “Aparecen lo...
-DETALLE17|Diferentes experiencias para principiantes y buzos certificados en Puerto Pirámides; las propuestas incluyen bautismos submarinos y encuentros con fauna silvestre durante todo el año
+NOTICIA17|En fotos. Todos los invitados al homenaje a Bruno Gelber y al cóctel de Amigos del Palacio L...
+DETALLE17|La Asociación Amigos del Palacio Libertad Centro Cultural Domingo Faustino Sarmiento cerró el año con un cóctel en la Cúpula del lugar y con la distinción al músico Bruno Gelber como Personalidad Emérita de la Cultura de la Nación
 FUENTE17|La Nacion
-NOTICIA18|Cuál fue el rating del mano a mano entre Lali Espósito y Mario Pergolini
-DETALLE18|El late show del eltrece con la visita de la diva del pop fue seguido por más de 500.000 televidentes, en AMBA, según la medidora Ibope
+NOTICIA18|Así es la aventura de nadar entre la fauna marina en una playa de la Argentina: “Aparecen lo...
+DETALLE18|Diferentes experiencias para principiantes y buzos certificados en Puerto Pirámides; las propuestas incluyen bautismos submarinos y encuentros con fauna silvestre durante todo el año
 FUENTE18|La Nacion
-NOTICIA19|Emiliano Yacobitti fue elegido nuevo rector de la UBA
-DETALLE19|Será para el periodo 2027-2031.Su candidatura recibió 176 votos a favor y hubo 57 abstenciones y sólo dos votos negativos.El dirigente radical es el actual vicerrector de la universidad.
-FUENTE19|Clarin
-NOTICIA20|Se viene la despedida de Carlos Tevez: de Messi a Colapinto y más estrellas, todos los invit...
-DETALLE20|El capitán de la Argentina campeona del mundo en Qatar será la máxima figura de la fiesta.Entre las presencias se destacan las de Agüero, Batistuta, Paredes, Buffon, Ferdinand, Evra, Chiellini y Park Ji-Sung.
+NOTICIA19|Cuál fue el rating del mano a mano entre Lali Espósito y Mario Pergolini
+DETALLE19|El late show del eltrece con la visita de la diva del pop fue seguido por más de 500.000 televidentes, en AMBA, según la medidora Ibope
+FUENTE19|La Nacion
+NOTICIA20|Emiliano Yacobitti fue elegido nuevo rector de la UBA
+DETALLE20|Será para el periodo 2027-2031.Su candidatura recibió 176 votos a favor y hubo 57 abstenciones y sólo dos votos negativos.El dirigente radical es el actual vicerrector de la universidad.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
