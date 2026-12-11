@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|12.9 C - Parcialmente nublado - Viento 11.4 km/h NE
-ACTUALIZADO|2026-12-11 04:15:34
+CLIMA|12.8 C - Nublado - Viento 11.3 km/h NE
+ACTUALIZADO|2026-12-11 05:01:16
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Cita del día de Séneca sobre la suerte: qué papel tienen la preparación y la oportunidad
-DETALLE1|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
+NOTICIA1|Senadores hispanos fijan la Dream Act como primera meta migratoria del nuevo Congreso y le p...
+DETALLE1|Los senadores Padilla, Cortez Masto, Luján y Gallego priorizan el Dream Act y ofrecen negociar con Trump. Qué propone el proyecto y qué falta definir.
 FUENTE1|La Nacion
-NOTICIA2|Conrado Estol advierte en qué momento la ansiedad se convierte en una señal de alerta y conv...
-DETALLE2|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
+NOTICIA2|Javier Milei y sus medidas, en vivo: “Nos estamos preparando para sacar a la Provincia de cu...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Los desafíos que enfrentará Eisenkot como primer ministro de Israel: la fragilidad parlament...
-DETALLE3|El nuevo jefe de Gobierno deberá mantener unida una coalición sin mayoría propia, recomponer la imagen internacional del país, frenar la violencia de los colonos en Cisjordania y definir la estrategia frente al régimen de Irán
-FUENTE3|Infobae Mundo
-NOTICIA4|Cirujana ortopédica, experta en longevidad: “Salga a caminar después de su comida más abunda...
-DETALLE4|Caminar después de comer reduce los picos de glucosa a partir de los 60 años. Qué recomienda una experta en longevidad y cuántos minutos alcanzan.
+NOTICIA3|Abogado de inmigración, sobre la Corte Suprema y el TPS venezolano: “Con esta decisión, esta...
+DETALLE3|El TPS para venezolanos seguiría vigente al menos hasta abril de 2027, según explica el abogado Héctor Benítez tras la reciente resolución de la Corte de Apelación
+FUENTE3|La Nacion
+NOTICIA4|Cita del día de Séneca sobre la suerte: qué papel tienen la preparación y la oportunidad
+DETALLE4|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
 FUENTE4|La Nacion
-NOTICIA5|Se conoció un inédito video de la reacción de los jugadores de España a la remontada argenti...
-DETALLE5|El fragmento que se viralizó en redes sociales forma parte de una docuserie que revive la coronación del país europeo en la última Copa del Mundo; “Ojalá lleguen a la final”, expresa Lamine Yamal tras la victoria albiceleste
+NOTICIA5|Conrado Estol advierte en qué momento la ansiedad se convierte en una señal de alerta y conv...
+DETALLE5|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
 FUENTE5|La Nacion
-NOTICIA6|El enunciado en contra del DHS por el TPS venezolano: “Fue un acto ilegal que excedió las fa...
-DETALLE6|Un juez volvió a declarar ilegal la cancelación del TPS para Venezuela y advirtió sobre las graves consecuencias para miles de beneficiarios, como la pérdida de empleo y vivienda
-FUENTE6|La Nacion
-NOTICIA7|Hackeo masivo en Texas: qué se sabe del ataque con IA a sistemas de desempleo y cómo afecta ...
-DETALLE7|Hackeo masivo en Texas: qué se sabe del ataque con IA que afectó los sistemas de desempleo, dejó portales fuera de servicio y complicó los trámites de los beneficiarios
+NOTICIA6|Los desafíos que enfrentará Eisenkot como primer ministro de Israel: la fragilidad parlament...
+DETALLE6|El nuevo jefe de Gobierno deberá mantener unida una coalición sin mayoría propia, recomponer la imagen internacional del país, frenar la violencia de los colonos en Cisjordania y definir la estrategia frente al régimen de Irán
+FUENTE6|Infobae Mundo
+NOTICIA7|Cirujana ortopédica, experta en longevidad: “Salga a caminar después de su comida más abunda...
+DETALLE7|Caminar después de comer reduce los picos de glucosa a partir de los 60 años. Qué recomienda una experta en longevidad y cuántos minutos alcanzan.
 FUENTE7|La Nacion
-NOTICIA8|Javier Milei y sus medidas, en vivo: “Nos estamos preparando para sacar a la Provincia de cu...
-DETALLE8|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA8|Se conoció un inédito video de la reacción de los jugadores de España a la remontada argenti...
+DETALLE8|El fragmento que se viralizó en redes sociales forma parte de una docuserie que revive la coronación del país europeo en la última Copa del Mundo; “Ojalá lleguen a la final”, expresa Lamine Yamal tras la victoria albiceleste
 FUENTE8|La Nacion
-NOTICIA9|El Gobierno logró dictaminar el presupuesto en el Senado tras llegar a un acuerdo con las un...
-DETALLE9|Con 10 firmas de senadores libertarios y de la UCR el Gobierno se aseguró un despacho que modifica la media sanción en Diputados para llevar el Presupuesto a la Cámara alta el próximo jueves 17 de diciembre
+NOTICIA9|El enunciado en contra del DHS por el TPS venezolano: “Fue un acto ilegal que excedió las fa...
+DETALLE9|Un juez volvió a declarar ilegal la cancelación del TPS para Venezuela y advirtió sobre las graves consecuencias para miles de beneficiarios, como la pérdida de empleo y vivienda
 FUENTE9|La Nacion
-NOTICIA10|Martín Redrado, economista: “La reforma del Banco Central es la más importante que se hizo e...
-DETALLE10|El expresidente de la autoridad monetaria celebró la modificación de la Carta Orgánica impulsada por el Gobierno y aprobada por el Congreso
+NOTICIA10|Hackeo masivo en Texas: qué se sabe del ataque con IA a sistemas de desempleo y cómo afecta ...
+DETALLE10|Hackeo masivo en Texas: qué se sabe del ataque con IA que afectó los sistemas de desempleo, dejó portales fuera de servicio y complicó los trámites de los beneficiarios
 FUENTE10|La Nacion
-NOTICIA11|Primeras imágenes del telescopio espacial Roman de la NASA revelan la belleza del universo
-DETALLE11|La NASA difundió siete vistas captadas por el observatorio Nancy Grace Roman, con nebulosas, galaxias y millones de estrellas; una de ellas supera los 10.000 millones de píxeles
+NOTICIA11|El Gobierno logró dictaminar el presupuesto en el Senado tras llegar a un acuerdo con las un...
+DETALLE11|Con 10 firmas de senadores libertarios y de la UCR el Gobierno se aseguró un despacho que modifica la media sanción en Diputados para llevar el Presupuesto a la Cámara alta el próximo jueves 17 de diciembre
 FUENTE11|La Nacion
-NOTICIA12|Se viene una ola de frío en Florida y confirman a cuánto llegarían las temperaturas en Miami...
-DETALLE12|Se acerca una ola de frío a Florida: conoce cuánto bajarán las temperaturas en Miami y Tampa Bay este fin de semana y qué zonas sentirán con más fuerza el aire ártico
+NOTICIA12|Martín Redrado, economista: “La reforma del Banco Central es la más importante que se hizo e...
+DETALLE12|El expresidente de la autoridad monetaria celebró la modificación de la Carta Orgánica impulsada por el Gobierno y aprobada por el Congreso
 FUENTE12|La Nacion
-NOTICIA13|Nedelya Todorova, a sus 106 años, revela los secretos por los cuales alcanzó la longevidad: ...
-DETALLE13|La centenaria búlgara celebró su cumpleaños junto a integrantes de cinco generaciones de su familia.Su historia de vida, contada por una de sus nietas.
-FUENTE13|Clarin
-NOTICIA14|El FMI advirtió que el bloqueo de Estados Unidos paralizó las exportaciones marítimas de Irá...
-DETALLE14|La portavoz del organismo financiero informó que la divisa de Teherán, el rial, se depreció un 60% en los últimos 12 meses, mientras el país afronta una elevada suba de precios por la guerra en Medio Oriente
-FUENTE14|Infobae Mundo
-NOTICIA15|Pakistán y EEUU acuerdan estrechar lazos comerciales tras consultas políticas en Islamabad
-DETALLE15|Pakistán y EE.UU. buscan reforzar sus lazos económicos tras consultas bilaterales en Islamabad, centradas en comercio, inversión y sectores clave.Ambos países destacan el rol de Pakistán como mediador en Oriente Medio, mientras exploran nuevas vías de colaboración económica.
+NOTICIA13|Primeras imágenes del telescopio espacial Roman de la NASA revelan la belleza del universo
+DETALLE13|La NASA difundió siete vistas captadas por el observatorio Nancy Grace Roman, con nebulosas, galaxias y millones de estrellas; una de ellas supera los 10.000 millones de píxeles
+FUENTE13|La Nacion
+NOTICIA14|Se viene una ola de frío en Florida y confirman a cuánto llegarían las temperaturas en Miami...
+DETALLE14|Se acerca una ola de frío a Florida: conoce cuánto bajarán las temperaturas en Miami y Tampa Bay este fin de semana y qué zonas sentirán con más fuerza el aire ártico
+FUENTE14|La Nacion
+NOTICIA15|Nedelya Todorova, a sus 106 años, revela los secretos por los cuales alcanzó la longevidad: ...
+DETALLE15|La centenaria búlgara celebró su cumpleaños junto a integrantes de cinco generaciones de su familia.Su historia de vida, contada por una de sus nietas.
 FUENTE15|Clarin
-NOTICIA16|Cooper Flagg y Daniel Gafford lideran a Mavericks en paliza 129-95 a Trail Blazers
-DETALLE16|El conjunto de Dallas dominó a Portland 129-95, destacando la actuación de Flagg con un doble-doble y Gafford con un récord personal.Irving contribuyó 18 puntos, ayudando a cortar una racha de tres derrotas. Portland sufrió su peor caída de la temporada.
-FUENTE16|Clarin
-NOTICIA17|“Con catorce mujeres”. Fue chica Bond, un personaje la salvó de la ruina, se casó cuatro vec...
-DETALLE17|Jane Seymur conquistó al público como la inolvidable doctora Quinn. A los 75 años, se sigue reinventando y acaba de comprometerse una vez más
-FUENTE17|La Nacion
-NOTICIA18|Pilar Sordo plantea por qué la incomodidad de salir de la zona de confort puede abrir paso a...
-DETALLE18|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
-FUENTE18|La Nacion
-NOTICIA19|Puja por SanCor: se suspendió la venta de la láctea en medio de una pulseada por sus activos
-DETALLE19|El juez a cargo del caso, Marcelo Gelcich, fue recusado por una de las firmas interesadas; debe resolver una cámara
+NOTICIA16|El FMI advirtió que el bloqueo de Estados Unidos paralizó las exportaciones marítimas de Irá...
+DETALLE16|La portavoz del organismo financiero informó que la divisa de Teherán, el rial, se depreció un 60% en los últimos 12 meses, mientras el país afronta una elevada suba de precios por la guerra en Medio Oriente
+FUENTE16|Infobae Mundo
+NOTICIA17|Pakistán y EEUU acuerdan estrechar lazos comerciales tras consultas políticas en Islamabad
+DETALLE17|Pakistán y EE.UU. buscan reforzar sus lazos económicos tras consultas bilaterales en Islamabad, centradas en comercio, inversión y sectores clave.Ambos países destacan el rol de Pakistán como mediador en Oriente Medio, mientras exploran nuevas vías de colaboración económica.
+FUENTE17|Clarin
+NOTICIA18|Cooper Flagg y Daniel Gafford lideran a Mavericks en paliza 129-95 a Trail Blazers
+DETALLE18|El conjunto de Dallas dominó a Portland 129-95, destacando la actuación de Flagg con un doble-doble y Gafford con un récord personal.Irving contribuyó 18 puntos, ayudando a cortar una racha de tres derrotas. Portland sufrió su peor caída de la temporada.
+FUENTE18|Clarin
+NOTICIA19|“Con catorce mujeres”. Fue chica Bond, un personaje la salvó de la ruina, se casó cuatro vec...
+DETALLE19|Jane Seymur conquistó al público como la inolvidable doctora Quinn. A los 75 años, se sigue reinventando y acaba de comprometerse una vez más
 FUENTE19|La Nacion
-NOTICIA20|“Lo aceptaría sin dudar”: a los 65, Andrea Frigerio posa espectacular y habla sobre el amor,...
-DETALLE20|En un gran momento personal y profesional, la actriz y conductora repasa sus 35 años junto a Lucas Bocchino y revela la asignatura que tiene pendiente
+NOTICIA20|Pilar Sordo plantea por qué la incomodidad de salir de la zona de confort puede abrir paso a...
+DETALLE20|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
