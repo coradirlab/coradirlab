@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.1 C - Llovizna - Viento 15.8 km/h NE
-ACTUALIZADO|2026-12-11 13:01:18
+CLIMA|17 C - Llovizna - Viento 16.1 km/h NE
+ACTUALIZADO|2026-12-11 14:01:24
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE1|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1670; cómo se comportan los dólares financieros
+NOTICIA1|Recambio en la UBA: un dirigente radical que se enfrentó con el Gobierno fue electo como nue...
+DETALLE1|Con el respaldo mayoritario de los espacios reformistas, el actual vicerrector, Emilio Yacobitti, fue electo para suceder a Ricardo Gelpi
 FUENTE1|La Nacion
-NOTICIA2|Quién es Germán Giuliani, el abogado argentino condenado a 30 años de cárcel en Venezuela
-DETALLE2|El hombre, detenido desde mayo de 2025, abrió un estudio jurídico y tiene tres hijos junto a su esposa Virginia
+NOTICIA2|Javier Milei y sus medidas, en vivo: “Ganamos la batalla cultural”, dijo el Presidente en Ma...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, de las reacciones de la oposición y de las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Durante su visita a Mar del Plata, Milei fustigó al peronismo y enfrentó una protesta social
-DETALLE3|El Presidente encabezó la inauguración del Centro de Formación Capital Humano-Unzué y criticó al kirchnerismo por el manejo de la política social; hubo incidentes en la previa del acto
+NOTICIA3|Cuánto hay que ganar para ser de “clase media” en la Ciudad de Buenos Aires
+DETALLE3|El ingreso mínimo que necesitó una familia tipo en noviembre aumentó apenas $3.134,74 en un mes y se ubicó por debajo de la inflación general, según el Instituto de Estadística y Censos porteño
 FUENTE3|La Nacion
-NOTICIA4|A casi tres meses de la muerte de su hijo Presley, Cindy Crawford y Rande Gerber anunciaron ...
-DETALLE4|La pareja se despidió de Café Habana, un local que durante 15 años fue un espacio destacado en Malibú; Presley trabajó allí durante la pandemia
+NOTICIA4|A qué hora llegan las lluvias a Buenos Aires hoy, según el SMN
+DETALLE4|El pronóstico contempla precipitaciones durante la mañana y la tarde de este viernes; cómo seguirá el tiempo el fin de semana y cuándo aparece una nueva posibilidad de lluvias
 FUENTE4|La Nacion
-NOTICIA5|El sector energético genera 840 mil puestos de trabajo directos e indirectos
-DETALLE5|Así lo indica un informe de la consultora EyE para la CADE. Destaca que el empleo directo explica 7% de la masa salarial total de los trabajadores registrados del sector privado.
-FUENTE5|Clarin
-NOTICIA6|Un hombre vestido de Papá Noel busca tocar el piano durante 144 horas para romper un récord
-DETALLE6|Alan Gregory, un músico de Gran Bretaña, pretende superar la marca Guinness vigente. La iniciativa combina una prueba de resistencia con una campaña de recaudación destinada a organizaciones comunitarias
-FUENTE6|Infobae Mundo
-NOTICIA7|Refacción a medias y césped con arena: la AFA de Tapia lleva a River y Central al Estadio Ún...
-DETALLE7|La cancha de La Plata, donde no se juega un partido oficial de primera división desde 2023, recibirá la final entre River y Rosario Central; el acuerdo con Axel Kicillof y los planes con vistas al Mundial 2030
+NOTICIA5|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
+DETALLE5|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
+FUENTE5|La Nacion
+NOTICIA6|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE6|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+FUENTE6|La Nacion
+NOTICIA7|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
+DETALLE7|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
 FUENTE7|La Nacion
-NOTICIA8|Huawei Pura X Max: cómo es el nuevo celular con formato pasaporte que desafía al iPhone Duo ...
-DETALLE8|La tecnológica anunció el lanzamiento internacional de un modelo que hasta ahora se vendía exclusivamente en China.Este nuevo formato apuesta por dispositivos más anchos y compactos que se convierten en pequeñas tablets.Qué otras marcas preparan el desembarco de sus plegables en el país.
-FUENTE8|Clarin
-NOTICIA9|Tras un mes y medio paralizada, Pauny reanudó sus actividades de manera temporal para fabric...
-DETALLE9|El martes comenzaron con los trabajos de pintura y ensamblaje de las unidades, labores que culminaron este viernes a la madrugada.Los ingresos por las futuras ventas servirán para cancelar parte de la deuda salarial que la empresa mantiene con sus 460 empleados.
-FUENTE9|Clarin
-NOTICIA10|A qué hora llegan las lluvias a Buenos Aires hoy, según el SMN
-DETALLE10|El pronóstico contempla precipitaciones durante la mañana y la tarde de este viernes; cómo seguirá el tiempo el fin de semana y cuándo aparece una nueva posibilidad de lluvias
+NOTICIA8|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
+DETALLE8|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+FUENTE8|La Nacion
+NOTICIA9|Darío Sztajnszrajber explica en detalle para qué sirve la filosofía en la vida cotidiana más...
+DETALLE9|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+FUENTE9|La Nacion
+NOTICIA10|Durante su visita a Mar del Plata, Milei fustigó al peronismo y enfrentó una protesta social
+DETALLE10|El Presidente encabezó la inauguración del Centro de Formación Capital Humano-Unzué y criticó al kirchnerismo por el manejo de la política social; hubo incidentes en la previa del acto
 FUENTE10|La Nacion
-NOTICIA11|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
-DETALLE11|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
+NOTICIA11|Wallis Simpson, la mujer que desafió a la Corona y por la que un rey abdicó a su trono
+DETALLE11|Hace 90 años, el rey Eduardo VIII renunció al trono británico para casarse con una mujer norteamericana dos veces divorciada
 FUENTE11|La Nacion
-NOTICIA12|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE12|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA12|Pan dulce de los Bares Notables: cuándo y dónde participar de las degustaciones gratuitas en...
+DETALLE12|La Casa de la Cultura reúne a referentes de emblemáticos establecimientos gastronómicos de la Ciudad en un ciclo que combina relatos, anécdotas y degustaciones; quedan dos encuentros en diciembre
 FUENTE12|La Nacion
-NOTICIA13|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
-DETALLE13|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
+NOTICIA13|Homenaje: una calle lindera a los tribunales de Comodoro Py fue nombrada “Fiscal Alberto Nis...
+DETALLE13|La ceremonia contó con la presencia de una de sus hijas, su madre y jueces y fiscales federales
 FUENTE13|La Nacion
-NOTICIA14|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
-DETALLE14|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
-FUENTE14|La Nacion
-NOTICIA15|Darío Sztajnszrajber explica en detalle para qué sirve la filosofía en la vida cotidiana más...
-DETALLE15|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA14|La reacción de la novia de Agustín “Soy Rada” Aristarán al video de él con Pampita: “La bron...
+DETALLE14|El actor y la modelo se mostraron cómplices durante una sesión de fotos.Frente a los rumores, Fer Metilli compartió su respuesta en redes sociales.
+FUENTE14|Clarin
+NOTICIA15|Dos divas en una noche muy especial: Mirtha Legrand se prepara para recibir a Susana Giménez
+DETALLE15|La conductora de eltrece regresará a su mesaza para despedir el año con una emisión diferente de su programa del que participarán su familia y su querida amiga
 FUENTE15|La Nacion
-NOTICIA16|Girasol: fuerte recorte en las principales variables del cultivo
-DETALLE16|Según un informe de Asagir, el USDA redujo en 880.000 toneladas la proyección de producción mundial del grano, en 1,4 millones de toneladas la molienda y en 590.000 toneladas la elaboración de aceite
+NOTICIA16|En fotos. Todos los invitados al homenaje a Bruno Gelber y al cóctel de Amigos del Palacio L...
+DETALLE16|La Asociación Amigos del Palacio Libertad Centro Cultural Domingo Faustino Sarmiento cerró el año con un cóctel en la Cúpula del lugar y con la distinción al músico Bruno Gelber como Personalidad Emérita de la Cultura de la Nación
 FUENTE16|La Nacion
-NOTICIA17|Paula Chaves no deja que su hija Olivia tenga redes sociales y fue tajante: "No quiero que v...
-DETALLE17|La conductora contó cómo maneja este tema con su hija de 13 años. Sin embargo, reconoció que podría equivocarse con esta decisión.
-FUENTE17|Clarin
-NOTICIA18|River vs Rosario Central: el VAR semiautomático tendrá su estreno en el fútbol argentino
-DETALLE18|Funciona mediante entre 10 y 12 cámaras distribuidas en el estadio, que rastrean hasta 29 puntos de referencia de cada cuerpo, unas 50 veces por segundo.La pelota también incorpora un sensor interno que transmite información sobre los contactos.
-FUENTE18|Clarin
-NOTICIA19|Milei completa três anos de mandato e busca reeleição
-DETALLE19|A eleição presidencial argentina será em outubro de 2027. Com Milei inflação caiu, mas custo de vida, desemprego e perda salarial preocupam. O que dizem eleitores com quem conversamos.
+NOTICIA17|Así es la aventura de nadar entre la fauna marina en una playa de la Argentina: “Aparecen lo...
+DETALLE17|Diferentes experiencias para principiantes y buzos certificados en Puerto Pirámides; las propuestas incluyen bautismos submarinos y encuentros con fauna silvestre durante todo el año
+FUENTE17|La Nacion
+NOTICIA18|Cuál fue el rating del mano a mano entre Lali Espósito y Mario Pergolini
+DETALLE18|El late show del eltrece con la visita de la diva del pop fue seguido por más de 500.000 televidentes, en AMBA, según la medidora Ibope
+FUENTE18|La Nacion
+NOTICIA19|Emiliano Yacobitti fue elegido nuevo rector de la UBA
+DETALLE19|Será para el periodo 2027-2031.Su candidatura recibió 176 votos a favor y hubo 57 abstenciones y sólo dos votos negativos.El dirigente radical es el actual vicerrector de la universidad.
 FUENTE19|Clarin
-NOTICIA20|Wallis Simpson, la mujer que desafió a la Corona y por la que un rey abdicó a su trono
-DETALLE20|Hace 90 años, el rey Eduardo VIII renunció a trono británico para casarse con una mujer norteamericana dos veces divorciada
-FUENTE20|La Nacion
+NOTICIA20|Se viene la despedida de Carlos Tevez: de Messi a Colapinto y más estrellas, todos los invit...
+DETALLE20|El capitán de la Argentina campeona del mundo en Qatar será la máxima figura de la fiesta.Entre las presencias se destacan las de Agüero, Batistuta, Paredes, Buffon, Ferdinand, Evra, Chiellini y Park Ji-Sung.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
