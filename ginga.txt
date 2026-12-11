@@ -1,19 +1,19 @@
 CANAL|CoradirLab TV
-CLIMA|13.7 C - Nublado - Viento 10.9 km/h NE
-ACTUALIZADO|2026-12-11 07:57:48
+CLIMA|13.9 C - Nublado - Viento 11.4 km/h NE
+ACTUALIZADO|2026-12-11 08:01:18
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, en vivo: “Nos estamos preparando para sacar a la Provincia de cu...
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, de las reacciones de la oposición y de las declaraciones de los funcionarios
+NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE1|Ayer, la divisa oficial se comercializó a $1655 para la venta en el Banco Nación
 FUENTE1|La Nacion
-NOTICIA2|Lali estuvo en Otro día perdido y Mario Pergolini le hizo un insólito regalo de bodas que la...
-DETALLE2|La cantante estuvo en el ciclo de eltrece y el conductor la sorprendió al cumplir la promesa que le había hecho meses atrás a su marido, Pedro Rosemblat
+NOTICIA2|Corte total en la autopista Illia: volcó un camión con remolque y quedó cruzado sobre los ca...
+DETALLE2|El tránsito hacia la provincia de Buenos Aires está complemente paralizado
 FUENTE2|La Nacion
-NOTICIA3|Corte total en la autopista Illia: volcó un camión con remolque y quedó cruzado sobre los ca...
-DETALLE3|El tránsito hacia la provincia de Buenos Aires está complemente paralizado
+NOTICIA3|Lali estuvo en Otro día perdido y Mario Pergolini le hizo un insólito regalo de boda que la ...
+DETALLE3|La cantante estuvo en el ciclo de eltrece y el conductor la sorprendió al cumplir la promesa que le había hecho meses atrás a su marido, Pedro Rosemblat
 FUENTE3|La Nacion
-NOTICIA4|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE4|Ayer, la divisa oficial se comercializó a $1655 para la venta en el Banco Nación
+NOTICIA4|Javier Milei y sus medidas, en vivo: “Nos estamos preparando para sacar a la Provincia de cu...
+DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, de las reacciones de la oposición y de las declaraciones de los funcionarios
 FUENTE4|La Nacion
 NOTICIA5|La venezolana de 19 años con permiso de trabajo hasta 2030 que podría ser deportada tras det...
 DETALLE5|La venezolana de 19 años con permiso de trabajo hasta 2030 que podría ser deportada tras detención del ICE en un aeropuerto.
