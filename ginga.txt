@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15 C - Nublado - Viento 13.9 km/h NE
-ACTUALIZADO|2026-12-11 09:01:16
+CLIMA|15.3 C - Nublado - Viento 13.8 km/h NE
+ACTUALIZADO|2026-12-11 09:22:55
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
-DETALLE1|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
+NOTICIA1|Corte total en la autopista Illia: volcó un camión con remolque y quedó cruzado sobre los ca...
+DETALLE1|El tránsito mano a la provincia de Buenos Aires está complemente paralizado; el conductor fue rescato por bomberos
 FUENTE1|La Nacion
-NOTICIA2|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE2|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE2|La divisa oficial se comercializó a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubicó en $1675; cómo se comportan los dólares financieros
 FUENTE2|La Nacion
-NOTICIA3|Luto en el polo: Luisa Miguens de Tanoira, una mujer curiosa, inquieta, llena de amor y un p...
-DETALLE3|Su obra “Pasión y Gloria”, dedicada al deporte que la apasionó de chica, es un reflejo de su dedicación. El mandato a sus hijos y su vida con un crack: Gonzalo Tanoira
+NOTICIA3|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE3|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE3|La Nacion
-NOTICIA4|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE4|La divisa oficial se comercializó a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubicó en $1675; cómo se comportan los dólares financieros
+NOTICIA4|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
+DETALLE4|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
 FUENTE4|La Nacion
-NOTICIA5|Hay alerta amarilla por tormentas y nevadas para este viernes 11 de diciembre: las provincia...
-DETALLE5|El SMN informó que se esperan lluvias en distintas provincias del país; en la Ciudad la máxima será de 27°C
+NOTICIA5|Alan Chaves logró en Estados Unidos una victoria para despejar fantasmas y retomar la senda ...
+DETALLE5|El bonaerense le ganó holgadamente al veterano puertorriqueño Christopher Díaz y quitó los nubarrones que se habían posado en su carrera tras la derrota ante Eridson García en septiembre
 FUENTE5|La Nacion
-NOTICIA6|Fecha de cobro de Anses: el cronograma de pagos para este viernes 11 de diciembre
-DETALLE6|El organismo previsional sigue con el calendario de pagos de jubilaciones mínimas y AUH, entre otras asignaciones sociales
+NOTICIA6|A un mes de la visita León XIV, cómo sigue el fenómeno que generó en las iglesias
+DETALLE6|Más de 6.000.000 de personas asistieron a las actividades que realizó el Sumo Pontífice en el país durante noviembre; testimonios de jóvenes, adultos y mayores que van y vuelven a misa
 FUENTE6|La Nacion
-NOTICIA7|Cumbre del G20 en Miami: Xi Jinping confirmó su asistencia y Mohamed bin Salman no viajará
-DETALLE7|La cumbre del grupo que reúne a las 20 principales economías se celebrará en Miami el próximo lunes y martes y podría ser la ocasión para Estados Unidos y China de prorrogar su tregua comercial
+NOTICIA7|La explosión de un vehículo en el centro de Kiev dejó cuatro muertos: investigan el caso com...
+DETALLE7|El vehículo estalló en pleno corazón de la capital ucraniana y las causas están bajo investigacion de las autoridades. Además, una persona quedó herida y el frente del edificio de oficinas cercano quedo destrozado, con vidrios esparcidos por toda la acera. IMÁGENES SENSIBLES
 FUENTE7|Infobae Mundo
 NOTICIA8|Javier Milei y sus medidas, en vivo: “Nos estamos preparando para sacar a la Provincia de cu...
 DETALLE8|El minuto a minuto de las decisiones del jefe de Estado, de las reacciones de la oposición y de las declaraciones de los funcionarios
 FUENTE8|La Nacion
-NOTICIA9|De qué murió Punch, el mono que emocionó al mundo al encontrar consuelo en un peluche tras s...
-DETALLE9|Su historia se conoció tiempo atrás y se viralizó en las redes sociales al despertar la ternura de miles de personas; los detalles de sus últimos días
+NOTICIA9|Presos denuncian torturas y hambre en la megacárcel que Costa Rica construyó con ayuda de Bu...
+DETALLE9|Durante una inspección sorpresa, varios internos le mostraron moretones al fiscal general y le pidieron auxilio; sus familiares relataron que reciben poca comida y que tienen dificultades para visitarlos
 FUENTE9|La Nacion
-NOTICIA10|El comunicado de La Libertad Avanza Santa Cruz tras la muerte de Maximiliano Kruger, funcion...
-DETALLE10|Desde el partido violeta, donde militaba, pidieron “reflexionar sobre las presiones y el hostigamiento”; el jefe de Administración del organismo, investigado por corrupción, falleció tras caer de un sexto piso
+NOTICIA10|Darío Sztajnszrajber explica en detalle para qué sirve la filosofía en la vida cotidiana más...
+DETALLE10|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE10|La Nacion
-NOTICIA11|La investigación que prepara Eisenkot sobre los ataques del 7 de octubre tiene a Netanyahu e...
-DETALLE11|El primer ministro que más tiempo ha gobernado Israel, se vio obligado a dejar el cargo este jueves y quedó en el centro de interés de una pesquisa largamente anunciada en el país
-FUENTE11|Infobae Mundo
-NOTICIA12|Corte total en la autopista Illia: volcó un camión con remolque y quedó cruzado sobre los ca...
-DETALLE12|El tránsito mano a la provincia de Buenos Aires está complemente paralizado; el conductor fue rescato por bomberos
+NOTICIA11|Luto en el polo: Luisa Miguens de Tanoira, una mujer curiosa, inquieta, llena de amor y un p...
+DETALLE11|Su obra “Pasión y Gloria”, dedicada al deporte que la apasionó de chica, es un reflejo de su dedicación. El mandato a sus hijos y su vida con un crack: Gonzalo Tanoira
+FUENTE11|La Nacion
+NOTICIA12|De qué murió Punch, el mono que emocionó al mundo al encontrar consuelo en un peluche tras s...
+DETALLE12|Su historia se conoció tiempo atrás y se viralizó en las redes sociales al despertar la ternura de miles de personas; los detalles de sus últimos días
 FUENTE12|La Nacion
-NOTICIA13|Lali respondió si asistirá al casamiento de Tini Stoessel y Rodrigo De Paul: “Hablé con ella”
-DETALLE13|La intérprete de “Disciplina” recibió una invitación para la boda, pero un problema de agenda complicó los planes
+NOTICIA13|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
+DETALLE13|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE13|La Nacion
-NOTICIA14|Jardineros en Florida podrían ser multados con hasta US$10.000 si no cumplen requisitos de n...
-DETALLE14|La SB 290 rige desde el 1 de julio de 2026: sube las multas por control de plagas, protege los equipos a gasolina y sanciona la venta puerta a puerta no autorizada.
+NOTICIA14|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
+DETALLE14|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
 FUENTE14|La Nacion
-NOTICIA15|La explosión de un vehículo en el centro de Kiev dejó cuatro muertos: investigan el caso com...
-DETALLE15|El vehículo estalló en pleno corazón de la capital ucraniana y las causas están bajo investigacion de las autoridades. Además, una persona quedó herida y el frente del edificio de oficinas cercano quedo destrozado, con vidrios esparcidos por toda la acera
-FUENTE15|Infobae Mundo
-NOTICIA16|Un clásico de Recoleta: el bodegón de 1956 que uno de sus clientes más fieles salvó del cierre
-DETALLE16|Creado por un español, se transformó en punto de encuentro para diversos grupos de amigos; muchos años después Adolfo Laborde, empresario del campo y uno de sus habitués, decidió rescatarlo
+NOTICIA15|EE.UU. intensifica la presión sobre los líderes cubanos: acepten el exilio o se arriesgan a ...
+DETALLE15|El plan parece estar encontrando obstáculos, ya que los líderes cubanos dudan de que EE.UU. cumpla su amenaza de invasión.
+FUENTE15|Clarin
+NOTICIA16|Hay alerta amarilla por tormentas y nevadas para este viernes 11 de diciembre: las provincia...
+DETALLE16|El SMN informó que se esperan lluvias en distintas provincias del país; en la Ciudad la máxima será de 27°C
 FUENTE16|La Nacion
-NOTICIA17|Tyson Fury vs. Anthony Joshua: dos superpesados con problemas y un título creado a la medida...
-DETALLE17|Los peleadores ingleses, que atraviesan el ocaso de sendas carreras, se encontrarán en Gales por un cinturón que pone en juego la AMB
+NOTICIA17|Fecha de cobro de Anses: el cronograma de pagos para este viernes 11 de diciembre
+DETALLE17|El organismo previsional sigue con el calendario de pagos de jubilaciones mínimas y AUH, entre otras asignaciones sociales
 FUENTE17|La Nacion
-NOTICIA18|Best Tourism Villages 2026: cuáles son los ocho pueblos argentinos que compiten por estar en...
-DETALLE18|La ceremonia de premiación se realizará este jueves 10 de diciembre en Buenos Aires; historia, gastronomía, naturaleza y tradiciones distinguen a las localidades que representan al país
-FUENTE18|La Nacion
-NOTICIA19|El régimen de Irán declaró otro feriado para ahorrar energía ante la crisis provocada por la...
-DETALLE19|La medida se repite por segunda vez en una semana y refleja el deterioro del suministro de gas causado por el conflicto con el país norteamericano e Israel. El gobierno argumenta que también hay una epidemia de gripe
-FUENTE19|Infobae Mundo
-NOTICIA20|Cuál fue el rating del mano a mano entre Lali Espósito y Mario Pergolini
-DETALLE20|El late show del eltrece con la visita de la diva del pop fue seguido por más de 500.000 televidentes, en AMBA, según la medidora Ibope
+NOTICIA18|Cumbre del G20 en Miami: Xi Jinping confirmó su asistencia y Mohamed bin Salman no viajará
+DETALLE18|La cumbre del grupo que reúne a las 20 principales economías se celebrará en Miami el próximo lunes y martes y podría ser la ocasión para Estados Unidos y China de prorrogar su tregua comercial
+FUENTE18|Infobae Mundo
+NOTICIA19|El gobierno de Milei le negó el ingreso al país al líder del Partido Comunista español: viaj...
+DETALLE19|Se trata de Enrique Santiago, quien fue secretario de Estado para la Agenda 2030 durante el gobierno de Pedro Sánchez."Me está deportando el señor Milei de la Argentina", relató en un video que subió a redes sociales.
+FUENTE19|Clarin
+NOTICIA20|El comunicado de La Libertad Avanza Santa Cruz tras la muerte de Maximiliano Kruger, funcion...
+DETALLE20|Desde el partido violeta, donde militaba, pidieron “reflexionar sobre las presiones y el hostigamiento”; el jefe de Administración del organismo, investigado por corrupción, falleció tras caer de un sexto piso
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
