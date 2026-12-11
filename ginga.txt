@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.5 C - Llovizna - Viento 16.6 km/h NE
-ACTUALIZADO|2026-12-11 20:01:16
+CLIMA|15.3 C - Mayormente despejado - Viento 16.6 km/h NE
+ACTUALIZADO|2026-12-11 20:26:27
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Murió Carlos “Pantera” Rodríguez, arquero del Boca campeón del 81′ con Maradona
-DETALLE1|El jugador se consagró en las ediciones de la Copa Libertadores del 77′ y 78′; su momento llegó en el 81′ cuando reemplazó en el arco a Gatti
+NOTICIA1|Javier Milei y sus medidas, en vivo: “Ganamos la batalla cultural”, dijo el Presidente en Ma...
+DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, de las reacciones de la oposición y de las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Se retira Hugo Lloris, arquero campeón del mundo que atajó en la final ante la Argentina en ...
-DETALLE2|Sumó 145 partidos atajando con Francia, una cifra que lo convirtió en el futbolista con más presencias en la historia del seleccionado; había dejado de defender la camiseta del equipo nacional en 2023
+NOTICIA2|Arnau Ainsa, de 26 años, dejó la ciudad para vivir con un perro lobo: “Mi prioridad es nuest...
+DETALLE2|El encuentro con Akyla transformó sus rutinas, sus prioridades y su manera de entender la libertad; cómo es su día a día lejos de las comodidades urbanas
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: “Ganamos la batalla cultural”, dijo el Presidente en Ma...
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, de las reacciones de la oposición y de las declaraciones de los funcionarios
+NOTICIA3|El secreto de Doña Petrona para hacer el mejor pionono de Navidad: se hace con seis huevos, ...
+DETALLE3|La cocinera argentina creó una reversión de esta receta tradicional para celebrar la cena del 24 y el almuerzo del 25 de diciembre; ¡manos a la obra!
 FUENTE3|La Nacion
-NOTICIA4|A qué hora llegan las lluvias a Buenos Aires hoy, según el SMN
-DETALLE4|El pronóstico contempla precipitaciones durante la mañana y la tarde de este viernes; cómo seguirá el tiempo el fin de semana y cuándo aparece una nueva posibilidad de lluvias
-FUENTE4|La Nacion
-NOTICIA5|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
-DETALLE5|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
+NOTICIA4|El primer ministro indio Narendra Modi llegó a Canadá para cerrar un acuerdo comercial entre...
+DETALLE4|La visita oficial, la primera en más de una década, incluye un encuentro el sábado con Mark Carney en Ottawa y busca recomponer los vínculos diplomáticos tras la crisis de 2023
+FUENTE4|Infobae Mundo
+NOTICIA5|Murió Carlos “Pantera” Rodríguez, arquero del Boca campeón del 81′ con Maradona
+DETALLE5|El jugador se consagró en las ediciones de la Copa Libertadores del 77′ y 78′; su momento llegó en el 81′ cuando reemplazó en el arco a Gatti
 FUENTE5|La Nacion
-NOTICIA6|Vacunos: cierre de semana en positivo en el Mercado Agroganadero de Cañuelas
-DETALLE6|Con una entrada de 4498 cabezas, se pagó $4500 por novillos; el Índice Novillo del Mercado Agroganadero quedó en $3881,955 con un promedio semanal de $3887,710
+NOTICIA6|Un hombre abrió fuego en un centro islámico en Estados Unidos y lo transmitió en vivo: hay d...
+DETALLE6|El atacante, de 19 años, vestido con un uniforme militar, quiso ingresar a la mezquita y fue frenado por un guardia de seguridad; falleció producto de las heridas
 FUENTE6|La Nacion
-NOTICIA7|Gabriel Rolón y los momentos irrepetibles de la vida: qué hace que una experiencia solo pued...
-DETALLE7|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+NOTICIA7|Se retira Hugo Lloris, arquero campeón del mundo que atajó en la final ante la Argentina en ...
+DETALLE7|Sumó 145 partidos atajando con Francia, una cifra que lo convirtió en el futbolista con más presencias en la historia del seleccionado; había dejado de defender la camiseta del equipo nacional en 2023
 FUENTE7|La Nacion
-NOTICIA8|Nuevos horizontes para el arte: se expande el circuito de galerías en la provincia de Buenos...
-DETALLE8|Una nueva sede de Barro, que abrirá mañana al público en Nordelta, se suma a otros flamantes espacios y “circuitos pop up” en distintos barrios; desde San Telmo hasta San Isidro, hay propuestas para todos los gustos
+NOTICIA8|A qué hora llegan las lluvias a Buenos Aires hoy, según el SMN
+DETALLE8|El pronóstico contempla precipitaciones durante la mañana y la tarde de este viernes; cómo seguirá el tiempo el fin de semana y cuándo aparece una nueva posibilidad de lluvias
 FUENTE8|La Nacion
-NOTICIA9|Violencia en La Matanza. Un policía mató a uno de los ladrones que intentó robarle la moto
-DETALLE9|Fue el segundo caso en cinco días de asaltantes abatidos en el conurbano por policías que fueron víctimas de intentos de asaltos
+NOTICIA9|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
+DETALLE9|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
 FUENTE9|La Nacion
-NOTICIA10|Alec Baldwin cuestionó el Oscar que Michael Caine ganó en 1999: “Fue uno de los mayores robo...
-DETALLE10|A pocos días del fallecimiento del actor británico, el protagonista de La Caza del Octubre Rojo reavivó una polémica que llevaba 25 años latente
+NOTICIA10|Vacunos: cierre de semana en positivo en el Mercado Agroganadero de Cañuelas
+DETALLE10|Con una entrada de 4498 cabezas, se pagó $4500 por novillos; el Índice Novillo del Mercado Agroganadero quedó en $3881,955 con un promedio semanal de $3887,710
 FUENTE10|La Nacion
-NOTICIA11|Guerra en Yemen: los hutíes lanzaron misiles contra Arabia Saudita tras un ataque de Riad qu...
-DETALLE11|Las defensas del reino neutralizaron los proyectiles durante la noche del viernes, después de que el movimiento armado respaldado por Irán anunciara represalias frente a los bombardeos recientes en Yemen
-FUENTE11|Infobae Mundo
-NOTICIA12|"Estamos secuestrados", "SOS": Migrantes protestan en centro de detención de ICE en Miami
-DETALLE12|Migrantes en un centro de detención de Miami protestaron formando un "SOS" con ropa y sosteniendo un cartel denunciando secuestro. Organizaciones civiles destacan condiciones inhumanas en el lugar, como sobrepoblación y falta de higiene, agravadas por políticas migratorias estatales.
-FUENTE12|Clarin
-NOTICIA13|Cortes en Lugones: pese a los avances en las obras, desde el gobierno porteño afirman que no...
-DETALLE13|El Ministerio de Infraestructura confirmó que durante las fiestas no habrá restricciones en la circulación; los trabajos más prolongados corresponden a la colocación de pilotes
+NOTICIA11|Gabriel Rolón y los momentos irrepetibles de la vida: qué hace que una experiencia solo pued...
+DETALLE11|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+FUENTE11|La Nacion
+NOTICIA12|Nuevos horizontes para el arte: se expande el circuito de galerías en la provincia de Buenos...
+DETALLE12|Una nueva sede de Barro, que abrirá mañana al público en Nordelta, se suma a otros flamantes espacios y “circuitos pop up” en distintos barrios; desde San Telmo hasta San Isidro, hay propuestas para todos los gustos
+FUENTE12|La Nacion
+NOTICIA13|Violencia en La Matanza. Un policía mató a uno de los ladrones que intentó robarle la moto
+DETALLE13|Fue el segundo caso en cinco días de asaltantes abatidos en el conurbano por policías que fueron víctimas de intentos de asaltos
 FUENTE13|La Nacion
-NOTICIA14|“El argentino comió nuestra carne toda la vida”: la ambiciosa apuesta de Hereford para expan...
-DETALLE14|La nueva conducción de la Asociación Argentina Criadores de Hereford apunta a sumar frigoríficos al programa de certificación y ampliar los puntos de venta; proyecta aumentar un 30% el número de socios en 2027
+NOTICIA14|Alec Baldwin cuestionó el Oscar que Michael Caine ganó en 1999: “Fue uno de los mayores robo...
+DETALLE14|A pocos días del fallecimiento del actor británico, el protagonista de La Caza del Octubre Rojo reavivó una polémica que llevaba 25 años latente
 FUENTE14|La Nacion
-NOTICIA15|Corte Suprema de EEUU suspende temporalmente orden que podría restituir TPS a venezolanos
-DETALLE15|La Corte Suprema de EE.UU. suspendió temporalmente una orden que afectaría las protecciones de migrantes venezolanos. La decisión de Kagan responde a una apelación del gobierno anterior.El TPS, creado en 1990, protege a migrantes de la deportación. La administración actual mantuvo protecciones para algunos países, a...
-FUENTE15|Clarin
-NOTICIA16|Pepe Chatruc, en boca de todos: su romance oculto con una conocida periodista
-DETALLE16|Todo habría comenzado tras una entrevista en un evento, con mensajes directos y un nivel de intensidad que ya da que hablar en el ambiente
-FUENTE16|La Nacion
-NOTICIA17|Un hombre abrió fuego en un centro islámico en Estados Unidos y lo transmitió en vivo: hay d...
-DETALLE17|El atacante de 19 años murió; vestido con un uniforme militar, quiso ingresar a la mezquita y fue frenado por un guardia de seguridad
+NOTICIA15|Guerra en Yemen: los hutíes lanzaron misiles contra Arabia Saudita tras un ataque de Riad qu...
+DETALLE15|Las defensas del reino neutralizaron los proyectiles durante la noche del viernes, después de que el movimiento armado respaldado por Irán anunciara represalias frente a los bombardeos recientes en Yemen
+FUENTE15|Infobae Mundo
+NOTICIA16|"Estamos secuestrados", "SOS": Migrantes protestan en centro de detención de ICE en Miami
+DETALLE16|Migrantes en un centro de detención de Miami protestaron formando un "SOS" con ropa y sosteniendo un cartel denunciando secuestro. Organizaciones civiles destacan condiciones inhumanas en el lugar, como sobrepoblación y falta de higiene, agravadas por políticas migratorias estatales.
+FUENTE16|Clarin
+NOTICIA17|Cortes en Lugones: pese a los avances en las obras, desde el gobierno porteño afirman que no...
+DETALLE17|El Ministerio de Infraestructura confirmó que durante las fiestas no habrá restricciones en la circulación; los trabajos más prolongados corresponden a la colocación de pilotes
 FUENTE17|La Nacion
-NOTICIA18|Milei y la moneda en el aire
-DETALLE18|Las elecciones argentinas ingresan en el radar de los grandes eventos de geopolítica de 2027. Karina prepara la maquinaria electoral sobre una base de desconfianza interna. Un escenario mundial menos propicio para el Presidente.
-FUENTE18|Clarin
-NOTICIA19|Cómo se busca un refuerzo en el fútbol argentino: los secretos de un oficio que se volvió in...
-DETALLE19|Más del 80% de los clubes cuentan con un área especializada: quiénes son, qué poder tienen y cómo se preparan para cada mercado
-FUENTE19|La Nacion
-NOTICIA20|Licitación de deuda: el Gobierno no renovó el total de lo que le vence y liberará $1,3 billo...
-DETALLE20|Para los analistas, esa posibilidad ayudaría a que se evite mayor volatilidad en las tasas de corto plazo
+NOTICIA18|“El argentino comió nuestra carne toda la vida”: la ambiciosa apuesta de Hereford para expan...
+DETALLE18|La nueva conducción de la Asociación Argentina Criadores de Hereford apunta a sumar frigoríficos al programa de certificación y ampliar los puntos de venta; proyecta aumentar un 30% el número de socios en 2027
+FUENTE18|La Nacion
+NOTICIA19|Corte Suprema de EEUU suspende temporalmente orden que podría restituir TPS a venezolanos
+DETALLE19|La Corte Suprema de EE.UU. suspendió temporalmente una orden que afectaría las protecciones de migrantes venezolanos. La decisión de Kagan responde a una apelación del gobierno anterior.El TPS, creado en 1990, protege a migrantes de la deportación. La administración actual mantuvo protecciones para algunos países, a...
+FUENTE19|Clarin
+NOTICIA20|Pepe Chatruc, en boca de todos: su romance oculto con una conocida periodista
+DETALLE20|Todo habría comenzado tras una entrevista en un evento, con mensajes directos y un nivel de intensidad que ya da que hablar en el ambiente
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
