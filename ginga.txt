@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16 C - Nublado - Viento 13.4 km/h NE
-ACTUALIZADO|2026-12-11 10:01:18
+CLIMA|15.5 C - Llovizna - Viento 19.7 km/h NE
+ACTUALIZADO|2026-12-11 11:01:19
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Un diputado del Partido Comunista español denunció que el Gobierno no lo dejó entrar al país
-DETALLE1|Enrique Santiago iba a un encuentro del Grupo de Puebla; aseguró que la administración mileísta lo expulsó tras aterrizar en Buenos Aires
+NOTICIA1|De Dillom a Virus: el festival Camping Bariloche anunció su programación para el verano 2027
+DETALLE1|El festival celebrará su quinta edición durante cuatro jueves consecutivos de enero, con dos sedes y una grilla que reúne a referentes del rock argentino, el pop electrónico y la escena independiente
 FUENTE1|La Nacion
-NOTICIA2|Hugo Pena: una vida ejemplar, una muerte absurda y el recuerdo amargo recuerdo de su hijo y ...
-DETALLE2|En el verano de 1981, mientras se recuperaba de una operación en el tobillo, el capitán del Ciclón protagonizó un accidente doméstico fatal que enlutó al fútbol argentino; tenía sólo 29 años
+NOTICIA2|GTA 6 arrasa en los Game Awards 2026 y se lleva el premio del “Juego del Año”
+DETALLE2|Grand Theft Auto VI se quedó con el GOTY en The Game Awards 2026 y suma ocho premios
 FUENTE2|La Nacion
-NOTICIA3|Revés a Marruecos: la Asamblea de la ONU reafirma al Sáhara Occidental como excolonia con de...
-DETALLE3|El texto obtuvo 173 votos favorables y solo dos en contra, los de Estados Unidos e Israel, mientras que Rabat sorprendió al respaldarlo pese a rechazar la independencia del territorio
+NOTICIA3|El Gobierno no le permitió entrar al país a un diputado español aliado de Pedro Sánchez
+DETALLE3|Enrique Santiago iba a un encuentro del Grupo de Puebla; aseguró que la administración mileísta lo expulsó tras aterrizar en Buenos Aires
 FUENTE3|La Nacion
-NOTICIA4|Río de Janeiro aplicará una tasa turística que encarecerá las vacaciones en 2027: cuánto más...
-DETALLE4|Río de Janeiro aplicará una nueva tasa turística que encarecerá las vacaciones. Los legisladores de la ciudad aprobaron un cobro diario por pernocte; la medida busca financiar servicios urbanos clave y comenzará a regir a partir de 2027. Conozca cómo afectará a los visitantes brasileños y extranjeros este nuevo impu...
+NOTICIA4|Faustino Oro tiene una proyección sin límites: el impacto en los demás ajedrecistas
+DETALLE4|Su ilusión puede extenderse, con pleno derecho, a ser campeón mundial y a número uno del ranking mundial
 FUENTE4|La Nacion
-NOTICIA5|A qué hora llegan las lluvias a Buenos Aires hoy, según el SMN
-DETALLE5|El pronóstico contempla precipitaciones durante la mañana y la tarde de este viernes; cómo seguirá el tiempo el fin de semana y cuándo aparece una nueva posibilidad de lluvias
+NOTICIA5|“Mis padres no habrían estado de acuerdo”: habla el chileno que pagó 5,8 millones de dólares...
+DETALLE5|Heredero de la dinastía textil más grande de Sudamérica, Jorge Yarur Bascuñán desafió el mandato familiar para batir un récord al convertirse en el nuevo dueño de un emblemático diseño que usó la princesa de Gales
 FUENTE5|La Nacion
-NOTICIA6|El argentino Germán Giuliani, detenido en Venezuela, fue condenado a 30 años de prisión
-DETALLE6|El gobierno chavista lo acusó por narcotráfico; la senadora por La Libertad Avanza y exministra de Seguridad Patricia Bullrich posteó un mensaje tras conocerse la noticia
+NOTICIA6|Noticias del TPS: la apelación de emergencia de Trump a la Corte Suprema contra el beneficio...
+DETALLE6|Noticias del TPS: Trump presentó una apelación de emergencia ante la Corte Suprema para frenar el beneficio que protege a 600.000 venezolanos de la deportación
 FUENTE6|La Nacion
-NOTICIA7|Se filtró la invitación al cumpleaños de 40 años de Wanda Nara: el guiño a Mauro Icardi
-DETALLE7|La tarjeta para la celebración del 18 de diciembre en el Palacio Sans Souci resignifica votos nupciales, impone un código estético estricto y anticipa grabaciones para su serie
+NOTICIA7|El argentino Germán Giuliani, detenido en Venezuela, fue condenado a 30 años de prisión
+DETALLE7|El gobierno chavista lo acusó por narcotráfico; la senadora por La Libertad Avanza y exministra de Seguridad Patricia Bullrich posteó un mensaje tras conocerse la noticia
 FUENTE7|La Nacion
-NOTICIA8|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
-DETALLE8|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
+NOTICIA8|A qué hora llegan las lluvias a Buenos Aires hoy, según el SMN
+DETALLE8|El pronóstico contempla precipitaciones durante la mañana y la tarde de este viernes; cómo seguirá el tiempo el fin de semana y cuándo aparece una nueva posibilidad de lluvias
 FUENTE8|La Nacion
-NOTICIA9|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE9|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA9|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
+DETALLE9|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
 FUENTE9|La Nacion
-NOTICIA10|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
-DETALLE10|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
+NOTICIA10|Un hacker afirma que accedió a los pasaportes de líderes mundiales tras vulnerar sistemas mi...
+DETALLE10|El investigador de seguridad Eaton Zveare aseguró haber entrado a las bases de datos de Nigeria, Zambia, Fiji, Etiopía, Sri Lanka y Ghana; el gobierno británico investiga “con urgencia” una posible filtración
 FUENTE10|La Nacion
-NOTICIA11|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
-DETALLE11|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA11|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE11|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE11|La Nacion
-NOTICIA12|Darío Sztajnszrajber explica en detalle para qué sirve la filosofía en la vida cotidiana más...
-DETALLE12|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA12|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
+DETALLE12|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
 FUENTE12|La Nacion
-NOTICIA13|Así es El Dok Haras, la imponente estancia donde se casarán Tini Stoessel y Rodrigo De Paul
-DETALLE13|Ubicada en Exaltación de la Cruz, se destaca por sus espacios al aire libre, rodeados de naturaleza, salones de temática campestre y comodidades para los novios e invitados
+NOTICIA13|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
+DETALLE13|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE13|La Nacion
-NOTICIA14|Javier Milei y sus medidas, en vivo: “Nos estamos preparando para sacar a la Provincia de cu...
-DETALLE14|El minuto a minuto de las decisiones del jefe de Estado, de las reacciones de la oposición y de las declaraciones de los funcionarios
+NOTICIA14|Darío Sztajnszrajber explica en detalle para qué sirve la filosofía en la vida cotidiana más...
+DETALLE14|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE14|La Nacion
-NOTICIA15|Efemérides del 11 de diciembre: ¿qué pasó un día como hoy?
-DETALLE15|Las efemérides de la jornada incluyen el Día del Tango, que recuerda el nacimiento de Carlos Gardel; entre otros aniversarios y eventos asociados a la fecha
+NOTICIA15|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE15|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1675; cómo se comportan los dólares financieros
 FUENTE15|La Nacion
-NOTICIA16|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE16|La divisa oficial se comercializó a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubicó en $1675; cómo se comportan los dólares financieros
+NOTICIA16|A un mes de la visita León XIV, cómo sigue el fenómeno que generó en las iglesias
+DETALLE16|Más de 6.000.000 de personas asistieron a las actividades que realizó el Sumo Pontífice en el país durante noviembre; testimonios de jóvenes, adultos y mayores que van y vuelven a misa
 FUENTE16|La Nacion
-NOTICIA17|Jorge Almirón: de las dos semanas turbulentas y el curioso respaldo del presidente, a conver...
-DETALLE17|Tres derrotas, entre el 16 y 31 de mayo, jaquearon la continuidad del DT en Rosario Central; la conquista de la Supercopa Internacional fue el despegue
+NOTICIA17|Antes de la cumbre en La Rioja, el Grupo de Puebla repudió la decisión de Milei de impedir e...
+DETALLE17|Piden que el Gobierno revise la expulsión de Enrique Santiago, exfuncionario de Pedro Sánchez, quien iba a participar de la reunión del espacio progresista; “Grave antecedente para la convivencia democrática”, dijeron
 FUENTE17|La Nacion
-NOTICIA18|Maná en River: un viaje por sus cuatro décadas, la cercanía con el público y un homenaje con...
-DETALLE18|En el marco de su “Vivir Sin Aire Tour”, la banda mexicana desembarcó en Buenos Aires con un show “monumental”
+NOTICIA18|Hugo Pena: una vida ejemplar, una muerte absurda y el recuerdo amargo de su hijo y de sus co...
+DETALLE18|En el verano de 1981, mientras se recuperaba de una operación en el tobillo, el capitán del Ciclón protagonizó un accidente doméstico fatal que enlutó al fútbol argentino; tenía sólo 29 años
 FUENTE18|La Nacion
-NOTICIA19|Noticias del DHS: si la Corte Suprema frena el fallo del TPS venezolano, no habrá protección...
-DETALLE19|Noticias del DHS: si la Corte Suprema frena el fallo sobre el TPS para venezolanos, miles de beneficiarios podrían perder la protección contra la deportación y los permisos de trabajo EAD
+NOTICIA19|Nicolás Otamendi volvió para esto: quiere cumplir el sueño de ser campeón con River en “su” ...
+DETALLE19|Ganó 26 títulos en su carrera y tras ser campeón del mundo y armar una carrera intachable en Europa, volvió a la Argentina para jugar en el club que es hincha
 FUENTE19|La Nacion
-NOTICIA20|El régimen de Irán declaró otro feriado para ahorrar energía ante la crisis provocada por el...
-DETALLE20|La medida se repite por segunda vez en una semana y refleja el deterioro del suministro de gas causado por el conflicto con el país norteamericano e Israel. El gobierno argumenta que también hay una epidemia de gripe
+NOTICIA20|La conmovedora historia de Punch, el mono abandonado por su madre que encontró consuelo en u...
+DETALLE20|Murió por un cuadro intestinal, según informó el zoológico japonés donde vivía. Su vínculo con un muñeco fue furor en redes sociales y lo convirtió en un fenómeno global
 FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
