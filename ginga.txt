@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.3 C - Nublado - Viento 13.8 km/h NE
-ACTUALIZADO|2026-12-11 09:22:55
+CLIMA|16 C - Nublado - Viento 13.4 km/h NE
+ACTUALIZADO|2026-12-11 10:01:18
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Corte total en la autopista Illia: volcó un camión con remolque y quedó cruzado sobre los ca...
-DETALLE1|El tránsito mano a la provincia de Buenos Aires está complemente paralizado; el conductor fue rescato por bomberos
+NOTICIA1|Un diputado del Partido Comunista español denunció que el Gobierno no lo dejó entrar al país
+DETALLE1|Enrique Santiago iba a un encuentro del Grupo de Puebla; aseguró que la administración mileísta lo expulsó tras aterrizar en Buenos Aires
 FUENTE1|La Nacion
-NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE2|La divisa oficial se comercializó a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubicó en $1675; cómo se comportan los dólares financieros
+NOTICIA2|Hugo Pena: una vida ejemplar, una muerte absurda y el recuerdo amargo recuerdo de su hijo y ...
+DETALLE2|En el verano de 1981, mientras se recuperaba de una operación en el tobillo, el capitán del Ciclón protagonizó un accidente doméstico fatal que enlutó al fútbol argentino; tenía sólo 29 años
 FUENTE2|La Nacion
-NOTICIA3|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE3|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA3|Revés a Marruecos: la Asamblea de la ONU reafirma al Sáhara Occidental como excolonia con de...
+DETALLE3|El texto obtuvo 173 votos favorables y solo dos en contra, los de Estados Unidos e Israel, mientras que Rabat sorprendió al respaldarlo pese a rechazar la independencia del territorio
 FUENTE3|La Nacion
-NOTICIA4|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
-DETALLE4|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
+NOTICIA4|Río de Janeiro aplicará una tasa turística que encarecerá las vacaciones en 2027: cuánto más...
+DETALLE4|Río de Janeiro aplicará una nueva tasa turística que encarecerá las vacaciones. Los legisladores de la ciudad aprobaron un cobro diario por pernocte; la medida busca financiar servicios urbanos clave y comenzará a regir a partir de 2027. Conozca cómo afectará a los visitantes brasileños y extranjeros este nuevo impu...
 FUENTE4|La Nacion
-NOTICIA5|Alan Chaves logró en Estados Unidos una victoria para despejar fantasmas y retomar la senda ...
-DETALLE5|El bonaerense le ganó holgadamente al veterano puertorriqueño Christopher Díaz y quitó los nubarrones que se habían posado en su carrera tras la derrota ante Eridson García en septiembre
+NOTICIA5|A qué hora llegan las lluvias a Buenos Aires hoy, según el SMN
+DETALLE5|El pronóstico contempla precipitaciones durante la mañana y la tarde de este viernes; cómo seguirá el tiempo el fin de semana y cuándo aparece una nueva posibilidad de lluvias
 FUENTE5|La Nacion
-NOTICIA6|A un mes de la visita León XIV, cómo sigue el fenómeno que generó en las iglesias
-DETALLE6|Más de 6.000.000 de personas asistieron a las actividades que realizó el Sumo Pontífice en el país durante noviembre; testimonios de jóvenes, adultos y mayores que van y vuelven a misa
+NOTICIA6|El argentino Germán Giuliani, detenido en Venezuela, fue condenado a 30 años de prisión
+DETALLE6|El gobierno chavista lo acusó por narcotráfico; la senadora por La Libertad Avanza y exministra de Seguridad Patricia Bullrich posteó un mensaje tras conocerse la noticia
 FUENTE6|La Nacion
-NOTICIA7|La explosión de un vehículo en el centro de Kiev dejó cuatro muertos: investigan el caso com...
-DETALLE7|El vehículo estalló en pleno corazón de la capital ucraniana y las causas están bajo investigacion de las autoridades. Además, una persona quedó herida y el frente del edificio de oficinas cercano quedo destrozado, con vidrios esparcidos por toda la acera. IMÁGENES SENSIBLES
-FUENTE7|Infobae Mundo
-NOTICIA8|Javier Milei y sus medidas, en vivo: “Nos estamos preparando para sacar a la Provincia de cu...
-DETALLE8|El minuto a minuto de las decisiones del jefe de Estado, de las reacciones de la oposición y de las declaraciones de los funcionarios
+NOTICIA7|Se filtró la invitación al cumpleaños de 40 años de Wanda Nara: el guiño a Mauro Icardi
+DETALLE7|La tarjeta para la celebración del 18 de diciembre en el Palacio Sans Souci resignifica votos nupciales, impone un código estético estricto y anticipa grabaciones para su serie
+FUENTE7|La Nacion
+NOTICIA8|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
+DETALLE8|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
 FUENTE8|La Nacion
-NOTICIA9|Presos denuncian torturas y hambre en la megacárcel que Costa Rica construyó con ayuda de Bu...
-DETALLE9|Durante una inspección sorpresa, varios internos le mostraron moretones al fiscal general y le pidieron auxilio; sus familiares relataron que reciben poca comida y que tienen dificultades para visitarlos
+NOTICIA9|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE9|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE9|La Nacion
-NOTICIA10|Darío Sztajnszrajber explica en detalle para qué sirve la filosofía en la vida cotidiana más...
-DETALLE10|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA10|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
+DETALLE10|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
 FUENTE10|La Nacion
-NOTICIA11|Luto en el polo: Luisa Miguens de Tanoira, una mujer curiosa, inquieta, llena de amor y un p...
-DETALLE11|Su obra “Pasión y Gloria”, dedicada al deporte que la apasionó de chica, es un reflejo de su dedicación. El mandato a sus hijos y su vida con un crack: Gonzalo Tanoira
+NOTICIA11|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
+DETALLE11|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE11|La Nacion
-NOTICIA12|De qué murió Punch, el mono que emocionó al mundo al encontrar consuelo en un peluche tras s...
-DETALLE12|Su historia se conoció tiempo atrás y se viralizó en las redes sociales al despertar la ternura de miles de personas; los detalles de sus últimos días
+NOTICIA12|Darío Sztajnszrajber explica en detalle para qué sirve la filosofía en la vida cotidiana más...
+DETALLE12|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE12|La Nacion
-NOTICIA13|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
-DETALLE13|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA13|Así es El Dok Haras, la imponente estancia donde se casarán Tini Stoessel y Rodrigo De Paul
+DETALLE13|Ubicada en Exaltación de la Cruz, se destaca por sus espacios al aire libre, rodeados de naturaleza, salones de temática campestre y comodidades para los novios e invitados
 FUENTE13|La Nacion
-NOTICIA14|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
-DETALLE14|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
+NOTICIA14|Javier Milei y sus medidas, en vivo: “Nos estamos preparando para sacar a la Provincia de cu...
+DETALLE14|El minuto a minuto de las decisiones del jefe de Estado, de las reacciones de la oposición y de las declaraciones de los funcionarios
 FUENTE14|La Nacion
-NOTICIA15|EE.UU. intensifica la presión sobre los líderes cubanos: acepten el exilio o se arriesgan a ...
-DETALLE15|El plan parece estar encontrando obstáculos, ya que los líderes cubanos dudan de que EE.UU. cumpla su amenaza de invasión.
-FUENTE15|Clarin
-NOTICIA16|Hay alerta amarilla por tormentas y nevadas para este viernes 11 de diciembre: las provincia...
-DETALLE16|El SMN informó que se esperan lluvias en distintas provincias del país; en la Ciudad la máxima será de 27°C
+NOTICIA15|Efemérides del 11 de diciembre: ¿qué pasó un día como hoy?
+DETALLE15|Las efemérides de la jornada incluyen el Día del Tango, que recuerda el nacimiento de Carlos Gardel; entre otros aniversarios y eventos asociados a la fecha
+FUENTE15|La Nacion
+NOTICIA16|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE16|La divisa oficial se comercializó a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubicó en $1675; cómo se comportan los dólares financieros
 FUENTE16|La Nacion
-NOTICIA17|Fecha de cobro de Anses: el cronograma de pagos para este viernes 11 de diciembre
-DETALLE17|El organismo previsional sigue con el calendario de pagos de jubilaciones mínimas y AUH, entre otras asignaciones sociales
+NOTICIA17|Jorge Almirón: de las dos semanas turbulentas y el curioso respaldo del presidente, a conver...
+DETALLE17|Tres derrotas, entre el 16 y 31 de mayo, jaquearon la continuidad del DT en Rosario Central; la conquista de la Supercopa Internacional fue el despegue
 FUENTE17|La Nacion
-NOTICIA18|Cumbre del G20 en Miami: Xi Jinping confirmó su asistencia y Mohamed bin Salman no viajará
-DETALLE18|La cumbre del grupo que reúne a las 20 principales economías se celebrará en Miami el próximo lunes y martes y podría ser la ocasión para Estados Unidos y China de prorrogar su tregua comercial
-FUENTE18|Infobae Mundo
-NOTICIA19|El gobierno de Milei le negó el ingreso al país al líder del Partido Comunista español: viaj...
-DETALLE19|Se trata de Enrique Santiago, quien fue secretario de Estado para la Agenda 2030 durante el gobierno de Pedro Sánchez."Me está deportando el señor Milei de la Argentina", relató en un video que subió a redes sociales.
-FUENTE19|Clarin
-NOTICIA20|El comunicado de La Libertad Avanza Santa Cruz tras la muerte de Maximiliano Kruger, funcion...
-DETALLE20|Desde el partido violeta, donde militaba, pidieron “reflexionar sobre las presiones y el hostigamiento”; el jefe de Administración del organismo, investigado por corrupción, falleció tras caer de un sexto piso
-FUENTE20|La Nacion
+NOTICIA18|Maná en River: un viaje por sus cuatro décadas, la cercanía con el público y un homenaje con...
+DETALLE18|En el marco de su “Vivir Sin Aire Tour”, la banda mexicana desembarcó en Buenos Aires con un show “monumental”
+FUENTE18|La Nacion
+NOTICIA19|Noticias del DHS: si la Corte Suprema frena el fallo del TPS venezolano, no habrá protección...
+DETALLE19|Noticias del DHS: si la Corte Suprema frena el fallo sobre el TPS para venezolanos, miles de beneficiarios podrían perder la protección contra la deportación y los permisos de trabajo EAD
+FUENTE19|La Nacion
+NOTICIA20|El régimen de Irán declaró otro feriado para ahorrar energía ante la crisis provocada por el...
+DETALLE20|La medida se repite por segunda vez en una semana y refleja el deterioro del suministro de gas causado por el conflicto con el país norteamericano e Israel. El gobierno argumenta que también hay una epidemia de gripe
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
