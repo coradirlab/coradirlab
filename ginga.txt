@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|13.8 C - Nublado - Viento 13 km/h NE
-ACTUALIZADO|2026-12-10 21:01:20
+CLIMA|13.8 C - Nublado - Viento 12.6 km/h NE
+ACTUALIZADO|2026-12-10 21:31:49
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Milei dijo que LLA va a ganar la Provincia en 2027: “Estamos a un paso de llenarles las urna...
-DETALLE1|El Presidente encabezó un congreso bonaerense e hizo guiños a Santilli y a Pareja; subió al ring a Kicillof con críticas constantes; prometió que el año que viene la inflación va a arrancar con cero
-FUENTE1|La Nacion
-NOTICIA2|Lo que la economía no da, lo prestan la política y la gente
-DETALLE2|El Presidente logró cerrar su tercer con elevadas expectativas para reelegir; pero no es suficiente: la evolución de la situación económica, la paciencia social y la oferta que logren componer sus adversarios serán decisivas
+NOTICIA1|EN VIVO: Gadi Eisenkot es el nuevo primer ministro de Israel: “Es una responsabilidad muy gr...
+DETALLE1|
+FUENTE1|Infobae Mundo
+NOTICIA2|Milei dijo que LLA va a ganar la Provincia en 2027: “Estamos a un paso de llenarles las urna...
+DETALLE2|El Presidente encabezó un congreso bonaerense e hizo guiños a Santilli y a Pareja; subió al ring a Kicillof con críticas constantes; prometió que el año que viene la inflación va a arrancar con cero
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: “Vayamos a ganar la Provincia”, dijo el Presidente en e...
-DETALLE3|El minuto a minuto de las decisiones del mandatario, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Lo votó la Legislatura: en la ciudad, los edificios deberán disponer cargadores para autos e...
+DETALLE3|La ley fue aprobada en primera lectura y deberá pasar por audiencia pública; autorización a contraer deuda de hasta US$75 millones para completar el viaducto del Ferrocarril Belgrano Sur
 FUENTE3|La Nacion
-NOTICIA4|Una joven quedó detenida después de intentar a agredir a Javier Milei durante un acto de La ...
-DETALLE4|El episodio ocurrió durante el ingreso del Presidente a un hotel en Pilar, en el marco de un congreso partidario; según fuentes judiciales, la acusada le arrojó un panfleto y profirió insultos contra el mandatario
+NOTICIA4|Faustino Oro hizo historia: a los 13 años se convirtió en el campeón argentino de ajedrez má...
+DETALLE4|El prodigio igualó con Diego Flores y siguió desde la sala de transmisión las agónicas tablas de Fernando Peralta, que le aseguraron la corona en La Plata
 FUENTE4|La Nacion
-NOTICIA5|Faustino Oro hizo historia: a los 13 años se convirtió en el campeón argentino de ajedrez má...
-DETALLE5|El prodigio igualó con Diego Flores y siguió desde la sala de transmisión las agónicas tablas de Fernando Peralta, que le aseguraron la corona en La Plata
-FUENTE5|La Nacion
-NOTICIA6|Lluís Marimón, 98 años, sobre su longevidad: “Cuando me levanto hago cuatro ejercicios, ando...
-DETALLE6|El atleta federado más longevo de Cataluña mantiene su vitalidad a través de una rutina sencilla; rechaza las fórmulas complejas y prioriza la constancia diaria para alcanzar su meta de los 100 años; los detalles en la nota
+NOTICIA5|Zelensky afirmó que Rusia prepara un ejército de 40.000 soldados en Kaliningrado
+DETALLE5|Kiev asegura tener documentos internos rusos que descartan una amenaza militar sobre el enclave báltico. Putin anunció el mismo jueves nuevo armamento para la región y lo justificó con una supuesta conversación entre Macron y Burnham que París y Londres consideran falsa
+FUENTE5|Infobae Mundo
+NOTICIA6|Una joven quedó detenida después de intentar agredir a Javier Milei durante un acto de La Li...
+DETALLE6|El episodio ocurrió durante el ingreso del Presidente a un hotel en Pilar, en el marco de un congreso partidario; según fuentes judiciales, la acusada le arrojó un panfleto y profirió insultos contra el mandatario
 FUENTE6|La Nacion
-NOTICIA7|Cómo hacer el postre brasileño de frutillas y chocolate blanco que se volvió viral y es idea...
-DETALLE7|Con pocos ingredientes y sin necesidad de encender el horno, esta receta es una alternativa para sorprender a los invitados durante las fiestas
+NOTICIA7|Se filtró la invitación al cumpleaños de 40 años de Wanda Nara: el guiño a Mauro Icardi
+DETALLE7|La tarjeta para la celebración del 18 de diciembre en el Palacio Sans Souci resignifica votos nupciales, impone un código estético estricto y anticipa grabaciones para su serie
 FUENTE7|La Nacion
-NOTICIA8|La chicana de la China Suárez desde México el día del cumpleaños de Wanda Nara
-DETALLE8|Este 10 de diciembre la conductora celebra sus 40 años y la actriz, que está de vacaciones con Mauro Icardi, tuvo un gesto que no pasó inadvertido
+NOTICIA8|Paradojas de la gestión libertaria: las victorias no calman la tensión
+DETALLE8|El Gobierno podría mostrar una inflación más baja en noviembre y lograría una victoria política en el Congreso; sin embargo, el letargo de la actividad económica preocupa a los inversores financieros
 FUENTE8|La Nacion
-NOTICIA9|Li Ping, experta en medicina china: “La siesta está buenísima, pero no es de dos horas, es d...
-DETALLE9|La especialista ahondó en diferentes temáticas que preocupan o influyen en el individuo moderno; al mismo tiempo destacó qué hábitos pueden mejorar nuestra rutina
+NOTICIA9|Murió Luisa Miguens de Tanoira: tenía 80 años
+DETALLE9|Era hija de María Luisa Bemberg y viuda de Gonzalo Tanoira; abrazó el polo con pasión y hace días festejó sus 80 años con hijos, nietos y bisnietos en el campo familiar de General Rodríguez
 FUENTE9|La Nacion
-NOTICIA10|Le entregaron el resultado de la biopsia de otro paciente, temió tener un tumor y la Justici...
-DETALLE10|Le entregaron la biopsia de otro paciente y temió tener un tumor durante meses. La Cámara de Mercedes condenó a la clínica y al patólogo a indemnizarlo.
+NOTICIA10|Con Massa y Zamora a la cabeza, sectores del peronismo y la UCR coincidieron en un homenaje ...
+DETALLE10|En la ciudad natal del expresidente se recordaron los 43 años de la restauración democrática; hubo dirigentes radicales como Ricardo Alfonsín y Leopoldo Moreau; y enviados de Kicillof
 FUENTE10|La Nacion
-NOTICIA11|Franco Yankelevich le dedicó un sentido mensaje de cumpleaños a su abuelo Gustavo: “No me al...
-DETALLE11|El productor cumplió 77 años y su nieto mayor se expresó a través de su cuenta de Instagram; “Gracias por ser mi lugar seguro”, le dijo; los detalles en la nota
+NOTICIA11|Lo que la economía no da, lo prestan la política y la gente
+DETALLE11|El Presidente encara 2027 con elevadas expectativas para reelegir; pero no es suficiente: la evolución económica, la paciencia social y la oferta que logren componer sus adversarios serán decisivas
 FUENTE11|La Nacion
-NOTICIA12|Carlos Gutiérrez, veterinario: “Cuando un gato se acerca con la cola levantada, eso es un si...
-DETALLE12|A través de pequeños gestos cotidianos, los felinos transmiten mensajes que muchas veces pasan desapercibidos para sus dueños
+NOTICIA12|Gabriel Rolón cuestiona la idea de ser feliz todo el tiempo: “Es una ilusión que conduce al ...
+DETALLE12|El reconocido psicólogo y escritor compartió con LA NACION su visión sobre el concepto y propuso una alternativa para evitar frustraciones en la vida diaria
 FUENTE12|La Nacion
-NOTICIA13|Julieta Prandi mostró el lugar seguro que encontró a dos meses de su separación de Emanuel O...
-DETALLE13|La modelo compartió en sus redes sociales las mejores postales de su día al aire libre y rodeada de caballos y dejó una reflexión
+NOTICIA13|Las lecciones de El Principito sobre el amor propio y las emociones que siguen vigentes
+DETALLE13|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE13|La Nacion
-NOTICIA14|Mario Pergolini fue lapidario con Wanda Nara por su excéntrica fiesta de cumpleaños de 40: “...
-DETALLE14|El conductor se enteró del megafestejo para 200 personas que se estaría organizando en el Palacio Sans Souci y no se guardó sus opiniones
+NOTICIA14|Por qué cuesta desprenderse de los objetos viejos y qué papel juega el apego
+DETALLE14|Los expertos también consideran que este comportamiento podría estar ligado a un trastorno
 FUENTE14|La Nacion
-NOTICIA15|El truco de los chefs para servir el vitel toné en versión finger food sin que se desarme
-DETALLE15|Ideal para mesas navideñas descontracturadas y reuniones de pie; a diferencia de los arrollados tradicionales que suelen humedecerse, esta técnica de sellado conserva la textura firme y suma un contraste fresco
+NOTICIA15|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE15|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE15|La Nacion
-NOTICIA16|Felisa González, 102 años: “Desayuno leche con galletas María todos los días”
-DETALLE16|Vive y trabaja en el campo desde que tiene uso de razón; su vida transcurre entre la familia y lo que aporta la tierra, fundamentos que según ella la mantienen con vitalidad
+NOTICIA16|Javier Milei y sus medidas, en vivo: “Vayamos a ganar la Provincia”, dijo el Presidente en e...
+DETALLE16|El minuto a minuto de las decisiones del mandatario, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE16|La Nacion
-NOTICIA17|Antonela Roccuzzo se adelantó a la Navidad: look festivo, decoración y el regalo perfecto
-DETALLE17|La rosarina compartió con sus seguidores de Instagram cómo vive la que definió como “la época más bonita del año”
+NOTICIA17|Lluís Marimón, 98 años, sobre su longevidad: “Cuando me levanto hago cuatro ejercicios, ando...
+DETALLE17|El atleta federado más longevo de Cataluña mantiene su vitalidad a través de una rutina sencilla; rechaza las fórmulas complejas y prioriza la constancia diaria para alcanzar su meta de los 100 años; los detalles en la nota
 FUENTE17|La Nacion
-NOTICIA18|Carly Simon habló de los síntomas menos difundidos del Parkinson: “Esas tres cosas son las q...
-DETALLE18|La cantante, de 83 años, contó cómo comenzaron las primeras señales, las dificultades que llegó a tener para caminar y el impacto emocional del diagnóstico
+NOTICIA18|Cómo hacer el postre brasileño de frutillas y chocolate blanco que se volvió viral y es idea...
+DETALLE18|Con pocos ingredientes y sin necesidad de encender el horno, esta receta es una alternativa para sorprender a los invitados durante las fiestas
 FUENTE18|La Nacion
-NOTICIA19|Crearon un peine para combatir la alopecia: “Aumenta significativamente la eficacia de la re...
-DETALLE19|Investigadores desarrollaron un dispositivo bioelectrónico que utiliza impulsos eléctricos y moléculas terapéuticas; logra la recuperación de casi la totalidad del cabello en modelos experimentales
+NOTICIA19|La chicana de la China Suárez desde México el día del cumpleaños de Wanda Nara
+DETALLE19|Este 10 de diciembre la conductora celebra sus 40 años y la actriz, que está de vacaciones con Mauro Icardi, tuvo un gesto que no pasó inadvertido
 FUENTE19|La Nacion
-NOTICIA20|Vuelven los alacranes: qué recomiendan los expertos ante la aparición de uno en el hogar
-DETALLE20|El aumento de la temperatura moviliza a estos arácnidos hacia las viviendas; las autoridades sanitarias aconsejan medidas preventivas para evitar riesgos en la salud
+NOTICIA20|Li Ping, experta en medicina china: “La siesta está buenísima, pero no es de dos horas, es d...
+DETALLE20|La especialista ahondó en diferentes temáticas que preocupan o influyen en el individuo moderno; al mismo tiempo destacó qué hábitos pueden mejorar nuestra rutina
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
