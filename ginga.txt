@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|13.9 C - Nublado - Viento 11.4 km/h NE
-ACTUALIZADO|2026-12-11 08:01:18
+CLIMA|15 C - Nublado - Viento 13.9 km/h NE
+ACTUALIZADO|2026-12-11 09:01:16
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE1|Ayer, la divisa oficial se comercializó a $1655 para la venta en el Banco Nación
+NOTICIA1|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
+DETALLE1|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
 FUENTE1|La Nacion
-NOTICIA2|Corte total en la autopista Illia: volcó un camión con remolque y quedó cruzado sobre los ca...
-DETALLE2|El tránsito hacia la provincia de Buenos Aires está complemente paralizado
+NOTICIA2|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE2|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE2|La Nacion
-NOTICIA3|Lali estuvo en Otro día perdido y Mario Pergolini le hizo un insólito regalo de boda que la ...
-DETALLE3|La cantante estuvo en el ciclo de eltrece y el conductor la sorprendió al cumplir la promesa que le había hecho meses atrás a su marido, Pedro Rosemblat
+NOTICIA3|Luto en el polo: Luisa Miguens de Tanoira, una mujer curiosa, inquieta, llena de amor y un p...
+DETALLE3|Su obra “Pasión y Gloria”, dedicada al deporte que la apasionó de chica, es un reflejo de su dedicación. El mandato a sus hijos y su vida con un crack: Gonzalo Tanoira
 FUENTE3|La Nacion
-NOTICIA4|Javier Milei y sus medidas, en vivo: “Nos estamos preparando para sacar a la Provincia de cu...
-DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, de las reacciones de la oposición y de las declaraciones de los funcionarios
+NOTICIA4|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE4|La divisa oficial se comercializó a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubicó en $1675; cómo se comportan los dólares financieros
 FUENTE4|La Nacion
-NOTICIA5|La venezolana de 19 años con permiso de trabajo hasta 2030 que podría ser deportada tras det...
-DETALLE5|La venezolana de 19 años con permiso de trabajo hasta 2030 que podría ser deportada tras detención del ICE en un aeropuerto.
+NOTICIA5|Hay alerta amarilla por tormentas y nevadas para este viernes 11 de diciembre: las provincia...
+DETALLE5|El SMN informó que se esperan lluvias en distintas provincias del país; en la Ciudad la máxima será de 27°C
 FUENTE5|La Nacion
-NOTICIA6|La reina Máxima impactó en su visita a Qatar al lucir la pieza de joyería más valiosa de su ...
-DETALLE6|Los reyes de los Países Bajos asistieron a un banquete en el Palacio de Lusail y la monarca se robó todas las miradas con su elegante e histórico look
+NOTICIA6|Fecha de cobro de Anses: el cronograma de pagos para este viernes 11 de diciembre
+DETALLE6|El organismo previsional sigue con el calendario de pagos de jubilaciones mínimas y AUH, entre otras asignaciones sociales
 FUENTE6|La Nacion
-NOTICIA7|Menos tambos, pero también menos vacas: se aceleró la caída del rodeo lechero y hay 5% menos...
-DETALLE7|Según el OCLA, hay casi 77.500 animales menos en producción, a mismo tiempo que desaparecieron 246 establecimientos tamberos en los últimos 12 meses.Las razones que explican la "aceleración" de este fenómeno.
-FUENTE7|Clarin
-NOTICIA8|A un mes de la visita León XIV, cómo sigue el fenómeno que generó en las iglesias
-DETALLE8|Más de 6.000.000 de personas asistieron a las actividades que realizó el Sumo Pontífice en el país durante noviembre; testimonios de jóvenes, adultos y mayores que van y vuelven a misa
+NOTICIA7|Cumbre del G20 en Miami: Xi Jinping confirmó su asistencia y Mohamed bin Salman no viajará
+DETALLE7|La cumbre del grupo que reúne a las 20 principales economías se celebrará en Miami el próximo lunes y martes y podría ser la ocasión para Estados Unidos y China de prorrogar su tregua comercial
+FUENTE7|Infobae Mundo
+NOTICIA8|Javier Milei y sus medidas, en vivo: “Nos estamos preparando para sacar a la Provincia de cu...
+DETALLE8|El minuto a minuto de las decisiones del jefe de Estado, de las reacciones de la oposición y de las declaraciones de los funcionarios
 FUENTE8|La Nacion
-NOTICIA9|Un informe del PRO cuestionó la política de obra pública de Milei y advirtió por el deterior...
-DETALLE9|Un documento de Fundación Pensar, la usina de ideas del macrismo, alertó que la Argentina invirtió en infraestructura menos del 40% de lo que necesitaba en las últimas tres décadas.
-FUENTE9|Clarin
-NOTICIA10|Noticias de Mamdani: el alcalde confirma mejora de parques infantiles en los cinco distritos...
-DETALLE10|Noticias de Mamdani: cuáles son los cinco parques infantiles mejorados en Nueva York, cómo trabaja Renew Crew y dónde reportar daños en español.
+NOTICIA9|De qué murió Punch, el mono que emocionó al mundo al encontrar consuelo en un peluche tras s...
+DETALLE9|Su historia se conoció tiempo atrás y se viralizó en las redes sociales al despertar la ternura de miles de personas; los detalles de sus últimos días
+FUENTE9|La Nacion
+NOTICIA10|El comunicado de La Libertad Avanza Santa Cruz tras la muerte de Maximiliano Kruger, funcion...
+DETALLE10|Desde el partido violeta, donde militaba, pidieron “reflexionar sobre las presiones y el hostigamiento”; el jefe de Administración del organismo, investigado por corrupción, falleció tras caer de un sexto piso
 FUENTE10|La Nacion
-NOTICIA11|Reapareció después de décadas: el peligroso parásito que preocupa a las autoridades de Estad...
-DETALLE11|El parásito puede entrar por una herida y afectar a perros y otros animales.Las autoridades recomiendan revisar las lesiones y consultar rápido con un veterinario.
-FUENTE11|Clarin
-NOTICIA12|Cajones
-DETALLE12|
+NOTICIA11|La investigación que prepara Eisenkot sobre los ataques del 7 de octubre tiene a Netanyahu e...
+DETALLE11|El primer ministro que más tiempo ha gobernado Israel, se vio obligado a dejar el cargo este jueves y quedó en el centro de interés de una pesquisa largamente anunciada en el país
+FUENTE11|Infobae Mundo
+NOTICIA12|Corte total en la autopista Illia: volcó un camión con remolque y quedó cruzado sobre los ca...
+DETALLE12|El tránsito mano a la provincia de Buenos Aires está complemente paralizado; el conductor fue rescato por bomberos
 FUENTE12|La Nacion
-NOTICIA13|Asesinaron a su hijo de 11 años, se convirtió en una criminal y fue condenada: "Me creía un ...
-DETALLE13|La mujer contó cómo descubrió el pasado delictivo de su pareja después de perder a su pequeño.Actualmente cumple una condena y reconoce haber causado un enorme daño a su comunidad.
-FUENTE13|Clarin
-NOTICIA14|Lluís Marimón, 98 años, sobre su longevidad: “Cuando me levanto hago cuatro ejercicios, ando...
-DETALLE14|El atleta federado más longevo de Cataluña mantiene su vitalidad a través de una rutina sencilla; rechaza las fórmulas complejas y prioriza la constancia diaria para alcanzar su meta de los 100 años; los detalles en la nota
+NOTICIA13|Lali respondió si asistirá al casamiento de Tini Stoessel y Rodrigo De Paul: “Hablé con ella”
+DETALLE13|La intérprete de “Disciplina” recibió una invitación para la boda, pero un problema de agenda complicó los planes
+FUENTE13|La Nacion
+NOTICIA14|Jardineros en Florida podrían ser multados con hasta US$10.000 si no cumplen requisitos de n...
+DETALLE14|La SB 290 rige desde el 1 de julio de 2026: sube las multas por control de plagas, protege los equipos a gasolina y sanciona la venta puerta a puerta no autorizada.
 FUENTE14|La Nacion
-NOTICIA15|Felisa González, 102 años: “Desayuno leche con galletas María todos los días”
-DETALLE15|Vive y trabaja en el campo desde que tiene uso de razón; su vida transcurre entre la familia y lo que aporta la tierra, fundamentos que según ella la mantienen con vitalidad
-FUENTE15|La Nacion
-NOTICIA16|Vacaciones: cuánto cuesta alquilar un departamento para cuatro personas en Punta del Este y ...
-DETALLE16|Un relevamiento privado compara los precios de las playas argentinas y las de la ciudad esteña
+NOTICIA15|La explosión de un vehículo en el centro de Kiev dejó cuatro muertos: investigan el caso com...
+DETALLE15|El vehículo estalló en pleno corazón de la capital ucraniana y las causas están bajo investigacion de las autoridades. Además, una persona quedó herida y el frente del edificio de oficinas cercano quedo destrozado, con vidrios esparcidos por toda la acera
+FUENTE15|Infobae Mundo
+NOTICIA16|Un clásico de Recoleta: el bodegón de 1956 que uno de sus clientes más fieles salvó del cierre
+DETALLE16|Creado por un español, se transformó en punto de encuentro para diversos grupos de amigos; muchos años después Adolfo Laborde, empresario del campo y uno de sus habitués, decidió rescatarlo
 FUENTE16|La Nacion
-NOTICIA17|Dakota Johnson, sobre Antonio Banderas: “Quiso a mi madre, a mí y a mis hermanos con tanta f...
-DETALLE17|La actriz de 37 años expresó en varias ocasiones su amor hacia el intérprete español, quien estuvo en pareja con su madre durante dos décadas
+NOTICIA17|Tyson Fury vs. Anthony Joshua: dos superpesados con problemas y un título creado a la medida...
+DETALLE17|Los peleadores ingleses, que atraviesan el ocaso de sendas carreras, se encontrarán en Gales por un cinturón que pone en juego la AMB
 FUENTE17|La Nacion
-NOTICIA18|Carlos Gutiérrez, veterinario: “Cuando un gato se acerca con la cola levantada, eso es un si...
-DETALLE18|A través de pequeños gestos cotidianos, los felinos transmiten mensajes que muchas veces pasan desapercibidos para sus dueños
+NOTICIA18|Best Tourism Villages 2026: cuáles son los ocho pueblos argentinos que compiten por estar en...
+DETALLE18|La ceremonia de premiación se realizará este jueves 10 de diciembre en Buenos Aires; historia, gastronomía, naturaleza y tradiciones distinguen a las localidades que representan al país
 FUENTE18|La Nacion
-NOTICIA19|Según la psicología, repetir varias veces el mismo sueño no es casualidad
-DETALLE19|Los expertos advierten que los episodios oníricos recurrentes funcionan como señales del mundo emocional; estos patrones revelan conflictos internos o situaciones de estrés que demandan atención
-FUENTE19|La Nacion
-NOTICIA20|Se buscan voluntarios para vivir gratis en Bariloche a cambio de 28 horas de trabajo semanal...
-DETALLE20|El Hostel Trufa abre una convocatoria para viajeros interesados en colaborar con la atención al cliente y las tareas diarias; la propuesta ofrece alojamiento y beneficios en la Patagonia argentina
+NOTICIA19|El régimen de Irán declaró otro feriado para ahorrar energía ante la crisis provocada por la...
+DETALLE19|La medida se repite por segunda vez en una semana y refleja el deterioro del suministro de gas causado por el conflicto con el país norteamericano e Israel. El gobierno argumenta que también hay una epidemia de gripe
+FUENTE19|Infobae Mundo
+NOTICIA20|Cuál fue el rating del mano a mano entre Lali Espósito y Mario Pergolini
+DETALLE20|El late show del eltrece con la visita de la diva del pop fue seguido por más de 500.000 televidentes, en AMBA, según la medidora Ibope
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
