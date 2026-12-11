@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|12.8 C - Nublado - Viento 10.8 km/h NE
-ACTUALIZADO|2026-12-11 06:14:42
+CLIMA|13.3 C - Parcialmente nublado - Viento 9.9 km/h NE
+ACTUALIZADO|2026-12-11 07:01:19
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Son emprendedores y crearon un negocio que estrenó una industria: el fast good; ¿de qué se t...
-DETALLE1|El huevo está en el centro del proyecto gastronómico que busca tener 20 locales en dos años
+NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE1|Ayer, la divisa oficial se comercializó a $1655 para la venta en el Banco Nación
 FUENTE1|La Nacion
-NOTICIA2|A 30 años de Atorrantes, el programa que nació como una emisión pirata y terminó convertido ...
-DETALLE2|De programa de culto a éxito en la televisión abierta; LA NACION conversó con los protagonistas de un ciclo que logró conquistar al público con desparpajo, humor y originalidad
+NOTICIA2|A un mes de la visita León XIV, cómo sigue el fenómeno que generó en las iglesias
+DETALLE2|Más de 6.000.000 de personas asistieron a las actividades que realizó el Sumo Pontífice en el país durante noviembre; testimonios de jóvenes, adultos y mayores que van y vuelven a misa
 FUENTE2|La Nacion
-NOTICIA3|Condenaron a dos exjefes de Bomberos de Córdoba que durante 15 años hicieron de los controle...
-DETALLE3|Cobraban coimas para facilitar certificaciones y habilitaciones sin hacer las inspecciones requeridas
+NOTICIA3|Javier Milei y sus medidas, en vivo: “Nos estamos preparando para sacar a la Provincia de cu...
+DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, de las reacciones de la oposición y de las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Encuentran 10 cocodrilos en una vivienda de una banda terrorista en Ecuador: analizan posibl...
-DETALLE4|El Ministerio de Defensa informó que los reptiles fueron hallados en Milagro durante un operativo contra presuntos integrantes de Las Águilas, brazo armado de Los Chonerosuna. Los animales quedaron bajo custodia de autoridades ambientales locales
-FUENTE4|Infobae Mundo
-NOTICIA5|Vidrios polarizados: cuál es el mínimo de transmitancia permitido y de cuánto es la multa
-DETALLE5|La normativa fija porcentajes mínimos de transparencia para el parabrisas, los laterales y la luneta; cuánto cuesta circular con cristales que no cumplen con esos requisitos
+NOTICIA4|Noticias de Mamdani: el alcalde confirma mejora de parques infantiles en los cinco distritos...
+DETALLE4|Noticias de Mamdani: cuáles son los cinco parques infantiles mejorados en Nueva York, cómo trabaja Renew Crew y dónde reportar daños en español.
+FUENTE4|La Nacion
+NOTICIA5|Cajones
+DETALLE5|
 FUENTE5|La Nacion
-NOTICIA6|Te cargaron nafta en lugar de gasoil (o al revés): qué hacer en el momento y qué daños puede...
-DETALLE6|Cargar el combustible que no corresponda puede generarle varios daños al auto; qué se debe realizar si la confusión se concreta
+NOTICIA6|Lluís Marimón, 98 años, sobre su longevidad: “Cuando me levanto hago cuatro ejercicios, ando...
+DETALLE6|El atleta federado más longevo de Cataluña mantiene su vitalidad a través de una rutina sencilla; rechaza las fórmulas complejas y prioriza la constancia diaria para alcanzar su meta de los 100 años; los detalles en la nota
 FUENTE6|La Nacion
-NOTICIA7|Escucha este libro, lee su música
-DETALLE7|
+NOTICIA7|Felisa González, 102 años: “Desayuno leche con galletas María todos los días”
+DETALLE7|Vive y trabaja en el campo desde que tiene uso de razón; su vida transcurre entre la familia y lo que aporta la tierra, fundamentos que según ella la mantienen con vitalidad
 FUENTE7|La Nacion
-NOTICIA8|El efecto Parasite: por qué el cine internacional arrasa en los Globo de Oro y amenaza el re...
-DETALLE8|Películas ajenas a Hollywood como La bola negra, Fjörd, All of a Sudden y Possible Love ganan cada vez más terreno en las nominaciones al Globo de Oro y otros reconocimientos
+NOTICIA8|Vacaciones: cuánto cuesta alquilar un departamento para cuatro personas en Punta del Este y ...
+DETALLE8|Un relevamiento privado compara los precios de las playas argentinas y las de la ciudad esteña
 FUENTE8|La Nacion
-NOTICIA9|“La infancia no se negocia”: presentan un amparo contra Meta por la salud de los menores arg...
-DETALLE9|Se tramita en el fuero federal de Mendoza; el expediente es impulsado por la asociación civil Pacto Parental
+NOTICIA9|Dakota Johnson, sobre Antonio Banderas: “Quiso a mi madre, a mí y a mis hermanos con tanta f...
+DETALLE9|La actriz de 37 años expresó en varias ocasiones su amor hacia el intérprete español, quien estuvo en pareja con su madre durante dos décadas
 FUENTE9|La Nacion
-NOTICIA10|La extraña forma de agarrar el volante que puede ser muy peligroso ante posibles choques
-DETALLE10|Aunque parece una costumbre inofensiva, esta forma de sujetar el volante puede aumentar el riesgo de sufrir lesiones graves si se despliega el airbag
+NOTICIA10|Carlos Gutiérrez, veterinario: “Cuando un gato se acerca con la cola levantada, eso es un si...
+DETALLE10|A través de pequeños gestos cotidianos, los felinos transmiten mensajes que muchas veces pasan desapercibidos para sus dueños
 FUENTE10|La Nacion
-NOTICIA11|Dejó OpenAI, creó su propio imperio de IA y Time lo eligió personaje del año: la historia de...
-DETALLE11|Hijo de un artesano italiano, estudió física y se dedicó a la investigación científica antes de desembarcar en Silicon Valley.Participó del desarrollo de los modelos que dieron origen a ChatGPT y fundó junto a su hermana la empresa detrás de Claude.
-FUENTE11|Clarin
-NOTICIA12|El impacto de las redadas del ICE en los inmigrantes latinos: “El 74% ha visto o escuchado s...
-DETALLE12|Más de la mitad de los hispanos se siente menos seguro por las deportaciones; la inquietud es mayor entre los inmigrantes y los menores de 50 años.
+NOTICIA11|Según la psicología, repetir varias veces el mismo sueño no es casualidad
+DETALLE11|Los expertos advierten que los episodios oníricos recurrentes funcionan como señales del mundo emocional; estos patrones revelan conflictos internos o situaciones de estrés que demandan atención
+FUENTE11|La Nacion
+NOTICIA12|Se buscan voluntarios para vivir gratis en Bariloche a cambio de 28 horas de trabajo semanal...
+DETALLE12|El Hostel Trufa abre una convocatoria para viajeros interesados en colaborar con la atención al cliente y las tareas diarias; la propuesta ofrece alojamiento y beneficios en la Patagonia argentina
 FUENTE12|La Nacion
-NOTICIA13|Crearon una red digital para conectar artistas, galerías y profesionales del arte
-DETALLE13|Sandra Shappiro y Mauro Crucitta desarrollaron Embajada de Arte, una plataforma digital que reúne a artistas, galerías y profesionales del sector. El sitio permite crear perfiles gratuitos para difundir obras, trayectorias y proyectos. Con proyección internacional, busca generar nuevas conexiones y oportunidades en ...
-FUENTE13|Clarin
-NOTICIA14|Tiene un terreno sin utilizar y planea construir 15 minicasas para familias sin hogar en Geo...
-DETALLE14|Molly Holm busca transformar un espacio ubicado detrás de su negocio en un complejo de viviendas asequibles. Su objetivo es ofrecerles un lugar seguro y una nueva oportunidad a quienes atraviesan dificultades económicas.
-FUENTE14|Clarin
-NOTICIA15|Paulo Coelho, 79 años, escritor brasileño, y su reflexión sobre el crecimiento personal: "Cu...
-DETALLE15|En El Alquimista, el autor hizo hincapié en cómo los cambios que incorporamos en nuestra vida pueden repercutir en quienes nos rodean.
-FUENTE15|Clarin
-NOTICIA16|Una mujer de Wisconsin alquiló una casa durante más de diez años, cambiaron las cerraduras y...
-DETALLE16|La inquilina reclamó una compensación económica por los objetos que no pudo recuperar durante su mudanza. Un tribunal de apelaciones revisó la indemnización original y determinó qué parte del reclamo debía mantenerse.
-FUENTE16|Clarin
-NOTICIA17|Stockton: puestos vacíos y ventas en caída libre por el miedo a los operativos migratorios d...
-DETALLE17|Los vendedores de los mercados de pulgas advierten que la menor concurrencia pone en riesgo la continuidad de sus negocios.
-FUENTE17|Clarin
-NOTICIA18|Gonzalo de Castro, actor madrileño de 62 años y hermano mediano de siete, reflexiona sobre c...
-DETALLE18|Gonzalo de Castro creció entre siete hermanos y lo recuerda como una suerte enorme.Hoy afirma que la soledad de un hijo único le parece una pérdida difícil de imaginar.
-FUENTE18|Clarin
-NOTICIA19|Microbiota y obesidad: "rescate de calorías", inflamación y cómo mejorarla a través de la dieta
-DETALLE19|Las bacterias intestinales intervienen en la extracción de energía de los alimentos e inciden en los procesos inflamatorios corporales.Consejos.
-FUENTE19|Clarin
-NOTICIA20|Asegura que un espíritu la persigue, le impide tener pareja y le hace llegar dinero: "Me dij...
-DETALLE20|Una mujer relató las extrañas experiencias que comenzaron cuando decidió independizarse de sus padres.Confesó que tiene miedo de quedarse sola y perder su estabilidad económica.
-FUENTE20|Clarin
+NOTICIA13|Se filtró la invitación al cumpleaños de 40 años de Wanda Nara: el guiño a Mauro Icardi
+DETALLE13|La tarjeta para la celebración del 18 de diciembre en el Palacio Sans Souci resignifica votos nupciales, impone un código estético estricto y anticipa grabaciones para su serie
+FUENTE13|La Nacion
+NOTICIA14|Los millones de dólares que ganó Mariah Carey con su exitosa canción navideña, “All I Want f...
+DETALLE14|Lanzado en 1994, el tema acumula estimaciones millonarias en regalías, supera los 3000 millones de reproducciones y sigue dominando los rankings navideños cada temporada
+FUENTE14|La Nacion
+NOTICIA15|Los chefs se plantan: la ensalada rusa no lleva mayonesa, sino caldo de carne y mostaza
+DETALLE15|La versión germana se aleja de la tradicional que se replica en la Argentina y en España, donde la cremosidad se logra con el almidón natural del tubérculo
+FUENTE15|La Nacion
+NOTICIA16|¿Vuelve Chiquititas? Las fotos que emocionaron a los fanáticos de la ficción infantil de los 90
+DETALLE16|A más de 30 años del estreno de la exitosa tira infantil, los actores volvieron a coincidir sobre un escenario y compartieron un emotivo intercambio en redes sociales que despertó la nostalgia de toda una generación
+FUENTE16|La Nacion
+NOTICIA17|Son emprendedores y crearon un negocio que estrenó una industria: el fast good; ¿de qué se t...
+DETALLE17|El huevo está en el centro del proyecto gastronómico que busca tener 20 locales en dos años
+FUENTE17|La Nacion
+NOTICIA18|A 30 años de Atorrantes, el programa que nació como una emisión pirata y terminó convertido ...
+DETALLE18|De programa de culto a éxito en la televisión abierta; LA NACION conversó con los protagonistas de un ciclo que logró conquistar al público con desparpajo, humor y originalidad
+FUENTE18|La Nacion
+NOTICIA19|Condenaron a dos exjefes de Bomberos de Córdoba que durante 15 años hicieron de los controle...
+DETALLE19|Cobraban coimas para facilitar certificaciones y habilitaciones sin hacer las inspecciones requeridas
+FUENTE19|La Nacion
+NOTICIA20|Encuentran 10 cocodrilos en una vivienda de una banda terrorista en Ecuador: analizan posibl...
+DETALLE20|El Ministerio de Defensa informó que los reptiles fueron hallados en Milagro durante un operativo contra presuntos integrantes de Las Águilas, brazo armado de Los Chonerosuna. Los animales quedaron bajo custodia de autoridades ambientales locales
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
