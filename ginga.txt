@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|13.6 C - Nublado - Viento 14.3 km/h NE
-ACTUALIZADO|2026-12-11 00:01:16
+CLIMA|13.7 C - Nublado - Viento 13.6 km/h NE
+ACTUALIZADO|2026-12-11 01:00:03
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Las Leonas golearon a Gran Bretaña y siguen con el envión ganador en la Pro League
-DETALLE1|Las campeonas del mundo se impusieron 4 a 1 luego del triunfo en el debut en China; el sábado volverán a medirse ante las asiáticas en Córdoba
+NOTICIA1|Dario Amodei: el biofísico que se quedó con el cetro de la IA
+DETALLE1|
 FUENTE1|La Nacion
-NOTICIA2|Matías Biscay asumió como entrenador de Huracán y reveló por qué abandonó el cuerpo técnico ...
-DETALLE2|El exasistente del “Muñeco” en River Plate firmó hasta diciembre de 2027 y contará con Rodrigo Mora e Ignacio Basante como ayudantes; “Es un honor y un placer estar acá”, expresó
+NOTICIA2|Samuel Trucco y Pilar Rubio se consagraron campeones del Emiliano Grillo Junior Open
+DETALLE2|El chileno y la argentina conquistaron los títulos de las principales categorías de la tercera edición del campeonato, que concluyó este jueves en Pilará Golf
 FUENTE2|La Nacion
-NOTICIA3|Son emprendedores y crearon un negocio que estrenó una industria: el fast good; ¿de qué se t...
-DETALLE3|El huevo está en el centro del proyecto gastronómico que busca tener 20 locales en dos años
+NOTICIA3|Entre trenes y buena cocina: el nuevo bistró de un chef estrella que conquista Retiro
+DETALLE3|Ubicado dentro del Museo Nacional Ferroviario, Chuchú rescata clásicos argentinos, suma una terraza con vistas a las vías y ya recibió un reconocimiento Bib Gourmand de la Guía Michelin
 FUENTE3|La Nacion
-NOTICIA4|Calendario Anses: cuándo cobro la AUH en diciembre 2026 si mi DNI termina en 3
-DETALLE4|El cronograma de pagos de la Anses para el último mes del año incluye la fecha de cobro de los beneficiarios de la Asignación Universal por Hijo con documento finalizado en 3
+NOTICIA4|El lamentable abandono del esfuerzo y la vida virtuosa
+DETALLE4|Desde hace un tiempo, el hombre viene observando con recelo o directamente negando la excelencia de cualidades que eran consideradas valiosas
 FUENTE4|La Nacion
-NOTICIA5|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
-DETALLE5|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA5|Contra el fanatismo, ¡educación!
+DETALLE5|Un aprendizaje de calidad conduce a desarrollar una sana capacidad crítica y reflexiva, despertando genuino interés por lo que el otro tiene para decir o aportar
 FUENTE5|La Nacion
-NOTICIA6|Javier Milei y sus medidas, en vivo: “Vayamos a ganar la Provincia”, dijo el Presidente en e...
-DETALLE6|El minuto a minuto de las decisiones del mandatario, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA6|El peligroso juego de calmar a los mercados y recrear expectativas
+DETALLE6|Adelantar la campaña no le dio resultado hasta ahora al gobierno para apaciguarlos. La ley del juego y el fin de la tregua con la Iglesia por la pobreza. La puja por la caja del juego en la provincia de Buenos Aires
 FUENTE6|La Nacion
-NOTICIA7|Así inclinaron los partidos árabes la investidura de Eisenkot en Israel: el Likud lo calific...
-DETALLE7|Los ocho votos de Raam y la abstención de la Lista Conjunta resultaron clave para la investidura del exjefe del Ejército y la salida de Netanyahu tras casi 19 años en el poder, ya que sin el apoyo islamista la votación habría terminado empatada
-FUENTE7|Infobae Mundo
-NOTICIA8|Cómo era la maniobra de corrupción que llevó a cuatro comisarios de la bonaerense tras las r...
-DETALLE8|Los detenidos jefes policiales obligaban al personal bajo su mando a entregar el dinero que debían cobrar por las horas adicionales
+NOTICIA7|Dolarizar para asegurar y profundizar el legado
+DETALLE7|Tomar esa medida generaría un shock positivo que permitiría lograr un crecimiento fuerte y sostenible en el largo plazo; también beneficiaría electoralmente a Milei y facilitaría la profundización de las reformas
+FUENTE7|La Nacion
+NOTICIA8|Ordenar el caos vehicular
+DETALLE8|
 FUENTE8|La Nacion
-NOTICIA9|Un sismo de magnitud 4,6 sacudió Venezuela: los videos de la desesperación por el recuerdo d...
-DETALLE9|El temblor tuvo epicentro en Naiguatá, en el costero estado La Guaira, uno de los más afectados por el doblete sísmico de junio pasado.Hubo corridas en los shoppings y evacuados en las calles.
-FUENTE9|Clarin
-NOTICIA10|La inquietud por el traspaso de la Justicia a la Ciudad recorrió la recepción de la cena anu...
-DETALLE10|La reunión en La Rural congregó a jueces, fiscales y funcionarios del Gobierno; las expectativas por los discursos de Rosenkrantz, Basso y el ministro Mahiques
+NOTICIA9|Cartas de lectores: Cuidar lo público, ¿educación o manipulación?, no solo Santucho
+DETALLE9|
+FUENTE9|La Nacion
+NOTICIA10|Un clásico de Recoleta: el bodegón de 1956 que uno de sus clientes más fieles salvó del cierre
+DETALLE10|Creado por un español, se transformó en punto de encuentro para diversos grupos de amigos; muchos años después Adolfo Laborde, empresario del campo y uno de sus habitués, decidió rescatarlo
 FUENTE10|La Nacion
-NOTICIA11|Quiénes son las autoridades de la UCA que respaldaron al sociólogo Agustín Salvia
-DETALLE11|El rector, tres vicerrectores, cinco profesores, decanos y delegados de sede del interior conforman el Consejo Superior que se pronunció en favor de la defensa de la libertad académica, de investigación y de expresión, frente a los ataques de Milei
+NOTICIA11|7 películas de superhéroes que fueron olvidadas, pero con el tiempo se convirtieron en obras...
+DETALLE11|En vísperas del estreno de Avengers: Doomsday, hacemos un repaso por producciones que pasaron sin pena ni gloria en su momento, pero que vale la pena darles una segunda oportunidad
 FUENTE11|La Nacion
-NOTICIA12|SpaceX y centros de datos: por qué Elon Musk dice que puede contratar trabajadores sin exper...
-DETALLE12|El empresario destaca las habilidades de quienes vienen de trabajar en supermercados, cafeterías y cadenas de comida rápida.
-FUENTE12|Clarin
-NOTICIA13|Horóscopo de hoy, viernes 11 de diciembre: las predicciones para la salud, el amor y el dinero
-DETALLE13|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
-FUENTE13|Clarin
-NOTICIA14|Con Massa y Zamora a la cabeza, sectores del peronismo y la UCR coincidieron en un homenaje ...
-DETALLE14|En la ciudad natal del expresidente se recordaron los 43 años de la restauración democrática; hubo dirigentes radicales como Ricardo Alfonsín y Leopoldo Moreau; y enviados de Kicillof
-FUENTE14|La Nacion
-NOTICIA15|Liga del Cactus envía carta a comisionado de MLB sobre impacto de cierre patronal en pretemp...
-DETALLE15|Arizona y la Liga del Cactus urgen a MLB evitar impacto económico por cierre patronal, destacando la importancia de la pretemporada.El sindicato de jugadores rechaza cambios propuestos por MLB, manteniendo diferencias sobre límites salariales en negociaciones.
-FUENTE15|Clarin
-NOTICIA16|Horóscopo Acuario de hoy, 11 de diciembre de 2026: las predicciones para la salud, el amor y...
-DETALLE16|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
-FUENTE16|Clarin
-NOTICIA17|Horóscopo Piscis de hoy, 11 de diciembre de 2026: las predicciones para la salud, el amor y ...
-DETALLE17|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
-FUENTE17|Clarin
-NOTICIA18|Horóscopo Sagitario de hoy, 11 de diciembre de 2026: las predicciones para la salud, el amor...
-DETALLE18|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
-FUENTE18|Clarin
-NOTICIA19|Horóscopo Capricornio de hoy, 11 de diciembre de 2026: las predicciones para la salud, el am...
-DETALLE19|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
+NOTICIA12|Hay alerta naranja y amarilla por tormentas y nevadas para este viernes 11 de diciembre: las...
+DETALLE12|El SMN informó que se esperan lluvias en distintas provincias del país; en el AMBA la máxima será de 26 °C
+FUENTE12|La Nacion
+NOTICIA13|La moral no debe ser una política de Estado
+DETALLE13|La historia ayuda a ver por qué conviene desconfiar de las morales únicas; el pluralismo reconoce un núcleo mínimo compartido (derechos humanos, libertad de credos, igualdad ante la ley, prohibición de la tortura, derechos de propiedad) y admite desacuerdos legítimos fuera de él
+FUENTE13|La Nacion
+NOTICIA14|Quiénes son los dirigentes que ocuparán los principales ministerios del nuevo gobierno de Ga...
+DETALLE14|La propuesta incluye a dirigentes de derecha, centro e izquierda, y contempla un cambio de conducción en áreas estratégicas como la seguridad interna y la política económica
+FUENTE14|Infobae Mundo
+NOTICIA15|Volkswagen lanzó beneficios para comprar autos 0km con financiación a tasa 0
+DETALLE15|La automotriz alemana lanzó una campaña especial que estará vigente hasta el 17 de diciembre y contempla beneficios en servicios y seguros
+FUENTE15|La Nacion
+NOTICIA16|En lo alto de una casa, construyeron un espacio de trabajo que no se pisa con la vida familiar
+DETALLE16|En El Candil, el Estudio NA proyectó una casa en tres capas para que el teletrabajo y la vida familiar tengan sus propios tiempos
+FUENTE16|La Nacion
+NOTICIA17|Las Leonas golearon a Gran Bretaña y siguen con el envión ganador en la Pro League
+DETALLE17|Las campeonas del mundo se impusieron 4 a 1 luego del triunfo en el debut en China; el sábado volverán a medirse ante las asiáticas en Córdoba
+FUENTE17|La Nacion
+NOTICIA18|Bullrich se refirió al acuerdo entre el Gobierno y las universidades por el presupuesto
+DETALLE18|El minuto a minuto de las decisiones del mandatario, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE18|La Nacion
+NOTICIA19|"Cambia la intimidad": Pedro Rosemblat reveló cómo vive su matrimonio con Lali Espósito, a u...
+DETALLE19|El conductor de Gelatina reflexionó sobre los cambios que experimentó la pareja desde que dieron el sí.La cantante y el periodista se casaron en octubre, durante una íntima ceremonia celebrada en San Telmo.
 FUENTE19|Clarin
-NOTICIA20|Horóscopo Escorpio de hoy, 11 de diciembre de 2026: las predicciones para la salud, el amor ...
-DETALLE20|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
-FUENTE20|Clarin
+NOTICIA20|Matías Biscay asumió como entrenador de Huracán y reveló por qué abandonó el cuerpo técnico ...
+DETALLE20|El exasistente del “Muñeco” en River Plate firmó hasta diciembre de 2027 y contará con Rodrigo Mora e Ignacio Basante como ayudantes; “Es un honor y un placer estar acá”, expresó
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
