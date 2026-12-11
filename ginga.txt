@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.1 C - Llovizna - Viento 18.5 km/h NE
-ACTUALIZADO|2026-12-11 15:30:10
+CLIMA|17.1 C - Llovizna - Viento 16.4 km/h NE
+ACTUALIZADO|2026-12-11 16:01:18
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE1|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1670; cómo se comportan los dólares financieros
+NOTICIA1|Bill Gates aseguró que los ciberataques ocurrirán “todas las semanas” a medida que avance la IA
+DETALLE1|El cofundador de Microsoft advirtió a autoridades y funcionarios en Washington que los incidentes de seguridad podrían provocar pérdidas de datos o cierres de empresas
 FUENTE1|La Nacion
-NOTICIA2|Mundial femenino 2027: la Argentina compartirá el grupo con España, Australia y Malawi
-DETALLE2|El sorteo se realizó este viernes en Río de Janeiro; el seleccionado dirigido por Germán Portanova buscará su primera victoria en la historia del certamen
+NOTICIA2|A qué hora llegan las lluvias a Buenos Aires hoy, según el SMN
+DETALLE2|El pronóstico contempla precipitaciones durante la mañana y la tarde de este viernes; cómo seguirá el tiempo el fin de semana y cuándo aparece una nueva posibilidad de lluvias
 FUENTE2|La Nacion
-NOTICIA3|Arranca Generación: la grilla completa de shows, horarios, precios de las entradas y todo lo...
-DETALLE3|El festival producido por LA NACION y Olga reúne durante dos jornadas a referentes internacionales de la cultura digital; qué adelantaron sus protagonistas, cómo serán los espectáculos y qué actividades habrá en Costa Salguero
+NOTICIA3|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
+DETALLE3|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
 FUENTE3|La Nacion
-NOTICIA4|Alex Caniggia y Melody Luz anunciaron que esperan su segundo hijo juntos: “Prontito seremos 4”
-DETALLE4|La bailarina y el mediático confirmaron la feliz noticia en sus redes sociales luego de una serie de especulaciones sobre su separación
+NOTICIA4|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
+DETALLE4|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE4|La Nacion
-NOTICIA5|Un clásico de Recoleta: el bodegón de 1956 que uno de sus clientes más fieles salvó del cierre
-DETALLE5|Creado por un español, se transformó en punto de encuentro para diversos grupos de amigos; muchos años después Adolfo Laborde, empresario del campo y uno de sus habitués, decidió rescatarlo
+NOTICIA5|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
+DETALLE5|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
 FUENTE5|La Nacion
-NOTICIA6|A qué hora llegan las lluvias a Buenos Aires hoy, según el SMN
-DETALLE6|El pronóstico contempla precipitaciones durante la mañana y la tarde de este viernes; cómo seguirá el tiempo el fin de semana y cuándo aparece una nueva posibilidad de lluvias
+NOTICIA6|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
+DETALLE6|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE6|La Nacion
-NOTICIA7|Se aproxima un nuevo período de inestabilidad que provocará chaparrones y tormentas, ráfagas...
-DETALLE7|El AMBA tendrá un respiro corto tras el fuerte temporal del miércoles; el domingo regresan las lluvias y el lunes se perfila como el día de mayor probabilidad de agua
+NOTICIA7|Darío Sztajnszrajber explica en detalle para qué sirve la filosofía en la vida cotidiana más...
+DETALLE7|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE7|La Nacion
-NOTICIA8|Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra fo...
-DETALLE8|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA8|El Gobierno afirmó que trabaja para lograr el regreso de Germán Giuliani a la Argentina
+DETALLE8|El abogado está detenido en Venezuela desde 2025 y fue condenado a 30 años de prisión por presunto narcotráfico
 FUENTE8|La Nacion
-NOTICIA9|Súper Niño en Argentina: qué se sabe de los destrozos que causó el fuerte temporal en AMBA y...
-DETALLE9|Los últimos pronósticos anticipan lluvias intensas en distintas regiones del país durante los próximos meses; las autoridades alertaron: “Ya está haciendo daño”
+NOTICIA9|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE9|La divisa oficial se comercializa a $1655 para la venta en el Banco Nación; en tanto, el paralelo se ubica en $1660; cómo se comportan los dólares financieros
 FUENTE9|La Nacion
-NOTICIA10|Daniel López Rosetti y una reflexión que toma relevancia en diciembre: “La vida es la admini...
-DETALLE10|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA10|Cayetana Álvarez de Toledo da las primeras señales de un giro de fondo en la política exteri...
+DETALLE10|La diputada hispanoargentina anticipó que el futuro gobierno de Feijóo buscará recomponer los vínculos con Washington e Israel, reforzar el apoyo a Ucrania e impulsar elecciones libres en Venezuela
 FUENTE10|La Nacion
-NOTICIA11|Darío Sztajnszrajber explica en detalle para qué sirve la filosofía en la vida cotidiana más...
-DETALLE11|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA11|Thalía vendió su mansión por casi US$17 millones y marcó un récord inmobiliario en Miami
+DETALLE11|La cantante mexicana y su marido, Tommy Mottola, se desprendieron de una propiedad de más de 750 m2 en Bal Harbour, una de las zonas más exclusivas del sur de Florida
 FUENTE11|La Nacion
-NOTICIA12|Charles Dickens, escritor y autor de Cuento de Navidad: “No hay nada en el mundo que sea tan...
-DETALLE12|Exploró en su obra clásica de 1843 el carácter infeccioso del buen humor; una visión que trasciende épocas y analiza cómo la alegría equilibra la adversidad humana
+NOTICIA12|Quién es Dominic McLaughlin, el nuevo Harry Potter: un casting multitudinario, un poema y la...
+DETALLE12|El joven actor escocés fue elegido entre miles de aspirantes para protagonizar la ambiciosa adaptación televisiva de la saga de J. K. Rowling; sus primeros pasos en la actuación y el inesperado gesto de su antecesor
 FUENTE12|La Nacion
 NOTICIA13|Javier Milei y sus medidas, en vivo: “Ganamos la batalla cultural”, dijo el Presidente en Ma...
 DETALLE13|El minuto a minuto de las decisiones del jefe de Estado, de las reacciones de la oposición y de las declaraciones de los funcionarios
 FUENTE13|La Nacion
-NOTICIA14|María Susini le dio una patada por accidente a Pablo Giralt en MasterChef Celebrity: terminó...
-DETALLE14|Yanina Latorre reveló los detalles del inesperado episodio que ocurrió durante las grabaciones del repechaje; cómo se produjo el accidente
+NOTICIA14|Volcó un camión sobre avenida Sarmiento y generó demoras de tránsito hacia Aeroparque
+DETALLE14|Por su extensión, el vehículo bloqueó casi toda la traza; en el lugar trabajó personal del SAME
 FUENTE14|La Nacion
-NOTICIA15|Carlos Gutiérrez, veterinario: “Cuando un gato se acerca con la cola levantada, eso es un si...
-DETALLE15|A través de pequeños gestos cotidianos, los felinos transmiten mensajes que muchas veces pasan desapercibidos para sus dueños
+NOTICIA15|CABA representó al país en un programa del Banco Mundial sobre IA y gestión pública
+DETALLE15|El gobierno porteño presentó un proyecto vinculado a compras públicas; la iniciativa fue seleccionada entre 940 postulaciones de 108 países
 FUENTE15|La Nacion
-NOTICIA16|La Cámara de Casación rechazó el pedido de los damnificados por $LIBRA para ser querellantes...
-DETALLE16|Por dos votos contra uno, el máximo tribunal penal confirmó el apartamiento de un grupo de afectados por el desplome de la criptomoneda; queda una única chance para revertir el cierre de la causa
-FUENTE16|La Nacion
-NOTICIA17|Hyundai compra la operación argentina y desembarca como filial en el país
-DETALLE17|La automotriz surcoreana adquirió la participación mayoritaria de Hyundai Motor Argentina; cómo fue el acuerdo entre la casa matriz y Ernesto Cavicchioli, quien continuará como CEO
+NOTICIA16|El primer ministro de Francia supera dos mociones de censura con el respaldo de la ultraderecha
+DETALLE16|Lecornu invocó de inmediato el artículo 49.3 de la Constitución para avanzar con la ley de Financiación de la Seguridad Social sin someterla a votación
+FUENTE16|Infobae Mundo
+NOTICIA17|Quién es David Lisnard, el alcalde que irrumpió en la carrera presidencial de Francia y podr...
+DETALLE17|Al frente de Cannes desde 2014, propone suprimir 400.000 empleos públicos y limitar los permisos de residencia a 100.000 por año; un sondeo lo ubica seis puntos por encima de la líder de la extrema derecha en un eventual mano a mano
 FUENTE17|La Nacion
-NOTICIA18|Así quedaron los grupos del Mundial femenino Brasil 2027, tras el sorteo
-DETALLE18|Tanto la selección argentina como el resto de los participantes de la próxima Copa del Mundo ya conocen a sus rivales de la primera ronda
+NOTICIA18|Washington Cucurto inaugura una muestra caribeña que es una expansión de su literatura
+DETALLE18|Obras de distintas series y cómics artesanales se exhiben en la nueva sede de la galería Herlitzka & Co.; “Detrás de las pinturas hay una historia; soy escritor y siempre cuento historias”
 FUENTE18|La Nacion
-NOTICIA19|El mapa completo del recorrido del TramBus en Buenos Aires: una por una, todas las estaciones
-DETALLE19|El nuevo sistema de movilidad eléctrica conecta el sur y el norte porteño a través de un trayecto de 20 kilómetros; el servicio integra paradas estratégicas con acceso directo a la red de subtes y trenes
+NOTICIA19|Plus Ultra: un viaje de 15, un Año Nuevo en Europa y otros planes truncados por las cancelac...
+DETALLE19|Según estimaciones de Faevyt, habría unos 25.000 pasajeros afectados por la suspensión de los vuelos de la aerolínea entre Buenos Aires y Madrid; cómo hay que reclamar
 FUENTE19|La Nacion
-NOTICIA20|Estrés crónico: cómo afecta al cuerpo y por qué sus señales pueden pasar inadvertidas
-DETALLE20|El especialista advirtió en LN+ sobre el impacto del estrés sostenido en el organismo, explicó cómo afecta al corazón y señaló que puede duplicar el riesgo de infarto
+NOTICIA20|Se incendió un auto en Córdoba y ladrones robaron las autopartes
+DETALLE20|Personal policial detuvo a los delincuentes, uno de los cuales tiene 14 años
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
