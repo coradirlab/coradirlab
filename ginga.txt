@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.3 C - Llovizna - Viento 17.1 km/h E
-ACTUALIZADO|2026-12-12 19:01:08
+CLIMA|15.6 C - Llovizna - Viento 15.2 km/h NE
+ACTUALIZADO|2026-12-12 20:00:18
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei llegó al Campo Argentino de Polo para alentar a Cambiaso: “Vine a ver al centauro”
-DETALLE1|El Presidente dejó algunas declaraciones antes de ingresar al espectáculo deportivo y dijo que la Argentina pasó un “año complicado”
+NOTICIA1|Abierto de Palermo: La Natividad-La Dolfina salió campeón con un goleada a La Zeta-Kazak
+DETALLE1|El equipo de Cañuelas se coronó con un 20-8 en el encuentro máximo de su deporte y retuvo el cetro; asistió el presidente de la Nación
 FUENTE1|La Nacion
-NOTICIA2|Abierto de Palermo: La Natividad-La Dolfina vs. La Zeta-Kazak,la final, en vivo
-DETALLE2|El equipo invicto en 24 partidos y la revelación del Argentino afrontan el encuentro máximo de su deporte; asiste el presidente de la Nación
+NOTICIA2|River vs. Rosario Central, EN VIVO por la final del Torneo Clausura: el minuto a minuto del ...
+DETALLE2|En el estadio Único Diego Armando Maradona, de La Plata, el Millonario y el Canalla se disputan una nueva estrella
 FUENTE2|La Nacion
-NOTICIA3|River vs. Rosario Central, EN VIVO por la final del Torneo Clausura: hora, TV y formaciones
-DETALLE3|En el estadio Único Diego Armando Maradona, de La Plata, el Millonario y el Canalla se disputan una nueva estrella
+NOTICIA3|Con la salida de Faurie y el recambio en la cúpula de la Fuerza Aérea, el Gobierno rediseña ...
+DETALLE3|El embajador recibió un llamado del canciller Quirno para comunicarle la decisión; en los círculos de Defensa y en la Casa Rosada afirman que el reemplazo de Valverde por Cappabianca fue un guiño a la gestión de Kast, pero oficialmente lo niegan
 FUENTE3|La Nacion
-NOTICIA4|Tras el extraño episodio en su casa, Fernández Díaz reveló otros hechos sugestivos
-DETALLE4|El periodista denunció que el primer episodio ocurrió hace una semana; en las últimas horas hackearon su celular
+NOTICIA4|La final del fútbol argentino entre River y Rosario Central se juega en un potrero
+DETALLE4|El partido decisivo entre millonarios y canallas se organizó en un campo de juego lleno de arena y con pasto pintado: la pelota circuló dando saltitos; incidentes en el ingreso al estadio de La Plata
 FUENTE4|La Nacion
-NOTICIA5|Qué ver en Netflix: las mejores películas y series para disfrutar este fin de semana del 12 ...
-DETALLE5|La plataforma dejó listas las producciones más vistas por los suscriptores de Argentina; desde estrenos hasta clásicos que no te podés perder
+NOTICIA5|Stella Maris Cvjetanovic es abogada y escribana y dejó todo para regresar a un oasis: “Volví...
+DETALLE5|Hasta hace dos años era una funcionaria del sistema judicial, pero decidió cambiar para mantener un legado familiar en un campo en el sur
 FUENTE5|La Nacion
-NOTICIA6|Hallan la cámara funeraria del faraón Sahura en su pirámide de Abusir tras 190 años de error
-DETALLE6|El egiptólogo Mohamed Ismail Khaled corrigió una lectura de 1837; la sala que se creía el sepulcro era una antesala y la cámara real mide 8,85 por 3,65 metros
+NOTICIA6|Los primeros indicios refuerzan la hipótesis del suicidio en la muerte del funcionario del PAMI
+DETALLE6|Se trataba de Maximiliano Velázquez Krüger, que el jueves murió tras caer de un sexto piso; fuerte tensión por las denuncias en torno a la obra social
 FUENTE6|La Nacion
-NOTICIA7|Gastó más de USD 100 mil y estuvo viajando durante 12 años: la travesía del hombre que visit...
-DETALLE7|Conall Charleton, un profesor irlandés de 37 años, completó el recorrido por todos los Estados miembros de la ONU tras una travesía iniciada en enero de 2014
+NOTICIA7|Una nueva jornada de protestas en Roma terminó con disturbios, policías heridos y manifestan...
+DETALLE7|Los enfrentamientos comenzaron cuando cientos de participantes abandonaron el trayecto autorizado al concluir la movilización y arrojaron bengalas, botellas, petardos y adoquines contra las fuerzas de seguridad en distintos puntos de la capital italiana
 FUENTE7|Infobae Mundo
-NOTICIA8|Sergio Massa envió al Grupo de Puebla un mensaje hecho con IA para advertir sobre campañas f...
-DETALLE8|Dijo que lo hizo para generar conciencia sobre el “riesgo al que se enfrentan los sistemas democráticos”; el verdadero contenido del video
+NOTICIA8|La increíble situación que falló Sebastián Driussi y que le impidió a River ponerse en venta...
+DETALLE8|El delantero tuvo a su merced el 1-0 tras un gran centro de Marcos Acuña, pero su definición fue defectuosa y salió desviada
 FUENTE8|La Nacion
-NOTICIA9|Tiene 12 años y logró un récord al reunir 121 banderas de países, ciudades y regiones del mundo
-DETALLE9|Volodymyr recibió su primer ejemplar como regalo de su padre a los seis años y al día de hoy posee una colección que le valió una distinción oficial
-FUENTE9|Infobae Mundo
-NOTICIA10|Sobre ultraizquierdas y ultraderechas
-DETALLE10|Cuando la democracia incumple, aparecen los movimientos anti-sistema, ayer la ultra-izquierda, hoy la ultra-derecha.
-FUENTE10|Clarin
-NOTICIA11|"Martín, si no te vas, la vas a pasar muy mal": Redrado contó el momento en que Carlos Zanni...
-DETALLE11|El expresidente del BCRA relató con lujo de detalles su salida del organismo.El economista reveló que fue amenazado por el Gobierno de Cristina Kirchner y por personas de inteligencia.
+NOTICIA9|México rechaza críticas de EEUU a su industria en plena negociación arancelaria
+DETALLE9|México rechazó las críticas de EE.UU. sobre su política industrial, mientras ambos países negocian aranceles impuestos por Trump a autos y metales.Durante el G20, se espera un acuerdo comercial entre EE.UU. e India, pero no con México, que defiende su derecho a definir sus políticas económicas.
+FUENTE9|Clarin
+NOTICIA10|Investigan por instigar revueltas a ocho empleados del instituto de menores que fue escenari...
+DETALLE10|La fiscalía dispuso que los agentes bajo sospecha sean indagados el próximo jueves
+FUENTE10|La Nacion
+NOTICIA11|Violenta marcha en Israel: cientos de manifestantes convocados por Benjamin Netanyahu chocan...
+DETALLE11|La manifestación en Tel Aviv contra el nuevo gobierno moderado de Gadi Eisenkot terminó con graves incidentes.Al mismo tiempo, una movilización a favor del nuevo primer ministro convocó a cerca de 10.000 personas.
 FUENTE11|Clarin
-NOTICIA12|Quiniela de Córdoba: resultado del sorteo de la Vespertina de hoy, sábado 12 de diciembre
-DETALLE12|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE12|Clarin
-NOTICIA13|Surgen inesperadas conexiones entre ejecuciones narco en Recoleta y Pilar y los bombardeos d...
-DETALLE13|Una investigación puso al descubierto los movimientos de Matías Omar Ferreira Abilleira, alias Gafas, que estaría detrás de importantes cargamentos ilegales que llegaron a la Argentina
-FUENTE13|La Nacion
-NOTICIA14|El buque Danstar posterga su viaje a Malvinas y el gobierno de Chile ratifica que no tiene q...
-DETALLE14|La embarcación, eje de una controversia diplomática, pospuso su salida de Punta Arenas por tareas de mantenimiento; el canciller de Kast reiteró que la empresa no debe solicitar autorización para “navegar desde y hacia el Estrecho de Magallanes”
+NOTICIA12|Momentos de preocupación en el recital de Airbag en River por la caída de una valla en pleno...
+DETALLE12|Los hermanos Sardelli tuvieron que interrumpir el espectáculo ante un Monumental colmado
+FUENTE12|La Nacion
+NOTICIA13|El hallazgo que adelanta 20.000 años la evidencia más antigua del transporte marítimo de ani...
+DETALLE13|El estudio plantea que los primeros pobladores de Wallacea contaban con conocimientos de navegación y planificación para introducir especies en nuevas islas
+FUENTE13|Infobae Mundo
+NOTICIA14|Milei volvió a mostrarse confiado en la reelección y dijo que la mesa política definirá su c...
+DETALLE14|El mandatario apostó a una mejora de la economía al advertir que “la tasa de inflación retornó al sendero a la baja”; la visita a la final del Abierto Argentino de Polo
 FUENTE14|La Nacion
-NOTICIA15|De un romance prohibido en el trabajo a cambiar su vida radicalmente: se llevan 22 años y de...
-DETALLE15|Ambos estaban casados cuando iniciaron su vínculo en un supermercado de Estados Unidos; tras el escándalo y los cuestionamientos en redes sociales, formaron una familia ensamblada
+NOTICIA15|Claudio Paul Caniggia celebró el embarazo de Melody Luz y le dedicó un mensaje muy especial ...
+DETALLE15|El exfutbolista compartió una foto familiar en Instagram para felicitar a la pareja por la llegada de su segundo hijo y celebrar que volverá a ser abuelo
 FUENTE15|La Nacion
-NOTICIA16|En tono electoral, Sergio Massa se reunió con productores rurales en la Provincia
-DETALLE16|El líder del Frente Renovador estuvo en Chacabuco, donde escuchó los reclamos de pequeños y medianos productores por el aumento de los costos y la caída de la rentabilidad. La visita forma parte de sus movimientos políticos de cara a 2027.
+NOTICIA16|La final del Clausura, ¿o la copa Potrero?: River y Rosario Central juegan en un campo de ju...
+DETALLE16|El césped del Único de La Plata era una preocupación en la previa.En el calentamiento previo ya saltaron algunos panes de pasto.El Torneo Clausura se define en un escenario demasiado complcado.
 FUENTE16|Clarin
-NOTICIA17|Regina Otero, centenaria de 109 años: “No sé cuál es el secreto de vivir tanto, pero creo qu...
-DETALLE17|Regina Otero, de 109 años, comparte su historia de longevidad tras ser reconocida como la persona más longeva de su centro y reflexiona sobre los hábitos que marcaron su vida
-FUENTE17|La Nacion
-NOTICIA18|Quiniela de la Provincia: resultado del sorteo de la Vespertina de hoy, sábado 12 de diciembre
-DETALLE18|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
-FUENTE18|Clarin
-NOTICIA19|Países de la OEA se comprometen a estrechar cooperación contra crimen organizado
-DETALLE19|En Panamá, los países de la OEA acordaron intensificar su cooperación para combatir el crimen organizado, considerado una grave amenaza regional.La alianza anticárteles impulsada por EE.UU. busca desarticular redes delictivas, aunque enfrenta reticencias de Brasil y México sobre posibles intervenciones.
-FUENTE19|Clarin
-NOTICIA20|Mezquita de Milwaukee abre un día después de ataque mortal, pide no ceder al miedo
-DETALLE20|Un joven de 19 años atacó una mezquita en Milwaukee, matando a uno e hiriendo a otro. El agresor, que transmitió parte del ataque, fue abatido por un civil.La comunidad islámica, liderada por el imán Mohamed Camara, busca mantener la normalidad y honra a la víctima, Dawud, un líder emergente.
-FUENTE20|Clarin
+NOTICIA17|Feliz cumple Javi
+DETALLE17|Se cumple 3 años del gobierno de Milei. Un gobierno desencajado y una oposición impresentable. Todo normal.
+FUENTE17|Clarin
+NOTICIA18|Elecciones en 2027 y la economía de acá en más
+DETALLE18|¿Qué puede hacer el Gobierno para reducir las dudas que generan los comicios? Nada
+FUENTE18|La Nacion
+NOTICIA19|Qué es el kho kho: el milenario deporte de la India que se parece al juego de la mancha
+DETALLE19|De incipiente crecimiento en el país, esta disciplina que enfrenta dos equipos, se destaca por sus beneficios cardiovasculares, el trabajo de coordinación motriz y potencia muscular
+FUENTE19|La Nacion
+NOTICIA20|Así quedó conformada la final de la Copa Internacional 2026
+DETALLE20|París Saint Germain, que ya esperaba en la definición por ser campeón de la Champions League, se cruzará ante un sorprendente equipo africano
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
