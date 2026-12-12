@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|18.2 C - Llovizna - Viento 13.9 km/h E
-ACTUALIZADO|2026-12-12 13:36:44
+CLIMA|18.2 C - Llovizna - Viento 13 km/h E
+ACTUALIZADO|2026-12-12 14:01:17
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Explosión en un complejo industrial en Serbia EN VIVO El Gobierno decretó tres días de luto ...
-DETALLE1|El primer ministro en funciones, Đuro Mačut, indicó que la medida entrará en vigor desde este domingo. Al menos 11 personas murieron y 1.772 resultaron heridas
-FUENTE1|Infobae Mundo
-NOTICIA2|Buscan a un joven de 23 años que fue arrastrado por la corriente del río Limay en Neuquén
-DETALLE2|Ignacio Marino Blanco desapareció el 7 de diciembre, cuando compartió una tarde con sus amigos y fue llevado por el agua
-FUENTE2|La Nacion
-NOTICIA3|Una devastadora explosión en un complejo industrial de Serbia dejó al menos 11 muertos y 1.7...
-DETALLE3|Bomberos, rescatistas y policías fueron trasladados hasta el complejo industrial ubicado en Baric, a unos 30 kilómetros de Belgrado. El gobierno no descartó un sabotaje
-FUENTE3|Infobae Mundo
-NOTICIA4|Bin Salmán y Erdogan analizaron los resultados de la Alianza de Defensa de La Meca en plena ...
-DETALLE4|El príncipe heredero y el presidente turco revisaron los acuerdos de seguridad suscritos meses atrás, mientras los rebeldes yemeníes intensifican sus ataques contra Riad
-FUENTE4|Infobae Mundo
-NOTICIA5|Un grupo de 18 argentinos deportados por ICE quedó varado en Guayaquil
-DETALLE5|Debían llegar a Ezeiza esta madrugada; sus familiares reclaman información y piden que no sean devueltos a Estados Unidos
-FUENTE5|La Nacion
-NOTICIA6|La sonda Voyager 1 de la NASA volvió a enviar datos a la Tierra luego de tres semanas de inc...
-DETALLE6|La agencia espacial estadounidense ya puede conocer los niveles de energía y la temperatura de la nave; las dificultades que enfrenta para recuperar los datos científicos
-FUENTE6|La Nacion
-NOTICIA7|El Gobierno desplaza al embajador argentino en Chile Jorge Faurie en medio de la tensión por...
-DETALLE7|Lo confirmó el funcionario a los medios chilenos; dijo que lo llamó Quirno; cumplía funciones en la sede diplomática de Santiago desde 2024
-FUENTE7|La Nacion
-NOTICIA8|La felicidad de Nicole Neumann por los egresos de sus hijas Indiana y Sienna: “¡Cuánto por d...
-DETALLE8|La modelo compartió en sus redes sociales su emoción por la finalización de los ciclos lectivos de su hija mayor y menor
-FUENTE8|La Nacion
-NOTICIA9|El video del emocionante momento en el que Saturnino apareció frente al mural que pintaron e...
-DETALLE9|A pocos días de su regreso a la costa marplatense, el elefante marino protagonizó una inesperada escena que sorprendió a los responsables del homenaje
-FUENTE9|La Nacion
-NOTICIA10|Cómo preparar un budín de duraznos húmedo y cremoso con solo tres ingredientes
-DETALLE10|Esta preparación aprovecha el dulzor natural de la fruta en conserva y no requiere azúcar adicional; el paso a paso para hacerla en casa
+NOTICIA1|Un grupo de 18 argentinos deportados por ICE partió a Chile tras estar varado en Guayaquil
+DETALLE1|Debían llegar a Ezeiza esta madrugada, pero un problema en la aeronave generó retrasos en el operativo; familiares confirmaron que están en vuelo y que tras una parada en Santiago continuarán con el traslado hacia Buenos Aires
+FUENTE1|La Nacion
+NOTICIA2|Explosión en un complejo industrial en Serbia EN VIVO El Gobierno decretó tres días de luto ...
+DETALLE2|El primer ministro en funciones, Đuro Mačut, indicó que la medida entrará en vigor desde este domingo. Al menos 11 personas murieron y 1.772 resultaron heridas
+FUENTE2|Infobae Mundo
+NOTICIA3|Buscan a un joven de 23 años que fue arrastrado por la corriente del río Limay en Neuquén
+DETALLE3|Ignacio Marino Blanco desapareció el 7 de diciembre, cuando compartió una tarde con sus amigos y fue llevado por el agua
+FUENTE3|La Nacion
+NOTICIA4|Justin Timberlake rompió el silencio sobre Britney Spears: la infidelidad que terminó con su...
+DETALLE4|El cantante aprovechó las cámaras de Timberlake, la docuserie de Apple TV, para repasar su historia con la estrella del pop y aclarar varios de los episodios más polémicos de su relación.
+FUENTE4|Clarin
+NOTICIA5|Una devastadora explosión en un complejo industrial de Serbia dejó al menos 11 muertos y 1.7...
+DETALLE5|Bomberos, rescatistas y policías fueron trasladados hasta el complejo industrial ubicado en Baric, a unos 30 kilómetros de Belgrado. El gobierno no descartó un sabotaje
+FUENTE5|Infobae Mundo
+NOTICIA6|Un grupo de argentinos deportados por el ICE quedó varado en Ecuador: qué pasó durante el vuelo
+DETALLE6|Son 18 y viajan en un avión junto a ciudadanos chilenos.La aeronave salió este viernes de Luisiana, en los EE.UU. y aterrizó en Guayaquil, sin completar el trayecto previsto hasta Buenos Aires.
+FUENTE6|Clarin
+NOTICIA7|Bin Salmán y Erdogan analizaron los resultados de la Alianza de Defensa de La Meca en plena ...
+DETALLE7|El príncipe heredero y el presidente turco revisaron los acuerdos de seguridad suscritos meses atrás, mientras los rebeldes yemeníes intensifican sus ataques contra Riad
+FUENTE7|Infobae Mundo
+NOTICIA8|Tras los motines, desplazan a ocho trabajadores de un instituto de menores de Lomas de Zamor...
+DETALLE8|La decisión de la Justicia llega después de los graves incidentes registrados esta semana en ese instituto.Les prohíben todo contacto con los jóvenes durante 60 días.
+FUENTE8|Clarin
+NOTICIA9|“Un hecho extraño, sofisticado y escalofriante”: Jorge Fernández Díaz dio detalles sobre el ...
+DETALLE9|El periodista y escritor afirmó que no sabe quién puede estar detrás del incidente, y explicó por qué en un principio prefirió no denunciarlo.
+FUENTE9|Clarin
+NOTICIA10|La sonda Voyager 1 de la NASA volvió a enviar datos a la Tierra luego de tres semanas de inc...
+DETALLE10|La agencia espacial estadounidense ya puede conocer los niveles de energía y la temperatura de la nave; las dificultades que enfrenta para recuperar los datos científicos
 FUENTE10|La Nacion
-NOTICIA11|Tiziano, el hijo de Valeria Mazza y Alejandro Gravier, terminó la universidad y sus padres n...
-DETALLE11|Esta semana el joven deportista de 24 años finalizó la Licenciatura en Negocios Digitales y su familia celebró a su lado
+NOTICIA11|El Gobierno desplaza al embajador argentino en Chile Jorge Faurie en medio de la tensión por...
+DETALLE11|Lo confirmó el funcionario a los medios chilenos; dijo que lo llamó Quirno; cumplía funciones en la sede diplomática de Santiago desde 2024
 FUENTE11|La Nacion
-NOTICIA12|El reencuentro de Anto Roccuzzo y Maia Reficco en Miami: jornada deportiva, charlas y mates
-DETALLE12|La actriz fue invitada a un evento organizado por la rosarina y compartió las mejores postales del día y unas sentidas palabras de agradecimiento para la anfitriona
-FUENTE12|La Nacion
-NOTICIA13|Lluís Marimón, 98 años, sobre su longevidad: “Cuando me levanto hago cuatro ejercicios, ando...
-DETALLE13|El atleta federado más longevo de Cataluña mantiene su vitalidad a través de una rutina sencilla; rechaza las fórmulas complejas y prioriza la constancia diaria para alcanzar su meta de los 100 años; los detalles en la nota
+NOTICIA12|Salta: condenaron a un cardiólogo por abusar sexualmente de su esposa durante casi 20 años
+DETALLE12|Ricardo Javier Fernández (62) era un respetado profesional dentro del ambiente médico provincial.Su esposa lo denunció por décadas de abuso y maltrato, que afectó a toda la familia. Deberá cumplir prisión efectiva, ya que se le negó la domiciliaria.
+FUENTE12|Clarin
+NOTICIA13|La felicidad de Nicole Neumann por los egresos de sus hijas Indiana y Sienna: “¡Cuánto por d...
+DETALLE13|La modelo compartió en sus redes sociales su emoción por la finalización de los ciclos lectivos de su hija mayor y menor
 FUENTE13|La Nacion
-NOTICIA14|María Susini le dio una patada por accidente a Pablo Giralt en MasterChef Celebrity: terminó...
-DETALLE14|Yanina Latorre reveló los detalles del inesperado episodio que ocurrió durante las grabaciones del repechaje; cómo se produjo el accidente
+NOTICIA14|El video del emocionante momento en el que Saturnino apareció frente al mural que pintaron e...
+DETALLE14|A pocos días de su regreso a la costa marplatense, el elefante marino protagonizó una inesperada escena que sorprendió a los responsables del homenaje
 FUENTE14|La Nacion
-NOTICIA15|El secreto mejor guardado de Ethel Caterham, la mujer que murió a los 117 años
-DETALLE15|La británica nació en 1909, recorrió distintos países y conservó su independencia hasta una edad avanzada; qué consejos compartió a lo largo de su vida
+NOTICIA15|Cómo preparar un budín de duraznos húmedo y cremoso con solo tres ingredientes
+DETALLE15|Esta preparación aprovecha el dulzor natural de la fruta en conserva y no requiere azúcar adicional; el paso a paso para hacerla en casa
 FUENTE15|La Nacion
-NOTICIA16|Preocupación por la salud de Coca Calabró: “Se cayó y está internada”
-DETALLE16|Ángel de Brito contó en LAM (América TV) que la madre de Marina e Iliana, de 87 años, atraviesa un delicado momento tras sufrir una caída
+NOTICIA16|Tiziano, el hijo de Valeria Mazza y Alejandro Gravier, terminó la universidad y sus padres n...
+DETALLE16|Esta semana el joven deportista de 24 años finalizó la Licenciatura en Negocios Digitales y su familia celebró a su lado
 FUENTE16|La Nacion
-NOTICIA17|La insólita reacción de Robert Pattinson al enterarse que sería el nuevo James Bond
-DETALLE17|El actor se pondrá el traje del agente 007 en el proyecto que dirigirá Denis Villeneuve y relató cómo fueron sus primeros minutos tras la confirmación
+NOTICIA17|El reencuentro de Anto Roccuzzo y Maia Reficco en Miami: jornada deportiva, charlas y mates
+DETALLE17|La actriz fue invitada a un evento organizado por la rosarina y compartió las mejores postales del día y unas sentidas palabras de agradecimiento para la anfitriona
 FUENTE17|La Nacion
-NOTICIA18|Se conocieron quiénes son los diseñadores que vestirán a los hijos de Rodrigo De Paul para e...
-DETALLE18|En Sálvese quien pueda revelaron que Francesca y Bautista llevarán looks de dos reconocidas casas de moda y que su padre los estaría acompañando en las pruebas finales
+NOTICIA18|Lluís Marimón, 98 años, sobre su longevidad: “Cuando me levanto hago cuatro ejercicios, ando...
+DETALLE18|El atleta federado más longevo de Cataluña mantiene su vitalidad a través de una rutina sencilla; rechaza las fórmulas complejas y prioriza la constancia diaria para alcanzar su meta de los 100 años; los detalles en la nota
 FUENTE18|La Nacion
-NOTICIA19|Ni hervido ni al vapor: cómo cocinar el brócoli para que quede más sabroso y crocante
-DETALLE19|Un sencillo cambio en la preparación de esta verdura permite intensificar su sabor; el paso a paso para conseguir el mejor resultado
+NOTICIA19|María Susini le dio una patada por accidente a Pablo Giralt en MasterChef Celebrity: terminó...
+DETALLE19|Yanina Latorre reveló los detalles del inesperado episodio que ocurrió durante las grabaciones del repechaje; cómo se produjo el accidente
 FUENTE19|La Nacion
-NOTICIA20|Qué ver en Netflix: las mejores películas y series para disfrutar este fin de semana del 12 ...
-DETALLE20|La plataforma dejó listas las producciones más vistas por los suscriptores de Argentina; desde estrenos hasta clásicos que no te podés perder
+NOTICIA20|El secreto mejor guardado de Ethel Caterham, la mujer que murió a los 117 años
+DETALLE20|La británica nació en 1909, recorrió distintos países y conservó su independencia hasta una edad avanzada; qué consejos compartió a lo largo de su vida
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
