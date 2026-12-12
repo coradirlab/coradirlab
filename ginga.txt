@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|14.9 C - Parcialmente nublado - Viento 4.2 km/h NE
-ACTUALIZADO|2026-12-12 08:01:15
+CLIMA|15.8 C - Mayormente despejado - Viento 4.9 km/h NE
+ACTUALIZADO|2026-12-12 08:52:32
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|A qué hora es la final del Torneo Clausura 2026 hoy
-DETALLE1|El Millonario y el Canalla se enfrentan este sábado en el estadio Único Diego Armando Maradona - Tricampeones del Mundo de La Plata, con televisación de ESPN Premium y TNT Sports
+NOTICIA1|Ni hervido ni al vapor: cómo cocinar el brócoli para que quede más sabroso y crocante
+DETALLE1|Un sencillo cambio en la preparación de esta verdura permite intensificar su sabor; el paso a paso para conseguir el mejor resultado
 FUENTE1|La Nacion
-NOTICIA2|Explosión en un complejo industrial en Serbia EN VIVO Las autoridades confirmaron más de 700...
+NOTICIA2|Explosión en un complejo industrial en Serbia EN VIVO Las autoridades confirmaron más de 1.0...
 DETALLE2|“Puedo confirmar que hay víctimas mortales”, declaró Luka Causic, jefe de los servicios nacionales de emergencia. “Un miembro del cuerpo de bomberos falleció como un héroe”, detalló en medio de la incertidumbre sobre las consecuencias del trágico episodio
 FUENTE2|Infobae Mundo
-NOTICIA3|Las tasas de la polémica. Nueve claves sobre los caminos rurales de la provincia de Buenos A...
-DETALLE3|
+NOTICIA3|Se conocieron quiénes son los diseñadores elegidos para vestir a los hijos de Rodrigo De Pau...
+DETALLE3|En Sálvese quien pueda revelaron que Francesca y Bautista llevarán looks de dos reconocidas casas de moda y que su padre los estaría acompañando en las pruebas finales
 FUENTE3|La Nacion
-NOTICIA4|Efemérides del 12 de diciembre: ¿qué pasó un día como hoy?
-DETALLE4|Las efemérides de la jornada incluyen el Día de la Virgen de Guadalupe, entre otros eventos y aniversarios asociados a la fecha
+NOTICIA4|Enorme explosión en una fábrica de Serbia: varios muertos y más de 700 heridos
+DETALLE4|La poderosa detonación ocurrió en la planta de Prva Iskra, en Baric, un pueblo ubicado al suroeste de Belgrado
 FUENTE4|La Nacion
-NOTICIA5|Dólar hoy y dólar blue hoy: a cuánto cotiza este sábado 12 de diciembre
-DETALLE5|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
+NOTICIA5|Qué ver en Netflix: las mejores películas y series para disfrutar este fin de semana del 12 ...
+DETALLE5|La plataforma dejó listas las producciones más vistas por los suscriptores de Argentina; desde estrenos hasta clásicos que no te podés perder
 FUENTE5|La Nacion
-NOTICIA6|Komorebi: el fenómeno que aparece cuando cambia la luz del jardín
-DETALLE6|Con los días más largos y las copas cubiertas de hojas, el paso del sol genera contrastes y efectos visuales que transforman la experiencia del paisaje
+NOTICIA6|Hay alerta naranja y amarilla por tormentas, viento y nevadas para este sábado 12 de diciemb...
+DETALLE6|El Servicio Meteorológico Nacional informó que se esperan lluvias en varias provincias; en la Ciudad la máxima será de 27°C
 FUENTE6|La Nacion
-NOTICIA7|Dólar hoy en Uruguay: precio y cotización de la divisa este sábado 12 de diciembre de 2026
-DETALLE7|Mirá la cotización del dólar en Uruguay, su variación y los valores de referencia.Cómo es la tendencia de la moneda estadounidense en lo que va del año.
-FUENTE7|Clarin
-NOTICIA8|Dólar hoy en Venezuela: precio y cotización de la divisa este sábado 12 de diciembre de 2026
-DETALLE8|Mirá la cotización del dólar en Venezuela, su variación y los valores de referencia.Cómo es la tendencia de la moneda estadounidense en lo que va del año.
-FUENTE8|Clarin
-NOTICIA9|Dólar hoy en Paraguay: precio y cotización de la divisa este sábado 12 de diciembre de 2026
-DETALLE9|Mirá la cotización del dólar en Paraguay, su variación y los valores de referencia.Cómo es la tendencia de la moneda estadounidense en lo que va del año.
-FUENTE9|Clarin
-NOTICIA10|Dólar hoy en Nicaragua: precio y cotización de la divisa este sábado 12 de diciembre de 2026
-DETALLE10|Mirá la cotización del dólar en Nicaragua, su variación y los valores de referencia.Cómo es la tendencia de la moneda estadounidense en lo que va del año.
-FUENTE10|Clarin
-NOTICIA11|Dólar hoy en Perú: precio y cotización de la divisa este sábado 12 de diciembre de 2026
-DETALLE11|Mirá la cotización del dólar en Perú, su variación y los valores de referencia.Cómo es la tendencia de la moneda estadounidense en lo que va del año.
-FUENTE11|Clarin
-NOTICIA12|Dólar hoy en México: precio y cotización de la divisa este sábado 12 de diciembre de 2026
-DETALLE12|Mirá la cotización del dólar en México, su variación y los valores de referencia.Cómo es la tendencia de la moneda estadounidense en lo que va del año.
+NOTICIA7|A qué hora es la final del Torneo Clausura 2026 hoy
+DETALLE7|El Millonario y el Canalla se enfrentan este sábado en el estadio Único Diego Armando Maradona - Tricampeones del Mundo de La Plata, con televisación de ESPN Premium y TNT Sports
+FUENTE7|La Nacion
+NOTICIA8|Las tasas de la polémica. Nueve claves sobre los caminos rurales de la provincia de Buenos A...
+DETALLE8|
+FUENTE8|La Nacion
+NOTICIA9|Efemérides del 12 de diciembre: ¿qué pasó un día como hoy?
+DETALLE9|Las efemérides de la jornada incluyen el Día de la Virgen de Guadalupe, entre otros eventos y aniversarios asociados a la fecha
+FUENTE9|La Nacion
+NOTICIA10|Dólar hoy y dólar blue hoy: a cuánto cotiza este sábado 12 de diciembre
+DETALLE10|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
+FUENTE10|La Nacion
+NOTICIA11|Komorebi: el fenómeno que aparece cuando cambia la luz del jardín
+DETALLE11|Con los días más largos y las copas cubiertas de hojas, el paso del sol genera contrastes y efectos visuales que transforman la experiencia del paisaje
+FUENTE11|La Nacion
+NOTICIA12|Dólar hoy en Uruguay: precio y cotización de la divisa este sábado 12 de diciembre de 2026
+DETALLE12|Mirá la cotización del dólar en Uruguay, su variación y los valores de referencia.Cómo es la tendencia de la moneda estadounidense en lo que va del año.
 FUENTE12|Clarin
-NOTICIA13|Dólar hoy en Honduras: precio y cotización de la divisa este sábado 12 de diciembre de 2026
-DETALLE13|Mirá la cotización del dólar en Honduras, su variación y los valores de referencia.Cómo es la tendencia de la moneda estadounidense en lo que va del año.
+NOTICIA13|Dólar hoy en Venezuela: precio y cotización de la divisa este sábado 12 de diciembre de 2026
+DETALLE13|Mirá la cotización del dólar en Venezuela, su variación y los valores de referencia.Cómo es la tendencia de la moneda estadounidense en lo que va del año.
 FUENTE13|Clarin
-NOTICIA14|Dólar hoy en Guatemala: precio y cotización de la divisa este sábado 12 de diciembre de 2026
-DETALLE14|Mirá la cotización del dólar en Guatemala, su variación y los valores de referencia.Cómo es la tendencia de la moneda estadounidense en lo que va del año.
+NOTICIA14|Dólar hoy en Paraguay: precio y cotización de la divisa este sábado 12 de diciembre de 2026
+DETALLE14|Mirá la cotización del dólar en Paraguay, su variación y los valores de referencia.Cómo es la tendencia de la moneda estadounidense en lo que va del año.
 FUENTE14|Clarin
-NOTICIA15|Dólar hoy en Cuba: precio y cotización de la divisa este sábado 12 de diciembre de 2026
-DETALLE15|Mirá la cotización del dólar en Cuba, su variación y los valores de referencia.Cómo es la tendencia de la moneda estadounidense en lo que va del año.
+NOTICIA15|Dólar hoy en Nicaragua: precio y cotización de la divisa este sábado 12 de diciembre de 2026
+DETALLE15|Mirá la cotización del dólar en Nicaragua, su variación y los valores de referencia.Cómo es la tendencia de la moneda estadounidense en lo que va del año.
 FUENTE15|Clarin
-NOTICIA16|Dólar hoy en República Dominicana: precio y cotización de la divisa este sábado 12 de diciem...
-DETALLE16|Mirá la cotización del dólar en República Dominicana, su variación y los valores de referencia.Cómo es la tendencia de la moneda estadounidense en lo que va del año.
+NOTICIA16|Dólar hoy en Perú: precio y cotización de la divisa este sábado 12 de diciembre de 2026
+DETALLE16|Mirá la cotización del dólar en Perú, su variación y los valores de referencia.Cómo es la tendencia de la moneda estadounidense en lo que va del año.
 FUENTE16|Clarin
-NOTICIA17|Los videos e imágenes más impactantes de las explosiones en el complejo industrial de Serbia
-DETALLE17|Las autoridades serbias ordenaron este sábado la evacuación de los habitantes de Barič tras los estallidos registradas cerca de la fábrica de explosivos Prva Iskra, a unos 30 kilómetros al suroeste de Belgrado
-FUENTE17|Infobae Mundo
-NOTICIA18|Pepe Chatruc, en boca de todos: su romance oculto con una conocida periodista
-DETALLE18|Todo habría comenzado tras una entrevista en un evento, con mensajes directos y un nivel de intensidad que ya da que hablar en el ambiente
-FUENTE18|La Nacion
-NOTICIA19|Comparativo de precios entre Punta del Este, Pinamar, Mar del Plata, Brasil y Chile para est...
-DETALLE19|El fenómeno del “dólar barato” y la devaluación del real modifican la temporada 2027; los productos con mayor brecha y la estrategia en la costa atlántica
-FUENTE19|La Nacion
-NOTICIA20|El plan migratorio de Gina Hinojosa tras las redadas del ICE: “Cuando sea el momento de actu...
-DETALLE20|Gina Hinojosa anticipó un plan migratorio tras las redadas del ICE en Texas y aseguró que utilizará todas las herramientas a su alcance para proteger a los texanos
-FUENTE20|La Nacion
+NOTICIA17|Dólar hoy en México: precio y cotización de la divisa este sábado 12 de diciembre de 2026
+DETALLE17|Mirá la cotización del dólar en México, su variación y los valores de referencia.Cómo es la tendencia de la moneda estadounidense en lo que va del año.
+FUENTE17|Clarin
+NOTICIA18|Dólar hoy en Honduras: precio y cotización de la divisa este sábado 12 de diciembre de 2026
+DETALLE18|Mirá la cotización del dólar en Honduras, su variación y los valores de referencia.Cómo es la tendencia de la moneda estadounidense en lo que va del año.
+FUENTE18|Clarin
+NOTICIA19|Dólar hoy en Guatemala: precio y cotización de la divisa este sábado 12 de diciembre de 2026
+DETALLE19|Mirá la cotización del dólar en Guatemala, su variación y los valores de referencia.Cómo es la tendencia de la moneda estadounidense en lo que va del año.
+FUENTE19|Clarin
+NOTICIA20|Dólar hoy en Cuba: precio y cotización de la divisa este sábado 12 de diciembre de 2026
+DETALLE20|Mirá la cotización del dólar en Cuba, su variación y los valores de referencia.Cómo es la tendencia de la moneda estadounidense en lo que va del año.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
