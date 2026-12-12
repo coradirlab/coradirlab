@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17 C - Llovizna - Viento 17.9 km/h NE
-ACTUALIZADO|2026-12-12 17:54:12
+CLIMA|16.9 C - Llovizna - Viento 17.8 km/h NE
+ACTUALIZADO|2026-12-12 18:01:15
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Sergio Massa envió al Grupo de Puebla un mensaje hecho con IA para advertir sobre campañas f...
-DETALLE1|Dijo que lo hizo para generar conciencia sobre el “riesgo al que se enfrentan los sistemas democráticos”; el verdadero contenido del video
+NOTICIA1|Artemis II: Victor Glover contó cómo se vive el despegue de una misión espacial
+DETALLE1|El astronauta describió una de las sensaciones más extremas del reingreso a la Tierra; la tripulación también repasó los hitos de una misión histórica
 FUENTE1|La Nacion
-NOTICIA2|River vs. Rosario Central, EN VIVO por la final del Torneo Clausura: hora, TV y formaciones
-DETALLE2|En el estadio Único Diego Armando Maradona, de La Plata, el Millonario y el Canalla se disputan una nueva estrella
+NOTICIA2|Qué ejercicio ayuda a prevenir la pérdida de masa muscular y no requiere ir al gimnasio
+DETALLE2|El entrenador Álvaro Puche planteó una alternativa para poner en práctica a partir de los 60 años orientada a preservar la calidad de vida en esta etapa
 FUENTE2|La Nacion
 NOTICIA3|Abierto de Palermo: La Natividad-La Dolfina vs. La Zeta-Kazak,la final, en vivo
 DETALLE3|El equipo invicto en 24 partidos y la revelación del Argentino afrontan el encuentro máximo de su deporte; asiste el presidente de la Nación
 FUENTE3|La Nacion
-NOTICIA4|Protestas en Israel: miles de personas se manifestaron a favor y en contra del nuevo gobiern...
-DETALLE4|Las concentraciones, separadas por pocos metros, reunieron a partidarios de la coalición entrante y seguidores de Benjamin Netanyahu, dos días después de que la Knesset aprobara la investidura del exjefe militar
-FUENTE4|Infobae Mundo
-NOTICIA5|Murió Miguel Fontes: trabajó en cine, teatro y televisión, y fue una figura clave en un icón...
-DETALLE5|El intéprete y artista circense falleció este sábado, según informó la Asociación Argentina de Actores y Actrices; impulsó la inclusión de las personas de talla baja en el medio
+NOTICIA4|Sergio Massa envió al Grupo de Puebla un mensaje hecho con IA para advertir sobre campañas f...
+DETALLE4|Dijo que lo hizo para generar conciencia sobre el “riesgo al que se enfrentan los sistemas democráticos”; el verdadero contenido del video
+FUENTE4|La Nacion
+NOTICIA5|Un grupo de 18 argentinos deportados por ICE estuvo varado 18 horas en Guayaquil, voló a Chi...
+DETALLE5|Debían llegar a Ezeiza esta madrugada, pero un problema en la aeronave generó retrasos en el operativo; familiares confirmaron que están en vuelo y que tras una parada en Santiago continuarán con el traslado hacia Buenos Aires
 FUENTE5|La Nacion
-NOTICIA6|Fractura en Río Negro: el vicegobernador Pesatti se distancia de Weretilneck y arma su propi...
-DETALLE6|Con vínculos con el Frente Renovador, anunció su decisión de competir por la gobernación en 2027; se reconfigura el tablero político
+NOTICIA6|En fotos. Todos los personajes, los looks de alto impacto y la emoción de la gran final del ...
+DETALLE6|La Natividad La Dolfina y La Zeta Kazak, protagonistas de la última gema de la Triple Corona
 FUENTE6|La Nacion
-NOTICIA7|Quién es Eitan Ginzburg, el abogado argentino que asumió como ministro de Salud en el gobier...
-DETALLE7|Tiene 49 años y emigró junto con su familia cuando tenía apenas un año y medio; fue el primer alcalde abiertamente homosexual del país y llegó al gabinete tras una interna en su partido
+NOTICIA7|River vs. Rosario Central, EN VIVO por la final del Torneo Clausura: hora, TV y formaciones
+DETALLE7|En el estadio Único Diego Armando Maradona, de La Plata, el Millonario y el Canalla se disputan una nueva estrella
 FUENTE7|La Nacion
-NOTICIA8|Emoción y recuerdos: Velay venció a La Dolfina y es el campeón del “Palermo B”
-DETALLE8|El equipo liderado por Facundo Sola y Alfredo Cappella triunfó por 11-8 y se quedó con la Copa Cámara de Diputados, la antesala de la final del Abierto
+NOTICIA8|El error que muchos cometen con las luces del árbol de Navidad y que puede poner en riesgo l...
+DETALLE8|Un hábito frecuente durante las fiestas puede ocasionar problemas en las instalaciones eléctricas del hogar; qué tener en cuenta para evitar accidentes
 FUENTE8|La Nacion
-NOTICIA9|Hallazgo arqueológico: descubren una necrópolis del siglo V en Madrid, con porcelanas chinas...
-DETALLE9|Los restos y objetos provienen del primer asentamiento en la Península ibérica de un grupo nómade que se destacaba por su carácter belicoso y su destreza
-FUENTE9|La Nacion
-NOTICIA10|Incidentes entre los hinchas y la policía en la previa de la final entre River y Rosario Cen...
-DETALLE10|Un grupo de fanáticos rompió un cordón policial en las inmediaciones del estadio Único; denunciaron que los efectivos los frenaron, golpearon y tiraron gas pimienta
+NOTICIA9|Protestas en Israel: miles de personas se manifestaron a favor y en contra del nuevo gobiern...
+DETALLE9|Las concentraciones, separadas por pocos metros, reunieron a partidarios de la coalición entrante y seguidores de Benjamin Netanyahu, dos días después de que la Knesset aprobara la investidura del exjefe militar
+FUENTE9|Infobae Mundo
+NOTICIA10|Murió Miguel Fontes: trabajó en cine, teatro y televisión, y fue una figura clave en un icón...
+DETALLE10|El intéprete y artista circense falleció este sábado, según informó la Asociación Argentina de Actores y Actrices; impulsó la inclusión de las personas de talla baja en el medio
 FUENTE10|La Nacion
-NOTICIA11|El líder supremo de Irán rechazó asumir un alto cargo religioso pese al pedido de clérigos r...
-DETALLE11|Mojtaba Khamenei afirmó que otros eruditos de mayor trayectoria ya ejercen esa referencia teológica, tras semanas de peticiones formuladas por seguidores y autoridades religiosas del chiismo dentro y fuera del país
-FUENTE11|Infobae Mundo
-NOTICIA12|Carles Puigdemont volvió a Cataluña nueve años después de su huida y prometió relanzar su pe...
-DETALLE12|El expresidente catalán volvió a Barcelona gracias a la amnistía del PSOE y justo en la previa del cambio del gobierno central; el futuro del movimiento está cargado de incertidumbre
+NOTICIA11|Fractura en Río Negro: el vicegobernador Pesatti se distancia de Weretilneck y arma su propi...
+DETALLE11|Con vínculos con el Frente Renovador, anunció su decisión de competir por la gobernación en 2027; se reconfigura el tablero político
+FUENTE11|La Nacion
+NOTICIA12|Quién es Eitan Ginzburg, el abogado argentino que asumió como ministro de Salud en el gobier...
+DETALLE12|Tiene 49 años y emigró junto con su familia cuando tenía apenas un año y medio; fue el primer alcalde abiertamente homosexual del país y llegó al gabinete tras una interna en su partido
 FUENTE12|La Nacion
-NOTICIA13|Por dónde pasan hoy la final del Torneo Clausura y qué canal lo transmite en vivo
-DETALLE13|El encuentro definitivo se disputa este sábado a las 19 en el estadio Diego Armando Maradona - Tricampeones del Mundo de La Plata, con arbitraje de Yael Falcón Pérez
-FUENTE13|La Nacion
-NOTICIA14|JD Vance felicitó al nuevo ministro de Defensa de Israel y llamó a reforzar la alianza con E...
-DETALLE14|La conversación telefónica se produjo después de que Avigdor Lieberman asumió esa cartera, en el marco de la llegada de Eisenkot a la jefatura del Gobierno israelí
-FUENTE14|Infobae Mundo
-NOTICIA15|Javier Milei llegó al Campo Argentino de Polo para alentar a Cambiaso: “Vine a ver al centauro”
-DETALLE15|El Presidente dejó algunas declaraciones antes de ingresar al espectáculo deportivo y dijo que la Argentina pasó un “año complicado”
+NOTICIA13|Alejandro Lerner sufrió un accidente y se mostró en sillas de ruedas: las imágenes
+DETALLE13|El cantante se lesionó durante una actividad recreativa.Brindó detalles sobre el incidente a través de las redes sociales.
+FUENTE13|Clarin
+NOTICIA14|Emoción y recuerdos: Velay venció a La Dolfina y es el campeón del “Palermo B”
+DETALLE14|El equipo liderado por Facundo Sola y Alfredo Cappella triunfó por 11-8 y se quedó con la Copa Cámara de Diputados, la antesala de la final del Abierto
+FUENTE14|La Nacion
+NOTICIA15|Hallazgo arqueológico: descubren una necrópolis del siglo V en Madrid, con porcelanas chinas...
+DETALLE15|Los restos y objetos provienen del primer asentamiento en la Península ibérica de un grupo nómade que se destacaba por su carácter belicoso y su destreza
 FUENTE15|La Nacion
-NOTICIA16|Manchester City y Chelsea igualaron 3 a 3 en un partidazo, con Dibu Martínez como protagonis...
-DETALLE16|El arquero argentino salvó varias veces a su equipo, pero fue partícipe involuntario de una jugada accidentada que dejó a los Bleus sin el triunfo que ya palpitaba; Enzo Fernández fue titular en los Ciudadanos
-FUENTE16|La Nacion
-NOTICIA17|En otro choque con el Gobierno, la Iglesia alertó sobre la privatización del servicio de agu...
-DETALLE17|Un organismo de la Comisión de Pastoral Social reclamó por la adjudicación de la empresa AYSA y sostuvo que la provisión del servicio debe ser considerado “un derecho humano”
+NOTICIA16|Una Navidad de puertas abiertas
+DETALLE16|La Comunidad de Sant’Egidio abrirá las puertas de iglesias y espacios comunitarios para compartir el almuerzo de Navidad con personas en situación de calle.
+FUENTE16|Clarin
+NOTICIA17|Incidentes entre los hinchas y la policía en la previa de la final entre River y Rosario Cen...
+DETALLE17|Un grupo de fanáticos rompió un cordón policial en las inmediaciones del estadio Único; denunciaron que los efectivos los frenaron, golpearon y tiraron gas pimienta
 FUENTE17|La Nacion
-NOTICIA18|Explosión en un complejo industrial en Serbia EN VIVO El Gobierno decretó tres días de luto ...
-DETALLE18|El primer ministro en funciones, Đuro Mačut, indicó que la medida entrará en vigor desde este domingo. Al menos 11 personas murieron y 1.772 resultaron heridas
+NOTICIA18|El líder supremo de Irán rechazó asumir un alto cargo religioso pese al pedido de clérigos r...
+DETALLE18|Mojtaba Khamenei afirmó que otros eruditos de mayor trayectoria ya ejercen esa referencia teológica, tras semanas de peticiones formuladas por seguidores y autoridades religiosas del chiismo dentro y fuera del país
 FUENTE18|Infobae Mundo
-NOTICIA19|Nicaragua: afirman que Daniel Ortega sufrió una recaída y está internado “muy grave”
-DETALLE19|El líder sandinista, de 81 años, se mostró en público hace más de un mes, cuando se lo vio debilitado; no hay información oficial sobre su salud
-FUENTE19|La Nacion
-NOTICIA20|En qué canal pasan River vs. Rosario Central por la final del Torneo Clausura hoy
-DETALLE20|La definición entre el Millonario y el Canalla se disputa este sábado a las 19 en el estadio Diego Armando Maradona - Tricampeones del Mundo de La Plata
+NOTICIA19|El radicalismo armó un encuentro de acción política en Córdoba de cara a las elecciones de 2027
+DETALLE19|Mario Negri, Ernesto Sanz y otros referentes históricos de la UCR impulsan una estrategia electoral que contempla una precandidatura presidencial propia dentro de una nueva coalición. El encuentro recibió el respaldo de la Coalición Cívica y de rectores de universidades nacionales.
+FUENTE19|Clarin
+NOTICIA20|Carles Puigdemont volvió a Cataluña nueve años después de su huida y prometió relanzar su pe...
+DETALLE20|El expresidente catalán volvió a Barcelona gracias a la amnistía del PSOE y justo en la previa del cambio del gobierno central; el futuro del movimiento está cargado de incertidumbre
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
