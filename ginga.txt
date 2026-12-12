@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|13.4 C - Mayormente despejado - Viento 8 km/h NE
-ACTUALIZADO|2026-12-12 04:01:12
+CLIMA|13.1 C - Parcialmente nublado - Viento 6 km/h NE
+ACTUALIZADO|2026-12-12 05:01:19
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Los videos e imágenes más impactantes de las explosiones en el complejo industrial de Serbia
-DETALLE1|Las autoridades serbias ordenaron este sábado la evacuación de los habitantes de Barič tras los estallidos registradas cerca de la fábrica de explosivos Prva Iskra, a unos 30 kilómetros al suroeste de Belgrado
-FUENTE1|Infobae Mundo
-NOTICIA2|Una enorme explosión cerca de una fábrica de explosivos generó pánico en Serbia: al menos 20...
-DETALLE2|Bomberos y unidades de rescate se trasladaron hasta la instalación ubicada en Baric, a unos 30 kilómetros de Belgrado. Hasta el momento, no trascendieron detalles sobre eventuales víctimas, daños o las causas de las explosiones
-FUENTE2|Infobae Mundo
-NOTICIA3|Duro comunicado de La Libertad Avanza de Santa Cruz por la muerte de Maximiliano Kruger, el ...
-DETALLE3|Asegura que sus denuncias no habían sido tomadas en cuenta por el PAMI Central; acusa al asesor presidencial de favorecer a la dirigente responsable de las acusaciones contra el joven
-FUENTE3|La Nacion
-NOTICIA4|La Cámara de Casación rechazó el pedido de los damnificados por $LIBRA para ser querellantes...
-DETALLE4|Por dos votos contra uno, el máximo tribunal penal confirmó el apartamiento de un grupo de afectados por el desplome de la criptomoneda; queda una única chance para revertir el cierre de la causa
-FUENTE4|La Nacion
-NOTICIA5|Explotó una fábrica de municiones en Serbia: cientos de heridos, rutas cerradas e incendios ...
-DETALLE5|La poderosa detonación ocurrió en la planta de Prva Iskra, en Baric, un pueblo ubicado al suroeste de Belgrado, la capital del país; se desconoce si hubo víctimas fatales
+NOTICIA1|Hay alerta naranja y amarilla por tormentas, Zonda y nevadas para este sábado 12 de diciembr...
+DETALLE1|El Servicio Meteorológico Nacional informó que se esperan lluvias en varias provincias; en la Ciudad la máxima será de 27°C
+FUENTE1|La Nacion
+NOTICIA2|EEUU pide al futuro Gobierno español aumentar gasto militar y frenar inmigración irregular
+DETALLE2|EE.UU. busca retomar la colaboración con España en defensa y control migratorio bajo el nuevo gobierno, destacando la seguridad en fronteras.El país norteamericano espera que España aumente su gasto militar al 5% del PIB, alineándose con los objetivos de la OTAN.
+FUENTE2|Clarin
+NOTICIA3|Estados Unidos dice que su objetivo es que los cubanos sean "libres, felices y prósperos"
+DETALLE3|El gobierno estadounidense busca que los habitantes de la isla sean "libres, felices y prósperos" y ha ofrecido ayuda humanitaria condicionada. La administración de Trump ha intensificado la presión política sobre La Habana con sanciones y bloqueos, mientras el diálogo bilateral sigue sin avances.
+FUENTE3|Clarin
+NOTICIA4|EE.UU. ve "avances concretos" en las negociaciones para convocar elecciones en Venezuela
+DETALLE4|Estados Unidos destaca progresos en las conversaciones para elecciones en Venezuela, enfatizando la creación de instituciones sólidas y democráticas.Washington subraya la importancia de elecciones periódicas y justas, tras el cuestionamiento de los comicios pasados por falta de transparencia.
+FUENTE4|Clarin
+NOTICIA5|El compañero de celda de Germán Giuliani en Venezuela relató las torturas que vivieron en la...
+DETALLE5|Ramón Centeno reconstruyó cómo fue su convivencia junto al abogado argentino detenido desde 2025 en el país caribeño y recientemente condenado a 30 años de prisión
 FUENTE5|La Nacion
-NOTICIA6|Lijo rechazó el pedido de Spagnuolo para anular la causa Andis
-DETALLE6|El juez desestimó un planteo basado en supuestas adulteraciones en los audios atribuidos al extitular de Discapacidad que aludían a coimas y señalaban a Karina Milei; el magistrado dijo que las grabaciones no tienen “relevancia jurídica”
-FUENTE6|La Nacion
-NOTICIA7|El oficialismo convocó a una megasesión el miércoles para tratar la suspensión de la PASO e ...
-DETALLE7|El temario contempla el nuevo régimen de biocombustibles; al igual que la reforma electoral ya cuenta con media sanción en el Senado; el panorama más complejo se presenta con el proyecto de Defensa de la Soberanía Nacional
-FUENTE7|La Nacion
-NOTICIA8|Se burlaban de sus tatuajes sin saber que cubrían las cicatrices que le dejó un incendio al ...
-DETALLE8|Se trata del conmovedor relato de una rescatista civil que la pasó mal en su trabajo, pero todo se dio vuelta.La hija del dueño de la empresa fue una de las que ella le salvó la vida, y la reconoció por uno de sus dibujos.
-FUENTE8|Clarin
-NOTICIA9|Un exempleado de una contratista de defensa de Estados Unidos denunció irregularidades en la...
-DETALLE9|El trabajador de Serco afirmó que lo echaron cinco días después de denunciar posibles incumplimientos de un contrato gubernamental.La compañía busca que un juez revoque el veredicto o reduzca la indemnización, que por ahora sigue vigente.
+NOTICIA6|Colin Kaepernick recibe un reconocimiento humanitario: qué trabajo destaca el premio
+DETALLE6|El exjugador de la NFL fue distinguido por sus iniciativas sociales y educativas, inspiradas en la defensa de los derechos civiles.
+FUENTE6|Clarin
+NOTICIA7|Netanyahu convocó a protestar contra el nuevo Gobierno de Eisenkot en un bastión de sus detr...
+DETALLE7|El ex primer ministro pidió a sus seguidores reunirse este sábado en la plaza Kaplan de Tel Aviv y llamó a su bloque político, Likud, a acudir a la movilización. “Venid en masa a la manifestación para salvar nuestro país”, expresó a días de la conformación del nuevo Ejecutivo
+FUENTE7|Infobae Mundo
+NOTICIA8|El oficialismo convocó a una megasesión el miércoles para tratar la suspensión de la PASO e ...
+DETALLE8|El temario contempla el nuevo régimen de biocombustibles; al igual que la reforma electoral ya cuenta con media sanción en el Senado; el panorama más complejo se presenta con el proyecto de Defensa de la Soberanía Nacional
+FUENTE8|La Nacion
+NOTICIA9|Henri Bergson, pensador francés del siglo XX: "Existir es cambiar, cambiar es madurar y madu...
+DETALLE9|El ganador del Premio Nobel de Literatura en 1927 apuntó la reflexión en su monumental obra "La evolución creadora".Qué es el impulso vital y cómo concebía la esencia de la libertad humana.
 FUENTE9|Clarin
-NOTICIA10|Antonio Clavero, investigador en biomedicina, explica los beneficios del ayuno intermitente:...
-DETALLE10|El estudio que muestra el impacto a largo plazo de esta técnica.El foco en la pérdida de masa muscular.
+NOTICIA10|Detenciones del ICE: arrestan a una mujer finlandesa de 33 años y su esposo lucha desde hace...
+DETALLE10|Josh Ordoñez, un influencer de California, ha denunciado que su mujer, Sanna Maarit, lleva más de 60 días presa.La pareja ha estado luchando en tribunales para cuestionar la legalidad de su detención.
 FUENTE10|Clarin
-NOTICIA11|Las tasas de la polémica. Nueve claves sobre los caminos rurales de la provincia de Buenos A...
-DETALLE11|
-FUENTE11|La Nacion
-NOTICIA12|Silver indica que la final de la Copa NBA podría seguir en campus universitarios tras esta t...
-DETALLE12|El torneo de la NBA podría seguir en recintos históricos universitarios, tras el éxito en Butler. Otras universidades ya han mostrado interés.La NBA y FIBA planean una liga europea para 2027. Se esperan anuncios en 2024. La búsqueda de nuevo comisionado para la WNBA sigue avanzando.
-FUENTE12|Clarin
-NOTICIA13|El presidente de Nicaragua, Daniel Ortega fue internado en un hospital de Managua bajo estri...
-DETALLE13|Medios nicaragüenses informaron que fuentes cercanas a la familia gobernante remarcaron que su condición se deterioró tras una recaída a principios de este mes. Los especialistas intentan estabilizar al líder de 81 años en una sala especial del centro militar de la capital de Nicaragua.
-FUENTE13|Clarin
-NOTICIA14|Abierto de Palermo: Guillermo Caset anhela “llegar al final con chances, a ver si aparece la...
-DETALLE14|‘Sapo’ confía en el “plus” de La Zeta-Kazak para remontar, ante una definición que tiene a La Natividad-La Dolfina como gran favorito
-FUENTE14|La Nacion
-NOTICIA15|Bartolomé Castagnola (h.): “Sabemos que somos favoritos, es el mejor partido del año, no te ...
-DETALLE15|El back de La Natividad La Dolfina disputará su sexta final de Palermo y va por el quinto título. Enfrente habrá dos amigos: Lorenzo Chavanne y Beltrán Laulhé, de La Zeta Kazak
+NOTICIA11|Dólar blue hoy: a cuánto cotiza este sábado 12 de diciembre
+DETALLE11|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
+FUENTE11|Clarin
+NOTICIA12|Isaac Assa Farca, fundador de ILAN: “Nunca la IA reemplazará la creatividad de la inteligenc...
+DETALLE12|El empresario y filántropo contó cómo la organización que dirige promueve jóvenes talentos e impulsa proyectos de innovación para fortalecer el vínculo entre América Latina e Israel. “La innovación puede transformar un país, una sociedad, una economía”, afirmó
+FUENTE12|Infobae Mundo
+NOTICIA13|Los videos e imágenes más impactantes de las explosiones en el complejo industrial de Serbia
+DETALLE13|Las autoridades serbias ordenaron este sábado la evacuación de los habitantes de Barič tras los estallidos registradas cerca de la fábrica de explosivos Prva Iskra, a unos 30 kilómetros al suroeste de Belgrado
+FUENTE13|Infobae Mundo
+NOTICIA14|Una enorme explosión cerca de una fábrica de explosivos generó pánico en Serbia: al menos 20...
+DETALLE14|Bomberos y unidades de rescate se trasladaron hasta la instalación ubicada en Baric, a unos 30 kilómetros de Belgrado. Hasta el momento, no trascendieron detalles sobre eventuales víctimas, daños o las causas de las explosiones
+FUENTE14|Infobae Mundo
+NOTICIA15|Duro comunicado de La Libertad Avanza de Santa Cruz por la muerte de Maximiliano Kruger, el ...
+DETALLE15|Asegura que sus denuncias no habían sido tomadas en cuenta por el PAMI Central; acusa al asesor presidencial de favorecer a la dirigente responsable de las acusaciones contra el joven
 FUENTE15|La Nacion
-NOTICIA16|Primeras imágenes del telescopio espacial Roman de la NASA revelan la belleza del universo
-DETALLE16|La NASA difundió siete vistas captadas por el observatorio Nancy Grace Roman, con nebulosas, galaxias y millones de estrellas; una de ellas supera los 10.000 millones de píxeles
+NOTICIA16|La Cámara de Casación rechazó el pedido de los damnificados por $LIBRA para ser querellantes...
+DETALLE16|Por dos votos contra uno, el máximo tribunal penal confirmó el apartamiento de un grupo de afectados por el desplome de la criptomoneda; queda una única chance para revertir el cierre de la causa
 FUENTE16|La Nacion
-NOTICIA17|Organizó un evento para personas sin amigos y reunió a más de 300 inmigrantes: "Había person...
-DETALLE17|Lo creó "El Henry", un influencer que buscaba que la gente se conociera en Nueva York.Partió de la premisa de que es muy difícil hacerse amigos en esa ciudad y quiso romper con eso.
-FUENTE17|Clarin
-NOTICIA18|Murió a los 117 años Ethel Caterham, la mujer más longeva del mundo
-DETALLE18|“Falleció pacíficamente mientras dormía”, manifestaron desde la residencia de ancianos donde vivía, en Inglaterra
+NOTICIA17|Explotó una fábrica de municiones en Serbia: cientos de heridos, rutas cerradas e incendios ...
+DETALLE17|La poderosa detonación ocurrió en la planta de Prva Iskra, en Baric, un pueblo ubicado al suroeste de Belgrado, la capital del país; se desconoce si hubo víctimas fatales
+FUENTE17|La Nacion
+NOTICIA18|Lijo rechazó el pedido de Spagnuolo para anular la causa Andis
+DETALLE18|El juez desestimó un planteo basado en supuestas adulteraciones en los audios atribuidos al extitular de Discapacidad que aludían a coimas y señalaban a Karina Milei; el magistrado dijo que las grabaciones no tienen “relevancia jurídica”
 FUENTE18|La Nacion
-NOTICIA19|Los drones rusos con inteligencia artificial aumentan el peligro para los civiles en Ucrania
-DETALLE19|Cuando la navegación del proyectil por satélite y los enlaces de radio se ven interrumpidos, el sistema de IA compara imágenes en tiempo real de un sensor óptico a bordo con imágenes satelitales precargadas del objetivo original y selecciona su propio blanco
-FUENTE19|Infobae Mundo
-NOTICIA20|Bernardo Stamateas y su reflexión para lograr una gestión adecuada de las emociones: “Cuando...
-DETALLE20|En una entrevista exclusiva con Cristina Pérez para LN+, el especialista sostuvo que la sanación reside en interrumpir los mandatos recibidos
-FUENTE20|La Nacion
+NOTICIA19|Se burlaban de sus tatuajes sin saber que cubrían las cicatrices que le dejó un incendio al ...
+DETALLE19|Se trata del conmovedor relato de una rescatista civil que la pasó mal en su trabajo, pero todo se dio vuelta.La hija del dueño de la empresa fue una de las que ella le salvó la vida, y la reconoció por uno de sus dibujos.
+FUENTE19|Clarin
+NOTICIA20|Un exempleado de una contratista de defensa de Estados Unidos denunció irregularidades en la...
+DETALLE20|El trabajador de Serco afirmó que lo echaron cinco días después de denunciar posibles incumplimientos de un contrato gubernamental.La compañía busca que un juez revoque el veredicto o reduzca la indemnización, que por ahora sigue vigente.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
