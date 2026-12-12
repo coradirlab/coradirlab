@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|14.3 C - Parcialmente nublado - Viento 7.9 km/h NE
-ACTUALIZADO|2026-12-12 00:44:56
+CLIMA|13.9 C - Parcialmente nublado - Viento 4.3 km/h N
+ACTUALIZADO|2026-12-12 01:01:10
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La historia perdida de la única comuna anarquista y nudista de las sierras de Córdoba
-DETALLE1|En 1942, un grupo de exiliados españoles fundó en el norte cordobés una comunidad que intentaba construir una nueva forma de vida. Duró casi tres décadas antes de deshacerse en silencio. Hoy tiene poco más de una docena de habitantes y un solo libro, casi inhallable, que cuenta su historia.
-FUENTE1|La Nacion
-NOTICIA2|Los 90 de Nacho López, el “predicador” del diálogo
+NOTICIA1|Narendra Modi destacó el “nuevo impulso” de las relaciones de India con Canadá antes de la r...
+DETALLE1|Ambos primeros ministros prevén suscribir un nuevo acuerdo comercial durante su encuentro en Ottawa. El comercio de bienes y servicios entre Nueva Delhi y Ottawa alcanzó los USD 21.000 millones el años pasado
+FUENTE1|Infobae Mundo
+NOTICIA2|La guerra por la IA. Cómo funcionan los data centers, el nuevo campo de batalla de las poten...
 DETALLE2|
 FUENTE2|La Nacion
-NOTICIA3|El oro argentino en Londres: una peligrosa amnesia estratégica
-DETALLE3|En 1982 Gran Bretaña dictó una norma que impedía a la Argentina disponer de sus activos financieros; cuarenta y cuatro años después, parecemos haber olvidado nuestra propia historia
+NOTICIA3|El fantasma: una película sobre el arte de reaparecer
+DETALLE3|El documental de Ignacio Masllorens y David Lamelas, producido por El Pampero Cine, recupera la figura de Rubén Santantonín, creador fundamental de la vanguardia argentina de los años 60
 FUENTE3|La Nacion
-NOTICIA4|El “annus horribilis” no tan “horribilis” de Milei
-DETALLE4|
+NOTICIA4|Eduardo Bruera, el Doctor Vida: “Aliviar el sufrimiento innecesario es un gran éxito”
+DETALLE4|Referente mundial de los cuidados paliativos, el oncólogo rosarino cuestiona una medicina centrada en la enfermedad y no en la persona, y reflexiona sobre el sufrimiento, la muerte y el valor del acompañamiento
 FUENTE4|La Nacion
-NOTICIA5|Hélène Grimaud, entre las melodías de Chopin y el aullido de los lobos
-DETALLE5|La pianista francesa, de gran personalidad, se presentará el año próximo en el Colón
+NOTICIA5|La historia perdida de la única comuna anarquista y nudista de las sierras de Córdoba
+DETALLE5|En 1942, un grupo de exiliados españoles fundó en el norte cordobés una comunidad que intentaba construir una nueva forma de vida. Duró casi tres décadas antes de deshacerse en silencio. Hoy tiene poco más de una docena de habitantes y un solo libro, casi inhallable, que cuenta su historia.
 FUENTE5|La Nacion
-NOTICIA6|Casi 900.000 argentinos son analfabetos: cómo es tener que pedir ayuda para todo
+NOTICIA6|Los 90 de Nacho López, el “predicador” del diálogo
 DETALLE6|
 FUENTE6|La Nacion
-NOTICIA7|La catastrófica situación de los partidos políticos
-DETALLE7|La creciente despolitización de los jóvenes es una de las causas del desinterés general de la población por un tema clave de la vida en democracia
+NOTICIA7|El oro argentino en Londres: una peligrosa amnesia estratégica
+DETALLE7|En 1982 Gran Bretaña dictó una norma que impedía a la Argentina disponer de sus activos financieros; cuarenta y cuatro años después, parecemos haber olvidado nuestra propia historia
 FUENTE7|La Nacion
-NOTICIA8|Gerardo de Icaza: “Las campañas llegaron a un punto de agresividad extremo”
-DETALLE8|Debemos regresar a normas de civilidad democrática, advierte el director del Departamento para la Cooperación y Observación Electoral de la OEA
+NOTICIA8|El “annus horribilis” no tan “horribilis” de Milei
+DETALLE8|
 FUENTE8|La Nacion
-NOTICIA9|Rilke, maestro y aprendiz del arte y de la vida
-DETALLE9|Mientras enseñaba a su discípulo Kappus, el autor de Cartas a un joven poeta afianzaba aún más lo que al mismo tiempo aprendía con Rodin
+NOTICIA9|Casi 900.000 argentinos son analfabetos: cómo es tener que pedir ayuda para todo
+DETALLE9|
 FUENTE9|La Nacion
-NOTICIA10|Natasha Hausdorff: “El antisemitismo muta según cada época”
-DETALLE10|La abogada británica, cara visible de UK Lawyers for Israel, afirma que el derecho internacional se ha politizado
+NOTICIA10|Hélène Grimaud, entre las melodías de Chopin y el aullido de los lobos
+DETALLE10|La pianista francesa, de gran personalidad, se presentará el año próximo en el Colón
 FUENTE10|La Nacion
-NOTICIA11|Cartas de lectores: El valor de la palabra, cepo a la libertad, Santucho
-DETALLE11|
+NOTICIA11|La catastrófica situación de los partidos políticos
+DETALLE11|La creciente despolitización de los jóvenes es una de las causas del desinterés general de la población por un tema clave de la vida en democracia
 FUENTE11|La Nacion
-NOTICIA12|Una pareja contactó a una arquitecta amiga para renovar su nuevo departamento
-DETALLE12|Con líneas curvas y mucha madera, lograron darle calidez a un piso de 200 m2 en Belgrano
+NOTICIA12|Gerardo de Icaza: “Las campañas llegaron a un punto de agresividad extremo”
+DETALLE12|Debemos regresar a normas de civilidad democrática, advierte el director del Departamento para la Cooperación y Observación Electoral de la OEA
 FUENTE12|La Nacion
-NOTICIA13|Cuidar el valor: la moneda debe ser política de Estado
-DETALLE13|La nueva Carta Orgánica del Banco Central es una buena ley. Por eso mismo conviene contar bien su historia: lo que termina no es una estafa de 91 años, sino la ocurrida desde 2012, con la modificación implementada por el kirchnerismo
+NOTICIA13|Rilke, maestro y aprendiz del arte y de la vida
+DETALLE13|Mientras enseñaba a su discípulo Kappus, el autor de Cartas a un joven poeta afianzaba aún más lo que al mismo tiempo aprendía con Rodin
 FUENTE13|La Nacion
-NOTICIA14|Papá Noel, sos nuestra última opción
-DETALLE14|
-FUENTE14|La Nacion
-NOTICIA15|Abominable pena en Irán
-DETALLE15|
+NOTICIA14|Contrarreloj, el Congreso de EEUU aprobó una ley de financiamiento para evitar el cierre del...
+DETALLE14|El Senado, controlado por los republicanos, dio curso a la iniciativa a última hora del viernes, cuando los recursos públicos actuales vencían este sábado.Los senadores lo respaldaron con 82 votos a favor y 14 en contra.
+FUENTE14|Clarin
+NOTICIA15|Natasha Hausdorff: “El antisemitismo muta según cada época”
+DETALLE15|La abogada británica, cara visible de UK Lawyers for Israel, afirma que el derecho internacional se ha politizado
 FUENTE15|La Nacion
-NOTICIA16|Un chat odioso para corazones rotos
+NOTICIA16|Cartas de lectores: El valor de la palabra, cepo a la libertad, Santucho
 DETALLE16|
 FUENTE16|La Nacion
-NOTICIA17|Vivir enojados nos está rompiendo el corazón
-DETALLE17|Bocinazos, insultos, peleas en redes sociales y noticias que no dan respiro. La violencia cotidiana no solo afecta nuestro estado de ánimo: el cuerpo la registra y el corazón paga las consecuencias
+NOTICIA17|Una pareja contactó a una arquitecta amiga para renovar su nuevo departamento
+DETALLE17|Con líneas curvas y mucha madera, lograron darle calidez a un piso de 200 m2 en Belgrano
 FUENTE17|La Nacion
-NOTICIA18|El régimen de Irán atraviesa un feriado inesperado por su crisis de energía provocada por la...
-DETALLE18|Las autoridades de la república islámica decretaron este sábado como día festivo con “el fin de reducir el consumo de combustible” y frenar la propagación de la gripe
-FUENTE18|Infobae Mundo
-NOTICIA19|El chef argentino que alcanzó las 10 estrellas Michelin: “Muy pronto voy a abrir un lugar en...
-DETALLE19|Nació y se crio en Córdoba, pero vive en San Sebastián; con restaurantes en España, Italia, Hong Kong y Tailandia, es el cocinero hispanoparlante más premiado en el mundo
+NOTICIA18|Cuidar el valor: la moneda debe ser política de Estado
+DETALLE18|La nueva Carta Orgánica del Banco Central es una buena ley. Por eso mismo conviene contar bien su historia: lo que termina no es una estafa de 91 años, sino la ocurrida desde 2012, con la modificación implementada por el kirchnerismo
+FUENTE18|La Nacion
+NOTICIA19|Papá Noel, sos nuestra última opción
+DETALLE19|
 FUENTE19|La Nacion
-NOTICIA20|Federico Heller, el director argentino que puede ser nominado a los premios Oscar por el cor...
-DETALLE20|Esta producción entró en la pre-shortlist de la Academia con chances de quedar entre los candidatos finales; Mel Brooks y Dionne Warwick participaron del proyecto
+NOTICIA20|Abominable pena en Irán
+DETALLE20|
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
