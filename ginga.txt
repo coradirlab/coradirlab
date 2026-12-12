@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.3 C - Nublado - Viento 17.6 km/h NE
-ACTUALIZADO|2026-12-12 16:54:29
+CLIMA|17.1 C - Nublado - Viento 18 km/h NE
+ACTUALIZADO|2026-12-12 17:01:11
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Nicaragua: afirman que Daniel Ortega sufrió una recaída y está internado “muy grave”
-DETALLE1|El líder sandinista, de 81 años, se mostró en público hace más de un mes, cuando se lo vio debilitado; no hay información oficial sobre su salud
+NOTICIA1|Abierto de Palermo: La Natividad-La Dolfina vs. La Zeta-Kazak, en vivo
+DETALLE1|El equipo invicto en 24 partidos y la revelación del Argentino afrontan el encuentro máximo de su deporte; asiste el presidente de la Nación
 FUENTE1|La Nacion
-NOTICIA2|Manchester City y Chelsea igualaron 3 a 3 en un partidazo, con Dibu Martínez como protagonis...
-DETALLE2|El arquero argentino salvó varias veces a su equipo, pero fue partícipe involuntario de una jugada accidentada que dejó a los Bleus sin el triunfo que ya palpitaba; Enzo Fernández fue titular en los Ciudadanos
+NOTICIA2|River vs. Rosario Central, EN VIVO por la final del Torneo Clausura: hora, TV y formaciones
+DETALLE2|En el estadio Único Diego Armando Maradona, de La Plata, el Millonario y el Canalla se disputan una nueva estrella
 FUENTE2|La Nacion
-NOTICIA3|Abierto de Palermo: La Natividad-La Dolfina vs. La Zeta-Kazak, en vivo
-DETALLE3|El equipo invicto en 24 partidos y la revelación del Argentino afrontan el encuentro máximo de su deporte; asiste el presidente de la Nación
+NOTICIA3|Nicaragua: afirman que Daniel Ortega sufrió una recaída y está internado “muy grave”
+DETALLE3|El líder sandinista, de 81 años, se mostró en público hace más de un mes, cuando se lo vio debilitado; no hay información oficial sobre su salud
 FUENTE3|La Nacion
-NOTICIA4|En qué canal pasan River vs. Rosario Central por la final del Torneo Clausura hoy
-DETALLE4|La definición entre el Millonario y el Canalla se disputa este sábado a las 19 en el estadio Diego Armando Maradona - Tricampeones del Mundo de La Plata
+NOTICIA4|Manchester City y Chelsea igualaron 3 a 3 en un partidazo, con Dibu Martínez como protagonis...
+DETALLE4|El arquero argentino salvó varias veces a su equipo, pero fue partícipe involuntario de una jugada accidentada que dejó a los Bleus sin el triunfo que ya palpitaba; Enzo Fernández fue titular en los Ciudadanos
 FUENTE4|La Nacion
-NOTICIA5|El sentido saludo de Cris Morena a su hijo Tomás Yankelevich y la historia detrás de la canc...
-DETALLE5|La productora compartió dos fotos con su hijo y le dedicó un mensaje por su cumpleaños
+NOTICIA5|En qué canal pasan River vs. Rosario Central por la final del Torneo Clausura hoy
+DETALLE5|La definición entre el Millonario y el Canalla se disputa este sábado a las 19 en el estadio Diego Armando Maradona - Tricampeones del Mundo de La Plata
 FUENTE5|La Nacion
-NOTICIA6|Javier Milei llegó al Campo Argentino de Polo para alentar a Cambiaso: “Vine a ver al centauro”
-DETALLE6|El Presidente dejó algunas declaraciones antes de ingresar al espectáculo deportivo y dijo que la Argentina pasó un “año complicado”
+NOTICIA6|El sentido saludo de Cris Morena a su hijo Tomás Yankelevich y la historia detrás de la canc...
+DETALLE6|La productora compartió dos fotos con su hijo y le dedicó un mensaje por su cumpleaños
 FUENTE6|La Nacion
-NOTICIA7|River vs. Rosario Central, EN VIVO
-DETALLE7|En el estadio Único Diego Armando Maradona, se define el campeón del Torneo Clausura
+NOTICIA7|Javier Milei llegó al Campo Argentino de Polo para alentar a Cambiaso: “Vine a ver al centauro”
+DETALLE7|El Presidente dejó algunas declaraciones antes de ingresar al espectáculo deportivo y dijo que la Argentina pasó un “año complicado”
 FUENTE7|La Nacion
-NOTICIA8|Verano en la Patagonia: dos rutas deterioradas y una guía para llegar a destino sin sobresaltos
-DETALLE8|En varios tramos de las nacionales 151 y 22 se realizan reparaciones de calzadas y banquinas; habrá desvíos de tránsito para avanzar en recuperar las calzadas más deterioradas
-FUENTE8|La Nacion
-NOTICIA9|Una Virgen renacentista vuelve a brillar en el Bellas Artes: cómo fue el rescate de la icóni...
-DETALLE9|Es una joya del Renacimiento y estuvo oculta en un despacho estatal por más de cincuenta años; fue prestada por el Archivo General de la Nación y ahora se exhibe en la planta baja del principal museo del país
+NOTICIA8|Ataque en mezquita de Milwaukee cierra un año de trauma y triunfo para musulmanes de EEUU
+DETALLE8|Un ataque mortal en Milwaukee refleja el aumento de la violencia antimusulmana en EE.UU., con un joven radicalizado como autor del crimen. El avance electoral de musulmanes contrasta con el odio creciente, alimentado por discursos extremistas y teorías conspirativas en línea.
+FUENTE8|Clarin
+NOTICIA9|Verano en la Patagonia: dos rutas deterioradas y una guía para llegar a destino sin sobresaltos
+DETALLE9|En varios tramos de las nacionales 151 y 22 se realizan reparaciones de calzadas y banquinas; habrá desvíos de tránsito para avanzar en recuperar las calzadas más deterioradas
 FUENTE9|La Nacion
-NOTICIA10|La derecha se fortalece en Europa, pero profundas grietas dificultan una alianza de consecue...
-DETALLE10|Las fuerzas nacionalistas ganan terreno en Italia, Alemania, España y Francia, pero sus diferencias complican una unidad que podría poner en jaque el apoyo a Ucrania y las políticas del bloque; en 2027 podrían acercarse aún más al poder
+NOTICIA10|Una Virgen renacentista vuelve a brillar en el Bellas Artes: cómo fue el rescate de la icóni...
+DETALLE10|Es una joya del Renacimiento y estuvo oculta en un despacho estatal por más de cincuenta años; fue prestada por el Archivo General de la Nación y ahora se exhibe en la planta baja del principal museo del país
 FUENTE10|La Nacion
-NOTICIA11|Elecciones 2027: Karina Milei lanzó a Gabriel Bornoroni como candidato a gobernador de La Li...
-DETALLE11|La hermana del Presidente encabezó un acto partidario en esa provincia y postuló al diputado nacional para la gobernación
+NOTICIA11|La derecha se fortalece en Europa, pero profundas grietas dificultan una alianza de consecue...
+DETALLE11|Las fuerzas nacionalistas ganan terreno en Italia, Alemania, España y Francia, pero sus diferencias complican una unidad que podría poner en jaque el apoyo a Ucrania y las políticas del bloque; en 2027 podrían acercarse aún más al poder
 FUENTE11|La Nacion
-NOTICIA12|El mapa completo del recorrido del TramBus en Buenos Aires: una por una, todas las estaciones
-DETALLE12|El nuevo sistema de movilidad eléctrica conecta el sur y el norte porteño a través de un trayecto de 20 kilómetros; el servicio integra paradas estratégicas con un acceso directo a la red de subtes y trenes
-FUENTE12|La Nacion
-NOTICIA13|Se conoció el último mensaje grabado de RJ Mitte, el actor de Breaking Bad, una semana antes...
-DETALLE13|A dos meses de su deceso, la madre del reconocido intérprete compartió una carta a corazón abierto y difundió un video nunca antes visto
-FUENTE13|La Nacion
-NOTICIA14|El mensaje de Talarico a Obama: “Nos enseñaste que la esperanza no es avergonzante, sino un ...
-DETALLE14|Talarico dedicó un mensaje a Barack Obama en el que destacó su liderazgo, el valor de la esperanza y la importancia de trabajar juntos más allá de los partidos
+NOTICIA12|El Salón Dorado del Colón, transformado en un "restaurante" por una inédita razón
+DETALLE12|Tres chefs de distintos puntos del país sirvieron sus platos en una mesa imperial para 60 comensales.Todo lo recaudado fue a beneficio de la Fundación Favaloro.Según el director del teatro, es la primera vez que se hace un evento de estas características.
+FUENTE12|Clarin
+NOTICIA13|Coimas, un allanamiento y una muerte dudosa: el escándalo en Santa Cruz que sacude al Gobier...
+DETALLE13|Un libertario acusado de pedir sobornos en el PAMI apareció muerto tras caer de un sexto piso.El diputado oficialista Jairo Guzman apuntó contra Santiago Caputo.
+FUENTE13|Clarin
+NOTICIA14|Elecciones 2027: Karina Milei lanzó a Gabriel Bornoroni como candidato a gobernador de La Li...
+DETALLE14|La hermana del Presidente encabezó un acto partidario en esa provincia y postuló al diputado nacional para la gobernación
 FUENTE14|La Nacion
-NOTICIA15|Gadi Eisenkot nombró a Ron Prosor como nuevo embajador de Israel en Estados Unidos
-DETALLE15|La decisión del primer ministro se produjo después de la renuncia de Yehiel Leiter el viernes. El diplomático de 68 años dejará así su puesto en Alemania para asumir la representación en Washington
-FUENTE15|Infobae Mundo
-NOTICIA16|River vs. Rosario Central: horario, TV y cómo ver la final del Clausura 2026
-DETALLE16|El Millonario y el Canalla se miden en La Plata para dirimir quién celebra el título y enfrenta el próximo fin de semana a Belgrano por el Trofeo de Campeones
-FUENTE16|La Nacion
-NOTICIA17|Mareos y desmayos: las señales que pueden indicar un problema de salud
-DETALLE17|Jorge Tartaglione, médico cardiólogo, explicó en LN+ cómo distinguir las distintas sensaciones y qué circunstancias requieren especial atención; además, detalló cómo asistir a una persona que pierde el conocimiento
+NOTICIA15|Karina Milei ordenaría bajar candidatos propios en 12 provincias para sostener la alianza co...
+DETALLE15|Es la fórmula que ya aplicó para Neuquén, que cerró listas este viernes y abre el año electoral el 14 de febrero. El Gobierno lo hace para reducir el ruido político y las dudas del mercado, y apuntalar la reelección del Presidente.Resulta un cambio rotundo respecto a 2025, cuando hablaban de "pintar el país de viole...
+FUENTE15|Clarin
+NOTICIA16|Cómo decorar la mesa de Navidad con lo que ya tenés en casa: ideas con frascos y cintas
+DETALLE16|Frascos de vidrio, retazos de tela y platos de distintos juegos alcanzan para preparar una mesa festiva sin comprar adornos nuevos.Un color repetido ayuda a que todo combine.
+FUENTE16|Clarin
+NOTICIA17|El mapa completo del recorrido del TramBus en Buenos Aires: una por una, todas las estaciones
+DETALLE17|El nuevo sistema de movilidad eléctrica conecta el sur y el norte porteño a través de un trayecto de 20 kilómetros; el servicio integra paradas estratégicas con un acceso directo a la red de subtes y trenes
 FUENTE17|La Nacion
-NOTICIA18|La IA llega a la ruta: dónde se desplegarán drones para controlar conductas de riesgo vial d...
-DETALLE18|Permitirán identificar a conductores que utilizan el celular, circulan sin cinturón de seguridad o realizan maniobras peligrosas; regirán a partir de este verano en territorio bonaerense
+NOTICIA18|Se conoció el último mensaje grabado de RJ Mitte, el actor de Breaking Bad, una semana antes...
+DETALLE18|A dos meses de su deceso, la madre del reconocido intérprete compartió una carta a corazón abierto y difundió un video nunca antes visto
 FUENTE18|La Nacion
-NOTICIA19|Quedó preso un comisario, acusado de abusar de dos subordinadas dentro de una jefatura policial
-DETALLE19|Fue arrestado el jefe de la Agrupación Cuerpo de la Unidad Regional IX de la Policía de Santa Fe
+NOTICIA19|El mensaje de Talarico a Obama: “Nos enseñaste que la esperanza no es avergonzante, sino un ...
+DETALLE19|Talarico dedicó un mensaje a Barack Obama en el que destacó su liderazgo, el valor de la esperanza y la importancia de trabajar juntos más allá de los partidos
 FUENTE19|La Nacion
-NOTICIA20|Un grupo de 18 argentinos deportados por ICE partió a Chile tras estar varado en Guayaquil
-DETALLE20|Debían llegar a Ezeiza esta madrugada, pero un problema en la aeronave generó retrasos en el operativo; familiares confirmaron que están en vuelo y que tras una parada en Santiago continuarán con el traslado hacia Buenos Aires
-FUENTE20|La Nacion
+NOTICIA20|Gadi Eisenkot nombró a Ron Prosor como nuevo embajador de Israel en Estados Unidos
+DETALLE20|La decisión del primer ministro se produjo después de la renuncia de Yehiel Leiter el viernes. El diplomático de 68 años dejará así su puesto en Alemania para asumir la representación en Washington
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
