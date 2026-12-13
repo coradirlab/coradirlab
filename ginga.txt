@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|14 C - Llovizna intensa - Viento 17.8 km/h NE
-ACTUALIZADO|2026-12-13 05:01:15
+CLIMA|14.1 C - Chubascos - Viento 15 km/h NE
+ACTUALIZADO|2026-12-13 06:01:13
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Agenda de TV y streaming del domingo: ligas europeas, Leones y Leonas, TC2000 y Mundial Sub 17
-DETALLE1|Fútbol de ascenso y exterior, selecciones argentinas de hockey sobre césped, automovilismo local y un Boca-River de vóleibol en el menú
+NOTICIA1|Qué podría pasar con el TPS de los venezolanos en EE.UU. tras nuevo fallo que declara ilegal...
+DETALLE1|El Noveno Circuito reafirmó la extensión automática de seis meses desde octubre; el gobierno puede acudir de nuevo a la Corte Suprema antes del 15 de diciembre
 FUENTE1|La Nacion
-NOTICIA2|Adiós Medicaid: Nueva York busca proteger a casi dos millones de beneficiarios frente a nuev...
-DETALLE2|El estado participará del “período de protección” y extenderá la vigencia del seguro hasta el 30 de junio de 2027.También solicitará que los residentes del Bronx queden excluidos de las disposiciones federales.
+NOTICIA2|Horóscopo del 14 al 20 de diciembre: así serán los últimos días del año según los astros
+DETALLE2|El horóscopo semanal anuncia un escenario ideal para hacer una pausa. Las predicciones de la astróloga Rocío Sabatini.
 FUENTE2|Clarin
-NOTICIA3|Pastora Soler, sobre Madrid y sus habitantes: "Aquí hay arte a raudales por todas las calles...
-DETALLE3|La cantante sevillana de 48 años rememoró la cálida bienvenida del público madrileño en los inicios de su carrera.Sus tres décadas sobre los escenarios, el descanso que necesitaba y la familia como prioridad.
+NOTICIA3|Li Ping, experta en medicina tradicional china, destaca dos hábitos: "Desayunar pan con jamó...
+DETALLE3|Una acupuntora radicada en Barcelona repasó su rutina diaria ideal.Hay horarios, comidas y un dicho chino que sorprende.
 FUENTE3|Clarin
-NOTICIA4|Republicanos ganan dos últimas contiendas de elecciones de mitad de mandato en EEUU
-DETALLE4|Los republicanos ganaron las últimas elecciones en Luisiana, sumando 175 escaños en la Cámara Baja, tras un año complicado para el presidente. Los demócratas lograron una amplia mayoría en el Congreso, superando los 260 escaños, en un contexto de descontento social por la economía.
-FUENTE4|Clarin
-NOTICIA5|Dólar blue hoy: a cuánto cotiza este domingo 13 de diciembre
-DETALLE5|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
-FUENTE5|Clarin
-NOTICIA6|Qué significa ser un hijo deseado: la mirada de Gabriel Rolón sobre el amor familiar
-DETALLE6|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
+NOTICIA4|Avanza una masa de humedad tropical que tenderá a intensificarse y generará inestabilidad, p...
+DETALLE4|El pronóstico advierte sobre nuevas precipitaciones intensas, granizo y ráfagas en varias provincias; el norte argentino concentra los mayores acumulados, con registros que podrían superar los 100 milímetros
+FUENTE4|La Nacion
+NOTICIA5|Daniel López Rosetti explicó cómo bajar el estrés después de una jornada intensa de trabajo
+DETALLE5|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+FUENTE5|La Nacion
+NOTICIA6|Quién es Stefano Marconi Sgroi, el niño de 9 años fan de Colapinto que sorprende por su inte...
+DETALLE6|Vive en Tolosa, La Plata, y en su visita a LN+ dejó en claro su amor por la mecánica automotriz; “Desde muy chiquito que tengo la idea de hacer un vehículo propio”, manifestó
 FUENTE6|La Nacion
-NOTICIA7|La ley sobre los premios de lotería que se aplicará en California a partir del 1 de enero de...
-DETALLE7|Premios de lotería en California: conoce cuándo se puede ceder el pago y qué exige la ley SB 1434 que se aplicará desde el 1 de enero de 2027.
+NOTICIA7|Agenda de TV y streaming del domingo: ligas europeas, Leones y Leonas, TC2000 y Mundial Sub 17
+DETALLE7|Fútbol de ascenso y exterior, selecciones argentinas de hockey sobre césped, automovilismo local y un Boca-River de vóleibol en el menú
 FUENTE7|La Nacion
-NOTICIA8|Nikolaus Lenau, poeta austríaco del siglo XIX: "Un instante irrepetible", su reflexión sobre...
-DETALLE8|Una frase compara la búsqueda de la felicidad con la de un sombrero que ya llevamos puesto, pero no advertimos. Aunque suele atribuirse al escritor del siglo XIX, su autoría no está confirmada. En cambio, Lenau sí dejó un poema en el que plantea una pregunta esencial: qué es la felicidad y por qué puede durar apenas...
+NOTICIA8|Adiós Medicaid: Nueva York busca proteger a casi dos millones de beneficiarios frente a nuev...
+DETALLE8|El estado participará del “período de protección” y extenderá la vigencia del seguro hasta el 30 de junio de 2027.También solicitará que los residentes del Bronx queden excluidos de las disposiciones federales.
 FUENTE8|Clarin
-NOTICIA9|Una pareja de Connecticut intentó regularizar sus deudas fiscales mediante un pago por Inter...
-DETALLE9|Robert y Susan Thomas pagaron US$ 24.157,77 a través del portal digital de su localidad, pero el municipio sostuvo que faltaban gastos legales y costos del procedimiento.La propiedad fue subastada en 2018 y, ocho años después, un tribunal de apelaciones rechazó los recursos de ambas partes sin resolver el fondo de l...
+NOTICIA9|Pastora Soler, sobre Madrid y sus habitantes: "Aquí hay arte a raudales por todas las calles...
+DETALLE9|La cantante sevillana de 48 años rememoró la cálida bienvenida del público madrileño en los inicios de su carrera.Sus tres décadas sobre los escenarios, el descanso que necesitaba y la familia como prioridad.
 FUENTE9|Clarin
-NOTICIA10|Milei, entre la grieta, el bolsillo y el efecto Barbra Streisand
-DETALLE10|
-FUENTE10|La Nacion
-NOTICIA11|Hawks remontan 16 puntos y vencen por 121-114 a los Trail Blazers
-DETALLE11|Atlanta superó a Portland 121-114, liderados por Alexander-Walker con 24 puntos y Flemings con 16 puntos y 17 asistencias. La banca fue clave.Los Hawks se recuperaron tras perder a Johnson por lesión, dominando en pérdidas y puntos al contraataque. Avdija destacó para los locales.
+NOTICIA10|Republicanos ganan dos últimas contiendas de elecciones de mitad de mandato en EEUU
+DETALLE10|Los republicanos ganaron las últimas elecciones en Luisiana, sumando 175 escaños en la Cámara Baja, tras un año complicado para el presidente. Los demócratas lograron una amplia mayoría en el Congreso, superando los 260 escaños, en un contexto de descontento social por la economía.
+FUENTE10|Clarin
+NOTICIA11|Dólar blue hoy: a cuánto cotiza este domingo 13 de diciembre
+DETALLE11|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
 FUENTE11|Clarin
-NOTICIA12|Sofía Martínez pasó de compartir evento con Antonela Roccuzzo a no poder entrar en La Plata:...
-DETALLE12|El descargo de la periodista en las redes se suma al caos generalizado con el ingreso de los hinchas de River al estadio donde miles con entradas se quedaron afuera. En la previa, colapsó un vallado e ingresaron hinchas sin tickets. Hubo fuertes encontronazos con la Policía: corridas, gases lacrimógenos, balas de fo...
-FUENTE12|Clarin
-NOTICIA13|Trump anunció que Putin participará de la cumbre del G20 por videoconferencia e instó a Zele...
-DETALLE13|La reunión comenzará el próximo lunes y abordará entre sus temas principales la guerra en Ucrania, el comercio mundial y los vínculos con China. “Ucrania está perdiendo a mucha gente”, advirtió
-FUENTE13|Infobae Mundo
-NOTICIA14|La apuesta electoral de Javier Milei, los pronósticos fallidos y un nuevo enemigo
-DETALLE14|La estrategia se modifica al ritmo de las dudas por la economía. Los argumentos del Presidente y su desafiante pronóstico sobre el crecimiento. El choque con la Iglesia y lo que dejó la presencia en Mar del Plata.
+NOTICIA12|Qué significa ser un hijo deseado: la mirada de Gabriel Rolón sobre el amor familiar
+DETALLE12|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
+FUENTE12|La Nacion
+NOTICIA13|La ley sobre los premios de lotería que se aplicará en California a partir del 1 de enero de...
+DETALLE13|Premios de lotería en California: conoce cuándo se puede ceder el pago y qué exige la ley SB 1434 que se aplicará desde el 1 de enero de 2027.
+FUENTE13|La Nacion
+NOTICIA14|Nikolaus Lenau, poeta austríaco del siglo XIX: "Un instante irrepetible", su reflexión sobre...
+DETALLE14|Una frase compara la búsqueda de la felicidad con la de un sombrero que ya llevamos puesto, pero no advertimos. Aunque suele atribuirse al escritor del siglo XIX, su autoría no está confirmada. En cambio, Lenau sí dejó un poema en el que plantea una pregunta esencial: qué es la felicidad y por qué puede durar apenas...
 FUENTE14|Clarin
-NOTICIA15|Nicolás Otamendi no saludó a Chiqui Tapia en la premiación de River y Di María esquivó a Ste...
-DETALLE15|El capitán millonario se mostró frío con el presidente de la AFA durante la entrega de medallas en La Plata; el líder de Rosario Central evitó al titular de la institución de Núñez
-FUENTE15|La Nacion
-NOTICIA16|Sonia Díaz Rois, coach y gestora de la ira, explicó por qué algunas personas interrumpen al ...
-DETALLE16|El rasgo neurológico que esconde esta molesta costumbre.Cómo influye la personalidad.
-FUENTE16|Clarin
-NOTICIA17|Qué se sabe de… La nueva imagen de Hayle Hasselhoff, la cita más especial de Kim Kardashian ...
-DETALLE17|Además, Elle Fanning anunció su compromiso con el empresario Gus Wenner después de tres años de relación
-FUENTE17|La Nacion
-NOTICIA18|Anya Taylor-Joy: deslumbra con sus imponentes looks en la gira promocional de la película Du...
-DETALLE18|La actriz conquistó la alfombra roja en Los Ángeles, París y Berlín con vestidos inspirados en su personaje
-FUENTE18|La Nacion
-NOTICIA19|La foto con Donald Trump, prioridad para el presidente Javier Milei en su paso por el G20
-DETALLE19|Desde el Gobierno califican de “inevitable” algún cruce entre ambos mandatarios, aunque no está prevista una reunión bilateral formal
-FUENTE19|La Nacion
-NOTICIA20|Crece el reclamo por transparentar el nombramiento de jueces frente a una fuerte resistencia...
-DETALLE20|El organismo que elige y remueve jueces arranca sin mayorías propias en 2027; el juez Rosenkrantz les reclama cambios en el reglamento de selección de jueces
+NOTICIA15|Una pareja de Connecticut intentó regularizar sus deudas fiscales mediante un pago por Inter...
+DETALLE15|Robert y Susan Thomas pagaron US$ 24.157,77 a través del portal digital de su localidad, pero el municipio sostuvo que faltaban gastos legales y costos del procedimiento.La propiedad fue subastada en 2018 y, ocho años después, un tribunal de apelaciones rechazó los recursos de ambas partes sin resolver el fondo de l...
+FUENTE15|Clarin
+NOTICIA16|Milei, entre la grieta, el bolsillo y el efecto Barbra Streisand
+DETALLE16|
+FUENTE16|La Nacion
+NOTICIA17|Hawks remontan 16 puntos y vencen por 121-114 a los Trail Blazers
+DETALLE17|Atlanta superó a Portland 121-114, liderados por Alexander-Walker con 24 puntos y Flemings con 16 puntos y 17 asistencias. La banca fue clave.Los Hawks se recuperaron tras perder a Johnson por lesión, dominando en pérdidas y puntos al contraataque. Avdija destacó para los locales.
+FUENTE17|Clarin
+NOTICIA18|Sofía Martínez pasó de compartir evento con Antonela Roccuzzo a no poder entrar en La Plata:...
+DETALLE18|El descargo de la periodista en las redes se suma al caos generalizado con el ingreso de los hinchas de River al estadio donde miles con entradas se quedaron afuera. En la previa, colapsó un vallado e ingresaron hinchas sin tickets. Hubo fuertes encontronazos con la Policía: corridas, gases lacrimógenos, balas de fo...
+FUENTE18|Clarin
+NOTICIA19|Trump anunció que Putin participará de la cumbre del G20 por videoconferencia e instó a Zele...
+DETALLE19|La reunión comenzará el próximo lunes y abordará entre sus temas principales la guerra en Ucrania, el comercio mundial y los vínculos con China. “Ucrania está perdiendo a mucha gente”, advirtió
+FUENTE19|Infobae Mundo
+NOTICIA20|Nicolás Otamendi no saludó a Chiqui Tapia en la premiación de River y Di María esquivó a Ste...
+DETALLE20|El capitán millonario se mostró frío con el presidente de la AFA durante la entrega de medallas en La Plata; el líder de Rosario Central evitó al titular de la institución de Núñez
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
