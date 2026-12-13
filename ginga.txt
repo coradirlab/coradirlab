@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.6 C - Llovizna - Viento 11.3 km/h S
-ACTUALIZADO|2026-12-13 16:01:17
+CLIMA|15.6 C - Llovizna - Viento 12 km/h S
+ACTUALIZADO|2026-12-13 17:00:09
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Inversión ganadera: sigue firme el momento de las forrajeras
-DETALLE1|En Carlos Tejedor, en el oeste bonaerense, para la próxima campaña la inversión en una pastura es un 4% menor
+NOTICIA1|Sebastián Zunino: de las lágrimas y la emoción tras la designación, a dirigir con criterio y...
+DETALLE1|El árbitro argentino enseñó un muy buen desempeño en el partido que consagró campeón a la Azzurra en la Copa del Mundo de Qatar 2027
 FUENTE1|La Nacion
-NOTICIA2|El incómodo momento que vivió Patricia Bullrich al ir a votar a Independiente: “¡Afuera, ven...
-DETALLE2|La senadora libertaria se presentó en la sede del club en Avellaneda para participar de los comicios que definirán al próximo presidente de Independiente, pero fue recibida con silbidos y abucheos
+NOTICIA2|Independiente elige presidente entre cinco listas en una participación histórica: quiénes so...
+DETALLE2|La agrupación ganadora gobernará el club hasta finales del 2030; hay 62.698 socios habilitados y ya votaron 16.686, la mayor cantidad de la historia
 FUENTE2|La Nacion
-NOTICIA3|Llega el eclipse del año con anillo de fuego: este es el fenómeno que se podrá ver desde el ...
-DETALLE3|El eclipse tendrá lugar en los primeros días de febrero; conocé dónde se verá y qué otros fenómenos habrá en 2027
+NOTICIA3|Aníbal Pachano reveló que sufrió un ACV sin darse cuenta y habló del difícil momento que atr...
+DETALLE3|En la mesa de Juana Viale, el coreógrafo habló de su tratamiento oncológico, las tres operaciones a las que se sometió este año y la posibilidad de despedirse de los escenarios
 FUENTE3|La Nacion
-NOTICIA4|El régimen de Irán dijo que cinco petroleros se incendiaron tras chocar con minas navales ce...
-DETALLE4|La Guardia Revolucionaria sostuvo que las embarcaciones navegaban por corredores prohibidos por Teherán, pese a contar con protección militar estadounidense
-FUENTE4|Infobae Mundo
-NOTICIA5|Independiente elige presidente entre cinco listas: quiénes son los candidatos
-DETALLE5|La agrupación ganadora gobernará el club hasta finales del 2030; hay 62.698 socios habilitados para votar
+NOTICIA4|“No era ni un mono ni un maniquí”: nuevos documentos desclasificados del Pentágono revelan u...
+DETALLE4|El gobierno de Estados Unidos publicó archivos sobre fenómenos anómalos; los documentos incluyen el relato de un presunto contacto con restos biológicos en la década de 1960
+FUENTE4|La Nacion
+NOTICIA5|Río de Janeiro puso en marcha un operativo de seguridad en sus playas: qué se prohíbe y cómo...
+DETALLE5|La municipalidad desplegó miles de agentes en Copacabana, Ipanema y otros sectores de la costa
 FUENTE5|La Nacion
-NOTICIA6|La sede del G20: cómo es el exclusivo club de golf de Trump en Miami en el que se alojará Milei
-DETALLE6|El Presidente es uno de los líderes que aceptó quedarse dentro del complejo en el que de desarrollará la cumbre; el sur de Florida está alterado por un amplio operativo de seguridad
+NOTICIA6|Listado: estos son los mejores árboles de Navidad para visitar en CABA
+DETALLE6|En los distintos puntos de la Ciudad de Buenos Aires se encuentran árboles de Navidad para disfrutar con grandes y chicos
 FUENTE6|La Nacion
-NOTICIA7|Nuevo hackeo en Europa: el Tesoro francés sufrió un ciberataque tras los robos de datos del ...
-DETALLE7|Un atacante aprovechó una vulnerabilidad crítica reciente en un programa digital institucional para infiltrarse en el organismo económico gubernamental, lo que obligó a desconectar varios servicios preventivamente
-FUENTE7|Infobae Mundo
-NOTICIA8|Jordania manifestó su disposición a impulsar la paz con Israel tras retomar el contacto desd...
-DETALLE8|Durante una conversación telefónica con su homólogo israelí Yair Lapid, el canciller Ayman Safadi pidió cambios en la política hacia los palestinos y afirmó que la región necesita condiciones que conduzcan hacia una solución duradera
-FUENTE8|Infobae Mundo
-NOTICIA9|Las claves para mantener tu casa fresca sin gastar de más este verano
-DETALLE9|Desde la orientación de los ambientes hasta los materiales utilizados en las fachadas, qué estrategias permiten reducir el calor dentro de casa y ahorrar en la factura de luz
+NOTICIA7|Fractura en Río Negro: el vicegobernador Pesatti se distancia de Weretilneck y arma su propi...
+DETALLE7|Con vínculos con el Frente Renovador de Massa, anunció su decisión de competir por la gobernación en 2027; se reconfigura el tablero en la provincia patagónica
+FUENTE7|La Nacion
+NOTICIA8|Se viene un nuevo fin de semana largo por el feriado de Navidad en la Argentina
+DETALLE8|El 25 de diciembre es considerado un asueto nacional en todo el país; qué pasa con la Nochebuena
+FUENTE8|La Nacion
+NOTICIA9|Colombia: seis militares murieron en un ataque con drones explosivos en una región fronteriz...
+DETALLE9|El atentado ocurrió en el departamento de Norte de Santander y fue atribuido preliminarmente al Ejército de Liberación Nacional; la jornada estuvo marcada por múltiples ataques en distintas zonas del país, que dejaron decenas de heridos
 FUENTE9|La Nacion
-NOTICIA10|Sintió molestias en el estómago y los médicos descubrieron que tenía una tijera en el intest...
-DETALLE10|Una paciente británica de 45 años acudió a urgencias por un cuadro de dolor abdominal agudo; los especialistas hallaron un objeto metálico alojado en su cuerpo desde hace un lustro
+NOTICIA10|La nueva ley que busca ayudar a jubilados que cobran beneficios del Seguro Social en Estados...
+DETALLE10|El Seguro Social cambiará los nombres de las edades de jubilación: qué dice la nueva ley, cuándo se aplica y por qué no modifica el monto de los pagos.
 FUENTE10|La Nacion
-NOTICIA11|Así quedó la tabla histórica de campeones del Mundial Sub 17, tras el título de Italia en Qa...
-DETALLE11|La Azzurra derrotó a España 3 a 1 en la definición y logró su primera estrella en la historia; Senegal terminó tercero
+NOTICIA11|La advertencia de Jorge Tartaglione, cardiólogo, ante el avance del Súper Niño
+DETALLE11|Advirtió en LN+ que la combinación de lluvias, calor y acumulación de agua favorece la proliferación del mosquito que transmite el dengue; explicó los síntomas y las medidas de prevención que deben reforzarse
 FUENTE11|La Nacion
-NOTICIA12|Italia le ganó España y se consagró campeón mundial Sub 17 por primera vez
-DETALLE12|El árbitro argentino Sebastián Zunino tuvo una correcta actuación e intervino varias veces con el VAR
+NOTICIA12|Inversión ganadera: sigue firme el momento de las forrajeras
+DETALLE12|En Carlos Tejedor, en el oeste bonaerense, para la próxima campaña la inversión en una pastura es un 4% menor
 FUENTE12|La Nacion
-NOTICIA13|Está 100% sumergido a 9 metros de profundidad en una laguna y tiene ventanales de acrílico: ...
-DETALLE13|El Jules Undersea Lodge funciona como un hospedaje submarino único en Estados Unidos; la estructura requiere certificación de buceo para su acceso y ofrece una experiencia inmersiva única
+NOTICIA13|El incómodo momento que vivió Patricia Bullrich al ir a votar a Independiente: “¡Afuera, ven...
+DETALLE13|La senadora libertaria se presentó en la sede del club en Avellaneda para participar de los comicios que definirán al próximo presidente de Independiente, pero fue recibida con silbidos y abucheos
 FUENTE13|La Nacion
-NOTICIA14|La crueldad como método narco: de Rosario a Florencio Varela, cuando los crímenes escriben u...
-DETALLE14|Desde la cárcel federal de Resistencia, el hermano de crianza del jefe de Los Monos dirigía una banda que torturaba con picanas, filmaba los castigos y descartaba los cuerpos en bolsas de arpillera; tres de sus integrantes irán a juicio por cuatro homicidios; las formas del caso tienen puntos de contacto con el trip...
+NOTICIA14|Llega el eclipse del año con anillo de fuego: este es el fenómeno que se podrá ver desde el ...
+DETALLE14|El eclipse tendrá lugar en los primeros días de febrero; conocé dónde se verá y qué otros fenómenos habrá en 2027
 FUENTE14|La Nacion
-NOTICIA15|Después de los 60: el riesgo de la pasividad que advierte el neurólogo Conrado Estol
-DETALLE15|En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable
-FUENTE15|La Nacion
-NOTICIA16|Por dónde pasan Colón vs. Deportivo Madryn y qué canal transmite en vivo la final del Reducido
-DETALLE16|El primer encuentro se disputa este domingo desde las 20 en el estadio Brigadier Estanislao López de Santa Fe con arbitraje de Darío Herrera
+NOTICIA15|El régimen de Irán dijo que cinco petroleros se incendiaron tras chocar con minas navales ce...
+DETALLE15|La Guardia Revolucionaria sostuvo que las embarcaciones navegaban por corredores prohibidos por Teherán, pese a contar con protección militar estadounidense
+FUENTE15|Infobae Mundo
+NOTICIA16|La sede del G20: cómo es el exclusivo club de golf de Trump en Miami en el que se alojará Milei
+DETALLE16|El Presidente es uno de los líderes que aceptó quedarse dentro del complejo en el que de desarrollará la cumbre; el sur de Florida está alterado por un amplio operativo de seguridad
 FUENTE16|La Nacion
-NOTICIA17|Pelosi afirma que líder demócrata Hakeem Jeffries está "destinado a la grandeza"
-DETALLE17|Pelosi elogia a Jeffries como futuro líder demócrata, destacando su capacidad para unir y liderar una bancada diversa y numerosa.Critica a Trump por inseguridad y revela que guarda el discurso del Estado de la Unión como símbolo de las mentiras que contenía.
-FUENTE17|Clarin
-NOTICIA18|Rating del sábado: Andy Kusnetzoff volvió a imponerse ante Juana Viale en una jornada de núm...
-DETALLE18|A una semana del esperado regreso de Mirtha Legrand, la televisión abierta sufrió una nueva caída en sus niveles de audiencia.Lo más visto del día apenas superó los cinco puntos.
-FUENTE18|Clarin
-NOTICIA19|Lula 4.0: Brasil lleva a la cumbre del G-20 su estrategia de no sumisión frente a Donald Trump
-DETALLE19|El presidente brasileño quiere sostener una relación pragmática con el jefe de la Casa Blanca sin capitular y confiando en que lo peor habría quedado atrás
+NOTICIA17|Nuevo hackeo en Europa: el Tesoro francés sufrió un ciberataque tras los robos de datos del ...
+DETALLE17|Un atacante aprovechó una vulnerabilidad crítica reciente en un programa digital institucional para infiltrarse en el organismo económico gubernamental, lo que obligó a desconectar varios servicios preventivamente
+FUENTE17|Infobae Mundo
+NOTICIA18|Jordania manifestó su disposición a impulsar la paz con Israel tras retomar el contacto desd...
+DETALLE18|Durante una conversación telefónica con su homólogo israelí Yair Lapid, el canciller Ayman Safadi pidió cambios en la política hacia los palestinos y afirmó que la región necesita condiciones que conduzcan hacia una solución duradera
+FUENTE18|Infobae Mundo
+NOTICIA19|Las claves para mantener tu casa fresca sin gastar de más este verano
+DETALLE19|Desde la orientación de los ambientes hasta los materiales utilizados en las fachadas, qué estrategias permiten reducir el calor dentro de casa y ahorrar en la factura de luz
 FUENTE19|La Nacion
-NOTICIA20|Inversiones extranjeras y soberanía nacional
-DETALLE20|El Acuerdo sobre Comercio e Inversión Recíprocos con los Estados Unidos (ARTI) y su Protocolo de Enmienda en torno al resguardo o la vulneración, contiene cláusulas inaceptables, que afectan principios constitucionales.
-FUENTE20|Clarin
+NOTICIA20|Sintió molestias en el estómago y los médicos descubrieron que tenía una tijera en el intest...
+DETALLE20|Una paciente británica de 45 años acudió a urgencias por un cuadro de dolor abdominal agudo; los especialistas hallaron un objeto metálico alojado en su cuerpo desde hace un lustro
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
