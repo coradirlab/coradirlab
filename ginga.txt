@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.2 C - Llovizna - Viento 10.5 km/h SE
-ACTUALIZADO|2026-12-13 15:01:13
+CLIMA|15.3 C - Llovizna - Viento 10.2 km/h SE
+ACTUALIZADO|2026-12-13 15:44:02
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Independiente elige presidente entre cinco listas: quiénes son los candidatos
-DETALLE1|La agrupación ganadora gobernará el club hasta finales del 2030; hay 62.698 socios habilitados para votar
-FUENTE1|La Nacion
-NOTICIA2|Por dónde pasan Colón vs. Deportivo Madryn y qué canal transmite en vivo la final del Reducido
-DETALLE2|El primer encuentro se disputa este domingo desde las 20 en el estadio Brigadier Estanislao López de Santa Fe con arbitraje de Darío Herrera
-FUENTE2|La Nacion
-NOTICIA3|Lula 4.0: Brasil lleva a la cumbre del G-20 su estrategia de no sumisión frente a Donald Trump
-DETALLE3|El presidente brasileño quiere sostener una relación pragmática con el jefe de la Casa Blanca sin capitular y confiando en que lo peor habría quedado atrás
+NOTICIA1|Nuevo hackeo en Europa: el Tesoro francés sufrió un ciberataque tras los robos de datos del ...
+DETALLE1|Un atacante aprovechó una vulnerabilidad crítica reciente en un programa digital institucional para infiltrarse en el organismo económico gubernamental, lo que obligó a desconectar varios servicios preventivamente
+FUENTE1|Infobae Mundo
+NOTICIA2|Jordania manifestó su disposición a impulsar la paz con Israel tras retomar el contacto desd...
+DETALLE2|Durante una conversación telefónica con su homólogo israelí Yair Lapid, el canciller Ayman Safadi pidió cambios en la política hacia los palestinos y afirmó que la región necesita condiciones que conduzcan hacia una solución duradera
+FUENTE2|Infobae Mundo
+NOTICIA3|Las claves para mantener tu casa fresca sin gastar de más este verano
+DETALLE3|Desde la orientación de los ambientes hasta los materiales utilizados en las fachadas, qué estrategias permiten reducir el calor dentro de casa y ahorrar en la factura de luz
 FUENTE3|La Nacion
-NOTICIA4|Visa Einstein: por qué Estados Unidos rechaza cada vez más solicitudes de científicos, empre...
-DETALLE4|La llamada "visa Einstein" registra una fuerte caída en las aprobaciones durante el segundo gobierno de Donald Trump. Especialistas en inmigración analizan las posibles causas.
-FUENTE4|Clarin
-NOTICIA5|La Unión Europea ratificó a la finlandesa Rovaniemi como la ciudad natal oficial de Papá Noel
-DETALLE5|La Oficina de Propiedad Intelectual de la UE mantiene registrada desde 2009 la denominación a favor del ayuntamiento de esta ciudad de 65.000 habitantes, con renovación prevista para 2029
-FUENTE5|Infobae Mundo
-NOTICIA6|Córdoba: un adolescente de 14 años recibió un disparo en la cara mientras manipulaban un arm...
-DETALLE6|El herido fue trasladado al hospital y permanece internado, con el proyectil alojado en el cerebro.El autor del disparo se había escapado con el arma de fuego pero luego se presentó en la comisaría con su madre.
-FUENTE6|Clarin
-NOTICIA7|Gabriel Rolón y una reflexión sobre la esperanza: por qué esperar no siempre nos acerca a lo...
-DETALLE7|En una entrevista para LA NACION, el psicólogo analizó la complejidad de los vínculos, la resignificación del presente y el peligro de depositar el bienestar en promesas futuras
+NOTICIA4|Sintió molestias en el estómago y los médicos descubrieron que tenía una tijera en el intest...
+DETALLE4|Una paciente británica de 45 años acudió a urgencias por un cuadro de dolor abdominal agudo; los especialistas hallaron un objeto metálico alojado en su cuerpo desde hace un lustro
+FUENTE4|La Nacion
+NOTICIA5|Independiente elige presidente entre cinco listas: quiénes son los candidatos
+DETALLE5|La agrupación ganadora gobernará el club hasta finales del 2030; hay 62.698 socios habilitados para votar
+FUENTE5|La Nacion
+NOTICIA6|Así quedó la tabla histórica de campeones del Mundial Sub 17, tras el título de Italia en Qa...
+DETALLE6|La Azzurra derrotó a España 3 a 1 en la definición y logró su primera estrella en la historia; Senegal terminó tercero
+FUENTE6|La Nacion
+NOTICIA7|Italia le ganó España y se consagró campeón mundial Sub 17 por primera vez
+DETALLE7|El árbitro argentino Sebastián Zunino tuvo una correcta actuación e intervino varias veces con el VAR
 FUENTE7|La Nacion
-NOTICIA8|Tolosa Paz pidió una primaria para "dirimir las diferencias" del peronismo y aseguró que "no...
-DETALLE8|La diputada nacional advirtió que Milei quiere suspender las PASO para "tirar leña al fuego" de la interna del PJ.Llamó a resolver las diferencias en una primaria "de cara a la sociedad".
-FUENTE8|Clarin
-NOTICIA9|El insecto que se salvó de ser devorado por producir un líquido azucarado
-DETALLE9|Un estudio revela cómo los saltamontes de Madagascar convirtieron su propia excreción en un escudo contra los lagartos
-FUENTE9|Infobae Mundo
-NOTICIA10|Con uno de los mayores operativos de seguridad de la historia, Miami espera la llegada de Mi...
-DETALLE10|El presidente aterriza a fin de tarde, se alojará en el club de golf de Trump en Doral y buscará un encuentro bilateral con el republicano.La ciudad ya vive una pesadilla. El operativo de seguridad incluye cazas, barcos antimisiles y múltiples cortes de tránsito.
-FUENTE10|Clarin
-NOTICIA11|Xi Jinping llegó a Miami para participar de la cumbre del G20
-DETALLE11|El líder chino llegó acompañado por una delegación de alto rango para formar parte del foro que se celebrará el lunes y martes en esa ciudad de la Florida, donde además mantendrá el cuarto encuentro del año con el presidente Donald Trump
-FUENTE11|Infobae Mundo
-NOTICIA12|Qué le dijo Thiago Almada a Nicolás Otamendi sobre la definición del título para River
-DETALLE12|El volante millonario reveló una charla con el defensor acerca de su último penal ante Rosario Central
-FUENTE12|La Nacion
-NOTICIA13|La foto con Donald Trump, prioridad para el presidente Javier Milei en su paso por el G20
-DETALLE13|Desde el Gobierno califican de “inevitable” algún cruce entre ambos mandatarios, aunque no está prevista una reunión bilateral formal
-FUENTE13|La Nacion
-NOTICIA14|Está 100% sumergido a 9 metros de profundidad en una laguna y tiene ventanales de acrílico: ...
-DETALLE14|El Jules Undersea Lodge funciona como un hospedaje submarino único en Estados Unidos; la estructura requiere certificación de buceo para su acceso y ofrece una experiencia inmersiva única
+NOTICIA8|Está 100% sumergido a 9 metros de profundidad en una laguna y tiene ventanales de acrílico: ...
+DETALLE8|El Jules Undersea Lodge funciona como un hospedaje submarino único en Estados Unidos; la estructura requiere certificación de buceo para su acceso y ofrece una experiencia inmersiva única
+FUENTE8|La Nacion
+NOTICIA9|La crueldad como método narco: de Rosario a Florencio Varela, cuando los crímenes escriben u...
+DETALLE9|Desde la cárcel federal de Resistencia, el hermano de crianza del jefe de Los Monos dirigía una banda que torturaba con picanas, filmaba los castigos y descartaba los cuerpos en bolsas de arpillera; tres de sus integrantes irán a juicio por cuatro homicidios; las formas del caso tienen puntos de contacto con el trip...
+FUENTE9|La Nacion
+NOTICIA10|Después de los 60: el riesgo de la pasividad que advierte el neurólogo Conrado Estol
+DETALLE10|En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable
+FUENTE10|La Nacion
+NOTICIA11|Por dónde pasan Colón vs. Deportivo Madryn y qué canal transmite en vivo la final del Reducido
+DETALLE11|El primer encuentro se disputa este domingo desde las 20 en el estadio Brigadier Estanislao López de Santa Fe con arbitraje de Darío Herrera
+FUENTE11|La Nacion
+NOTICIA12|Pelosi afirma que líder demócrata Hakeem Jeffries está "destinado a la grandeza"
+DETALLE12|Pelosi elogia a Jeffries como futuro líder demócrata, destacando su capacidad para unir y liderar una bancada diversa y numerosa.Critica a Trump por inseguridad y revela que guarda el discurso del Estado de la Unión como símbolo de las mentiras que contenía.
+FUENTE12|Clarin
+NOTICIA13|Rating del sábado: Andy Kusnetzoff volvió a imponerse ante Juana Viale en una jornada de núm...
+DETALLE13|A una semana del esperado regreso de Mirtha Legrand, la televisión abierta sufrió una nueva caída en sus niveles de audiencia.Lo más visto del día apenas superó los cinco puntos.
+FUENTE13|Clarin
+NOTICIA14|Lula 4.0: Brasil lleva a la cumbre del G-20 su estrategia de no sumisión frente a Donald Trump
+DETALLE14|El presidente brasileño quiere sostener una relación pragmática con el jefe de la Casa Blanca sin capitular y confiando en que lo peor habría quedado atrás
 FUENTE14|La Nacion
-NOTICIA15|Los líderes del G20 se reúnen en el club de golf de Donald Trump sin expectativas de acuerdo...
-DETALLE15|La Casa Blanca enfrió las expectativas al descartar anuncios sobre la tregua arancelaria con China y acuerdos comerciales con México o Canadá.El encuentro en Miami buscará debatir sobre inteligencia artificial y cadenas de suministro en medio de las tensiones por los conflictos en Ucrania e Irán.
+NOTICIA15|Inversiones extranjeras y soberanía nacional
+DETALLE15|El Acuerdo sobre Comercio e Inversión Recíprocos con los Estados Unidos (ARTI) y su Protocolo de Enmienda en torno al resguardo o la vulneración, contiene cláusulas inaceptables, que afectan principios constitucionales.
 FUENTE15|Clarin
-NOTICIA16|Elecciones en Independiente: ya votaron los cinco candidatos y una multitud de hinchas elige...
-DETALLE16|Desde muy temprano, los socios del Rojo llegaron hasta la sede social en el corazón de Avellaneda.Las distintas agrupaciones coinciden en el rechazo a las sociedades anónimas y en la urgencia de sanear un pasivo cercano a 35 millones de dólares.
+NOTICIA16|Laura Matamoros generó polémica por decir que ser influencer “es mucho peor que estar sentad...
+DETALLE16|Tras las fuertes críticas, la creadora de contenido aclaró que se refería al desgaste mental y a la dificultad de desconectarse de las redes sociales.Kiko Matamoros fue contundente al referirse a las declaraciones de su hija: "Creo que has tenido un lapsus".
 FUENTE16|Clarin
-NOTICIA17|Lautaro Martínez salvó a Inter con dos goles y una asistencia en un vibrante 3-3 ante Torino
-DETALLE17|Fue decisivo en las tres conquistas de su equipo, que estuvo siempre en desventaja; Giovanni Simeone marcó el tercer gol de los visitantes
-FUENTE17|La Nacion
-NOTICIA18|Los hermanos Bottazzi: una infancia de aventura entre los gigantes del mar que marcó una pas...
-DETALLE18|Desde sus primeros años acompañaron a su padre, Jorge Antonio; conocido como Tito, fue uno de los pioneros del avistaje de ballenas en Puerto Pirámides y hoy sus hijos continúan el legado
-FUENTE18|La Nacion
-NOTICIA19|Calendario Anses: comienza el pago de las prestaciones sociales que se cobran en la semana d...
-DETALLE19|El organismo previsional sigue con la entrega de las jubilaciones mínimas, AUH, Asignaciones por Embarazo, entre otras prestaciones
-FUENTE19|La Nacion
-NOTICIA20|Si hay RIGI para la minería, que haya RIGI para el campo
-DETALLE20|El autor se pregunta "por qué esas reglas claras son para los que llegan y no para los que hace generaciones trabajamos la tierra".Entre los dos últimos censos "desapareció un productor cada pocas horas, porque no nos cerraban las cuentas".Una propuesta de 4 puntos para liberar al campo y dejarlo competir..
+NOTICIA17|Lautaro Martínez rescató al Inter con un doblete y amargó al Torino de Gio Simeone, que tamb...
+DETALLE17|Así, volvió a beneficiar a la Lazio, que más temprano se quedó con el clásico contra Roma.Mirá el resumen.
+FUENTE17|Clarin
+NOTICIA18|Visa Einstein: por qué Estados Unidos rechaza cada vez más solicitudes de científicos, empre...
+DETALLE18|La llamada "visa Einstein" registra una fuerte caída en las aprobaciones durante el segundo gobierno de Donald Trump. Especialistas en inmigración analizan las posibles causas.
+FUENTE18|Clarin
+NOTICIA19|La Unión Europea ratificó a la finlandesa Rovaniemi como la ciudad natal oficial de Papá Noel
+DETALLE19|La Oficina de Propiedad Intelectual de la UE mantiene registrada desde 2009 la denominación a favor del ayuntamiento de esta ciudad de 65.000 habitantes, con renovación prevista para 2029
+FUENTE19|Infobae Mundo
+NOTICIA20|Córdoba: un adolescente de 14 años recibió un disparo en la cara mientras manipulaban un arm...
+DETALLE20|El herido fue trasladado al hospital y permanece internado, con el proyectil alojado en el cerebro.El autor del disparo se había escapado con el arma de fuego pero luego se presentó en la comisaría con su madre.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
