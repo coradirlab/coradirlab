@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.2 C - Llovizna - Viento 17 km/h NE
-ACTUALIZADO|2026-12-12 21:02:42
+CLIMA|15.2 C - Chubascos - Viento 16.2 km/h NE
+ACTUALIZADO|2026-12-12 22:01:12
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|River vs. Rosario Central, EN VIVO por la final del Torneo Clausura: el minuto a minuto del ...
-DETALLE1|En el estadio Único Diego Armando Maradona, de La Plata, el Millonario y el Canalla se disputan una nueva estrella
+DETALLE1|En el estadio Único Diego Armando Maradona, de La Plata, Santiago Beltrán fue la figura atajando dos penales
 FUENTE1|La Nacion
-NOTICIA2|Noche de polémicas: por qué les anularon los goles a Copetti y Almada
-DETALLE2|Un roce en Ovando habría sido el motivo para no convalidar el tanto rosarino, mientras que una posición adelantada de Giovanni González impidió el grito de River
+NOTICIA2|Títulos de River: una por una, todas las consagraciones del Millonario, tras ganar el Torneo...
+DETALLE2|El equipo de Leonardo Ponzio se impuso en La Plata, volvió a festejar tras dos años y volverá a la Copa Libertadores 2027
 FUENTE2|La Nacion
-NOTICIA3|Ingeniería Espacial: la nueva carrera universitaria que busca desarrollar satélites, cohetes...
-DETALLE3|La dictará el ITBA; tendrá una duración de cinco años, con modalidad presencial y full time
+NOTICIA3|Abierto de Palermo: La Natividad-La Dolfina salió campeón con un goleada a La Zeta-Kazak
+DETALLE3|El equipo de Cañuelas se coronó con un 20-8 en el encuentro máximo de su deporte y retuvo el cetro; asistió el presidente de la Nación
 FUENTE3|La Nacion
-NOTICIA4|Gendarmes no cayeron en una treta de narcos y hallaron 46 kilos de cocaína dentro de un tubo...
-DETALLE4|Tras el decomiso del cargamento de drogas, varios allanamientos permitieron a la Justicia avanzar sobre la estructura logística de la red delictiva
-FUENTE4|La Nacion
-NOTICIA5|La sonda Voyager 1 de la NASA volvió a enviar datos a la Tierra luego de tres semanas de inc...
-DETALLE5|La agencia espacial estadounidense ya puede conocer los niveles de energía y la temperatura de la nave; las dificultades que enfrenta para recuperar los datos científicos
+NOTICIA4|Canadá y la India cerraron un acuerdo que reducirá los aranceles a más del 95% de su comercio
+DETALLE4|El texto, pendiente de revisión jurídica y ratificación, prevé su firma formal el próximo año y abre oportunidades para las ventas canadienses de potasa, productos agrícolas, minerales críticos, energía y servicios de aviación
+FUENTE4|Infobae Mundo
+NOTICIA5|Irán fustigó a Rafael Grossi y se sumó a la polémica por unas declaraciones sobre la guerra ...
+DETALLE5|El régimen iraní condenó que el director del organismo nuclear de la ONU calificara como “un éxito” los bombardeos de EE.UU. e Israel de 2025
 FUENTE5|La Nacion
-NOTICIA6|La felicidad de Nicole Neumann por los egresos de sus hijas Indiana y Sienna: “¡Cuánto por d...
-DETALLE6|La modelo compartió en sus redes sociales su emoción por la finalización de los ciclos lectivos de su hija mayor y menor
+NOTICIA6|Un grupo de 18 argentinos deportados por EE.UU. llegó al país tras un operativo fallido, den...
+DETALLE6|Debían llegar a Ezeiza esta madrugada, pero un problema en la aeronave generó retrasos; según sus familiares, en un fallido operativo previo, el mes pasado, estuvieron encadenados durante más de 30 horas en un avión
 FUENTE6|La Nacion
-NOTICIA7|El video del emocionante momento en el que Saturnino apareció frente al mural que pintaron e...
-DETALLE7|A pocos días de su regreso a la costa marplatense, el elefante marino protagonizó una inesperada escena que sorprendió a los responsables del homenaje
+NOTICIA7|Noche de polémicas: por qué les anularon los goles a Copetti y Almada
+DETALLE7|Un roce en Ovando habría sido el motivo para no convalidar el tanto rosarino y una posición adelantada de Giovanni González impidió el grito de River; el antecedente de uno de los casos
 FUENTE7|La Nacion
-NOTICIA8|Tiziano, el hijo de Valeria Mazza y Alejandro Gravier, terminó la universidad y sus padres n...
-DETALLE8|Esta semana el joven deportista de 24 años finalizó la Licenciatura en Negocios Digitales y su familia celebró a su lado
+NOTICIA8|Potente explosión en una fábrica en Serbia: las sospechas sobre un sabotaje y el dramático r...
+DETALLE8|La detonación dejó más de 1700 heridos y alrededor de 6000 evacuados en un amplio radio cerca de la capital; horas después se incendió una planta de vehículos militares
 FUENTE8|La Nacion
-NOTICIA9|El reencuentro de Anto Roccuzzo y Maia Reficco en Miami: jornada deportiva, charlas y mates
-DETALLE9|La actriz fue invitada a un evento organizado por la rosarina y compartió las mejores postales del día y unas sentidas palabras de agradecimiento para la anfitriona
+NOTICIA9|En un emocionante duelo de guapos, Stay Tune se quedó con el Gran Premio Carlos Pellegrini
+DETALLE9|En San Isidro, el potrillo postergó por el pescuezo a The Gladiator’s Hat, que había pasado al frente a 300 metros del disco; Gonçalves completó su doblete iniciado en la Copa de Plata
 FUENTE9|La Nacion
-NOTICIA10|El secreto mejor guardado de Ethel Caterham, la mujer que murió a los 117 años
-DETALLE10|La británica nació en 1909, recorrió distintos países y conservó su independencia hasta una edad avanzada; qué consejos compartió a lo largo de su vida
-FUENTE10|La Nacion
-NOTICIA11|Preocupación por la salud de Coca Calabró: “Se cayó y está internada”
-DETALLE11|Ángel de Brito contó en LAM (América TV) que la madre de Marina e Iliana, de 87 años, atraviesa un delicado momento tras sufrir una caída
-FUENTE11|La Nacion
-NOTICIA12|Ni hervido ni al vapor: cómo cocinar el brócoli para que quede más sabroso y crocante
-DETALLE12|Un sencillo cambio en la preparación de esta verdura permite intensificar su sabor; el paso a paso para conseguir el mejor resultado
-FUENTE12|La Nacion
-NOTICIA13|Qué ver en Netflix: las mejores películas y series para disfrutar este fin de semana del 12 ...
-DETALLE13|La plataforma dejó listas las producciones más vistas por los suscriptores de Argentina; desde estrenos hasta clásicos que no te podés perder
-FUENTE13|La Nacion
-NOTICIA14|Se buscan voluntarios para vivir gratis en Bariloche a cambio de 28 horas de trabajo semanal...
-DETALLE14|El Hostel Trufa abre una convocatoria para viajeros interesados en colaborar con la atención al cliente y las tareas diarias; la propuesta ofrece alojamiento y beneficios en la Patagonia argentina
+NOTICIA10|Corea del Norte amenazó con tener como objetivos prioritarios las instalaciones japonesas co...
+DETALLE10|La advertencia fue emitida tras la instalación en Hokkaido de proyectiles hipersónicos HVGP, cuyo radio de acción alcanza varios cientos de kilómetros
+FUENTE10|Infobae Mundo
+NOTICIA11|California destinará 56 millones de dólares a proyectos de vivienda de comunidades tribales:...
+DETALLE11|El gobierno de California anunció una nueva ronda de subvenciones para apoyar a las tribus indígenas del estado. Los fondos se incorporarán a una serie de inversiones destinadas a atender sus necesidades habitacionales.
+FUENTE11|Clarin
+NOTICIA12|Adiós ICE: la agencia del orden con mayor financiación en EE.UU. dice que recibió 30.000 den...
+DETALLE12|Una auditoría del DHS publicada esta semana indica serias fallas en los procesos de recepción de quejas de la controvertida agencia de inmigración. Entre enero y mayo, recibieron cerca de 30.000 correos electrónicos. No pudieron determinar cuántos fueron investigados ni cuántos quedaron descartados, según el informe.
+FUENTE12|Clarin
+NOTICIA13|JD Vance dice a líderes corporativos que Trump “ganó” el debate migratorio
+DETALLE13|El vicepresidente estadounidense destacó el impacto de Trump en el debate migratorio y criticó propuestas socialistas durante un encuentro empresarial en Florida.Vance advirtió sobre el riesgo del socialismo y defendió acciones contra empresas que abusan del sistema de inmigración legal en EE.UU.
+FUENTE13|Clarin
+NOTICIA14|Gabriel Rolón y las razones por las que nos cuesta valorar lo que tenemos
+DETALLE14|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
 FUENTE14|La Nacion
-NOTICIA15|Dakota Johnson, sobre Antonio Banderas: “Quiso a mi madre, a mí y a mis hermanos con tanta f...
-DETALLE15|La actriz de 37 años expresó en varias ocasiones su amor hacia el intérprete español, quien estuvo en pareja con su madre durante dos décadas
-FUENTE15|La Nacion
-NOTICIA16|Sergio Massa envió al Grupo de Puebla un mensaje hecho con IA para advertir sobre campañas f...
-DETALLE16|Dijo que lo hizo para generar conciencia sobre el “riesgo al que se enfrentan los sistemas democráticos”; el verdadero contenido del video
-FUENTE16|La Nacion
-NOTICIA17|Carlos Gutiérrez, veterinario: “Cuando un gato se acerca con la cola levantada, eso es un si...
-DETALLE17|A través de pequeños gestos cotidianos, los felinos transmiten mensajes que muchas veces pasan desapercibidos para sus dueños
-FUENTE17|La Nacion
-NOTICIA18|Antonela Roccuzzo invitó a Sofi Martínez a conducir su evento deportivo y la periodista le d...
-DETALLE18|La rosarina organizó una jornada de entrenamiento en Miami y la comunicadora expresó su agradecimiento y admiración hacia ella
+NOTICIA15|Volver antes de entrar: crónica de una tarde de final, River, gas pimienta, radio en la auto...
+DETALLE15|Un periodista de Clarín cuenta en primera persona la frustración de no poder ver a su equipo en una final a pesar de tener la entrada.
+FUENTE15|Clarin
+NOTICIA16|River vs Central vio el debut del VAR semiautomático: dos golazos anulados por offside en la...
+DETALLE16|Copetti puso el 1-0 con un cabezazo tremendo, pero estaba inhabilitado.Un rato después, Thiago Almada la colgó de un ángulo, pero tampoco valió.La repetición con la asistencia de la tecnología tardó un rato largo en aparecer.
+FUENTE16|Clarin
+NOTICIA17|Polémica en Brasil: el agua mineral saldrá de la canasta básica y tendrá un impuesto del 10,5%
+DETALLE17|El cambio fue aprobado por el Senado dentro del nuevo esquema de impuestos al consumo y deja el producto fuera de la canasta básica. La industria advierte sobre el impacto en el precio final y el acceso al consumo diario.
+FUENTE17|Clarin
+NOTICIA18|Ingeniería Espacial: la nueva carrera universitaria que busca desarrollar satélites, cohetes...
+DETALLE18|La dictará el ITBA; tendrá una duración de cinco años, con modalidad presencial y full time
 FUENTE18|La Nacion
-NOTICIA19|Franco Colapinto desconcertó a sus seguidores al abandonar su monoplaza y pilotear un avión:...
-DETALLE19|Tras finalizar la temporada de la Fórmula 1, el argentino compartió postales de las minivacaciones que tuvo con su equipo en México meses atrás
+NOTICIA19|Gendarmes no cayeron en una treta de narcos y hallaron 46 kilos de cocaína dentro de un tubo...
+DETALLE19|Tras el decomiso del cargamento de drogas, varios allanamientos permitieron a la Justicia avanzar sobre la estructura logística de la red delictiva
 FUENTE19|La Nacion
-NOTICIA20|Arnau Ainsa, de 26 años, dejó la ciudad para vivir con un perro lobo: “Mi prioridad es nuest...
-DETALLE20|El encuentro con Akyla transformó sus rutinas, sus prioridades y su manera de entender la libertad; cómo es su día a día lejos de las comodidades urbanas
+NOTICIA20|La sonda Voyager 1 de la NASA volvió a enviar datos a la Tierra luego de tres semanas de inc...
+DETALLE20|La agencia espacial estadounidense ya puede conocer los niveles de energía y la temperatura de la nave; las dificultades que enfrenta para recuperar los datos científicos
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
