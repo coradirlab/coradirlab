@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
-CLIMA|14.2 C - Chubascos - Viento 14.5 km/h NE
-ACTUALIZADO|2026-12-13 06:21:15
+CLIMA|14.3 C - Chubascos - Viento 13 km/h NE
+ACTUALIZADO|2026-12-13 07:01:11
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Dólar hoy y dólar blue hoy: a cuánto cotiza este domingo 13 de diciembre
@@ -12,56 +12,56 @@ FUENTE2|La Nacion
 NOTICIA3|Qué podría pasar con el TPS de los venezolanos en EE.UU. tras nuevo fallo que declara ilegal...
 DETALLE3|El Noveno Circuito reafirmó la extensión automática de seis meses desde octubre; el gobierno puede acudir de nuevo a la Corte Suprema antes del 15 de diciembre
 FUENTE3|La Nacion
-NOTICIA4|Horóscopo del 14 al 20 de diciembre: así serán los últimos días del año según los astros
-DETALLE4|El horóscopo semanal anuncia un escenario ideal para hacer una pausa. Las predicciones de la astróloga Rocío Sabatini.
-FUENTE4|Clarin
-NOTICIA5|Li Ping, experta en medicina tradicional china, destaca dos hábitos: "Desayunar pan con jamó...
-DETALLE5|Una acupuntora radicada en Barcelona repasó su rutina diaria ideal.Hay horarios, comidas y un dicho chino que sorprende.
-FUENTE5|Clarin
-NOTICIA6|Avanza una masa de humedad tropical que tenderá a intensificarse y generará inestabilidad, p...
-DETALLE6|El pronóstico advierte sobre nuevas precipitaciones intensas, granizo y ráfagas en varias provincias; el norte argentino concentra los mayores acumulados, con registros que podrían superar los 100 milímetros
+NOTICIA4|Avanza una masa de humedad tropical que tenderá a intensificarse y generará inestabilidad, p...
+DETALLE4|El pronóstico advierte sobre nuevas precipitaciones intensas, granizo y ráfagas en varias provincias; el norte argentino concentra los mayores acumulados, con registros que podrían superar los 100 milímetros
+FUENTE4|La Nacion
+NOTICIA5|Daniel López Rosetti explicó cómo bajar el estrés después de una jornada intensa de trabajo
+DETALLE5|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+FUENTE5|La Nacion
+NOTICIA6|Quién es Stefano Marconi Sgroi, el niño de 9 años fan de Colapinto que sorprende por su inte...
+DETALLE6|Vive en Tolosa, La Plata, y en su visita a LN+ dejó en claro su amor por la mecánica automotriz; “Desde muy chiquito que tengo la idea de hacer un vehículo propio”, manifestó
 FUENTE6|La Nacion
-NOTICIA7|Daniel López Rosetti explicó cómo bajar el estrés después de una jornada intensa de trabajo
-DETALLE7|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA7|Agenda de TV y streaming del domingo: ligas europeas, Leones y Leonas, TC2000 y Mundial Sub 17
+DETALLE7|Fútbol de ascenso y exterior, selecciones argentinas de hockey sobre césped, automovilismo local y un Boca-River de vóleibol en el menú
 FUENTE7|La Nacion
-NOTICIA8|Quién es Stefano Marconi Sgroi, el niño de 9 años fan de Colapinto que sorprende por su inte...
-DETALLE8|Vive en Tolosa, La Plata, y en su visita a LN+ dejó en claro su amor por la mecánica automotriz; “Desde muy chiquito que tengo la idea de hacer un vehículo propio”, manifestó
+NOTICIA8|Qué significa ser un hijo deseado: la mirada de Gabriel Rolón sobre el amor familiar
+DETALLE8|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
 FUENTE8|La Nacion
-NOTICIA9|Agenda de TV y streaming del domingo: ligas europeas, Leones y Leonas, TC2000 y Mundial Sub 17
-DETALLE9|Fútbol de ascenso y exterior, selecciones argentinas de hockey sobre césped, automovilismo local y un Boca-River de vóleibol en el menú
+NOTICIA9|La ley sobre los premios de lotería que se aplicará en California a partir del 1 de enero de...
+DETALLE9|Premios de lotería en California: conoce cuándo se puede ceder el pago y qué exige la ley SB 1434 que se aplicará desde el 1 de enero de 2027.
 FUENTE9|La Nacion
-NOTICIA10|Adiós Medicaid: Nueva York busca proteger a casi dos millones de beneficiarios frente a nuev...
-DETALLE10|El estado participará del “período de protección” y extenderá la vigencia del seguro hasta el 30 de junio de 2027.También solicitará que los residentes del Bronx queden excluidos de las disposiciones federales.
-FUENTE10|Clarin
-NOTICIA11|Pastora Soler, sobre Madrid y sus habitantes: "Aquí hay arte a raudales por todas las calles...
-DETALLE11|La cantante sevillana de 48 años rememoró la cálida bienvenida del público madrileño en los inicios de su carrera.Sus tres décadas sobre los escenarios, el descanso que necesitaba y la familia como prioridad.
-FUENTE11|Clarin
-NOTICIA12|Republicanos ganan dos últimas contiendas de elecciones de mitad de mandato en EEUU
-DETALLE12|Los republicanos ganaron las últimas elecciones en Luisiana, sumando 175 escaños en la Cámara Baja, tras un año complicado para el presidente. Los demócratas lograron una amplia mayoría en el Congreso, superando los 260 escaños, en un contexto de descontento social por la economía.
-FUENTE12|Clarin
-NOTICIA13|Dólar blue hoy: a cuánto cotiza este domingo 13 de diciembre
-DETALLE13|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
-FUENTE13|Clarin
-NOTICIA14|Qué significa ser un hijo deseado: la mirada de Gabriel Rolón sobre el amor familiar
-DETALLE14|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
+NOTICIA10|Milei, entre la grieta, el bolsillo y el efecto Barbra Streisand
+DETALLE10|
+FUENTE10|La Nacion
+NOTICIA11|Trump anunció que Putin participará de la cumbre del G20 por videoconferencia e instó a Zele...
+DETALLE11|La reunión comenzará el próximo lunes y abordará entre sus temas principales la guerra en Ucrania, el comercio mundial y los vínculos con China. “Ucrania está perdiendo a mucha gente”, advirtió
+FUENTE11|Infobae Mundo
+NOTICIA12|Nicolás Otamendi no saludó a Chiqui Tapia en la premiación de River y Di María esquivó a Ste...
+DETALLE12|El capitán millonario se mostró frío con el presidente de la AFA durante la entrega de medallas en La Plata; el líder de Rosario Central evitó al titular de la institución de Núñez
+FUENTE12|La Nacion
+NOTICIA13|Qué se sabe de… La nueva imagen de Hayle Hasselhoff, la cita más especial de Kim Kardashian ...
+DETALLE13|Además, Elle Fanning anunció su compromiso con el empresario Gus Wenner después de tres años de relación
+FUENTE13|La Nacion
+NOTICIA14|Anya Taylor-Joy: deslumbra con sus imponentes looks en la gira promocional de la película Du...
+DETALLE14|La actriz conquistó la alfombra roja en Los Ángeles, París y Berlín con vestidos inspirados en su personaje
 FUENTE14|La Nacion
-NOTICIA15|La ley sobre los premios de lotería que se aplicará en California a partir del 1 de enero de...
-DETALLE15|Premios de lotería en California: conoce cuándo se puede ceder el pago y qué exige la ley SB 1434 que se aplicará desde el 1 de enero de 2027.
+NOTICIA15|La foto con Donald Trump, prioridad para el presidente Javier Milei en su paso por el G20
+DETALLE15|Desde el Gobierno califican de “inevitable” algún cruce entre ambos mandatarios, aunque no está prevista una reunión bilateral formal
 FUENTE15|La Nacion
-NOTICIA16|Nikolaus Lenau, poeta austríaco del siglo XIX: "Un instante irrepetible", su reflexión sobre...
-DETALLE16|Una frase compara la búsqueda de la felicidad con la de un sombrero que ya llevamos puesto, pero no advertimos. Aunque suele atribuirse al escritor del siglo XIX, su autoría no está confirmada. En cambio, Lenau sí dejó un poema en el que plantea una pregunta esencial: qué es la felicidad y por qué puede durar apenas...
-FUENTE16|Clarin
-NOTICIA17|Una pareja de Connecticut intentó regularizar sus deudas fiscales mediante un pago por Inter...
-DETALLE17|Robert y Susan Thomas pagaron US$ 24.157,77 a través del portal digital de su localidad, pero el municipio sostuvo que faltaban gastos legales y costos del procedimiento.La propiedad fue subastada en 2018 y, ocho años después, un tribunal de apelaciones rechazó los recursos de ambas partes sin resolver el fondo de l...
-FUENTE17|Clarin
-NOTICIA18|Milei, entre la grieta, el bolsillo y el efecto Barbra Streisand
-DETALLE18|
-FUENTE18|La Nacion
-NOTICIA19|Hawks remontan 16 puntos y vencen por 121-114 a los Trail Blazers
-DETALLE19|Atlanta superó a Portland 121-114, liderados por Alexander-Walker con 24 puntos y Flemings con 16 puntos y 17 asistencias. La banca fue clave.Los Hawks se recuperaron tras perder a Johnson por lesión, dominando en pérdidas y puntos al contraataque. Avdija destacó para los locales.
-FUENTE19|Clarin
-NOTICIA20|Sofía Martínez pasó de compartir evento con Antonela Roccuzzo a no poder entrar en La Plata:...
-DETALLE20|El descargo de la periodista en las redes se suma al caos generalizado con el ingreso de los hinchas de River al estadio donde miles con entradas se quedaron afuera. En la previa, colapsó un vallado e ingresaron hinchas sin tickets. Hubo fuertes encontronazos con la Policía: corridas, gases lacrimógenos, balas de fo...
-FUENTE20|Clarin
+NOTICIA16|Crece el reclamo por transparentar el nombramiento de jueces frente a una fuerte resistencia...
+DETALLE16|El organismo que elige y remueve jueces arranca sin mayorías propias en 2027; el juez Rosenkrantz les reclama cambios en el reglamento de selección de jueces
+FUENTE16|La Nacion
+NOTICIA17|La interminable fiesta de Tan Biónica en la despedida de El Regreso Tour en La Plata
+DETALLE17|Chano hizo temblar al bosque de La Plata con un show que incluyó tributo a The Beatles, Joaquín Sabina, Charly García y Fito Páez
+FUENTE17|La Nacion
+NOTICIA18|Amplían la búsqueda de la adolescente desaparecida en Bariloche: sin rastros desde hace casi...
+DETALLE18|Alma Aros fue vista por última vez el viernes 4 de diciembre por la noche. Tiene 16 años. El Ministerio Público Fiscal de Río Negro solicitó la colaboración de la comunidad para encontrar a la joven.
+FUENTE18|Clarin
+NOTICIA19|Enzo Fernández habló de su amistad con Haaland y contó el pedido que le hace antes de cada p...
+DETALLE19|El centrocampista habló de su incorporación a Manchester City y cómo entrelazó una gran relación dentro y fuera de la cancha con la estrella noruega
+FUENTE19|La Nacion
+NOTICIA20|Adolfo Cambiaso, la leyenda que disfrutó como un chico, ante el récord: “Voy a trabajar para...
+DETALLE20|El crack de Cañuelas alcanzó la marca que ostentaba Juan Carlos Harriott (h.) desde 1979: veinte conquistas de Palermo
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
