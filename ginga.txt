@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|14.6 C - Chubascos - Viento 8.7 km/h NE
-ACTUALIZADO|2026-12-13 08:56:37
+CLIMA|14.7 C - Chubascos - Viento 8.1 km/h NE
+ACTUALIZADO|2026-12-13 09:01:10
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El presidente de River Stefano Di Carlo confirmó que Leonardo Ponzio seguirá en el cargo en ...
-DETALLE1|El público y el plantel también respaldaron al entrenador, que en apenas 14 partidos ya consiguió un título
-FUENTE1|La Nacion
-NOTICIA2|River campeón: Santiago Beltrán, el heredero del arco de Armani que superó el bajón y fue de...
-DETALLE2|El arquero de 22 años, determinante en la tanda contra Rosario Central, fue uno de los puntales del ganador del Clausura
+NOTICIA1|Vladimir Putin anunció que el misil nuclear Sarmat entró en guardia operativa hace dos meses
+DETALLE1|El líder ruso atribuyó a las fuerzas armadas y a la industria de defensa el cumplimiento del despliegue, tras años de demoras, ensayos fallidos y versiones contradictorias sobre su puesta en servicio. En mayo lo había calificado como el sistema de misiles "más potente del mundo"
+FUENTE1|Infobae Mundo
+NOTICIA2|Di María esquivó al presidente de River y evitó saludarlo al recibir la medalla de subcampeón
+DETALLE2|El subcampeón del Torneo Clausura 2026 abrazó a Chiqui Tapia y le negó el apretón de manos a Stefano Di Carlo; no dio explicaciones sobre lo sucedido
 FUENTE2|La Nacion
-NOTICIA3|Eisenkot anunció que su gabinete aprobará la comisión de investigación sobre el ataque de Ha...
-DETALLE3|El primer ministro informó al presidente de la Corte Suprema que su gobierno votará este lunes la creación del organismo, un reclamo central de las familias de víctimas que Netanyahu rechazó
-FUENTE3|Infobae Mundo
-NOTICIA4|España: antes que Sánchez, el problema de Feijóo es no ser como Rajoy
-DETALLE4|Ocho años y medio atrás, Mariano Rajoy se refugió en un restaurante y eligió no defender al PP ante la moción de censura."En los primeros meses es importante distanciarse de Rajoy, que subió los impuestos"
-FUENTE4|Clarin
-NOTICIA5|Byron Donalds, sucesor de Ron DeSantis en Florida: “Nuestro criterio será la inmigración leg...
-DETALLE5|El gobernador electo planteó esa pauta durante la campaña 2026; quiere ampliar E-Verify y exige a las ciudades que cooperen con las autoridades federales
-FUENTE5|La Nacion
-NOTICIA6|Córdoba inauguró un hospital veterinario municipal que atenderá urgencias las 24 horas
-DETALLE6|El establecimiento está ubicado en barrio San Vicente y brindará atención de alta complejidad a perros y gatos con riesgo de vida durante todo el año.
+NOTICIA3|El presidente de River Stefano Di Carlo confirmó que Leonardo Ponzio seguirá en el cargo en ...
+DETALLE3|El público y el plantel también respaldaron al entrenador, que en apenas 14 partidos ya consiguió un título
+FUENTE3|La Nacion
+NOTICIA4|River campeón: Santiago Beltrán, el heredero del arco de Armani que superó el bajón y fue de...
+DETALLE4|El arquero de 22 años, determinante en la tanda contra Rosario Central, fue uno de los puntales del ganador del Clausura
+FUENTE4|La Nacion
+NOTICIA5|Eisenkot anunció que su gabinete aprobará la comisión de investigación sobre el ataque de Ha...
+DETALLE5|El primer ministro informó al presidente de la Corte Suprema que su gobierno votará este lunes la creación del organismo, un reclamo central de las familias de víctimas que Netanyahu rechazó
+FUENTE5|Infobae Mundo
+NOTICIA6|España: antes que Sánchez, el problema de Feijóo es no ser como Rajoy
+DETALLE6|Ocho años y medio atrás, Mariano Rajoy se refugió en un restaurante y eligió no defender al PP ante la moción de censura."En los primeros meses es importante distanciarse de Rajoy, que subió los impuestos"
 FUENTE6|Clarin
-NOTICIA7|Milei, entre la grieta, el bolsillo y el efecto Barbra Streisand
-DETALLE7|
+NOTICIA7|Byron Donalds, sucesor de Ron DeSantis en Florida: “Nuestro criterio será la inmigración leg...
+DETALLE7|El gobernador electo planteó esa pauta durante la campaña 2026; quiere ampliar E-Verify y exige a las ciudades que cooperen con las autoridades federales
 FUENTE7|La Nacion
-NOTICIA8|Sin un relevo generacional, algunos veterinarios de ganado en EEUU no se atreven a jubilarse
-DETALLE8|La escasez de veterinarios de grandes animales afecta a rancheros en EE.UU. Orval Gigstad, a sus 74 años, sigue trabajando sin sucesor a la vista. Los jóvenes prefieren la medicina de animales de compañía por mejores salarios y horarios. Iniciativas buscan atraer a nuevos profesionales al campo.
+NOTICIA8|Córdoba inauguró un hospital veterinario municipal que atenderá urgencias las 24 horas
+DETALLE8|El establecimiento está ubicado en barrio San Vicente y brindará atención de alta complejidad a perros y gatos con riesgo de vida durante todo el año.
 FUENTE8|Clarin
-NOTICIA9|Euro hoy en Venezuela: precio y cotización de la divisa este domingo 13 de diciembre de 2026
-DETALLE9|Mirá la cotización del euro en Venezuela, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
-FUENTE9|Clarin
-NOTICIA10|Euro hoy en Paraguay: precio y cotización de la divisa este domingo 13 de diciembre de 2026
-DETALLE10|Mirá la cotización del euro en Paraguay, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+NOTICIA9|Milei, entre la grieta, el bolsillo y el efecto Barbra Streisand
+DETALLE9|
+FUENTE9|La Nacion
+NOTICIA10|Sin un relevo generacional, algunos veterinarios de ganado en EEUU no se atreven a jubilarse
+DETALLE10|La escasez de veterinarios de grandes animales afecta a rancheros en EE.UU. Orval Gigstad, a sus 74 años, sigue trabajando sin sucesor a la vista. Los jóvenes prefieren la medicina de animales de compañía por mejores salarios y horarios. Iniciativas buscan atraer a nuevos profesionales al campo.
 FUENTE10|Clarin
-NOTICIA11|Euro hoy en Uruguay: precio y cotización de la divisa este domingo 13 de diciembre de 2026
-DETALLE11|Mirá la cotización del euro en Uruguay, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+NOTICIA11|Euro hoy en Venezuela: precio y cotización de la divisa este domingo 13 de diciembre de 2026
+DETALLE11|Mirá la cotización del euro en Venezuela, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE11|Clarin
-NOTICIA12|Euro hoy en Perú: precio y cotización de la divisa este domingo 13 de diciembre de 2026
-DETALLE12|Mirá la cotización del euro en Perú, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+NOTICIA12|Euro hoy en Paraguay: precio y cotización de la divisa este domingo 13 de diciembre de 2026
+DETALLE12|Mirá la cotización del euro en Paraguay, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE12|Clarin
-NOTICIA13|Euro hoy en Nicaragua: precio y cotización de la divisa este domingo 13 de diciembre de 2026
-DETALLE13|Mirá la cotización del euro en Nicaragua, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+NOTICIA13|Euro hoy en Uruguay: precio y cotización de la divisa este domingo 13 de diciembre de 2026
+DETALLE13|Mirá la cotización del euro en Uruguay, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE13|Clarin
-NOTICIA14|Euro hoy en Panamá: precio y cotización de la divisa este domingo 13 de diciembre de 2026
-DETALLE14|Mirá la cotización del euro en Panamá, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+NOTICIA14|Euro hoy en Perú: precio y cotización de la divisa este domingo 13 de diciembre de 2026
+DETALLE14|Mirá la cotización del euro en Perú, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE14|Clarin
-NOTICIA15|Euro hoy en México: precio y cotización de la divisa este domingo 13 de diciembre de 2026
-DETALLE15|Mirá la cotización del euro en México, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+NOTICIA15|Euro hoy en Nicaragua: precio y cotización de la divisa este domingo 13 de diciembre de 2026
+DETALLE15|Mirá la cotización del euro en Nicaragua, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE15|Clarin
-NOTICIA16|Al menos 30 personas detenidas tras masivas protestas en Tel Aviv a favor y en contra del nu...
-DETALLE16|Los manifestantes opositores bloquearon durante cinco horas la autopista Ayalon y se enfrentaron con la Policía; en paralelo, familiares de las víctimas del ataque de Hamás del 7 de octubre de 2023 expresaron su respaldo al nuevo primer ministro
-FUENTE16|La Nacion
-NOTICIA17|Hay alerta naranja y amarilla por tormentas para este domingo 13 de diciembre: las provincia...
-DETALLE17|El Servicio Meteorológico Nacional informó que se esperan lluvias en varias provincias; en la ciudad de Buenos Aires, la máxima será de 27 grados
-FUENTE17|La Nacion
-NOTICIA18|Falta de tiempo: ¿por qué sentimos que nunca nos alcanza?
-DETALLE18|Si bien la tecnología ofrece agendas más livianas, como terapia sin salir de casa, clases virtuales y trámites resueltos en minutos, nuevas exigencias ocupan las horas libres; especialistas explican qué hacer para evitar vivir corriendo y ganar minutos de disfrute
+NOTICIA16|Euro hoy en Panamá: precio y cotización de la divisa este domingo 13 de diciembre de 2026
+DETALLE16|Mirá la cotización del euro en Panamá, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+FUENTE16|Clarin
+NOTICIA17|Euro hoy en México: precio y cotización de la divisa este domingo 13 de diciembre de 2026
+DETALLE17|Mirá la cotización del euro en México, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+FUENTE17|Clarin
+NOTICIA18|Al menos 30 personas detenidas tras masivas protestas en Tel Aviv a favor y en contra del nu...
+DETALLE18|Los manifestantes opositores bloquearon durante cinco horas la autopista Ayalon y se enfrentaron con la Policía; en paralelo, familiares de las víctimas del ataque de Hamás del 7 de octubre de 2023 expresaron su respaldo al nuevo primer ministro
 FUENTE18|La Nacion
-NOTICIA19|El futuro de la economía: seis balas de plata para que la apuesta de Milei sobreviva a las e...
-DETALLE19|Grandes proyectos de inversiones que ya están en marcha y son defendidos hasta por gobernadores opositores podrían llevar a un futuro gobierno de otro signo a conservar parte de las reglas económicas del actual; la orden de Caputo para transitar el año electoral con el menor ruido político posible y el seguimiento d...
+NOTICIA19|Hay alerta naranja y amarilla por tormentas para este domingo 13 de diciembre: las provincia...
+DETALLE19|El Servicio Meteorológico Nacional informó que se esperan lluvias en varias provincias; en la ciudad de Buenos Aires, la máxima será de 27 grados
 FUENTE19|La Nacion
-NOTICIA20|Saldos a favor: las provincias les deben a contribuyentes miles de millones de pesos por Ing...
-DETALLE20|Solo cinco jurisdicciones acumulan más de $458.000 millones cautivos de las empresas, según pedidos de acceso de la información que hizo LA NACION; manejos opacos y herméticos en la mayoría de los distritos
+NOTICIA20|Falta de tiempo: ¿por qué sentimos que nunca nos alcanza?
+DETALLE20|Si bien la tecnología ofrece agendas más livianas, como terapia sin salir de casa, clases virtuales y trámites resueltos en minutos, nuevas exigencias ocupan las horas libres; especialistas explican qué hacer para evitar vivir corriendo y ganar minutos de disfrute
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
