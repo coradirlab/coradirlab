@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.3 C - Llovizna - Viento 10.2 km/h SE
-ACTUALIZADO|2026-12-13 15:44:02
+CLIMA|15.6 C - Llovizna - Viento 11.3 km/h S
+ACTUALIZADO|2026-12-13 16:01:17
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Nuevo hackeo en Europa: el Tesoro francés sufrió un ciberataque tras los robos de datos del ...
-DETALLE1|Un atacante aprovechó una vulnerabilidad crítica reciente en un programa digital institucional para infiltrarse en el organismo económico gubernamental, lo que obligó a desconectar varios servicios preventivamente
-FUENTE1|Infobae Mundo
-NOTICIA2|Jordania manifestó su disposición a impulsar la paz con Israel tras retomar el contacto desd...
-DETALLE2|Durante una conversación telefónica con su homólogo israelí Yair Lapid, el canciller Ayman Safadi pidió cambios en la política hacia los palestinos y afirmó que la región necesita condiciones que conduzcan hacia una solución duradera
-FUENTE2|Infobae Mundo
-NOTICIA3|Las claves para mantener tu casa fresca sin gastar de más este verano
-DETALLE3|Desde la orientación de los ambientes hasta los materiales utilizados en las fachadas, qué estrategias permiten reducir el calor dentro de casa y ahorrar en la factura de luz
+NOTICIA1|Inversión ganadera: sigue firme el momento de las forrajeras
+DETALLE1|En Carlos Tejedor, en el oeste bonaerense, para la próxima campaña la inversión en una pastura es un 4% menor
+FUENTE1|La Nacion
+NOTICIA2|El incómodo momento que vivió Patricia Bullrich al ir a votar a Independiente: “¡Afuera, ven...
+DETALLE2|La senadora libertaria se presentó en la sede del club en Avellaneda para participar de los comicios que definirán al próximo presidente de Independiente, pero fue recibida con silbidos y abucheos
+FUENTE2|La Nacion
+NOTICIA3|Llega el eclipse del año con anillo de fuego: este es el fenómeno que se podrá ver desde el ...
+DETALLE3|El eclipse tendrá lugar en los primeros días de febrero; conocé dónde se verá y qué otros fenómenos habrá en 2027
 FUENTE3|La Nacion
-NOTICIA4|Sintió molestias en el estómago y los médicos descubrieron que tenía una tijera en el intest...
-DETALLE4|Una paciente británica de 45 años acudió a urgencias por un cuadro de dolor abdominal agudo; los especialistas hallaron un objeto metálico alojado en su cuerpo desde hace un lustro
-FUENTE4|La Nacion
+NOTICIA4|El régimen de Irán dijo que cinco petroleros se incendiaron tras chocar con minas navales ce...
+DETALLE4|La Guardia Revolucionaria sostuvo que las embarcaciones navegaban por corredores prohibidos por Teherán, pese a contar con protección militar estadounidense
+FUENTE4|Infobae Mundo
 NOTICIA5|Independiente elige presidente entre cinco listas: quiénes son los candidatos
 DETALLE5|La agrupación ganadora gobernará el club hasta finales del 2030; hay 62.698 socios habilitados para votar
 FUENTE5|La Nacion
-NOTICIA6|Así quedó la tabla histórica de campeones del Mundial Sub 17, tras el título de Italia en Qa...
-DETALLE6|La Azzurra derrotó a España 3 a 1 en la definición y logró su primera estrella en la historia; Senegal terminó tercero
+NOTICIA6|La sede del G20: cómo es el exclusivo club de golf de Trump en Miami en el que se alojará Milei
+DETALLE6|El Presidente es uno de los líderes que aceptó quedarse dentro del complejo en el que de desarrollará la cumbre; el sur de Florida está alterado por un amplio operativo de seguridad
 FUENTE6|La Nacion
-NOTICIA7|Italia le ganó España y se consagró campeón mundial Sub 17 por primera vez
-DETALLE7|El árbitro argentino Sebastián Zunino tuvo una correcta actuación e intervino varias veces con el VAR
-FUENTE7|La Nacion
-NOTICIA8|Está 100% sumergido a 9 metros de profundidad en una laguna y tiene ventanales de acrílico: ...
-DETALLE8|El Jules Undersea Lodge funciona como un hospedaje submarino único en Estados Unidos; la estructura requiere certificación de buceo para su acceso y ofrece una experiencia inmersiva única
-FUENTE8|La Nacion
-NOTICIA9|La crueldad como método narco: de Rosario a Florencio Varela, cuando los crímenes escriben u...
-DETALLE9|Desde la cárcel federal de Resistencia, el hermano de crianza del jefe de Los Monos dirigía una banda que torturaba con picanas, filmaba los castigos y descartaba los cuerpos en bolsas de arpillera; tres de sus integrantes irán a juicio por cuatro homicidios; las formas del caso tienen puntos de contacto con el trip...
+NOTICIA7|Nuevo hackeo en Europa: el Tesoro francés sufrió un ciberataque tras los robos de datos del ...
+DETALLE7|Un atacante aprovechó una vulnerabilidad crítica reciente en un programa digital institucional para infiltrarse en el organismo económico gubernamental, lo que obligó a desconectar varios servicios preventivamente
+FUENTE7|Infobae Mundo
+NOTICIA8|Jordania manifestó su disposición a impulsar la paz con Israel tras retomar el contacto desd...
+DETALLE8|Durante una conversación telefónica con su homólogo israelí Yair Lapid, el canciller Ayman Safadi pidió cambios en la política hacia los palestinos y afirmó que la región necesita condiciones que conduzcan hacia una solución duradera
+FUENTE8|Infobae Mundo
+NOTICIA9|Las claves para mantener tu casa fresca sin gastar de más este verano
+DETALLE9|Desde la orientación de los ambientes hasta los materiales utilizados en las fachadas, qué estrategias permiten reducir el calor dentro de casa y ahorrar en la factura de luz
 FUENTE9|La Nacion
-NOTICIA10|Después de los 60: el riesgo de la pasividad que advierte el neurólogo Conrado Estol
-DETALLE10|En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable
+NOTICIA10|Sintió molestias en el estómago y los médicos descubrieron que tenía una tijera en el intest...
+DETALLE10|Una paciente británica de 45 años acudió a urgencias por un cuadro de dolor abdominal agudo; los especialistas hallaron un objeto metálico alojado en su cuerpo desde hace un lustro
 FUENTE10|La Nacion
-NOTICIA11|Por dónde pasan Colón vs. Deportivo Madryn y qué canal transmite en vivo la final del Reducido
-DETALLE11|El primer encuentro se disputa este domingo desde las 20 en el estadio Brigadier Estanislao López de Santa Fe con arbitraje de Darío Herrera
+NOTICIA11|Así quedó la tabla histórica de campeones del Mundial Sub 17, tras el título de Italia en Qa...
+DETALLE11|La Azzurra derrotó a España 3 a 1 en la definición y logró su primera estrella en la historia; Senegal terminó tercero
 FUENTE11|La Nacion
-NOTICIA12|Pelosi afirma que líder demócrata Hakeem Jeffries está "destinado a la grandeza"
-DETALLE12|Pelosi elogia a Jeffries como futuro líder demócrata, destacando su capacidad para unir y liderar una bancada diversa y numerosa.Critica a Trump por inseguridad y revela que guarda el discurso del Estado de la Unión como símbolo de las mentiras que contenía.
-FUENTE12|Clarin
-NOTICIA13|Rating del sábado: Andy Kusnetzoff volvió a imponerse ante Juana Viale en una jornada de núm...
-DETALLE13|A una semana del esperado regreso de Mirtha Legrand, la televisión abierta sufrió una nueva caída en sus niveles de audiencia.Lo más visto del día apenas superó los cinco puntos.
-FUENTE13|Clarin
-NOTICIA14|Lula 4.0: Brasil lleva a la cumbre del G-20 su estrategia de no sumisión frente a Donald Trump
-DETALLE14|El presidente brasileño quiere sostener una relación pragmática con el jefe de la Casa Blanca sin capitular y confiando en que lo peor habría quedado atrás
+NOTICIA12|Italia le ganó España y se consagró campeón mundial Sub 17 por primera vez
+DETALLE12|El árbitro argentino Sebastián Zunino tuvo una correcta actuación e intervino varias veces con el VAR
+FUENTE12|La Nacion
+NOTICIA13|Está 100% sumergido a 9 metros de profundidad en una laguna y tiene ventanales de acrílico: ...
+DETALLE13|El Jules Undersea Lodge funciona como un hospedaje submarino único en Estados Unidos; la estructura requiere certificación de buceo para su acceso y ofrece una experiencia inmersiva única
+FUENTE13|La Nacion
+NOTICIA14|La crueldad como método narco: de Rosario a Florencio Varela, cuando los crímenes escriben u...
+DETALLE14|Desde la cárcel federal de Resistencia, el hermano de crianza del jefe de Los Monos dirigía una banda que torturaba con picanas, filmaba los castigos y descartaba los cuerpos en bolsas de arpillera; tres de sus integrantes irán a juicio por cuatro homicidios; las formas del caso tienen puntos de contacto con el trip...
 FUENTE14|La Nacion
-NOTICIA15|Inversiones extranjeras y soberanía nacional
-DETALLE15|El Acuerdo sobre Comercio e Inversión Recíprocos con los Estados Unidos (ARTI) y su Protocolo de Enmienda en torno al resguardo o la vulneración, contiene cláusulas inaceptables, que afectan principios constitucionales.
-FUENTE15|Clarin
-NOTICIA16|Laura Matamoros generó polémica por decir que ser influencer “es mucho peor que estar sentad...
-DETALLE16|Tras las fuertes críticas, la creadora de contenido aclaró que se refería al desgaste mental y a la dificultad de desconectarse de las redes sociales.Kiko Matamoros fue contundente al referirse a las declaraciones de su hija: "Creo que has tenido un lapsus".
-FUENTE16|Clarin
-NOTICIA17|Lautaro Martínez rescató al Inter con un doblete y amargó al Torino de Gio Simeone, que tamb...
-DETALLE17|Así, volvió a beneficiar a la Lazio, que más temprano se quedó con el clásico contra Roma.Mirá el resumen.
+NOTICIA15|Después de los 60: el riesgo de la pasividad que advierte el neurólogo Conrado Estol
+DETALLE15|En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable
+FUENTE15|La Nacion
+NOTICIA16|Por dónde pasan Colón vs. Deportivo Madryn y qué canal transmite en vivo la final del Reducido
+DETALLE16|El primer encuentro se disputa este domingo desde las 20 en el estadio Brigadier Estanislao López de Santa Fe con arbitraje de Darío Herrera
+FUENTE16|La Nacion
+NOTICIA17|Pelosi afirma que líder demócrata Hakeem Jeffries está "destinado a la grandeza"
+DETALLE17|Pelosi elogia a Jeffries como futuro líder demócrata, destacando su capacidad para unir y liderar una bancada diversa y numerosa.Critica a Trump por inseguridad y revela que guarda el discurso del Estado de la Unión como símbolo de las mentiras que contenía.
 FUENTE17|Clarin
-NOTICIA18|Visa Einstein: por qué Estados Unidos rechaza cada vez más solicitudes de científicos, empre...
-DETALLE18|La llamada "visa Einstein" registra una fuerte caída en las aprobaciones durante el segundo gobierno de Donald Trump. Especialistas en inmigración analizan las posibles causas.
+NOTICIA18|Rating del sábado: Andy Kusnetzoff volvió a imponerse ante Juana Viale en una jornada de núm...
+DETALLE18|A una semana del esperado regreso de Mirtha Legrand, la televisión abierta sufrió una nueva caída en sus niveles de audiencia.Lo más visto del día apenas superó los cinco puntos.
 FUENTE18|Clarin
-NOTICIA19|La Unión Europea ratificó a la finlandesa Rovaniemi como la ciudad natal oficial de Papá Noel
-DETALLE19|La Oficina de Propiedad Intelectual de la UE mantiene registrada desde 2009 la denominación a favor del ayuntamiento de esta ciudad de 65.000 habitantes, con renovación prevista para 2029
-FUENTE19|Infobae Mundo
-NOTICIA20|Córdoba: un adolescente de 14 años recibió un disparo en la cara mientras manipulaban un arm...
-DETALLE20|El herido fue trasladado al hospital y permanece internado, con el proyectil alojado en el cerebro.El autor del disparo se había escapado con el arma de fuego pero luego se presentó en la comisaría con su madre.
+NOTICIA19|Lula 4.0: Brasil lleva a la cumbre del G-20 su estrategia de no sumisión frente a Donald Trump
+DETALLE19|El presidente brasileño quiere sostener una relación pragmática con el jefe de la Casa Blanca sin capitular y confiando en que lo peor habría quedado atrás
+FUENTE19|La Nacion
+NOTICIA20|Inversiones extranjeras y soberanía nacional
+DETALLE20|El Acuerdo sobre Comercio e Inversión Recíprocos con los Estados Unidos (ARTI) y su Protocolo de Enmienda en torno al resguardo o la vulneración, contiene cláusulas inaceptables, que afectan principios constitucionales.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
