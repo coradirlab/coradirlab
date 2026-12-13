@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.6 C - Llovizna - Viento 12 km/h S
-ACTUALIZADO|2026-12-13 17:01:12
+CLIMA|15.1 C - Llovizna - Viento 11 km/h S
+ACTUALIZADO|2026-12-13 17:56:08
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Sebastián Zunino: de las lágrimas y la emoción tras la designación, a dirigir con criterio y...
-DETALLE1|El árbitro argentino enseñó un muy buen desempeño en el partido que consagró campeón a la Azzurra en la Copa del Mundo de Qatar 2027
+NOTICIA1|Los hermanos Bottazzi: una infancia de aventura entre los gigantes del mar que marcó una pas...
+DETALLE1|Desde sus primeros años acompañaron a su padre, Jorge Antonio; conocido como Tito, fue uno de los pioneros del avistaje de ballenas en Puerto Pirámides y hoy sus hijos continúan el legado
 FUENTE1|La Nacion
-NOTICIA2|Independiente elige presidente entre cinco listas en una participación histórica: quiénes so...
-DETALLE2|La agrupación ganadora gobernará el club hasta finales del 2030; hay 62.698 socios habilitados y ya votaron 16.686, la mayor cantidad de la historia
+NOTICIA2|Un avión acrobático se estrelló y se incendió durante una exhibición en Santa Teresita
+DETALLE2|El siniestro ocurrió mientras se desarrollaba el festival La Costa Vuela 2026; el piloto a bordo logró salir de la aeronave por sus propios medios y no presentaba heridas de gravedad
 FUENTE2|La Nacion
-NOTICIA3|Aníbal Pachano reveló que sufrió un ACV sin darse cuenta y habló del difícil momento que atr...
-DETALLE3|En la mesa de Juana Viale, el coreógrafo habló de su tratamiento oncológico, las tres operaciones a las que se sometió este año y la posibilidad de despedirse de los escenarios
+NOTICIA3|Clausuraron un centro dermatológico que usaba recetas con la firma de una médica fallecida e...
+DETALLE3|El establecimiento funcionaba sin habilitación; durante un operativo de 17 horas secuestraron instrumental quirúrgico, equipos para tratamientos estéticos, medicamentos vencidos y documentación
 FUENTE3|La Nacion
-NOTICIA4|“No era ni un mono ni un maniquí”: nuevos documentos desclasificados del Pentágono revelan u...
-DETALLE4|El gobierno de Estados Unidos publicó archivos sobre fenómenos anómalos; los documentos incluyen el relato de un presunto contacto con restos biológicos en la década de 1960
+NOTICIA4|Alberto Fernández reclamó la libertad de Cristina Kirchner: “Está presa y es inocente”
+DETALLE4|El expresidente pronunció un discurso en el marco del XI Encuentro Internacional del foro político y académico del cual es cofundador
 FUENTE4|La Nacion
-NOTICIA5|Río de Janeiro puso en marcha un operativo de seguridad en sus playas: qué se prohíbe y cómo...
-DETALLE5|La municipalidad desplegó miles de agentes en Copacabana, Ipanema y otros sectores de la costa
+NOTICIA5|Independiente elige presidente entre cinco listas en una participación histórica: quiénes so...
+DETALLE5|La agrupación ganadora gobernará el club hasta finales del 2030; hay 62.698 socios habilitados y ya votaron 20.000, la mayor cantidad de la historia
 FUENTE5|La Nacion
-NOTICIA6|Listado: estos son los mejores árboles de Navidad para visitar en CABA
-DETALLE6|En los distintos puntos de la Ciudad de Buenos Aires se encuentran árboles de Navidad para disfrutar con grandes y chicos
+NOTICIA6|Ética, innovación y dignidad humana, ejes de un seminario internacional de salud
+DETALLE6|En la Ciudad del Vaticano y organizado por Consenso Salud, el encuentro reunió a más de 100 referentes de 14 países; la delegación participó de la audiencia general del Papa
 FUENTE6|La Nacion
-NOTICIA7|Fractura en Río Negro: el vicegobernador Pesatti se distancia de Weretilneck y arma su propi...
-DETALLE7|Con vínculos con el Frente Renovador de Massa, anunció su decisión de competir por la gobernación en 2027; se reconfigura el tablero en la provincia patagónica
-FUENTE7|La Nacion
-NOTICIA8|Se viene un nuevo fin de semana largo por el feriado de Navidad en la Argentina
-DETALLE8|El 25 de diciembre es considerado un asueto nacional en todo el país; qué pasa con la Nochebuena
+NOTICIA7|Dio la vuelta al mundo sin tomar un avión durante 12 años y regresó a Australia para pasar N...
+DETALLE7|Tyral Dalitz recorrió casi 60 países en barcos, trenes, motos y a dedo. Su regreso a Sídney marca el final de una aventura que comenzó en 2014 y lo llevó a participar en investigaciones sobre la contaminación de los océanos
+FUENTE7|Infobae Mundo
+NOTICIA8|Kicillof y el kirchnerismo cuentan con pocos aliados opositores dispuestos a darles los voto...
+DETALLE8|Los necesitan para rehabilitar los mandatos consecutivos sin límites para los intendentes; los bloques radicales están en contra; exaliados de Milei aún no definieron y podrían apoyar
 FUENTE8|La Nacion
-NOTICIA9|Colombia: seis militares murieron en un ataque con drones explosivos en una región fronteriz...
-DETALLE9|El atentado ocurrió en el departamento de Norte de Santander y fue atribuido preliminarmente al Ejército de Liberación Nacional; la jornada estuvo marcada por múltiples ataques en distintas zonas del país, que dejaron decenas de heridos
+NOTICIA9|Cómo se busca un refuerzo en el fútbol argentino: los secretos de un oficio que se volvió in...
+DETALLE9|Más del 80% de los clubes cuentan con un área especializada: quiénes son, qué poder tienen y cómo se preparan para cada mercado
 FUENTE9|La Nacion
-NOTICIA10|La nueva ley que busca ayudar a jubilados que cobran beneficios del Seguro Social en Estados...
-DETALLE10|El Seguro Social cambiará los nombres de las edades de jubilación: qué dice la nueva ley, cuándo se aplica y por qué no modifica el monto de los pagos.
+NOTICIA10|Cómo diferenciar el estrés crónico de un ataque de pánico y qué síntomas provoca cada uno
+DETALLE10|Mario Boskis, médico cardiólogo, advirtió en LN+ de qué manera los procesos terminan generando efectos físicos concretos y recrudecen cuando se hacen sostenidos en el tiempo
 FUENTE10|La Nacion
-NOTICIA11|La advertencia de Jorge Tartaglione, cardiólogo, ante el avance del Súper Niño
-DETALLE11|Advirtió en LN+ que la combinación de lluvias, calor y acumulación de agua favorece la proliferación del mosquito que transmite el dengue; explicó los síntomas y las medidas de prevención que deben reforzarse
+NOTICIA11|Gina Hinojosa, antes de asumir en Texas: “Como gobernadora, emitiría una orden ejecutiva que...
+DETALLE11|La demócrata asumirá el 19 de enero como primera latina en el cargo, pero expertos advierten que parte de su plan excede las atribuciones del Poder Ejecutivo.
 FUENTE11|La Nacion
-NOTICIA12|Inversión ganadera: sigue firme el momento de las forrajeras
-DETALLE12|En Carlos Tejedor, en el oeste bonaerense, para la próxima campaña la inversión en una pastura es un 4% menor
+NOTICIA12|Sebastián Zunino: de las lágrimas y la emoción tras la designación, a dirigir con criterio y...
+DETALLE12|El árbitro argentino enseñó un muy buen desempeño en el partido que consagró campeón a la Azzurra en la Copa del Mundo de Qatar 2027
 FUENTE12|La Nacion
-NOTICIA13|El incómodo momento que vivió Patricia Bullrich al ir a votar a Independiente: “¡Afuera, ven...
-DETALLE13|La senadora libertaria se presentó en la sede del club en Avellaneda para participar de los comicios que definirán al próximo presidente de Independiente, pero fue recibida con silbidos y abucheos
+NOTICIA13|Aníbal Pachano reveló que sufrió un ACV sin darse cuenta y habló del difícil momento que atr...
+DETALLE13|En la mesa de Juana Viale, el coreógrafo habló de su tratamiento oncológico, las tres operaciones a las que se sometió este año y la posibilidad de despedirse de los escenarios
 FUENTE13|La Nacion
-NOTICIA14|Llega el eclipse del año con anillo de fuego: este es el fenómeno que se podrá ver desde el ...
-DETALLE14|El eclipse tendrá lugar en los primeros días de febrero; conocé dónde se verá y qué otros fenómenos habrá en 2027
+NOTICIA14|“No era ni un mono ni un maniquí”: nuevos documentos desclasificados del Pentágono revelan u...
+DETALLE14|El gobierno de Estados Unidos publicó archivos sobre fenómenos anómalos; los documentos incluyen el relato de un presunto contacto con restos biológicos en la década de 1960
 FUENTE14|La Nacion
-NOTICIA15|El régimen de Irán dijo que cinco petroleros se incendiaron tras chocar con minas navales ce...
-DETALLE15|La Guardia Revolucionaria sostuvo que las embarcaciones navegaban por corredores prohibidos por Teherán, pese a contar con protección militar estadounidense
-FUENTE15|Infobae Mundo
-NOTICIA16|La sede del G20: cómo es el exclusivo club de golf de Trump en Miami en el que se alojará Milei
-DETALLE16|El Presidente es uno de los líderes que aceptó quedarse dentro del complejo en el que de desarrollará la cumbre; el sur de Florida está alterado por un amplio operativo de seguridad
+NOTICIA15|"Agencia de autos AFA": el testaferro de Toviggino tuvo 115 vehículos entre 2022 y 2025 y so...
+DETALLE15|Según un informe de ARCA, Luciano Pantano recibió 2.200 millones de la AFA en concepto de "transporte logística".54 de esos 115 vehículos fueron los secuestrados en la mansión de Pilar.Figuran tres BMW de alta gama y tres Toyota SW4 GR-Sport que fueron a manos de empresas vinculadas al Tesorero de la AFA, como si qu...
+FUENTE15|Clarin
+NOTICIA16|Río de Janeiro puso en marcha un operativo de seguridad en sus playas: qué se prohíbe y cómo...
+DETALLE16|La municipalidad desplegó miles de agentes en Copacabana, Ipanema y otros sectores de la costa
 FUENTE16|La Nacion
-NOTICIA17|Nuevo hackeo en Europa: el Tesoro francés sufrió un ciberataque tras los robos de datos del ...
-DETALLE17|Un atacante aprovechó una vulnerabilidad crítica reciente en un programa digital institucional para infiltrarse en el organismo económico gubernamental, lo que obligó a desconectar varios servicios preventivamente
-FUENTE17|Infobae Mundo
-NOTICIA18|Jordania manifestó su disposición a impulsar la paz con Israel tras retomar el contacto desd...
-DETALLE18|Durante una conversación telefónica con su homólogo israelí Yair Lapid, el canciller Ayman Safadi pidió cambios en la política hacia los palestinos y afirmó que la región necesita condiciones que conduzcan hacia una solución duradera
-FUENTE18|Infobae Mundo
-NOTICIA19|Las claves para mantener tu casa fresca sin gastar de más este verano
-DETALLE19|Desde la orientación de los ambientes hasta los materiales utilizados en las fachadas, qué estrategias permiten reducir el calor dentro de casa y ahorrar en la factura de luz
-FUENTE19|La Nacion
-NOTICIA20|Sintió molestias en el estómago y los médicos descubrieron que tenía una tijera en el intest...
-DETALLE20|Una paciente británica de 45 años acudió a urgencias por un cuadro de dolor abdominal agudo; los especialistas hallaron un objeto metálico alojado en su cuerpo desde hace un lustro
+NOTICIA17|Listado: estos son los mejores árboles de Navidad para visitar en CABA
+DETALLE17|En los distintos puntos de la Ciudad de Buenos Aires se encuentran árboles de Navidad para disfrutar con grandes y chicos
+FUENTE17|La Nacion
+NOTICIA18|Fractura en Río Negro: el vicegobernador Pesatti se distancia de Weretilneck y arma su propi...
+DETALLE18|Con vínculos con el Frente Renovador de Massa, anunció su decisión de competir por la gobernación en 2027; se reconfigura el tablero en la provincia patagónica
+FUENTE18|La Nacion
+NOTICIA19|Trump se reunirá con el primer ministro de Israel, Gadi Eisenkot, en EEUU, según Axios
+DETALLE19|Trump se reunirá en Florida con el líder israelí Eisenkot para discutir acciones militares contra Irán tras el Año Nuevo, según Axios.Eisenkot busca asegurar que cualquier ofensiva conjunta se enfoque en amenazas nucleares iraníes, evitando un simple ciclo de conflictos.
+FUENTE19|Clarin
+NOTICIA20|Se viene un nuevo fin de semana largo por el feriado de Navidad en la Argentina
+DETALLE20|El 25 de diciembre es considerado un asueto nacional en todo el país; qué pasa con la Nochebuena
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
