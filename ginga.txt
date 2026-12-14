@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|14.1 C - Mayormente despejado - Viento 9.3 km/h SO
-ACTUALIZADO|2026-12-14 05:01:14
+CLIMA|14.9 C - Parcialmente nublado - Viento 14.1 km/h SO
+ACTUALIZADO|2026-12-14 06:01:15
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei en la cumbre del G20 EN VIVO: el Presidente llegó a Miami con una agenda de sei...
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Te invito a mi muestra de fin de año: ¡no faltes!
+DETALLE1|
 FUENTE1|La Nacion
-NOTICIA2|Estanislao Bachrach explicó qué significa conocerse a uno mismo y por qué implica pasar del ...
-DETALLE2|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre su desarrollo personal y los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
+NOTICIA2|La propuesta de Arthur Brooks, experto de Harvard, para disfrutar la segunda mitad de la vida
+DETALLE2|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
 FUENTE2|La Nacion
-NOTICIA3|Dónde viven las personas más longevas del mundo: cinco lugares y sus secretos
-DETALLE3|Jorge Tartaglione, médico cardiólogo, explicó en LN+ cómo llegar a una vejez saludable; profundizó en la importancia de mantener la mente positiva y acerca de cómo impacta el entorno
+NOTICIA3|Darío Sztajnszrajber y una pregunta clave: por qué no todo tiene que tener una utilidad
+DETALLE3|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE3|La Nacion
-NOTICIA4|Trump reúne en Miami a los líderes del G20 en una cumbre marcada por las tensiones comercial...
-DETALLE4|El encuentro, que se extenderá hasta el martes, se desarrollará bajo estrictas medidas de seguridad, con escasas expectativas de acuerdos sobre los principales conflictos internacionales y en medio de la controversia que generó en varias capitales europeas la participación virtual de Vladimir Putin
-FUENTE4|Infobae Mundo
-NOTICIA5|Quien no fue capaz de defender su tierra carece de autoridad para amenazar a su propio pueblo
-DETALLE5|Hezbollah cometió un grave error estratégico al intervenir en los temas internos y jamás debió amenazar a la población civil libanesa
-FUENTE5|Infobae Mundo
-NOTICIA6|Milei llegó a Miami para participar del G20 y reforzar su alineamiento con Trump
-DETALLE6|El Presidente, acompañado por el canciller Quirno y el ministro Luis Caputo, busca nuevas señales de respaldo de la Casa Blanca; disertará en distintas sesiones y tendrá espacio para reuniones bilaterales y encuentros informales
-FUENTE6|La Nacion
-NOTICIA7|Usuarios de WhatsApp, Instagram y Facebook reportan fallos en las aplicaciones y una caída a...
-DETALLE7|Las principales plataformas de la compañía Meta presentan inconvenientes en el envío de mensajes y en la publicación de imágenes en todo el mundo
-FUENTE7|La Nacion
-NOTICIA8|Un poderoso terremoto de magnitud 5,4 sacudió el norte de China: al menos 61 muertos y 88 he...
-DETALLE8|El sismo golpeó con fuerza la provincia de Gansu durante la madrugada; los servicios médicos y de emergencia desplegaron un amplio operativo para rescatar a las personas atrapadas bajo los escombros de edificios derrumbados
-FUENTE8|La Nacion
-NOTICIA9|Publican nueva ley en California que impactará en conductores y familias con niños desde el ...
-DETALLE9|Asiento elevador en California: desde enero de 2027, los niños de 8 a 15 años deberán pasar una prueba de cinco pasos para usar solo el cinturón.
-FUENTE9|La Nacion
-NOTICIA10|Claudio Tapia felicitó a Luciano Nakis por su triunfo en las elecciones de Independiente: “T...
-DETALLE10|El presidente de la AFA destacó la victoria en los comicios por la presidencia en el club y definió a su “querido amigo” como “gran dirigente del fútbol argentino”; a él se sumó el apoyo de Kun Agüero y del candidato opositor Enrique Sacco
-FUENTE10|La Nacion
-NOTICIA11|Emisario del Kremlin Dmitriev asiste a foro de inversiones en cumbre de Miami
-DETALLE11|El enviado de Moscú busca atraer inversiones en la cumbre del G20 en Miami, destacando oportunidades en infraestructura y tecnología.Trump intenta mediar en el conflicto ucraniano mientras endurecen sanciones europeas contra Rusia, buscando mejorar lazos bilaterales.
+NOTICIA4|Taiwán afirma que sus intercambios con EE.UU. son "piedra angular" de paz en Indopacífico
+DETALLE4|Los vínculos militares entre la isla y Washington son cruciales para la estabilidad regional, destaca el titular de Defensa de la isla asiática.El intercambio de armamento fortalece la defensa de Taipéi, en medio de tensiones con Pekín y antes de la cumbre en Miami.
+FUENTE4|Clarin
+NOTICIA5|Javier Milei en la cumbre del G20 EN VIVO: el Presidente llegó a Miami con una agenda de sei...
+DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE5|La Nacion
+NOTICIA6|Fue testigo de Jehová desde que nació, no celebraba cumpleaños ni Navidad y a los 31 años lo...
+DETALLE6|Dijo que no se puede profesar eso sin esta al 100% dedicado a la fe.El quiebre le llegó con una pregunta sencilla de la vida coticiana: ¿Qué hobby tenés?
+FUENTE6|Clarin
+NOTICIA7|Reglas del IRS: dónde encontrar cursos oficiales para preparadores de impuestos de EE.UU. si...
+DETALLE7|Las sesiones del foro nacional ya pueden consultarse en línea.Incluyen videos, presentaciones y opciones para sumar créditos de educación continua.
+FUENTE7|Clarin
+NOTICIA8|Irán afirma que un ataque con dron golpeó la base aérea Ali Al Salem de Kuwait usada por EEUU
+DETALLE8|El ejército de Kuwait reaccionó a un ataque con drones atribuido por Irán, que apuntó a una base aérea usada por fuerzas estadounidenses. Teherán justificó el ataque como respuesta a un bombardeo previo de EE.UU. en una isla estratégica del estrecho de Ormuz.
+FUENTE8|Clarin
+NOTICIA9|Prohibieron un alcohol desinfectante para uso doméstico: qué irregularidades detectó la ANMAT
+DETALLE9|La medida quedó establecida tras la publicación de la Disposición 7787/2026 en el Boletín Oficial. La investigación comenzó tras una consulta por anomalías en el olor, el cierre de los envases y el nivel de llenado.
+FUENTE9|Clarin
+NOTICIA10|Luciano Nakis, de secarle la nuca a Tapia al sillón de Independiente: su padre preso por vín...
+DETALLE10|El flamante mandatario de 49 años forjó su carrera dirigencial en Deportivo Armenio y consolidó un estrecho lazo con Claudio Tapia en la AFA.Con el escudo del club tatuado en su muñeca, asume la conducción con el objetivo de devolverle los títulos a la institución de Avellaneda.
+FUENTE10|Clarin
+NOTICIA11|Aristóteles, filósofo griego: "La inteligencia consiste no sólo en el conocimiento, sino tam...
+DETALLE11|La idea está atribuida a su obra Ética a Nicómaco, escrita en el siglo IV a. C.El pensador buscaba conectar la teoría con la práctica, basándose en la idea de que aprender no significa acumular conocimientos, sino en aplicar lo aprendido.
 FUENTE11|Clarin
-NOTICIA12|Quién es Luciano Nakis, el nuevo presidente de Independiente que se volvió viral por un vide...
-DETALLE12|El dirigente de la AFA y cabeza de la Lista Roja tiene un largo recorrido en la gestión futbolística; de su presidencia en Deportivo Armenio, pasando por las causas de corrupción de su padre, al momento viral como “secanucas” de Tapia
-FUENTE12|La Nacion
-NOTICIA13|Fue misionero mormón durante dos años, pagó miles de dólares y vivió bajo estrictas prohibic...
-DETALLE13|Se trata de una rutina marcada por estrictas normas de convivencia, restricciones personales y compromisos económicos.El protagonista reveló las obligaciones diarias que tenía.
-FUENTE13|Clarin
-NOTICIA14|Un matrimonio de Texas tenía una granja de 23 hectáreas y decidió apostar por las ventas por...
-DETALLE14|Apostaron por los envíos a domicilio con hielo seco, vendiendo carne criada a pasto.Indican que este tipo de cría de animales hace que tarden más tiempo en crecer que el promedio del mercado.
-FUENTE14|Clarin
-NOTICIA15|Regina Otero, de 109 años, habló sobre su longevidad: "No sé cuál es el secreto, pero creo q...
-DETALLE15|La centenaria española dijo no identificar ninguna cuestión especial a la cual atribuirle el hecho de haber alcanzado su elevada edad.La importancia de su familia y de otras personas que la rodean.
-FUENTE15|Clarin
-NOTICIA16|Seductoras y enigmáticas: de Ursula Andress a Ana de Armas, las mujeres que brillaron junto ...
-DETALLE16|A más de seis décadas del primer estreno, repasamos el estilo y el magnetismo de las actrices que dejaron huella en la saga de 007
-FUENTE16|La Nacion
-NOTICIA17|Un imperio a los 44 años: empezó con cuatro empleados, compró campos, camiones e hizo un nov...
-DETALLE17|En Entre Ríos, Aldo Colpo tiene forestación, ganadería, un aserradero con tecnología de punta y realizó una urbanización
+NOTICIA12|Dólar blue hoy: a cuánto cotiza este lunes 14 de diciembre
+DETALLE12|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
+FUENTE12|Clarin
+NOTICIA13|Estanislao Bachrach explicó qué significa conocerse a uno mismo y por qué implica pasar del ...
+DETALLE13|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre su desarrollo personal y los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
+FUENTE13|La Nacion
+NOTICIA14|Dónde viven las personas más longevas del mundo: cinco lugares y sus secretos
+DETALLE14|Jorge Tartaglione, médico cardiólogo, explicó en LN+ cómo llegar a una vejez saludable; profundizó en la importancia de mantener la mente positiva y acerca de cómo impacta el entorno
+FUENTE14|La Nacion
+NOTICIA15|Trump reúne en Miami a los líderes del G20 en una cumbre marcada por las tensiones comercial...
+DETALLE15|El encuentro, que se extenderá hasta el martes, se desarrollará bajo estrictas medidas de seguridad, con escasas expectativas de acuerdos sobre los principales conflictos internacionales y en medio de la controversia que generó en varias capitales europeas la participación virtual de Vladimir Putin
+FUENTE15|Infobae Mundo
+NOTICIA16|Quien no fue capaz de defender su tierra carece de autoridad para amenazar a su propio pueblo
+DETALLE16|Hezbollah cometió un grave error estratégico al intervenir en los temas internos y jamás debió amenazar a la población civil libanesa
+FUENTE16|Infobae Mundo
+NOTICIA17|Milei llegó a Miami para participar del G20 y reforzar su alineamiento con Trump
+DETALLE17|El Presidente, acompañado por el canciller Quirno y el ministro Luis Caputo, busca nuevas señales de respaldo de la Casa Blanca; disertará en distintas sesiones y tendrá espacio para reuniones bilaterales y encuentros informales
 FUENTE17|La Nacion
-NOTICIA18|Volvió al país con la meta de transformar la política y tuvo que afrontar la batalla más dur...
-DETALLE18|Asimiló lecciones valiosas en el exterior, regresó con un propósito, pero un obstáculo inesperado se interpuso en sus sueños
+NOTICIA18|Usuarios de WhatsApp, Instagram y Facebook reportan fallos en las aplicaciones y una caída a...
+DETALLE18|Las principales plataformas de la compañía Meta presentan inconvenientes en el envío de mensajes y en la publicación de imágenes en todo el mundo
 FUENTE18|La Nacion
-NOTICIA19|Artemis II: Reid Wiseman habló sobre el futuro de la NASA y las próximas exploraciones
-DETALLE19|Tras su regreso a la Tierra, Donald Trump le entregó a cada tripulante una medalla Medalla de Honor Espacial del Congreso, durante una ceremonia en el Centro Espacial Jonhson de Houston
+NOTICIA19|Un poderoso terremoto de magnitud 5,4 sacudió el norte de China: al menos 61 muertos y 88 he...
+DETALLE19|El sismo golpeó con fuerza la provincia de Gansu durante la madrugada; los servicios médicos y de emergencia desplegaron un amplio operativo para rescatar a las personas atrapadas bajo los escombros de edificios derrumbados
 FUENTE19|La Nacion
-NOTICIA20|Un terremoto de magnitud 5,8 dejó al menos 61 muertos en China: los rescatistas buscan sobre...
-DETALLE20|El sismo se produjo a las 5:13 (hora local) del lunes en el condado montañoso de Huining, a una profundidad de 10 kilómetros. Según los medios estatales, 41 personas permanecen atrapadas bajo los edificios derrumbados
-FUENTE20|Infobae Mundo
+NOTICIA20|Publican nueva ley en California que impactará en conductores y familias con niños desde el ...
+DETALLE20|Asiento elevador en California: desde enero de 2027, los niños de 8 a 15 años deberán pasar una prueba de cinco pasos para usar solo el cinturón.
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
