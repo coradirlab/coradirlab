@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.9 C - Despejado - Viento 10.7 km/h SE
-ACTUALIZADO|2026-12-14 12:01:23
+CLIMA|18 C - Despejado - Viento 9.9 km/h SE
+ACTUALIZADO|2026-12-14 12:26:04
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La avenida de porteña le esquiva a la crisis: tiene el 98% de los locales ocupados
-DETALLE1|La convivencia entre teatros, librerías, pizzerías, cafés y nuevas cadenas muestra que la identidad cultural también debe considerarse al analizar una localización comercial
-FUENTE1|La Nacion
-NOTICIA2|Justicia penal ineficiente y líquida
-DETALLE2|
-FUENTE2|La Nacion
-NOTICIA3|Dick Van Dyke, a los 101 años: “Creo que la gente nace con una perspectiva determinada y ent...
-DETALLE3|El artista celebró en su casa de Malibú otro año más de vida; qué enseñanza dejó a lo largo de sus entrevistas acerca de su secreto para la longevidad
+NOTICIA1|EN VIVO Los líderes del G20 comenzaron a llegar al complejo National Doral Miami para el ini...
+DETALLE1|El encuentro, instalado en el complejo National Doral bajo un amplio despliegue de seguridad, abordará las disputas comerciales, la invasión de Ucrania, la seguridad energética y la situación en Medio Oriente
+FUENTE1|Infobae Mundo
+NOTICIA2|El Partido Comunista Chino acelera la purga de científicos: más de una docena de académicos ...
+DETALLE2|Las dos instituciones científicas nacionales habían revocado muy pocas distinciones desde su consolidación en los años noventa, tras décadas en que esas membresías fueron consideradas reconocimientos vitalicios para investigadores e ingenieros
+FUENTE2|Infobae Mundo
+NOTICIA3|India Ortega se refirió a la separación de su padre y Julieta Prandi y aseguró que la ruptur...
+DETALLE3|En diálogo con Moria Casán, la joven contó cómo se enteró del final del matrimonio, desmintió los rumores de infidelidad y reveló que no volvió a tener contacto con la modelo
 FUENTE3|La Nacion
-NOTICIA4|Plazo fijo: cuál es la tasa de interés banco por banco este lunes 14 de diciembre
-DETALLE4|El Banco Central de la República Argentina (BCRA) les permite a los ahorristas conocer el rendimiento de estos instrumentos de inversión en pesos con una tabla comparativa de tasas
+NOTICIA4|Los argentinos que levantaron una nueva inversión de la mano de un multimillonario y ahora b...
+DETALLE4|Los emprendedores recibieron el apoyo de Guillermo Rauch, fundador de Vercel, y ahora buscan llevar su propuesta a Miami
 FUENTE4|La Nacion
-NOTICIA5|“La amenaza ya existe”: una experta advierte sobre una tecnología que podría cambiar la segu...
-DETALLE5|En diálogo con LA NACION, Hanna Schiuma contó en qué estadio se encuentra la computación cuántica y las implicancias de migrar a la criptografía poscuántica
+NOTICIA5|Tiziano, el hijo de Valeria Mazza y Alejandro Gravier, terminó la universidad y sus padres n...
+DETALLE5|Esta semana el joven deportista de 24 años finalizó la Licenciatura en Negocios Digitales y su familia celebró a su lado
 FUENTE5|La Nacion
-NOTICIA6|EN VIVO Los líderes del G20 comenzaron a llegar al complejo National Doral Miami para el ini...
-DETALLE6|El encuentro, instalado en el complejo National Doral bajo un amplio despliegue de seguridad, abordará las disputas comerciales, la invasión de Ucrania, la seguridad energética y la situación en Medio Oriente
+NOTICIA6|El Reino Unido dijo que responderá de forma “contundente” al ciberataque contra su sector en...
+DETALLE6|Londres congeló bienes y vetó la entrada a miembros del servicio de inteligencia del Kremlin tras una incursión digital contra sus redes estratégicas, aunque descartó una confrontación directa antes de la cumbre del G20
 FUENTE6|Infobae Mundo
-NOTICIA7|Gastón Gaudio, después de la derrota en Independiente: una fuerte crítica a los dirigentes y...
-DETALLE7|El extenista cuestionó el rumbo institucional del club durante las últimas dos décadas; pidió transparencia
+NOTICIA7|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE7|La divisa oficial cotiza a $1655 para la venta; en tanto, el dólar blue se ubica en $1680 para la misma operación.
 FUENTE7|La Nacion
-NOTICIA8|Escapó de un zoológico en India y lo buscaron durante nueve días con drones y elefantes: así...
-DETALLE8|Las autoridades de Tamil Nadu lograron sedar y enjaular al felino, tras movilizar a más de 300 efectivos, drones térmicos, elefantes y comandos
-FUENTE8|Infobae Mundo
-NOTICIA9|Gran Bretaña denuncia un ciberataque de Rusia a su sector energético y lanza una inquietante...
-DETALLE9|Londres sancionó a una unidad de inteligencia rusa por el ataque y advirtió que Moscú podría intensificar sus operaciones híbridas contra países europeos en 2027
+NOTICIA8|Cuándo cobran el aguinaldo los docentes en diciembre 2026
+DETALLE8|Se estima que las acreditaciones se realizarán antes de la Navidad; cuál es el motivo por el que no hay fecha confirmada
+FUENTE8|La Nacion
+NOTICIA9|El fuerte enfrentamiento entre Ulises Bueno y Magui Olave: acusaciones, deudas, golpes y acc...
+DETALLE9|La cantante denunció un boicot en su contra; su primo respondió revelando la millonaria suma que le debe; además, las imágenes de la agresión del marido de la cuartetera a Flavio Bueno
 FUENTE9|La Nacion
-NOTICIA10|Encontraron un cuerpo en una playa de Brasil: investigan si se trata de la argentina que fue...
-DETALLE10|Keila Daiana Da Costa fue sorprendida por la crecida del río Indaiá durante un fuerte temporal hace una semana; estaba junto a su pareja, que fue encontrada muerta
+NOTICIA10|En pleno centro porteño: se registraron valores destacados y una venta ágil en un remate gan...
+DETALLE10|Gananor Pujol realizó una subasta junto con Banco Macro y Expoagro; se ofrecieron más de 200 lotes de hacienda de invernada, cría y faena, con una demanda que superó las expectativas de la firma
 FUENTE10|La Nacion
-NOTICIA11|EAD de venezolanos y la advertencia del Uscis: “La documentación para este subgrupo de benef...
-DETALLE11|EAD de venezolanos con TPS: qué permisos de trabajo ya no son válidos según el Uscis, qué cambió con la Corte Suprema y qué pueden pedir los empleadores.
+NOTICIA11|Qué ver en Netflix: las mejores películas y series para disfrutar este fin de semana del 12 ...
+DETALLE11|La plataforma dejó listas las producciones más vistas por los suscriptores de Argentina; desde estrenos hasta clásicos que no te podés perder
 FUENTE11|La Nacion
-NOTICIA12|Así se sintió le terremoto que dejó al menos 62 muertos y 129 heridos en el noroeste de China
-DETALLE12|El movimiento de magnitud 5,8 causó derrumbes en Gansu y Ningxia, donde los equipos de rescate liberaron a decenas de personas bajo los escombros. Temen que crezca el número de víctimas mientras continúan los travbajos de rescate
-FUENTE12|Infobae Mundo
-NOTICIA13|Israel abre una investigación independiente sobre el 7 de octubre que podría obligar a Netan...
-DETALLE13|Fue una de las principales promesas electorales del premier Gadi Eisenkot; la investigación independiente examinará las responsabilidades políticas y militares antes y después del ataque que dejó 1200 muertos y 251 secuestrados
+NOTICIA12|El asesinato de JonBenét Ramsey estrenó su propia serie en Netflix: qué pasó con sus padres ...
+DETALLE12|Tras décadas de sospechas, la vida de John y Burke Ramsey vuelve a generar interés con el estreno del documental sobre uno de los crímenes sin resolver más famosos de Estados Unidos
+FUENTE12|La Nacion
+NOTICIA13|Alejandro Sanz vuelve a Buenos Aires: cuál es la fecha del show en el Movistar Arena, cuáles...
+DETALLE13|El cantante español se presentará en Villa Crespo como parte de su gira internacional ¿Y Ahora Qué+?; también ofrecerá recitales en Córdoba y Rosario
 FUENTE13|La Nacion
-NOTICIA14|Con pasajeros entusiasmados y varios traspiés: así fue el primer viaje del trambús desde Pal...
-DETALLE14|El primer servicio con pasajeros del T1 partió a las 8.20 de Aeroparque con destino a Nueva Pompeya; tras la primera parada, los pasajeros debieron cambiar de unidad por una avería, que volvió a repetirse en el trayecto de regreso
+NOTICIA14|A qué hora llegan las tormentas de variada intensidad a Buenos Aires hoy, lunes 14 de diciembre
+DETALLE14|No se descarta la caída de granizo en algunos sectores de la Capital y el conurbano; cuánto podría llover y cuándo se espera un nuevo aumento de las temperaturas con máximas de hasta 34°C
 FUENTE14|La Nacion
-NOTICIA15|Tiziano Gravier sufrió un fuerte accidente durante una prueba de esquí: el parte médico y un...
-DETALLE15|El hijo de Valeria Mazza y Alejandro Gravier salió despedido mientras se entrenaba para la Copa del Mundo de Beaver Creek; qué dijo y el video del momento que asustó a todos
+NOTICIA15|Se avecina una nueva ciclogénesis que traerá elevada humedad, episodios de inestabilidad, ot...
+DETALLE15|Un centro de bajas presiones que se formará sobre Uruguay tendrá consecuencias en el centro-este de la Argentina; cuándo llegará el alivio térmico y qué día podrían regresar las tormentas
 FUENTE15|La Nacion
-NOTICIA16|No vienen en frasco: las empanadas gourmet marcan tendencia en el verano porteño
-DETALLE16|Lugares clásicos y otros de apertura reciente ponen en valor uno de los platos más consumidos por los argentinos; aquí, opciones para tener en cuenta
+NOTICIA16|Qué es el trambús, el nuevo medio de transporte que se estrena hoy en Caba: recorrido, mapa ...
+DETALLE16|La primera línea conecta Nueva Pompeya con Palermo y permite combinar con cinco líneas de subte y cuatro de tren; cómo funciona el sistema y cuánto demora el viaje de punta a punta
 FUENTE16|La Nacion
-NOTICIA17|Un clásico de Recoleta: el bodegón de 1956 que uno de sus clientes más fieles salvó del cierre
-DETALLE17|Creado por un español, se transformó en punto de encuentro para diversos grupos de amigos; muchos años después Adolfo Laborde, empresario del campo y uno de sus habitués, decidió rescatarlo
+NOTICIA17|Qué podemos aprender de El Principito sobre el manejo de las emociones
+DETALLE17|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE17|La Nacion
-NOTICIA18|Javier Milei en la cumbre del G20 EN VIVO: el Presidente llegó a Miami con una agenda de sei...
-DETALLE18|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA18|Darío Sztajnszrajber y una pregunta clave: por qué no todo tiene que tener una utilidad
+DETALLE18|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE18|La Nacion
-NOTICIA19|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE19|La divisa oficial cotiza a $1655 para la venta; en tanto, el dólar blue se ubica en $1680 para la misma operación.
+NOTICIA19|Estanislao Bachrach explicó qué significa conocerse a uno mismo y por qué implica pasar del ...
+DETALLE19|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre su desarrollo personal y los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
 FUENTE19|La Nacion
-NOTICIA20|Calendario mensual 2027 para imprimir en la Argentina
-DETALLE20|La alternativa de contar con todos los meses en papel permite anotar fechas y eventos importantes y visualizarlos rápidamente
+NOTICIA20|Artemis II: Reid Wiseman habló sobre el futuro de la NASA y las próximas exploraciones
+DETALLE20|Tras su regreso a la Tierra, Donald Trump le entregó a cada tripulante una medalla Medalla de Honor Espacial del Congreso, durante una ceremonia en el Centro Espacial Jonhson de Houston
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
