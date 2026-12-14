@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.3 C - Nublado - Viento 13.1 km/h NE
-ACTUALIZADO|2026-12-14 20:01:17
+CLIMA|16.8 C - Nublado - Viento 14.2 km/h NE
+ACTUALIZADO|2026-12-14 20:35:36
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|En el día de su debut, una unidad del trambús se prendió fuego en Caballito
-DETALLE1|El incendio ocurrió en la intersección de las avenidas Rivadavia y La Plata; todos los pasajeros lograron evacuar por sus propios medios y Bomberos de la Ciudad trabajaron para controlar las llamas, que consumieron por completo el vehículo
+NOTICIA1|La Libertad Avanza criticó al gobierno porteño por el incendio del trambús
+DETALLE1|La cuenta oficial del partido libertario respondió con ironía a una publicación del ministro de Infraestructura de la Ciudad, Pablo Bereciartua; ocurre en medio de las tensiones entre Jorge Macri y LLA por las alianzas electorales de cara a 2027
 FUENTE1|La Nacion
-NOTICIA2|EN VIVO EEUU y Vietnam firman un acuerdo comercial durante la cumbre del G20 en Miami
-DETALLE2|Donald Trup y To Lam sellaron un pacto que contempla la compra de aviones Boeing y la eliminación de casi todos los aranceles a los productos estadounidenses
-FUENTE2|Infobae Mundo
-NOTICIA3|Incendio del trambús: el cuerpo de Bomberos había desarrollado un protocolo específico una s...
-DETALLE3|Los incendios que involucran baterías de litio requieren procedimientos de extinción diferentes a los tradicionales; qué debe hacer un conductor y cuál es el protocolo de los bomberos porteños
-FUENTE3|La Nacion
-NOTICIA4|Cuándo paga el aguinaldo la provincia de Santa Fe para trabajadores de la administración púb...
-DETALLE4|Los empleados públicos cuentan con una fecha límite de acreditación; cómo se calcula el monto adicional proporcional
+NOTICIA2|Las imágenes del incendio de una unidad del trambús en Caballito
+DETALLE2|La unidad afectada era el interno 1547 de la línea T1; el fuego se habría originado en la parte superior y posterior del vehículo, en el sector donde están ubicadas las baterías
+FUENTE2|La Nacion
+NOTICIA3|EN VIVO EEUU y Vietnam firman un acuerdo comercial durante la cumbre del G20 en Miami
+DETALLE3|Donald Trup y To Lam sellaron un pacto que contempla la compra de aviones Boeing y la eliminación de casi todos los aranceles a los productos estadounidenses
+FUENTE3|Infobae Mundo
+NOTICIA4|En el día de su debut, una unidad del trambús se prendió fuego en Caballito
+DETALLE4|El incendio ocurrió en la intersección de las avenidas Rivadavia y La Plata; todos los pasajeros lograron evacuar por sus propios medios y Bomberos de la Ciudad trabajaron para controlar las llamas, que consumieron por completo el vehículo
 FUENTE4|La Nacion
-NOTICIA5|Richard Gere, 77 años, sobre un municipio de Galicia: “Se parece al lugar donde yo crecí, me...
-DETALLE5|El actor estadounidense y su esposa, Alejandra Silva, buscan un terreno cerca del mar para construir una residencia
+NOTICIA5|Venezolana denuncia que el ICE detuvo a su esposo e hija en una cita migratoria: “Me usaron ...
+DETALLE5|Una venezolana denunció que el ICE detuvo a su esposo e hija durante una cita migratoria en EE.UU. Claudia Chávez quedó libre bajo fianza, pero su familia sigue detenida
 FUENTE5|La Nacion
-NOTICIA6|Matt Damon, a los 56 años: “Se trata simplemente del lugar donde decidís echar raíces”
-DETALLE6|El protagonista de La Odisea posee exclusivas residencias en Nueva York y California, con amplios espacios, increíbles vistas y comodidades de primer nivel
+NOTICIA6|Verano: habilitaron 72,4 nuevos kilómetros de autovía en una ruta clave para los destinos ba...
+DETALLE6|La ruta 11 ya tiene doble calzada también entre Villa Gesell y Mar Chiquita
 FUENTE6|La Nacion
-NOTICIA7|Los equipos que aseguraron su participación en la Copa Libertadores y el escenario de Boca y...
-DETALLE7|El Millonario y El Xeneize formarán parte de la etapa de grupos de la mayor competencia continental
+NOTICIA7|Boca quiere a Francisco Álvarez y busca cerrar su primer refuerzo antes de fin de año
+DETALLE7|El zaguero cuenta con el aval de Arruabarrena y Riquelme; Argentinos Juniors ya confirmó que lo venderá
 FUENTE7|La Nacion
-NOTICIA8|Serbia declara el estado de desastre tras las explosiones en una fábrica de armamento
-DETALLE8|La tragedia en Baric dejó 14 muertos y más de 1.700 heridos, y el Gobierno no descarta la hipótesis de un sabotaje
-FUENTE8|Infobae Mundo
-NOTICIA9|Megacompra de tierras: un importante grupo mendocino y el empresario Martín Varsavsky se que...
-DETALLE9|La familia Barbera y Varsavsky adquirieron la sociedad propietaria de El Sosneado; evalúan proyectos agropecuarios, energéticos y turísticos; no trascendió el monto de la operación
+NOTICIA8|Desalojos exprés y expropiaciones más caras: las claves de las reformas que rigen desde maña...
+DETALLE8|La norma reestablece el cupo para extranjeros que compren campos, le quita peso al Tribunal de Tasaciones y acorta los juicios contra inquilinos; también se aprobó la digitalización de los registros inmobiliarios, que entrará en vigencia a mediados de 2027
+FUENTE8|La Nacion
+NOTICIA9|Un imperio a los 44 años: empezó con cuatro empleados, compró campos, camiones e hizo un nov...
+DETALLE9|En Entre Ríos, Aldo Colpo tiene forestación, ganadería, un aserradero con tecnología de punta y realizó una urbanización
 FUENTE9|La Nacion
-NOTICIA10|Un violento temporal dañó cultivos, derribó silos y dejó un trabajador rural herido
-DETALLE10|Las fuertes ráfagas de viento, el granizo y las lluvias de más de 200 milímetros provocaron destrozos en varios establecimientos agropecuarios en Sauce, Corrientes; los productores todavía no pudieron calcular las pérdidas y algunas zonas siguen sin electricidad
+NOTICIA10|Qué pasó con el Trambús: fotos y videos del fuego que consumió una unidad
+DETALLE10|El Gobierno de la Ciudad suspendió el servicio tras el siniestro en una formación eléctrica; las imágenes más impactantes de cómo las llamas devoraron a una formación
 FUENTE10|La Nacion
-NOTICIA11|Se conocieron quiénes son los diseñadores que vestirán a los hijos de Rodrigo De Paul para e...
-DETALLE11|En Sálvese quien pueda revelaron que Francesca y Bautista llevarán looks de dos reconocidas casas de moda y que su padre los estaría acompañando en las pruebas finales; descubrí los detalles
+NOTICIA11|La agenda de la TV del martes: Manchester City juega por la Copa de la Liga de Inglaterra y ...
+DETALLE11|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
 FUENTE11|La Nacion
-NOTICIA12|Dakota Johnson, sobre Antonio Banderas: “Quiso a mi madre, a mí y a mis hermanos con tanta f...
-DETALLE12|La actriz de 37 años expresó en varias ocasiones su amor hacia el intérprete español, quien estuvo en pareja con su madre durante dos décadas; descubrí los detalles
+NOTICIA12|A qué hora llegan las tormentas de variada intensidad a Buenos Aires hoy, lunes 14 de diciembre
+DETALLE12|No se descarta la caída de granizo en algunos sectores de la Capital y el conurbano; cuánto podría llover y cuándo se espera un nuevo aumento de las temperaturas con máximas de hasta 34°C
 FUENTE12|La Nacion
-NOTICIA13|Calendario mensual 2027 para imprimir en la Argentina
-DETALLE13|La alternativa de contar con todos los meses en papel permite anotar fechas y eventos importantes y visualizarlos rápidamente; descubrí los detalles
+NOTICIA13|Javier Milei en la cumbre del G20 EN VIVO: el Presidente llegó a Miami con una agenda de sei...
+DETALLE13|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE13|La Nacion
-NOTICIA14|María Luisa, catedrática de 100 años: “El vino me ayudó a llegar hasta aquí”
-DETALLE14|La catedrática española ganó repercusión en los medios de su país por enumerar los pasos que, según ella, le permitieron alcanzar el centenario de vida y poder aún gozar de buena salud; descubrí los detalles
+NOTICIA14|Gabriel Rolón profundizó en el concepto de “faltacidad” y cómo se vincula con la felicidad
+DETALLE14|En una entrevista para LA NACION, el psicólogo analizó la importancia de esa construcción en el presente; aseguró que las personas deben abandonar la espera de un destino idealizado para abrazar la realidad
 FUENTE14|La Nacion
-NOTICIA15|Las predicciones de Jimena La Torre: conocé tu horóscopo para la semana del 13 al 19 de dici...
-DETALLE15|Descubrí las claves de lo que le depara a los diferentes signos del Zodíaco para estos siete días; cuál es la carta de la suerte de cada uno de ellos; descubrí los detalles
+NOTICIA15|Pilar Sordo y una clave para fortalecer la estabilidad emocional y lograr un mayor equilibrio
+DETALLE15|En una entrevista con LA NACION, la especialista analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE15|La Nacion
-NOTICIA16|Quini 6 de Navidad sortea 3 millones de dólares libres de impuestos: cuándo es, cómo se part...
-DETALLE16|La Lotería de Santa Fe asegura un premio millonario en la modalidad Siempre Sale del domingo 20 de diciembre; la apuesta cuesta $8000 y el monto se paga en pesos; descubrí los detalles
+NOTICIA16|Siestas largas: cómo afectan el sueño nocturno y el estado de ánimo
+DETALLE16|El cardiólogo explicó en LN+ que la caída en el estado de alerta a mitad del día responde a un patrón biológico ancestral; advirtió sobre los riesgos de extender el descanso más de media hora
 FUENTE16|La Nacion
-NOTICIA17|Aguinaldo 2026: la fecha de cobro para los trabajadores en diciembre
-DETALLE17|Este monto adicional se paga a mediados de mes; así se puede calcular con exactitud, según el tiempo trabajado; descubrí los detalles
+NOTICIA17|Incendio del trambús: el cuerpo de Bomberos había desarrollado un protocolo específico una s...
+DETALLE17|Los incendios que involucran baterías de litio requieren procedimientos de extinción diferentes a los tradicionales; qué debe hacer un conductor y cuál es el protocolo de los bomberos porteños
 FUENTE17|La Nacion
-NOTICIA18|El mapa del TramBus en Buenos Aires: una por una, todas las estaciones del recorrido
-DETALLE18|El nuevo sistema de movilidad eléctrica conecta el sur y el norte porteño a través de un trayecto de 20 kilómetros; el servicio integra paradas estratégicas con un acceso directo a la red de subtes y trenes; descubrí los detalles
+NOTICIA18|Cuándo paga el aguinaldo la provincia de Santa Fe para trabajadores de la administración púb...
+DETALLE18|Los empleados públicos cuentan con una fecha límite de acreditación; cómo se calcula el monto adicional proporcional
 FUENTE18|La Nacion
-NOTICIA19|Cómo preparar un budín de duraznos húmedo y cremoso con solo tres ingredientes
-DETALLE19|Esta preparación aprovecha el dulzor natural de la fruta en conserva y no requiere azúcar adicional; el paso a paso para hacerla en casa; descubrí los detalles
+NOTICIA19|Richard Gere, 77 años, sobre un municipio de Galicia: “Se parece al lugar donde yo crecí, me...
+DETALLE19|El actor estadounidense y su esposa, Alejandra Silva, buscan un terreno cerca del mar para construir una residencia
 FUENTE19|La Nacion
-NOTICIA20|Tiziano, el hijo de Valeria Mazza y Alejandro Gravier, terminó la universidad y sus padres n...
-DETALLE20|Esta semana el joven deportista de 24 años finalizó la Licenciatura en Negocios Digitales y su familia celebró a su lado; descubrí los detalles
+NOTICIA20|Matt Damon, a los 56 años: “Se trata simplemente del lugar donde decidís echar raíces”
+DETALLE20|El protagonista de La Odisea posee exclusivas residencias en Nueva York y California, con amplios espacios, increíbles vistas y comodidades de primer nivel
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
