@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.4 C - Llovizna - Viento 18.8 km/h S
-ACTUALIZADO|2026-12-14 08:01:15
+CLIMA|16.6 C - Llovizna - Viento 18.9 km/h S
+ACTUALIZADO|2026-12-14 08:40:19
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Habló el piloto del avión acrobático que se estrelló en Santa Teresita y reveló qué fue lo q...
-DETALLE1|Roberto Buonocore compartió un mensaje desde el hospital tras el accidente que protagonizó durante una exhibición aérea; explicó qué ocurrió en la cabina segundos antes del impacto y reconoció que cometió un error
+NOTICIA1|Dónde viven las personas más longevas del mundo: cinco lugares y sus secretos
+DETALLE1|Jorge Tartaglione, médico cardiólogo, explicó en LN+ cómo llegar a una vejez saludable; profundizó en la importancia de mantener la mente positiva y acerca de cómo impacta el entorno
 FUENTE1|La Nacion
-NOTICIA2|Murió Lee Majors, el actor de El hombre nuclear, a los 87 años
-DETALLE2|La noticia fue confirmada a medios estadounidenses por su esposa; una de sus últimas apariciones en pantalla fue en una película de Ryan Gosling inspirada en uno de sus éxitos
+NOTICIA2|La propuesta de Arthur Brooks, experto de Harvard, para disfrutar la segunda mitad de la vida
+DETALLE2|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
 FUENTE2|La Nacion
-NOTICIA3|Luciano Nakis es el nuevo presidente de Independiente: se impuso a Gastón Gaudio en una reñi...
-DETALLE3|El dirigente que se hizo conocido por secarle la nuca a Claudio “Chiqui” Tapia gobernará el club hasta fines de 2030; hubo 62.698 socios habilitados y votaron más de 24.000 socios
+NOTICIA3|Javier Milei en la cumbre del G20 EN VIVO: el Presidente llegó a Miami con una agenda de sei...
+DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Javier Milei en la cumbre del G20 EN VIVO: el Presidente llegó a Miami con una agenda de sei...
-DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA4|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE4|La divisa oficial cerró el viernes pasado a $1655 para la venta; en tanto, el dólar blue lo hizo a $1680 para la misma operación.
 FUENTE4|La Nacion
-NOTICIA5|Ferrari anunció la renuncia de Fred Vasseur como jefe de equipo de Fórmula 1
-DETALLE5|El director francés estaba al frente del equipo desde 2023; “Me llevaré esta experiencia conmigo y le deseo a la escudería lo mejor para el futuro”, dijo
+NOTICIA5|Byron Donalds, sucesor de Ron DeSantis en Florida: “Nuestro criterio será la inmigración leg...
+DETALLE5|El gobernador electo planteó esa pauta durante la campaña 2026; quiere ampliar E-Verify y exige a las ciudades que cooperen con las autoridades federales
 FUENTE5|La Nacion
-NOTICIA6|Fecha de cobro de Anses: el calendario de pagos para este lunes 14 de diciembre
-DETALLE6|El organismo previsional continúa con el cronograma de pagos de jubilaciones mínimas y AUH, entre otras asignaciones sociales
+NOTICIA6|Te regalaron un celular nuevo: los siete pasos para configurarlo y pasar todo desde el viejo
+DETALLE6|Antes de empezar a usarlo, conviene preparar el equipo anterior, transferir los datos y revisar las copias de seguridad necesarias
 FUENTE6|La Nacion
-NOTICIA7|Cuáles son los signos del Zodíaco menos meticulosos y qué tienen todos ellos en común
-DETALLE7|Algunas personas suelen detectar aspectos que otros pasan por alto; tienen capacidad de planificación e interés por mantener el control
+NOTICIA7|La Universidad de Chile de Fernando Gago venció a Colo Colo por penales y se consagró campeó...
+DETALLE7|Fue el tercer título de la corta carrera como DT del exvolante, que no se consagraba hace casi cuatro años; “Las finales se ganan”, sentenció
 FUENTE7|La Nacion
-NOTICIA8|Un viajero prueba The Residence, la suite de avión que cuesta 20.000 euros: "Tengo mi propia...
-DETALLE8|La exclusiva propuesta de Etihad Airways ofrece dormitorio, baño privado y ducha a bordo de un Airbus A380.El pasajero registró su experiencia durante un vuelo entre Abu Dabi y París, con servicio personalizado y comodidades de lujo.
-FUENTE8|Clarin
-NOTICIA9|EN VIVO: Cumbre del G20 en Miami
-DETALLE9|El encuentro, instalado en el complejo National Doral bajo un amplio despliegue de seguridad, abordará las disputas comerciales, la invasión de Ucrania, la seguridad energética y la situación en Medio Oriente
-FUENTE9|Infobae Mundo
-NOTICIA10|Ethereum hoy: cotización y precio del ETH este lunes 14 de diciembre de 2026
-DETALLE10|El valor actualizado de la segunda criptomoneda más importante por capitalización.Origen e historia de Ethereum.
-FUENTE10|Clarin
-NOTICIA11|Te regalaron un celular nuevo: los siete pasos para configurarlo y pasar todo desde el viejo
-DETALLE11|Antes de empezar a usarlo, conviene preparar el equipo anterior, transferir los datos y revisar las copias de seguridad necesarias
+NOTICIA8|El ICE detuvo a más de 53.000 mexicanos en operativos migratorios, pero el 65% no tiene ante...
+DETALLE8|El ICE registró 53.543 detenciones de nacidos en México entre 2025 y 2026; el 65% sin condenas penales. Qué muestran los datos y cuántos casos esperan en cortes.
+FUENTE8|La Nacion
+NOTICIA9|El Gobierno implementó un protocolo sobre cómo debe actuar la PSA ante personas con discapac...
+DETALLE9|Las autoridades aeroportuarias establecieron nuevas pautas para mantener un “trato adecuado, respetuoso y accesible”; se publicó este lunes en el Boletín Oficial
+FUENTE9|La Nacion
+NOTICIA10|La Unión Europea considera que la ausencia de Zelensky en la cumbre del G20 ignora el alcanc...
+DETALLE10|Kaja Kallas advirtió que el conflicto armado iniciado por Moscú repercute en la alimentación y la estabilidad internacional, por lo cual el mandatario debió acudir a la cumbre de líderes en Florida
+FUENTE10|Infobae Mundo
+NOTICIA11|Bernardo Stamateas, psicólogo: “Nuestro carácter es una riqueza capaz de permitirnos vivir e...
+DETALLE11|El reconocido escritor presentó un nuevo libro donde destaca qué significa tener carácter y por qué es tan importante
 FUENTE11|La Nacion
-NOTICIA12|Hay alerta naranja y amarilla por tormentas para este lunes 14 de diciembre: las provincias ...
-DETALLE12|El Servicio Meteorológico Nacional informó que se esperan lluvias en varias provincias del país; en la ciudad de Buenos Aires, la máxima alcanzará los 28 grados
-FUENTE12|La Nacion
-NOTICIA13|San Juan de la Cruz: cuál es su historia y qué oración rezar para pedir su ayuda
-DETALLE13|Su obra continúa siendo una referencia para quienes estudian la poesía vinculada con la experiencia de fe y la búsqueda espiritual
+NOTICIA12|EN VIVO Cumbre del G20 en Miami: la agenda de la jornada inicial y los primeros encuentros b...
+DETALLE12|El encuentro, instalado en el complejo National Doral bajo un amplio despliegue de seguridad, abordará las disputas comerciales, la invasión de Ucrania, la seguridad energética y la situación en Medio Oriente
+FUENTE12|Infobae Mundo
+NOTICIA13|Tiziano, el hijo de Valeria Mazza y Alejandro Gravier, terminó la universidad y sus padres n...
+DETALLE13|Esta semana el joven deportista de 24 años finalizó la Licenciatura en Negocios Digitales y su familia celebró a su lado
 FUENTE13|La Nacion
-NOTICIA14|Real hoy: precio y a cuánto cotiza este lunes 14 de diciembre de 2026
-DETALLE14|Conocé la variación del real para la compra y venta.La cotización de la divisa de Brasil según el Banco Nación.
-FUENTE14|Clarin
-NOTICIA15|Euro hoy: precio y a cuánto cotiza este lunes 14 de diciembre de 2026
-DETALLE15|Mirá la cotización para la compra y venta del euro oficial.Todas las variaciones y la referencia del Banco Nación.
-FUENTE15|Clarin
-NOTICIA16|Efemérides del 14 de diciembre: ¿qué pasó un día como hoy?
-DETALLE16|La jornada incluye el Día del Mono, entre otros eventos asociados a la fecha
+NOTICIA14|River postítulo: el alivio para la dirigencia, la AFA y la continuidad del contemporizador P...
+DETALLE14|La obtención del Clausura descomprimió las tensiones acumuladas en todo el año; la hora triunfal corrió el velo de varias situaciones
+FUENTE14|La Nacion
+NOTICIA15|Gabriel Milito, entre las críticas en México y la posibilidad de volver a Independiente: qué...
+DETALLE15|El entrenador argentino cayó por penales ante Cruz Azul y no pudo cortar una sequía de nueve años sin títulos del Guadalajara
+FUENTE15|La Nacion
+NOTICIA16|Resultados del Quini 6 del domingo 13 de diciembre: cuáles fueron los números de la suerte e...
+DETALLE16|El primer premio de la modalidad tradicional quedó vacante; hubo 26 ganadores en “Siempre Sale”; a continuación, los números sorteados
 FUENTE16|La Nacion
-NOTICIA17|Bitcoin hoy: cotización y precio del BTC este lunes 14 de diciembre de 2026
-DETALLE17|El valor actualizado del Bitcoin y la comparación con la jornada previa.Las claves para entender la volatilidad de la principal criptomoneda en el mercado.
-FUENTE17|Clarin
-NOTICIA18|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE18|La divisa oficial cerró el viernes pasado a $1655 para la venta; en tanto, el dólar blue lo hizo a $1680 para la misma operación.
+NOTICIA17|Carlos Gutiérrez, veterinario: “Cuando un gato se acerca con la cola levantada, eso es un si...
+DETALLE17|A través de pequeños gestos cotidianos, los felinos transmiten mensajes que muchas veces pasan desapercibidos para sus dueños
+FUENTE17|La Nacion
+NOTICIA18|Regina Otero, centenaria de 109 años: “No sé cuál es el secreto de vivir tanto, pero creo qu...
+DETALLE18|Regina Otero, de 109 años, comparte su historia de longevidad tras ser reconocida como la persona más longeva de su centro y reflexiona sobre los hábitos que marcaron su vida
 FUENTE18|La Nacion
-NOTICIA19|En Miami, Milei busca reforzar su alineamiento con Trump y expone en la cumbre del G20
-DETALLE19|El Presidente, acompañado por el canciller Quirno y el ministro Luis Caputo, busca nuevas señales de respaldo de la Casa Blanca; disertará en distintas sesiones y tendrá espacio para reuniones bilaterales y encuentros informales
+NOTICIA19|La construcción de un frente opositor a Macri en la Ciudad agita las internas del PJ, la UCR...
+DETALLE19|Aún sin candidato, el peronismo se divide entre los simpatizantes y los críticos de Larreta, mientras que algunos sectores del radicalismo y aliados Carrió se mantienen cerca de Pro y La Libertad Avanza
 FUENTE19|La Nacion
-NOTICIA20|El gobierno de Gadi Eisenkot ordenó investigar el ataque terrorista de Hamas contra Israel e...
-DETALLE20|Más de tres años después de que el grupo armado matara a más de mil personas y secuestrara a más de 200 en suelo israelí, el nuevo gabinete de gobierno aprobó por unanimidad la creación de una comisión estatal independiente para examinar lo ocurrido
-FUENTE20|Infobae Mundo
+NOTICIA20|Papá Noel recorrerá Palermo en su trineo: cuándo será el gran desfile navideño con entrada g...
+DETALLE20|El espectáculo se realizará en Palermo y contará con carrozas, música en vivo, artistas y personajes navideños.La propuesta está organizada por Alparamis junto con el Gobierno porteño.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
