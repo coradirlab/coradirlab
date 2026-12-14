@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|18.6 C - Mayormente despejado - Viento 7.9 km/h E
-ACTUALIZADO|2026-12-14 15:27:05
+CLIMA|18.5 C - Despejado - Viento 9.2 km/h E
+ACTUALIZADO|2026-12-14 16:01:26
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Estanislao Bachrach explicó qué significa conocerse a uno mismo y por qué implica pasar del ...
-DETALLE1|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre su desarrollo personal y los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
+NOTICIA1|Despedida de Tevez en la Bombonera: ¿hay entradas?
+DETALLE1|Los tickets se venden a través de una plataforma digital especial y los precios inician en $130.000
 FUENTE1|La Nacion
-NOTICIA2|Artemis II: Reid Wiseman habló sobre el futuro de la NASA y las próximas exploraciones
-DETALLE2|Tras su regreso a la Tierra, Donald Trump le entregó a cada tripulante una medalla Medalla de Honor Espacial del Congreso, durante una ceremonia en el Centro Espacial Jonhson de Houston
+NOTICIA2|El parte médico del niño baleado en la cabeza: “El paciente no presenta reflejos ni signos d...
+DETALLE2|Ramiro Sosa, la víctima de diez años, quedó en medio de un tiroteo en San Fernando; convocan a una marcha para pedir Justicia
 FUENTE2|La Nacion
-NOTICIA3|Pilar Sordo y una clave para fortalecer la estabilidad emocional y lograr un mayor equilibrio
-DETALLE3|En una entrevista con LA NACION, la especialista analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE3|La divisa oficial cotiza a $1655 para la venta; en tanto, el dólar blue se ubica en $1700 para la misma operación.
 FUENTE3|La Nacion
-NOTICIA4|Dónde viven las personas más longevas del mundo: cinco lugares y sus secretos
-DETALLE4|Jorge Tartaglione, médico cardiólogo, explicó en LN+ cómo llegar a una vejez saludable; profundizó en la importancia de mantener la mente positiva y acerca de cómo impacta el entorno
-FUENTE4|La Nacion
-NOTICIA5|La propuesta de Arthur Brooks, experto de Harvard, para disfrutar la segunda mitad de la vida
-DETALLE5|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
+NOTICIA4|Di Carlo sacó pecho por River campeón y lo comparó con los tres títulos de Boca: "El Clausur...
+DETALLE4|El mandatario valoró el rendimiento del plantel durante 2026 tras haber disputado dos finales en la temporada.Por otro lado, respaldó la estructura profesional encabezada por el director deportivo Pablo Longoria y destacó la importancia del área de scouting.
+FUENTE4|Clarin
+NOTICIA5|En otra señal confrontativa con Milei, Lula invitó a Cristina Kirchner a la asunción de su n...
+DETALLE5|La expresidenta no podrá asistir porque está detenida y no tendrá autorización de la Justicia; el presidente de Brasil sigue sin invitar oficialmente a su actual par argentino
 FUENTE5|La Nacion
-NOTICIA6|Una fábrica de cuerdas del siglo XVII, un bombardeo alemán en 1940 y cuatro años de reconstr...
-DETALLE6|Johannes Hendrik van den Broek y Jaap Bakema diseñaron un paseo comercial de 510 metros sobre el terreno arrasado por los bombardeos. El proyecto marcó un antes y un después en el urbanismo europeo de posguerra
-FUENTE6|Infobae Mundo
-NOTICIA7|El parte médico del niño baleado en la cabeza: “El paciente no presenta reflejos ni signos d...
-DETALLE7|Ramiro, la víctima de diez años, quedó en medio de un tiroteo en San Fernando; convocan a una marcha para pedir Justicia
+NOTICIA6|Poesía japonesa: el desquite del sake
+DETALLE6|Una valiosa antología del poeta viajero y bebedor Wakayama Bokusui.
+FUENTE6|Clarin
+NOTICIA7|Antonela Roccuzzo compartió un video “bien argento” en las redes y dio indicios de que ya es...
+DETALLE7|La influencer y empresaria compartió un clásico porteño y revolucionó a sus seguidores; la gran pregunta es si ya está en Buenos Aires junto a Messi para presenciar el casamiento de Tini Stoessel y Rodrigo De Paul
 FUENTE7|La Nacion
-NOTICIA8|EN VIVO Los líderes del G20 hablan en la primera sesión de la cumbre en Miami
-DETALLE8|El encuentro, instalado en el complejo National Doral bajo un amplio despliegue de seguridad, abordará las disputas comerciales, la invasión de Ucrania, la seguridad energética y la situación en Medio Oriente
-FUENTE8|Infobae Mundo
-NOTICIA9|“No sentía alegría por estar viva”: fue la única sobreviviente a un choque de aviones y sopo...
-DETALLE9|El 24 agosto de 1981, un avión militar chocó con un vuelo civil en el aire; la tripulación y todos los pasajeros murieron, menos Larisa Savitskaya, de 20 años
+NOTICIA8|Megacompra de tierras: un importante grupo mendocino y el empresario Martín Varsavsky se que...
+DETALLE8|La familia Barbera y Varsavsky adquirieron la sociedad propietaria de El Sosneado; evalúan proyectos agropecuarios, energéticos y turísticos; no trascendió el monto de la operación
+FUENTE8|La Nacion
+NOTICIA9|Video: Asesinan a tiros al influencer mexicano “El Seras” mientras transmitía en vivo
+DETALLE9|En un video de la transmisión se observa a la víctima hablando a ​la cámara y mostrando una ​gorra negra a los espectadores, cuando repentinamente es abatido a tiros; es el último de varios crímenes similares
 FUENTE9|La Nacion
-NOTICIA10|Javier Milei en la cumbre del G20 EN VIVO: el Presidente llegó a Miami con una agenda de sei...
-DETALLE10|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE10|La Nacion
-NOTICIA11|La SIDE anunció el desplazamiento de 103 agentes
-DETALLE11|El Gobierno comunicó las bajas y dio por terminado el proceso de reestructuración que comenzó en 2025
+NOTICIA10|Quiniela de la Provincia: resultado del sorteo de la Matutina de hoy, lunes 14 de diciembre
+DETALLE10|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
+FUENTE10|Clarin
+NOTICIA11|Javier Milei en la cumbre del G20 EN VIVO: el Presidente llegó a Miami con una agenda de sei...
+DETALLE11|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE11|La Nacion
-NOTICIA12|María Luisa, catedrática de 100 años: “El vino me ayudó a llegar hasta aquí”
-DETALLE12|La catedrática española ganó repercusión en los medios de su país por enumerar los pasos que, según ella, le permitieron alcanzar el centenario de vida y poder aún gozar de buena salud
+NOTICIA12|Papá Noel, sos nuestra última opción
+DETALLE12|
 FUENTE12|La Nacion
-NOTICIA13|La Corte Suprema deberá definir el futuro de un integrante del Tribunal Superior de Santa Cr...
-DETALLE13|Por mayoría, el máximo tribunal provincial concedió los recursos que objetaron el nombramiento de Fernando Basanta, exmilitante de La Cámpora
+NOTICIA13|Se conocieron quiénes son los diseñadores que vestirán a los hijos de Rodrigo De Paul para e...
+DETALLE13|En Sálvese quien pueda revelaron que Francesca y Bautista llevarán looks de dos reconocidas casas de moda y que su padre los estaría acompañando en las pruebas finales; los detalles en la nota
 FUENTE13|La Nacion
-NOTICIA14|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE14|La divisa oficial cotiza a $1655 para la venta; en tanto, el dólar blue se ubica en $1700 para la misma operación.
+NOTICIA14|¿De qué vas a vivir cuando dejes de trabajar? Cómo planificar la jubilación a cualquier edad
+DETALLE14|Para acceder a una jubilación se necesitan 30 años de aportes y 60 o 65 años de edad; solo cerca del 25% se jubila con esas reglas; por qué conviene complementar el haber con ahorro propio y cuándo empezar
 FUENTE14|La Nacion
-NOTICIA15|Hallan el primer pulpo de aguas profundas con dos brazos reproductores: “Un evento bastante ...
-DETALLE15|Científicos españoles descubrieron una especie de cefalópodo con una mutación poco usual; según los expertos este caso es único y se diferencia de los 18 ejemplares con características similares antes registrados
+NOTICIA15|Dakota Johnson, sobre Antonio Banderas: “Quiso a mi madre, a mí y a mis hermanos con tanta f...
+DETALLE15|La actriz de 37 años expresó en varias ocasiones su amor hacia el intérprete español, quien estuvo en pareja con su madre durante dos décadas; los detalles en la nota
 FUENTE15|La Nacion
-NOTICIA16|El hallazgo cerca de Bagdad que ayuda a reconstruir una ciudad de hace 3.800 años
-DETALLE16|Los arqueólogos de Tell Muhammad encontraron una tablilla con un préstamo de cebada y cerveza. También documentaron defensas urbanas y la canaleta que llevaba agua de lluvia hacia la cisterna del asentamiento.
-FUENTE16|Infobae Mundo
-NOTICIA17|La reflexión de Marian Rojas Estapé, psiquiatra, sobre cómo mejorar los vínculos
-DETALLE17|La especialista advirtió sobre las consecuencias de vivir acelerados y consumir contenidos sin detenerse a reflexionar; además, señaló que el desarrollo exterior de la sociedad no estuvo acompañado por una mayor atención a las emociones
+NOTICIA16|Calendario mensual 2027 para imprimir en la Argentina
+DETALLE16|La alternativa de contar con todos los meses en papel permite anotar fechas y eventos importantes y visualizarlos rápidamente; los detalles en la nota
+FUENTE16|La Nacion
+NOTICIA17|María Luisa, catedrática de 100 años: “El vino me ayudó a llegar hasta aquí”
+DETALLE17|La catedrática española ganó repercusión en los medios de su país por enumerar los pasos que, según ella, le permitieron alcanzar el centenario de vida y poder aún gozar de buena salud; los detalles en la nota
 FUENTE17|La Nacion
-NOTICIA18|El casamiento de Tini Stoessel y Rodrigo De Paul: los invitados famosos, la duda de Lali y e...
-DETALLE18|Tras la ruptura con sus padres, la artista y el futbolista sellarán su amor con una mega celebración
+NOTICIA18|Las predicciones de Jimena La Torre: conocé tu horóscopo para la semana del 13 al 19 de dici...
+DETALLE18|Descubrí las claves de lo que le depara a los diferentes signos del Zodíaco para estos siete días; cuál es la carta de la suerte de cada uno de ellos; los detalles en la nota
 FUENTE18|La Nacion
-NOTICIA19|Lavrov quedó fuera de la foto oficial del G20 en Miami mientras Putin participó por videocon...
-DETALLE19|El ministro de Exteriores ruso encabeza la delegación de Moscú en la cumbre que Trump organiza en su club de golf. Los líderes europeos habían avisado que no posarían a su lado, como ya ocurrió en octubre en la reunión de cancilleres de Atlanta
-FUENTE19|Infobae Mundo
-NOTICIA20|Los astros se conjugaron un día como hoy cuando nacía Xul Solar, un artista que no dejó rinc...
-DETALLE20|Pintura, imaginación, astros y amigos confluyen en esta semblanza a modo de homenaje a un personaje de la cultura argentina
+NOTICIA19|Quini 6 de Navidad sortea 3 millones de dólares libres de impuestos: cuándo es, cómo se part...
+DETALLE19|La Lotería de Santa Fe asegura un premio millonario en la modalidad Siempre Sale del domingo 20 de diciembre; la apuesta cuesta $8000 y el monto se paga en pesos; los detalles en la nota
+FUENTE19|La Nacion
+NOTICIA20|Aguinaldo 2026: la fecha de cobro para los trabajadores en diciembre
+DETALLE20|Este monto adicional se paga a mediados de mes; así se puede calcular con exactitud, según el tiempo trabajado; los detalles en la nota
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
