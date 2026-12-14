@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|13.4 C - Llovizna - Viento 5.2 km/h SO
-ACTUALIZADO|2026-12-14 01:01:11
+CLIMA|13.2 C - Llovizna - Viento 3.5 km/h O
+ACTUALIZADO|2026-12-14 02:01:15
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Luciano Nakis es el nuevo presidente de Independiente: se impuso a Gastón Gaudio en una reñi...
-DETALLE1|El dirigente que se hizo conocido por secarle la nuca a Claudio “Chiqui” Tapia gobernará el club hasta fines de 2030; hubo 62.698 socios habilitados y votaron más de 24.000 socios
+NOTICIA1|Sergio “Kun” Agüero celebró la victoria de Luciano Nakis y pidió por la unidad en Independie...
+DETALLE1|El exdelantero compartió un mensaje en X donde felicitó al nuevo presidente y resaltó la participación récord en los comicios
 FUENTE1|La Nacion
-NOTICIA2|Claudio Tapia felicitó a Luciano Nakis por su triunfo en las elecciones de Independiente: “T...
-DETALLE2|El presidente de la AFA destacó la victoria en los comicios por la presidencia en el club y definió a su “querido amigo” como “gran dirigente del fútbol argentino”; a él se sumó el apoyo de Kun Agüero y del candidato opositor Enrique Sacco
-FUENTE2|La Nacion
-NOTICIA3|Las pantallas de televisión se despegan de las paredes
-DETALLE3|Los soportes que permiten llevarlas del living al dormitorio transforman la dinámica de muchos hogares, en especial los de los más jóvenes
+NOTICIA2|El jefe militar de Gran Bretaña advirtió que Putin intensificará sus ataques híbridos contra...
+DETALLE2|El Kremlin “probablemente emprenderá actividades ‘por debajo del umbral’ cada vez más agresivas contra los Estados de la OTAN en su intento por debilitarnos y dividirnos”, afirmará el jefe militar británico durante una conferencia prevista para el lunes en Londres
+FUENTE2|Infobae Mundo
+NOTICIA3|Javier Milei en la cumbre del G20 EN VIVO: el Presidente llegó a Miami con una agenda de sei...
+DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Las provincias que más autos eléctricos compran y las razones detrás de ese fenómeno
-DETALLE4|Una sola jurisdicción concretó casi la mitad de los patentamientos de autos 100% eléctricos del país este año; el ranking muestra diferencias entre las provincias y la mirada de un especialista
-FUENTE4|La Nacion
-NOTICIA5|Luces bajas o automáticas: qué sistema de iluminación está permitido en las rutas de cada pr...
-DETALLE5|Aunque las luces diurnas DRL están contempladas en la legislación nacional, su aplicación depende de la adhesión de cada jurisdicción, por lo que las condiciones para circular con este sistema pueden variar según la provincia
-FUENTE5|La Nacion
-NOTICIA6|Las empanadas gourmet marcan tendencia en el verano porteño
-DETALLE6|Lugares clásicos y otros de apertura reciente ponen en valor uno de los platos más consumidos por los argentinos; aquí, opciones para tener en cuenta
+NOTICIA4|Trump afirmó que confía en que Arabia Saudita se sume a los Acuerdos de Abraham y normalice ...
+DETALLE4|Durante un encuentro con representantes saudíes en el complejo Trump National Doral de Miami, sede de la cumbre del G20, el mandatario afirmó: “Estamos haciendo mucho por Riad. Me gustaría que entraran en los Acuerdos. Se lo estamos pidiendo”
+FUENTE4|Infobae Mundo
+NOTICIA5|Kuwait interceptó un ataque del régimen iraní con drones y misiles contra una base militar d...
+DETALLE5|El Estado Mayor del Ejército kuwaití informó sobre el incidente a través de un comunicado en sus redes sociales y aclaró que las explosiones escuchadas en el país correspondían a las maniobras de interceptación de sus sistemas de defensa antiaérea
+FUENTE5|Infobae Mundo
+NOTICIA6|Hay alerta naranja y amarilla por tormentas para este lunes 14 de diciembre: las provincias ...
+DETALLE6|El Servicio Meteorológico Nacional informó que se esperan lluvias en varias provincias; en la ciudad de Buenos Aires la máxima será de 28 grados
 FUENTE6|La Nacion
-NOTICIA7|Las claves para mantener tu casa fresca sin gastar de más este verano
-DETALLE7|Desde la orientación de los ambientes hasta los materiales utilizados en las fachadas, qué estrategias permiten reducir el calor dentro de casa y ahorrar en la factura de luz
+NOTICIA7|Luciano Nakis es el nuevo presidente de Independiente: se impuso a Gastón Gaudio en una reñi...
+DETALLE7|El dirigente que se hizo conocido por secarle la nuca a Claudio “Chiqui” Tapia gobernará el club hasta fines de 2030; hubo 62.698 socios habilitados y votaron más de 24.000 socios
 FUENTE7|La Nacion
-NOTICIA8|Convierten un convento del siglo XV en un hotel cinco estrellas: tiene un spa con paredes de...
-DETALLE8|A orillas del río Loira, un empresario francés impulsó la reconversión de dos antiguos hoteles en un complejo de lujo de 63 habitaciones, con un spa dentro de cuevas centenarias
+NOTICIA8|Claudio Tapia felicitó a Luciano Nakis por su triunfo en las elecciones de Independiente: “T...
+DETALLE8|El presidente de la AFA destacó la victoria en los comicios por la presidencia en el club y definió a su “querido amigo” como “gran dirigente del fútbol argentino”; a él se sumó el apoyo de Kun Agüero y del candidato opositor Enrique Sacco
 FUENTE8|La Nacion
-NOTICIA9|La avenida porteña que sorprende: no tiene casi locales vacíos y la comparan con Broadway
-DETALLE9|La convivencia entre teatros, librerías, pizzerías, cafés y nuevas cadenas muestra que la identidad cultural también debe considerarse al analizar una localización comercial
+NOTICIA9|Las pantallas de televisión se despegan de las paredes
+DETALLE9|Los soportes que permiten llevarlas del living al dormitorio transforman la dinámica de muchos hogares, en especial los de los más jóvenes
 FUENTE9|La Nacion
-NOTICIA10|Nutricionistas alertan por la ola de desinformación en redes
-DETALLE10|Un estudio reveló que casi ocho de cada diez publicaciones sobre alimentación difundidas por influencers contienen información errónea o engañosa
+NOTICIA10|Las provincias que más autos eléctricos compran y las razones detrás de ese fenómeno
+DETALLE10|Una sola jurisdicción concretó casi la mitad de los patentamientos de autos 100% eléctricos del país este año; el ranking muestra diferencias entre las provincias y la mirada de un especialista
 FUENTE10|La Nacion
-NOTICIA11|El pueblo de los esteros del Iberá con altares domésticos y dos niños célebres muertos en un...
-DETALLE11|En el centro de Corrientes, junto al humedal más grande de nuestro país, repasa el paso de Manuel Belgrano
+NOTICIA11|Luces bajas o automáticas: qué sistema de iluminación está permitido en las rutas de cada pr...
+DETALLE11|Aunque las luces diurnas DRL están contempladas en la legislación nacional, su aplicación depende de la adhesión de cada jurisdicción, por lo que las condiciones para circular con este sistema pueden variar según la provincia
 FUENTE11|La Nacion
-NOTICIA12|La universidad pública debe ser la primera en rendir cuentas
-DETALLE12|El debate sobre el presupuesto de la enseñanza superior no debe obviar otra discusión, como la necesidad de una rigurosa auditoría del gasto universitario
+NOTICIA12|Las empanadas gourmet marcan tendencia en el verano porteño
+DETALLE12|Lugares clásicos y otros de apertura reciente ponen en valor uno de los platos más consumidos por los argentinos; aquí, opciones para tener en cuenta
 FUENTE12|La Nacion
-NOTICIA13|Cartas de lectores: Medidas de gobierno, libertad académica, la pobreza
-DETALLE13|
+NOTICIA13|Las claves para mantener tu casa fresca sin gastar de más este verano
+DETALLE13|Desde la orientación de los ambientes hasta los materiales utilizados en las fachadas, qué estrategias permiten reducir el calor dentro de casa y ahorrar en la factura de luz
 FUENTE13|La Nacion
-NOTICIA14|Inadmisibles fábricas de desnudos
-DETALLE14|
+NOTICIA14|Convierten un convento del siglo XV en un hotel cinco estrellas: tiene un spa con paredes de...
+DETALLE14|A orillas del río Loira, un empresario francés impulsó la reconversión de dos antiguos hoteles en un complejo de lujo de 63 habitaciones, con un spa dentro de cuevas centenarias
 FUENTE14|La Nacion
-NOTICIA15|La Corte Suprema y la Ley de Modernización Laboral
-DETALLE15|Dos fallos del máximo tribunal muestran que se comenzó a decidir conforme a la letra de la norma aprobada a comienzos de 2026, pues “las nuevas realidades tecnológicas, productivas y organizativas” requieren un enfoque diferente
-FUENTE15|La Nacion
-NOTICIA16|Patricia Bullrich advirtió: “Hay que atender mucho el metro cuadrado”
-DETALLE16|La jefa del bloque oficialista en el Senado destacó la importancia de escuchar a la sociedad; también analizó el reordenamiento del kirchnerismo de la mano de Sergio Massa, Axel Kicillof, Cristina Kirchner, y los comicios en Independiente
+NOTICIA15|Misiones: encontraron a un hombre con una menor en un descampado, lo golpearon y lo entregar...
+DETALLE15|Un grupo buscó e increpó al acusado tras hallarlo con una nena.La madre de la niña relató que el hombre era conocido en la zona.
+FUENTE15|Clarin
+NOTICIA16|La avenida porteña que sorprende: no tiene casi locales vacíos y la comparan con Broadway
+DETALLE16|La convivencia entre teatros, librerías, pizzerías, cafés y nuevas cadenas muestra que la identidad cultural también debe considerarse al analizar una localización comercial
 FUENTE16|La Nacion
-NOTICIA17|El costo ambiental de la revolución digital
-DETALLE17|Es necesario que los Estados establezcan reglas claras para la protección del medio ambiente antes de que se vean comprometidos recursos cuya escasez ya empieza a sentirse en el mundo
-FUENTE17|La Nacion
-NOTICIA18|Empieza hoy a funcionar el trambús, que busca reducir tiempos de viaje entre el norte y el s...
-DETALLE18|Desde las 8, conectará Nueva Pompeya con Palermo; su flota eléctrica atravesará ocho barrios; cambios en la circulación de calles y algunas quejas
+NOTICIA17|Atacan buque cisterna en el estrecho de Ormuz, dice agencia marítima
+DETALLE17|Un navío cisterna fue impactado por un proyectil cerca de Omán, iniciando un incendio sin dejar víctimas, según la agencia marítima británica.El incidente ocurre en el contexto de tensiones en Oriente Medio, donde Teherán busca controlar el tráfico en el estrecho estratégico.
+FUENTE17|Clarin
+NOTICIA18|Nutricionistas alertan por la ola de desinformación en redes
+DETALLE18|Un estudio reveló que casi ocho de cada diez publicaciones sobre alimentación difundidas por influencers contienen información errónea o engañosa
 FUENTE18|La Nacion
-NOTICIA19|La cocina de las noticias y el impacto de la inteligencia artificial
-DETALLE19|Una recorrida por el camino menos visible del periodismo de investigación y los interrogantes sobre su futuro
-FUENTE19|La Nacion
-NOTICIA20|Bullrich y Santilli: de la cooperación mutua a la desconfianza, el trasfondo de una nueva pu...
-DETALLE20|El acuerdo con las universidades que buscó capitalizar la senadora volvió a poner de manifiesto las diferencias con el ministro; desde el Gobierno minimizaron sus gestiones
+NOTICIA19|Wembanyama anota 46 y 15 rebotes y Spurs remontan para vencer 111-106 a Clippers
+DETALLE19|El equipo texano logró una remontada épica ante el conjunto angelino, liderados por un destacado desempeño del joven talento francés.El novato Gillespie fue clave en la segunda mitad, contribuyendo con triples y robos en un partido marcado por la ausencia de Fox.
+FUENTE19|Clarin
+NOTICIA20|El pueblo de los esteros del Iberá con altares domésticos y dos niños célebres muertos en un...
+DETALLE20|En el centro de Corrientes, junto al humedal más grande de nuestro país, repasa el paso de Manuel Belgrano
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
