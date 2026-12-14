@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.6 C - Llovizna - Viento 18.9 km/h S
-ACTUALIZADO|2026-12-14 08:40:19
+CLIMA|16.9 C - Llovizna - Viento 18.4 km/h S
+ACTUALIZADO|2026-12-14 09:01:19
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Dónde viven las personas más longevas del mundo: cinco lugares y sus secretos
-DETALLE1|Jorge Tartaglione, médico cardiólogo, explicó en LN+ cómo llegar a una vejez saludable; profundizó en la importancia de mantener la mente positiva y acerca de cómo impacta el entorno
+NOTICIA1|Un imperio a los 44 años: empezó con cuatro empleados, compró campos, camiones e hizo un nov...
+DETALLE1|En Entre Ríos, Aldo Colpo tiene forestación, ganadería, un aserradero con tecnología de punta y realizó una urbanización
 FUENTE1|La Nacion
-NOTICIA2|La propuesta de Arthur Brooks, experto de Harvard, para disfrutar la segunda mitad de la vida
-DETALLE2|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
+NOTICIA2|La Liga Profesional dio a conocer por cuánto estaba adelantado Enzo Copetti en el gol anulad...
+DETALLE2|La organización publicó una nota en la que ofreció el detalle de esa controvertida jugada
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei en la cumbre del G20 EN VIVO: el Presidente llegó a Miami con una agenda de sei...
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE3|La divisa oficial cerró el viernes pasado a $1655 para la venta; en tanto, el dólar blue lo hizo a $1680 para la misma operación.
 FUENTE3|La Nacion
-NOTICIA4|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE4|La divisa oficial cerró el viernes pasado a $1655 para la venta; en tanto, el dólar blue lo hizo a $1680 para la misma operación.
+NOTICIA4|Falta de tiempo: ¿por qué sentimos que nunca nos alcanza?
+DETALLE4|Si bien la tecnología ofrece agendas más livianas, como terapia sin salir de casa, clases virtuales y trámites resueltos en minutos, nuevas exigencias ocupan las horas libres; especialistas explican qué hacer para evitar vivir corriendo y ganar minutos de disfrute
 FUENTE4|La Nacion
-NOTICIA5|Byron Donalds, sucesor de Ron DeSantis en Florida: “Nuestro criterio será la inmigración leg...
-DETALLE5|El gobernador electo planteó esa pauta durante la campaña 2026; quiere ampliar E-Verify y exige a las ciudades que cooperen con las autoridades federales
+NOTICIA5|Qué es el kho kho: el milenario deporte de la India que se parece al juego de la mancha
+DETALLE5|De incipiente crecimiento en el país, esta disciplina que enfrenta dos equipos, se destaca por sus beneficios cardiovasculares, el trabajo de coordinación motriz y potencia muscular
 FUENTE5|La Nacion
-NOTICIA6|Te regalaron un celular nuevo: los siete pasos para configurarlo y pasar todo desde el viejo
-DETALLE6|Antes de empezar a usarlo, conviene preparar el equipo anterior, transferir los datos y revisar las copias de seguridad necesarias
+NOTICIA6|Horóscopo: cómo será tu semana del 13 al 19 de diciembre de 2026
+DETALLE6|Las predicciones de Kirón sobre el amor, el dinero y la suerte
 FUENTE6|La Nacion
-NOTICIA7|La Universidad de Chile de Fernando Gago venció a Colo Colo por penales y se consagró campeó...
-DETALLE7|Fue el tercer título de la corta carrera como DT del exvolante, que no se consagraba hace casi cuatro años; “Las finales se ganan”, sentenció
-FUENTE7|La Nacion
-NOTICIA8|El ICE detuvo a más de 53.000 mexicanos en operativos migratorios, pero el 65% no tiene ante...
-DETALLE8|El ICE registró 53.543 detenciones de nacidos en México entre 2025 y 2026; el 65% sin condenas penales. Qué muestran los datos y cuántos casos esperan en cortes.
+NOTICIA7|EN VIVO Cumbre del G20 en Miami: la agenda de la jornada inicial y los primeros encuentros b...
+DETALLE7|El encuentro, instalado en el complejo National Doral bajo un amplio despliegue de seguridad, abordará las disputas comerciales, la invasión de Ucrania, la seguridad energética y la situación en Medio Oriente
+FUENTE7|Infobae Mundo
+NOTICIA8|Con playas de película: Curazao, un lugar que se siente europeo en pleno Caribe
+DETALLE8|Todo lo que hay que saber para no perderse nada de este destino parte de las Antillas holandesas, único por su herencia, aguas soñadas y una identidad que enamora
 FUENTE8|La Nacion
-NOTICIA9|El Gobierno implementó un protocolo sobre cómo debe actuar la PSA ante personas con discapac...
-DETALLE9|Las autoridades aeroportuarias establecieron nuevas pautas para mantener un “trato adecuado, respetuoso y accesible”; se publicó este lunes en el Boletín Oficial
+NOTICIA9|Aguinaldo 2026: la fecha de cobro para los trabajadores en diciembre
+DETALLE9|Este monto adicional se paga a mediados de mes; así se puede calcular con exactitud, según el tiempo trabajado
 FUENTE9|La Nacion
-NOTICIA10|La Unión Europea considera que la ausencia de Zelensky en la cumbre del G20 ignora el alcanc...
-DETALLE10|Kaja Kallas advirtió que el conflicto armado iniciado por Moscú repercute en la alimentación y la estabilidad internacional, por lo cual el mandatario debió acudir a la cumbre de líderes en Florida
-FUENTE10|Infobae Mundo
-NOTICIA11|Bernardo Stamateas, psicólogo: “Nuestro carácter es una riqueza capaz de permitirnos vivir e...
-DETALLE11|El reconocido escritor presentó un nuevo libro donde destaca qué significa tener carácter y por qué es tan importante
+NOTICIA10|Vietnam firma acuerdos con empresas de EE. UU. y busca un pacto comercial con Washington
+DETALLE10|Vietnam acuerda compra de aviones Boeing y construcción de Torre Trump en Hanói, fortaleciendo lazos comerciales con EE.UU.El presidente vietnamita destaca a EE.UU. como socio clave, impulsando inversiones en sectores como tecnología y aviación.
+FUENTE10|Clarin
+NOTICIA11|Qué podemos aprender de El Principito sobre el manejo de las emociones
+DETALLE11|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE11|La Nacion
-NOTICIA12|EN VIVO Cumbre del G20 en Miami: la agenda de la jornada inicial y los primeros encuentros b...
-DETALLE12|El encuentro, instalado en el complejo National Doral bajo un amplio despliegue de seguridad, abordará las disputas comerciales, la invasión de Ucrania, la seguridad energética y la situación en Medio Oriente
-FUENTE12|Infobae Mundo
-NOTICIA13|Tiziano, el hijo de Valeria Mazza y Alejandro Gravier, terminó la universidad y sus padres n...
-DETALLE13|Esta semana el joven deportista de 24 años finalizó la Licenciatura en Negocios Digitales y su familia celebró a su lado
+NOTICIA12|Darío Sztajnszrajber y una pregunta clave: por qué no todo tiene que tener una utilidad
+DETALLE12|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+FUENTE12|La Nacion
+NOTICIA13|Estanislao Bachrach explicó qué significa conocerse a uno mismo y por qué implica pasar del ...
+DETALLE13|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre su desarrollo personal y los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
 FUENTE13|La Nacion
-NOTICIA14|River postítulo: el alivio para la dirigencia, la AFA y la continuidad del contemporizador P...
-DETALLE14|La obtención del Clausura descomprimió las tensiones acumuladas en todo el año; la hora triunfal corrió el velo de varias situaciones
+NOTICIA14|Artemis II: Reid Wiseman habló sobre el futuro de la NASA y las próximas exploraciones
+DETALLE14|Tras su regreso a la Tierra, Donald Trump le entregó a cada tripulante una medalla Medalla de Honor Espacial del Congreso, durante una ceremonia en el Centro Espacial Jonhson de Houston
 FUENTE14|La Nacion
-NOTICIA15|Gabriel Milito, entre las críticas en México y la posibilidad de volver a Independiente: qué...
-DETALLE15|El entrenador argentino cayó por penales ante Cruz Azul y no pudo cortar una sequía de nueve años sin títulos del Guadalajara
+NOTICIA15|Pilar Sordo y una clave para fortalecer la estabilidad emocional y lograr un mayor equilibrio
+DETALLE15|En una entrevista con LA NACION, la especialista analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE15|La Nacion
-NOTICIA16|Resultados del Quini 6 del domingo 13 de diciembre: cuáles fueron los números de la suerte e...
-DETALLE16|El primer premio de la modalidad tradicional quedó vacante; hubo 26 ganadores en “Siempre Sale”; a continuación, los números sorteados
+NOTICIA16|Dónde viven las personas más longevas del mundo: cinco lugares y sus secretos
+DETALLE16|Jorge Tartaglione, médico cardiólogo, explicó en LN+ cómo llegar a una vejez saludable; profundizó en la importancia de mantener la mente positiva y acerca de cómo impacta el entorno
 FUENTE16|La Nacion
-NOTICIA17|Carlos Gutiérrez, veterinario: “Cuando un gato se acerca con la cola levantada, eso es un si...
-DETALLE17|A través de pequeños gestos cotidianos, los felinos transmiten mensajes que muchas veces pasan desapercibidos para sus dueños
+NOTICIA17|La propuesta de Arthur Brooks, experto de Harvard, para disfrutar la segunda mitad de la vida
+DETALLE17|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
 FUENTE17|La Nacion
-NOTICIA18|Regina Otero, centenaria de 109 años: “No sé cuál es el secreto de vivir tanto, pero creo qu...
-DETALLE18|Regina Otero, de 109 años, comparte su historia de longevidad tras ser reconocida como la persona más longeva de su centro y reflexiona sobre los hábitos que marcaron su vida
+NOTICIA18|Javier Milei en la cumbre del G20 EN VIVO: el Presidente llegó a Miami con una agenda de sei...
+DETALLE18|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE18|La Nacion
-NOTICIA19|La construcción de un frente opositor a Macri en la Ciudad agita las internas del PJ, la UCR...
-DETALLE19|Aún sin candidato, el peronismo se divide entre los simpatizantes y los críticos de Larreta, mientras que algunos sectores del radicalismo y aliados Carrió se mantienen cerca de Pro y La Libertad Avanza
-FUENTE19|La Nacion
-NOTICIA20|Papá Noel recorrerá Palermo en su trineo: cuándo será el gran desfile navideño con entrada g...
-DETALLE20|El espectáculo se realizará en Palermo y contará con carrozas, música en vivo, artistas y personajes navideños.La propuesta está organizada por Alparamis junto con el Gobierno porteño.
-FUENTE20|Clarin
+NOTICIA19|China sostiene a la soja, el EUDR reordena el comercio y los fondos preparan el terreno para...
+DETALLE19|China impulsa la demanda de soja y el EUDR reconfigura el comercio de harina, mientras el maíz enfrenta mayores stocks en Estados Unidos.Los fondos mantienen posiciones compradoras en mínimos de 11 meses y el clima sudamericano suma incertidumbre sobre la producción.
+FUENTE19|Clarin
+NOTICIA20|Byron Donalds, sucesor de Ron DeSantis en Florida: “Nuestro criterio será la inmigración leg...
+DETALLE20|El gobernador electo planteó esa pauta durante la campaña 2026; quiere ampliar E-Verify y exige a las ciudades que cooperen con las autoridades federales
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
