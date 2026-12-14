@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.3 C - Parcialmente nublado - Viento 16 km/h SO
-ACTUALIZADO|2026-12-14 06:43:43
+CLIMA|15.8 C - Nublado - Viento 17.4 km/h SO
+ACTUALIZADO|2026-12-14 07:01:18
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Un poderoso terremoto de magnitud 5,8 sacudió el norte de China: al menos 61 muertos y 121 h...
-DETALLE1|El sismo golpeó con fuerza la provincia de Gansu durante la madrugada; los servicios médicos y de emergencia desplegaron un amplio operativo para rescatar a las personas atrapadas bajo los escombros de edificios derrumbados
+NOTICIA1|Javier Milei en la cumbre del G20 EN VIVO: el Presidente llegó a Miami con una agenda de sei...
+DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|El Gobierno oficializó la designación de Fernando Subirats como interventor de los medios pú...
-DETALLE2|El periodista y productor asumió la gestión de, entre otros, Canal 7, Encuentro, Radio Nacional y DeporTV; reemplazó a Carlos Curci González
+NOTICIA2|Ferrari anunció la renuncia de Fred Vasseur como jefe de equipo de Fórmula 1
+DETALLE2|El director francés estaba al frente del equipo desde 2023; había dicho que esperaba continuar en el cargo la próxima temporada
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei en la cumbre del G20 EN VIVO: el Presidente llegó a Miami con una agenda de sei...
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Un poderoso terremoto de magnitud 5,8 sacudió el norte de China: al menos 61 muertos y 121 h...
+DETALLE3|El sismo golpeó con fuerza la provincia de Gansu durante la madrugada; los servicios médicos y de emergencia desplegaron un amplio operativo para rescatar a las personas atrapadas bajo los escombros de edificios derrumbados
 FUENTE3|La Nacion
-NOTICIA4|El Gobierno pone en juego sus proyectos prioritarios en una maratón de sesiones en el Congreso
-DETALLE4|Diputados debatirá el miércoles la suspensión de las PASO, la ley Malvinas y el régimen de biocombustibles; el Senado buscará convalidar el presupuesto 2027 con los cambios acordados con las universidades y el Súper RIGI; intensa actividad en comisiones
+NOTICIA4|El Gobierno oficializó la designación de Fernando Subirats como interventor de los medios pú...
+DETALLE4|El periodista y productor asumió la gestión de, entre otros, Canal 7, Encuentro, Radio Nacional y DeporTV; reemplazó a Carlos Curci González
 FUENTE4|La Nacion
-NOTICIA5|Usuarios de WhatsApp, Instagram y Facebook reportaron fallos en las aplicaciones y una caída...
-DETALLE5|Las principales plataformas de la compañía Meta presentaron inconvenientes en el envío de mensajes y en la publicación de imágenes en todo el mundo
+NOTICIA5|El Gobierno pone en juego sus proyectos prioritarios en una maratón de sesiones en el Congreso
+DETALLE5|Diputados debatirá el miércoles la suspensión de las PASO, la ley Malvinas y el régimen de biocombustibles; el Senado buscará convalidar el presupuesto 2027 con los cambios acordados con las universidades y el Súper RIGI; intensa actividad en comisiones
 FUENTE5|La Nacion
-NOTICIA6|Silvia Peyrou: de cómo se reinventó a la difícil enfermedad que transitó y por qué esta sola
-DETALLE6|La actriz debuta en Fondo de olla, de la mano de Muscari, y continúa de gira con Germán Krauss
+NOTICIA6|Usuarios de WhatsApp, Instagram y Facebook reportaron fallos en las aplicaciones y una caída...
+DETALLE6|Las principales plataformas de la compañía Meta presentaron inconvenientes en el envío de mensajes y en la publicación de imágenes en todo el mundo
 FUENTE6|La Nacion
-NOTICIA7|El lado B de Pablo Bernasconi: “Todos tenemos un monstruo y cada uno cree que el suyo es peor”
-DETALLE7|El autor e ilustrador explora con humor las zonas oscuras de la personalidad en una nueva colección de libros infantiles con protagonistas como Rabionic, Quembole y Calmatequerés; su versión ilustrada de “Solo le pido a Dios”, el calendario a beneficio y los planes de expansión de La Ridícula Idea, su galería de art...
+NOTICIA7|Silvia Peyrou: de cómo se reinventó a la difícil enfermedad que transitó y por qué esta sola
+DETALLE7|La actriz debuta en Fondo de olla, de la mano de Muscari, y continúa de gira con Germán Krauss
 FUENTE7|La Nacion
-NOTICIA8|Estado de gracia
-DETALLE8|
+NOTICIA8|El lado B de Pablo Bernasconi: “Todos tenemos un monstruo y cada uno cree que el suyo es peor”
+DETALLE8|El autor e ilustrador explora con humor las zonas oscuras de la personalidad en una nueva colección de libros infantiles con protagonistas como Rabionic, Quembole y Calmatequerés; su versión ilustrada de “Solo le pido a Dios”, el calendario a beneficio y los planes de expansión de La Ridícula Idea, su galería de art...
 FUENTE8|La Nacion
-NOTICIA9|Las redes sociales moldean la autoestima de los adolescentes más que la de cualquier otro gr...
-DETALLE9|La investigación identificó una etapa de mayor vulnerabilidad frente a la aprobación y el rechazo de los pares, con posibles efectos sobre el bienestar emocional y la construcción de la autoimagen
-FUENTE9|Infobae Mundo
+NOTICIA9|Estado de gracia
+DETALLE9|
+FUENTE9|La Nacion
 NOTICIA10|Malden, la isla deshabitada del Pacífico donde conviven templos ancestrales y el recuerdo de...
 DETALLE10|En Kiribati, este territorio remoto conserva 21 sitios arqueológicos polinesios, las huellas de la extracción de guano y el registro de tres ensayos británicos realizados en 1957
 FUENTE10|Infobae Mundo
 NOTICIA11|La iglesia excavada en un acantilado de Etiopía a la que se llega por una cornisa de 50 cent...
 DETALLE11|Abuna Yemata Guh está tallada en una formación rocosa de Tigray, a 2.580 metros de altura. El acceso incluye una escalada sin apoyos adicionales y un paso frente a una caída de 300 metros
 FUENTE11|Infobae Mundo
-NOTICIA12|Pablo dejó Argentina y encontró trabajo en Francia sin saber francés: "Gano 1.600 euros neto...
-DETALLE12|A tres meses de instalarse, consiguió un puesto como lavaplatos en un pueblo cercano a Burdeos y obtuvo alojamiento incluido.Contó cómo organizó sus gastos, qué recursos utilizó para encontrar una oportunidad y cuánto dinero logra reservar cada mes.
-FUENTE12|Clarin
-NOTICIA13|¿Qué siente un lobo cuando abandona su manada? Una experiencia inmersiva invita a descubrirlo
-DETALLE13|En la muestra En la mente del lobo, que llega desde Italia al Centro Cultural de la Ciencia, el visitante recorre bosques, montañas y zonas urbanizadas desde la perspectiva de un animal que busca territorio, alimento y pareja. Ciencia, percepción y empatía en una propuesta que transforma la mirada.
+NOTICIA12|Las redes sociales moldean la autoestima de los adolescentes más que la de cualquier otro gr...
+DETALLE12|La investigación identificó una etapa de mayor vulnerabilidad frente a la aprobación y el rechazo de los pares, con posibles efectos sobre el bienestar emocional y la construcción de la autoimagen
+FUENTE12|Infobae Mundo
+NOTICIA13|Pablo dejó Argentina y encontró trabajo en Francia sin saber francés: "Gano 1.600 euros neto...
+DETALLE13|A tres meses de instalarse, consiguió un puesto como lavaplatos en un pueblo cercano a Burdeos y obtuvo alojamiento incluido.Contó cómo organizó sus gastos, qué recursos utilizó para encontrar una oportunidad y cuánto dinero logra reservar cada mes.
 FUENTE13|Clarin
-NOTICIA14|Te invito a mi muestra de fin de año: ¡no faltes!
-DETALLE14|
-FUENTE14|La Nacion
-NOTICIA15|Asistencia alimentaria en EE.UU.: discuten tres cambios sobre límites de ingresos y elegibil...
-DETALLE15|El Departamento de Agricultura de Estados Unidos abrió una consulta pública sobre nuevas medidas que podrían afectar a millones de beneficiarios.
-FUENTE15|Clarin
-NOTICIA16|Estilo Pilar 2026: cómo es el espacio ganador del Premio ARQ Clarín
-DETALLE16|Proyectado por Estudio V en SLS Pilar Residences, el ambiente transforma un departamento de dos ambientes en la casa-taller de un diseñador de muebles.Con piezas a medida, madera, cuero y acentos bordó, la función se impone a la forma.
+NOTICIA14|¿Qué siente un lobo cuando abandona su manada? Una experiencia inmersiva invita a descubrirlo
+DETALLE14|En la muestra En la mente del lobo, que llega desde Italia al Centro Cultural de la Ciencia, el visitante recorre bosques, montañas y zonas urbanizadas desde la perspectiva de un animal que busca territorio, alimento y pareja. Ciencia, percepción y empatía en una propuesta que transforma la mirada.
+FUENTE14|Clarin
+NOTICIA15|Te invito a mi muestra de fin de año: ¡no faltes!
+DETALLE15|
+FUENTE15|La Nacion
+NOTICIA16|Asistencia alimentaria en EE.UU.: discuten tres cambios sobre límites de ingresos y elegibil...
+DETALLE16|El Departamento de Agricultura de Estados Unidos abrió una consulta pública sobre nuevas medidas que podrían afectar a millones de beneficiarios.
 FUENTE16|Clarin
-NOTICIA17|Por qué dos personas que entrenan igual pueden tener cuerpos tan distintos: los cuatro facto...
-DETALLE17|La genética condiciona desde las proporciones del esqueleto hasta la distribución de la grasa corporal. Sin embargo, no todas las características anatómicas son inalterables. Qué dice la ciencia sobre las posibilidades y los límites de transformar el cuerpo.
+NOTICIA17|Estilo Pilar 2026: cómo es el espacio ganador del Premio ARQ Clarín
+DETALLE17|Proyectado por Estudio V en SLS Pilar Residences, el ambiente transforma un departamento de dos ambientes en la casa-taller de un diseñador de muebles.Con piezas a medida, madera, cuero y acentos bordó, la función se impone a la forma.
 FUENTE17|Clarin
-NOTICIA18|La propuesta de Arthur Brooks, experto de Harvard, para disfrutar la segunda mitad de la vida
-DETALLE18|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
-FUENTE18|La Nacion
-NOTICIA19|Darío Sztajnszrajber y una pregunta clave: por qué no todo tiene que tener una utilidad
-DETALLE19|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA18|Por qué dos personas que entrenan igual pueden tener cuerpos tan distintos: los cuatro facto...
+DETALLE18|La genética condiciona desde las proporciones del esqueleto hasta la distribución de la grasa corporal. Sin embargo, no todas las características anatómicas son inalterables. Qué dice la ciencia sobre las posibilidades y los límites de transformar el cuerpo.
+FUENTE18|Clarin
+NOTICIA19|La propuesta de Arthur Brooks, experto de Harvard, para disfrutar la segunda mitad de la vida
+DETALLE19|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
 FUENTE19|La Nacion
-NOTICIA20|Taiwán afirma que sus intercambios con EE.UU. son "piedra angular" de paz en Indopacífico
-DETALLE20|Los vínculos militares entre la isla y Washington son cruciales para la estabilidad regional, destaca el titular de Defensa de la isla asiática.El intercambio de armamento fortalece la defensa de Taipéi, en medio de tensiones con Pekín y antes de la cumbre en Miami.
-FUENTE20|Clarin
+NOTICIA20|Darío Sztajnszrajber y una pregunta clave: por qué no todo tiene que tener una utilidad
+DETALLE20|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
