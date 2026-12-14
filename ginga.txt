@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|14.3 C - Llovizna - Viento 9.7 km/h S
-ACTUALIZADO|2026-12-13 21:01:19
+CLIMA|14.1 C - Llovizna - Viento 8.5 km/h SO
+ACTUALIZADO|2026-12-13 22:01:13
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Real Madrid goléo 5-0 a Osasuna, mientras que Atlético hizo que Simeone esté “preocupado” y ...
-DETALLE1|El Merengue mantuvo la distancia con Barcelona; el técnico argentino hizo mella en la falta de inteligencia para sostener los triunfos
+NOTICIA1|Luciano Nakis, nuevo presidente de Independiente en una elección histórica
+DETALLE1|Se impuso a Gastón Gaudio y gobernará el club hasta finales del 2030; hubo 62.698 socios habilitados y votaron 21.522, la mayor cantidad de la historia; un dirigente cercano a Chiqui Tapia
 FUENTE1|La Nacion
-NOTICIA2|Un temporal golpeó a Formosa: ráfagas de hasta 100 km/h, inundaciones y evacuados por la cre...
-DETALLE2|En la ciudad de Clorinda se registraron más de 170 milímetros de precipitaciones en 48 horas; mientras el agua continúa avanzando sobre los sectores más comprometidos, las autoridades mantienen los operativos de asistencia y evacuación
+NOTICIA2|Quién ganó las elecciones en Independiente de este domingo 13 de diciembre de 2026
+DETALLE2|Alrededor de 22 mil socios eligieron al presidente reemplazante de Néstor Grindetti para que conduzca el club por los próximos cuatro años
 FUENTE2|La Nacion
-NOTICIA3|Independiente elige presidente entre cinco listas y con una participación histórica: se cerr...
-DETALLE3|La agrupación ganadora gobernará el club hasta finales del 2030; hay 62.698 socios habilitados y votaron 21.522, la mayor cantidad de la historia
+NOTICIA3|Días de frenesí oficialista para cerrar mejor el año
+DETALLE3|El Gobierno se mueve con urgencia para mantener dividida la oferta opositora, evitar fugas de los apoyos de sus aliados y recrear expectativas en la sociedad
 FUENTE3|La Nacion
-NOTICIA4|“Te pueden matar y nadie sabe nada”, denuncia Jazmín Nicolini Álvarez, una de las deportadas...
-DETALLE4|La cordobesa de 35 años llevaba una década viviendo en ese país y está casada con un norteamericano; fue detenida a fines de octubre por el ICE
+NOTICIA4|Un temporal golpeó a Formosa: ráfagas de 100 km/h, inundaciones y evacuados bajo la amenaza ...
+DETALLE4|En la ciudad de Clorinda se registraron más de 170 milímetros de precipitaciones en 48 horas; mientras el agua continúa avanzando sobre los sectores más comprometidos, las autoridades mantienen los operativos de asistencia y evacuación
 FUENTE4|La Nacion
-NOTICIA5|Netanyahu alienta nuevas protestas contra Eisenkot y advierte que “esto es solo el comienzo”
-DETALLE5|Miles de manifestantes de derecha rechazaron en Tel Aviv al nuevo gobierno y su dependencia parlamentaria de los partidos árabes; hay 32 detenidos; los organizadores anunciaron más movilizaciones para los próximos días
+NOTICIA5|El equipo argentino de Copa Davis volverá a jugar de local en Neuquén: en febrero, ante Eslo...
+DETALLE5|Como ocurrió en septiembre ante Turquía, los capitaneados por Javier Frana regresarán a la Patagonia, por los Qualifiers 2027; será sobre polvo de ladrillo y bajo techo
 FUENTE5|La Nacion
-NOTICIA6|El emocionante momento del recital de María Becerra dedicado a una niña que no llegó a cumpl...
-DETALLE6|En la última presentación de Quimera Tour que tuvo lugar en Rosario, la cantante se quebró al evocar a la pequeña fallecida hace pocos días
+NOTICIA6|Milei llegó a Miami para participar del G20 y reforzar su alineamiento con Trump
+DETALLE6|El Presidente, acompañado por el canciller Quirno y el ministro Luis Caputo, busca nuevas señales de respaldo de la Casa Blanca; disertará en distintas sesiones y tendrá espacio para reuniones bilaterales y encuentros informales
 FUENTE6|La Nacion
-NOTICIA7|Confirman un segundo caso de sarampión en Neuquén y refuerzan la alerta sanitaria
-DETALLE7|Se desplegó un operativo que incluye el seguimiento de más de 400 contactos estrechos en distintas jurisdicciones y la ampliación de los puntos de vacunación para contener posibles contagios
-FUENTE7|La Nacion
-NOTICIA8|La ley que habilitó el cambio de placas especiales en Florida y que se suma al legado de Ron...
-DETALLE8|La SB 488 autoriza marcos decorativos en las placas y fija nuevas reglas para personas con discapacidad y veteranos; rige desde el 1 de octubre de 2026.
+NOTICIA7|Segunda noche de protestas contra el gobierno de Gadi Eisenkot en Israel: al menos 16 detenidos
+DETALLE7|Los seguidores de Benjamin Netanyahu intentaron otra vez cortar la principal autopista de Tel Aviv
+FUENTE7|Infobae Mundo
+NOTICIA8|Marian Rojas Estapé y una clave para aprender a poner límites sin sentir culpa
+DETALLE8|La española reflexionó sobre la dificultad para aceptar que no siempre es posible responder a todas las exigencias; cómo elegir qué necesita mayor atención en cada etapa
 FUENTE8|La Nacion
-NOTICIA9|El controvertido sketch de Robert De Niro y Mick Jagger en Saturday Night Live
-DETALLE9|El actor condujo este sábado el ciclo de comedia donde el músico hizo una aparición sorpresiva
+NOTICIA9|Artemis II: la experiencia que sorprendió a Christina Koch durante el viaje espacial
+DETALLE9|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
 FUENTE9|La Nacion
-NOTICIA10|Cuándo volverán las lluvias al Área Metropolitana de Buenos Aires y cómo seguirá el tiempo d...
-DETALLE10|El SMN anticipa precipitaciones para este lunes, luego de varios días de estabilidad; También prevé temperaturas máximas cercanas a los 30 grados y una mejora de las condiciones a partir del martes
+NOTICIA10|Real Madrid goléo 5-0 a Osasuna, mientras que Atlético hizo que Simeone esté “preocupado” y ...
+DETALLE10|El Merengue mantuvo la distancia con Barcelona; el técnico argentino hizo mella en la falta de inteligencia para sostener los triunfos
 FUENTE10|La Nacion
-NOTICIA11|La agenda de la TV y streaming del lunes: Premier League, Liga de España, Serie A, Liga de P...
-DETALLE11|La actividad deportiva disponible a través de las pantallas
+NOTICIA11|“Te pueden matar y nadie sabe nada”, denuncia Jazmín Nicolini Álvarez, una de las deportadas...
+DETALLE11|La cordobesa de 35 años llevaba una década viviendo en ese país y está casada con un norteamericano; fue detenida a fines de octubre por el ICE
 FUENTE11|La Nacion
-NOTICIA12|Murió Paul Martin, el ex primer ministro de Canadá que eliminó el déficit federal e impulsó ...
-DETALLE12|Tenía 88 años. Como ministro de Finanzas aplicó en 1995 el mayor ajuste presupuestario del país desde la posguerra; ya como jefe de Gobierno legalizó el matrimonio igualitario y ordenó investigar un escándalo de corrupción que pesó en la derrota liberal de 2006
-FUENTE12|Infobae Mundo
-NOTICIA13|Se mudaron de Nueva York tras 20 años para buscar la jubilación en un pueblo con menos estré...
-DETALLE13|Mudarse de Nueva York a Kansas City para vivir con menos estrés antes de jubilarse no dio el resultado que buscaba una pareja.
+NOTICIA12|Netanyahu alienta nuevas protestas contra Eisenkot y advierte que “esto es solo el comienzo”
+DETALLE12|Miles de manifestantes de derecha rechazaron en Tel Aviv al nuevo gobierno y su dependencia parlamentaria de los partidos árabes; hay 32 detenidos; los organizadores anunciaron más movilizaciones para los próximos días
+FUENTE12|La Nacion
+NOTICIA13|El emocionante momento del recital de María Becerra dedicado a una niña que no llegó a cumpl...
+DETALLE13|En la última presentación de Quimera Tour que tuvo lugar en Rosario, la cantante se quebró al evocar a la pequeña fallecida hace pocos días
 FUENTE13|La Nacion
-NOTICIA14|Andy Burnham adelantó que cuestionará a Putin por la guerra durante el G20: “Lo correcto es ...
-DETALLE14|El primer ministro británico, Andy Burnham, confirmó que permanecerá en la sala si el mandatario ruso participa por videoconferencia y reclamará un cese inmediato de las hostilidades en Ucrania
-FUENTE14|Infobae Mundo
-NOTICIA15|A un año de la captura de Nicolás Maduro, Estados Unidos consolida su control político y pet...
-DETALLE15|Tras deponer al autócrata chavista el 3 de enero último, Donald Trump instaló a Delcy Rodríguez como líder interina. El canciller Marco Rubio supervisa las decisiones centrales y los ingresos por el crudo.
-FUENTE15|Clarin
-NOTICIA16|Adrián Pallares anunció quiénes lo acompañarán en su nuevo programa tras separarse de Rodrig...
-DETALLE16|El periodista se prepara para debutar en febrero con un ciclo propio en América; los nombres de las figuras que integrarán su equipo y el final de una sociedad televisiva de varios años
+NOTICIA14|Confirman un segundo caso de sarampión en Neuquén y refuerzan la alerta sanitaria
+DETALLE14|Se desplegó un operativo que incluye el seguimiento de más de 400 contactos estrechos en distintas jurisdicciones y la ampliación de los puntos de vacunación para contener posibles contagios
+FUENTE14|La Nacion
+NOTICIA15|La ley que habilitó el cambio de placas especiales en Florida y que se suma al legado de Ron...
+DETALLE15|La SB 488 autoriza marcos decorativos en las placas y fija nuevas reglas para personas con discapacidad y veteranos; rige desde el 1 de octubre de 2026.
+FUENTE15|La Nacion
+NOTICIA16|El controvertido sketch de Robert De Niro y Mick Jagger en Saturday Night Live
+DETALLE16|El actor condujo este sábado el ciclo de comedia donde el músico hizo una aparición sorpresiva
 FUENTE16|La Nacion
-NOTICIA17|Cómo es el exclusivo resort de Trump en Miami el que se alojará Milei y será sede del G20
-DETALLE17|Es el Trump National Doral Miami, con más de 600 habitaciones, y donde se ven estatuas y figuras del republicano por todos los rincones.Algunos jefes de Estado decidieron hospedarse en otros lugares.
-FUENTE17|Clarin
-NOTICIA18|La última reunión Trump-Xi llega cuando caso Nvidia complica relación EEUU-China
-DETALLE18|Trump y Xi se reunirán tras la cumbre del G20 en Miami, buscando estabilidad en la relación EEUU-China, pese a tensiones comerciales.La tregua comercial está por expirar, mientras crecen las restricciones de EEUU a chips avanzados, aumentando las fricciones tecnológicas.
-FUENTE18|Clarin
-NOTICIA19|Adolfo Cambiaso, ¿ahora sí el mejor de la historia? Los récords e hitos de una carrera deslu...
-DETALLE19|La 20ª conquista de Palermo, con la que alcanzó a Juancarlitos Harriott, propicia un repaso a las marcas del crack de Cañuelas
-FUENTE19|La Nacion
-NOTICIA20|Eisenkot busca recomponer los lazos de Israel con sus aliados y se reunirá con Trump en Florida
-DETALLE20|El flamante primer ministro viajará la próxima semana a Estados Unidos para abordar la tregua en Gaza, la amenaza iraní y la relación bilateral; su canciller ya puso en marcha un giro diplomático para reparar los vínculos con Europa y el mundo árabe
-FUENTE20|La Nacion
+NOTICIA17|Cuándo volverán las lluvias al Área Metropolitana de Buenos Aires y cómo seguirá el tiempo d...
+DETALLE17|El SMN anticipa precipitaciones para este lunes, luego de varios días de estabilidad; También prevé temperaturas máximas cercanas a los 30 grados y una mejora de las condiciones a partir del martes
+FUENTE17|La Nacion
+NOTICIA18|La agenda de la TV y streaming del lunes: Premier League, Liga de España, Serie A, Liga de P...
+DETALLE18|La actividad deportiva disponible a través de las pantallas
+FUENTE18|La Nacion
+NOTICIA19|Berazategui está de fiesta: le ganó a Estrella del Sur y volvió a la Primera B Metropolitana...
+DETALLE19|El Naranja derrotó por 1-0 a Estrella del Sur en el Norman Lee con un gol de Bautista Hernández y cerró la serie con un global de 2-0.Tuvo su revancha tras haber perdido la primera final por el ascenso ante Luján.
+FUENTE19|Clarin
+NOTICIA20|Murió Paul Martin, el ex primer ministro de Canadá que eliminó el déficit federal e impulsó ...
+DETALLE20|Tenía 88 años. Como ministro de Finanzas aplicó en 1995 el mayor ajuste presupuestario del país desde la posguerra; ya como jefe de Gobierno legalizó el matrimonio igualitario y ordenó investigar un escándalo de corrupción que pesó en la derrota liberal de 2006
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
