@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.6 C - Despejado - Viento 15 km/h S
-ACTUALIZADO|2026-12-14 11:01:20
+CLIMA|17.9 C - Despejado - Viento 10.7 km/h SE
+ACTUALIZADO|2026-12-14 12:01:23
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Tiziano Gravier sufrió un fuerte accidente durante una prueba de esquí: el parte médico y un...
-DETALLE1|El hijo de Valeria Mazza y Alejandro Gravier salió despedido mientras se entrenaba para la Copa del Mundo de Beaver Creek; qué dijo y el video del momento que asustó a todos
+NOTICIA1|La avenida de porteña le esquiva a la crisis: tiene el 98% de los locales ocupados
+DETALLE1|La convivencia entre teatros, librerías, pizzerías, cafés y nuevas cadenas muestra que la identidad cultural también debe considerarse al analizar una localización comercial
 FUENTE1|La Nacion
-NOTICIA2|Los cinco cuellos de botella que pueden hacer que el boom minero argentino se vaya por Chile
-DETALLE2|Las demoras del Belgrano Cargas, los pasos fronterizos colapsados y los aeropuertos sin pista adecuada empujan a las mineras a armar su logística por la Cordillera; las recomendaciones para el Gobierno y los proveedores
+NOTICIA2|Justicia penal ineficiente y líquida
+DETALLE2|
 FUENTE2|La Nacion
-NOTICIA3|Qué es el trambús, el nuevo medio de transporte que se estrena hoy en Caba: recorrido, mapa ...
-DETALLE3|La primera línea conecta Nueva Pompeya con Palermo y permite combinar con cinco líneas de subte y cuatro de tren; cómo funciona el sistema y cuánto demora el viaje de punta a punta
+NOTICIA3|Dick Van Dyke, a los 101 años: “Creo que la gente nace con una perspectiva determinada y ent...
+DETALLE3|El artista celebró en su casa de Malibú otro año más de vida; qué enseñanza dejó a lo largo de sus entrevistas acerca de su secreto para la longevidad
 FUENTE3|La Nacion
-NOTICIA4|Se avecina una nueva ciclogénesis que traerá elevada humedad, episodios de inestabilidad, ot...
-DETALLE4|Un centro de bajas presiones que se formará sobre Uruguay tendrá consecuencias en el centro-este de la Argentina; cuándo llegará el alivio térmico y qué día podrían regresar las tormentas
+NOTICIA4|Plazo fijo: cuál es la tasa de interés banco por banco este lunes 14 de diciembre
+DETALLE4|El Banco Central de la República Argentina (BCRA) les permite a los ahorristas conocer el rendimiento de estos instrumentos de inversión en pesos con una tabla comparativa de tasas
 FUENTE4|La Nacion
-NOTICIA5|EN VIVO Cumbre del G20 en Miami: la agenda de la jornada inicial y los primeros encuentros b...
-DETALLE5|El encuentro, instalado en el complejo National Doral bajo un amplio despliegue de seguridad, abordará las disputas comerciales, la invasión de Ucrania, la seguridad energética y la situación en Medio Oriente
-FUENTE5|Infobae Mundo
-NOTICIA6|Sospechó que su empleado fingía estar enfermo y contrató a un detective para vigilarlo: qué ...
-DETALLE6|La cámara de apelaciones de París aceptó el seguimiento privado porque se limitó a tres días en espacios públicos, pero igualmente condenó a la empresa por acoso moral y discriminación sindical
+NOTICIA5|“La amenaza ya existe”: una experta advierte sobre una tecnología que podría cambiar la segu...
+DETALLE5|En diálogo con LA NACION, Hanna Schiuma contó en qué estadio se encuentra la computación cuántica y las implicancias de migrar a la criptografía poscuántica
+FUENTE5|La Nacion
+NOTICIA6|EN VIVO Los líderes del G20 comenzaron a llegar al complejo National Doral Miami para el ini...
+DETALLE6|El encuentro, instalado en el complejo National Doral bajo un amplio despliegue de seguridad, abordará las disputas comerciales, la invasión de Ucrania, la seguridad energética y la situación en Medio Oriente
 FUENTE6|Infobae Mundo
-NOTICIA7|Rusia confirmó un alto al fuego con Ucrania durante las fiestas de fin de año
-DETALLE7|El Ministerio de Defensa de Moscú prevé interrumpir las operaciones en tres períodos, entre el 24 de diciembre y el 8 de enero. La iniciativa de Estados Unidos ya habia sido apoyada por Volodimir Zelensky
-FUENTE7|Infobae Mundo
-NOTICIA8|Una mujer de 70 años fue reprimida con gas pimienta y pistola taser por una infracción de tr...
-DETALLE8|Las imágenes de la cámara corporal de un agente causaron rechazo por el uso de la fuerza contra Linda Mattox, detenida por conducir con la licencia suspendida; el episodio provocó la renuncia de todo el departamento policial
-FUENTE8|La Nacion
-NOTICIA9|Las Fuerzas del Cielo, entre el ocaso y la resistencia: la tropa de Santiago Caputo lucha po...
-DETALLE9|Relegados por el karinismo, los militantes digitales perdieron injerencia en el esquema libertario; el respaldo del Presidente y las dudas sobre el rol que jugarán en 2027
+NOTICIA7|Gastón Gaudio, después de la derrota en Independiente: una fuerte crítica a los dirigentes y...
+DETALLE7|El extenista cuestionó el rumbo institucional del club durante las últimas dos décadas; pidió transparencia
+FUENTE7|La Nacion
+NOTICIA8|Escapó de un zoológico en India y lo buscaron durante nueve días con drones y elefantes: así...
+DETALLE8|Las autoridades de Tamil Nadu lograron sedar y enjaular al felino, tras movilizar a más de 300 efectivos, drones térmicos, elefantes y comandos
+FUENTE8|Infobae Mundo
+NOTICIA9|Gran Bretaña denuncia un ciberataque de Rusia a su sector energético y lanza una inquietante...
+DETALLE9|Londres sancionó a una unidad de inteligencia rusa por el ataque y advirtió que Moscú podría intensificar sus operaciones híbridas contra países europeos en 2027
 FUENTE9|La Nacion
-NOTICIA10|Olga anunció su programación para el verano 2027 con Sofi Martínez y Gastón Edul y ya sin Mi...
-DETALLE10|La señal de streaming presentó los cinco ciclos que se integrarán a su grilla en las vacaciones y las nuevas incorporaciones
+NOTICIA10|Encontraron un cuerpo en una playa de Brasil: investigan si se trata de la argentina que fue...
+DETALLE10|Keila Daiana Da Costa fue sorprendida por la crecida del río Indaiá durante un fuerte temporal hace una semana; estaba junto a su pareja, que fue encontrada muerta
 FUENTE10|La Nacion
-NOTICIA11|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE11|La divisa oficial cotiza a $1655 para la venta; en tanto, el dólar blue se ubica en $1680 para la misma operación.
+NOTICIA11|EAD de venezolanos y la advertencia del Uscis: “La documentación para este subgrupo de benef...
+DETALLE11|EAD de venezolanos con TPS: qué permisos de trabajo ya no son válidos según el Uscis, qué cambió con la Corte Suprema y qué pueden pedir los empleadores.
 FUENTE11|La Nacion
-NOTICIA12|Un poderoso terremoto de magnitud 5,8 sacudió el norte de China: al menos 62 muertos y 121 h...
-DETALLE12|El sismo golpeó con fuerza la provincia de Gansu durante la madrugada; los servicios médicos y de emergencia desplegaron un amplio operativo para rescatar a las personas atrapadas bajo los escombros de edificios derrumbados
-FUENTE12|La Nacion
-NOTICIA13|Un árbitro en el fútbol de Uganda se defendió con una lapicera y desató una batalla campal
-DETALLE13|Fue en la final de la MTN Busoga Masaza Cup, en el partido entre Butembe y Luuka
+NOTICIA12|Así se sintió le terremoto que dejó al menos 62 muertos y 129 heridos en el noroeste de China
+DETALLE12|El movimiento de magnitud 5,8 causó derrumbes en Gansu y Ningxia, donde los equipos de rescate liberaron a decenas de personas bajo los escombros. Temen que crezca el número de víctimas mientras continúan los travbajos de rescate
+FUENTE12|Infobae Mundo
+NOTICIA13|Israel abre una investigación independiente sobre el 7 de octubre que podría obligar a Netan...
+DETALLE13|Fue una de las principales promesas electorales del premier Gadi Eisenkot; la investigación independiente examinará las responsabilidades políticas y militares antes y después del ataque que dejó 1200 muertos y 251 secuestrados
 FUENTE13|La Nacion
-NOTICIA14|Excavaciones en el sureste de Turquía revelan esculturas, cámaras rituales y antiguas tradic...
-DETALLE14|Los descubrimientos en distintos yacimientos de la región aportan nuevas pistas sobre las creencias, las prácticas funerarias y las formas de organización social de los primeros grupos humanos sedentarios
-FUENTE14|Infobae Mundo
-NOTICIA15|Javier Milei en la cumbre del G20 EN VIVO: el Presidente llegó a Miami con una agenda de sei...
-DETALLE15|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA14|Con pasajeros entusiasmados y varios traspiés: así fue el primer viaje del trambús desde Pal...
+DETALLE14|El primer servicio con pasajeros del T1 partió a las 8.20 de Aeroparque con destino a Nueva Pompeya; tras la primera parada, los pasajeros debieron cambiar de unidad por una avería, que volvió a repetirse en el trayecto de regreso
+FUENTE14|La Nacion
+NOTICIA15|Tiziano Gravier sufrió un fuerte accidente durante una prueba de esquí: el parte médico y un...
+DETALLE15|El hijo de Valeria Mazza y Alejandro Gravier salió despedido mientras se entrenaba para la Copa del Mundo de Beaver Creek; qué dijo y el video del momento que asustó a todos
 FUENTE15|La Nacion
-NOTICIA16|El equipo argentino de Copa Davis volverá a jugar de local en Neuquén: en febrero, ante Eslo...
-DETALLE16|Como ocurrió en septiembre ante Turquía, los capitaneados por Javier Frana regresarán a la Patagonia, por los Qualifiers 2027; será sobre polvo de ladrillo y bajo techo
+NOTICIA16|No vienen en frasco: las empanadas gourmet marcan tendencia en el verano porteño
+DETALLE16|Lugares clásicos y otros de apertura reciente ponen en valor uno de los platos más consumidos por los argentinos; aquí, opciones para tener en cuenta
 FUENTE16|La Nacion
-NOTICIA17|Un astronauta de la NASA corrió una maratón en el espacio: cómo hizo para completar los 42 k...
-DETALLE17|La marca de 3 horas y 47 minutos quedó a doce minutos del récord Guinness masculino, fijado por el británico Tim Peake durante la competencia londinense de 2016 a bordo del mismo laboratorio espacial
-FUENTE17|Infobae Mundo
-NOTICIA18|Academia Estadounidense de Pediatría sobre familias que viajan: “Recomienda una dosis cero d...
-DETALLE18|Dosis cero de sarampión: la AAP suma los viajes internos en avión, tren o autobús para bebés de 6 a 11 meses. A quiénes incluye y cuándo aplicarla.
+NOTICIA17|Un clásico de Recoleta: el bodegón de 1956 que uno de sus clientes más fieles salvó del cierre
+DETALLE17|Creado por un español, se transformó en punto de encuentro para diversos grupos de amigos; muchos años después Adolfo Laborde, empresario del campo y uno de sus habitués, decidió rescatarlo
+FUENTE17|La Nacion
+NOTICIA18|Javier Milei en la cumbre del G20 EN VIVO: el Presidente llegó a Miami con una agenda de sei...
+DETALLE18|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE18|La Nacion
-NOTICIA19|Kicillof y el kirchnerismo cuentan con pocos aliados opositores dispuestos a darles los voto...
-DETALLE19|Los necesitan para rehabilitar los mandatos consecutivos sin límites para los intendentes; los bloques radicales están en contra; exaliados de Milei aún no definieron y podrían apoyar
+NOTICIA19|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE19|La divisa oficial cotiza a $1655 para la venta; en tanto, el dólar blue se ubica en $1680 para la misma operación.
 FUENTE19|La Nacion
-NOTICIA20|Tañhi Wuk: murió uno de los pocos yaguaretés silvestres machos del Parque Nacional El Impene...
-DETALLE20|El ejemplar macho había llegado desde Formosa en 2024 y era uno de los pocos yaguaretés silvestres registrados en el Chaco; los resultados preliminares de la necropsia indican que murió por causas naturales
+NOTICIA20|Calendario mensual 2027 para imprimir en la Argentina
+DETALLE20|La alternativa de contar con todos los meses en papel permite anotar fechas y eventos importantes y visualizarlos rápidamente
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
