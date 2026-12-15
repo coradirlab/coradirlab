@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|23.5 C - Nublado - Viento 16 km/h NO
-ACTUALIZADO|2026-12-15 15:01:15
+CLIMA|23.4 C - Nublado - Viento 14.1 km/h NO
+ACTUALIZADO|2026-12-15 15:57:56
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE1|Este martes la divisa cotiza a $1655 para la venta en el Banco Nación; en tanto, el dólar blue se ubicó en los $1705 para la misma operación
+NOTICIA1|Quién es el empresario agropecuario que le regaló a sus empleados una casa
+DETALLE1|Pablo Felsinger, titular de una granja avícola en Rivera, premió la trayectoria de un trabajador con una vivienda propia; buscó fortalecer el compromiso y la equidad dentro de su equipo
 FUENTE1|La Nacion
-NOTICIA2|A casi dos años de la desaparición de Lian Flores, la causa tiene nuevos fiscales y la famil...
-DETALLE2|Fue visto por última vez el 22 de febrero de 2025 en Ballesteros Sud, Córdoba
+NOTICIA2|Economía del conocimiento: crecen las exportaciones, pero cae el empleo
+DETALLE2|Las ventas al exterior alcanzaron un récord de US$10.493 millones, 10,2% más que un año atrás, mientras que los puestos de trabajo registrados retrocedieron 0,4% interanual
 FUENTE2|La Nacion
-NOTICIA3|Dunesday: la batalla que promete llenar de nuevo los cines, tendrá en la Argentina un capítu...
-DETALLE3|Avengers: Doomsday debutará en la cartelera con decenas de funciones en trasnoche a partir del primer minuto de mañana, miércoles; su rival, Duna 3, ya puede verse porque adelantó 48 horas su estreno oficial
-FUENTE3|La Nacion
-NOTICIA4|Richard Gere, 77 años, sobre un municipio de Galicia: “Se parece al lugar donde yo crecí, me...
-DETALLE4|El actor estadounidense y su esposa, Alejandra Silva, buscan un terreno cerca del mar para construir una residencia
+NOTICIA3|Una empresa vinculada a un ejecutivo de Alibaba accedió a servidores con chips Nvidia restri...
+DETALLE3|Los equipos utilizados incorporaban chips de arquitectura Hopper, diseñados para entrenar modelos de IA y sometidos a controles estadounidenses por su posible uso militar
+FUENTE3|Infobae Mundo
+NOTICIA4|Dos de los acusados de colaborar con la fuga del exterrorista italiano Leonardo Bertulazzi s...
+DETALLE4|La jueza federal María Romilda Servini los procesó con prisión preventiva junto a otros cinco sospechosos de haber facilitado la evasión, entre ellos, la esposa del exmiembro de Brigadas Rojas y una curadora de arte y profesora de alemán
 FUENTE4|La Nacion
-NOTICIA5|Causa por la quinta de Pilar. La Justicia citó a indagatoria a los presuntos testaferros de ...
-DETALLE5|Son el monotributista Luciano Pantano y su madre jubilada, Ana Lucía Conte, dueños de la quinta de Pilar; fueron citados por el juez federal Daniel Rafecas, que también convocó al hermano del tesorero de la AFA
-FUENTE5|La Nacion
-NOTICIA6|Kicillof reforzó la sintonía con el clan Moyano en un acto en el club del sindicato
-DETALLE6|El gobernador fue a celebrar el Día del Camionero y elogió al gremio; cerró con una arenga electoral
+NOTICIA5|DeepSeek admitió que entrenó su nuevo modelo con chips de Nvidia y de Huawei pese a los cont...
+DETALLE5|La empresa china no dijo qué procesadores de Nvidia usó ni cómo los obtuvo, mientras Washington investiga el desvío de equipos hacia China
+FUENTE5|Infobae Mundo
+NOTICIA6|Causa por la quinta de Pilar: La Justicia citó a indagatoria a los presuntos testaferros de ...
+DETALLE6|Son el monotributista Luciano Pantano y su madre jubilada, Ana Lucía Conte, dueños formales de la quinta de Pilar; fueron citados por el juez federal Daniel Rafecas, que también convocó al hermano del tesorero de la AFA
 FUENTE6|La Nacion
-NOTICIA7|Penélope Cruz habló de un angustiante episodio que sufrió en el set de La bola negra
-DETALLE7|La actriz reveló el difícil momento que vivió en medio del rodaje de la película de Javier Calvo y Javier Ambrossi
-FUENTE7|La Nacion
-NOTICIA8|Qué figuras del fútbol mundial estarán en el partido despedida de Carlitos Tevez
-DETALLE8|El Apache jugó en la selección argentina y en los mejores clubes del planeta, por lo que habrá grandes estrellas en su evento en la Bombonera
+NOTICIA7|El robo de criptomonedas alcanzó un récord de casi USD 9.000 millones en 2026
+DETALLE7|El ataque a Binance, que el FBI atribuyó a Corea del Norte, concentró cerca del 70% del botín. TRM Labs vincula la inteligencia artificial con la multiplicación de golpes contra objetivos más pequeños
+FUENTE7|Infobae Mundo
+NOTICIA8|World Press Photo retiró a un fotógrafo chileno la autoría de una premiada imagen histórica ...
+DETALLE8|Medio siglo después, la reconocida organización internacional que distingue la labor de los reporteros gráficos dio lugar una disputa por una fotografía del día del golpe de Estado a Salvador Allende
 FUENTE8|La Nacion
-NOTICIA9|Colombia rompe relaciones con Cuba y Nicaragua y da 24 horas a sus diplomáticos para abandon...
-DETALLE9|De la Espriella cumplió una de sus promesas de campaña en medio de la creciente presión de Trump sobre La Habana y de la incertidumbre por la salud de Ortega
+NOTICIA9|Vacunos: jornada con subas en el Mercado Agroganadero de Cañuelas
+DETALLE9|Con una entrada de 6313 cabezas, se pagó $4500 por novillos; el Índice Novillo del Mercado Agroganadero quedó en $3981,645
 FUENTE9|La Nacion
-NOTICIA10|El dolor de la familia de Ramiro Sosa: “Me dejaron a mi nietito ahí tirado y ahora se lavan ...
-DETALLE10|La abuela del niño de 10 años que murió tras recibir un balazo en la cabeza mientras jugaba con amigos en el barrio San Jorge habló con LA NACION, a la espera de la entrega del cuerpo para su despedida, que será mañana de 9 a 12
+NOTICIA10|Vuelve el Trambús, EN VIVO: cómo funciona el servicio tras su accidentado debut
+DETALLE10|La primera línea conecta Nueva Pompeya con Palermo y permite combinar con cinco líneas de subte y cuatro de tren; en su primer día de funcionamiento tuvo varios desperfectos y una unidad se incendió
 FUENTE10|La Nacion
-NOTICIA11|Cuándo es la despedida de Tevez: día, horario y todos los invitados confirmados
-DETALLE11|El evento se realizará este fin de semana en la Bombonera con la presencia de grandes figuras del fútbol mundial
+NOTICIA11|Se avecina una nueva ciclogénesis que traerá elevada humedad, episodios de inestabilidad, ot...
+DETALLE11|Un centro de bajas presiones que se formará sobre Uruguay tendrá consecuencias en el centro-este de la Argentina; cuándo llegará el alivio térmico y qué día podrían regresar las tormentas
 FUENTE11|La Nacion
-NOTICIA12|El cierre del G-20 en Miami: Caputo se reúne con Bessent y Milei volvió a la sesión tras un ...
-DETALLE12|El ministro de Economía se encuentra con el secretario del Tesoro de Trump; el Presidente participó del segundo plenario del bloque y estuvo junto a Quirno con el secretario de Estado en la firma de un memorando de cooperación espacial
+NOTICIA12|Qué podemos aprender de El Principito sobre el manejo de las emociones
+DETALLE12|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE12|La Nacion
-NOTICIA13|Una mujer le rayó el auto a un vecino porque creía que el espacio frente a su casa le perten...
-DETALLE13|El ataque ocurrió en la ciudad de Rosario; la víctima, identificada como Benito, dijo no haber tenido contacto alguno con la agresora; afirmó además que el seguro no le cubriría los daños ocasionados por el incidente
+NOTICIA13|Cómo transitar diciembre con menos estrés, según un especialista
+DETALLE13|En medio de fin de año y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
 FUENTE13|La Nacion
-NOTICIA14|Javier Milei en la cumbre del G20 EN VIVO: el Presidente expone en dos sesiones y participa ...
-DETALLE14|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA14|Jesús Reyes, abogado de inmigración, sobre el fin del TPS para venezolanos: “Cada persona de...
+DETALLE14|El abogado Jesús Reyes analiza el fin del TPS para venezolanos en EE.UU. y explica por qué cada beneficiario debe revisar su situación migratoria
 FUENTE14|La Nacion
-NOTICIA15|Cierra una histórica librería de Flores donde compraba el papa Francisco por una caída en la...
-DETALLE15|Patria Grande, que se instaló en el barrio porteño en 1994, se despedirá a inicios de 2027; Jorge Bergoglio, lector del sacerdote “cuentero” Mamerto Menapace, era cliente asiduo
+NOTICIA15|Libertadores 2027: cuándo se sortea y todos los equipos argentinos clasificados
+DETALLE15|La nueva edición contará con la participación de siete clubes de la Argentina; esta semana se diagraman las rondas preliminares
 FUENTE15|La Nacion
-NOTICIA16|Inflación de noviembre: cuál es el IPC acumulado y qué proyectan las consultoras para este año
-DETALLE16|El dato del Indec se conocerá este martes a las 16 horas; el análisis de los principales especialistas y las definiciones del Gobierno
+NOTICIA16|Sin horno y con tres ingredientes: la receta del turrón casero para sorprender en esta Navidad
+DETALLE16|Una alternativa a los clásicos dulces navideños que se destaca por su sencilla elaboración; los secretos para conseguir un buen resultado
 FUENTE16|La Nacion
-NOTICIA17|Tiene 21, su mamá es empleada doméstica y se recibió de abogado en la UBA en tiempo récord
-DETALLE17|Martín Espeleta es de Escobar y empezó el CBC a los 17 mediante UBA XXI. Se convirtió en el primer universitario de su familia.Motivado por la historia de trabajo familiar, costeó sus apuntes desempeñándose como repositor y empleado de comidas rápidas; y consiguió becas de fundaciones y una computadora del Municipio.
-FUENTE17|Clarin
-NOTICIA18|Alerta en Alaska: las aguas de los océanos Ártico y Pacífico se están acidificando de 2 a 4 ...
-DETALLE18|Alerta en Alaska: el océano se acidifica hasta cuatro veces más rápido que el promedio mundial y amenaza a dos especies de cangrejos.
-FUENTE18|Clarin
-NOTICIA19|La AFA corrigió el dato sobre el offside de Enzo Copetti en el gol anulado a Rosario Central...
-DETALLE19|El organismo reconoció un error de tipeo en la publicación original: la distancia era diez veces mayor a la informada originalmente
+NOTICIA17|Javier Milei en la cumbre del G20 EN VIVO: el Presidente expone en dos sesiones y participa ...
+DETALLE17|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE17|La Nacion
+NOTICIA18|Lunares: todo lo que hay que saber antes de la exposición al sol y cuándo consultar con el m...
+DETALLE18|Jorge Tartaglione, médico, remarcó en LN+ la importancia de la prevención temprana para detectar anomalías en la piel durante el verano; el 53% de los melanomas se atribuye a la radiación solar, según los especialistas
+FUENTE18|La Nacion
+NOTICIA19|Aguinaldo, su origen y su implementación en la Argentina por un gobierno de facto: ¿fue una ...
+DETALLE19|El historiador Roy Hora repasa la historia del aguinaldo en el país: desde los primeros bonos al Salario Anual Complementario instituido por decreto por un gobierno de facto
 FUENTE19|La Nacion
-NOTICIA20|Trump cierra su cumbre del G20: tensiones, inteligencia artificial y una cena con Xi Jinping
-DETALLE20|El mandatario norteamericano busca imponer su agenda energética y comercial en una cumbre atravesada por las críticas europeas a Moscú; altas expectativas por las conversaciones entre Washington y Pekín
+NOTICIA20|La reflexión de Marian Rojas Estapé, psiquiatra, sobre cómo mejorar los vínculos
+DETALLE20|La especialista advirtió sobre las consecuencias de vivir acelerados y consumir contenidos sin detenerse a reflexionar; además, señaló que el desarrollo exterior de la sociedad no estuvo acompañado por una mayor atención a las emociones
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
