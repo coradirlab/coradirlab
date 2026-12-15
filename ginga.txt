@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|23.3 C - Parcialmente nublado - Viento 19.4 km/h O
-ACTUALIZADO|2026-12-15 12:01:20
+CLIMA|23.5 C - Nublado - Viento 20.9 km/h O
+ACTUALIZADO|2026-12-15 13:01:16
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|“Pérdidas de hasta US$650 millones”: advierten que las inundaciones en Buenos Aires son un p...
-DETALLE1|Un estudio de la UADE alerta sobre una alta percepción del impacto del fenómeno por parte de los productores y profesionales del sector
+NOTICIA1|Alonso: su amistad con Sebastián Yatra y el boom que generó en las redes a partir su fanatis...
+DETALLE1|De sus días como repartidor de una carnicería a protagonizar su propia obra de teatro; en diálogo con LA NACION, el influencer habla de su historia familiar y el deseo de construir una vida independiente
 FUENTE1|La Nacion
-NOTICIA2|Rodrigo de Paul cantó con Los del fuego: cómo fue su despedida de soltero antes de casarse c...
-DETALLE2|El jugador fue el protagonista de una jornada a pura música rodeado de amigos y familiares
+NOTICIA2|Según el Ieral: la soja recuperó precio, pero la rentabilidad del campo sigue por debajo de ...
+DETALLE2|La suba de los costos es clave para que la ecuación siga complicada especialmente para arrendatarios
 FUENTE2|La Nacion
-NOTICIA3|El cierre del G20 en Miami: Caputo se reúne con Bessent y Milei expone ante los líderes del ...
-DETALLE3|El ministro de Economía se encontrará con el secretario del Tesoro de Trump, que auxilió el año pasado a la Argentina; antes, junto a Daza, mantuvo una reunión con el secretario de Energía; el Presidente será orador en los últimos dos plenarios
+NOTICIA3|La despedida de soltero de Rodrigo De Paul, a días de su casamiento con Tini Stoessel
+DETALLE3|El campeón del mundo ya está en la Argentina y disfrutó con sus amigos una celebración íntima antes de su boda con la cantante; las mejores imágenes de ese momento
 FUENTE3|La Nacion
-NOTICIA4|La Torre Eiffel tendrá una nueva directora tras el escándalo por apartar a empleadas durante...
-DETALLE4|Isabelle Knafou reemplazará a Patrick Branco Ruivo, quien dimitió después de que varias trabajadoras fueran apartadas durante una visita de religiosos hindúes en septiembre
-FUENTE4|Infobae Mundo
-NOTICIA5|Nuevo megacanje de prisioneros de guerra entre Ucrania y Rusia: intercambiaron 500 militares...
-DETALLE5|El canje, negociado por Washington en conversaciones tripartitas, fue confirmado por el Ministerio de Defensa ruso. También participó Emiratos Árabes Unidos para prestar asistencia humanitaria a los liberados
-FUENTE5|Infobae Mundo
-NOTICIA6|Binance habilitó la compra y venta de USDC directamente con pesos argentinos
-DETALLE6|La plataforma de criptomonedas incorporó un nuevo par de operaciones que permite acceder a la stablecoin sin conversiones intermedias; es la primera implementación local de su alianza global con Circle
+NOTICIA4|Los fenómenos de YouTube en 2026: de Alejo Igoa y “farmear aura” al boom del cuarteto y el m...
+DETALLE4|La responsable de Cultura y Tendencias de YouTube para Canadá y Latinoamérica analiza el crecimiento de los creadores digitales, el nuevo protagonismo del streaming argentino, la transformación de la industria musical y el impacto de la inteligencia artificial
+FUENTE4|La Nacion
+NOTICIA5|Se avecina una nueva ciclogénesis que traerá elevada humedad, episodios de inestabilidad, ot...
+DETALLE5|Un centro de bajas presiones que se formará sobre Uruguay tendrá consecuencias en el centro-este de la Argentina; cuándo llegará el alivio térmico y qué día podrían regresar las tormentas
+FUENTE5|La Nacion
+NOTICIA6|Qué podemos aprender de El Principito sobre el manejo de las emociones
+DETALLE6|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE6|La Nacion
-NOTICIA7|Trump cierra su cumbre del G20: tensiones, inteligencia artificial y una cena con Xi Jinping
-DETALLE7|El mandatario norteamericano busca imponer su agenda energética y comercial en una cumbre atravesada por las críticas europeas a Moscú; altas expectativas por las conversaciones entre Washington y Pekín
+NOTICIA7|Cómo transitar diciembre con menos estrés, según un especialista
+DETALLE7|En medio de fin de año y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
 FUENTE7|La Nacion
-NOTICIA8|El video viral de la despedida de soltero de Rodrigo De Paul, a días de su casamiento con Ti...
-DETALLE8|El campeón del mundo ya está en la Argentina y disfrutó con sus amigos una celebración íntima antes de su boda con la cantante
+NOTICIA8|Vuelve el Trambús, EN VIVO: cómo funciona el servicio tras su accidentado debut
+DETALLE8|La primera línea conecta Nueva Pompeya con Palermo y permite combinar con cinco líneas de subte y cuatro de tren; en su primer día de funcionamiento tuvo varios desperfectos y una unidad se incendió
 FUENTE8|La Nacion
-NOTICIA9|Road2Australia: los cruces confirmados para el torneo que reunirá a figuras del tenis en Bue...
-DETALLE9|Báez, Francisco Cerúndolo, Darderi y Etcheverry estarán entre los protagonistas de la segunda edición del certamen, en el Buenos Aires Lawn Tennis Club
-FUENTE9|La Nacion
-NOTICIA10|Crean un equipo especial de fiscales y realizan siete allanamientos, pero aún no encuentran ...
-DETALLE10|Detectives de la policía bonaerense buscan a dos adolescentes y a un joven de 18 años; el narcomenudeo, la hipótesis detrás del crimen
+NOTICIA9|Un paisaje que parecía artificial: la historia geológica detrás de la calzada amarilla que d...
+DETALLE9|Una misión realizada cerca de Hawái filmó un patrón rectangular en el lecho marino y permitió identificar las huellas dejadas por antiguas erupciones bajo el agua
+FUENTE9|Infobae Mundo
+NOTICIA10|Arnold Hardy, ganado de un premio Pulitzer: “No fue una foto de suerte”
+DETALLE10|Hace 80 años, un estudiante de física fue testigo del incendio más mortífero de los Estados Unidos
 FUENTE10|La Nacion
-NOTICIA11|Sturzenegger cuestionó a los bancos por las tasas de los plazos fijos UVA
-DETALLE11|El ministro comparó las condiciones que ofrecen las entidades financieras a los depósitos de particulares con las que aceptaron para captar fondos del FGS
+NOTICIA11|Colombia rompe relaciones con Cuba y Nicaragua y da 24 horas a sus diplomáticos para abandon...
+DETALLE11|De la Espriella cumplió una de sus promesas de campaña en medio de la creciente presión de Trump sobre La Habana y de la incertidumbre por la salud de Ortega
 FUENTE11|La Nacion
-NOTICIA12|Una basílica con toboganes y un parque acuático para Tevez: la fábrica que convirtió los jue...
-DETALLE12|El Grupo Cruci nació en 1992 con un pelotero armado con una lona y unos caños; hoy emplea a 450 personas, fabrica en Rosario y busca que las exportaciones lleguen al 30% de la facturación
+NOTICIA12|Ofensiva contra las pandillas en Haití: la ONU registró casi 300 muertos en nueve días y cue...
+DETALLE12|Las operaciones dejaron además 150 heridos y más de 16.000 desplazados; el organismo pidió investigar posibles violaciones de los derechos humanos
 FUENTE12|La Nacion
-NOTICIA13|Quirno aseguró que la Argentina “está jugando en las grandes ligas” y dijo que no es necesar...
-DETALLE13|El canciller contó, además, detalles de la gala en Mar-a-Lago; reveló que Jared Kushner le preguntó a Javier Milei cómo reconstruir la franja de Gaza en base a “lo que se hizo en el país”
+NOTICIA13|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE13|Este martes la divisa cotiza a $1655 para la venta en el Banco Nación; en tanto, el dólar blue se ubicó en los $1705 para la misma operación
 FUENTE13|La Nacion
-NOTICIA14|Vuelve el Trambús, EN VIVO: cómo funciona el servicio tras su accidentado debut
-DETALLE14|La primera línea conecta Nueva Pompeya con Palermo y permite combinar con cinco líneas de subte y cuatro de tren; en su primer día de funcionamiento tuvo varios desperfectos y una unidad se incendió
+NOTICIA14|River vs. Belgrano: cuándo se juega el Trofeo de Campeones 2026
+DETALLE14|El partido entre los campeones de Apertura y Clausura tendrá lugar este fin de semana en el estadio Mario Alberto Kempes de Córdoba
 FUENTE14|La Nacion
-NOTICIA15|Inflación de noviembre: cuál es el IPC acumulado y qué proyectan las consultoras para este año
-DETALLE15|El dato del Indec se conocerá este martes a las 16 horas; el análisis de los principales especialistas y las definiciones del Gobierno
+NOTICIA15|Javier Milei en la cumbre del G20 EN VIVO: el Presidente expone en dos sesiones y participa ...
+DETALLE15|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE15|La Nacion
-NOTICIA16|Javier Milei en la cumbre del G20 EN VIVO: el Presidente expone en dos sesiones y participa ...
-DETALLE16|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA16|Megacompra de tierras: un importante grupo mendocino y el empresario Martín Varsavsky se que...
+DETALLE16|La familia Barbera y Varsavsky adquirieron la sociedad propietaria de El Sosneado; evalúan proyectos agropecuarios, energéticos y turísticos; no trascendió el monto de la operación
 FUENTE16|La Nacion
-NOTICIA17|Este viernes llegan dos helicópteros Black Hawk comprados a los Estados Unidos y se espera u...
-DETALLE17|El ministerio de Defensa destacó su inminente llegada en redes sociales y Presti lo definió como “un paso más en la modernización” de la fuerza
+NOTICIA17|El procurador sostiene que Gildo Insfrán no puede ir por la novena reelección en Formosa y d...
+DETALLE17|Eduardo Casal presentó hoy un dictamen en el que afirma que el intento del gobernador del PJ “viola el sistema republicano”; el máximo tribunal podría resolver el conflicto antes de fin de año
 FUENTE17|La Nacion
-NOTICIA18|Lunares: todo lo que hay que saber antes de la exposición al sol y cuándo consultar con el m...
-DETALLE18|Jorge Tartaglione, médico, remarcó en LN+ la importancia de la prevención temprana para detectar anomalías en la piel durante el verano; el 53% de los melanomas se atribuye a la radiación solar, según los especialistas
+NOTICIA18|Próximo partido de River: cuándo juega vs. Belgrano, por el Trofeo de Campeones 2026
+DETALLE18|El Millonario conquistó recientemente el Torneo Clausura y puede cerrar un año muy irregular con otra estrella
 FUENTE18|La Nacion
-NOTICIA19|La reflexión de Marian Rojas Estapé, psiquiatra, sobre cómo mejorar los vínculos
-DETALLE19|La especialista advirtió sobre las consecuencias de vivir acelerados y consumir contenidos sin detenerse a reflexionar; además, señaló que el desarrollo exterior de la sociedad no estuvo acompañado por una mayor atención a las emociones
-FUENTE19|La Nacion
-NOTICIA20|Pilar Sordo y una clave para fortalecer la estabilidad emocional y lograr un mayor equilibrio
-DETALLE20|En una entrevista con LA NACION, la especialista analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA19|Polémica en Australia: una dirigente política ofreció alcohol a un reno en un acto navideño
+DETALLE19|El animal Rocky bebió cerca de la mitad del contenido tras recibir el vaso frente a un pub de Boonah, donde la dirigente participaba en un recorrido con otro ejemplar
+FUENTE19|Infobae Mundo
+NOTICIA20|En el G20, Mark Carney anunció que Canadá negociará un acuerdo de libre comercio con Brasil:...
+DETALLE20|Ambos países aceleran tratativas bilaterales ante lo que perciben como una paralización del bloque regional
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
