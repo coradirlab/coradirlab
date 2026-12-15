@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.9 C - Despejado - Viento 22.9 km/h NO
-ACTUALIZADO|2026-12-15 03:01:13
+CLIMA|16.3 C - Despejado - Viento 27.7 km/h NO
+ACTUALIZADO|2026-12-15 04:01:15
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La ONU alertó que las víctimas civiles en Ucrania alcanzaron en 2026 su nivel más alto desde...
-DETALLE1|Entre junio y noviembre de este año, al menos 2.087 civiles murieron y unos 12.400 resultaron heridos en territorio ucraniano, un aumento del 76% en comparación con el mismo período de 2025
-FUENTE1|Infobae Mundo
-NOTICIA2|Stefano Di Carlo, presidente de River: “El torneo argentino es el más importante después de ...
-DETALLE2|El dirigente del Millonario hizo un balance de la temporada tras la consagración ante Rosario Central; defendió la continuidad de Leonardo Ponzio y explicó qué pasó con Ángel Di María, que le negó el saludo
+NOTICIA1|En el día de su debut, una unidad del trambús se prendió fuego en Caballito
+DETALLE1|El incendio ocurrió en la intersección de las avenidas Rivadavia y La Plata; todos los pasajeros lograron evacuar por sus propios medios y Bomberos de la Ciudad trabajaron para controlar las llamas, que consumieron por completo el vehículo
+FUENTE1|La Nacion
+NOTICIA2|Las grandes incógnitas para 2027
+DETALLE2|El fin de las PASO: el juego de Milei, Kicillof y Massa; ¿Santilli candidato en CABA?; la gran incógnita: Cristina Kirchner; riesgos para la libertad en un gobierno libertario; la alianza Mahiques-Lijo
 FUENTE2|La Nacion
-NOTICIA3|Elecciones especiales en California: la fecha de 2027 en la que Los Ángeles elegirá al reemp...
-DETALLE3|Elección especial en Los Ángeles: el Distrito 4 elegirá al reemplazo de Nithya Raman el 8 de junio de 2027, con posible balotaje el 31 de agosto
+NOTICIA3|Milei reivindicó su gestión en el G20: “Hay que correr al Estado del medio”
+DETALLE3|El Presidente elogió el proceso de “desregulación” de su gobierno y sostuvo que la Argentina “es un ejemplo”; “El empresario es un benefactor social”, agregó
 FUENTE3|La Nacion
 NOTICIA4|Javier Milei en la cumbre del G20 EN VIVO: el Presidente expone en dos sesiones y participa ...
 DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|La Conmebol publicó el ranking con los mejores 30 equipos de la Libertadores: en qué lugar q...
-DETALLE5|El ente que regula el fútbol sudamericano dio a conocer la lista actualizada con los clubes mejor posicionados a nivel continental
+NOTICIA5|Donald Trump y Xi Jinping escucharon “Por una cabeza” de Carlos Gardel en la cena del G20 en...
+DETALLE5|Los presidentes de Estados Unidos y China ingresaron a la recepción y se detuvieron a escuchar uno de los tangos más emblemáticos del país durante su ingreso al ágape con Milei como testigo
 FUENTE5|La Nacion
-NOTICIA6|MasterChef Celebrity: “¿Querés decir que las demás no siguieron la receta?”, el comentario p...
-DETALLE6|El mejor plato de la noche vino acompañado de una polémica
+NOTICIA6|El Gobierno intimó a ATE y el gremio postergará por 48 horas las medidas de fuerza y el paro...
+DETALLE6|La Administración Nacional de Aviación Civil (ANAC) rechazó el preaviso presentado por el sindicato al considerar que no garantiza los servicios mínimos aeroportuarios
 FUENTE6|La Nacion
-NOTICIA7|Trump recibió a los líderes de las principales potencias mundiales en una cena de gala por l...
-DETALLE7|La velada se realizó en la residencia del mandatario estadounidense en Mar-a-Lago, Florida, y contó con la presencia de Xi Jinping, Serguéi Lavrov, otros líderes mundiales y referentes de las principales empresas tecnológicas
-FUENTE7|Infobae Mundo
-NOTICIA8|Trump recibió a Xi Jinping en la cena en Mar-a-Lago con una canción de Carlos Gardel
-DETALLE8|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE8|La Nacion
-NOTICIA9|El Gobierno declaró como organizaciones terroristas a dos de las principales bandas criminal...
-DETALLE9|Se trata del Primeiro Comando da Capital (PCC) y del Comando Vermelho (CV); la medida publicada en el Boletín Oficial busca prevenir su eventual instalación en el territorio argentino
+NOTICIA7|EAD de venezolanos y la advertencia del Uscis: “La documentación para este subgrupo de benef...
+DETALLE7|EAD de venezolanos con TPS: qué permisos de trabajo ya no son válidos según el Uscis, qué cambió con la Corte Suprema y qué pueden pedir los empleadores.
+FUENTE7|La Nacion
+NOTICIA8|El régimen norcoreano anunció cambios en su estrategia nuclear y advirtió que Japón se convi...
+DETALLE8|La decisión fue anunciada el martes por Kim Jong Sik, alto funcionario del Partido de los Trabajadores, quien adelantó que las capacidades nucleares ocuparán un lugar central en la reunión plenaria de fin de año del partido gobernante, donde se propondrán nuevas medidas para “reforzar la postura nuclear del Estado”,...
+FUENTE8|Infobae Mundo
+NOTICIA9|Regina Otero, centenaria de 109 años: “No sé cuál es el secreto de vivir tanto, pero creo qu...
+DETALLE9|Regina Otero, de 109 años, comparte su historia de longevidad tras ser reconocida como la persona más longeva de su centro y reflexiona sobre los hábitos que marcaron su vida
 FUENTE9|La Nacion
-NOTICIA10|LaMelo Ball anota 29 en su regreso tras lesión y Timberwolves vencen 119-115 al Jazz
-DETALLE10|LaMelo Ball brilló con 29 puntos y 7 asistencias, liderando el triunfo de Minnesota sobre Utah 119-115, tras recuperarse de un esguince. Utah casi remonta una desventaja de 21 puntos, pero no logró revertir el marcador pese al esfuerzo de Keyonte George y Jaren Jackson Jr.
-FUENTE10|Clarin
-NOTICIA11|Mikal Bridges anota 30 puntos, su mejor marca de la temporada, y Knicks vencen a Rockets 113...
-DETALLE11|El conjunto neoyorquino logró su segunda victoria en ocho encuentros, destacando el aporte de Bridges con 30 puntos y Shamet desde el banco.Houston, sin su líder habitual, sufrió su segunda derrota consecutiva, siendo incapaz de superar la defensa rival pese al esfuerzo de Thompson.
-FUENTE11|Clarin
-NOTICIA12|La psicología dice que las personas que siempre necesitan un plan antes de poder disfrutar d...
-DETALLE12|Qué significa necesitar tener todo planificado para poder disfrutar, según la psicología.
-FUENTE12|Clarin
-NOTICIA13|El Gobierno puso en marcha la venta de material rodante del Belgrano Cargas: cuándo serán la...
-DETALLE13|La medida fue oficializada mediante tres resoluciones del Ministerio de Economía, publicadas este martes en el Boletín Oficial. Los remates corresponden a las líneas Belgrano, San Martín y Urquiza, y forman parte del proceso de privatización de la empresa estatal.
-FUENTE13|Clarin
-NOTICIA14|Javier Milei participó de una cena de gala del G20 organizada por Trump en Mar-a-Lago
-DETALLE14|El líder libertario fue al evento en el club en Palm Beach acompañado por el canciller Pablo Quirno; el presidente norteamericano brindó un discurso ante los mandatarios del bloque, hubo una nueva foto de familia y cantó Andrea Bocelli
+NOTICIA10|Un nuevo restaurante del Bajo Belgrano abrió donde estaba Sucre y se especializa en carnes: ...
+DETALLE10|“Queremos que descubran por qué cada carne es diferente y qué la hace especial”, afirman sus propietarios
+FUENTE10|La Nacion
+NOTICIA11|Un amor que le cambió la manera de mirar las Malvinas, una enfermedad, un partido del Mundia...
+DETALLE11|Las islas son capítulo de la historia argentina, pero para ella son un lugar que la conecta con el amor de su vida
+FUENTE11|La Nacion
+NOTICIA12|Deslumbrante. Máxima impactó con sus estilismos en Catar, que incluyeron un impresionante de...
+DETALLE12|En visita oficial junto al rey Guillermo Alejandro, la soberana volvió a demostrar por qué es una de las reinas más eleganes y le hizo un guiño a la jequesa Mozah
+FUENTE12|La Nacion
+NOTICIA13|La ONU alertó que las víctimas civiles en Ucrania alcanzaron en 2026 su nivel más alto desde...
+DETALLE13|Entre junio y noviembre de este año, al menos 2.087 civiles murieron y unos 12.400 resultaron heridos en territorio ucraniano, un aumento del 76% en comparación con el mismo período de 2025
+FUENTE13|Infobae Mundo
+NOTICIA14|Stefano Di Carlo, presidente de River: “El torneo argentino es el más importante después de ...
+DETALLE14|El dirigente del Millonario hizo un balance de la temporada tras la consagración ante Rosario Central; defendió la continuidad de Leonardo Ponzio y explicó qué pasó con Ángel Di María, que le negó el saludo
 FUENTE14|La Nacion
-NOTICIA15|Antetokounmpo logra un triple-doble en triunfo del Heat 125-120 sobre los Bulls
-DETALLE15|El conjunto de Miami, liderado por Adebayo y Antetokounmpo, superó a Chicago 125-120 tras dominar el segundo cuarto y resistir un cierre ajustado.A pesar de la remontada tardía de los locales, Miami se afianza con un triple de Adebayo, logrando un notable récord tras un inicio complicado.
-FUENTE15|Clarin
-NOTICIA16|"Todavía me queda el viento"
-DETALLE16|
-FUENTE16|Clarin
-NOTICIA17|Milei participó de la cena de gala de Trump por el G20: noche de smoking, otra foto cerca de...
-DETALLE17|El Presidente llegó con el canciller Pablo Quirno a la mansión de verano del republicano.Repitió ubicación central en una foto grupal con jefes de Estado y de Gobierno.A quiénes recibió Trump en persona y el cierre con uno de sus cantantes favoritos.
-FUENTE17|Clarin
-NOTICIA18|“Presunto sabotaje”: el Garrahan analiza una reiteración de fallas y roturas en el hospital
-DETALLE18|La semana pasada, se inundaron un baño y un pasillo central, hechos que se suman a otros anteriores similares; apuntan a la coincidencia temporal con el cnflicto gremial
-FUENTE18|La Nacion
-NOTICIA19|Delcy Rodríguez firmó un decreto para indultar a más de 1000 presos políticos: “Reconciliaci...
-DETALLE19|La presidenta interina de Venezuela anunció la medida este lunes; muchos de los amnistiados participaron en protestas lideradas por la oposición durante las últimas décadas y fueron detenidos por el régimen chavista
+NOTICIA15|Elecciones especiales en California: la fecha de 2027 en la que Los Ángeles elegirá al reemp...
+DETALLE15|Elección especial en Los Ángeles: el Distrito 4 elegirá al reemplazo de Nithya Raman el 8 de junio de 2027, con posible balotaje el 31 de agosto
+FUENTE15|La Nacion
+NOTICIA16|La Conmebol publicó el ranking con los mejores 30 equipos de la Libertadores: en qué lugar q...
+DETALLE16|El ente que regula el fútbol sudamericano dio a conocer la lista actualizada con los clubes mejor posicionados a nivel continental
+FUENTE16|La Nacion
+NOTICIA17|MasterChef Celebrity: “¿Querés decir que las demás no siguieron la receta?”, el comentario p...
+DETALLE17|El mejor plato de la noche vino acompañado de una polémica
+FUENTE17|La Nacion
+NOTICIA18|Trump recibió a los líderes de las principales potencias mundiales en una cena de gala por l...
+DETALLE18|La velada se realizó en la residencia del mandatario estadounidense en Mar-a-Lago, Florida, y contó con la presencia de Xi Jinping, Serguéi Lavrov, otros líderes mundiales y referentes de las principales empresas tecnológicas
+FUENTE18|Infobae Mundo
+NOTICIA19|Trump recibió a Xi Jinping en la cena en Mar-a-Lago con una canción de Carlos Gardel
+DETALLE19|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE19|La Nacion
-NOTICIA20|EN VIVO Trump recibe a los líderes de las potencias mundiales para la cena de gala de la cum...
-DETALLE20|Tras la tradicional fotografía de familia entre los mandatarios que participan de la cumbre, el líder republicano ofrece una cena en su residencia de Mar-a-Lago, con un menú que combina platos de inspiración francesa y productos estadounidenses
-FUENTE20|Infobae Mundo
+NOTICIA20|El Gobierno declaró como organizaciones terroristas a dos de las principales bandas criminal...
+DETALLE20|Se trata del Primeiro Comando da Capital (PCC) y del Comando Vermelho (CV); la medida publicada en el Boletín Oficial busca prevenir su eventual instalación en el territorio argentino
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
