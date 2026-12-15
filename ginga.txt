@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|22.7 C - Nublado - Viento 20.1 km/h O
-ACTUALIZADO|2026-12-15 19:50:32
+CLIMA|22.4 C - Nublado - Viento 20.3 km/h O
+ACTUALIZADO|2026-12-15 20:01:21
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Calendario de feriados 2027 en Argentina: uno por uno, los días definidos y los que esperan ...
-DETALLE1|Ya se puede consultar el listado de asuetos inamovibles; los trasladables tienen una regla fija para saber a qué fecha pasan; solo resta la definición oficial sobre los días no laborables
+NOTICIA1|La agenda de la TV del miércoles: las copas de las ligas de Europa, como principal atracción
+DETALLE1|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
 FUENTE1|La Nacion
-NOTICIA2|Hallan el primer pulpo de aguas profundas con dos brazos reproductores: “Un evento bastante ...
-DETALLE2|Científicos españoles descubrieron una especie de cefalópodo con una mutación poco usual; según los expertos este caso es único y se diferencia de los 18 ejemplares con características similares antes registrados; descubrí los detalles
+NOTICIA2|La UIA pidió fortalecer la relación con Brasil y advirtió sobre los riesgos para la industri...
+DETALLE2|La central fabril destacó que una de cada cuatro exportaciones industriales tiene como destino el mercado brasileño y reclamó convertir al Mercosur en una plataforma para mejorar la competitividad; críticas por China
 FUENTE2|La Nacion
-NOTICIA3|Calendario mensual 2027 para imprimir en la Argentina
-DETALLE3|La alternativa de contar con todos los meses en papel permite anotar fechas y eventos importantes y visualizarlos rápidamente; descubrí los detalles
+NOTICIA3|Sylvester Stallone donó 200.000 dólares a una fundación médica sensibilizado por una difícil...
+DETALLE3|El actor canalizó su angustia personal tras la cirugía de Sophia en un compromiso solidario duradero; la fundación que respaldó continúa su labor médica
 FUENTE3|La Nacion
-NOTICIA4|Zelensky dice que está dispuesto a dejar el cargo si Rusia pone fin a la guerra
-DETALLE4|El presidente ucraniano aseguró que renunciaría y no competiría en futuras elecciones si su salida contribuyera a terminar el conflicto; reclamó garantías de seguridad respaldadas por Estados Unidos para evitar una nueva ofensiva rusa
+NOTICIA4|Calendario de feriados 2027 en Argentina: uno por uno, los días definidos y los que esperan ...
+DETALLE4|Ya se puede consultar el listado de asuetos inamovibles; los trasladables tienen una regla fija para saber a qué fecha pasan; solo resta la definición oficial sobre los días no laborables
 FUENTE4|La Nacion
-NOTICIA5|Bloquearon en todo el país un sitio de “mercados de predicción” que captaba apostadores sin ...
-DETALLE5|Lo dispuso la Justicia porteña tras la intervención de la Lotería de la Ciudad de Buenos (Lotba)
+NOTICIA5|Hallan el primer pulpo de aguas profundas con dos brazos reproductores: “Un evento bastante ...
+DETALLE5|Científicos españoles descubrieron una especie de cefalópodo con una mutación poco usual; según los expertos este caso es único y se diferencia de los 18 ejemplares con características similares antes registrados; descubrí los detalles
 FUENTE5|La Nacion
-NOTICIA6|La deuda bruta se redujo en cerca de US$7000 millones en noviembre
-DETALLE6|La suba del 4,6% que registró el dólar ese mes explicó el 87% de la baja por “ajustes estadísticos” contables
+NOTICIA6|Calendario mensual 2027 para imprimir en la Argentina
+DETALLE6|La alternativa de contar con todos los meses en papel permite anotar fechas y eventos importantes y visualizarlos rápidamente; descubrí los detalles
 FUENTE6|La Nacion
-NOTICIA7|Quién es la nueva heredera del poder de Uzbekistán que se codea con los líderes mundiales y ...
-DETALLE7|A los 42 años, la hija de Shavkat Mirziyoyev acumula cargos, dirige el partido oficialista y gana espacio diplomático; sus apariciones junto a Vladimir Putin y en el G20 alimentan la hipótesis de una sucesión familiar en el hermético sistema político uzbeko
+NOTICIA7|Zelensky dice que está dispuesto a dejar el cargo si Rusia pone fin a la guerra
+DETALLE7|El presidente ucraniano aseguró que renunciaría y no competiría en futuras elecciones si su salida contribuyera a terminar el conflicto; reclamó garantías de seguridad respaldadas por Estados Unidos para evitar una nueva ofensiva rusa
 FUENTE7|La Nacion
-NOTICIA8|Cuatro personas murieron en un choque frontal entre un auto y una camioneta sobre la ruta 38...
-DETALLE8|El accidente ocurrió a la altura del paraje Los Guchea; las víctimas fatales viajaban en un Volkswagen Suran que habría invadido el carril contrario e impactado contra una Amarok
+NOTICIA8|Bloquearon en todo el país un sitio de “mercados de predicción” que captaba apostadores sin ...
+DETALLE8|Lo dispuso la Justicia porteña tras la intervención de la Lotería de la Ciudad de Buenos (Lotba)
 FUENTE8|La Nacion
-NOTICIA9|Un estudio determinó que los perros que nacieron en pandemia presentan problemas de conducta
-DETALLE9|Un estudio del Royal Veterinary College en el Reino Unido evaluó a cachorros criados durante las restricciones de 2020 y detectó altos índices de ansiedad por separación y dificultades en el paseo
+NOTICIA9|La deuda bruta se redujo en cerca de US$7000 millones en noviembre
+DETALLE9|La suba del 4,6% que registró el dólar ese mes explicó el 87% de la baja por “ajustes estadísticos” contables
 FUENTE9|La Nacion
-NOTICIA10|A ocho años de la Copa del Mundo, Arabia Saudita avanza en la construcción de nuevos e impon...
-DETALLE10|El país asiático completó la remodelación del Rey Fahd de Riad e inauguró el Aramco Stadium; todavía tiene pendientes otras 10 construcciones y tres renovaciones
+NOTICIA10|Quién es la nueva heredera del poder de Uzbekistán que se codea con los líderes mundiales y ...
+DETALLE10|A los 42 años, la hija de Shavkat Mirziyoyev acumula cargos, dirige el partido oficialista y gana espacio diplomático; sus apariciones junto a Vladimir Putin y en el G20 alimentan la hipótesis de una sucesión familiar en el hermético sistema político uzbeko
 FUENTE10|La Nacion
-NOTICIA11|Javier Milei en la cumbre del G20 EN VIVO: el Presidente expone en dos sesiones y participa ...
-DETALLE11|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA11|Cuatro personas murieron en un choque frontal entre un auto y una camioneta sobre la ruta 38...
+DETALLE11|El accidente ocurrió a la altura del paraje Los Guchea; las víctimas fatales viajaban en un Volkswagen Suran que habría invadido el carril contrario e impactado contra una Amarok
 FUENTE11|La Nacion
-NOTICIA12|Milei celebró la baja de la inflación con un video hecho con IA donde espanta “al fantasma d...
-DETALLE12|El presidente compartió una animación luego de que se conociera el dato de noviembre; dijo que “alguien tiene que hacer las cosas bien” y descartó un “plan platita” para 2027
+NOTICIA12|Un estudio determinó que los perros que nacieron en pandemia presentan problemas de conducta
+DETALLE12|Un estudio del Royal Veterinary College en el Reino Unido evaluó a cachorros criados durante las restricciones de 2020 y detectó altos índices de ansiedad por separación y dificultades en el paseo
 FUENTE12|La Nacion
-NOTICIA13|La exnovia de un jugador de la selección argentina presentó a su nuevo novio con una foto qu...
-DETALLE13|Agustina Bascerano aprovechó la ocasión para felicitar a su actual pareja por su cumpleaños; las tiernas imágenes que compartió
+NOTICIA13|A ocho años de la Copa del Mundo, Arabia Saudita avanza en la construcción de nuevos e impon...
+DETALLE13|El país asiático completó la remodelación del Rey Fahd de Riad e inauguró el Aramco Stadium; todavía tiene pendientes otras 10 construcciones y tres renovaciones
 FUENTE13|La Nacion
-NOTICIA14|Darío Toviggino: el hermano del tesorero de la AFA que dejó su nombre en una red de sociedad...
-DETALLE14|La Justicia lo vincula a Malte, la firma que se utilizó para comprar la mansión de Villa Rosa, y a otras sociedades investigadas; los departamentos y la camioneta todo terreno
+NOTICIA14|Javier Milei en la cumbre del G20 EN VIVO: el Presidente expone en dos sesiones y participa ...
+DETALLE14|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE14|La Nacion
-NOTICIA15|Brasil, México y Canadá sellan un acercamiento que se perfila como un contrapeso regional a ...
-DETALLE15|El acercamiento entre Lula, Carney y Sheinbaum busca ampliar la cooperación regional en medio de las tensiones comerciales con Washington
+NOTICIA15|Milei celebró la baja de la inflación con un video hecho con IA donde espanta “al fantasma d...
+DETALLE15|El presidente compartió una animación luego de que se conociera el dato de noviembre; dijo que “alguien tiene que hacer las cosas bien” y descartó un “plan platita” para 2027
 FUENTE15|La Nacion
-NOTICIA16|Un productor sufrió daños en 1000 hectáreas de arroz tras un temporal con granizo y vientos ...
-DETALLE16|En la zona de La Paz, Entre Ríos, Martín Dordelly registró un impacto de distinta intensidad en su campo; en Corrientes, en tanto, estimaron que más de 2000 hectáreas de cultivos sufrieron pérdidas
+NOTICIA16|La exnovia de un jugador de la selección argentina presentó a su nuevo novio con una foto qu...
+DETALLE16|Agustina Bascerano aprovechó la ocasión para felicitar a su actual pareja por su cumpleaños; las tiernas imágenes que compartió
 FUENTE16|La Nacion
-NOTICIA17|En el cierre del G20, Milei rechazó la regulación de la inteligencia artificial: “Para innov...
-DETALLE17|En la segunda y última jornada de la cumbre, el Presidente defendió el desarrollo tecnológico sin restricciones preventivas; cuestionó además los pronósticos sobre la pérdida de empleos y convocó a los emprendedores del mundo a invertir en Argentina
+NOTICIA17|Darío Toviggino: el hermano del tesorero de la AFA que dejó su nombre en una red de sociedad...
+DETALLE17|La Justicia lo vincula a Malte, la firma que se utilizó para comprar la mansión de Villa Rosa, y a otras sociedades investigadas; los departamentos y la camioneta todo terreno
 FUENTE17|La Nacion
-NOTICIA18|“Un desmonte bajo el agua”: así es el primer documental argentino que expone la pesca de arr...
-DETALLE18|Con la narración de Elena Roger e imágenes inéditas del Atlántico Sur, Arrastre: un mar sin control revela cómo redes del ancho de una cancha de fútbol arrasan el lecho marino en un ecosistema donde apenas el 8% tiene protección estricta
+NOTICIA18|Brasil, México y Canadá sellan un acercamiento que se perfila como un contrapeso regional a ...
+DETALLE18|El acercamiento entre Lula, Carney y Sheinbaum busca ampliar la cooperación regional en medio de las tensiones comerciales con Washington
 FUENTE18|La Nacion
-NOTICIA19|Motín, toma de rehenes y fuga en un Instituto de Menores en Pablo Nogués
-DETALLE19|Quemaron colchones y tomaron cautivas a dos trabajadoras antes de escapar; tres ya fueron recapturados
+NOTICIA19|Un productor sufrió daños en 1000 hectáreas de arroz tras un temporal con granizo y vientos ...
+DETALLE19|En la zona de La Paz, Entre Ríos, Martín Dordelly registró un impacto de distinta intensidad en su campo; en Corrientes, en tanto, estimaron que más de 2000 hectáreas de cultivos sufrieron pérdidas
 FUENTE19|La Nacion
-NOTICIA20|Fibromialgia: las señales de alerta de una enfermedad que afecta más a las mujeres
-DETALLE20|Jorge Tartaglione detalló en LN+ el impacto del diagnóstico en la vida diaria de las pacientes; señaló que el abordaje de esta patología debe ser multidisciplinario para mejorar la calidad de vida
-FUENTE20|La Nacion
+NOTICIA20|En fosas comunes y con signos de violencia: los muertos en las cárceles de Nayib Bukele en E...
+DETALLE20|Organizaciones de derechos humanos han denunciado crímenes de lesa humanidad en la furiosa guerra contra las pandillas lanzada por el presidente.Desaparecidos, presos sin condena y familiares que encuentran una verdad aterradora.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
