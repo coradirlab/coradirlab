@@ -1,9 +1,9 @@
 CANAL|CoradirLab TV
 CLIMA|15.6 C - Despejado - Viento 12.3 km/h N
-ACTUALIZADO|2026-12-15 01:01:13
+ACTUALIZADO|2026-12-15 01:05:18
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei en la cumbre del G20 EN VIVO: el Presidente participa de una cena organizada po...
+NOTICIA1|Javier Milei en la cumbre del G20 EN VIVO: el Presidente acudió a una cena organizada por Tr...
 DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
 NOTICIA2|Delcy Rodríguez firmó un decreto para indultar a más de 1000 presos políticos: “Reconciliaci...
@@ -36,14 +36,14 @@ FUENTE10|La Nacion
 NOTICIA11|Javier Milei participó de una cena de recepción del G20 organizada por Trump en Mar-a-Lago
 DETALLE11|El mandatario nacional llegó al evento acompañado por el canciller Pablo Quirno; el presidente de Estados Unidos brindó un discurso ante los jefes de Estado y hubo una nueva foto de familia
 FUENTE11|La Nacion
-NOTICIA12|Cartas de lectores: Encuestas alarmantes, realidad, transparencia
-DETALLE12|
+NOTICIA12|La transparencia educativa es democratizar la información
+DETALLE12|El DNU 1483/2026 es un paso adelante para saber qué se aprende en las escuelas y permitir una evaluación periódica del sistema educativo
 FUENTE12|La Nacion
-NOTICIA13|Premios sin valor
+NOTICIA13|Cartas de lectores: Encuestas alarmantes, realidad, transparencia
 DETALLE13|
 FUENTE13|La Nacion
-NOTICIA14|La transparencia educativa es democratizar la información
-DETALLE14|El DNU 1483/2026 es un paso adelante para saber qué se aprende en las escuelas y permitir una evaluación periódica del sistema educativo
+NOTICIA14|Premios sin valor
+DETALLE14|
 FUENTE14|La Nacion
 NOTICIA15|Costa atlántica, Punta del Este, Brasil y más. Dime un destino turístico y te diré cómo lo a...
 DETALLE15|
@@ -51,17 +51,17 @@ FUENTE15|La Nacion
 NOTICIA16|Hay alerta amarilla, naranja y roja por tormentas para este martes 15 de diciembre: las prov...
 DETALLE16|El Servicio Meteorológico Nacional informó que se esperan lluvias en varias provincias del país; en la ciudad de Buenos Aires la máxima alcanzará los 29 grados
 FUENTE16|La Nacion
-NOTICIA17|Una cocina se renovó y todo el proyecto se pensó a partir de los pisos vintage
-DETALLE17|El estudio Loom House acompañó a Inés en su retorno al hogar en el que creció en Belgrano, esta vez acompañada por su pareja y su pequeño hijo. El centro del proyecto fue la cocina, que les encantaba, pero había que aggiornar.
+NOTICIA17|Noche de paz
+DETALLE17|Cada 24 de diciembre, cuando la Nochebuena llega y reúne a familias y amigos alrededor de una mesa, hay canciones que regresan puntualmente a nuestra memoria
 FUENTE17|La Nacion
-NOTICIA18|El accidente total ya es posible
-DETALLE18|La velocidad, la automatización, la sincronización y la concatenación de los sistemas informáticos no serían tan temibles si no estuvieran conectados con los sistemas reales, si no funcionaran como los controladores de nuestras estructuras vitales de supervivencia
+NOTICIA18|Dejó su trabajo y su vida para viajar de Ushuaia a Alaska en moto: dice que tardará cinco años
+DETALLE18|Santiago Beni dejó su trabajo de siete años en la fábrica de agua y soda de su familia; ya lleva 18.500 kilómetros a bordo de la Honda Wave 110 que usaba para moverse por la ciudad
 FUENTE18|La Nacion
-NOTICIA19|Noche de paz
-DETALLE19|Cada 24 de diciembre, cuando la Nochebuena llega y reúne a familias y amigos alrededor de una mesa, hay canciones que regresan puntualmente a nuestra memoria
+NOTICIA19|El accidente total ya es posible
+DETALLE19|La velocidad, la automatización, la sincronización y la concatenación de los sistemas informáticos no serían tan temibles si no estuvieran conectados con los sistemas reales, si no funcionaran como los controladores de nuestras estructuras vitales de supervivencia
 FUENTE19|La Nacion
-NOTICIA20|Dejó su trabajo y su vida para viajar de Ushuaia a Alaska en moto: dice que tardará cinco años
-DETALLE20|Santiago Beni dejó su trabajo de siete años en la fábrica de agua y soda de su familia; ya lleva 18.500 kilómetros a bordo de la Honda Wave 110 que usaba para moverse por la ciudad
+NOTICIA20|Una cocina se renovó y todo el proyecto se pensó a partir de los pisos vintage
+DETALLE20|El estudio Loom House acompañó a Inés en su retorno al hogar en el que creció en Belgrano, esta vez acompañada por su pareja y su pequeño hijo. El centro del proyecto fue la cocina, que les encantaba, pero había que aggiornar.
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
