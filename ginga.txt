@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|23 C - Nublado - Viento 16.5 km/h O
-ACTUALIZADO|2026-12-15 11:38:37
+CLIMA|23.3 C - Parcialmente nublado - Viento 19.4 km/h O
+ACTUALIZADO|2026-12-15 12:01:20
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Aristóteles, filósofo griego: “Es evidente que la sabiduría es la más exacta de las ciencias”
-DETALLE1|Aristóteles, filósofo griego: “Es evidente que la sabiduría es la más exacta de las ciencias”
+NOTICIA1|“Pérdidas de hasta US$650 millones”: advierten que las inundaciones en Buenos Aires son un p...
+DETALLE1|Un estudio de la UADE alerta sobre una alta percepción del impacto del fenómeno por parte de los productores y profesionales del sector
 FUENTE1|La Nacion
-NOTICIA2|En fotos. Todos los invitados a la presentación del libro del papa León XIV en Argentina en ...
-DETALLE2|Las autoras Nunzia Locatelli y Cinthia Suárez reconstruyen en “León XIV. Argentina, el abrazo de un pueblo” las visita histórica del Sumo Pontífice a nuestro país
+NOTICIA2|Rodrigo de Paul cantó con Los del fuego: cómo fue su despedida de soltero antes de casarse c...
+DETALLE2|El jugador fue el protagonista de una jornada a pura música rodeado de amigos y familiares
 FUENTE2|La Nacion
-NOTICIA3|Xuxa en la Argentina 2027: cómo comprar las entradas y el precio de los tickets
-DETALLE3|
+NOTICIA3|El cierre del G20 en Miami: Caputo se reúne con Bessent y Milei expone ante los líderes del ...
+DETALLE3|El ministro de Economía se encontrará con el secretario del Tesoro de Trump, que auxilió el año pasado a la Argentina; antes, junto a Daza, mantuvo una reunión con el secretario de Energía; el Presidente será orador en los últimos dos plenarios
 FUENTE3|La Nacion
-NOTICIA4|Cuánto cuesta el pan dulce que vende Damián Betular para la Navidad 2026
-DETALLE4|El pastelero ofrece el tradicional postre para las Fiestas a un precio competitivo; enterate cómo podés adquirirlo y de qué está hecho
-FUENTE4|La Nacion
-NOTICIA5|Una analogía con la vida: resiliencia para seguir cuando las cosas se ponen difíciles
-DETALLE5|En primera persona, los aprendizajes de la primera maratón
-FUENTE5|La Nacion
-NOTICIA6|Dos aviones chocaron en tierra en el aeropuerto JFK de Nueva York: 3 heridos
-DETALLE6|Las colas de una aeronave de El Al y otra de Endeavor Air colisionaron en la madrugada mientras se debate en el Congreso de EE.UU. una iniciativa para reforzar la seguridad aérea y prevenir estos incidentes
+NOTICIA4|La Torre Eiffel tendrá una nueva directora tras el escándalo por apartar a empleadas durante...
+DETALLE4|Isabelle Knafou reemplazará a Patrick Branco Ruivo, quien dimitió después de que varias trabajadoras fueran apartadas durante una visita de religiosos hindúes en septiembre
+FUENTE4|Infobae Mundo
+NOTICIA5|Nuevo megacanje de prisioneros de guerra entre Ucrania y Rusia: intercambiaron 500 militares...
+DETALLE5|El canje, negociado por Washington en conversaciones tripartitas, fue confirmado por el Ministerio de Defensa ruso. También participó Emiratos Árabes Unidos para prestar asistencia humanitaria a los liberados
+FUENTE5|Infobae Mundo
+NOTICIA6|Binance habilitó la compra y venta de USDC directamente con pesos argentinos
+DETALLE6|La plataforma de criptomonedas incorporó un nuevo par de operaciones que permite acceder a la stablecoin sin conversiones intermedias; es la primera implementación local de su alianza global con Circle
 FUENTE6|La Nacion
-NOTICIA7|Juana Repetto le contó a sus hijos la verdad sobre Papá Noel y generó polémica en las redes
-DETALLE7|A días de la Navidad, la influencer expuso en Instagram los motivos de su decisión; algunos la apoyaron y otros la cuestionaron
+NOTICIA7|Trump cierra su cumbre del G20: tensiones, inteligencia artificial y una cena con Xi Jinping
+DETALLE7|El mandatario norteamericano busca imponer su agenda energética y comercial en una cumbre atravesada por las críticas europeas a Moscú; altas expectativas por las conversaciones entre Washington y Pekín
 FUENTE7|La Nacion
-NOTICIA8|Moria Casán, sin filtro sobre su vínculo con Mirtha Legrand: las peleas, el gesto que nunca ...
-DETALLE8|Al aire de La mañana con Moria, la conductora habló de los vaivenes de su relación con La Chiqui, recordó cómo se reconciliaron y expresó su admiración por ella
+NOTICIA8|El video viral de la despedida de soltero de Rodrigo De Paul, a días de su casamiento con Ti...
+DETALLE8|El campeón del mundo ya está en la Argentina y disfrutó con sus amigos una celebración íntima antes de su boda con la cantante
 FUENTE8|La Nacion
-NOTICIA9|La estrategia libertaria en las provincias: cuál es la regla con la que se deciden las alian...
-DETALLE9|Karina Milei decidió no competir en Neuquén, pero sí en Córdoba; los postulantes con chances y los gobernadores con los que la Casa Rosada busca acordar
+NOTICIA9|Road2Australia: los cruces confirmados para el torneo que reunirá a figuras del tenis en Bue...
+DETALLE9|Báez, Francisco Cerúndolo, Darderi y Etcheverry estarán entre los protagonistas de la segunda edición del certamen, en el Buenos Aires Lawn Tennis Club
 FUENTE9|La Nacion
-NOTICIA10|Un meteorólogo viajó a Corrientes para cubrir un temporal y sufrió un grave accidente automo...
-DETALLE10|El periodista Sergio Jalfin perdió el control de su vehículo mientras circulaba por la Ruta Nacional 118; consiguió salir por sus propios medios
+NOTICIA10|Crean un equipo especial de fiscales y realizan siete allanamientos, pero aún no encuentran ...
+DETALLE10|Detectives de la policía bonaerense buscan a dos adolescentes y a un joven de 18 años; el narcomenudeo, la hipótesis detrás del crimen
 FUENTE10|La Nacion
-NOTICIA11|La arquera de Palmeiras le atajó un penal a su novia, la dejó afuera de la final y se defend...
-DETALLE11|Natascha Honegger fue protagonista de una particular definición ante San Pablo por el Campeonato Paulista femenino
+NOTICIA11|Sturzenegger cuestionó a los bancos por las tasas de los plazos fijos UVA
+DETALLE11|El ministro comparó las condiciones que ofrecen las entidades financieras a los depósitos de particulares con las que aceptaron para captar fondos del FGS
 FUENTE11|La Nacion
-NOTICIA12|El testamento de Warren Buffett: revelan cuánto dinero dejó para su familia, sus empleados y...
-DETALLE12|El multimillonario destinó 100 millones de dólares a su esposa y 20 millones a cada uno de sus tres hijos; la mayor parte de su fortuna, valuada en unos 157.000 millones, será donada con fines benéficos
+NOTICIA12|Una basílica con toboganes y un parque acuático para Tevez: la fábrica que convirtió los jue...
+DETALLE12|El Grupo Cruci nació en 1992 con un pelotero armado con una lona y unos caños; hoy emplea a 450 personas, fabrica en Rosario y busca que las exportaciones lleguen al 30% de la facturación
 FUENTE12|La Nacion
-NOTICIA13|Juegos reales para mentes reales: se sortean cinco ejemplares de la edición especial de ¡HOL...
-DETALLE13|Se trata de la tercera publicación del bookazine de contenidos lúdicos; el concurso estará vigente hasta el 22 de diciembre y los ganadores tendrán tiempo de retirar su premio hasta el 19 de enero de 2027
+NOTICIA13|Quirno aseguró que la Argentina “está jugando en las grandes ligas” y dijo que no es necesar...
+DETALLE13|El canciller contó, además, detalles de la gala en Mar-a-Lago; reveló que Jared Kushner le preguntó a Javier Milei cómo reconstruir la franja de Gaza en base a “lo que se hizo en el país”
 FUENTE13|La Nacion
-NOTICIA14|Santoro cuestionó al gobierno porteño luego del accidentado debut del trambús
-DETALLE14|El legislador de la ciudad de Buenos Aires se refirió al incidente que sufrió el transporte eléctrico impulsado por la administración de Jorge Macri en el día de su inauguración
+NOTICIA14|Vuelve el Trambús, EN VIVO: cómo funciona el servicio tras su accidentado debut
+DETALLE14|La primera línea conecta Nueva Pompeya con Palermo y permite combinar con cinco líneas de subte y cuatro de tren; en su primer día de funcionamiento tuvo varios desperfectos y una unidad se incendió
 FUENTE14|La Nacion
-NOTICIA15|Quirno aseguró que la Argentina “está jugando en las grandes ligas” y dijo que no es necesar...
-DETALLE15|El canciller contó, además, detalles de la gala en Mar-a-Lago; reveló que Jared Kushner le preguntó a Javier Milei cómo reconstruir la franja de Gaza en base a “lo que se hizo en el país”
+NOTICIA15|Inflación de noviembre: cuál es el IPC acumulado y qué proyectan las consultoras para este año
+DETALLE15|El dato del Indec se conocerá este martes a las 16 horas; el análisis de los principales especialistas y las definiciones del Gobierno
 FUENTE15|La Nacion
-NOTICIA16|Investigan el giro de $260 millones de la AFA a una cuenta asociada a Chiqui Tapia para paga...
-DETALLE16|Esos movimientos ocurrieron en junio de 2023, según documentación del expediente en el que se investiga al dirigente de fútbol por presunto enriquecimiento ilícito
+NOTICIA16|Javier Milei en la cumbre del G20 EN VIVO: el Presidente expone en dos sesiones y participa ...
+DETALLE16|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE16|La Nacion
-NOTICIA17|Javier Bardem explicó cómo organiza el trabajo para acompañar a sus hijos
-DETALLE17|En una entrevista que dio en agosto, el actor habló de los límites que pone a sus viajes de trabajo, de la autonomía de los adolescentes y de las conversaciones familiares sobre música
+NOTICIA17|Este viernes llegan dos helicópteros Black Hawk comprados a los Estados Unidos y se espera u...
+DETALLE17|El ministerio de Defensa destacó su inminente llegada en redes sociales y Presti lo definió como “un paso más en la modernización” de la fuerza
 FUENTE17|La Nacion
-NOTICIA18|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE18|Este martes la divisa cotiza a $1655 para la venta en el Banco Nación; en tanto, el dólar blue se ubicó en los $1700 para la misma operación
+NOTICIA18|Lunares: todo lo que hay que saber antes de la exposición al sol y cuándo consultar con el m...
+DETALLE18|Jorge Tartaglione, médico, remarcó en LN+ la importancia de la prevención temprana para detectar anomalías en la piel durante el verano; el 53% de los melanomas se atribuye a la radiación solar, según los especialistas
 FUENTE18|La Nacion
-NOTICIA19|Caída y procesamiento de Nelly, la “viuda negra” de 74 años que tuvo como víctima a un “comu...
-DETALLE19|Nélida Elena Jure está acusada de haber protagonizado un robo, junto con una cómplice, en un departamento de Villa Devoto
+NOTICIA19|La reflexión de Marian Rojas Estapé, psiquiatra, sobre cómo mejorar los vínculos
+DETALLE19|La especialista advirtió sobre las consecuencias de vivir acelerados y consumir contenidos sin detenerse a reflexionar; además, señaló que el desarrollo exterior de la sociedad no estuvo acompañado por una mayor atención a las emociones
 FUENTE19|La Nacion
-NOTICIA20|Se avecina una nueva ciclogénesis que traerá elevada humedad, episodios de inestabilidad, ot...
-DETALLE20|Un centro de bajas presiones que se formará sobre Uruguay tendrá consecuencias en el centro-este de la Argentina; cuándo llegará el alivio térmico y qué día podrían regresar las tormentas
+NOTICIA20|Pilar Sordo y una clave para fortalecer la estabilidad emocional y lograr un mayor equilibrio
+DETALLE20|En una entrevista con LA NACION, la especialista analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
