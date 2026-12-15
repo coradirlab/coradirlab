@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24.1 C - Nublado - Viento 15 km/h O
-ACTUALIZADO|2026-12-15 17:01:17
+CLIMA|24.2 C - Nublado - Viento 15.1 km/h O
+ACTUALIZADO|2026-12-15 17:16:35
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Inflación de noviembre: cuál es el IPC acumulado y qué proyectan las consultoras para este año
-DETALLE1|Según el Indec, durante el penúltimo mes del 2026 los precios aumentaron un 1,5%; el análisis de las principales consultoras y las definiciones del Gobierno
+NOTICIA1|Expoagro 2027: ya hay más de 700 expositores confirmados y una renovada agenda de actividades
+DETALLE1|La exposición se realizará del 9 al 12 de marzo en San Nicolás; contará con la participación de 12 entidades financieras y ya tiene confirmados 12 remates de hacienda
 FUENTE1|La Nacion
-NOTICIA2|Daniel López Rosetti enumeró cuánto hay que caminar por semana para mejorar la salud mental
-DETALLE2|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+NOTICIA2|Gwyneth Paltrow, estrella de Hollywood: “Desayuno siempre tortillas indias saladas de harina...
+DETALLE2|La actriz estadounidense habló de su alimentación y reveló la receta de origen asiático que elige para empezar sus mañanas; se trata de un plato rápido, libre de gluten y con un alto aporte de proteínas y fibra
 FUENTE2|La Nacion
-NOTICIA3|Semana del Canto de las Aves: una charla íntima entre Claudia Piñeiro y Gabriel Mindlin y un...
-DETALLE3|Aves Argentinas organiza una serie de eventos para celebrar la biodiversidad sonora del país; el ciclo incluye un conversatorio literario y científico junto a talleres prácticos de grabación
+NOTICIA3|Una mujer le rayó el auto a un vecino porque creía que el espacio frente a su casa le perten...
+DETALLE3|El ataque ocurrió en la ciudad de Rosario; la víctima, identificada como Benito, dijo no haber tenido contacto alguno con la agresora; afirmó además que el seguro no le cubriría los daños ocasionados por el incidente
 FUENTE3|La Nacion
-NOTICIA4|Caputo celebró el descenso de la inflación en noviembre y destacó la baja de la Canasta Bási...
-DETALLE4|El ministro de Economía dijo que el IPC registró su nivel más bajo desde mayo de 2025
+NOTICIA4|Incómodo con el escándalo en Santa Cruz, el Gobierno sigue los pasos del diputado que apuntó...
+DETALLE4|El único que habló fue el vocero Ravier, pero de forma muy escueta; la Casa Rosada busca que pasen las sesiones del Congreso para evaluar si habrá sanciones a Jairo Guzmán
 FUENTE4|La Nacion
-NOTICIA5|Una mujer de 53 años acompañó a su hija al recital de Tan Biónica en La Plata, se descompens...
-DETALLE5|Era docente y tenía 53 años; se encontraba en el estadio UNO cuando se desvaneció en pleno show; recibió asistencia de parte de los socorristas en el estadio y fue trasladada de urgencia al Hospital General San Martín, donde se confirmó su fallecimiento
+NOTICIA5|El cierre del G-20 en Miami: Milei acompañó a Quirno en la firma de un acuerdo con Rubio sob...
+DETALLE5|El Presidente participó del segundo plenario del bloque y salió por más de media hora para presenciar la rúbrica de un memorándum con el secretario de Estado norteamericano
 FUENTE5|La Nacion
-NOTICIA6|Según la psicología, quienes caminan con las manos detrás de la espalda revelan un ritmo sin...
-DETALLE6|Aunque la cultura popular suele leer esa postura como un signo de mando o distancia, conviene separar la intuición cotidiana de aquello que cuenta con respaldo empírico
+NOTICIA6|La canasta que mide la indigencia registró su mayor caída desde 2016
+DETALLE6|El costo de los alimentos básicos bajó un 0,5% en noviembre, mientras que la línea de pobreza subió apenas un 0,4%, su menor incremento en un año y medio; qué impacto podría tener el dato en los indicadores sociales del segundo semestre
 FUENTE6|La Nacion
 NOTICIA7|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
 DETALLE7|Este martes la divisa cotizó a $1650 para la venta en el Banco Nación; en tanto, el dólar blue se ubicó en los $1705 para la misma operación
 FUENTE7|La Nacion
-NOTICIA8|Conmebol suma a una de las principales casas de apuestas como sponsor oficial de la Copa Lib...
-DETALLE8|Se trata de Betano, propiedad de Kaizen Gaming. El acuerdo hasta 2030 abarca a las dos principales competiciones masculinas de Sudamérica y a la Libertadores femenina.
-FUENTE8|Clarin
-NOTICIA9|Mecenazgo porteño: la Ciudad financiará más de 500 proyectos culturales
-DETALLE9|La convocatoria de Mecenazgo 2026 seleccionó proyectos de cine, música, teatro, literatura, patrimonio y artes visuales, entre otras disciplinas. El anuncio se realizó en el Laboratorio de Artes Buenos Aires, uno de los espacios que creció con el financiamiento del régimen.
-FUENTE9|Clarin
-NOTICIA10|Una comisión de la ONU concluyó que Rusia cometió un crimen de lesa humanidad al adoctrinar ...
-DETALLE10|El informe responsabiliza a la cúpula del Estado, incluido Vladimir Putin, de imponer el sistema educativo ruso en los territorios ocupados, con manejo de armas desde los 14 años
-FUENTE10|Infobae Mundo
-NOTICIA11|Javier Milei en la cumbre del G20 EN VIVO: el Presidente expone en dos sesiones y participa ...
-DETALLE11|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA8|Caputo celebró el descenso de la inflación en noviembre y destacó la baja de la Canasta Bási...
+DETALLE8|El ministro de Economía dijo que el IPC registró su nivel más bajo desde mayo de 2025
+FUENTE8|La Nacion
+NOTICIA9|Inflación de noviembre: cuál es el IPC acumulado y qué proyectan las consultoras para este año
+DETALLE9|Según el Indec, durante el penúltimo mes del 2026 los precios aumentaron un 1,5%; el análisis de las principales consultoras y las definiciones del Gobierno
+FUENTE9|La Nacion
+NOTICIA10|Daniel López Rosetti enumeró cuánto hay que caminar por semana para mejorar la salud mental
+DETALLE10|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+FUENTE10|La Nacion
+NOTICIA11|Semana del Canto de las Aves: una charla íntima entre Claudia Piñeiro y Gabriel Mindlin y un...
+DETALLE11|Aves Argentinas organiza una serie de eventos para celebrar la biodiversidad sonora del país; el ciclo incluye un conversatorio literario y científico junto a talleres prácticos de grabación
 FUENTE11|La Nacion
-NOTICIA12|Volodimir Zelensky celebró el regreso de los 500 militares ucranianos liberados tras el canj...
-DETALLE12|La operación, coordinada en Bielorrusia, incluyó a cautivos con heridas graves, enfermedades y años de detención, mientras Washington intervino en las conversaciones que permitirán nuevas etapas en los próximos días
-FUENTE12|Infobae Mundo
-NOTICIA13|Las acciones argentinas suben hasta casi 7% en Wall Street y el riesgo país cede por debajo ...
-DETALLE13|Los papeles de empresas locales mantienen la tendencia alcista de ayer, mientras que los bonos rebotan; el dólar oficial minorista cedió $5 hasta los $1650
+NOTICIA12|Una mujer de 53 años acompañó a su hija al recital de Tan Biónica en La Plata, se descompens...
+DETALLE12|Era docente y tenía 53 años; se encontraba en el estadio UNO cuando se desvaneció en pleno show; recibió asistencia de parte de los socorristas en el estadio y fue trasladada de urgencia al Hospital General San Martín, donde se confirmó su fallecimiento
+FUENTE12|La Nacion
+NOTICIA13|Según la psicología, quienes caminan con las manos detrás de la espalda revelan un ritmo sin...
+DETALLE13|Aunque la cultura popular suele leer esa postura como un signo de mando o distancia, conviene separar la intuición cotidiana de aquello que cuenta con respaldo empírico
 FUENTE13|La Nacion
-NOTICIA14|Todas las películas y series que hay que ver para entender Avengers: Doomsday
-DETALLE14|El estreno de la nueva apuesta de Marvel Studios exige una preparación estratégica; los directores Joe y Anthony Russo sugieren focalizar la atención en algunas producciones para comprender la magnitud del conflicto multiversal
-FUENTE14|La Nacion
-NOTICIA15|Londres investiga la filtración de una carta que dice que amistad Trump-Putin obstaculiza pa...
-DETALLE15|Una filtración revela que la "amistad" entre Trump y Putin complica el fin del conflicto en Ucrania, según un diplomático británico. El embajador Turner destaca la postura defensiva del entorno de Trump tras la derrota electoral y su enfoque más rígido hacia Irán.
+NOTICIA14|Conmebol suma a una de las principales casas de apuestas como sponsor oficial de la Copa Lib...
+DETALLE14|Se trata de Betano, propiedad de Kaizen Gaming. El acuerdo hasta 2030 abarca a las dos principales competiciones masculinas de Sudamérica y a la Libertadores femenina.
+FUENTE14|Clarin
+NOTICIA15|Mecenazgo porteño: la Ciudad financiará más de 500 proyectos culturales
+DETALLE15|La convocatoria de Mecenazgo 2026 seleccionó proyectos de cine, música, teatro, literatura, patrimonio y artes visuales, entre otras disciplinas. El anuncio se realizó en el Laboratorio de Artes Buenos Aires, uno de los espacios que creció con el financiamiento del régimen.
 FUENTE15|Clarin
-NOTICIA16|Es oficial: se confirmó el primer feriado de 2027 en toda la Argentina
-DETALLE16|Ya se pueden adelantar los asuetos que habrá en el próximo año, que incluye períodos de descanso extendido
-FUENTE16|La Nacion
-NOTICIA17|Un violento temporal dañó cultivos, derribó silos y dejó un trabajador rural herido
-DETALLE17|Las fuertes ráfagas de viento, el granizo y las lluvias de más de 200 milímetros provocaron destrozos en varios establecimientos agropecuarios en Sauce, Corrientes; los productores todavía no pudieron calcular las pérdidas y algunas zonas siguen sin electricidad
+NOTICIA16|Una comisión de la ONU concluyó que Rusia cometió un crimen de lesa humanidad al adoctrinar ...
+DETALLE16|El informe responsabiliza a la cúpula del Estado, incluido Vladimir Putin, de imponer el sistema educativo ruso en los territorios ocupados, con manejo de armas desde los 14 años
+FUENTE16|Infobae Mundo
+NOTICIA17|Javier Milei en la cumbre del G20 EN VIVO: el Presidente expone en dos sesiones y participa ...
+DETALLE17|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE17|La Nacion
-NOTICIA18|Biocombustibles: reclamaron a los diputados la aprobación de la nueva ley
-DETALLE18|La Cámara Baja tratará este miércoles el proyecto que ya cuenta con media sanción del Senado y dictamen favorable de comisión. Gobernadores de provincias productoras y representantes de distintos sectores agroindustriales pidieron acompañar la iniciativa.
-FUENTE18|Clarin
-NOTICIA19|EEUU aprueba un análisis de sangre que detecta signos tempranos de cáncer
-DETALLE19|La FDA autorizó un análisis de sangre innovador para detectar múltiples tipos de cáncer en adultos mayores de 50 años, basado en estudios con miles de participantes.El test Galleri, que busca señales cancerosas en el ADN, ofrece una nueva herramienta para detectar enfermedades sin pruebas previas, mejorando el diagn...
-FUENTE19|Clarin
-NOTICIA20|Lizardo Ponce admitió que no fue invitado al casamiento de Tini Stoessel con Rodrigo de Paul...
-DETALLE20|La cantante y el futbolista se casan este viernes 18 de diciembre.El influencer reconoció que se debe una conversación con su antigua amiga.
-FUENTE20|Clarin
+NOTICIA18|Volodimir Zelensky celebró el regreso de los 500 militares ucranianos liberados tras el canj...
+DETALLE18|La operación, coordinada en Bielorrusia, incluyó a cautivos con heridas graves, enfermedades y años de detención, mientras Washington intervino en las conversaciones que permitirán nuevas etapas en los próximos días
+FUENTE18|Infobae Mundo
+NOTICIA19|Las acciones argentinas suben hasta casi 7% en Wall Street y el riesgo país cede por debajo ...
+DETALLE19|Los papeles de empresas locales mantienen la tendencia alcista de ayer, mientras que los bonos rebotan; el dólar oficial minorista cedió $5 hasta los $1650
+FUENTE19|La Nacion
+NOTICIA20|Todas las películas y series que hay que ver para entender Avengers: Doomsday
+DETALLE20|El estreno de la nueva apuesta de Marvel Studios exige una preparación estratégica; los directores Joe y Anthony Russo sugieren focalizar la atención en algunas producciones para comprender la magnitud del conflicto multiversal
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
