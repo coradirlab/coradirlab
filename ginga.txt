@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.8 C - Nublado - Viento 14.2 km/h NE
-ACTUALIZADO|2026-12-14 20:35:36
+CLIMA|16.4 C - Nublado - Viento 15.1 km/h NE
+ACTUALIZADO|2026-12-14 21:01:19
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La Libertad Avanza criticó al gobierno porteño por el incendio del trambús
-DETALLE1|La cuenta oficial del partido libertario respondió con ironía a una publicación del ministro de Infraestructura de la Ciudad, Pablo Bereciartua; ocurre en medio de las tensiones entre Jorge Macri y LLA por las alianzas electorales de cara a 2027
+NOTICIA1|En el día de su debut, una unidad del trambús se prendió fuego en Caballito
+DETALLE1|El incendio ocurrió en la intersección de las avenidas Rivadavia y La Plata; todos los pasajeros lograron evacuar por sus propios medios y Bomberos de la Ciudad trabajaron para controlar las llamas, que consumieron por completo el vehículo
 FUENTE1|La Nacion
-NOTICIA2|Las imágenes del incendio de una unidad del trambús en Caballito
-DETALLE2|La unidad afectada era el interno 1547 de la línea T1; el fuego se habría originado en la parte superior y posterior del vehículo, en el sector donde están ubicadas las baterías
+NOTICIA2|La Libertad Avanza criticó al gobierno porteño por el incendio del trambús
+DETALLE2|La cuenta oficial del partido libertario respondió con ironía a una publicación del ministro de Infraestructura de la Ciudad, Pablo Bereciartua; ocurre en medio de las tensiones entre Jorge Macri y LLA por las alianzas electorales de cara a 2027
 FUENTE2|La Nacion
-NOTICIA3|EN VIVO EEUU y Vietnam firman un acuerdo comercial durante la cumbre del G20 en Miami
-DETALLE3|Donald Trup y To Lam sellaron un pacto que contempla la compra de aviones Boeing y la eliminación de casi todos los aranceles a los productos estadounidenses
-FUENTE3|Infobae Mundo
-NOTICIA4|En el día de su debut, una unidad del trambús se prendió fuego en Caballito
-DETALLE4|El incendio ocurrió en la intersección de las avenidas Rivadavia y La Plata; todos los pasajeros lograron evacuar por sus propios medios y Bomberos de la Ciudad trabajaron para controlar las llamas, que consumieron por completo el vehículo
+NOTICIA3|Di Carlo evaluó el año de River, puso al Clausura por encima de la Sudamericana y reaccionó ...
+DETALLE3|El presidente del Millonario hizo un balance de la temporada tras la consagración ante Rosario Central; defendió la continuidad de Leonardo Ponzio y explicó por qué considera que el título local tiene más valor que otros obtenidos por Boca
+FUENTE3|La Nacion
+NOTICIA4|Video: Asesinan a tiros al influencer mexicano “El Seras” mientras transmitía en vivo
+DETALLE4|En un video de la transmisión se observa a la víctima hablando a ​la cámara y mostrando una ​gorra negra a los espectadores, cuando repentinamente es abatido a tiros; es el último de varios crímenes similares
 FUENTE4|La Nacion
-NOTICIA5|Venezolana denuncia que el ICE detuvo a su esposo e hija en una cita migratoria: “Me usaron ...
-DETALLE5|Una venezolana denunció que el ICE detuvo a su esposo e hija durante una cita migratoria en EE.UU. Claudia Chávez quedó libre bajo fianza, pero su familia sigue detenida
-FUENTE5|La Nacion
-NOTICIA6|Verano: habilitaron 72,4 nuevos kilómetros de autovía en una ruta clave para los destinos ba...
-DETALLE6|La ruta 11 ya tiene doble calzada también entre Villa Gesell y Mar Chiquita
+NOTICIA5|EN VIVO EEUU y Vietnam firman un acuerdo comercial durante la cumbre del G20 en Miami
+DETALLE5|Donald Trup y To Lam sellaron un pacto que contempla la compra de aviones Boeing y la eliminación de casi todos los aranceles a los productos estadounidenses
+FUENTE5|Infobae Mundo
+NOTICIA6|Incendio del trambús: el cuerpo de Bomberos había desarrollado un protocolo específico una s...
+DETALLE6|Los incendios que involucran baterías de litio requieren procedimientos de extinción diferentes a los tradicionales; qué debe hacer un conductor y cuál es el protocolo de los bomberos porteños
 FUENTE6|La Nacion
-NOTICIA7|Boca quiere a Francisco Álvarez y busca cerrar su primer refuerzo antes de fin de año
-DETALLE7|El zaguero cuenta con el aval de Arruabarrena y Riquelme; Argentinos Juniors ya confirmó que lo venderá
+NOTICIA7|El golazo de Diablito Echeverri en la victoria de Benfica ante Braga por la Liga de Portugal
+DETALLE7|El exjugador de River lleva tres tantos en los últimos cuatro partidos
 FUENTE7|La Nacion
-NOTICIA8|Desalojos exprés y expropiaciones más caras: las claves de las reformas que rigen desde maña...
-DETALLE8|La norma reestablece el cupo para extranjeros que compren campos, le quita peso al Tribunal de Tasaciones y acorta los juicios contra inquilinos; también se aprobó la digitalización de los registros inmobiliarios, que entrará en vigencia a mediados de 2027
+NOTICIA8|Javier Milei en la cumbre del G20 EN VIVO: el Presidente llegó a Miami con una agenda de sei...
+DETALLE8|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE8|La Nacion
-NOTICIA9|Un imperio a los 44 años: empezó con cuatro empleados, compró campos, camiones e hizo un nov...
-DETALLE9|En Entre Ríos, Aldo Colpo tiene forestación, ganadería, un aserradero con tecnología de punta y realizó una urbanización
+NOTICIA9|Se avanza con la donación de órganos del niño baleado en la cabeza en San Fernando: cómo es ...
+DETALLE9|La decisión fue informada en el parte oficial del menor; en qué consiste el complejo proceso de procuración de órganos para un trasplante
 FUENTE9|La Nacion
-NOTICIA10|Qué pasó con el Trambús: fotos y videos del fuego que consumió una unidad
-DETALLE10|El Gobierno de la Ciudad suspendió el servicio tras el siniestro en una formación eléctrica; las imágenes más impactantes de cómo las llamas devoraron a una formación
+NOTICIA10|Las imágenes del incendio de una unidad del trambús en Caballito
+DETALLE10|La unidad afectada era el interno 1547 de la línea T1; el fuego se habría originado en la parte superior y posterior del vehículo, en el sector donde están ubicadas las baterías
 FUENTE10|La Nacion
-NOTICIA11|La agenda de la TV del martes: Manchester City juega por la Copa de la Liga de Inglaterra y ...
-DETALLE11|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
+NOTICIA11|Venezolana denuncia que el ICE detuvo a su esposo e hija en una cita migratoria: “Me usaron ...
+DETALLE11|Una venezolana denunció que el ICE detuvo a su esposo e hija durante una cita migratoria en EE.UU. Claudia Chávez quedó libre bajo fianza, pero su familia sigue detenida
 FUENTE11|La Nacion
-NOTICIA12|A qué hora llegan las tormentas de variada intensidad a Buenos Aires hoy, lunes 14 de diciembre
-DETALLE12|No se descarta la caída de granizo en algunos sectores de la Capital y el conurbano; cuánto podría llover y cuándo se espera un nuevo aumento de las temperaturas con máximas de hasta 34°C
+NOTICIA12|Verano: habilitaron 72,4 nuevos kilómetros de autovía en una ruta clave para los destinos ba...
+DETALLE12|La ruta 11 ya tiene doble calzada también entre Villa Gesell y Mar Chiquita
 FUENTE12|La Nacion
-NOTICIA13|Javier Milei en la cumbre del G20 EN VIVO: el Presidente llegó a Miami con una agenda de sei...
-DETALLE13|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA13|Boca quiere a Francisco Álvarez y busca cerrar su primer refuerzo antes de fin de año
+DETALLE13|El zaguero cuenta con el aval de Arruabarrena y Riquelme; Argentinos Juniors ya confirmó que lo venderá
 FUENTE13|La Nacion
-NOTICIA14|Gabriel Rolón profundizó en el concepto de “faltacidad” y cómo se vincula con la felicidad
-DETALLE14|En una entrevista para LA NACION, el psicólogo analizó la importancia de esa construcción en el presente; aseguró que las personas deben abandonar la espera de un destino idealizado para abrazar la realidad
+NOTICIA14|Desalojos exprés y expropiaciones más caras: las claves de las reformas que rigen desde maña...
+DETALLE14|La norma reestablece el cupo para extranjeros que compren campos, le quita peso al Tribunal de Tasaciones y acorta los juicios contra inquilinos; también se aprobó la digitalización de los registros inmobiliarios, que entrará en vigencia a mediados de 2027
 FUENTE14|La Nacion
-NOTICIA15|Pilar Sordo y una clave para fortalecer la estabilidad emocional y lograr un mayor equilibrio
-DETALLE15|En una entrevista con LA NACION, la especialista analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA15|Un imperio a los 44 años: empezó con cuatro empleados, compró campos, camiones e hizo un nov...
+DETALLE15|En Entre Ríos, Aldo Colpo tiene forestación, ganadería, un aserradero con tecnología de punta y realizó una urbanización
 FUENTE15|La Nacion
-NOTICIA16|Siestas largas: cómo afectan el sueño nocturno y el estado de ánimo
-DETALLE16|El cardiólogo explicó en LN+ que la caída en el estado de alerta a mitad del día responde a un patrón biológico ancestral; advirtió sobre los riesgos de extender el descanso más de media hora
+NOTICIA16|Qué pasó con el Trambús: fotos y videos del fuego que consumió una unidad
+DETALLE16|El Gobierno de la Ciudad suspendió el servicio tras el siniestro en una formación eléctrica; las imágenes más impactantes de cómo las llamas devoraron a una formación
 FUENTE16|La Nacion
-NOTICIA17|Incendio del trambús: el cuerpo de Bomberos había desarrollado un protocolo específico una s...
-DETALLE17|Los incendios que involucran baterías de litio requieren procedimientos de extinción diferentes a los tradicionales; qué debe hacer un conductor y cuál es el protocolo de los bomberos porteños
-FUENTE17|La Nacion
-NOTICIA18|Cuándo paga el aguinaldo la provincia de Santa Fe para trabajadores de la administración púb...
-DETALLE18|Los empleados públicos cuentan con una fecha límite de acreditación; cómo se calcula el monto adicional proporcional
-FUENTE18|La Nacion
-NOTICIA19|Richard Gere, 77 años, sobre un municipio de Galicia: “Se parece al lugar donde yo crecí, me...
-DETALLE19|El actor estadounidense y su esposa, Alejandra Silva, buscan un terreno cerca del mar para construir una residencia
-FUENTE19|La Nacion
-NOTICIA20|Matt Damon, a los 56 años: “Se trata simplemente del lugar donde decidís echar raíces”
-DETALLE20|El protagonista de La Odisea posee exclusivas residencias en Nueva York y California, con amplios espacios, increíbles vistas y comodidades de primer nivel
-FUENTE20|La Nacion
+NOTICIA17|Se rompe un mito: Thiago Almada compartió una vieja foto con una camiseta que demuestra de q...
+DETALLE17|El "Guayo" fue clave en la consagración del Torneo Clausura en el Estadio Único. El mediocampista compartió una fotografía de su infancia con la camiseta de River. Tiempo atrás, Riquelme marcó su gran relación de amistad con Almada y que le pedía entradas para ir a ver Boca.
+FUENTE17|Clarin
+NOTICIA18|Cumbre del G20 en Miami: Vladimir Putin negó haber invadido Ucrania y los líderes europeos l...
+DETALLE18|El Reino Unido reclamó el fin de las hostilidades y anunció sanciones contra una unidad de inteligencia rusa acusada de atacar su red energética.En paralelo, Volodimir Zelenski advirtió que Moscú es el único responsable de la guerra y busca excusas para extenderla hasta el próximo año.
+FUENTE18|Clarin
+NOTICIA19|En la AFA no entienden mucho de césped, pero para los autos deportivos son unos campeones
+DETALLE19|La final que se jugó el sábado en La Plata fue una vergüenza organizativa, adentro y afuera de la cancha. Mientras, se supo que la empresa del testaferro de Toviggino compró y vendió más de cien autos de superlujo.
+FUENTE19|Clarin
+NOTICIA20|Nueva York ofrecerá asistencia legal gratuita a pequeñas empresas ante desalojos
+DETALLE20|Nueva York lanza programa pionero para brindar apoyo legal gratuito a pequeños negocios en riesgo de desalojo, con un presupuesto de 2,15 millones.La ciudad crea una oficina dedicada a proteger a los comerciantes de prácticas abusivas, colaborando con asociaciones para enfrentar los desafíos del sector.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
