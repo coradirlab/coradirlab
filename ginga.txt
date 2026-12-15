@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|23.4 C - Nublado - Viento 15.3 km/h NO
-ACTUALIZADO|2026-12-15 16:01:16
+CLIMA|24.1 C - Nublado - Viento 15 km/h O
+ACTUALIZADO|2026-12-15 17:01:17
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Quién es el empresario agropecuario que le regaló a sus empleados una casa
-DETALLE1|Pablo Felsinger, titular de una granja avícola en Rivera, premió la trayectoria de un trabajador con una vivienda propia; buscó fortalecer el compromiso y la equidad dentro de su equipo
+NOTICIA1|Inflación de noviembre: cuál es el IPC acumulado y qué proyectan las consultoras para este año
+DETALLE1|Según el Indec, durante el penúltimo mes del 2026 los precios aumentaron un 1,5%; el análisis de las principales consultoras y las definiciones del Gobierno
 FUENTE1|La Nacion
-NOTICIA2|Economía del conocimiento: crecen las exportaciones, pero cae el empleo
-DETALLE2|Las ventas al exterior alcanzaron un récord de US$10.493 millones, 10,2% más que un año atrás, mientras que los puestos de trabajo registrados retrocedieron 0,4% interanual
+NOTICIA2|Daniel López Rosetti enumeró cuánto hay que caminar por semana para mejorar la salud mental
+DETALLE2|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
 FUENTE2|La Nacion
-NOTICIA3|Una empresa vinculada a un ejecutivo de Alibaba accedió a servidores con chips Nvidia restri...
-DETALLE3|Los equipos utilizados incorporaban chips de arquitectura Hopper, diseñados para entrenar modelos de IA y sometidos a controles estadounidenses por su posible uso militar
-FUENTE3|Infobae Mundo
-NOTICIA4|Dos de los acusados de colaborar con la fuga del exterrorista italiano Leonardo Bertulazzi s...
-DETALLE4|La jueza federal María Romilda Servini los procesó con prisión preventiva junto a otros cinco sospechosos de haber facilitado la evasión, entre ellos, la esposa del exmiembro de Brigadas Rojas y una curadora de arte y profesora de alemán
+NOTICIA3|Semana del Canto de las Aves: una charla íntima entre Claudia Piñeiro y Gabriel Mindlin y un...
+DETALLE3|Aves Argentinas organiza una serie de eventos para celebrar la biodiversidad sonora del país; el ciclo incluye un conversatorio literario y científico junto a talleres prácticos de grabación
+FUENTE3|La Nacion
+NOTICIA4|Caputo celebró el descenso de la inflación en noviembre y destacó la baja de la Canasta Bási...
+DETALLE4|El ministro de Economía dijo que el IPC registró su nivel más bajo desde mayo de 2025
 FUENTE4|La Nacion
-NOTICIA5|DeepSeek admitió que entrenó su nuevo modelo con chips de Nvidia y de Huawei pese a los cont...
-DETALLE5|La empresa china no dijo qué procesadores de Nvidia usó ni cómo los obtuvo, mientras Washington investiga el desvío de equipos hacia China
-FUENTE5|Infobae Mundo
-NOTICIA6|Causa por la quinta de Pilar: La Justicia citó a indagatoria a los presuntos testaferros de ...
-DETALLE6|Son el monotributista Luciano Pantano y su madre jubilada, Ana Lucía Conte, dueños formales de la quinta de Pilar; fueron citados por el juez federal Daniel Rafecas, que también convocó al hermano del tesorero de la AFA
+NOTICIA5|Una mujer de 53 años acompañó a su hija al recital de Tan Biónica en La Plata, se descompens...
+DETALLE5|Era docente y tenía 53 años; se encontraba en el estadio UNO cuando se desvaneció en pleno show; recibió asistencia de parte de los socorristas en el estadio y fue trasladada de urgencia al Hospital General San Martín, donde se confirmó su fallecimiento
+FUENTE5|La Nacion
+NOTICIA6|Según la psicología, quienes caminan con las manos detrás de la espalda revelan un ritmo sin...
+DETALLE6|Aunque la cultura popular suele leer esa postura como un signo de mando o distancia, conviene separar la intuición cotidiana de aquello que cuenta con respaldo empírico
 FUENTE6|La Nacion
-NOTICIA7|El robo de criptomonedas alcanzó un récord de casi USD 9.000 millones en 2026
-DETALLE7|El ataque a Binance, que el FBI atribuyó a Corea del Norte, concentró cerca del 70% del botín. TRM Labs vincula la inteligencia artificial con la multiplicación de golpes contra objetivos más pequeños
-FUENTE7|Infobae Mundo
-NOTICIA8|World Press Photo retiró a un fotógrafo chileno la autoría de una premiada imagen histórica ...
-DETALLE8|Medio siglo después, la reconocida organización internacional que distingue la labor de los reporteros gráficos dio lugar una disputa por una fotografía del día del golpe de Estado a Salvador Allende
-FUENTE8|La Nacion
-NOTICIA9|Vacunos: jornada con subas en el Mercado Agroganadero de Cañuelas
-DETALLE9|Con una entrada de 6313 cabezas, se pagó $4500 por novillos; el Índice Novillo del Mercado Agroganadero quedó en $3981,645
-FUENTE9|La Nacion
-NOTICIA10|Vuelve el Trambús, EN VIVO: cómo funciona el servicio tras su accidentado debut
-DETALLE10|La primera línea conecta Nueva Pompeya con Palermo y permite combinar con cinco líneas de subte y cuatro de tren; en su primer día de funcionamiento tuvo varios desperfectos y una unidad se incendió
-FUENTE10|La Nacion
-NOTICIA11|Se avecina una nueva ciclogénesis que traerá elevada humedad, episodios de inestabilidad, ot...
-DETALLE11|Un centro de bajas presiones que se formará sobre Uruguay tendrá consecuencias en el centro-este de la Argentina; cuándo llegará el alivio térmico y qué día podrían regresar las tormentas
+NOTICIA7|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE7|Este martes la divisa cotizó a $1650 para la venta en el Banco Nación; en tanto, el dólar blue se ubicó en los $1705 para la misma operación
+FUENTE7|La Nacion
+NOTICIA8|Conmebol suma a una de las principales casas de apuestas como sponsor oficial de la Copa Lib...
+DETALLE8|Se trata de Betano, propiedad de Kaizen Gaming. El acuerdo hasta 2030 abarca a las dos principales competiciones masculinas de Sudamérica y a la Libertadores femenina.
+FUENTE8|Clarin
+NOTICIA9|Mecenazgo porteño: la Ciudad financiará más de 500 proyectos culturales
+DETALLE9|La convocatoria de Mecenazgo 2026 seleccionó proyectos de cine, música, teatro, literatura, patrimonio y artes visuales, entre otras disciplinas. El anuncio se realizó en el Laboratorio de Artes Buenos Aires, uno de los espacios que creció con el financiamiento del régimen.
+FUENTE9|Clarin
+NOTICIA10|Una comisión de la ONU concluyó que Rusia cometió un crimen de lesa humanidad al adoctrinar ...
+DETALLE10|El informe responsabiliza a la cúpula del Estado, incluido Vladimir Putin, de imponer el sistema educativo ruso en los territorios ocupados, con manejo de armas desde los 14 años
+FUENTE10|Infobae Mundo
+NOTICIA11|Javier Milei en la cumbre del G20 EN VIVO: el Presidente expone en dos sesiones y participa ...
+DETALLE11|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE11|La Nacion
-NOTICIA12|Qué podemos aprender de El Principito sobre el manejo de las emociones
-DETALLE12|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
-FUENTE12|La Nacion
-NOTICIA13|Cómo transitar diciembre con menos estrés, según un especialista
-DETALLE13|En medio de fin de año y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
+NOTICIA12|Volodimir Zelensky celebró el regreso de los 500 militares ucranianos liberados tras el canj...
+DETALLE12|La operación, coordinada en Bielorrusia, incluyó a cautivos con heridas graves, enfermedades y años de detención, mientras Washington intervino en las conversaciones que permitirán nuevas etapas en los próximos días
+FUENTE12|Infobae Mundo
+NOTICIA13|Las acciones argentinas suben hasta casi 7% en Wall Street y el riesgo país cede por debajo ...
+DETALLE13|Los papeles de empresas locales mantienen la tendencia alcista de ayer, mientras que los bonos rebotan; el dólar oficial minorista cedió $5 hasta los $1650
 FUENTE13|La Nacion
-NOTICIA14|Jesús Reyes, abogado de inmigración, sobre el fin del TPS para venezolanos: “Cada persona de...
-DETALLE14|El abogado Jesús Reyes analiza el fin del TPS para venezolanos en EE.UU. y explica por qué cada beneficiario debe revisar su situación migratoria
+NOTICIA14|Todas las películas y series que hay que ver para entender Avengers: Doomsday
+DETALLE14|El estreno de la nueva apuesta de Marvel Studios exige una preparación estratégica; los directores Joe y Anthony Russo sugieren focalizar la atención en algunas producciones para comprender la magnitud del conflicto multiversal
 FUENTE14|La Nacion
-NOTICIA15|Libertadores 2027: cuándo se sortea y todos los equipos argentinos clasificados
-DETALLE15|La nueva edición contará con la participación de siete clubes de la Argentina; esta semana se diagraman las rondas preliminares
-FUENTE15|La Nacion
-NOTICIA16|Sin horno y con tres ingredientes: la receta del turrón casero para sorprender en esta Navidad
-DETALLE16|Una alternativa a los clásicos dulces navideños que se destaca por su sencilla elaboración; los secretos para conseguir un buen resultado
+NOTICIA15|Londres investiga la filtración de una carta que dice que amistad Trump-Putin obstaculiza pa...
+DETALLE15|Una filtración revela que la "amistad" entre Trump y Putin complica el fin del conflicto en Ucrania, según un diplomático británico. El embajador Turner destaca la postura defensiva del entorno de Trump tras la derrota electoral y su enfoque más rígido hacia Irán.
+FUENTE15|Clarin
+NOTICIA16|Es oficial: se confirmó el primer feriado de 2027 en toda la Argentina
+DETALLE16|Ya se pueden adelantar los asuetos que habrá en el próximo año, que incluye períodos de descanso extendido
 FUENTE16|La Nacion
-NOTICIA17|Javier Milei en la cumbre del G20 EN VIVO: el Presidente expone en dos sesiones y participa ...
-DETALLE17|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA17|Un violento temporal dañó cultivos, derribó silos y dejó un trabajador rural herido
+DETALLE17|Las fuertes ráfagas de viento, el granizo y las lluvias de más de 200 milímetros provocaron destrozos en varios establecimientos agropecuarios en Sauce, Corrientes; los productores todavía no pudieron calcular las pérdidas y algunas zonas siguen sin electricidad
 FUENTE17|La Nacion
-NOTICIA18|Lunares: todo lo que hay que saber antes de la exposición al sol y cuándo consultar con el m...
-DETALLE18|Jorge Tartaglione, médico, remarcó en LN+ la importancia de la prevención temprana para detectar anomalías en la piel durante el verano; el 53% de los melanomas se atribuye a la radiación solar, según los especialistas
-FUENTE18|La Nacion
-NOTICIA19|Aguinaldo, su origen y su implementación en la Argentina por un gobierno de facto: ¿fue una ...
-DETALLE19|El historiador Roy Hora repasa la historia del aguinaldo en el país: desde los primeros bonos al Salario Anual Complementario instituido por decreto por un gobierno de facto
-FUENTE19|La Nacion
-NOTICIA20|La reflexión de Marian Rojas Estapé, psiquiatra, sobre cómo mejorar los vínculos
-DETALLE20|La especialista advirtió sobre las consecuencias de vivir acelerados y consumir contenidos sin detenerse a reflexionar; además, señaló que el desarrollo exterior de la sociedad no estuvo acompañado por una mayor atención a las emociones
-FUENTE20|La Nacion
+NOTICIA18|Biocombustibles: reclamaron a los diputados la aprobación de la nueva ley
+DETALLE18|La Cámara Baja tratará este miércoles el proyecto que ya cuenta con media sanción del Senado y dictamen favorable de comisión. Gobernadores de provincias productoras y representantes de distintos sectores agroindustriales pidieron acompañar la iniciativa.
+FUENTE18|Clarin
+NOTICIA19|EEUU aprueba un análisis de sangre que detecta signos tempranos de cáncer
+DETALLE19|La FDA autorizó un análisis de sangre innovador para detectar múltiples tipos de cáncer en adultos mayores de 50 años, basado en estudios con miles de participantes.El test Galleri, que busca señales cancerosas en el ADN, ofrece una nueva herramienta para detectar enfermedades sin pruebas previas, mejorando el diagn...
+FUENTE19|Clarin
+NOTICIA20|Lizardo Ponce admitió que no fue invitado al casamiento de Tini Stoessel con Rodrigo de Paul...
+DETALLE20|La cantante y el futbolista se casan este viernes 18 de diciembre.El influencer reconoció que se debe una conversación con su antigua amiga.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
