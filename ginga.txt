@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.9 C - Mayormente despejado - Viento 15.6 km/h NE
-ACTUALIZADO|2026-12-14 23:01:13
+CLIMA|15.8 C - Mayormente despejado - Viento 15.1 km/h NE
+ACTUALIZADO|2026-12-14 23:27:39
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|San Jorge, el crudo relato de los vecinos del barrio, donde todos apuntan a la penetración d...
-DETALLE1|En ese enclave del oeste de San Fernando, un asentamiento que fue urbanizado en los últimos años, los dealers ocupan territorio y ejecutan ajustes de cuentas casi a diario
+NOTICIA1|Verano: habilitaron 72,4 nuevos kilómetros de autovía en una ruta clave para los destinos ba...
+DETALLE1|La ruta 11 ya tiene doble calzada también entre Villa Gesell y Mar Chiquita
 FUENTE1|La Nacion
-NOTICIA2|Qué dijo el gobierno porteño sobre el incendio del nuevo trambús en Caballito: “No es una im...
-DETALLE2|El ministro de Infraestructura y Movilidad, Pablo Bereciartua, confirmó que intimaron a las empresas fabricante y a la operadora para esclarecer las causas del fuego; estimó que el servicio se reanudaría este martes por la mañana
+NOTICIA2|Qué podemos aprender de El Principito sobre el manejo de las emociones
+DETALLE2|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei en la cumbre del G20 EN VIVO: el Presidente participa de una cena organizada po...
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|San Jorge, el crudo relato de los vecinos del barrio, donde todos apuntan a la penetración d...
+DETALLE3|En ese enclave del oeste de San Fernando, un asentamiento que fue urbanizado en los últimos años, los dealers ocupan territorio y ejecutan ajustes de cuentas casi a diario
 FUENTE3|La Nacion
-NOTICIA4|La Ciudad encendió el árbol de Navidad junto al Obelisco: la agenda de los festejos y cuándo...
-DETALLE4|El gobierno porteño dio inicio al calendario navideño con una ceremonia en la Plaza de la República; el programa incluye conciertos en iglesias, espectáculos en la Floralis Genérica y un desfile en Palermo
+NOTICIA4|Qué dijo el gobierno porteño sobre el incendio del nuevo trambús en Caballito: “No es una im...
+DETALLE4|El ministro de Infraestructura y Movilidad, Pablo Bereciartua, confirmó que intimaron a las empresas fabricante y a la operadora para esclarecer las causas del fuego; estimó que el servicio se reanudaría este martes por la mañana
 FUENTE4|La Nacion
-NOTICIA5|EN VIVO Trump recibe a los líderes de las potencias mundiales para la cena de gala de la cum...
-DETALLE5|Al son de trompetas y con una alfombra roja desplegada, los mandatarios comenzaron a llegar a una cena ofrecida por el presidente estadounidense en su propiedad de Mar-a-Lago
-FUENTE5|Infobae Mundo
-NOTICIA6|Horóscopo de hoy, martes 15 de diciembre: las predicciones para la salud, el amor y el dinero
-DETALLE6|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
-FUENTE6|Clarin
-NOTICIA7|El brutal accidente de Tiziano Gravier, el hijo de Valeria Mazza, mientras entrenaba en los ...
-DETALLE7|El esquiador argentino sufrió dos lesiones en la pierna izquierda y deberá interrumpir su participación en el circuito internacional. Compartió el video de la caída y contó cómo se encuentra.
-FUENTE7|Clarin
-NOTICIA8|Horóscopo Acuario de hoy, 15 de diciembre de 2026: las predicciones para la salud, el amor y...
-DETALLE8|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
+NOTICIA5|Javier Milei en la cumbre del G20 EN VIVO: el Presidente participa de una cena organizada po...
+DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE5|La Nacion
+NOTICIA6|La Ciudad encendió el árbol de Navidad junto al Obelisco: la agenda de los festejos y cuándo...
+DETALLE6|El gobierno porteño dio inicio al calendario navideño con una ceremonia en la Plaza de la República; el programa incluye conciertos en iglesias, espectáculos en la Floralis Genérica y un desfile en Palermo
+FUENTE6|La Nacion
+NOTICIA7|EN VIVO Trump recibe a los líderes de las potencias mundiales para la cena de gala de la cum...
+DETALLE7|Al son de trompetas y con una alfombra roja desplegada, los mandatarios comenzaron a llegar a una cena ofrecida por el presidente estadounidense en su propiedad de Mar-a-Lago
+FUENTE7|Infobae Mundo
+NOTICIA8|Horóscopo de hoy, martes 15 de diciembre: las predicciones para la salud, el amor y el dinero
+DETALLE8|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
 FUENTE8|Clarin
-NOTICIA9|Horóscopo Piscis de hoy, 15 de diciembre de 2026: las predicciones para la salud, el amor y ...
-DETALLE9|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
+NOTICIA9|El brutal accidente de Tiziano Gravier, el hijo de Valeria Mazza, mientras entrenaba en los ...
+DETALLE9|El esquiador argentino sufrió dos lesiones en la pierna izquierda y deberá interrumpir su participación en el circuito internacional. Compartió el video de la caída y contó cómo se encuentra.
 FUENTE9|Clarin
-NOTICIA10|Horóscopo Sagitario de hoy, 15 de diciembre de 2026: las predicciones para la salud, el amor...
-DETALLE10|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
+NOTICIA10|Horóscopo Acuario de hoy, 15 de diciembre de 2026: las predicciones para la salud, el amor y...
+DETALLE10|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
 FUENTE10|Clarin
-NOTICIA11|Horóscopo Capricornio de hoy, 15 de diciembre de 2026: las predicciones para la salud, el am...
-DETALLE11|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
+NOTICIA11|Horóscopo Piscis de hoy, 15 de diciembre de 2026: las predicciones para la salud, el amor y ...
+DETALLE11|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
 FUENTE11|Clarin
-NOTICIA12|Horóscopo Escorpio de hoy, 15 de diciembre de 2026: las predicciones para la salud, el amor ...
-DETALLE12|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
+NOTICIA12|Horóscopo Sagitario de hoy, 15 de diciembre de 2026: las predicciones para la salud, el amor...
+DETALLE12|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
 FUENTE12|Clarin
-NOTICIA13|Horóscopo Libra de hoy, 15 de diciembre de 2026: las predicciones para la salud, el amor y e...
-DETALLE13|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de septiembre y el 23 de octubre en este día de la semana.
+NOTICIA13|Horóscopo Capricornio de hoy, 15 de diciembre de 2026: las predicciones para la salud, el am...
+DETALLE13|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
 FUENTE13|Clarin
-NOTICIA14|Horóscopo Leo de hoy, 15 de diciembre de 2026: las predicciones para la salud, el amor y el ...
-DETALLE14|Enterate qué dice el horóscopo de hoy para los nacidos entre el 22 de julio y el 21 de agosto en este día de la semana.
+NOTICIA14|Horóscopo Escorpio de hoy, 15 de diciembre de 2026: las predicciones para la salud, el amor ...
+DETALLE14|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
 FUENTE14|Clarin
-NOTICIA15|Horóscopo Virgo de hoy, 15 de diciembre de 2026: las predicciones para la salud, el amor y e...
-DETALLE15|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de agosto y el 23 de septiembre en este día de la semana.
+NOTICIA15|Horóscopo Libra de hoy, 15 de diciembre de 2026: las predicciones para la salud, el amor y e...
+DETALLE15|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de septiembre y el 23 de octubre en este día de la semana.
 FUENTE15|Clarin
-NOTICIA16|Joseph Pilates y una advertencia sobre los hábitos cotidianos que afectan la salud física
-DETALLE16|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
-FUENTE16|La Nacion
-NOTICIA17|Daniel López Rosetti indagó en por qué las emociones influyen en nuestras decisiones y pensa...
-DETALLE17|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
-FUENTE17|La Nacion
-NOTICIA18|Byron Donalds, sobre su primer día como gobernador de Florida y un llamado exclusivo: “Quier...
-DETALLE18|Byron Donalds anuncia una convocatoria para estudiantes menores de 18 años en Florida. Descubre cómo funciona la iniciativa y quiénes pueden participar
+NOTICIA16|Horóscopo Leo de hoy, 15 de diciembre de 2026: las predicciones para la salud, el amor y el ...
+DETALLE16|Enterate qué dice el horóscopo de hoy para los nacidos entre el 22 de julio y el 21 de agosto en este día de la semana.
+FUENTE16|Clarin
+NOTICIA17|Horóscopo Virgo de hoy, 15 de diciembre de 2026: las predicciones para la salud, el amor y e...
+DETALLE17|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de agosto y el 23 de septiembre en este día de la semana.
+FUENTE17|Clarin
+NOTICIA18|Joseph Pilates y una advertencia sobre los hábitos cotidianos que afectan la salud física
+DETALLE18|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
 FUENTE18|La Nacion
-NOTICIA19|Darío Sztajnszrajber y una pregunta clave: por qué no todo tiene que tener una utilidad
-DETALLE19|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA19|Byron Donalds, sobre su primer día como gobernador de Florida y un llamado exclusivo: “Quier...
+DETALLE19|Byron Donalds anuncia una convocatoria para estudiantes menores de 18 años en Florida. Descubre cómo funciona la iniciativa y quiénes pueden participar
 FUENTE19|La Nacion
-NOTICIA20|La reflexión de Marian Rojas Estapé, psiquiatra, sobre cómo mejorar los vínculos
-DETALLE20|La especialista advirtió sobre las consecuencias de vivir acelerados y consumir contenidos sin detenerse a reflexionar; además, señaló que el desarrollo exterior de la sociedad no estuvo acompañado por una mayor atención a las emociones
+NOTICIA20|Daniel López Rosetti indagó en por qué las emociones influyen en nuestras decisiones y pensa...
+DETALLE20|El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
