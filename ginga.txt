@@ -1,52 +1,52 @@
 CANAL|CoradirLab TV
-CLIMA|21.2 C - Parcialmente nublado - Viento 11.3 km/h O
-ACTUALIZADO|2026-12-15 10:01:15
+CLIMA|22.5 C - Nublado - Viento 13.5 km/h O
+ACTUALIZADO|2026-12-15 11:01:16
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Vuelve el Trambús, EN VIVO: cómo funciona el servicio tras su accidentado debut
-DETALLE1|La primera línea conecta Nueva Pompeya con Palermo y permite combinar con cinco líneas de subte y cuatro de tren; en su primer día de funcionamiento tuvo varios desperfectos y una unidad se incendió
+NOTICIA1|Inflación de noviembre: cuál es el IPC acumulado y qué proyectan las consultoras para este año
+DETALLE1|El dato del Indec se conocerá este martes a las 16 horas; el análisis de los principales especialistas y las definiciones del Gobierno
 FUENTE1|La Nacion
-NOTICIA2|Liberaron a 141 presos políticos en Venezuela tras el indulto de Delcy Rodríguez
-DETALLE2|La organización de derechos humanos Foro Penal informó que las excarcelaciones comenzaron esta madrugada, horas después de que la presidenta interina anunciara un decreto que alcanza a más de 1000 personas condenadas y procesadas
+NOTICIA2|Regalos tecnológicos con el aguinaldo: qué celulares y televisores conviene comprar para Nav...
+DETALLE2|Antes de gastar el aguinaldo en un teléfono o un Smart TV, conviene comparar garantía y vida útil de los equipos
 FUENTE2|La Nacion
-NOTICIA3|Wayne Rooney fulminó a varios jugadores de Manchester United por el presente futbolístico de...
-DETALLE3|El exdelantero, leyenda del club, pidió cambios urgentes para el conjunto dirigido por Pochettino, que está en la zona de descenso
+NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE3|Este martes la divisa cotiza a $1655 para la venta en el Banco Nación; en tanto, el dólar blue se ubicó en los $1700 para la misma operación
 FUENTE3|La Nacion
-NOTICIA4|GTA 6 todavía no está disponible en PC: cuándo podría llegar y qué dijo Take-Two
-DETALLE4|La espera de los usuarios de computadoras podría ser considerablemente menor que la de la anterior entrega de la franquicia; qué se sabe hasta el momento
+NOTICIA4|Marco Rubio, tras liberación de presos políticos en Venezuela: “Mantenemos nuestro compromis...
+DETALLE4|Marco Rubio celebró la liberación de presos políticos en Venezuela y ratificó el apoyo de EE.UU. a la transición democrática y la recuperación económica.
 FUENTE4|La Nacion
 NOTICIA5|Javier Milei en la cumbre del G20 EN VIVO: el Presidente expone en dos sesiones y participa ...
 DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE5|La Nacion
-NOTICIA6|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE6|Ayer, la divisa oficial cerró a $1655 para la venta en el Banco Nación; en tanto, el dólar blue se ubicó en los $1700 para la misma operación
+NOTICIA6|Dos aviones chocaron en tierra en el aeropuerto JFK de Nueva York: 3 heridos
+DETALLE6|Las colas de una aeronave de El Al y otra de Endeavor Air colisionaron en la madrugada mientras se debate en el Congreso de EE.UU. una iniciativa para reforzar la seguridad aérea y prevenir estos incidentes
 FUENTE6|La Nacion
-NOTICIA7|Quién es el supuesto nuevo novio de Eva De Dominici: tiene 20 años y es DJ
-DETALLE7|Según revelaron en Sálvese quien pueda (América TV), la actriz habría vuelto a encontrar el amor tras separarse de Eduardo Cruz, el padre de su hijo
+NOTICIA7|Quirno aseguró que la Argentina “está jugando en las grandes ligas” y dijo que no es necesar...
+DETALLE7|El canciller contó, además, detalles de la gala en Mar-a-Lago; reveló que Jared Kushner le preguntó a Javier Milei cómo reconstruir la franja de Gaza en base a “lo que se hizo en el país”
 FUENTE7|La Nacion
-NOTICIA8|Richard Gere, 77 años, sobre un municipio de Galicia: “Se parece al lugar donde yo crecí, me...
-DETALLE8|El actor estadounidense y su esposa, Alejandra Silva, buscan un terreno cerca del mar para construir una residencia
+NOTICIA8|Aguinaldo del IPS: cuándo cobran los jubilados estatales y docentes de la provincia de Bueno...
+DETALLE8|El Instituto de Previsión Social informó las fechas para el cobro del Sueldo Anual Complementario; todo lo que tenés que saber
 FUENTE8|La Nacion
-NOTICIA9|Murió Ramiro, el niño de 10 años que había sido baleado en un tiroteo narco en San Fernando
-DETALLE9|El menor se encontraba internado desde el domingo por la tarde con un diagnóstico de muerte cerebral
+NOTICIA9|Fuerte cruce entre el intendente de San Fernando y el ministro de Seguridad bonaerense por e...
+DETALLE9|El jefe comunal, Juan Andreotti, reclamó mayor presencia policial y la instalación de una delegación especial; Javier Alonso replicó que los cuerpos especiales de la fuerza ya están trabajando en la zona
 FUENTE9|La Nacion
-NOTICIA10|El Gobierno intimó a ATE y el gremio postergará por 48 horas las medidas de fuerza y el paro...
-DETALLE10|La Administración Nacional de Aviación Civil (ANAC) rechazó el preaviso presentado por el sindicato al considerar que no garantiza los servicios mínimos aeroportuarios
+NOTICIA10|Qué es el kho kho: el milenario deporte de la India que se parece al juego de la mancha
+DETALLE10|De incipiente crecimiento en el país, esta disciplina que enfrenta dos equipos, se destaca por sus beneficios cardiovasculares, el trabajo de coordinación motriz y potencia muscular
 FUENTE10|La Nacion
-NOTICIA11|EEUU probó nuevos sistemas de mando de defensa aérea y antimisiles en Corea del Sur mientras...
-DETALLE11|El ejercicio evaluó la preparación para operar el Sistema Integrado de Mando de Batalla, que vincula sensores de defensa aérea, lanzadores y puestos de mando a través de una única red. El régimen norcoreano sumó a Japón a sus “objetivos importantes”
-FUENTE11|Infobae Mundo
-NOTICIA12|Se espera una jornada calurosa y sin lluvias en el AMBA este martes 15 de diciembre
-DETALLE12|El Servicio Meteorológico Nacional informó las condiciones previstas para la ciudad de Buenos Aires y el conurbano bonaerense
+NOTICIA11|Detuvieron a un hombre acusado de matar al gato de su vecina en Ensenada: le secuestraron es...
+DETALLE11|La mascota murió por una herida de bala; la mujer denunció ante la policía a este hombre, con quien tiene un conflicto de larga data
+FUENTE11|La Nacion
+NOTICIA12|De tener paciencia a lograr una comprensión profunda
+DETALLE12|Es fundamental que los padres puedan ampliar su mirada sobre las distintas situaciones y desarrollar una mayor empatía hacia sus hijos
 FUENTE12|La Nacion
-NOTICIA13|Trump recibió a Xi Jinping en la cena en Mar-a-Lago con una canción de Carlos Gardel
-DETALLE13|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA13|El llamado de la mamá de Rodrigo De Paul a Tini Stoessel, el guiño de la cantante y la recom...
+DETALLE13|Mónica Ferrarotti quería “un look cosanesco” para la boda de su hijo y fue por él, no sin antes obtener el visto bueno de su futura nuera
 FUENTE13|La Nacion
-NOTICIA14|Inflación de noviembre: cuál es el IPC acumulado y qué proyectan las consultoras para este año
-DETALLE14|El dato del Indec se conocerá este martes a las 16 horas; el análisis de los principales especialistas y las definiciones del Gobierno
+NOTICIA14|La virgen de la tosquera fue nominada a los Premios Goya 2027
+DETALLE14|La película dirigida por Laura Casabé, basada en dos relatos de Mariana Enríquez, representará a la Argentina en los galardones de la Academia española
 FUENTE14|La Nacion
-NOTICIA15|Una rama, un incendio el día del debut y un pase de facturas: la trama detrás del colectivo ...
-DETALLE15|Las fotos del siniestro contradicen al ministro Bereciartua respecto que no hubo impacto; la licitación deja abierta la pregunta clave: quién se hace cargo de la unidad calcinada
+NOTICIA15|Compartieron una foto de Thiago Almada cuando era chico: llevaba un chaleco con el escudo de...
+DETALLE15|Tras la consagración en el Torneo Clausura, el club de Núñez y el campeón del mundo realizaron una publicación conjunta en las redes sociales
 FUENTE15|La Nacion
 NOTICIA16|Lunares: todo lo que hay que saber antes de la exposición al sol y cuándo consultar con el m...
 DETALLE16|Jorge Tartaglione, médico, remarcó en LN+ la importancia de la prevención temprana para detectar anomalías en la piel durante el verano; el 53% de los melanomas se atribuye a la radiación solar, según los especialistas
@@ -57,11 +57,11 @@ FUENTE17|La Nacion
 NOTICIA18|Pilar Sordo y una clave para fortalecer la estabilidad emocional y lograr un mayor equilibrio
 DETALLE18|En una entrevista con LA NACION, la especialista analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE18|La Nacion
-NOTICIA19|La fuerte frase del presidente del Atlético de Madrid sobre Julián Álvarez: “Está pasando un...
-DETALLE19|Enrique Cerezo apuntó contra Barcelona por lo sucedido en el último mercado de pases y se refirió al difícil presente de la Araña; también habló de la continuidad de Diego Simeone
+NOTICIA19|María Corina Machado, tras liberación de 141 presos políticos en Venezuela: “Profunda gratit...
+DETALLE19|María Corina Machado agradeció a Estados Unidos tras la liberación de 141 presos políticos en Venezuela y prometió justicia y reparación, según su mensaje en X.
 FUENTE19|La Nacion
-NOTICIA20|Un imperio a los 44 años: empezó con cuatro empleados, compró campos, camiones e hizo un nov...
-DETALLE20|En Entre Ríos, Aldo Colpo tiene forestación, ganadería, un aserradero con tecnología de punta y realizó una urbanización
+NOTICIA20|Javier Milei eligió al empresario Jorge O´Reilly como nuevo embajador en Chile
+DETALLE20|El Presidente decidió el reemplazo del embajador Jorge Faurie; deberá ser aprobado por el Senado; el recambio llega en medio de la tensión entre bilateral por Malvinas y el estrecho de Magallanes
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
