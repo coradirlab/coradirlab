@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.8 C - Despejado - Viento 20.6 km/h NO
-ACTUALIZADO|2026-12-15 02:48:37
+CLIMA|16.9 C - Despejado - Viento 22.9 km/h NO
+ACTUALIZADO|2026-12-15 03:01:13
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|MasterChef Celebrity: “¿Querés decir que las demás no siguieron la receta?”, el comentario p...
-DETALLE1|El mejor plato de la noche vino acompañado de una polémica
-FUENTE1|La Nacion
-NOTICIA2|Trump recibió a los líderes de las principales potencias mundiales en una cena de gala por l...
-DETALLE2|La velada se realizó en la residencia del mandatario estadounidense en Mar-a-Lago, Florida, y contó con la presencia de Xi Jinping, Serguéi Lavrov, otros líderes mundiales y referentes de las principales empresas tecnológicas
-FUENTE2|Infobae Mundo
-NOTICIA3|La Conmebol publicó el ranking con los mejores 30 equipos de la Libertadores: en qué lugar q...
-DETALLE3|El ente que regula el fútbol sudamericano dio a conocer la lista actualizada con los clubes mejor posicionados a nivel continental
+NOTICIA1|La ONU alertó que las víctimas civiles en Ucrania alcanzaron en 2026 su nivel más alto desde...
+DETALLE1|Entre junio y noviembre de este año, al menos 2.087 civiles murieron y unos 12.400 resultaron heridos en territorio ucraniano, un aumento del 76% en comparación con el mismo período de 2025
+FUENTE1|Infobae Mundo
+NOTICIA2|Stefano Di Carlo, presidente de River: “El torneo argentino es el más importante después de ...
+DETALLE2|El dirigente del Millonario hizo un balance de la temporada tras la consagración ante Rosario Central; defendió la continuidad de Leonardo Ponzio y explicó qué pasó con Ángel Di María, que le negó el saludo
+FUENTE2|La Nacion
+NOTICIA3|Elecciones especiales en California: la fecha de 2027 en la que Los Ángeles elegirá al reemp...
+DETALLE3|Elección especial en Los Ángeles: el Distrito 4 elegirá al reemplazo de Nithya Raman el 8 de junio de 2027, con posible balotaje el 31 de agosto
 FUENTE3|La Nacion
 NOTICIA4|Javier Milei en la cumbre del G20 EN VIVO: el Presidente expone en dos sesiones y participa ...
 DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Trump recibió a Xi Jinping en la cena en Mar-a-Lago con una canción de Carlos Gardel
-DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA5|La Conmebol publicó el ranking con los mejores 30 equipos de la Libertadores: en qué lugar q...
+DETALLE5|El ente que regula el fútbol sudamericano dio a conocer la lista actualizada con los clubes mejor posicionados a nivel continental
 FUENTE5|La Nacion
-NOTICIA6|El Gobierno declaró como organizaciones terroristas a dos de las principales bandas criminal...
-DETALLE6|Se trata del Primeiro Comando da Capital (PCC) y del Comando Vermelho (CV); la medida publicada en el Boletín Oficial busca prevenir su eventual instalación en el territorio argentino
+NOTICIA6|MasterChef Celebrity: “¿Querés decir que las demás no siguieron la receta?”, el comentario p...
+DETALLE6|El mejor plato de la noche vino acompañado de una polémica
 FUENTE6|La Nacion
-NOTICIA7|LaMelo Ball anota 29 en su regreso tras lesión y Timberwolves vencen 119-115 al Jazz
-DETALLE7|LaMelo Ball brilló con 29 puntos y 7 asistencias, liderando el triunfo de Minnesota sobre Utah 119-115, tras recuperarse de un esguince. Utah casi remonta una desventaja de 21 puntos, pero no logró revertir el marcador pese al esfuerzo de Keyonte George y Jaren Jackson Jr.
-FUENTE7|Clarin
-NOTICIA8|Mikal Bridges anota 30 puntos, su mejor marca de la temporada, y Knicks vencen a Rockets 113...
-DETALLE8|El conjunto neoyorquino logró su segunda victoria en ocho encuentros, destacando el aporte de Bridges con 30 puntos y Shamet desde el banco.Houston, sin su líder habitual, sufrió su segunda derrota consecutiva, siendo incapaz de superar la defensa rival pese al esfuerzo de Thompson.
-FUENTE8|Clarin
-NOTICIA9|La psicología dice que las personas que siempre necesitan un plan antes de poder disfrutar d...
-DETALLE9|Qué significa necesitar tener todo planificado para poder disfrutar, según la psicología.
-FUENTE9|Clarin
-NOTICIA10|El Gobierno puso en marcha la venta de material rodante del Belgrano Cargas: cuándo serán la...
-DETALLE10|La medida fue oficializada mediante tres resoluciones del Ministerio de Economía, publicadas este martes en el Boletín Oficial. Los remates corresponden a las líneas Belgrano, San Martín y Urquiza, y forman parte del proceso de privatización de la empresa estatal.
+NOTICIA7|Trump recibió a los líderes de las principales potencias mundiales en una cena de gala por l...
+DETALLE7|La velada se realizó en la residencia del mandatario estadounidense en Mar-a-Lago, Florida, y contó con la presencia de Xi Jinping, Serguéi Lavrov, otros líderes mundiales y referentes de las principales empresas tecnológicas
+FUENTE7|Infobae Mundo
+NOTICIA8|Trump recibió a Xi Jinping en la cena en Mar-a-Lago con una canción de Carlos Gardel
+DETALLE8|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE8|La Nacion
+NOTICIA9|El Gobierno declaró como organizaciones terroristas a dos de las principales bandas criminal...
+DETALLE9|Se trata del Primeiro Comando da Capital (PCC) y del Comando Vermelho (CV); la medida publicada en el Boletín Oficial busca prevenir su eventual instalación en el territorio argentino
+FUENTE9|La Nacion
+NOTICIA10|LaMelo Ball anota 29 en su regreso tras lesión y Timberwolves vencen 119-115 al Jazz
+DETALLE10|LaMelo Ball brilló con 29 puntos y 7 asistencias, liderando el triunfo de Minnesota sobre Utah 119-115, tras recuperarse de un esguince. Utah casi remonta una desventaja de 21 puntos, pero no logró revertir el marcador pese al esfuerzo de Keyonte George y Jaren Jackson Jr.
 FUENTE10|Clarin
-NOTICIA11|Javier Milei participó de una cena de gala del G20 organizada por Trump en Mar-a-Lago
-DETALLE11|El líder libertario fue al evento en el club en Palm Beach acompañado por el canciller Pablo Quirno; el presidente norteamericano brindó un discurso ante los mandatarios del bloque, hubo una nueva foto de familia y cantó Andrea Bocelli
-FUENTE11|La Nacion
-NOTICIA12|Antetokounmpo logra un triple-doble en triunfo del Heat 125-120 sobre los Bulls
-DETALLE12|El conjunto de Miami, liderado por Adebayo y Antetokounmpo, superó a Chicago 125-120 tras dominar el segundo cuarto y resistir un cierre ajustado.A pesar de la remontada tardía de los locales, Miami se afianza con un triple de Adebayo, logrando un notable récord tras un inicio complicado.
+NOTICIA11|Mikal Bridges anota 30 puntos, su mejor marca de la temporada, y Knicks vencen a Rockets 113...
+DETALLE11|El conjunto neoyorquino logró su segunda victoria en ocho encuentros, destacando el aporte de Bridges con 30 puntos y Shamet desde el banco.Houston, sin su líder habitual, sufrió su segunda derrota consecutiva, siendo incapaz de superar la defensa rival pese al esfuerzo de Thompson.
+FUENTE11|Clarin
+NOTICIA12|La psicología dice que las personas que siempre necesitan un plan antes de poder disfrutar d...
+DETALLE12|Qué significa necesitar tener todo planificado para poder disfrutar, según la psicología.
 FUENTE12|Clarin
-NOTICIA13|"Todavía me queda el viento"
-DETALLE13|
+NOTICIA13|El Gobierno puso en marcha la venta de material rodante del Belgrano Cargas: cuándo serán la...
+DETALLE13|La medida fue oficializada mediante tres resoluciones del Ministerio de Economía, publicadas este martes en el Boletín Oficial. Los remates corresponden a las líneas Belgrano, San Martín y Urquiza, y forman parte del proceso de privatización de la empresa estatal.
 FUENTE13|Clarin
-NOTICIA14|Milei participó de la cena de gala de Trump por el G20: noche de smoking, otra foto cerca de...
-DETALLE14|El Presidente llegó con el canciller Pablo Quirno a la mansión de verano del republicano.Repitió ubicación central en una foto grupal con jefes de Estado y de Gobierno.A quiénes recibió Trump en persona y el cierre con uno de sus cantantes favoritos.
-FUENTE14|Clarin
-NOTICIA15|“Presunto sabotaje”: el Garrahan analiza una reiteración de fallas y roturas en el hospital
-DETALLE15|La semana pasada, se inundaron un baño y un pasillo central, hechos que se suman a otros anteriores similares; apuntan a la coincidencia temporal con el cnflicto gremial
-FUENTE15|La Nacion
-NOTICIA16|Delcy Rodríguez firmó un decreto para indultar a más de 1000 presos políticos: “Reconciliaci...
-DETALLE16|La presidenta interina de Venezuela anunció la medida este lunes; muchos de los amnistiados participaron en protestas lideradas por la oposición durante las últimas décadas y fueron detenidos por el régimen chavista
-FUENTE16|La Nacion
-NOTICIA17|EN VIVO Trump recibe a los líderes de las potencias mundiales para la cena de gala de la cum...
-DETALLE17|Tras la tradicional fotografía de familia entre los mandatarios que participan de la cumbre, el líder republicano ofrece una cena en su residencia de Mar-a-Lago, con un menú que combina platos de inspiración francesa y productos estadounidenses
-FUENTE17|Infobae Mundo
-NOTICIA18|Paro en aeropuertos: sobre la hora, el Gobierno intimó a ATE y el gremio dice que posterga d...
-DETALLE18|ATE tenía previsto comenzar este martes 15 de diciembre con las protestas en al menos 24 terminales aéreas hasta el 31.Pero ANAC mandó una dura carta, porque dice que no están garantizados los servicios mínimos.
-FUENTE18|Clarin
-NOTICIA19|Scheierman lidera a los Celtics en una paliza 134-103 sobre los Wizards
-DETALLE19|El conjunto de Boston, liderado por un destacado Scheierman, sumó su sexta victoria al hilo, superando a Washington con un amplio margen.El novato de los Wizards, Dybantsa, tuvo una actuación discreta en su regreso a Massachusetts, pese al apoyo de su entorno.
-FUENTE19|Clarin
-NOTICIA20|Sarampión: confirman un tercer caso vinculado al brote de Neuquén en la ciudad de Buenos Aires
-DETALLE20|La mujer contagiada compartió un vuelo con el primer paciente; las autoridades intensifican el seguimiento de los contactos
-FUENTE20|La Nacion
+NOTICIA14|Javier Milei participó de una cena de gala del G20 organizada por Trump en Mar-a-Lago
+DETALLE14|El líder libertario fue al evento en el club en Palm Beach acompañado por el canciller Pablo Quirno; el presidente norteamericano brindó un discurso ante los mandatarios del bloque, hubo una nueva foto de familia y cantó Andrea Bocelli
+FUENTE14|La Nacion
+NOTICIA15|Antetokounmpo logra un triple-doble en triunfo del Heat 125-120 sobre los Bulls
+DETALLE15|El conjunto de Miami, liderado por Adebayo y Antetokounmpo, superó a Chicago 125-120 tras dominar el segundo cuarto y resistir un cierre ajustado.A pesar de la remontada tardía de los locales, Miami se afianza con un triple de Adebayo, logrando un notable récord tras un inicio complicado.
+FUENTE15|Clarin
+NOTICIA16|"Todavía me queda el viento"
+DETALLE16|
+FUENTE16|Clarin
+NOTICIA17|Milei participó de la cena de gala de Trump por el G20: noche de smoking, otra foto cerca de...
+DETALLE17|El Presidente llegó con el canciller Pablo Quirno a la mansión de verano del republicano.Repitió ubicación central en una foto grupal con jefes de Estado y de Gobierno.A quiénes recibió Trump en persona y el cierre con uno de sus cantantes favoritos.
+FUENTE17|Clarin
+NOTICIA18|“Presunto sabotaje”: el Garrahan analiza una reiteración de fallas y roturas en el hospital
+DETALLE18|La semana pasada, se inundaron un baño y un pasillo central, hechos que se suman a otros anteriores similares; apuntan a la coincidencia temporal con el cnflicto gremial
+FUENTE18|La Nacion
+NOTICIA19|Delcy Rodríguez firmó un decreto para indultar a más de 1000 presos políticos: “Reconciliaci...
+DETALLE19|La presidenta interina de Venezuela anunció la medida este lunes; muchos de los amnistiados participaron en protestas lideradas por la oposición durante las últimas décadas y fueron detenidos por el régimen chavista
+FUENTE19|La Nacion
+NOTICIA20|EN VIVO Trump recibe a los líderes de las potencias mundiales para la cena de gala de la cum...
+DETALLE20|Tras la tradicional fotografía de familia entre los mandatarios que participan de la cumbre, el líder republicano ofrece una cena en su residencia de Mar-a-Lago, con un menú que combina platos de inspiración francesa y productos estadounidenses
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
