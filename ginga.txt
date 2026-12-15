@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.6 C - Despejado - Viento 12.3 km/h N
-ACTUALIZADO|2026-12-15 01:05:18
+CLIMA|16.3 C - Despejado - Viento 14.8 km/h N
+ACTUALIZADO|2026-12-15 02:01:17
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei en la cumbre del G20 EN VIVO: el Presidente acudió a una cena organizada por Tr...
+NOTICIA1|Javier Milei participó de una cena de gala del G20 organizada por Trump en Mar-a-Lago
 DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Delcy Rodríguez firmó un decreto para indultar a más de 1000 presos políticos: “Reconciliaci...
-DETALLE2|La presidenta interina de Venezuela anunció la medida este lunes; muchos de los amnistiados participaron en protestas lideradas por la oposición durante las últimas décadas y fueron detenidos por el régimen chavista
-FUENTE2|La Nacion
-NOTICIA3|EN VIVO Trump recibe a los líderes de las potencias mundiales para la cena de gala de la cum...
-DETALLE3|Tras la tradicional fotografía de familia entre los mandatarios que participan de la cumbre, el líder republicano ofrece una cena en su residencia de Mar-a-Lago, con un menú que combina platos de inspiración francesa y productos estadounidenses
-FUENTE3|Infobae Mundo
-NOTICIA4|Sarampión: confirman un tercer caso vinculado al brote de Neuquén en la ciudad de Buenos Aires
-DETALLE4|La mujer contagiada compartió un vuelo con el primer paciente; las autoridades intensifican el seguimiento de los contactos
+NOTICIA2|Milei participó de la cena de gala de Trump por el G20: noche de smoking, otra foto cerca de...
+DETALLE2|El Presidente llegó con el canciller Pablo Quirno a la mansión de verano del republicano.Repitió ubicación central en una foto grupal con jefes de Estado y de Gobierno.A quiénes recibió Trump en persona y el cierre con uno de los cantantes favoritos del anfitrión.
+FUENTE2|Clarin
+NOTICIA3|“Presunto sabotaje”: el Garrahan analiza una reiteración de fallas y roturas en el hospital
+DETALLE3|La semana pasada, se inundaron un baño y un pasillo central, hechos que se suman a otros anteriores similares; apuntan a la coincidencia temporal con el cnflicto gremial
+FUENTE3|La Nacion
+NOTICIA4|Delcy Rodríguez firmó un decreto para indultar a más de 1000 presos políticos: “Reconciliaci...
+DETALLE4|La presidenta interina de Venezuela anunció la medida este lunes; muchos de los amnistiados participaron en protestas lideradas por la oposición durante las últimas décadas y fueron detenidos por el régimen chavista
 FUENTE4|La Nacion
-NOTICIA5|Jalen Suggs anota 26 y Magic amplían con triunfo con triunfo 133-101 la peor racha de 76ers
-DETALLE5|El equipo de Orlando superó a Filadelfia con 26 puntos de Suggs, cortando la racha perdedora de los 76ers. El Magic dominó en rebotes.A pesar de la derrota, Embiid y Maxey destacaron en Filadelfia. James, aunque no brilló en el juego, celebró un logro personal en el golf.
-FUENTE5|Clarin
-NOTICIA6|Hablemos de libertad: el control que el Gobierno no tolera
-DETALLE6|Los autores alertan sobre los riesgos que se ocultan detrás del proyecto de ley oficialista sobre las empresas que operan en Malvinas
-FUENTE6|La Nacion
-NOTICIA7|Son holandeses, se enamoraron de nuestro país y reciben huéspedes en una posada al pie de la...
-DETALLE7|La casa, con pileta, tiene un jardín lindísimo, amplias galerías y está en un pueblo histórico
-FUENTE7|La Nacion
-NOTICIA8|Tiro de Julius Randle sobre la bocina da a Nets triunfo 108-106 ante Pistons
-DETALLE8|Un enceste de último segundo de Julius Randle aseguró el triunfo de Brooklyn sobre Detroit, culminando un partido emocionante en el Little Caesars Arena.A pesar del esfuerzo final de los locales, los visitantes lograron su cuarta victoria en cinco partidos, destacando la actuación de Mikel Brown Jr.
-FUENTE8|Clarin
-NOTICIA9|Brandon Miller anota 23 y Hornets vencen 110-99 a Raptors para primera racha desde octubre
-DETALLE9|Brandon Miller lideró a los Hornets con 23 puntos en la victoria 110-99 sobre Toronto, destacando tras un inicio sin anotaciones.Charlotte, con un sólido desempeño desde el perímetro, superó a los Raptors en rebotes y triples, logrando dos triunfos consecutivos.
+NOTICIA5|EN VIVO Trump recibe a los líderes de las potencias mundiales para la cena de gala de la cum...
+DETALLE5|Tras la tradicional fotografía de familia entre los mandatarios que participan de la cumbre, el líder republicano ofrece una cena en su residencia de Mar-a-Lago, con un menú que combina platos de inspiración francesa y productos estadounidenses
+FUENTE5|Infobae Mundo
+NOTICIA6|Paro en aeropuertos: sobre la hora, el Gobierno intimó a ATE y el gremio dice que posterga d...
+DETALLE6|ATE tenía previsto comenzar este martes 15 de diciembre con las protestas en al menos 24 terminales aéreas hasta el 31.Pero ANAC mandó una dura carta, porque dice que no están garantizados los servicios mínimos.
+FUENTE6|Clarin
+NOTICIA7|Scheierman lidera a los Celtics en una paliza 134-103 sobre los Wizards
+DETALLE7|El conjunto de Boston, liderado por un destacado Scheierman, sumó su sexta victoria al hilo, superando a Washington con un amplio margen.El novato de los Wizards, Dybantsa, tuvo una actuación discreta en su regreso a Massachusetts, pese al apoyo de su entorno.
+FUENTE7|Clarin
+NOTICIA8|Sarampión: confirman un tercer caso vinculado al brote de Neuquén en la ciudad de Buenos Aires
+DETALLE8|La mujer contagiada compartió un vuelo con el primer paciente; las autoridades intensifican el seguimiento de los contactos
+FUENTE8|La Nacion
+NOTICIA9|Jalen Suggs anota 26 y Magic amplían con triunfo con triunfo 133-101 la peor racha de 76ers
+DETALLE9|El equipo de Orlando superó a Filadelfia con 26 puntos de Suggs, cortando la racha perdedora de los 76ers. El Magic dominó en rebotes.A pesar de la derrota, Embiid y Maxey destacaron en Filadelfia. James, aunque no brilló en el juego, celebró un logro personal en el golf.
 FUENTE9|Clarin
-NOTICIA10|La posible recompra de deuda pública
-DETALLE10|Si bien el anuncio del presidente Milei es de difícil materialización, una operación selectiva y limitada ayudaría a recuperar la confianza en el futuro
+NOTICIA10|Hablemos de libertad: el control que el Gobierno no tolera
+DETALLE10|Los autores alertan sobre los riesgos que se ocultan detrás del proyecto de ley oficialista sobre las empresas que operan en Malvinas
 FUENTE10|La Nacion
-NOTICIA11|Javier Milei participó de una cena de recepción del G20 organizada por Trump en Mar-a-Lago
-DETALLE11|El mandatario nacional llegó al evento acompañado por el canciller Pablo Quirno; el presidente de Estados Unidos brindó un discurso ante los jefes de Estado y hubo una nueva foto de familia
+NOTICIA11|Son holandeses, se enamoraron de nuestro país y reciben huéspedes en una posada al pie de la...
+DETALLE11|La casa, con pileta, tiene un jardín lindísimo, amplias galerías y está en un pueblo histórico
 FUENTE11|La Nacion
-NOTICIA12|La transparencia educativa es democratizar la información
-DETALLE12|El DNU 1483/2026 es un paso adelante para saber qué se aprende en las escuelas y permitir una evaluación periódica del sistema educativo
-FUENTE12|La Nacion
-NOTICIA13|Cartas de lectores: Encuestas alarmantes, realidad, transparencia
-DETALLE13|
-FUENTE13|La Nacion
-NOTICIA14|Premios sin valor
-DETALLE14|
+NOTICIA12|Tiro de Julius Randle sobre la bocina da a Nets triunfo 108-106 ante Pistons
+DETALLE12|Un enceste de último segundo de Julius Randle aseguró el triunfo de Brooklyn sobre Detroit, culminando un partido emocionante en el Little Caesars Arena.A pesar del esfuerzo final de los locales, los visitantes lograron su cuarta victoria en cinco partidos, destacando la actuación de Mikel Brown Jr.
+FUENTE12|Clarin
+NOTICIA13|Brandon Miller anota 23 y Hornets vencen 110-99 a Raptors para primera racha desde octubre
+DETALLE13|Brandon Miller lideró a los Hornets con 23 puntos en la victoria 110-99 sobre Toronto, destacando tras un inicio sin anotaciones.Charlotte, con un sólido desempeño desde el perímetro, superó a los Raptors en rebotes y triples, logrando dos triunfos consecutivos.
+FUENTE13|Clarin
+NOTICIA14|La posible recompra de deuda pública
+DETALLE14|Si bien el anuncio del presidente Milei es de difícil materialización, una operación selectiva y limitada ayudaría a recuperar la confianza en el futuro
 FUENTE14|La Nacion
-NOTICIA15|Costa atlántica, Punta del Este, Brasil y más. Dime un destino turístico y te diré cómo lo a...
-DETALLE15|
+NOTICIA15|La transparencia educativa es democratizar la información
+DETALLE15|El DNU 1483/2026 es un paso adelante para saber qué se aprende en las escuelas y permitir una evaluación periódica del sistema educativo
 FUENTE15|La Nacion
-NOTICIA16|Hay alerta amarilla, naranja y roja por tormentas para este martes 15 de diciembre: las prov...
-DETALLE16|El Servicio Meteorológico Nacional informó que se esperan lluvias en varias provincias del país; en la ciudad de Buenos Aires la máxima alcanzará los 29 grados
+NOTICIA16|Cartas de lectores: Encuestas alarmantes, realidad, transparencia
+DETALLE16|
 FUENTE16|La Nacion
-NOTICIA17|Noche de paz
-DETALLE17|Cada 24 de diciembre, cuando la Nochebuena llega y reúne a familias y amigos alrededor de una mesa, hay canciones que regresan puntualmente a nuestra memoria
+NOTICIA17|Premios sin valor
+DETALLE17|
 FUENTE17|La Nacion
-NOTICIA18|Dejó su trabajo y su vida para viajar de Ushuaia a Alaska en moto: dice que tardará cinco años
-DETALLE18|Santiago Beni dejó su trabajo de siete años en la fábrica de agua y soda de su familia; ya lleva 18.500 kilómetros a bordo de la Honda Wave 110 que usaba para moverse por la ciudad
+NOTICIA18|Costa atlántica, Punta del Este, Brasil y más. Dime un destino turístico y te diré cómo lo a...
+DETALLE18|
 FUENTE18|La Nacion
-NOTICIA19|El accidente total ya es posible
-DETALLE19|La velocidad, la automatización, la sincronización y la concatenación de los sistemas informáticos no serían tan temibles si no estuvieran conectados con los sistemas reales, si no funcionaran como los controladores de nuestras estructuras vitales de supervivencia
+NOTICIA19|Hay alerta amarilla, naranja y roja por tormentas para este martes 15 de diciembre: las prov...
+DETALLE19|El Servicio Meteorológico Nacional informó que se esperan lluvias en varias provincias del país; en la ciudad de Buenos Aires la máxima alcanzará los 29 grados
 FUENTE19|La Nacion
-NOTICIA20|Una cocina se renovó y todo el proyecto se pensó a partir de los pisos vintage
-DETALLE20|El estudio Loom House acompañó a Inés en su retorno al hogar en el que creció en Belgrano, esta vez acompañada por su pareja y su pequeño hijo. El centro del proyecto fue la cocina, que les encantaba, pero había que aggiornar.
+NOTICIA20|Noche de paz
+DETALLE20|Cada 24 de diciembre, cuando la Nochebuena llega y reúne a familias y amigos alrededor de una mesa, hay canciones que regresan puntualmente a nuestra memoria
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
