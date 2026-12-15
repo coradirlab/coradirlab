@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.4 C - Despejado - Viento 20.1 km/h NO
-ACTUALIZADO|2026-12-15 06:01:16
+CLIMA|15.6 C - Despejado - Viento 16.1 km/h NO
+ACTUALIZADO|2026-12-15 06:35:20
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Estados Unidos frena norma de Trump que eliminaba ayuda de alquiler a familias inmigrantes
-DETALLE1|Ayuda de alquiler: un juez de Boston suspendió la norma del HUD que quitaba el subsidio a familias de estatus mixto. A quiénes protege y qué puede pasar.
+NOTICIA1|Donald Trump y Xi Jinping escucharon “Por una cabeza” de Carlos Gardel en la cena del G20 en...
+DETALLE1|Los presidentes de Estados Unidos y China ingresaron a la recepción y se detuvieron a escuchar uno de los tangos más emblemáticos del país durante su caminata al ágape con Milei como testigo
 FUENTE1|La Nacion
-NOTICIA2|Es oficial: Nevada impone un nuevo requisito para comprobar la elegibilidad para Medicaid y ...
-DETALLE2|Presentó una plataforma que permite comprobar las distintas opciones de manera integrada.El estado del oeste estadounidense intenta orientar a los solicitantes de Medicaid.
-FUENTE2|Clarin
-NOTICIA3|Autorizan a los desarrolladores inmobiliarios a construir más metros de los permitidos pero ...
-DETALLE3|Funciona como un sistema de generación y transferencia de metros cuadrados edificables entre distintos inmuebles de la Ciudad
+NOTICIA2|Javier Milei en la cumbre del G20 EN VIVO: el Presidente expone en dos sesiones y participa ...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE2|La Nacion
+NOTICIA3|Reapareció un ídolo de Boca y sorprendió con su privilegiado estado físico a los 52 años: pa...
+DETALLE3|El histórico lateral derecho causó impacto en redes sociales tras su paso por la provincia de Misiones; exhibió una condición atlética intacta durante actividades recreativas y de formación deportiva
 FUENTE3|La Nacion
-NOTICIA4|El cambio en la cena que puede ayudar a controlar el peso y a dormir mejor
-DETALLE4|La composición del plato y el momento en que se come, dos factores clave.
-FUENTE4|Clarin
-NOTICIA5|Viridiana Álvarez, alpinista mexicana, 43 años: "Empezó como un simple reto personal para ha...
-DETALLE5|Descubrió su pasión por el alpinismo a los 30 años, después de una década de trabajo en el ámbito empresarial.Es la primera mujer en conquistar las 14 montañas de más de 8.000 metros y las siete cumbres más altas de cada continente.
-FUENTE5|Clarin
-NOTICIA6|Lunares: todo lo que hay que saber antes de la exposición al sol y cuándo consultar con el m...
-DETALLE6|Jorge Tartaglione, médico, remarcó en LN+ la importancia de la prevención temprana para detectar anomalías en la piel durante el verano; el 53% de los melanomas se atribuye a la radiación solar, según los especialistas
+NOTICIA4|Después de 10 meses: qué hizo Rosa Rodríguez, ganadora de Pasapalabra, con su premio de casi...
+DETALLE4|La argentina pasó de estar desempleada a ser una estrella; decantó su experiencia en un libro que ya salió a la venta en España; de qué trata
+FUENTE4|La Nacion
+NOTICIA5|Dick Van Dyke, a los 101 años: “Creo que la gente nace con una perspectiva determinada y ent...
+DETALLE5|El artista celebró en su casa de Malibú otro año más de vida; qué enseñanza dejó a lo largo de sus entrevistas acerca de su secreto para la longevidad; descubrí los detalles
+FUENTE5|La Nacion
+NOTICIA6|Hallan 390 cráneos y 22 caballos bajo un anfiteatro romano de España: la hipótesis de una ba...
+DETALLE6|Se habla de un “ejército enterrado”; el arqueólogo que dirige la excavación pide cautela y todavía no hay pruebas que vinculen los restos con la caída de la ciudad en 209 a. C.
 FUENTE6|La Nacion
-NOTICIA7|Intentó cruzar a nado un río crecido en Córdoba y murió: otras dos personas debieron ser res...
-DETALLE7|La víctima tenía 22 años y fue encontrada sin vida tras un operativo de búsqueda en El Durazno, una localidad del Valle de Calamuchita.En Villa Los Aromos, dos adultos quedaron aislados por el aumento del caudal del Anisacate, pese a que había banderas rojas y sirenas activadas.
-FUENTE7|Clarin
-NOTICIA8|Byung-Chul Han, filósofo: "Quien carece de respeto por sí mismo, quien no tiene autoestima o...
-DETALLE8|El ensayista experto en estudios culturales publicó en septiembre de este año su libro Sin Respeto. Una crisis social.En la obra aborda distintos aspectos que nos afectan en el mundo actual del siglo XXI, como la lucha por el respeto, la falta de atención hacia el otro y la crisis de autoridad, entre otras cosas.
-FUENTE8|Clarin
-NOTICIA9|Su suegra rompió su vestido de novia cuatro días antes de la boda y su prometido la culpó a ...
-DETALLE9|La joven descubrió a la madre de su pareja probándose la prenda que había comprado después de meses de esfuerzo.La reacción de quien iba a convertirse en su esposo desencadenó una inesperada decisión frente a 200 invitados.
-FUENTE9|Clarin
-NOTICIA10|A los 62 años volvió a la universidad para cumplir el sueño de actuar que había abandonado a...
-DETALLE10|Rebecca Williams estudió Ciencias Políticas, trabajó 15 años en periodismo y fundó su propia productora. Después de enfrentar un cáncer de mama, decidió regresar a la Universidad de Georgia para obtener el título en Teatro que siempre había deseado.
-FUENTE10|Clarin
-NOTICIA11|La serie 'Crystal Lake' tendrá una segunda temporada tras el éxito de la primera
-DETALLE11|La precuela 'Crystal Lake' tendrá una nueva entrega tras su éxito inicial. La serie, centrada en la madre del icónico personaje, fue bien recibida.Con un reparto destacado, la producción se mantuvo en el top de "streaming" y acumuló cifras impresionantes de audiencia desde su estreno.
-FUENTE11|Clarin
-NOTICIA12|Javier Milei en la cumbre del G20 EN VIVO: el Presidente expone en dos sesiones y participa ...
-DETALLE12|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE12|La Nacion
-NOTICIA13|Demandó a su vecino por cortar árboles y consiguió una indemnización de casi 70.000 dólares,...
-DETALLE13|Una mujer del estado de Washington obtuvo una sentencia favorable por la tala de árboles en el límite de su propiedad. Años después, el monto de la reparación económica volvió a quedar en discusión.
-FUENTE13|Clarin
-NOTICIA14|En la segunda jornada del G20, Trump instará a los líderes mundiales a aumentar la producció...
-DETALLE14|La agenda también incluirá un encuentro con líderes del Cáucaso Sur y Asia Central para impulsar acuerdos de cooperación y paz en la región. Durante la noche, el mandatario compartirá una cena con el líder chino, Xi Jinping, con quien buscará extender la tregua comercial entre Washington y Beijing
-FUENTE14|Infobae Mundo
-NOTICIA15|Volver a trabajar después de jubilarse en California: las reglas que CalPERS quiere modificar
-DETALLE15|El organismo busca precisar cuánto tiempo pueden trabajar los retirados del sector público sin perder su pensión. Las propuestas todavía deben superar una revisión oficial.
-FUENTE15|Clarin
-NOTICIA16|En el día de su debut, una unidad del trambús se prendió fuego en Caballito
-DETALLE16|El incendio ocurrió en la intersección de las avenidas Rivadavia y La Plata; todos los pasajeros lograron evacuar por sus propios medios y Bomberos de la Ciudad trabajaron para controlar las llamas, que consumieron por completo el vehículo
+NOTICIA7|Saltó de la bicicleta al escuchar un llanto entre los arbustos y lo que vio ahí la dejó muda...
+DETALLE7|Madison, una menor de once años, rescató a una gata en condiciones críticas durante su camino hacia un comercio local; la familia Novini adoptó al animal tras el proceso de recuperación veterinaria
+FUENTE7|La Nacion
+NOTICIA8|La exnovia de un jugador de la selección argentina presentó a su nuevo novio con una foto qu...
+DETALLE8|Agustina Bascerano aprovechó la ocasión para felicitar a su actual pareja por su cumpleaños; las tiernas imágenes que compartió
+FUENTE8|La Nacion
+NOTICIA9|King Kong: de la batalla legal y el desplante de Dino de Laurentiis a Meryl Streep al partic...
+DETALLE9|La remake de 1976 de este clásico dejó escenas icónicas, pero estuvo antecedida por una lucha entre productoras que pudo arruinarlo todo
+FUENTE9|La Nacion
+NOTICIA10|Fuerte cruce entre el intendente de San Fernando y el ministro de Seguridad bonaerense por e...
+DETALLE10|El jefe comunal, Juan Andreotti, reclamó mayor presencia policial y la instalación de una delegación especial; Javier Alonso replicó que los cuerpos especiales de la fuerza ya están trabajando en la zona
+FUENTE10|La Nacion
+NOTICIA11|Alex de la Iglesia: su primera película argentina, su relación con Adrián Suar y su “obsesió...
+DETALLE11|El aplaudido director vasco habla de su primera película argentina, del cine que le gusta, de Suar y Capusotto, de su cáustica mirada sobre el mundo y de todo lo que aprendió de Messi haciendo el documental sobre su vida.
+FUENTE11|La Nacion
+NOTICIA12|Perdió ambas piernas y un brazo por una mina en la guerra de Ucrania y ahora sueña con compe...
+DETALLE12|Un soldado de 29 años, con tres meses de entrenamiento y aún en rehabilitación, viajó desde el hospital para competir en “Gart-2026”, un torneo adaptado que reunió a 122 veteranos en Leópolis. Su próximo objetivo es la cita paralímpica
+FUENTE12|Infobae Mundo
+NOTICIA13|Un grupo de científicos descubrió cómo las palomas se avisan sobre un peligro sin emitir nin...
+DETALLE13|Los científicos descubrieron que cerca de un tercio de las detecciones de amenazas en una bandada se propaga por contagio visual, sin que ninguna ave emita una señal sonora
+FUENTE13|Infobae Mundo
+NOTICIA14|Catalejo: aprendizaje efectivo
+DETALLE14|
+FUENTE14|La Nacion
+NOTICIA15|Media maratón
+DETALLE15|
+FUENTE15|La Nacion
+NOTICIA16|Abrigos para el alma, se buscan
+DETALLE16|
 FUENTE16|La Nacion
-NOTICIA17|Las grandes incógnitas para 2027
-DETALLE17|El fin de las PASO: el juego de Milei, Kicillof y Massa; ¿Santilli candidato en CABA?; la gran incógnita: Cristina Kirchner; riesgos para la libertad en un gobierno libertario; la alianza Mahiques-Lijo
+NOTICIA17|“Tuvimos un metro de agua”: susto por las lluvias en una importante región productiva
+DETALLE17|En la zona de Colonia Liebig, Corrientes, el desborde del arroyo Chimiray provocó daños materiales en establecimientos, evacuaciones y cortes en la conexión vial con Misiones; desde el gobierno provincial señalaron que no hubo inconvenientes en la actividad industrial
 FUENTE17|La Nacion
-NOTICIA18|Milei reivindicó su gestión en el G20: “Hay que correr al Estado del medio”
-DETALLE18|El Presidente elogió el proceso de “desregulación” de su gobierno y sostuvo que la Argentina “es un ejemplo”; “El empresario es un benefactor social”, agregó
+NOTICIA18|Estados Unidos frena norma de Trump que eliminaba ayuda de alquiler a familias inmigrantes
+DETALLE18|Ayuda de alquiler: un juez de Boston suspendió la norma del HUD que quitaba el subsidio a familias de estatus mixto. A quiénes protege y qué puede pasar.
 FUENTE18|La Nacion
-NOTICIA19|Donald Trump y Xi Jinping escucharon “Por una cabeza” de Carlos Gardel en la cena del G20 en...
-DETALLE19|Los presidentes de Estados Unidos y China ingresaron a la recepción y se detuvieron a escuchar uno de los tangos más emblemáticos del país durante su caminata al ágape con Milei como testigo
-FUENTE19|La Nacion
-NOTICIA20|El Gobierno intimó a ATE y el gremio postergará por 48 horas las medidas de fuerza y el paro...
-DETALLE20|La Administración Nacional de Aviación Civil (ANAC) rechazó el preaviso presentado por el sindicato al considerar que no garantiza los servicios mínimos aeroportuarios
+NOTICIA19|Es oficial: Nevada impone un nuevo requisito para comprobar la elegibilidad para Medicaid y ...
+DETALLE19|Presentó una plataforma que permite comprobar las distintas opciones de manera integrada.El estado del oeste estadounidense intenta orientar a los solicitantes de Medicaid.
+FUENTE19|Clarin
+NOTICIA20|Autorizan a los desarrolladores inmobiliarios a construir más metros de los permitidos pero ...
+DETALLE20|Funciona como un sistema de generación y transferencia de metros cuadrados edificables entre distintos inmuebles de la Ciudad
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
