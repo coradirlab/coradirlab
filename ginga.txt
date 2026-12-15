@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|23.4 C - Nublado - Viento 18.8 km/h NO
-ACTUALIZADO|2026-12-15 14:01:17
+CLIMA|23.5 C - Nublado - Viento 16.7 km/h NO
+ACTUALIZADO|2026-12-15 14:47:32
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Vuelve el Trambús, EN VIVO: cómo funciona el servicio tras su accidentado debut
-DETALLE1|La primera línea conecta Nueva Pompeya con Palermo y permite combinar con cinco líneas de subte y cuatro de tren; en su primer día de funcionamiento tuvo varios desperfectos y una unidad se incendió
+NOTICIA1|Una mujer le rayó el auto a un vecino porque creía que el espacio frente a su casa le perten...
+DETALLE1|El ataque ocurrió en la ciudad de Rosario; la víctima, identificada como Benito, dijo no haber tenido contacto alguno con la agresora; afirmó además que el seguro no le cubriría los daños ocasionados por el incidente
 FUENTE1|La Nacion
-NOTICIA2|Confirmaron que el cuerpo encontrado en una playa de Brasil es de la joven argentina que hab...
-DETALLE2|Keila Daiana Da Costa, de 24 años, fue hallada en una zona rocosa de la playa Vermelha do Norte, en la ciudad de Ubatuba; al momento del accidente se encontraba con su pareja, quien también murió
+NOTICIA2|Cuándo es la despedida de Tevez: día, horario y todos los invitados confirmados
+DETALLE2|El evento se realizará el próximo fin de semana en la Bombonera con la presencia de grandes figuras del fútbol mundial
 FUENTE2|La Nacion
-NOTICIA3|Zohran Mamdani sobre Netflix y el Mundial 2030: “El deporte del pueblo no debería estar detr...
-DETALLE3|Zohran Mamdani criticó el acuerdo entre Netflix y la FIFA para el Mundial 2030 y cuestionó que los aficionados deban pagar para acceder al fútbol
+NOTICIA3|Javier Milei en la cumbre del G20 EN VIVO: el Presidente expone en dos sesiones y participa ...
+DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Se avecina una nueva ciclogénesis que traerá elevada humedad, episodios de inestabilidad, ot...
-DETALLE4|Un centro de bajas presiones que se formará sobre Uruguay tendrá consecuencias en el centro-este de la Argentina; cuándo llegará el alivio térmico y qué día podrían regresar las tormentas
+NOTICIA4|El cierre del G-20 en Miami: Caputo se reúne con Bessent y Milei volvió a la sesión tras un ...
+DETALLE4|El ministro de Economía se encontrará con el secretario del Tesoro de Trump, que auxilió el año pasado a la Argentina; antes mantuvo una reunión con el secretario de Energía; el Presidente participó del inicio del segundo plenario del bloque
 FUENTE4|La Nacion
-NOTICIA5|Lunares: todo lo que hay que saber antes de la exposición al sol y cuándo consultar con el m...
-DETALLE5|Jorge Tartaglione, médico, remarcó en LN+ la importancia de la prevención temprana para detectar anomalías en la piel durante el verano; el 53% de los melanomas se atribuye a la radiación solar, según los especialistas
+NOTICIA5|Cierra una histórica librería de Flores donde compraba el papa Francisco por una caída en la...
+DETALLE5|Patria Grande, que se instaló en el barrio porteño en 1994, se despedirá a inicios de 2027; Jorge Bergoglio, lector del sacerdote “cuentero” Mamerto Menapace, era cliente asiduo
 FUENTE5|La Nacion
-NOTICIA6|Qué podemos aprender de El Principito sobre el manejo de las emociones
-DETALLE6|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA6|Inflación de noviembre: cuál es el IPC acumulado y qué proyectan las consultoras para este año
+DETALLE6|El dato del Indec se conocerá este martes a las 16 horas; el análisis de los principales especialistas y las definiciones del Gobierno
 FUENTE6|La Nacion
-NOTICIA7|Cómo transitar diciembre con menos estrés, según un especialista
-DETALLE7|En medio de fin de año y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
+NOTICIA7|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE7|Este martes la divisa cotiza a $1655 para la venta en el Banco Nación; en tanto, el dólar blue se ubicó en los $1705 para la misma operación
 FUENTE7|La Nacion
-NOTICIA8|La reflexión de Marian Rojas Estapé, psiquiatra, sobre cómo mejorar los vínculos
-DETALLE8|La especialista advirtió sobre las consecuencias de vivir acelerados y consumir contenidos sin detenerse a reflexionar; además, señaló que el desarrollo exterior de la sociedad no estuvo acompañado por una mayor atención a las emociones
+NOTICIA8|La AFA corrigió el dato sobre el offside de Enzo Copetti en el gol anulado a Rosario Central...
+DETALLE8|El organismo reconoció un error de tipeo en la publicación original: la distancia era diez veces mayor a la informada originalmente
 FUENTE8|La Nacion
-NOTICIA9|Pilar Sordo y una clave para fortalecer la estabilidad emocional y lograr un mayor equilibrio
-DETALLE9|En una entrevista con LA NACION, la especialista analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA9|Trump cierra su cumbre del G20: tensiones, inteligencia artificial y una cena con Xi Jinping
+DETALLE9|El mandatario norteamericano busca imponer su agenda energética y comercial en una cumbre atravesada por las críticas europeas a Moscú; altas expectativas por las conversaciones entre Washington y Pekín
 FUENTE9|La Nacion
-NOTICIA10|El cierre del G20 en Miami: Caputo se reúne con Bessent y Milei fue reemplazado por Pinedo a...
-DETALLE10|El ministro de Economía se encontrará con el secretario del Tesoro de Trump, que auxilió el año pasado a la Argentina; antes mantuvo una reunión con el secretario de Energía; el Presidente participó del inicio del segundo plenario del bloque
+NOTICIA10|El dolor de la familia de Ramiro Sosa: “Me dejaron a mi nietito ahí tirado y ahora se lavan ...
+DETALLE10|La abuela del niño de 10 años que murió tras recibir un balazo en la cabeza mientras jugaba con amigos en el barrio San Jorge habló con LA NACION, a la espera de la entrega del cuerpo para su despedida
 FUENTE10|La Nacion
-NOTICIA11|Javier Milei en la cumbre del G20 EN VIVO: el Presidente expone en dos sesiones y participa ...
-DETALLE11|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA11|Jennifer Aniston, 57 años, sobre su casa de Bel Air: “En cada esquina que doblas tienes una ...
+DETALLE11|La protagonista de Friends adquirió la propiedad en 2011 por casi US$21 millones
 FUENTE11|La Nacion
-NOTICIA12|Kazajistán, Uzbekistán y Turquía se unieron a Estados Unidos, Armenia y Azerbaiyán en la Rut...
-DETALLE12|La infraestructura, presentada el pasado noviembre por Washington y Ereván, busca habilitar el tránsito de mercancías e hidrocarburos mediante una conexión terrestre que atraviesa el territorio armenio
-FUENTE12|Infobae Mundo
-NOTICIA13|El dólar se fortalece en el mundo y suma desafíos para el plan del Gobierno y las empresas e...
-DETALLE13|El índice de la divisa subió en las últimas semanas y llegó a máximos en casi dos años; el efecto del alza de tasas de la Fed; cómo impacta sobre el escenario financiero global
+NOTICIA12|Nelly, la “viuda negra” de 74 años que durmió a un “comunicador” de un municipio al que le o...
+DETALLE12|Nélida Elena Jure fue procesada por haber protagonizado un robo, junto con una cómplice, en un departamento de Parque Chacabuco
+FUENTE12|La Nacion
+NOTICIA13|La Fiscalía reclama avanzar con el decomiso un helicóptero comprado con dinero de los soborn...
+DETALLE13|Sostiene que la aeronave sirvió para blanquear fondos vinculados al proyecto de Paraná de las Palmas
 FUENTE13|La Nacion
-NOTICIA14|Cuánto cuesta el pan dulce que vende Damián Betular para la Navidad 2026
-DETALLE14|El pastelero ofrece el tradicional postre para las Fiestas a un precio competitivo; enterate cómo podés adquirirlo y de qué está hecho
+NOTICIA14|Florence Pugh: un noviazgo polémico, rumores de peleas y los secretos de la actriz que hoy d...
+DETALLE14|Con 30 años, esta intérprete británica es la estrella de dos tanques que llegan a la pantalla grande mañana
 FUENTE14|La Nacion
-NOTICIA15|Dos kilos de peceto, 30 gramos de alcaparras, mayonesa y atún: el vitel toné ideal para la N...
-DETALLE15|Descubrí cómo hacer esta innovadora versión estilo gourmet para probar distintos sabores en estas Fiestas; ¡poné manos a la obra!
+NOTICIA15|Aspirina: por qué no es necesaria antes de los 50 años y cuáles son los efectos adversos que...
+DETALLE15|Jorge Tartaglione, médico cardiólogo, advirtió que el uso preventivo de este fármaco en personas jóvenes carece de aval científico; los peligros de la automedicación y los riesgos gástricos asociados
 FUENTE15|La Nacion
-NOTICIA16|Cuándo se paga el aguinaldo para empleadas domésticas en diciembre 2026
-DETALLE16|La segunda cuota del Sueldo Anual Complementario (SAC) tiene una fecha límite de cobro; conocé qué dice la normativa
+NOTICIA16|Vuelve el Trambús, EN VIVO: cómo funciona el servicio tras su accidentado debut
+DETALLE16|La primera línea conecta Nueva Pompeya con Palermo y permite combinar con cinco líneas de subte y cuatro de tren; en su primer día de funcionamiento tuvo varios desperfectos y una unidad se incendió
 FUENTE16|La Nacion
-NOTICIA17|Paul Gascoigne, el jugador de Inglaterra que transformó una noche de borrachera vergonzosa e...
-DETALLE17|En junio de 1996, Inglaterra era el anfitrión de la Copa de Europa y su jugador emblema protagonizó pocos días antes un vergonzoso episodio de excesos en un club nocturno de Hong Kong que luego recordaría tras un gol inolvidable
+NOTICIA17|Confirmaron que el cuerpo encontrado en una playa de Brasil es de la joven argentina que hab...
+DETALLE17|Keila Daiana Da Costa, de 24 años, fue hallada en una zona rocosa de la playa Vermelha do Norte, en la ciudad de Ubatuba; al momento del accidente se encontraba con su pareja, quien también murió
 FUENTE17|La Nacion
-NOTICIA18|El trigo quedó en medio de un fuerte cruce entre Pablo Quirno y un exfuncionario de Alberto ...
-DETALLE18|Guillermo Michel cuestionó la relación tensa del Gobierno con Brasil y advirtió sobre una eventual pérdida de competitividad de los productores argentinos ante un acuerdo comercial con Canadá; el canciller le respondió con críticas a la gestión anterior y cifras sobre el desempeño de la cadena triguera
+NOTICIA18|Zohran Mamdani sobre Netflix y el Mundial 2030: “El deporte del pueblo no debería estar detr...
+DETALLE18|Zohran Mamdani criticó el acuerdo entre Netflix y la FIFA para el Mundial 2030 y cuestionó que los aficionados deban pagar para acceder al fútbol
 FUENTE18|La Nacion
-NOTICIA19|Inflación de noviembre: cuál es el IPC acumulado y qué proyectan las consultoras para este año
-DETALLE19|El dato del Indec se conocerá este martes a las 16 horas; el análisis de los principales especialistas y las definiciones del Gobierno
+NOTICIA19|Se avecina una nueva ciclogénesis que traerá elevada humedad, episodios de inestabilidad, ot...
+DETALLE19|Un centro de bajas presiones que se formará sobre Uruguay tendrá consecuencias en el centro-este de la Argentina; cuándo llegará el alivio térmico y qué día podrían regresar las tormentas
 FUENTE19|La Nacion
-NOTICIA20|Plazo fijo: cuál es la tasa de interés banco por banco este martes 15 de diciembre
-DETALLE20|El Banco Central de la República Argentina (BCRA) les permite a los ahorristas conocer el rendimiento de estos instrumentos de inversión en pesos con una tabla comparativa de tasas
+NOTICIA20|Lunares: todo lo que hay que saber antes de la exposición al sol y cuándo consultar con el m...
+DETALLE20|Jorge Tartaglione, médico, remarcó en LN+ la importancia de la prevención temprana para detectar anomalías en la piel durante el verano; el 53% de los melanomas se atribuye a la radiación solar, según los especialistas
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
