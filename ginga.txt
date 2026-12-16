@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.4 C - Despejado - Viento 35.2 km/h NO
-ACTUALIZADO|2026-12-16 05:25:53
+CLIMA|15.2 C - Despejado - Viento 34.7 km/h O
+ACTUALIZADO|2026-12-16 06:01:19
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|“Es otra Miami”: Bal Harbour, la meca de los turistas que no deja de sorprender con su creci...
 DETALLE1|La ampliación de su paseo comercial es una de las novedades del distrito; las playas eternas y de arena blanca, cada vez más elegidas por familias argentinas
 FUENTE1|La Nacion
-NOTICIA2|Javier Milei y sus medidas, EN VIVO: el mandatario sostuvo que la Argentina “no necesita tom...
-DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE2|La Nacion
-NOTICIA3|¿Se pueden reciclar las cajas de pizza? Chicago dice que sí, siempre que estén vacías, inclu...
-DETALLE3|Nueva York, Chicago y Los Ángeles aplican diferentes reglas para desechar estos envases. Qué recomiendan los especialistas y cómo separar correctamente los residuos domésticos.
+NOTICIA2|El jefe de Nvidia reconoce más infidelidades, según The New York Times
+DETALLE2|El líder de Nvidia, involucrado en un escándalo de espionaje, admitió relaciones con extranjeras, incluyendo una espía china, ante el Congreso.Huang fue restituido en su cargo tras dimitir por el escándalo, con apoyo del presidente de EE.UU., pese a cuestionamientos sobre seguridad nacional.
+FUENTE2|Clarin
+NOTICIA3|Científicos descubren una forma de regenerar los huesos envejecidos y frenar la pérdida ósea
+DETALLE3|Científicos de California descubren cómo regenerar los huesos y combatir los efectos del envejecimiento
 FUENTE3|Clarin
-NOTICIA4|Rosa Regàs, escritora española, sobre qué nos ayuda a vivir con energía: "Seguir anhelando e...
-DETALLE4|Dejó aquella reflexión en su autobiografía, "Diario de una abuela de verano", publicada dos décadas antes de su fallecimiento.Las letras como su último refugio y su filosofía sobre los deseos inalcanzables.
+NOTICIA4|Prohibieron tres productos contra la caída del cabello: qué irregularidades encontró la ANMAT
+DETALLE4|La medida fue oficializada mediante la Disposición 7926/2026, publicada este miércoles en el Boletín Oficial. La investigación comenzó tras varios reportes sobre un tratamiento capilar que se comercializaba por internet. El organismo detectó que no contaba con inscripción sanitaria.
 FUENTE4|Clarin
-NOTICIA5|Dólar blue hoy: a cuánto cotiza este miércoles 16 de diciembre
-DETALLE5|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
+NOTICIA5|Nikola Jokic anota 30 puntos antes de ser expulsado, en triunfo de Nuggets ante Blazers
+DETALLE5|El conjunto de Denver venció a Portland 120-111, destacando Jokic con 30 puntos antes de su expulsión por un altercado con Morant. Portland, sin su estrella por lesión, intentó remontar, pero sucumbió ante la ofensiva rival. La ausencia de Lillard sigue pesando.
 FUENTE5|Clarin
-NOTICIA6|En medio de nuevos ataques, Witkoff y Kushner viajan a Bielorrusia para supervisar el canje ...
-DETALLE6|La operación prevé la liberación de 3.404 prisioneros de guerra de ambos países y constituye uno de los principales resultados de los esfuerzos diplomáticos de Washington. El viaje de los enviados de Trump se produce mientras las negociaciones para alcanzar un acuerdo de paz permanecen estancadas
-FUENTE6|Infobae Mundo
-NOTICIA7|Motín, toma de rehenes y fuga en un Instituto de Menores en Pablo Nogués
-DETALLE7|Quemaron colchones y tomaron cautivas a dos trabajadoras antes de escapar; tres ya fueron recapturados
-FUENTE7|La Nacion
-NOTICIA8|El tour del primer ministro vlogger por el megahotel de Donald Trump: así se filmó el mandat...
-DETALLE8|Nikol Pashinián es famoso por sus videos de recorridas que van desde los shows musicales y los paseos gastronómicos hasta pruebas de vestuario. "Es un campeón", lo elogió Trump durante una gala en Mar-a-Lago.
+NOTICIA6|Javier Milei y sus medidas, EN VIVO: el mandatario sostuvo que la Argentina “no necesita tom...
+DETALLE6|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE6|La Nacion
+NOTICIA7|Médicos de Cincinatti lograron operar a un músico con un tumor cerebral usando un implante c...
+DETALLE7|El paciente recuperó su vida normal meses después de la compleja operación.Al principio, los médicos que evaluaban al paciente creían que solo tenía un quiste.
+FUENTE7|Clarin
+NOTICIA8|Fue monja durante siete años y cuenta por qué abandonó el convento: "No era normal el nivel ...
+DETALLE8|Melanie Taylor pasó mucho tiempo en una congregación religiosa y relató las situaciones de miedo, gritos y humillaciones que atravesó durante ese período.Doce años después de dejar la vida religiosa, decidió contar su experiencia en el podcast La vida sin velos y explicó cómo reconstruyó su vida fuera del convento.
 FUENTE8|Clarin
-NOTICIA9|Una empresa rusa utilizó inteligencia artificial para reclutar a extranjeros y enviarlos a c...
-DETALLE9|Anthropic, OpenAI y Meta denunciaron que la operación apuntó a personas en situación de vulnerabilidad económica de hasta 20 países, principalmente africanos, a quienes ofrecían elevados contratos y salarios
-FUENTE9|Infobae Mundo
-NOTICIA10|Diputados: con dudas sobre Malvinas, el Gobierno busca sancionar la suspensión de las PASO y...
-DETALLE10|La Cámara baja sesionará desde las 12; el oficialismo espera capitalizar el acuerdo con los gobernadores aliados, aunque persisten resistencias a varios artículos del proyecto de defensa de la soberanía nacional
-FUENTE10|La Nacion
-NOTICIA11|Luz verde del FMI: pidió al Gobierno seguir sumando dólares a las reservas y darle flexibili...
-DETALLE11|El directorio del organismo aprobó la tercera revisión del acuerdo; hubo un waiver por el incumplimiento de la meta fiscal; pidió que las reformas redunden en más crecimiento empleo; reclamó además limitar intervenciones oficiales a “episodios de condiciones desordenadas en los mercados”
-FUENTE11|La Nacion
-NOTICIA12|Qatar y Estados Unidos reforzaron su coordinación diplomática para reducir las tensiones y m...
-DETALLE12|Los mandatarios de ambos países se reunieron al margen de la cumbre del G20 para reforzar los esfuerzos diplomáticos en busca de una mejor seguridad para los países del golfo Pérsico ante las amenazas de Irán
+NOTICIA9|¿Se pueden reciclar las cajas de pizza? Chicago dice que sí, siempre que estén vacías, inclu...
+DETALLE9|Nueva York, Chicago y Los Ángeles aplican diferentes reglas para desechar estos envases. Qué recomiendan los especialistas y cómo separar correctamente los residuos domésticos.
+FUENTE9|Clarin
+NOTICIA10|Rosa Regàs, escritora española, sobre qué nos ayuda a vivir con energía: "Seguir anhelando e...
+DETALLE10|Dejó aquella reflexión en su autobiografía, "Diario de una abuela de verano", publicada dos décadas antes de su fallecimiento.Las letras como su último refugio y su filosofía sobre los deseos inalcanzables.
+FUENTE10|Clarin
+NOTICIA11|Dólar blue hoy: a cuánto cotiza este miércoles 16 de diciembre
+DETALLE11|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
+FUENTE11|Clarin
+NOTICIA12|En medio de nuevos ataques, Witkoff y Kushner viajan a Bielorrusia para supervisar el canje ...
+DETALLE12|La operación prevé la liberación de 3.404 prisioneros de guerra de ambos países y constituye uno de los principales resultados de los esfuerzos diplomáticos de Washington. El viaje de los enviados de Trump se produce mientras las negociaciones para alcanzar un acuerdo de paz permanecen estancadas
 FUENTE12|Infobae Mundo
-NOTICIA13|Caputo confirmó que analiza una recompra de deuda y que busca el respaldo de Estados Unidos
-DETALLE13|El ministro de Economía explicó que el Gobierno busca aprovechar el descuento al que cotizan los bonos argentinos; evitó precisar el monto de la eventual operación luego de su encuentro con Bessent
+NOTICIA13|Motín, toma de rehenes y fuga en un Instituto de Menores en Pablo Nogués
+DETALLE13|Quemaron colchones y tomaron cautivas a dos trabajadoras antes de escapar; tres ya fueron recapturados
 FUENTE13|La Nacion
-NOTICIA14|El grupo terrorista Hezbollah convocó a una protesta masiva en Beirut para el domingo y anun...
-DETALLE14|La milicia chiíta cuestionará en la cita del próximo domingo el envío del expediente sobre la incautación de más de media tonelada de explosivos a la instancia encargada de examinar delitos graves contra la seguridad estatal
-FUENTE14|Infobae Mundo
-NOTICIA15|Aristóteles, filósofo griego: “Es evidente que la sabiduría es la más exacta de las ciencias”
-DETALLE15|Aristóteles, filósofo griego: “Es evidente que la sabiduría es la más exacta de las ciencias”
-FUENTE15|La Nacion
-NOTICIA16|Zelensky se reúne con Macron en París para avanzar en un sistema europeo de defensa antimisi...
-DETALLE16|El encuentro tendrá lugar en un contexto de creciente presión sobre las defensas ucranianas, ante el aumento de los bombardeos rusos contra infraestructura civil y la incertidumbre sobre la continuidad del respaldo de Estados Unidos
-FUENTE16|Infobae Mundo
-NOTICIA17|Un inmigrante revela cuánto dinero necesita para vivir cómodamente en Londres: “Se necesitan...
-DETALLE17|José, un hondureño que vive en la capital británica, contó cuánto paga por el alquiler, los servicios, la comida y el transporte.Aunque los gastos mensuales rondan las 2.600 libras, considera que hacen falta más para vivir con mayor tranquilidad en una de las ciudades más caras de Europa.
-FUENTE17|Clarin
-NOTICIA18|Ruido interno en la SIDE: un diputado de Karina Milei postergó el aval a la gestión de 2025 ...
-DETALLE18|Alineado con la hermana presidencial, Pareja resistió la presión de algunos legisladores para aprobar el balance anual del organismo; la oposición pidió citar a Auguadra tras el centenar de despidos
-FUENTE18|La Nacion
-NOTICIA19|La norma que favorece a los inmigrantes y frena a jueces que ahora no pueden cerrar casos de...
-DETALLE19|Jueces de inmigración ya no pueden usar poderes generales para pausar o terminar casos de deportación. Qué cambia para quienes piden asilo o green card.
+NOTICIA14|El tour del primer ministro vlogger por el megahotel de Donald Trump: así se filmó el mandat...
+DETALLE14|Nikol Pashinián es famoso por sus videos de recorridas que van desde los shows musicales y los paseos gastronómicos hasta pruebas de vestuario. "Es un campeón", lo elogió Trump durante una gala en Mar-a-Lago.
+FUENTE14|Clarin
+NOTICIA15|Una empresa rusa utilizó inteligencia artificial para reclutar a extranjeros y enviarlos a c...
+DETALLE15|Anthropic, OpenAI y Meta denunciaron que la operación apuntó a personas en situación de vulnerabilidad económica de hasta 20 países, principalmente africanos, a quienes ofrecían elevados contratos y salarios
+FUENTE15|Infobae Mundo
+NOTICIA16|Diputados: con dudas sobre Malvinas, el Gobierno busca sancionar la suspensión de las PASO y...
+DETALLE16|La Cámara baja sesionará desde las 12; el oficialismo espera capitalizar el acuerdo con los gobernadores aliados, aunque persisten resistencias a varios artículos del proyecto de defensa de la soberanía nacional
+FUENTE16|La Nacion
+NOTICIA17|Luz verde del FMI: pidió al Gobierno seguir sumando dólares a las reservas y darle flexibili...
+DETALLE17|El directorio del organismo aprobó la tercera revisión del acuerdo; hubo un waiver por el incumplimiento de la meta fiscal; pidió que las reformas redunden en más crecimiento empleo; reclamó además limitar intervenciones oficiales a “episodios de condiciones desordenadas en los mercados”
+FUENTE17|La Nacion
+NOTICIA18|Qatar y Estados Unidos reforzaron su coordinación diplomática para reducir las tensiones y m...
+DETALLE18|Los mandatarios de ambos países se reunieron al margen de la cumbre del G20 para reforzar los esfuerzos diplomáticos en busca de una mejor seguridad para los países del golfo Pérsico ante las amenazas de Irán
+FUENTE18|Infobae Mundo
+NOTICIA19|Caputo confirmó que analiza una recompra de deuda y que busca el respaldo de Estados Unidos
+DETALLE19|El ministro de Economía explicó que el Gobierno busca aprovechar el descuento al que cotizan los bonos argentinos; evitó precisar el monto de la eventual operación luego de su encuentro con Bessent
 FUENTE19|La Nacion
-NOTICIA20|Lula reprochó a Trump no haber reconocido su victoria en Brasil y calificó de “error polític...
-DETALLE20|“Es desagradable que Estados Unidos se haya convertido en receptor de los milicianos de la familia Bolsonaro”, advirtió el líder del PT
-FUENTE20|La Nacion
+NOTICIA20|El grupo terrorista Hezbollah convocó a una protesta masiva en Beirut para el domingo y anun...
+DETALLE20|La milicia chiíta cuestionará en la cita del próximo domingo el envío del expediente sobre la incautación de más de media tonelada de explosivos a la instancia encargada de examinar delitos graves contra la seguridad estatal
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
