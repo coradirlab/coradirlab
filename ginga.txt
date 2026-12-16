@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|18.6 C - Nublado - Viento 26.7 km/h O
-ACTUALIZADO|2026-12-16 00:26:43
+CLIMA|18.1 C - Nublado - Viento 27.7 km/h O
+ACTUALIZADO|2026-12-16 01:01:09
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Giro periodístico en FM Now, cambios de horarios en Mitre y Urbana Play llega a la playa
-DETALLE1|La FM 97.9 planea convertirse en una radio 100% periodística y crece la incertidumbre entre sus figuras; Adrián Ventura asumirá la conducción de Aire de noticias y la 104.3 se muda a la Costa Atlántica
+NOTICIA1|“¿Acaso se volvieron locos?”. Una misión imposible: nueve periodistas extranjeros quisieron ...
+DETALLE1|LA NACION se dio una vuelta por el mundo para conocer qué opinaban periodistas de distintos puntos cardinales sobre formatos y procedimientos del torneo argentino.
 FUENTE1|La Nacion
-NOTICIA2|Javier Milei en la cumbre del G20, EN VIVO: el mandatario sostuvo que la Argentina “no neces...
-DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE2|La Nacion
-NOTICIA3|El financiamiento de la infraestructura para el desarrollo
-DETALLE3|¿Hacia dónde debe dirigirse la Argentina, teniendo en cuenta nuestro potencial y los escenarios mundiales?
+NOTICIA2|Lula apuntó contra Donald Trump en el G20: "Hasta ahora no ha querido reconocer públicamente...
+DETALLE2|El mandatario brasileño se refirió a declaraciones de su par estadounidense, quien había expresado dudas sobre la legitimidad del resultado de los comicios de octubre.Además, criticó que Estados Unidos le diese asilo a Flavio y Eduardo Bolsonaro.
+FUENTE2|Clarin
+NOTICIA3|La provincia de Buenos Aires anunció que usará drones con IA en las rutas durante el verano:...
+DETALLE3|La medida también busca evitar maniobras peligrosas, el consumo de bebidas al volante y que se transite por las banquinas
 FUENTE3|La Nacion
-NOTICIA4|La indeclinable relevancia del periodismo de calidad en la Argentina
-DETALLE4|Premios ADEPA: la sola enunciación de las notas distinguidas equivale a un breviario de qué ocurrió, qué temas sobresalieron, qué tipo de personajes prevalecieron en el espacio público o qué índole de cuestiones definieron la actualidad, en el país y en el mundo
+NOTICIA4|Lula reprochó a Trump no haber reconocido su victoria en Brasil y calificó de “error polític...
+DETALLE4|
 FUENTE4|La Nacion
-NOTICIA5|Los homenajes y las virtudes
-DETALLE5|Conmemorar el legado de Raúl Alfonsín va mucho más allá de la foto que aprovechan algunos dirigentes olvidando su propio pasado
+NOTICIA5|Giro periodístico en FM Now, cambios de horarios en Mitre y Urbana Play llega a la playa
+DETALLE5|La FM 97.9 planea convertirse en una radio 100% periodística y crece la incertidumbre entre sus figuras; Adrián Ventura asumirá la conducción de Aire de noticias y la 104.3 se muda a la Costa Atlántica
 FUENTE5|La Nacion
-NOTICIA6|Malvinas y los hidrocarburos: qué le sobra y qué le falta al proyecto de ley
-DETALLE6|La iniciativa de Defensa de la Soberanía Nacional comenzará a tratarse hoy en Diputados
-FUENTE6|La Nacion
-NOTICIA7|China vs EE.UU.: ¿quién gana la guerra comercial?
-DETALLE7|El gigante asiático controla una gran parte de las cadenas de valor que el mundo necesita, pero Pekín necesita de mercados externos para su producción
+NOTICIA6|Lula reprochó a Trump que aún no reconociera su victoria electoral en Brasil y cuestionó que...
+DETALLE6|El presidente brasileño aseguró que su relación con el mandatario estadounidense está truncada y lo cuestionó por darle respaldo político a su principal rival en los comicios, Flávio Bolsonaro
+FUENTE6|Infobae Mundo
+NOTICIA7|Javier Milei en la cumbre del G20, EN VIVO: el mandatario sostuvo que la Argentina “no neces...
+DETALLE7|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE7|La Nacion
-NOTICIA8|Cartas de lectores: Candidatos, educación y pobreza, la muerte de Ramiro
-DETALLE8|
+NOTICIA8|El financiamiento de la infraestructura para el desarrollo
+DETALLE8|¿Hacia dónde debe dirigirse la Argentina, teniendo en cuenta nuestro potencial y los escenarios mundiales?
 FUENTE8|La Nacion
-NOTICIA9|Independiente: ¿crisis sin fin?
-DETALLE9|
+NOTICIA9|La indeclinable relevancia del periodismo de calidad en la Argentina
+DETALLE9|Premios ADEPA: la sola enunciación de las notas distinguidas equivale a un breviario de qué ocurrió, qué temas sobresalieron, qué tipo de personajes prevalecieron en el espacio público o qué índole de cuestiones definieron la actualidad, en el país y en el mundo
 FUENTE9|La Nacion
-NOTICIA10|Diputados: con dudas sobre Malvinas, el Gobierno busca sancionar la suspensión de las PASO y...
-DETALLE10|La Cámara baja sesionará desde las 12; el oficialismo espera capitalizar el acuerdo con los gobernadores aliados, aunque persisten resistencias a varios artículos del proyecto de defensa de la soberanía nacional
-FUENTE10|La Nacion
-NOTICIA11|Volvió el Honda City a la Argentina: la automotriz lo lanzó con nueva silueta
-DETALLE11|El vehículo retoma el nombre del icónico sedán de producción nacional; ahora, llega como hatchback desde Brasil y se posiciona como el más accesible del universo Honda
+NOTICIA10|EEUU anuncia inversión 300 millones de dólares en la infraestructura energética de Honduras
+DETALLE10|EE.UU. invertirá 300 millones en energía hondureña, fortaleciendo lazos bilaterales. La inversión es parte de un programa de desarrollo selecto.La cooperación busca mejorar la infraestructura y seguridad, enfrentando desafíos como el narcotráfico y corrupción, según el funcionario estadounidense.
+FUENTE10|Clarin
+NOTICIA11|Los homenajes y las virtudes
+DETALLE11|Conmemorar el legado de Raúl Alfonsín va mucho más allá de la foto que aprovechan algunos dirigentes olvidando su propio pasado
 FUENTE11|La Nacion
-NOTICIA12|Subastan 50 autos, SUV y pickups desde $10 millones: cómo participar
-DETALLE12|La subasta de Monasterio Tattersall se realizará el viernes 18 de diciembre e incluirá automóviles, pickups y utilitarios de distintas marcas
+NOTICIA12|Malvinas y los hidrocarburos: qué le sobra y qué le falta al proyecto de ley
+DETALLE12|La iniciativa de Defensa de la Soberanía Nacional comenzará a tratarse hoy en Diputados
 FUENTE12|La Nacion
-NOTICIA13|Diez espacios decorados con patrones
-DETALLE13|Pisos, paredes, alfombras, papeles y revestimientos comparten una misma lógica: volver sobre una forma una y otra vez. Potentes y llenas de carácter, estas tramas se adueñan del espacio
+NOTICIA13|China vs EE.UU.: ¿quién gana la guerra comercial?
+DETALLE13|El gigante asiático controla una gran parte de las cadenas de valor que el mundo necesita, pero Pekín necesita de mercados externos para su producción
 FUENTE13|La Nacion
-NOTICIA14|Laura Sánchez: después de un drama familiar, logró que dos provincias aprobaran leyes contra...
+NOTICIA14|Cartas de lectores: Candidatos, educación y pobreza, la muerte de Ramiro
 DETALLE14|
 FUENTE14|La Nacion
-NOTICIA15|Javier Milei, sobre el riesgo país: “Lo vamos a destruir”
-DETALLE15|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA15|Independiente: ¿crisis sin fin?
+DETALLE15|
 FUENTE15|La Nacion
-NOTICIA16|Lula reprochó a Trump no haber reconocido su victoria en Brasil y calificó de “error polític...
-DETALLE16|
+NOTICIA16|Diputados: con dudas sobre Malvinas, el Gobierno busca sancionar la suspensión de las PASO y...
+DETALLE16|La Cámara baja sesionará desde las 12; el oficialismo espera capitalizar el acuerdo con los gobernadores aliados, aunque persisten resistencias a varios artículos del proyecto de defensa de la soberanía nacional
 FUENTE16|La Nacion
-NOTICIA17|Gigante taiwanés TSMC construirá fábrica de semiconductores de USD 22.000 millones en Texas
-DETALLE17|El fabricante taiwanés de semiconductores invertirá más de $22,000 millones en un complejo en Texas, creando 2,000 empleos y fortaleciendo la cadena de suministro.Además, TSMC ampliará su presencia en EE.UU. con un proyecto en Arizona, donde planea emplear a 18,000 personas, impulsando la industria de chips.
+NOTICIA17|Anastasia Soare, empresaria, sobre llegar a Estados Unidos con su hija y sin dinero: "Fue co...
+DETALLE17|Llegó desde Rumania sin dominar el inglés y con una hija pequeña.Décadas después, transformó una obsesión por las cejas en una marca global.
 FUENTE17|Clarin
-NOTICIA18|Tras desfilar en París, Julieta Poggio perdió su vuelo y quedó varada: su angustiante relato
-DETALLE18|La influencer desfiló en el emblemático Grand Palacio de París por el estreno de la última temporada de Emily in Paris.“Nunca me había pasado. Estoy demacrada de tanto llorar”, manifestó sobre el mal momento vivido en Francia.
+NOTICIA18|"El sentido de la vida que se manifiesta en nosotros"
+DETALLE18|
 FUENTE18|Clarin
-NOTICIA19|Con drones y en medio de un temporal: así rescataron el cuerpo de un turista francés que est...
-DETALLE19|A Mathias Hoffman lo habían visto por última vez el 6 de diciembre, cerca de la Laguna 513 en la Cordillera Blanca.Su cuerpo fue hallado cerca de una cascada de difícil acceso, en el marco de intensas lluvias.
+NOTICIA19|Japón asegura que mantiene su "firme compromiso" con tres principios no nucleares
+DETALLE19|Japón reafirma su postura pacifista al mantener su compromiso con los principios que impiden el desarrollo y entrada de armas nucleares en el país.La ministra Takaichi solicitó al presidente anfitrión del G20 apoyo para liberar al periodista Imai, detenido por Rusia bajo acusaciones de espionaje.
 FUENTE19|Clarin
-NOTICIA20|Layla Farange, inmigrante iraní y dueña de un negocio en Seattle, sobre su nueva vida en Est...
-DETALLE20|Creció entre la revolución iraní y los bombardeos de la guerra con Irak.Cuando llegó a Estados Unidos, ni siquiera podía leer la nota que un ladrón le entregó durante un intento de asalto.
+NOTICIA20|EE.UU. anuncia unos 300 millones de dólares de la Cuenta del Milenio para Honduras
+DETALLE20|Honduras recibirá 300 millones de dólares de EE.UU. para mejorar su infraestructura energética, según el subsecretario Landau. Este apoyo es parte de un nuevo programa de cooperación.El anuncio se hizo junto al presidente Asfura, quien destacó la importancia de fortalecer lazos con EE.UU., mientras se discuten refor...
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
