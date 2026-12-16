@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|26.8 C - Mayormente despejado - Viento 33.9 km/h O
-ACTUALIZADO|2026-12-16 18:01:20
+ACTUALIZADO|2026-12-16 18:03:25
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Investigación argentina: haber tenido un virus muy frecuente podría ayudar a combatir un tip...
@@ -36,32 +36,32 @@ FUENTE10|La Nacion
 NOTICIA11|Un violento temporal dañó cultivos, derribó silos y dejó un trabajador rural herido
 DETALLE11|Las fuertes ráfagas de viento, el granizo y las lluvias de más de 200 milímetros provocaron destrozos en varios establecimientos agropecuarios en Sauce, Corrientes; los productores todavía no pudieron calcular las pérdidas y algunas zonas siguen sin electricidad
 FUENTE11|La Nacion
-NOTICIA12|Sesión en Diputados, EN VIVO: la eliminación de las PASO, biocombustibles y la ley Malvinas ...
-DETALLE12|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE12|La Nacion
-NOTICIA13|Valeria Mazza habló del accidente de esquí de su hijo Tiziano: “Está entre kinesiología y gi...
-DETALLE13|Tras el golpe que sufrió mientras entrenaba en Estados Unidos, Tiziano Gravier regresó a la Argentina para hacer rehabilitación cerca de su familia y la exmodelo habló al respecto
-FUENTE13|La Nacion
-NOTICIA14|Chris Noth fue acusado de haber engañado a su esposa con una estudiante de 20 años: qué dijo...
-DETALLE14|El protagonista de Sex and the City fue señalado por Madeleine Frank Reeves, una periodista que contó el encuentro secreto que habría mantenido con él en 2012, cuando ella tenía 20 y él 57
+NOTICIA12|La visita de Karina a Córdoba no ordenó el armado libertario: desembarcó Villarruel y Juez a...
+DETALLE12|La vicepresidenta viajó a a la provincia para desplegar una agenda institucional junto a la vicegobernadora Myrian Prunotto.En medio de la interna libertaria, Llaryora envió a la Legislatura un proyecto para modificar el sistema electoral del distrito.
+FUENTE12|Clarin
+NOTICIA13|El sarampión se propaga nuevamente por todo EEUU, ¿necesito un refuerzo de vacunación?
+DETALLE13|El sarampión ha resurgido en EE.UU., poniendo en duda la inmunidad de adultos. Se recomienda revisar el estado de vacunación y considerar refuerzos.Los CDC aconsejan dos dosis para quienes viven o viajan a zonas de brotes. Los nacidos antes de 1957 o con una sola dosis deben evaluar su protección.
+FUENTE13|Clarin
+NOTICIA14|Sesión en Diputados, EN VIVO: la eliminación de las PASO, biocombustibles y la ley Malvinas ...
+DETALLE14|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE14|La Nacion
-NOTICIA15|Mengolini criticó con dureza a Milei tras su video contra el periodismo: “Tiene cinco años y...
-DETALLE15|La fundadora de Futurock arremetió contra el corto hecho con IA donde un grupo de periodistas le tiraba piedras al mandatario
+NOTICIA15|Valeria Mazza habló del accidente de esquí de su hijo Tiziano: “Está entre kinesiología y gi...
+DETALLE15|Tras el golpe que sufrió mientras entrenaba en Estados Unidos, Tiziano Gravier regresó a la Argentina para hacer rehabilitación cerca de su familia y la exmodelo habló al respecto
 FUENTE15|La Nacion
-NOTICIA16|Avanza un frente de aire cálido y húmedo que traerá un marcado ascenso térmico, máximas supe...
-DETALLE16|El calor se intensificará antes del avance de un frente frío, con valores cercanos a los 40°C en sectores del NOA y Cuyo; la franja central tendrá precipitaciones abundantes y el AMBA espera su tarde más calurosa el jueves
+NOTICIA16|Chris Noth fue acusado de haber engañado a su esposa con una estudiante de 20 años: qué dijo...
+DETALLE16|El protagonista de Sex and the City fue señalado por Madeleine Frank Reeves, una periodista que contó el encuentro secreto que habría mantenido con él en 2012, cuando ella tenía 20 y él 57
 FUENTE16|La Nacion
-NOTICIA17|Daniel López Rosetti enumeró cuánto hay que caminar por semana para mejorar la salud mental
-DETALLE17|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+NOTICIA17|Mengolini criticó con dureza a Milei tras su video contra el periodismo: “Tiene cinco años y...
+DETALLE17|La fundadora de Futurock arremetió contra el corto hecho con IA donde un grupo de periodistas le tiraba piedras al mandatario
 FUENTE17|La Nacion
-NOTICIA18|Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud
-DETALLE18|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
+NOTICIA18|Avanza un frente de aire cálido y húmedo que traerá un marcado ascenso térmico, máximas supe...
+DETALLE18|El calor se intensificará antes del avance de un frente frío, con valores cercanos a los 40°C en sectores del NOA y Cuyo; la franja central tendrá precipitaciones abundantes y el AMBA espera su tarde más calurosa el jueves
 FUENTE18|La Nacion
-NOTICIA19|La reflexión de Marian Rojas Estapé, psiquiatra, sobre cómo mejorar los vínculos
-DETALLE19|La especialista advirtió sobre las consecuencias de vivir acelerados y consumir contenidos sin detenerse a reflexionar; además, señaló que el desarrollo exterior de la sociedad no estuvo acompañado por una mayor atención a las emociones
+NOTICIA19|Daniel López Rosetti enumeró cuánto hay que caminar por semana para mejorar la salud mental
+DETALLE19|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
 FUENTE19|La Nacion
-NOTICIA20|Qué podemos aprender de El Principito sobre el manejo de las emociones
-DETALLE20|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA20|Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud
+DETALLE20|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
