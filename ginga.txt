@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24.6 C - Mayormente despejado - Viento 39.1 km/h O
-ACTUALIZADO|2026-12-16 14:01:19
+CLIMA|25 C - Mayormente despejado - Viento 38.2 km/h O
+ACTUALIZADO|2026-12-16 14:15:36
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Mirtha Legrand fue homenajeada en la Embajada de España y anunció su retiro
+NOTICIA1|Mirtha Legrand anunció su retiro tras ser homenajeada en la Embajada de España
 DETALLE1|La conductora recibió la distinción rodeada de sus íntimos y llamó la atención cuando habló sobre su futuro en la pantalla chica
 FUENTE1|La Nacion
-NOTICIA2|Dejó crecer un bosque en el jardín de su casa en La Lucila y hoy ofrece visitas guiadas
-DETALLE2|Ricardo Barbetti comenzó a cultivar especies nativas en su residencia en zona norte desde hace casi 50 años; el jardín fue declarado patrimonio local y recibe visitantes desde hace más de dos décadas
+NOTICIA2|Sesión en Diputados, EN VIVO: la eliminación de las PASO, biocombustibles y la ley Malvinas ...
+DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Lo que no se ve por TV del Messi que volvió a ser el mejor jugador de la MLS
-DETALLE3|El N° 10 deja material para el análisis cuando la pelota está en otro lado y hasta cuando el árbitro detiene el juego
+NOTICIA3|PSG vs. Mamelodi Sundowns, en vivo: el minuto a minuto de la final de la Copa Intercontinental
+DETALLE3|Los parisinos y los sudafricanos definen el título en Qatar
 FUENTE3|La Nacion
-NOTICIA4|El impactante video del robo a una influencer mientras entrenaba en su casa: encapuchados se...
-DETALLE4|Maria Sole Barbieri y su marido, Andrea Ruscica, fueron reducidos en su villa de San Siro, en Milán. Cómo ingresó la banda, qué hallaron en el vehículo abandonado y en qué estado está la investigación
-FUENTE4|Infobae Mundo
-NOTICIA5|PSG vs. Mamelodi Sundowns, en vivo: el minuto a minuto de la final de la Copa Intercontinental
-DETALLE5|Los parisinos y los sudafricanos definen el título en Qatar
+NOTICIA4|Dejó crecer un bosque en el jardín de su casa en La Lucila y hoy ofrece visitas guiadas
+DETALLE4|Ricardo Barbetti comenzó a cultivar especies nativas en su residencia en zona norte desde hace casi 50 años; el jardín fue declarado patrimonio local y recibe visitantes desde hace más de dos décadas
+FUENTE4|La Nacion
+NOTICIA5|Noticias de la Corte Suprema: la fecha límite del 18 de diciembre para la orden final del TP...
+DETALLE5|TPS de Venezuela: el 18 de diciembre vence el plazo para responder ante la Corte Suprema por el fallo que suspendió Kagan. Qué se decide y qué sigue.
 FUENTE5|La Nacion
-NOTICIA6|La sorpresiva conferencia de prensa de Frank Kudelka en la que anunció los motivos por los q...
-DETALLE6|El entrenador citó a los periodistas a un hotel céntrico este miércoles al mediodía y reveló por qué abandona la institución
+NOTICIA6|“Modo diciembre”: estos son los dos hábitos que pueden ayudar a sentirse mejor
+DETALLE6|Ante la acumulación de cansancio y las presiones económicas, Jorge Tartaglione brindó recomendaciones prácticas para transitar el cierre del calendario con mayor calma; dosificar las obligaciones y priorizar el bienestar emocional
 FUENTE6|La Nacion
-NOTICIA7|La Argentina volverá a tener una exposición de autos: así será Expo Auto BA
-DETALLE7|Tras años de ausencia, el país tendrá un nuevo “salón del automóvil” que reunirá varias marcas en Costa Salguero
+NOTICIA7|Lo que no se ve por TV del Messi que volvió a ser el mejor jugador de la MLS
+DETALLE7|El N° 10 deja material para el análisis cuando la pelota está en otro lado y hasta cuando el árbitro detiene el juego
 FUENTE7|La Nacion
-NOTICIA8|Historial de River vs. Belgrano: todos los números y resultados
-DETALLE8|Ambos equipos protagonizarán este sábado en Córdoba la definición del Trofeo de Campeones, en el que habrá otro título en juego
-FUENTE8|La Nacion
-NOTICIA9|Europa prepara su primer programa de vuelos espaciales tripulados: el acuerdo que puede camb...
-DETALLE9|Los ministros reunidos en Roma dieron luz verde al proyecto, cuyo costo total se estima en 10.000 millones de euros y que busca que el continente transporte astronautas con medios propios por primera vez hacia 2036
-FUENTE9|Infobae Mundo
-NOTICIA10|Un diputado chileno pide que Kast retire su apoyo a Argentina en su reclamo por Malvinas
-DETALLE10|Alejandro Riquelme hizo el planteo ante la Cámara de Diputados; dijo que Chile debería adoptar la neutralidad
+NOTICIA8|El impactante video del robo a una influencer mientras entrenaba en su casa: encapuchados se...
+DETALLE8|Maria Sole Barbieri y su marido, Andrea Ruscica, fueron reducidos en su villa de San Siro, en Milán. Cómo ingresó la banda, qué hallaron en el vehículo abandonado y en qué estado está la investigación
+FUENTE8|Infobae Mundo
+NOTICIA9|La sorpresiva conferencia de prensa de Frank Kudelka en la que anunció los motivos por los q...
+DETALLE9|El entrenador citó a los periodistas a un hotel céntrico este miércoles al mediodía y reveló por qué abandona la institución
+FUENTE9|La Nacion
+NOTICIA10|La Argentina volverá a tener una exposición de autos: así será Expo Auto BA
+DETALLE10|Tras años de ausencia, el país tendrá un nuevo “salón del automóvil” que reunirá varias marcas en Costa Salguero
 FUENTE10|La Nacion
-NOTICIA11|Empleados de comercio: cuánto cobrarán en diciembre y qué cambios habrá en enero
-DETALLE11|El gremio detalla la grilla salarial del último mes del año para los trabajadores del sector; cuándo se paga el aguinaldo y en qué mes se reanudan las negociaciones
+NOTICIA11|Historial de River vs. Belgrano: todos los números y resultados
+DETALLE11|Ambos equipos protagonizarán este sábado en Córdoba la definición del Trofeo de Campeones, en el que habrá otro título en juego
 FUENTE11|La Nacion
-NOTICIA12|En medio de la indefinición de Macri, Hernán Lacunza se rodeó con dirigentes de Pro que no q...
-DETALLE12|El economista hizo un balance del año junto a Vidal, Michetti, Goerling y Triaca; participaron exdiputados de la Coalición Cívica, Talerico y De la Torre, entre otros
-FUENTE12|La Nacion
-NOTICIA13|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
-DETALLE13|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
-FUENTE13|La Nacion
-NOTICIA14|Tragedia minera en India: hallaron otros 10 cuerpos tras la explosión de metano y se desvane...
-DETALLE14|Diez cuerpos hallados el miércoles elevaron a 18 los fallecidos en Chinakuri N° 3, Bengala Occidental. Aún 40 mineros permanecen sin localizar a 340 metros de profundidad, entre gases tóxicos y escombros
-FUENTE14|Infobae Mundo
-NOTICIA15|Sesión en Diputados, EN VIVO: la eliminación de las PASO, biocombustibles y la ley Malvinas ...
-DETALLE15|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE15|La Nacion
-NOTICIA16|Milei publicó un video hecho con IA donde conocidos periodistas le arrojan piedras
-DETALLE16|En el clip, el Presidente se muestra inmutable frente a distintas agresiones y construye un castillo medieval con las rocas que le tiran
+NOTICIA12|Europa prepara su primer programa de vuelos espaciales tripulados: el acuerdo que puede camb...
+DETALLE12|Los ministros reunidos en Roma dieron luz verde al proyecto, cuyo costo total se estima en 10.000 millones de euros y que busca que el continente transporte astronautas con medios propios por primera vez hacia 2036
+FUENTE12|Infobae Mundo
+NOTICIA13|EEUU anuncia sanciones contra red narcotraficante en las Bahamas
+DETALLE13|EE.UU. sanciona a 17 líderes y seis entidades en las Bahamas por encabezar una red de tráfico de drogas en el Caribe, usando funcionarios corruptos.La red opera en Jamaica, Haití y más, moviendo 15 toneladas de cocaína anualmente con apoyo de grupos sudamericanos, según el Tesoro.
+FUENTE13|Clarin
+NOTICIA14|La producción industrial en EE.UU. disminuyó un 0,1 % en noviembre tras caer en octubre
+DETALLE14|La producción industrial estadounidense decreció un 0,1 % en noviembre, con caídas en manufacturas y servicios públicos, según la Fed.La minería mostró un repunte del 2,1 %, mientras que la utilización de la capacidad industrial descendió al 76,7 %.
+FUENTE14|Clarin
+NOTICIA15|La esfera de Las Vegas tendrá una réplica en Orlando junto a los parques de Universal
+DETALLE15|Una nueva esfera gigante será construida en Orlando junto al parque Universal, ofreciendo eventos inmersivos y artísticos, según NBCUniversal.El proyecto, aún en fase preliminar, busca financiación y podría generar un impacto económico de 3.600 millones de dólares anuales.
+FUENTE15|Clarin
+NOTICIA16|Un diputado chileno pide que Kast retire su apoyo a Argentina en su reclamo por Malvinas
+DETALLE16|Alejandro Riquelme hizo el planteo ante la Cámara de Diputados; dijo que Chile debería adoptar la neutralidad
 FUENTE16|La Nacion
-NOTICIA17|Omar “Caballo” Suárez denunció que un socio quiso matarlo y la Justicia ordenó restricciones...
-DETALLE17|El gremialista se enfrentó con Agustín Omar Meza en un hotel de Corrientes; les impusieron prohibiciones cruzadas de acercamiento y contacto
+NOTICIA17|Empleados de comercio: cuánto cobrarán en diciembre y qué cambios habrá en enero
+DETALLE17|El gremio detalla la grilla salarial del último mes del año para los trabajadores del sector; cuándo se paga el aguinaldo y en qué mes se reanudan las negociaciones
 FUENTE17|La Nacion
-NOTICIA18|El extesorero de la UOM declaró que Furlán recomendó a la empresa de la “vecina” de Cristina...
-DETALLE18|José Luis Ortiz aseguró que el exsecretario general del gremio “propuso a la empresa USEM asegurando sobre su confiabilidad e idoneidad”, también dijo que se ocultó la participación de Soledad Calle en esa firma
+NOTICIA18|En medio de la indefinición de Macri, Hernán Lacunza se rodeó con dirigentes de Pro que no q...
+DETALLE18|El economista hizo un balance del año junto a Vidal, Michetti, Goerling y Triaca; participaron exdiputados de la Coalición Cívica, Talerico y De la Torre, entre otros
 FUENTE18|La Nacion
-NOTICIA19|Avanza un frente de aire cálido y húmedo que traerá un marcado ascenso térmico, máximas supe...
-DETALLE19|El calor se intensificará antes del avance de un frente frío, con valores cercanos a los 40°C en sectores del NOA y Cuyo; la franja central tendrá precipitaciones abundantes y el AMBA espera su tarde más calurosa el jueves
+NOTICIA19|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
+DETALLE19|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
 FUENTE19|La Nacion
-NOTICIA20|Daniel López Rosetti enumeró cuánto hay que caminar por semana para mejorar la salud mental
-DETALLE20|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
-FUENTE20|La Nacion
+NOTICIA20|7 ejercicios simples para fortalecer las manos y mejorar el agarre
+DETALLE20|La fuerza de agarre es fundamental para las tareas cotidianas y el entrenamiento físico. Qué ejercicios ayudan a trabajar los dedos, las muñecas y los antebrazos.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
