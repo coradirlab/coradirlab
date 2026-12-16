@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.1 C - Despejado - Viento 37.1 km/h O
-ACTUALIZADO|2026-12-16 07:19:01
+CLIMA|17.3 C - Despejado - Viento 33.6 km/h O
+ACTUALIZADO|2026-12-16 08:01:19
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Witkoff y Kushner llegaron a Bielorrusia para supervisar el canje de prisioneros entre Rusia...
-DETALLE1|Tras la primera fase del martes, con 500 prisioneros liberados por bando, el acuerdo alcanzará a 3.404 militares. La misión de los enviados de Trump coincide con un ataque ruso con misiles balísticos contra Kiev, que dejó al menos siete muertos y 12 heridos
-FUENTE1|Infobae Mundo
+NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE1|Ayer la divisa cerró a $1650 para la venta en el Banco Nación; en tanto, el dólar blue se ubicó en los $1705 para la misma operación
+FUENTE1|La Nacion
 NOTICIA2|Javier Milei y sus medidas, EN VIVO: el mandatario sostuvo que la Argentina “no necesita tom...
 DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Murieron 150 cerdos tras un incendio y las pérdidas son millonarias
-DETALLE3|El fuego destruyó la sala de maternidad de una granja porcina en el norte de Santa Fe; fue durante un temporal
+NOTICIA3|Aguinaldo del IPS: cuándo cobran los jubilados estatales y docentes de la provincia de Bueno...
+DETALLE3|El Instituto de Previsión Social informó las fechas para el cobro del Sueldo Anual Complementario; todo lo que tenés que saber
 FUENTE3|La Nacion
-NOTICIA4|“Una bomba para la paleontología”: científicos argentinos hallan el ejemplar más completo de...
-DETALLE4|Cazador nocturno y veloz corredor, Lewisuchus admixtus vivió hace 236 millones de años; el descubrimiento, ocurrido en La Rioja, se anuncia hoy en Nature Ecology and Evolution
+NOTICIA4|Calendario mensual 2027 para imprimir en la Argentina
+DETALLE4|La alternativa de contar con todos los meses en papel permite anotar fechas y eventos importantes y visualizarlos rápidamente; descubrí los detalles
 FUENTE4|La Nacion
-NOTICIA5|El CEO de Nvidia, Jensen Huang, admitió ante el Congreso de EE.UU. más relaciones extramatri...
-DETALLE5|El testimonio de Jensen Huang ante legisladores estadounidenses volvió a poner bajo escrutinio sus vínculos personales con mujeres de otros países y las posibles implicancias para la seguridad nacional
+NOTICIA5|Apple indemnizará a usuarios argentinos de iPhone: qué modelos entran y cómo saber si te cor...
+DETALLE5|Un acuerdo judicial prevé un fondo de US$3 millones para usuarios de determinados iPhone que sufrieron una reducción de rendimiento
 FUENTE5|La Nacion
-NOTICIA6|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE6|Ayer la divisa cotizó a $1650 para la venta en el Banco Nación; en tanto, el dólar blue se ubicó en los $1705 para la misma operación
+NOTICIA6|Cambian los horarios de los trenes: el Roca y el San Martín reducen su frecuencia durante el...
+DETALLE6|Las líneas de ferrocarriles cambiaron su cronograma de horarios a partir de los primeros días de diciembre
 FUENTE6|La Nacion
-NOTICIA7|Antonela Roccuzzo compartió un video “bien argento” en las redes y dio indicios de que ya es...
-DETALLE7|La influencer y empresaria compartió un clásico porteño y revolucionó a sus seguidores; la gran pregunta es si ya está en Buenos Aires junto a Messi para presenciar el casamiento de Tini Stoessel y Rodrigo De Paul; descubrí los detalles
+NOTICIA7|Hay alerta amarilla por tormentas y lluvias para este miércoles 16 de diciembre: las provinc...
+DETALLE7|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la Ciudad la máxima será de 30°C
 FUENTE7|La Nacion
-NOTICIA8|Maru Botana saludó a su hijo Matías por su cumpleaños y sorprendió al mostrar cómo está hoy
-DETALLE8|El joven celebró sus 23 años y su madre le dedicó un conmovedor posteo en Instagram que incluyó imágenes que evidenciaron el paso del tiempo
-FUENTE8|La Nacion
-NOTICIA9|Dick Van Dyke, a los 101 años: “Creo que la gente nace con una perspectiva determinada y ent...
-DETALLE9|El artista celebró en su casa de Malibú otro año más de vida; qué enseñanza dejó a lo largo de sus entrevistas acerca de su secreto para la longevidad; descubrí los detalles
-FUENTE9|La Nacion
-NOTICIA10|Bandejas amarillas: qué significa ese color a la hora de elegir la mejor carne
-DETALLE10|La elección del color en los envases responde a estrategias de marketing; no existen reglas universales que garanticen la calidad del producto por su tonalidad
+NOTICIA8|Corea del Norte disparó al menos un misil balístico, un día después de anunciar que reforzar...
+DETALLE8|Seúl detectó “múltiples proyectiles” en el quinto lanzamiento reciente del régimen de Kim Jong-un. Ocurre tras el anuncio norcoreano de que “reajustará” su postura nuclear, en respuesta a las amenazas de Estados Unidos, Corea del Sur y Japón
+FUENTE8|Infobae Mundo
+NOTICIA9|Witkoff y Kushner llegaron a Bielorrusia para supervisar el canje de prisioneros entre Rusia...
+DETALLE9|Tras la primera fase del martes, con 500 prisioneros liberados por bando, el acuerdo alcanzará a 3.404 militares. La misión de los enviados de Trump coincide con un ataque ruso con misiles balísticos contra Kiev, que dejó al menos siete muertos y 12 heridos
+FUENTE9|Infobae Mundo
+NOTICIA10|El CEO de Nvidia, Jensen Huang, admitió ante el Congreso de EE.UU. más relaciones extramatri...
+DETALLE10|El testimonio de Jensen Huang ante legisladores estadounidenses volvió a poner bajo escrutinio sus vínculos personales con mujeres de otros países y las posibles implicancias para la seguridad nacional
 FUENTE10|La Nacion
-NOTICIA11|IRS: qué deben revisar los contribuyentes de Estados Unidos antes de presentar sus impuestos...
-DETALLE11|La próxima temporada permitirá declarar los ingresos y beneficios de 2026.Reunir comprobantes ahora puede evitar errores cuando se acerque la fecha límite.
+NOTICIA11|Real hoy: precio y a cuánto cotiza este miércoles 16 de diciembre de 2026
+DETALLE11|Conocé la variación del real para la compra y venta.La cotización de la divisa de Brasil según el Banco Nación.
 FUENTE11|Clarin
-NOTICIA12|Medicaid en Nebraska: legisladores piden revisar los recortes previstos para enero de 2027
-DETALLE12|El gobierno estatal asegura que las medidas son para enfrentar el déficit que causan los programas de salud.Un grupo de senadores exige realizar una sesión extraordinaria para tratar el tema.
+NOTICIA12|Euro hoy: precio y a cuánto cotiza este miércoles 16 de diciembre de 2026
+DETALLE12|Mirá la cotización para la compra y venta del euro oficial.Todas las variaciones y la referencia del Banco Nación.
 FUENTE12|Clarin
-NOTICIA13|De profesora de yoga y practicante de ocultismo a devota de Jesús: "Yo quería convertirme en...
-DETALLE13|La española se abrazó a la Biblia luego de un ritual en el que le exigieron algo que no quiso hacer.Sus padres llamaron Izanami en honor a la diosa japonesa de la muerte.
+NOTICIA13|Bitcoin hoy: cotización y precio del BTC este miércoles 16 de diciembre de 2026
+DETALLE13|El valor actualizado del Bitcoin y la comparación con la jornada previa.Las claves para entender la volatilidad de la principal criptomoneda en el mercado.
 FUENTE13|Clarin
-NOTICIA14|Por qué cuesta tanto hacer y conservar amigos en la adultez: las seis claves recomendadas po...
-DETALLE14|Investigadores en relaciones humanas explican cómo las rutinas, la falta de tiempo y la comunicación digital impactan en los vínculos después de los 30, y qué hábitos ayudan a sostenerlos
-FUENTE14|La Nacion
-NOTICIA15|Se buscan voluntarios para vivir gratis en Córdoba a cambio de 30 horas de trabajo semanales...
-DETALLE15|El establecimiento cordobés abrió una convocatoria para viajeros interesados en tareas de mantenimiento y limpieza; la propuesta ofrece alojamiento y beneficios para sus voluntarios
+NOTICIA14|Alberto Núñez Feijóo, 65 años: "Hago deporte de mantenimiento dos o tres veces a la semana"
+DETALLE14|El dirigente contó que combina ejercicios de fuerza y elasticidad en el garaje de su casa. La Organización Mundial de la Salud recomienda incorporar actividades para fortalecer los músculos al menos dos días por semana.
+FUENTE14|Clarin
+NOTICIA15|Aseguran que Eva De Dominici estaría saliendo con un jugador de la selección argentina: “Son...
+DETALLE15|Según Yanina Latorre, la actriz mantendría un vínculo con una joven promesa del fútbol; previamente se la asoció con un DJ de 20 años
 FUENTE15|La Nacion
-NOTICIA16|Sylvester Stallone donó 200.000 dólares a una fundación médica sensibilizado por una difícil...
-DETALLE16|El actor canalizó su angustia personal tras la cirugía de Sophia en un compromiso solidario duradero; la fundación que respaldó continúa su labor médica
-FUENTE16|La Nacion
-NOTICIA17|Revisó las cámaras de su casa tras dormirse y descubrió una doble traición
-DETALLE17|La dueña descansó tras un encuentro social, mientras su pareja y su mejor amiga le fallaron de un modo impensado
-FUENTE17|La Nacion
-NOTICIA18|Tres ideas de snacks navideños para sorprender a todos en la mesa dulce del 24 de diciembre
-DETALLE18|Sorprendé a tu familia con estas opciones típicas de Navidad con ingredientes accesibles y a buen precio; ¡poné manos a la obra!
-FUENTE18|La Nacion
-NOTICIA19|Sabrina Rojas reveló el duro momento que atravesó tras su separación de Luciano Castro: “Sen...
-DETALLE19|La conductora recordó cómo le impactó su ruptura con el actor, explicó que su mayor angustia fue la caída del proyecto familiar y contó cómo atravesó los primeros días a solas en su casa
-FUENTE19|La Nacion
-NOTICIA20|Un astronauta corrió y completó una maratón en el espacio: “El ejercicio es igual de importa...
-DETALLE20|Anil Menon recorrió 42 kilómetros a bordo de la Estación Espacial Internacional; el médico de la NASA destacó el rol vital de la actividad física para la salud de la tripulación en misiones de larga duración
-FUENTE20|La Nacion
+NOTICIA16|Dólar CCL hoy: a cuánto cotiza este miércoles 16 de diciembre
+DETALLE16|Mirá la cotización para la compra y venta del dólar CCL hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
+FUENTE16|Clarin
+NOTICIA17|Dólar tarjeta hoy: a cuánto cotiza este miércoles 16 de diciembre
+DETALLE17|Mirá la cotización para la compra y venta del dólar tarjeta hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
+FUENTE17|Clarin
+NOTICIA18|Dólar MEP hoy: a cuánto cotiza este miércoles 16 de diciembre
+DETALLE18|Mirá la cotización para la compra y venta del dólar MEP hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
+FUENTE18|Clarin
+NOTICIA19|Adiós ICE Gabriela Matute: "Durante décadas la construcción ha sido la puerta de entrada par...
+DETALLE19|La directora ejecutiva de la Asociación Hispana de Constructores de Georgia, advirtió que el temor a las detenciones provoca ausencias, paraliza proyectos y aumenta los costos de edificación.
+FUENTE19|Clarin
+NOTICIA20|Dólar cripto hoy: a cuánto cotiza este miércoles 16 de diciembre
+DETALLE20|Mirá la cotización para la compra y venta del dólar cripto hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
