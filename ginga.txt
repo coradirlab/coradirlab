@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|25.6 C - Mayormente despejado - Viento 33.8 km/h O
-ACTUALIZADO|2026-12-16 19:01:13
+CLIMA|25.2 C - Mayormente despejado - Viento 33.8 km/h O
+ACTUALIZADO|2026-12-16 19:17:34
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Esta es la ruta aérea argentina que encabeza un ranking mundial
-DETALLE1|El análisis evaluó miles de trayectos y aeropuertos y ubicó en el primer lugar a una conexión corta de la Argentina, debido a la combinación de distintos factores naturales
-FUENTE1|La Nacion
-NOTICIA2|Sesión en Diputados, EN VIVO: la eliminación de las PASO, biocombustibles y la ley Malvinas ...
-DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Estados Unidos intenta reanudar las negociaciones entre Israel y Siria tras la llegada de Ei...
+DETALLE1|Washington no exige a Eisenkot que se comprometa a retirar sus tropas del monte Hermón antes de dialogar. Un proyectil israelí mató a cuatro cascos azules en el sur sirio poco después del anuncio
+FUENTE1|Infobae Mundo
+NOTICIA2|El futuro del Dream Team de polo: la decisión final de Cambiaso después de ganar su 20° Abie...
+DETALLE2|Cómo queda el mapa en los principales equipos para el año próximo y con los nuevos handicaps
 FUENTE2|La Nacion
-NOTICIA3|Elogios, advertencias por el dólar y riesgo 2027: qué dice la letra chica de la última revis...
-DETALLE3|Son las conclusiones del equipo técnico del Fondo; pide sumar más reservas al BCRA y limitar la intervención sobre el mercado cambiario; anticipa volatilidad en 2027 y que continuará el cepo
+NOTICIA3|Sex Pistols: el guitarrista Steve Jones fue internado por problemas cardíacos minutos antes ...
+DETALLE3|Cuando el grupo se disponía a subir al escenario del Portsmouth Guildhall, en Inglaterra, el músico debió ser hospitalizado
 FUENTE3|La Nacion
-NOTICIA4|Las repercusiones del arco político tras la aprobación de la ley que suspende las PASO
-DETALLE4|La medida fue aprobada en Diputados con 139 votos a favor, 113 en contra y una abstención; festejos en el oficialismo
+NOTICIA4|Ángel de Brito se rio de un detalle en el anuncio de embarazo de La China Suárez y Mauro Icardi
+DETALLE4|El periodista reaccionó a la noticia que revolucionó las redes sociales; será el primer hijo juntos de la influencer y el futbolista
 FUENTE4|La Nacion
-NOTICIA5|Karina Milei celebró desde el palco de Diputados la aprobación de la reforma que suspende la...
-DETALLE5|El proyecto fue avalado por la Cámara baja con 139 votos a favor, 113 en contra y una abstención; Bornoroni recibió a la secretaria general de la Presidencia al grito de “¡Vamos, Kari!"
+NOTICIA5|Oro verde: una empresa invirtió US$6 millones y quiere tener 2000 hectáreas de pistacho
+DETALLE5|AgroFides cuenta con 210 hectáreas en San Juan y proyecta alcanzar las 2000 hacia 2031; también planea construir una planta de procesamiento propia
 FUENTE5|La Nacion
-NOTICIA6|Mirtha Legrand y la eterna “mentira” de una despedida de la TV que empieza a hacerse realidad
-DETALLE6|Una vez más la conductora anunció su retiro; la primera vez que habló del tema fue hace exactamente 80 años
+NOTICIA6|El Supremo Tribunal de Brasil pone fin a su guerra contra las “noticias falsas” en medio de ...
+DETALLE6|El tribunal archivó una investigación emblemática que durante siete años estuvo bajo la conducción de Alexandre de Moraes
 FUENTE6|La Nacion
-NOTICIA7|Fiebre aftosa: menos del 9% de la hacienda quedó bajo el nuevo esquema de vacunación con vet...
-DETALLE7|El Senasa informó que 6553 profesionales fueron designados para inmunizar a 4,12 millones de bovinos y bubalinos en 2027; desde Carbap atribuyeron el nivel de adhesión a las características de los establecimientos ganaderos y los costos de aplicación
+NOTICIA7|Sobornos en el PAMI de Santa Cruz: allanan un domicilio y una inmobiliaria vinculada a un Ki...
+DETALLE7|La Justicia busca información sobre Rodrigo Kirchner, sindicado como quien desde afuera operaba el presunto cobro de coimas; el caso se acelera tras la muerte del funcionario Kruger
 FUENTE7|La Nacion
-NOTICIA8|La China Suárez, embarazada: cuántos hijos tiene Mauro Icardi y de qué edades
-DETALLE8|La modelo y el delantero anunciaron que serán padres juntos por primera vez; cómo quedó la familia ensamblada
+NOTICIA8|Las repercusiones del arco político tras la aprobación de la ley que suspende las PASO
+DETALLE8|La medida fue aprobada en Diputados con 139 votos a favor, 113 en contra y una abstención; festejos en el oficialismo
 FUENTE8|La Nacion
-NOTICIA9|Qué se sabe de la salud de la mamá de la reina Máxima
-DETALLE9|María del Carmen Cerruti, de 82 años, recibió el alta médica tras una cirugía por una fractura de cadera; la monarca de los Países Bajos suspendió su agenda oficial
+NOTICIA9|El imperio de Luis Enrique: PSG volvió a coronarse campeón del mundo y prolonga su dominio i...
+DETALLE9|El conjunto francés venció por 2 a 0 a Mamelodi Sundowns en Qatar y revalidó la Copa Intercontinental; los 14 trofeos del entrenador español y la aparición de otra joya de 19 años
 FUENTE9|La Nacion
-NOTICIA10|Detenido en un peaje: Cayó El Pola, un distribuidor de éxtasis en Mar del Plata que se prepa...
-DETALLE10|Marcelo D. S., de 48 años, fue capturado por la policía bonaerense fue capturado por la policía bonaerense cuando se dirigía a Sierra de los Padres
+NOTICIA10|Esta es la ruta aérea argentina que encabeza un ranking mundial
+DETALLE10|El análisis evaluó miles de trayectos y aeropuertos y ubicó en el primer lugar a una conexión corta de la Argentina, debido a la combinación de distintos factores naturales
 FUENTE10|La Nacion
-NOTICIA11|La reflexión de Marian Rojas Estapé, psiquiatra, sobre cómo mejorar los vínculos
-DETALLE11|La especialista advirtió sobre las consecuencias de vivir acelerados y consumir contenidos sin detenerse a reflexionar; además, señaló que el desarrollo exterior de la sociedad no estuvo acompañado por una mayor atención a las emociones
+NOTICIA11|Sesión en Diputados, EN VIVO: la eliminación de las PASO, biocombustibles y la ley Malvinas ...
+DETALLE11|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE11|La Nacion
-NOTICIA12|La China Suárez y Mauro Icardi anunciaron su embarazo: así reaccionaron las redes sociales
-DETALLE12|La actriz y el futbolista comunicaron la noticia este miércoles por la tarde con una publicación en común; los usuarios en redes sociales no se limitaron a reaccionar, celebrar y anticipar la reacción de Wanda Nara
+NOTICIA12|Elogios, advertencias por el dólar y riesgo 2027: qué dice la letra chica de la última revis...
+DETALLE12|Son las conclusiones del equipo técnico del Fondo; pide sumar más reservas al BCRA y limitar la intervención sobre el mercado cambiario; anticipa volatilidad en 2027 y que continuará el cepo
 FUENTE12|La Nacion
-NOTICIA13|Estuvo 60 horas en un barco hundido a 30 metros de profundidad y fue el único sobreviviente:...
-DETALLE13|Harrison Okene permaneció tres días atrapado en una burbuja de aire tras el naufragio del Jascon-4 frente a las costas de Nigeria; su rescate desafió los límites de la supervivencia humana
+NOTICIA13|Karina Milei celebró desde el palco de Diputados la aprobación de la reforma que suspende la...
+DETALLE13|El proyecto fue avalado por la Cámara baja con 139 votos a favor, 113 en contra y una abstención; Bornoroni recibió a la secretaria general de la Presidencia al grito de “¡Vamos, Kari!"
 FUENTE13|La Nacion
-NOTICIA14|Matías Galarza, el elegido de Boca para resolver su dependencia de Leandro Paredes
-DETALLE14|El mercado de pases empieza a moverse poco a poco en el club xeneize
+NOTICIA14|Mirtha Legrand y la eterna “mentira” de una despedida de la TV que empieza a hacerse realidad
+DETALLE14|Una vez más la conductora anunció su retiro; la primera vez que habló del tema fue hace exactamente 80 años
 FUENTE14|La Nacion
-NOTICIA15|Bienvenidos al hostigamiento de Estado
-DETALLE15|No era una metáfora: “Nosotros o el pasado”, recita el oficialismo en el inicio del proceso electoral; nada rima mejor con el pasado que las hogueras y el miedo
+NOTICIA15|Fiebre aftosa: menos del 9% de la hacienda quedó bajo el nuevo esquema de vacunación con vet...
+DETALLE15|El Senasa informó que 6553 profesionales fueron designados para inmunizar a 4,12 millones de bovinos y bubalinos en 2027; desde Carbap atribuyeron el nivel de adhesión a las características de los establecimientos ganaderos y los costos de aplicación
 FUENTE15|La Nacion
-NOTICIA16|Bajo presión, Cuba anuncia un indulto masivo a presos políticos y afirma que no aceptara un ...
-DETALLE16|El régimen excarceló a una primera veintena de presos políticos de un total de 709 detenidos que prometió liberar antes de Navidad por mediación del Vaticano
+NOTICIA16|La China Suárez, embarazada: cuántos hijos tiene Mauro Icardi y de qué edades
+DETALLE16|La modelo y el delantero anunciaron que serán padres juntos por primera vez; cómo quedó la familia ensamblada
 FUENTE16|La Nacion
-NOTICIA17|Más prevención: los Bomberos Voluntarios de José Ignacio incorporan un nuevo camión cisterna
-DETALLE17|Llegó desde Alemania; la unidad, MAN 18.255 con motor de 250 caballos, será presentada este sábado; para recibirla, la brigada amplió sus instalaciones y construyó un espacio para resguardarla
+NOTICIA17|Qué se sabe de la salud de la mamá de la reina Máxima
+DETALLE17|María del Carmen Cerruti, de 82 años, recibió el alta médica tras una cirugía por una fractura de cadera; la monarca de los Países Bajos suspendió su agenda oficial
 FUENTE17|La Nacion
-NOTICIA18|Fuerte cruce entre diputados del kirchnerismo y Martín Menem en un homenaje: “Están exigiend...
-DETALLE18|La legisladora Adriana Serquis intentó realizar un homenaje a Roberto Salvarezza mientras había gritos y distracciones; cuando pidió silencio, Menem retrucó
-FUENTE18|La Nacion
-NOTICIA19|Quiénes son los hijos de La China Suárez y cuántos años tienen
-DETALLE19|La actriz y Mauro Icardi confirmaron que están en la dulce espera a través de un posteo de Instagram
-FUENTE19|La Nacion
-NOTICIA20|Diputados aprobó la reforma que suspende las PASO y establece la Ficha Limpia para los candi...
-DETALLE20|El proyecto del Gobierno fue avalado por 139 votos a favor, 113 en contra y una abstención; la iniciativa contempla el casillero de lista completa en la boleta única de papel; flexibiliza las restricciones de campaña y reduce el financiamiento público electoral
-FUENTE20|La Nacion
+NOTICIA18|Quiniela de la Provincia: resultado del sorteo de la Vespertina de hoy, miércoles 16 de dici...
+DETALLE18|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
+FUENTE18|Clarin
+NOTICIA19|Quiniela de Córdoba: resultado del sorteo de la Vespertina de hoy, miércoles 16 de diciembre
+DETALLE19|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE19|Clarin
+NOTICIA20|La economía de EE.UU. crecerá 3 % en 2026 "pese a la guerra en Irán", según el Tesoro
+DETALLE20|El crecimiento económico de EE.UU. alcanzará un 3 % anual este año, según el secretario del Tesoro, pese al conflicto con Irán. Destaca el consumo y la manufactura como motores clave.A pesar del alza del petróleo, los precios de la gasolina disminuyen, mientras la inflación es vista como un impacto pasajero. La guer...
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
