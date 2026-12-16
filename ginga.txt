@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17 C - Nublado - Viento 30 km/h O
-ACTUALIZADO|2026-12-16 03:01:19
+CLIMA|16.8 C - Nublado - Viento 30.8 km/h O
+ACTUALIZADO|2026-12-16 03:19:32
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Lula reprochó a Trump no haber reconocido su victoria en Brasil y calificó de “error polític...
-DETALLE1|
+NOTICIA1|Javier Milei y sus medidas, EN VIVO: el mandatario sostuvo que la Argentina “no necesita tom...
+DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Marco Rubio, tras liberación de presos políticos en Venezuela: “Mantenemos nuestro compromis...
-DETALLE2|Marco Rubio celebró la liberación de presos políticos en Venezuela y ratificó el apoyo de EE.UU. a la transición democrática y la recuperación económica.
+NOTICIA2|Caputo confirmó que analiza una recompra de deuda y que busca el respaldo de Estados Unidos
+DETALLE2|El ministro de Economía explicó que el Gobierno busca aprovechar el descuento al que cotizan los bonos argentinos; evitó precisar el monto de la eventual operación luego de su encuentro con Bessent
 FUENTE2|La Nacion
-NOTICIA3|La inflación se desaceleró a 1,5% en noviembre y cerrará el año en torno al 30%
-DETALLE3|Es la más baja desde mayo de 2025 y para encontrar un dato por debajo hay que remontarse a noviembre de 2017; los precios estacionales de los alimentos frenaron el índice general; el cierre de 2026 será similar al de 2025
+NOTICIA3|Ruido interno en la SIDE: un diputado de Karina Milei postergó el aval a la gestión de 2025 ...
+DETALLE3|Alineado con la hermana presidencial, Pareja resistió la presión de algunos legisladores para aprobar el balance anual del organismo; la oposición pidió citar a Auguadra tras el centenar de despidos
 FUENTE3|La Nacion
-NOTICIA4|Ferrari: el detrás de escena y el papel de Lewis Hamilton en la renuncia del jefe Fred Vasseur
-DETALLE4|Los sucesivos roces entre el inglés y Charles Leclerc y el manejo de la situación por el francés enfrentaron al heptacampeón con su mentor
+NOTICIA4|La norma que favorece a los inmigrantes y frena a jueces que ahora no pueden cerrar casos de...
+DETALLE4|Jueces de inmigración ya no pueden usar poderes generales para pausar o terminar casos de deportación. Qué cambia para quienes piden asilo o green card.
 FUENTE4|La Nacion
-NOTICIA5|Luz verde del FMI: pidió al Gobierno seguir sumando dólares a las reservas y darle flexibili...
-DETALLE5|El directorio del organismo aprobó la tercera revisión del acuerdo; hubo un waiver por el incumplimiento de la meta fiscal; pidió que las reformas redunden en más crecimiento empleo; reclamó además limitar intervenciones oficiales a “episodios de condiciones desordenadas en los mercados”
+NOTICIA5|Lula reprochó a Trump no haber reconocido su victoria en Brasil y calificó de “error polític...
+DETALLE5|“Es desagradable que Estados Unidos se haya convertido en receptor de los milicianos de la familia Bolsonaro”, advirtió el líder del PT
 FUENTE5|La Nacion
-NOTICIA6|Trump afirmó que establecería límites a la IA si China lo hace, pero otros líderes expresaro...
-DETALLE6|El presidente de Estados Unidos dijo que Washington podría aceptar medidas de control en la antesala de la cena con el presidente chino, Xi Jinping, al cierre de la cumbre del G20
+NOTICIA6|Noticias del DHS: el Uscis publicó una regla de validez del TPS hasta el 12 de febrero de 20...
+DETALLE6|EE.UU. le puso fin al amparo migratorio y prorrogó de forma automática ciertas tarjetas EAD vencidas, mientras corre el plazo de 60 días previo a la cancelación.
 FUENTE6|La Nacion
-NOTICIA7|Conclusiones del G20: la ansiedad por la IA, el regreso virtual de Putin y la diplomacia de ...
-DETALLE7|La reunión en Florida dejó al descubierto las diferencias entre Washington y Europa sobre los riesgos tecnológicos, los cuestionamientos de los líderes occidentales a Moscú y el protagonismo de los negocios del mandatario estadounidense
-FUENTE7|Infobae Mundo
-NOTICIA8|Javier Milei en la cumbre del G20, EN VIVO: el mandatario sostuvo que la Argentina “no neces...
-DETALLE8|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA7|Creyó que vivir en Miami sería más fácil, el golpe fue duro, pero dice que lo vale: “Congrat...
+DETALLE7|Eligieron vivir una aventura en el extranjero y cuentan por qué les costó adaptarse
+FUENTE7|La Nacion
+NOTICIA8|El último adiós en fotos. Luisa Miguens Bemberg fue despedida por familiares y amigos en Par...
+DETALLE8|El viernes 11 de diciembre, sus hijos, sus hermanos y una multitud de parientes y de amigos la despidieron en Parque Memorial
 FUENTE8|La Nacion
-NOTICIA9|Hay alerta amarilla por tormentas para este miércoles 16 de diciembre: las provincias afectadas
-DETALLE9|El Servicio Meteorológico Nacional informó que se esperan lluvias en varias provincias; en la Ciudad la máxima será de 30°C
+NOTICIA9|El mensaje del DHS antes de Navidad contra los migrantes con antecedentes penales: “Violenci...
+DETALLE9|El DHS lanzó un mensaje de Adviento contra migrantes con antecedentes penales a través de “Familias de Ángeles”, un proyecto que reúne testimonios de familiares
 FUENTE9|La Nacion
-NOTICIA10|El fulminante comentario de Germán Martitegui sobre sus compañeros del jurado de MasterChef ...
-DETALLE10|Todo fue producto de una polémica que puso de malhumor a varios de los participantes
+NOTICIA10|Marco Rubio, tras liberación de presos políticos en Venezuela: “Mantenemos nuestro compromis...
+DETALLE10|Marco Rubio celebró la liberación de presos políticos en Venezuela y ratificó el apoyo de EE.UU. a la transición democrática y la recuperación económica.
 FUENTE10|La Nacion
-NOTICIA11|Michael Douglas, a los 82 años, revela los oscuros secretos de su pasado: "Seguro que hay mu...
-DETALLE11|El actor publicó sus memorias, en las que aborda sus infidelidades, sus problemas con las adicciones y los momentos más difíciles de su historia familiar.
-FUENTE11|Clarin
-NOTICIA12|HWR pide a EE.UU. paralizar las deportaciones de haitianos por el "riesgo" para sus vidas
-DETALLE12|Human Rights Watch urge detener las deportaciones de haitianos desde EE.UU. debido a los riesgos de violencia y violaciones de derechos humanos que enfrentan al regresar.Deportados denuncian violencia, falta de recursos básicos y temor a bandas criminales en Haití. HRW solicita restablecer el TPS y apoyo consular pa...
-FUENTE12|Clarin
-NOTICIA13|El Gobierno promulgó la ley Joaquín para la seguridad en instituciones deportivas
-DETALLE13|Así lo dispuso el Poder Ejecutivo en el Boletín Oficial; la norma establece medidas de seguridad obligatorias para la instalación y el mantenimiento de equipamiento deportivo y recreativo en espacios públicos y privados
+NOTICIA11|La inflación se desaceleró a 1,5% en noviembre y cerrará el año en torno al 30%
+DETALLE11|Es la más baja desde mayo de 2025 y para encontrar un dato por debajo hay que remontarse a noviembre de 2017; los precios estacionales de los alimentos frenaron el índice general; el cierre de 2026 será similar al de 2025
+FUENTE11|La Nacion
+NOTICIA12|Ferrari: el detrás de escena y el papel de Lewis Hamilton en la renuncia del jefe Fred Vasseur
+DETALLE12|Los sucesivos roces entre el inglés y Charles Leclerc y el manejo de la situación por el francés enfrentaron al heptacampeón con su mentor
+FUENTE12|La Nacion
+NOTICIA13|Luz verde del FMI: pidió al Gobierno seguir sumando dólares a las reservas y darle flexibili...
+DETALLE13|El directorio del organismo aprobó la tercera revisión del acuerdo; hubo un waiver por el incumplimiento de la meta fiscal; pidió que las reformas redunden en más crecimiento empleo; reclamó además limitar intervenciones oficiales a “episodios de condiciones desordenadas en los mercados”
 FUENTE13|La Nacion
-NOTICIA14|¿Qué altura tienen las turbinas eólicas?: en EE. UU., donde Texas es líder en energía, la tu...
-DETALLE14|Más altas que la Estatua de la Libertad: cuánto miden las gigantescas turbinas eólicas que dominan el paisaje de Texas.
-FUENTE14|Clarin
-NOTICIA15|Operó desde Buenos Aires a un paciente en Córdoba: así fue la primera telecirugía robótica u...
-DETALLE15|Un reconocido cirujano internacional extirpó la próstata de un paciente con cáncer mediante un robot que controló a cientos de kilómetros de distancia; oportunidades y desafíos frente a esta tecnología
-FUENTE15|La Nacion
-NOTICIA16|Encontraron el cuerpo sin vida de Mathias Hoffman, un turista francés que llevaba 9 días des...
-DETALLE16|El rastro del joven de 22 años se había perdido durante una excursión en la Cordillera Blanca; sus restos fueron hallados en las inmediaciones de la laguna 513
+NOTICIA14|Trump afirmó que establecería límites a la IA si China lo hace, pero otros líderes expresaro...
+DETALLE14|El presidente de Estados Unidos dijo que Washington podría aceptar medidas de control en la antesala de la cena con el presidente chino, Xi Jinping, al cierre de la cumbre del G20
+FUENTE14|La Nacion
+NOTICIA15|Conclusiones del G20: la ansiedad por la IA, el regreso virtual de Putin y la diplomacia de ...
+DETALLE15|La reunión en Florida dejó al descubierto las diferencias entre Washington y Europa sobre los riesgos tecnológicos, los cuestionamientos de los líderes occidentales a Moscú y el protagonismo de los negocios del mandatario estadounidense
+FUENTE15|Infobae Mundo
+NOTICIA16|Hay alerta amarilla por tormentas para este miércoles 16 de diciembre: las provincias afectadas
+DETALLE16|El Servicio Meteorológico Nacional informó que se esperan lluvias en varias provincias; en la Ciudad la máxima será de 30°C
 FUENTE16|La Nacion
-NOTICIA17|Wembanyama toma el control en el 4to periodo y Spurs remontan para vencer 117-113 a Cavaliers
-DETALLE17|El conjunto texano se impuso 117-113 a los de Ohio, liderado por una destacada actuación de su joven estrella en el último cuarto.San Antonio rompió su mala racha ante Cleveland, que sigue en caída libre, con una nueva derrota en su propio estadio.
-FUENTE17|Clarin
-NOTICIA18|El tenso cruce entre Alemania y Rusia por la guerra en Ucrania que sacudió al G20
-DETALLE18|Lavrov prometió enviarle a Merz pruebas del supuesto nazismo del gobierno de Zelensky, mientras Moscú ironizó sobre su aislamiento internacional con fotos del canciller junto a la cúpula de Trump
-FUENTE18|La Nacion
-NOTICIA19|Una mujer le rayó el auto a su vecino porque estacionó en la puerta de su casa: el sorpresiv...
-DETALLE19|A pesar de que el vehiculo no tapaba la entrada de garage, la mujer que terminó detenida, tuvo un ataque de furia y atacó el auto con un manojo de llaves. Ocurrió en Rosario. El incidente fue filmado por Benito Espíndola, la víctima de la disputa doméstica: "El seguro me dijo que no me lo cubre".
+NOTICIA17|El fulminante comentario de Germán Martitegui sobre sus compañeros del jurado de MasterChef ...
+DETALLE17|Todo fue producto de una polémica que puso de malhumor a varios de los participantes
+FUENTE17|La Nacion
+NOTICIA18|Michael Douglas, a los 82 años, revela los oscuros secretos de su pasado: "Seguro que hay mu...
+DETALLE18|El actor publicó sus memorias, en las que aborda sus infidelidades, sus problemas con las adicciones y los momentos más difíciles de su historia familiar.
+FUENTE18|Clarin
+NOTICIA19|HWR pide a EE.UU. paralizar las deportaciones de haitianos por el "riesgo" para sus vidas
+DETALLE19|Human Rights Watch urge detener las deportaciones de haitianos desde EE.UU. debido a los riesgos de violencia y violaciones de derechos humanos que enfrentan al regresar.Deportados denuncian violencia, falta de recursos básicos y temor a bandas criminales en Haití. HRW solicita restablecer el TPS y apoyo consular pa...
 FUENTE19|Clarin
-NOTICIA20|El Gobierno promulgó la nueva ley de Discapacidad
-DETALLE20|El Poder Ejecutivo puso en marcha la Ley 27829, que establece nuevos requisitos para acceder a las pensiones no contributivas y garantiza su compatibilidad con el empleo formal bajo determinadas condiciones
+NOTICIA20|El Gobierno promulgó la ley Joaquín para la seguridad en instituciones deportivas
+DETALLE20|Así lo dispuso el Poder Ejecutivo en el Boletín Oficial; la norma establece medidas de seguridad obligatorias para la instalación y el mantenimiento de equipamiento deportivo y recreativo en espacios públicos y privados
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
