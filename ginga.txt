@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|22.9 C - Parcialmente nublado - Viento 34.8 km/h O
-ACTUALIZADO|2026-12-16 13:01:23
+CLIMA|23.6 C - Mayormente despejado - Viento 37.4 km/h O
+ACTUALIZADO|2026-12-16 13:34:26
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|PSG vs. Mamelodi Sundowns, en vivo: el minuto a minuto de la final de la Copa Intercontinental
 DETALLE1|Los parisinos y los sudafricanos definen el título en Qatar
 FUENTE1|La Nacion
-NOTICIA2|Las fotos del cumpleaños de Sarah Burlando, la hija de Barby Franco
-DETALLE2|La pequeña celebró su cumpleaños en el Palacio Sans Souci entre animadores, calesitas, un show de Panam y golosinas gigantes
-FUENTE2|La Nacion
-NOTICIA3|Fiesta Nacional del Chamame: cuándo y dónde toca gratis Teresa Parodi y Antonio Tarragó Ros
-DETALLE3|El espectáculo también contará con Exequiel Fernández y su conjunto; será el lanzamiento oficial de la 36ª Fiesta Nacional del Chamamé, que se realizará en Corrientes en enero de 2027
+NOTICIA2|Tragedia minera en India: hallaron otros 10 cuerpos tras la explosión de metano y se desvane...
+DETALLE2|Diez cuerpos hallados el miércoles elevaron a 18 los fallecidos en Chinakuri N° 3, Bengala Occidental. Aún 40 mineros permanecen sin localizar a 340 metros de profundidad, entre gases tóxicos y escombros
+FUENTE2|Infobae Mundo
+NOTICIA3|Sesión en Diputados, EN VIVO: la eliminación de las PASO, biocombustibles y la ley Malvinas ...
+DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Le robó el celular a un hombre desvanecido y lo escondió en una zapatilla, pero lo descubrieron
-DETALLE4|Ocurrió en Don Torcuato; los operadores de las cámaras de seguridad de Tigre lo detectaron y un patrullero lo interceptó
+NOTICIA4|Milei publicó un video hecho con IA donde conocidos periodistas le arrojan piedras
+DETALLE4|En el clip, el Presidente se muestra inmutable frente a distintas agresiones y construye un castillo medieval con las rocas que le tiran
 FUENTE4|La Nacion
-NOTICIA5|Este viernes llegan dos helicópteros Black Hawk comprados a los Estados Unidos y se espera u...
-DETALLE5|El ministerio de Defensa destacó su inminente llegada en redes sociales y Presti lo definió como “un paso más en la modernización” de la fuerza; en total, fueron adquiridos cuatro
+NOTICIA5|Omar “Caballo” Suárez denunció que un socio quiso matarlo y la Justicia ordenó restricciones...
+DETALLE5|El gremialista se enfrentó con Agustín Omar Meza en un hotel de Corrientes; les impusieron prohibiciones cruzadas de acercamiento y contacto
 FUENTE5|La Nacion
-NOTICIA6|Tres pasos para cuidar los pesos y las mejores inversiones para 2027
-DETALLE6|Desde planificar los gastos del verano hasta cómo diversificar los ahorros, los especialistas ofrecen distintas estrategias frente a un 2027 marcado por las elecciones
+NOTICIA6|El extesorero de la UOM declaró que Furlán recomendó a la empresa de la “vecina” de Cristina...
+DETALLE6|José Luis Ortiz aseguró que el exsecretario general del gremio “propuso a la empresa USEM asegurando sobre su confiabilidad e idoneidad”, también dijo que se ocultó la participación de Soledad Calle en esa firma
 FUENTE6|La Nacion
-NOTICIA7|Osvaldo Jaldo apura a la Corte Suprema para que defina antes de fin de año si puede ser reel...
-DETALLE7|La provincia contestó el amparo antes de que venza el plazo; ahora debe dictaminar el procurador Casal
+NOTICIA7|Avanza un frente de aire cálido y húmedo que traerá un marcado ascenso térmico, máximas supe...
+DETALLE7|El calor se intensificará antes del avance de un frente frío, con valores cercanos a los 40°C en sectores del NOA y Cuyo; la franja central tendrá precipitaciones abundantes y el AMBA espera su tarde más calurosa el jueves
 FUENTE7|La Nacion
-NOTICIA8|Arabia Saudita interceptó un misil de crucero lanzado por los hutíes
-DETALLE8|En las últimas semanas, los hutíes han atacado instalaciones clave en el reino, incluyendo infraestructuras de petróleo y gas, así como una base militar donde murieron al menos cuatro oficiales de la marina siria
-FUENTE8|Infobae Mundo
-NOTICIA9|Sesión en Diputados, EN VIVO: la eliminación de las PASO, biocombustibles y la ley Malvinas ...
-DETALLE9|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA8|Daniel López Rosetti enumeró cuánto hay que caminar por semana para mejorar la salud mental
+DETALLE8|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+FUENTE8|La Nacion
+NOTICIA9|Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud
+DETALLE9|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
 FUENTE9|La Nacion
-NOTICIA10|Zelensky pidió más armas defensivas y advirtió que Rusia buscará quebrar la resistencia ucra...
-DETALLE10|Tras reunirse con Emmanuel Macron en París, el presidente denunció una intensificación de los ataques de Moscú contra civiles y aseguró que el objetivo del Kremlin es someter al país
-FUENTE10|Infobae Mundo
-NOTICIA11|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE11|La divisa opera a $1650 para la venta en el Banco Nación; en tanto, el dólar blue se ubica en los $1695 para la misma operación
+NOTICIA10|La reflexión de Marian Rojas Estapé, psiquiatra, sobre cómo mejorar los vínculos
+DETALLE10|La especialista advirtió sobre las consecuencias de vivir acelerados y consumir contenidos sin detenerse a reflexionar; además, señaló que el desarrollo exterior de la sociedad no estuvo acompañado por una mayor atención a las emociones
+FUENTE10|La Nacion
+NOTICIA11|Qué podemos aprender de El Principito sobre el manejo de las emociones
+DETALLE11|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE11|La Nacion
-NOTICIA12|Witkoff y Kushner hablaron tras el megacanje de prisioneros Rusia-Ucrania: “Construye confia...
-DETALLE12|Los enviados de Donald Trump presenciaron la llegada de los autobuses con prisioneros de ambas partes en Bielorrusia. Reclamaron “más compromiso” de Moscú y Kiev para evitar que nuevas olas de jóvenes vayan al frente
+NOTICIA12|Una comida terminó en tragedia en Kenia: cinco muertos y 23 hospitalizados tras consumir car...
+DETALLE12|Los equipos sanitarios recorren las comunidades cercanas al río Sabaki para detectar nuevos casos, después de que más de mil vecinos ingirieran una carcasa con la bacteria y 156 desarrollaran síntomas compatibles
 FUENTE12|Infobae Mundo
-NOTICIA13|Israel reconoció que atacó por error un puesto de la ONU en Siria y anunció una investigación
-DETALLE13|El proyectil de artillería impactó en una instalación de Naciones Unidas en la zona de amortiguación bajo control israelí; medios locales informaron que hubo dos muertos y al menos 15 heridos
+NOTICIA13|El Sheriff de California que apoya al ICE, pero pidió limitar operativos tras un enfrentamie...
+DETALLE13|El Sheriff de California que apoya al ICE, pero pidió limitar operativos tras un enfrentamiento en las puertas de una prisión.
 FUENTE13|La Nacion
-NOTICIA14|Ritondo habló antes del debate por la suspensión de las PASO: “El número está finito”
-DETALLE14|El presidente del bloque de Pro en Diputados admitió que el apoyo al proyecto oficialista “no es tan holgado como otras veces”
+NOTICIA14|Qué rol cumplió en el homicidio de Ramiro el adolescente que se entregó en la fiscalía
+DETALLE14|Tiene 16 años años y se negó a declarar cuando fue indagado; continúa la búsqueda de los otros dos sospechosos
 FUENTE14|La Nacion
-NOTICIA15|Thomas Noguchi, el médico que estudió las muertes más mediáticas de Estados Unidos
-DETALLE15|Entre sus casos más reconocidos estuvo Marilyn Monroe, Sharon Tate, Robert F. Kennedy y Natalie Wood; su carrera estuvo marcada por un ascenso meteórico, el afán de ganar notoriedad y la brusca caída a causa de sus ruedas de prensa
+NOTICIA15|Mientras Mariana Fabbiani desembarca en el prime time de elnueve siguen las dudas sobre el f...
+DETALLE15|La venta de Mandarina al Grupo Octubre produce traslados, reacomodamientos y algo de incertidumbre
 FUENTE15|La Nacion
-NOTICIA16|Crearon un microscopio con IA que promete acelerar los diagnósticos de biopsias
-DETALLE16|Desarrollado por la startup IMTERA, el sistema combina óptica y algoritmos para hacer que las biopsias se puedan realizar de manera más rápida y económica que el método tradicional
+NOTICIA16|Las fotos del cumpleaños de Sarah Burlando, la hija de Barby Franco
+DETALLE16|La pequeña celebró su cumpleaños en el Palacio Sans Souci entre animadores, calesitas, un show de Panam y golosinas gigantes
 FUENTE16|La Nacion
-NOTICIA17|Cita del día, Pedro Lyra, ingeniero civil: “El límite real para construir los edificios más ...
-DETALLE17|En plena carrera por alcanzar nuevas alturas, la construcción de rascacielos plantea grandes desafíos para la ingeniería y la arquitectura
+NOTICIA17|En qué canal pasan PSG vs. Mamelodi Sundowns por la Copa Intercontinental hoy
+DETALLE17|El encuentro entre franceses y sudafricanos se disputa este miércoles a las 13 (horario argentino) en el estadio Ahmed bin Ali de Qatar, con arbitraje del salvadoreño Iván Barton
 FUENTE17|La Nacion
-NOTICIA18|Polémica en Francia: la ultraderecha asistirá al homenaje a una sobreviviente de Auschwitz p...
-DETALLE18|La familia de Ginette Kolinka, fallecida a los 101 años, había pedido que Reunión Nacional no participara de la ceremonia; Macron llamó a sus dirigentes a actuar con “decencia y dignidad”
+NOTICIA18|Milei extiende su estadía en Miami sin una agenda de alto nivel y se mantiene la expectativa...
+DETALLE18|El Presidente sigue alojado en el predio que es propiedad de su par norteamericano; podrían coincidir mañana en el Americas Business Forum
 FUENTE18|La Nacion
-NOTICIA19|Qué se sabe del brote de sarampión en Neuquén: tres casos, seguimiento de 400 personas y ale...
-DETALLE19|Las autoridades sanitarias mantienen el seguimiento de contactos y refuerzan las medidas de prevención para evitar nuevas infecciones
+NOTICIA19|Mirtha Legrand fue homenajeada con la Cruz de Oficial de la Orden de Isabel la Católica
+DETALLE19|La conductora recibió la distinción en la Embajada de España en Buenos Aires, rodeada de sus íntimos; en 2022 había sido condecorada con la Orden Nacional de la Legión de Honor francesa
 FUENTE19|La Nacion
-NOTICIA20|Mirtha Legrand es homenajeada con la Cruz de Oficial de la Orden de Isabel la Católica
-DETALLE20|La conductora recibe la distinción en la Embajada de España en Buenos Aires, rodeada de sus íntimos; en 2022 había sido condecorada con la Orden Nacional de la Legión de Honor francesa
-FUENTE20|La Nacion
+NOTICIA20|Cuba asegura que no aceptará "tutelaje" de EEUU como condición para diálogo por cerco energé...
+DETALLE20|Cuba rechaza la supervisión estadounidense en su economía como condición para dialogar sobre el bloqueo energético impuesto por Trump. La isla enfrenta graves dificultades debido a estas restricciones, con apagones prolongados y desabastecimientos.El vicecanciller Fernández de Cossío afirmó que no hay conversaciones...
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
