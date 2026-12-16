@@ -1,44 +1,44 @@
 CANAL|CoradirLab TV
-CLIMA|15.9 C - Despejado - Viento 37.7 km/h O
-ACTUALIZADO|2026-12-16 07:01:19
+CLIMA|16.1 C - Despejado - Viento 37.1 km/h O
+ACTUALIZADO|2026-12-16 07:19:01
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|“Una bomba para la paleontología”: científicos argentinos hallan el ejemplar más completo de...
-DETALLE1|Cazador nocturno y veloz corredor, Lewisuchus admixtus vivió hace 236 millones de años; el descubrimiento, ocurrido en La Rioja, se anuncia hoy en Nature Ecology and Evolution
-FUENTE1|La Nacion
-NOTICIA2|Murieron 150 cerdos tras un incendio y las pérdidas son millonarias
-DETALLE2|El fuego destruyó la sala de maternidad de una granja porcina en el norte de Santa Fe; fue durante un temporal
+NOTICIA1|Witkoff y Kushner llegaron a Bielorrusia para supervisar el canje de prisioneros entre Rusia...
+DETALLE1|Tras la primera fase del martes, con 500 prisioneros liberados por bando, el acuerdo alcanzará a 3.404 militares. La misión de los enviados de Trump coincide con un ataque ruso con misiles balísticos contra Kiev, que dejó al menos siete muertos y 12 heridos
+FUENTE1|Infobae Mundo
+NOTICIA2|Javier Milei y sus medidas, EN VIVO: el mandatario sostuvo que la Argentina “no necesita tom...
+DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|El CEO de Nvidia, Jensen Huang, admitió ante el Congreso de EE.UU. más relaciones extramatri...
-DETALLE3|El testimonio de Jensen Huang ante legisladores estadounidenses volvió a poner bajo escrutinio sus vínculos personales con mujeres de otros países y las posibles implicancias para la seguridad nacional
+NOTICIA3|Murieron 150 cerdos tras un incendio y las pérdidas son millonarias
+DETALLE3|El fuego destruyó la sala de maternidad de una granja porcina en el norte de Santa Fe; fue durante un temporal
 FUENTE3|La Nacion
-NOTICIA4|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE4|Ayer la divisa cotizó a $1650 para la venta en el Banco Nación; en tanto, el dólar blue se ubicó en los $1705 para la misma operación
+NOTICIA4|“Una bomba para la paleontología”: científicos argentinos hallan el ejemplar más completo de...
+DETALLE4|Cazador nocturno y veloz corredor, Lewisuchus admixtus vivió hace 236 millones de años; el descubrimiento, ocurrido en La Rioja, se anuncia hoy en Nature Ecology and Evolution
 FUENTE4|La Nacion
-NOTICIA5|Antonela Roccuzzo compartió un video “bien argento” en las redes y dio indicios de que ya es...
-DETALLE5|La influencer y empresaria compartió un clásico porteño y revolucionó a sus seguidores; la gran pregunta es si ya está en Buenos Aires junto a Messi para presenciar el casamiento de Tini Stoessel y Rodrigo De Paul; descubrí los detalles
+NOTICIA5|El CEO de Nvidia, Jensen Huang, admitió ante el Congreso de EE.UU. más relaciones extramatri...
+DETALLE5|El testimonio de Jensen Huang ante legisladores estadounidenses volvió a poner bajo escrutinio sus vínculos personales con mujeres de otros países y las posibles implicancias para la seguridad nacional
 FUENTE5|La Nacion
-NOTICIA6|Maru Botana saludó a su hijo Matías por su cumpleaños y sorprendió al mostrar cómo está hoy
-DETALLE6|El joven celebró sus 23 años y su madre le dedicó un conmovedor posteo en Instagram que incluyó imágenes que evidenciaron el paso del tiempo
+NOTICIA6|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE6|Ayer la divisa cotizó a $1650 para la venta en el Banco Nación; en tanto, el dólar blue se ubicó en los $1705 para la misma operación
 FUENTE6|La Nacion
-NOTICIA7|Dick Van Dyke, a los 101 años: “Creo que la gente nace con una perspectiva determinada y ent...
-DETALLE7|El artista celebró en su casa de Malibú otro año más de vida; qué enseñanza dejó a lo largo de sus entrevistas acerca de su secreto para la longevidad; descubrí los detalles
+NOTICIA7|Antonela Roccuzzo compartió un video “bien argento” en las redes y dio indicios de que ya es...
+DETALLE7|La influencer y empresaria compartió un clásico porteño y revolucionó a sus seguidores; la gran pregunta es si ya está en Buenos Aires junto a Messi para presenciar el casamiento de Tini Stoessel y Rodrigo De Paul; descubrí los detalles
 FUENTE7|La Nacion
-NOTICIA8|Bandejas amarillas: qué significa ese color a la hora de elegir la mejor carne
-DETALLE8|La elección del color en los envases responde a estrategias de marketing; no existen reglas universales que garanticen la calidad del producto por su tonalidad
+NOTICIA8|Maru Botana saludó a su hijo Matías por su cumpleaños y sorprendió al mostrar cómo está hoy
+DETALLE8|El joven celebró sus 23 años y su madre le dedicó un conmovedor posteo en Instagram que incluyó imágenes que evidenciaron el paso del tiempo
 FUENTE8|La Nacion
-NOTICIA9|Javier Milei y sus medidas, EN VIVO: el mandatario sostuvo que la Argentina “no necesita tom...
-DETALLE9|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA9|Dick Van Dyke, a los 101 años: “Creo que la gente nace con una perspectiva determinada y ent...
+DETALLE9|El artista celebró en su casa de Malibú otro año más de vida; qué enseñanza dejó a lo largo de sus entrevistas acerca de su secreto para la longevidad; descubrí los detalles
 FUENTE9|La Nacion
-NOTICIA10|IRS: qué deben revisar los contribuyentes de Estados Unidos antes de presentar sus impuestos...
-DETALLE10|La próxima temporada permitirá declarar los ingresos y beneficios de 2026.Reunir comprobantes ahora puede evitar errores cuando se acerque la fecha límite.
-FUENTE10|Clarin
-NOTICIA11|Medicaid en Nebraska: legisladores piden revisar los recortes previstos para enero de 2027
-DETALLE11|El gobierno estatal asegura que las medidas son para enfrentar el déficit que causan los programas de salud.Un grupo de senadores exige realizar una sesión extraordinaria para tratar el tema.
+NOTICIA10|Bandejas amarillas: qué significa ese color a la hora de elegir la mejor carne
+DETALLE10|La elección del color en los envases responde a estrategias de marketing; no existen reglas universales que garanticen la calidad del producto por su tonalidad
+FUENTE10|La Nacion
+NOTICIA11|IRS: qué deben revisar los contribuyentes de Estados Unidos antes de presentar sus impuestos...
+DETALLE11|La próxima temporada permitirá declarar los ingresos y beneficios de 2026.Reunir comprobantes ahora puede evitar errores cuando se acerque la fecha límite.
 FUENTE11|Clarin
-NOTICIA12|Witkoff y Kushner llegaron a Bielorrusia para supervisar el canje de prisioneros entre Rusia...
-DETALLE12|Tras la primera fase del martes, con 500 prisioneros liberados por bando, el acuerdo alcanzará a 3.404 militares. La misión de los enviados de Trump coincide con un ataque ruso con misiles balísticos contra Kiev, que dejó al menos siete muertos y 12 heridos
-FUENTE12|Infobae Mundo
+NOTICIA12|Medicaid en Nebraska: legisladores piden revisar los recortes previstos para enero de 2027
+DETALLE12|El gobierno estatal asegura que las medidas son para enfrentar el déficit que causan los programas de salud.Un grupo de senadores exige realizar una sesión extraordinaria para tratar el tema.
+FUENTE12|Clarin
 NOTICIA13|De profesora de yoga y practicante de ocultismo a devota de Jesús: "Yo quería convertirme en...
 DETALLE13|La española se abrazó a la Biblia luego de un ritual en el que le exigieron algo que no quiso hacer.Sus padres llamaron Izanami en honor a la diosa japonesa de la muerte.
 FUENTE13|Clarin
