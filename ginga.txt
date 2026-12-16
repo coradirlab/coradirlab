@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.3 C - Despejado - Viento 35.3 km/h O
-ACTUALIZADO|2026-12-16 06:24:04
+CLIMA|15.9 C - Despejado - Viento 37.7 km/h O
+ACTUALIZADO|2026-12-16 07:01:19
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Sylvester Stallone donó 200.000 dólares a una fundación médica sensibilizado por una difícil...
-DETALLE1|El actor canalizó su angustia personal tras la cirugía de Sophia en un compromiso solidario duradero; la fundación que respaldó continúa su labor médica
+NOTICIA1|“Una bomba para la paleontología”: científicos argentinos hallan el ejemplar más completo de...
+DETALLE1|Cazador nocturno y veloz corredor, Lewisuchus admixtus vivió hace 236 millones de años; el descubrimiento, ocurrido en La Rioja, se anuncia hoy en Nature Ecology and Evolution
 FUENTE1|La Nacion
-NOTICIA2|Revisó las cámaras de su casa tras dormirse y descubrió una doble traición
-DETALLE2|La dueña descansó tras un encuentro social, mientras su pareja y su mejor amiga le fallaron de un modo impensado
+NOTICIA2|Murieron 150 cerdos tras un incendio y las pérdidas son millonarias
+DETALLE2|El fuego destruyó la sala de maternidad de una granja porcina en el norte de Santa Fe; fue durante un temporal
 FUENTE2|La Nacion
-NOTICIA3|Tres ideas de snacks navideños para sorprender a todos en la mesa dulce del 24 de diciembre
-DETALLE3|Sorprendé a tu familia con estas opciones típicas de Navidad con ingredientes accesibles y a buen precio; ¡poné manos a la obra!
+NOTICIA3|El CEO de Nvidia, Jensen Huang, admitió ante el Congreso de EE.UU. más relaciones extramatri...
+DETALLE3|El testimonio de Jensen Huang ante legisladores estadounidenses volvió a poner bajo escrutinio sus vínculos personales con mujeres de otros países y las posibles implicancias para la seguridad nacional
 FUENTE3|La Nacion
-NOTICIA4|Sabrina Rojas reveló el duro momento que atravesó tras su separación de Luciano Castro: “Sen...
-DETALLE4|La conductora recordó cómo le impactó su ruptura con el actor, explicó que su mayor angustia fue la caída del proyecto familiar y contó cómo atravesó los primeros días a solas en su casa
+NOTICIA4|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE4|Ayer la divisa cotizó a $1650 para la venta en el Banco Nación; en tanto, el dólar blue se ubicó en los $1705 para la misma operación
 FUENTE4|La Nacion
-NOTICIA5|Un astronauta corrió y completó una maratón en el espacio: “El ejercicio es igual de importa...
-DETALLE5|Anil Menon recorrió 42 kilómetros a bordo de la Estación Espacial Internacional; el médico de la NASA destacó el rol vital de la actividad física para la salud de la tripulación en misiones de larga duración
+NOTICIA5|Antonela Roccuzzo compartió un video “bien argento” en las redes y dio indicios de que ya es...
+DETALLE5|La influencer y empresaria compartió un clásico porteño y revolucionó a sus seguidores; la gran pregunta es si ya está en Buenos Aires junto a Messi para presenciar el casamiento de Tini Stoessel y Rodrigo De Paul; descubrí los detalles
 FUENTE5|La Nacion
-NOTICIA6|Witkoff y Kushner llegaron a Bielorrusia para supervisar el canje de prisioneros entre Rusia...
-DETALLE6|Tras la primera fase del martes, con 500 prisioneros liberados por bando, el acuerdo alcanzará a 3.404 militares. La misión de los enviados de Trump coincide con un ataque ruso con misiles balísticos contra Kiev, que dejó al menos siete muertos y 12 heridos
-FUENTE6|Infobae Mundo
-NOTICIA7|Trump recibió a Xi Jinping en la cena en Mar-a-Lago con una canción de Carlos Gardel
-DETALLE7|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA6|Maru Botana saludó a su hijo Matías por su cumpleaños y sorprendió al mostrar cómo está hoy
+DETALLE6|El joven celebró sus 23 años y su madre le dedicó un conmovedor posteo en Instagram que incluyó imágenes que evidenciaron el paso del tiempo
+FUENTE6|La Nacion
+NOTICIA7|Dick Van Dyke, a los 101 años: “Creo que la gente nace con una perspectiva determinada y ent...
+DETALLE7|El artista celebró en su casa de Malibú otro año más de vida; qué enseñanza dejó a lo largo de sus entrevistas acerca de su secreto para la longevidad; descubrí los detalles
 FUENTE7|La Nacion
-NOTICIA8|Donald Trump y Xi Jinping escucharon “Por una cabeza” de Carlos Gardel en la cena del G20 en...
-DETALLE8|El presidente de Estados Unidos y su par chino ingresaron a la recepción y se detuvieron a escuchar uno de los tangos más emblemáticos del país durante su caminata al ágape con Milei como testigo
+NOTICIA8|Bandejas amarillas: qué significa ese color a la hora de elegir la mejor carne
+DETALLE8|La elección del color en los envases responde a estrategias de marketing; no existen reglas universales que garanticen la calidad del producto por su tonalidad
 FUENTE8|La Nacion
 NOTICIA9|Javier Milei y sus medidas, EN VIVO: el mandatario sostuvo que la Argentina “no necesita tom...
 DETALLE9|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE9|La Nacion
-NOTICIA10|Regina Otero, centenaria de 109 años: “No sé cuál es el secreto de vivir tanto, pero creo qu...
-DETALLE10|Regina Otero, de 109 años, comparte su historia de longevidad tras ser reconocida como la persona más longeva de su centro y reflexiona sobre los hábitos que marcaron su vida
-FUENTE10|La Nacion
-NOTICIA11|Depósitos, prendas y rescates: el circuito del oro usado por un narco preso para lavar diner...
-DETALLE11|Una investigación federal y provincial sobre la Banda de Los Menores describe cómo un familiar de la pareja de Luis Lobos empeñaba las joyas del líder narco detenido; los fiscales pidieron bloquear cajas de seguridad y piezas en garantía en el Banco Municipal de Rosario
-FUENTE11|La Nacion
-NOTICIA12|Jaclyn Smith: dos traiciones, un final inesperado y el amor que llegó cuando menos lo esperaba
-DETALLE12|La estrella de Los ángeles de Charlie atravesó tres divorcios antes de que un encuentro fortuito en un hospital la acercara a Brad Allen, un cirujano con quien lleva 29 de casada
-FUENTE12|La Nacion
-NOTICIA13|Lugares no tan comunes
-DETALLE13|
-FUENTE13|La Nacion
-NOTICIA14|Concierto de estrellas
-DETALLE14|
+NOTICIA10|IRS: qué deben revisar los contribuyentes de Estados Unidos antes de presentar sus impuestos...
+DETALLE10|La próxima temporada permitirá declarar los ingresos y beneficios de 2026.Reunir comprobantes ahora puede evitar errores cuando se acerque la fecha límite.
+FUENTE10|Clarin
+NOTICIA11|Medicaid en Nebraska: legisladores piden revisar los recortes previstos para enero de 2027
+DETALLE11|El gobierno estatal asegura que las medidas son para enfrentar el déficit que causan los programas de salud.Un grupo de senadores exige realizar una sesión extraordinaria para tratar el tema.
+FUENTE11|Clarin
+NOTICIA12|Witkoff y Kushner llegaron a Bielorrusia para supervisar el canje de prisioneros entre Rusia...
+DETALLE12|Tras la primera fase del martes, con 500 prisioneros liberados por bando, el acuerdo alcanzará a 3.404 militares. La misión de los enviados de Trump coincide con un ataque ruso con misiles balísticos contra Kiev, que dejó al menos siete muertos y 12 heridos
+FUENTE12|Infobae Mundo
+NOTICIA13|De profesora de yoga y practicante de ocultismo a devota de Jesús: "Yo quería convertirme en...
+DETALLE13|La española se abrazó a la Biblia luego de un ritual en el que le exigieron algo que no quiso hacer.Sus padres llamaron Izanami en honor a la diosa japonesa de la muerte.
+FUENTE13|Clarin
+NOTICIA14|Por qué cuesta tanto hacer y conservar amigos en la adultez: las seis claves recomendadas po...
+DETALLE14|Investigadores en relaciones humanas explican cómo las rutinas, la falta de tiempo y la comunicación digital impactan en los vínculos después de los 30, y qué hábitos ayudan a sostenerlos
 FUENTE14|La Nacion
-NOTICIA15|Íconos
-DETALLE15|
+NOTICIA15|Se buscan voluntarios para vivir gratis en Córdoba a cambio de 30 horas de trabajo semanales...
+DETALLE15|El establecimiento cordobés abrió una convocatoria para viajeros interesados en tareas de mantenimiento y limpieza; la propuesta ofrece alojamiento y beneficios para sus voluntarios
 FUENTE15|La Nacion
-NOTICIA16|Causa por la quinta de Pilar: la Justicia citó a indagatoria a los presuntos testaferros de ...
-DETALLE16|Son el monotributista Luciano Pantano y su madre jubilada, Ana Lucía Conte, dueños formales de la quinta de Pilar; fueron citados por el juez federal Daniel Rafecas, que también convocó al hermano del tesorero de la AFA
+NOTICIA16|Sylvester Stallone donó 200.000 dólares a una fundación médica sensibilizado por una difícil...
+DETALLE16|El actor canalizó su angustia personal tras la cirugía de Sophia en un compromiso solidario duradero; la fundación que respaldó continúa su labor médica
 FUENTE16|La Nacion
-NOTICIA17|Adriana Aguirre: su “misión en la Tierra”, la foto que le cambió la vida y el amor de su vid...
-DETALLE17|La actriz es una de las diez protagonistas de Fondo de olla, de José María Muscari, que se estrena en enero
+NOTICIA17|Revisó las cámaras de su casa tras dormirse y descubrió una doble traición
+DETALLE17|La dueña descansó tras un encuentro social, mientras su pareja y su mejor amiga le fallaron de un modo impensado
 FUENTE17|La Nacion
-NOTICIA18|Alemania prohíbe la donación de órganos tras un paro cardíaco: las razones detrás de una nor...
-DETALLE18|Mientras países como España o Francia multiplican sus cifras de trasplantes gracias a este procedimiento, el sistema germano se ubica entre los últimos lugares de Europa en donantes por habitante
-FUENTE18|Infobae Mundo
-NOTICIA19|Así es la torre gótica de 56 metros en Alemania que supera la inclinación de Pisa y cada año...
-DETALLE19|La Oberkirche de Bad Frankenhausen, en Turingia, fue construida en 1382 sobre fundamentos románicos. La estructura estuvo a punto de ser demolida en 2011 por razones de seguridad, pero la municipalidad decidió comprar el predio y desarrollar una obra de estabilización
-FUENTE19|Infobae Mundo
-NOTICIA20|Superaron el cáncer y a los 63, 73 y 74 años, tres amigos cruzarán el país en bicicleta
-DETALLE20|Julio Galera, Tomás Caino y Pedro Basilio Pacheco eligieron la Ruta 40 para atravesar el país; los tramos que más les preocupan están en Santa Cruz y Chubut, donde los esperan el viento, los caminos de piedra y largas distancias sin tener a quién acudir
+NOTICIA18|Tres ideas de snacks navideños para sorprender a todos en la mesa dulce del 24 de diciembre
+DETALLE18|Sorprendé a tu familia con estas opciones típicas de Navidad con ingredientes accesibles y a buen precio; ¡poné manos a la obra!
+FUENTE18|La Nacion
+NOTICIA19|Sabrina Rojas reveló el duro momento que atravesó tras su separación de Luciano Castro: “Sen...
+DETALLE19|La conductora recordó cómo le impactó su ruptura con el actor, explicó que su mayor angustia fue la caída del proyecto familiar y contó cómo atravesó los primeros días a solas en su casa
+FUENTE19|La Nacion
+NOTICIA20|Un astronauta corrió y completó una maratón en el espacio: “El ejercicio es igual de importa...
+DETALLE20|Anil Menon recorrió 42 kilómetros a bordo de la Estación Espacial Internacional; el médico de la NASA destacó el rol vital de la actividad física para la salud de la tripulación en misiones de larga duración
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
