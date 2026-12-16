@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.5 C - Nublado - Viento 30 km/h O
-ACTUALIZADO|2026-12-16 02:36:37
+CLIMA|17 C - Nublado - Viento 30 km/h O
+ACTUALIZADO|2026-12-16 03:01:19
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei en la cumbre del G20, EN VIVO: el mandatario sostuvo que la Argentina “no neces...
-DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Lula reprochó a Trump no haber reconocido su victoria en Brasil y calificó de “error polític...
+DETALLE1|
 FUENTE1|La Nacion
-NOTICIA2|Hay alerta amarilla por tormentas para este miércoles 16 de diciembre: las provincias afectadas
-DETALLE2|El Servicio Meteorológico Nacional informó que se esperan lluvias en varias provincias; en la Ciudad la máxima será de 30°C
+NOTICIA2|Marco Rubio, tras liberación de presos políticos en Venezuela: “Mantenemos nuestro compromis...
+DETALLE2|Marco Rubio celebró la liberación de presos políticos en Venezuela y ratificó el apoyo de EE.UU. a la transición democrática y la recuperación económica.
 FUENTE2|La Nacion
-NOTICIA3|El fulminante comentario de Germán Martitegui sobre sus compañeros del jurado de MasterChef ...
-DETALLE3|Todo fue producto de una polémica que puso de malhumor a varios de los participantes
+NOTICIA3|La inflación se desaceleró a 1,5% en noviembre y cerrará el año en torno al 30%
+DETALLE3|Es la más baja desde mayo de 2025 y para encontrar un dato por debajo hay que remontarse a noviembre de 2017; los precios estacionales de los alimentos frenaron el índice general; el cierre de 2026 será similar al de 2025
 FUENTE3|La Nacion
-NOTICIA4|El Gobierno promulgó la ley Joaquín para la seguridad en instituciones deportivas
-DETALLE4|Así lo dispuso el Poder Ejecutivo en el Boletín Oficial; la norma establece medidas de seguridad obligatorias para la instalación y el mantenimiento de equipamiento deportivo y recreativo en espacios públicos y privados
+NOTICIA4|Ferrari: el detrás de escena y el papel de Lewis Hamilton en la renuncia del jefe Fred Vasseur
+DETALLE4|Los sucesivos roces entre el inglés y Charles Leclerc y el manejo de la situación por el francés enfrentaron al heptacampeón con su mentor
 FUENTE4|La Nacion
-NOTICIA5|Operó desde Buenos Aires a un paciente en Córdoba: así fue la primera telecirugía robótica u...
-DETALLE5|Un reconocido cirujano internacional extirpó la próstata de un paciente con cáncer mediante un robot que controló a cientos de kilómetros de distancia; oportunidades y desafíos frente a esta tecnología
+NOTICIA5|Luz verde del FMI: pidió al Gobierno seguir sumando dólares a las reservas y darle flexibili...
+DETALLE5|El directorio del organismo aprobó la tercera revisión del acuerdo; hubo un waiver por el incumplimiento de la meta fiscal; pidió que las reformas redunden en más crecimiento empleo; reclamó además limitar intervenciones oficiales a “episodios de condiciones desordenadas en los mercados”
 FUENTE5|La Nacion
-NOTICIA6|Encontraron el cuerpo sin vida de Mathias Hoffman, un turista francés que llevaba 9 días des...
-DETALLE6|El rastro del joven de 22 años se había perdido durante una excursión en la Cordillera Blanca; sus restos fueron hallados en las inmediaciones de la laguna 513
+NOTICIA6|Trump afirmó que establecería límites a la IA si China lo hace, pero otros líderes expresaro...
+DETALLE6|El presidente de Estados Unidos dijo que Washington podría aceptar medidas de control en la antesala de la cena con el presidente chino, Xi Jinping, al cierre de la cumbre del G20
 FUENTE6|La Nacion
-NOTICIA7|Wembanyama toma el control en el 4to periodo y Spurs remontan para vencer 117-113 a Cavaliers
-DETALLE7|El conjunto texano se impuso 117-113 a los de Ohio, liderado por una destacada actuación de su joven estrella en el último cuarto.San Antonio rompió su mala racha ante Cleveland, que sigue en caída libre, con una nueva derrota en su propio estadio.
-FUENTE7|Clarin
-NOTICIA8|El tenso cruce entre Alemania y Rusia por la guerra en Ucrania que sacudió al G20
-DETALLE8|Lavrov prometió enviarle a Merz pruebas del supuesto nazismo del gobierno de Zelensky, mientras Moscú ironizó sobre su aislamiento internacional con fotos del canciller junto a la cúpula de Trump
+NOTICIA7|Conclusiones del G20: la ansiedad por la IA, el regreso virtual de Putin y la diplomacia de ...
+DETALLE7|La reunión en Florida dejó al descubierto las diferencias entre Washington y Europa sobre los riesgos tecnológicos, los cuestionamientos de los líderes occidentales a Moscú y el protagonismo de los negocios del mandatario estadounidense
+FUENTE7|Infobae Mundo
+NOTICIA8|Javier Milei en la cumbre del G20, EN VIVO: el mandatario sostuvo que la Argentina “no neces...
+DETALLE8|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE8|La Nacion
-NOTICIA9|Una mujer le rayó el auto a su vecino porque estacionó en la puerta de su casa: el sorpresiv...
-DETALLE9|A pesar de que el vehiculo no tapaba la entrada de garage, la mujer que terminó detenida, tuvo un ataque de furia y atacó el auto con un manojo de llaves. Ocurrió en Rosario. El incidente fue filmado por Benito Espíndola, la víctima de la disputa doméstica: "El seguro me dijo que no me lo cubre".
-FUENTE9|Clarin
-NOTICIA10|El Gobierno promulgó la nueva ley de Discapacidad
-DETALLE10|El Poder Ejecutivo puso en marcha la Ley 27829, que establece nuevos requisitos para acceder a las pensiones no contributivas y garantiza su compatibilidad con el empleo formal bajo determinadas condiciones
+NOTICIA9|Hay alerta amarilla por tormentas para este miércoles 16 de diciembre: las provincias afectadas
+DETALLE9|El Servicio Meteorológico Nacional informó que se esperan lluvias en varias provincias; en la Ciudad la máxima será de 30°C
+FUENTE9|La Nacion
+NOTICIA10|El fulminante comentario de Germán Martitegui sobre sus compañeros del jurado de MasterChef ...
+DETALLE10|Todo fue producto de una polémica que puso de malhumor a varios de los participantes
 FUENTE10|La Nacion
-NOTICIA11|Elisa Milan, fundadora de The Empanada Lady en Baltimore, sobre cómo empezó tras perder su e...
-DETALLE11|Le quedaban apenas dos semanas para conseguir el dinero del alquiler y acababa de perder su trabajo.La respuesta apareció en una receta que había aprendido de niña en la cocina de su abuela.
+NOTICIA11|Michael Douglas, a los 82 años, revela los oscuros secretos de su pasado: "Seguro que hay mu...
+DETALLE11|El actor publicó sus memorias, en las que aborda sus infidelidades, sus problemas con las adicciones y los momentos más difíciles de su historia familiar.
 FUENTE11|Clarin
-NOTICIA12|Cómo reinventar los clásicos adornos con flores, hojas y espíritu de verano
-DETALLE12|Coronas, arreglos de gran escala y originales arbolitos muestran cómo la naturaleza puede ser el eje de una decoración festiva diferente
-FUENTE12|La Nacion
-NOTICIA13|“¿Acaso se volvieron locos?”. Una misión imposible: nueve periodistas extranjeros quisieron ...
-DETALLE13|LA NACION se dio una vuelta por el mundo para conocer qué opinaban periodistas de distintos puntos cardinales sobre formatos y procedimientos del torneo argentino.
+NOTICIA12|HWR pide a EE.UU. paralizar las deportaciones de haitianos por el "riesgo" para sus vidas
+DETALLE12|Human Rights Watch urge detener las deportaciones de haitianos desde EE.UU. debido a los riesgos de violencia y violaciones de derechos humanos que enfrentan al regresar.Deportados denuncian violencia, falta de recursos básicos y temor a bandas criminales en Haití. HRW solicita restablecer el TPS y apoyo consular pa...
+FUENTE12|Clarin
+NOTICIA13|El Gobierno promulgó la ley Joaquín para la seguridad en instituciones deportivas
+DETALLE13|Así lo dispuso el Poder Ejecutivo en el Boletín Oficial; la norma establece medidas de seguridad obligatorias para la instalación y el mantenimiento de equipamiento deportivo y recreativo en espacios públicos y privados
 FUENTE13|La Nacion
-NOTICIA14|Trump dice que establecería límites a la IA si China lo hace, pero otros líderes expresan pr...
-DETALLE14|Trump sugiere que EE.UU. podría adoptar controles sobre IA si China hace lo mismo, en un intento por cooperar en regulación tecnológica.Líderes del G20, incluidos Xi y Macron, destacan la urgencia de establecer normas globales para garantizar un desarrollo seguro de la IA.
+NOTICIA14|¿Qué altura tienen las turbinas eólicas?: en EE. UU., donde Texas es líder en energía, la tu...
+DETALLE14|Más altas que la Estatua de la Libertad: cuánto miden las gigantescas turbinas eólicas que dominan el paisaje de Texas.
 FUENTE14|Clarin
-NOTICIA15|Lula apuntó contra Donald Trump en el G20: "Hasta ahora no ha querido reconocer públicamente...
-DETALLE15|El mandatario brasileño se refirió a declaraciones de su par estadounidense, quien había expresado dudas sobre la legitimidad del resultado de los comicios de octubre.Además, criticó que Estados Unidos le diese asilo a Flavio y Eduardo Bolsonaro.
-FUENTE15|Clarin
-NOTICIA16|La provincia de Buenos Aires anunció que usará drones con IA en las rutas durante el verano:...
-DETALLE16|La medida también busca evitar maniobras peligrosas, el consumo de bebidas al volante y que se transite por las banquinas
+NOTICIA15|Operó desde Buenos Aires a un paciente en Córdoba: así fue la primera telecirugía robótica u...
+DETALLE15|Un reconocido cirujano internacional extirpó la próstata de un paciente con cáncer mediante un robot que controló a cientos de kilómetros de distancia; oportunidades y desafíos frente a esta tecnología
+FUENTE15|La Nacion
+NOTICIA16|Encontraron el cuerpo sin vida de Mathias Hoffman, un turista francés que llevaba 9 días des...
+DETALLE16|El rastro del joven de 22 años se había perdido durante una excursión en la Cordillera Blanca; sus restos fueron hallados en las inmediaciones de la laguna 513
 FUENTE16|La Nacion
-NOTICIA17|Lula reprochó a Trump no haber reconocido su victoria en Brasil y calificó de “error polític...
-DETALLE17|
-FUENTE17|La Nacion
-NOTICIA18|Giro periodístico en FM Now, cambios de horarios en Mitre y Urbana Play llega a la playa
-DETALLE18|La FM 97.9 planea convertirse en una radio 100% periodística y crece la incertidumbre entre sus figuras; Adrián Ventura asumirá la conducción de Aire de noticias y la 104.3 se muda a la Costa Atlántica
+NOTICIA17|Wembanyama toma el control en el 4to periodo y Spurs remontan para vencer 117-113 a Cavaliers
+DETALLE17|El conjunto texano se impuso 117-113 a los de Ohio, liderado por una destacada actuación de su joven estrella en el último cuarto.San Antonio rompió su mala racha ante Cleveland, que sigue en caída libre, con una nueva derrota en su propio estadio.
+FUENTE17|Clarin
+NOTICIA18|El tenso cruce entre Alemania y Rusia por la guerra en Ucrania que sacudió al G20
+DETALLE18|Lavrov prometió enviarle a Merz pruebas del supuesto nazismo del gobierno de Zelensky, mientras Moscú ironizó sobre su aislamiento internacional con fotos del canciller junto a la cúpula de Trump
 FUENTE18|La Nacion
-NOTICIA19|Lula reprochó a Trump que aún no reconociera su victoria electoral en Brasil y cuestionó que...
-DETALLE19|El presidente brasileño aseguró que su relación con el mandatario estadounidense está truncada y lo cuestionó por darle respaldo político a su principal rival en los comicios, Flávio Bolsonaro
-FUENTE19|Infobae Mundo
-NOTICIA20|El financiamiento de la infraestructura para el desarrollo
-DETALLE20|¿Hacia dónde debe dirigirse la Argentina, teniendo en cuenta nuestro potencial y los escenarios mundiales?
+NOTICIA19|Una mujer le rayó el auto a su vecino porque estacionó en la puerta de su casa: el sorpresiv...
+DETALLE19|A pesar de que el vehiculo no tapaba la entrada de garage, la mujer que terminó detenida, tuvo un ataque de furia y atacó el auto con un manojo de llaves. Ocurrió en Rosario. El incidente fue filmado por Benito Espíndola, la víctima de la disputa doméstica: "El seguro me dijo que no me lo cubre".
+FUENTE19|Clarin
+NOTICIA20|El Gobierno promulgó la nueva ley de Discapacidad
+DETALLE20|El Poder Ejecutivo puso en marcha la Ley 27829, que establece nuevos requisitos para acceder a las pensiones no contributivas y garantiza su compatibilidad con el empleo formal bajo determinadas condiciones
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
