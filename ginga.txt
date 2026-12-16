@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|20.2 C - Nublado - Viento 18.6 km/h O
-ACTUALIZADO|2026-12-15 22:06:59
+CLIMA|19.4 C - Nublado - Viento 25.2 km/h O
+ACTUALIZADO|2026-12-15 23:01:13
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Todas las películas y series que hay que ver para entender Avengers: Doomsday
-DETALLE1|El estreno de la nueva apuesta de Marvel Studios exige una preparación estratégica; los directores Joe y Anthony Russo sugieren focalizar la atención en algunas producciones para comprender la magnitud del conflicto multiversal de esta entrega
+NOTICIA1|Zohran Mamdani sobre Netflix y el Mundial 2030: “El deporte del pueblo no debería estar detr...
+DETALLE1|Zohran Mamdani criticó el acuerdo entre Netflix y la FIFA para el Mundial 2030 y cuestionó que los aficionados deban pagar para acceder al fútbol
 FUENTE1|La Nacion
-NOTICIA2|Javier Milei en la cumbre del G20 EN VIVO: el Presidente expone en dos sesiones y participa ...
-DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|Caputo confirmó que analiza una recompra de deuda y que busca el respaldo de Estados Unidos
+DETALLE2|El ministro de Economía explicó que el Gobierno busca aprovechar el descuento al que cotizan los bonos argentinos; evitó precisar el monto de la eventual operación luego de su encuentro con Bessent
 FUENTE2|La Nacion
-NOTICIA3|Tras la reunión con Caputo, EE. UU. anunció la renovación del swap y que Scott Bessent vendr...
-DETALLE3|El Gobierno logró una nueva señal de respaldo de la administración de Estados Unidos; ambos dialogaron en el marco de la cumbre del bloque en Doral
+NOTICIA3|Javier Milei en la cumbre del G20 EN VIVO: el Presidente expone en dos sesiones y participa ...
+DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|En su cena anual, ADEPA retomó palabras de León XIV para objetar los ataques del Gobierno
-DETALLE4|Daniel Dessein, presidente de la entidad, llamó al periodismo a contribuir a la calidad del debate democrático; reconocimiento al Episcopado
+NOTICIA4|García Cuerva insistió en el valor del “reencuentro entre los argentinos” y pidió trabajar p...
+DETALLE4|El arzobispo de Buenos Aires encabezó una misa de acción de gracias con quienes colaboraron durante la llegada de León XIV; la Iglesia atraviesa días de tensión con la Casa Rosada por los ataques de Milei a los números de pobreza de la UCA
 FUENTE4|La Nacion
-NOTICIA5|Operó desde Buenos Aires a un paciente en Córdoba: así fue la primera telecirugía robótica u...
-DETALLE5|Un reconocido cirujano internacional extirpó la próstata de un paciente con cáncer mediante un robot que controló a cientos de kilómetros de distancia; oportunidades y desafíos frente a esta tecnología
+NOTICIA5|Mariah Carey, cantante estadounidense: “He estado enamorada de la Navidad toda mi vida”
+DETALLE5|Mariah Carey revela cómo celebra la Navidad y por qué esta festividad ocupa un lugar especial en su vida. La historia detrás de su pasión navideña
 FUENTE5|La Nacion
-NOTICIA6|Se buscan voluntarios para vivir gratis en Córdoba a cambio de 30 horas de trabajo semanales...
-DETALLE6|El establecimiento cordobés abrió una convocatoria para viajeros interesados en tareas de mantenimiento y limpieza; la propuesta ofrece alojamiento y beneficios para sus voluntarios
-FUENTE6|La Nacion
-NOTICIA7|Internaron a Antonio, el hijo de 12 años de Luis Ventura: el duro descargo de Fabiana Liuzzi
-DETALLE7|El nene quedó ingresado en el Sanatorio Trinidad de Palermo tras un episodio del domingo; su mamá agradeció la asistencia en el lugar, cuestionó críticas y apuntó también contra la madre de Wanda Nara
+NOTICIA6|La muerte de una conductora a manos de un agente federal conmociona a California
+DETALLE6|El fallecimiento de una mujer tras un altercado vial con un agente ha generado indignación en San Francisco. Se exige claridad sobre el uso de la fuerza.La divulgación de imágenes del incidente ha aumentado la presión pública. La investigación continúa mientras la comunidad pide justicia y transparencia.
+FUENTE6|Clarin
+NOTICIA7|Autorizan a los desarrolladores inmobiliarios a construir más metros de los permitidos pero ...
+DETALLE7|Funciona como un sistema de generación y transferencia de metros cuadrados edificables entre distintos inmuebles de la Ciudad
 FUENTE7|La Nacion
-NOTICIA8|Los rebeldes hutíes afirmaron haber ejecutado seis ataques contra instalaciones estratégicas...
-DETALLE8|El portavoz Yahya Saree incluyó entre los blancos una torre de Riad, una refinería, una central eléctrica, el puerto de Yeda y posiciones militares en Jazan, sin precisar daños ni horarios
-FUENTE8|Infobae Mundo
-NOTICIA9|Darío Benedetto, a ocho años de Madrid: los errores de Boca ante River y la pelea a golpes d...
-DETALLE9|El delantero, de 36 años, habló a corazón abierto sobre la final de la Copa Libertadores de 2018: “No quería ni hablar de la bronca que tenía”
+NOTICIA8|Ferrari: el detrás de escena y el papel de Lewis Hamilton en la renuncia del jefe Fred Vasseur
+DETALLE8|Los sucesivos roces entre el inglés y Charles Leclerc y el manejo de la situación por el francés enfrentaron al heptacampeón con su mentor
+FUENTE8|La Nacion
+NOTICIA9|El FMI advirtió que la debilidad económica podría presionar al dólar en 2027 y detalló el pl...
+DETALLE9|El organismo detalló el programa de contingencia acordado con el Gobierno; los representantes argentinos pidieron no “correr el arco” ante un eventual cambio de foco de la acumulación de reservas al crecimiento económico
 FUENTE9|La Nacion
-NOTICIA10|Cambian los horarios de los trenes: el Roca y el San Martín reducen su frecuencia durante el...
-DETALLE10|Las líneas de ferrocarriles cambiaron su cronograma de horarios a partir de los primeros días de diciembre
+NOTICIA10|Lionel Messi, a los 39 años, amplía su patrimonio: el imperio de hoteles boutique que constr...
+DETALLE10|El astro argentino adquirió el Hotel de Tredós, un establecimiento ubicado en el Valle de Arán, en los Pirineos, y con este ya son ocho los hoteles de su cartera
 FUENTE10|La Nacion
-NOTICIA11|Macron lamentó que el G20 no mencionara la invasión rusa de Ucrania y pidió convertir la tre...
-DETALLE11|El mandatario francés sostuvo que el conflicto representa una amenaza existencial para la seguridad europea y adelantó que abordará con Volodímir Zelenski nuevas medidas para reforzar la defensa de Kiev
-FUENTE11|Infobae Mundo
-NOTICIA12|"Este chico está más preocupado por su campaña que por su gente": Bullrich cruzó a Kicillof ...
-DETALLE12|La senadora volvió a criticar a la gobernación bonaerense por la situación en los institutos de menores.Señaló que las autoridades de la Provincia son condescendientes con los adolescentes.
+NOTICIA11|Jennifer Aniston, 57 años, sobre su casa de Bel Air: “En cada esquina que doblas tienes una ...
+DETALLE11|La protagonista de Friends adquirió la propiedad en 2011 por casi US$21 millones
+FUENTE11|La Nacion
+NOTICIA12|Horóscopo de hoy, miércoles 16 de diciembre: las predicciones para la salud, el amor y el di...
+DETALLE12|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
 FUENTE12|Clarin
-NOTICIA13|Revisó las cámaras de su casa tras dormirse y descubrió una doble traición
-DETALLE13|La dueña descansó tras un encuentro social, mientras su pareja y su mejor amiga le fallaron de un modo impensado
-FUENTE13|La Nacion
-NOTICIA14|Quiniela de la Provincia: resultado del sorteo de la Nocturna de hoy, martes 15 de diciembre
-DETALLE14|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
+NOTICIA13|Horóscopo Piscis de hoy, 16 de diciembre de 2026: las predicciones para la salud, el amor y ...
+DETALLE13|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
+FUENTE13|Clarin
+NOTICIA14|Horóscopo Capricornio de hoy, 16 de diciembre de 2026: las predicciones para la salud, el am...
+DETALLE14|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
 FUENTE14|Clarin
-NOTICIA15|AFA confirmó la lista de árbitros internacionales para 2027: dos cambios por edad y la lupa ...
-DETALLE15|La Dirección Nacional de Arbitraje está a cargo de Federico Beligoy, en la mira por las designaciones y causas judiciales por enriquecimiento ilícito.Mirá todas las designaciones, tanto de aquellos que actúan en cancha como en el VAR.
+NOTICIA15|Horóscopo Acuario de hoy, 16 de diciembre de 2026: las predicciones para la salud, el amor y...
+DETALLE15|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
 FUENTE15|Clarin
-NOTICIA16|Rusia bombardeó Kiev con misiles balísticos y mató a siete personas: entre los heridos hay c...
-DETALLE16|El ataque dañó infraestructura esencial y provocó interrupciones en el suministro de calefacción en dos distritos de la capital ucraniana
-FUENTE16|Infobae Mundo
-NOTICIA17|El Sheriff de California que apoya al ICE, pero pidió limitar operativos tras un enfrentamie...
-DETALLE17|El Sheriff de California que apoya al ICE, pero pidió limitar operativos tras un enfrentamiento en las puertas de una prisión.
-FUENTE17|La Nacion
-NOTICIA18|Belgrano: cómo prepara la final frente a River sin competencia oficial desde hace un mes
-DETALLE18|El último partido del equipo cordobés fue en la eliminación ante Vélez, por los octavos de final del Clausura; el plan que trazó el Ruso Zielinski
-FUENTE18|La Nacion
-NOTICIA19|Quiniela de Córdoba: resultado del sorteo de la Nocturna de hoy, martes 15 de diciembre
-DETALLE19|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+NOTICIA16|Horóscopo Escorpio de hoy, 16 de diciembre de 2026: las predicciones para la salud, el amor ...
+DETALLE16|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
+FUENTE16|Clarin
+NOTICIA17|Horóscopo Sagitario de hoy, 16 de diciembre de 2026: las predicciones para la salud, el amor...
+DETALLE17|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
+FUENTE17|Clarin
+NOTICIA18|Horóscopo Libra de hoy, 16 de diciembre de 2026: las predicciones para la salud, el amor y e...
+DETALLE18|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de septiembre y el 23 de octubre en este día de la semana.
+FUENTE18|Clarin
+NOTICIA19|Horóscopo Leo de hoy, 16 de diciembre de 2026: las predicciones para la salud, el amor y el ...
+DETALLE19|Enterate qué dice el horóscopo de hoy para los nacidos entre el 22 de julio y el 21 de agosto en este día de la semana.
 FUENTE19|Clarin
-NOTICIA20|Quiniela de Santa Fe: resultado del sorteo de la Nocturna de hoy, martes 15 de diciembre
-DETALLE20|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+NOTICIA20|Horóscopo Virgo de hoy, 16 de diciembre de 2026: las predicciones para la salud, el amor y e...
+DETALLE20|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de agosto y el 23 de septiembre en este día de la semana.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
