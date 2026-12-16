@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|26.1 C - Mayormente despejado - Viento 33.5 km/h O
-ACTUALIZADO|2026-12-16 15:01:19
+CLIMA|26.5 C - Mayormente despejado - Viento 33.1 km/h O
+ACTUALIZADO|2026-12-16 15:24:08
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Indian acelera su expansión: compró el histórico edificio donde funcionaron La Favorita y Fa...
-DETALLE1|La marca uruguaya de moda adquirió uno de los inmuebles más emblemáticos del centro rosarino, con 97 años de historia; a dos años de su llegada, la firma ya tiene más de 15 tiendas en la Argentina
+NOTICIA1|Avanza un frente de aire cálido y húmedo que traerá un marcado ascenso térmico, máximas supe...
+DETALLE1|El calor se intensificará antes del avance de un frente frío, con valores cercanos a los 40°C en sectores del NOA y Cuyo; la franja central tendrá precipitaciones abundantes y el AMBA espera su tarde más calurosa el jueves
 FUENTE1|La Nacion
-NOTICIA2|“Nos tomó por sorpresa”: desde la Patagonia, Tango fue elegido el mejor toro Hereford del mundo
-DETALLE2|El ejemplar de cabaña San Marón, de Sarmiento, Chubut, se consagró en el certamen Hereford Breeder Champion of the World Competition; también había ganado en la última Exposición Rural de Palermo
+NOTICIA2|Daniel López Rosetti enumeró cuánto hay que caminar por semana para mejorar la salud mental
+DETALLE2|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
 FUENTE2|La Nacion
-NOTICIA3|El diputado de Santa Cruz que acusó a Santiago Caputo por la crisis en el PAMI votó en contr...
-DETALLE3|Se trata de Jairo Guzmán, el principal referente de La Libertad Avanza en la provincia que apuntó contra el asesor presidencial por la muerte de un funcionario; Paulon denunció una trama de corrupción para financiar al oficialismo
+NOTICIA3|Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud
+DETALLE3|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
 FUENTE3|La Nacion
-NOTICIA4|PSG vs. Mamelodi Sundowns, en vivo: el minuto a minuto de la final de la Copa Intercontinental
-DETALLE4|Los parisinos y los sudafricanos definen el título en Qatar
+NOTICIA4|La reflexión de Marian Rojas Estapé, psiquiatra, sobre cómo mejorar los vínculos
+DETALLE4|La especialista advirtió sobre las consecuencias de vivir acelerados y consumir contenidos sin detenerse a reflexionar; además, señaló que el desarrollo exterior de la sociedad no estuvo acompañado por una mayor atención a las emociones
 FUENTE4|La Nacion
-NOTICIA5|La reacción de Pedro Rosemblat al nuevo video de Javier Milei hecho con IA contra periodista...
-DETALLE5|En el nuevo clip, el Presidente se muestra inmutable frente a distintas agresiones y construye un castillo con las rocas que le tiran; qué dijo el conductor de Gelatina en su programa y en las redes
+NOTICIA5|Qué podemos aprender de El Principito sobre el manejo de las emociones
+DETALLE5|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE5|La Nacion
-NOTICIA6|Israel bombardeó por error una posición de la ONU en el sur de Siria: Estados Unidos pidió e...
-DETALLE6|El ataque causó la muerte de dos militares nepaleses y dejó otros diez heridos, tres de ellos de gravedad. El primer ministro israelí, Gadi Eisenkot, ordenó una investigación exhaustiva sobre lo sucedido
-FUENTE6|Infobae Mundo
-NOTICIA7|Cuatro estados EE.UU. demandan a los gigantes de la IA por su actividad “ultrapeligrosa” y e...
-DETALLE7|En medio de la ola de escepticismo, na ⁠coalición bipartidista de fiscales ⁠generales apuntaron a las principales compañías norteamericanas y chinas
+NOTICIA6|Lionel Messi, a los 39 años, amplía su patrimonio: el imperio de hoteles boutique que constr...
+DETALLE6|El astro argentino adquirió el Hotel de Tredós, un establecimiento ubicado en el Valle de Arán, en los Pirineos, y con este ya son ocho los hoteles de su cartera
+FUENTE6|La Nacion
+NOTICIA7|Richard Gere, 77 años, sobre un municipio de Galicia: “Se parece al lugar donde yo crecí, me...
+DETALLE7|El actor estadounidense y su esposa, Alejandra Silva, buscan un terreno cerca del mar para construir una residencia
 FUENTE7|La Nacion
-NOTICIA8|Luis Miguel en Buenos Aires 2027: nueva fecha en Vélez, precios de las entradas y cuándo com...
-DETALLE8|El Sol de México ofrecerá tres conciertos en Buenos Aires en diciembre del próximo año; los precios de referencia, el beneficio de seis cuotas sin interés y cuánto cuesta la experiencia VIP
+NOTICIA8|Cita del día, Pedro Lyra, ingeniero civil: “El límite real para construir los edificios más ...
+DETALLE8|En plena carrera por alcanzar nuevas alturas, la construcción de rascacielos plantea grandes desafíos para la ingeniería y la arquitectura
 FUENTE8|La Nacion
-NOTICIA9|El discurso de Marcela Tinayre en nombre de Mirtha Legrand: “Este homenaje de hoy es el ince...
-DETALLE9|La reina de los almuerzos anunció su retiro en medio de su distinción en la Embajada de España en Buenos Aires; qué dijo
+NOTICIA9|Contra el reloj electoral: la materia pendiente del equipo económico de Milei
+DETALLE9|A tres años de gestión, el equipo de Caputo bajó la inflación, eliminó el cepo a personas y alcanzó el superávit fiscal, pero no logró volver a los mercados internacionales; con vencimientos por US$21.300 millones en 2027 y US$27.700 millones en 2028, el riesgo país volvió a rondar los 900 puntos
 FUENTE9|La Nacion
-NOTICIA10|Gabriel Ércoli, médico genetista: “Aunque la genética importa, el estilo de vida es clave pa...
-DETALLE10|El director médico de Gempre Genómica explicó cómo interactúan los genes, el entorno y los hábitos diarios en el proceso de envejecimiento y en la prevención de enfermedades crónicas
+NOTICIA10|PSG venció 2-0 a Mamelodi Sundowns y es bicampeón de la Copa Intercontinental
+DETALLE10|El equipo de Luis Enrique se impuso en Qatar con goles de Ferran Torres y Quentin Ndjantou y terminó con el sueño del campeón africano
 FUENTE10|La Nacion
-NOTICIA11|En fotos: de la salida de Benjamín Vicuña a la llamativa remera de Fede Bal y la tarde de ju...
-DETALLE11|Morena Beltrán, Denise Dumas y Flor Torrente también pasaron por la alfombra roja del preestreno de Avengers: Doomsday; además, las postales de Juana Repetto con sus hijos en la playa
+NOTICIA11|La reacción de Pedro Rosemblat al nuevo video de Javier Milei hecho con IA contra periodista...
+DETALLE11|En el nuevo clip, el Presidente se muestra inmutable frente a distintas agresiones y construye un castillo con las rocas que le tiran; qué dijo el conductor de Gelatina en su programa y en las redes
 FUENTE11|La Nacion
-NOTICIA12|Ladrones ingresaron a la casa de la influencer italiana Maria Sole Barbieri y robaron más de...
-DETALLE12|La extenista fue derribada y atada mientras realizaba ejercicio en el gimnasio de su vivienda, donde también se encontraban su esposo, familiares, empleadas y su hijo de 18 meses de edad
-FUENTE12|Infobae Mundo
-NOTICIA13|Temporada 2027 de la Fórmula 1: este es el calendario completo de carreras
-DETALLE13|La Federación Internacional de Automovilismo (FIA) diagramó un fixture con 24 GP y 10 pruebas sprint, cuatro más que el certamen anterior
+NOTICIA12|Thomas Noguchi, el médico que estudió las muertes más mediáticas de Estados Unidos
+DETALLE12|Entre sus casos más reconocidos estuvo Marilyn Monroe, Sharon Tate, Robert F. Kennedy y Natalie Wood; su carrera estuvo marcada por un ascenso meteórico, el afán de ganar notoriedad y la brusca caída a causa de sus ruedas de prensa
+FUENTE12|La Nacion
+NOTICIA13|“Nos tomó por sorpresa”: desde la Patagonia, Tango fue elegido el mejor toro Hereford del mundo
+DETALLE13|El ejemplar de cabaña San Marón, de Sarmiento, Chubut, se consagró en el certamen Hereford Breeder Champion of the World Competition; también había ganado en la última Exposición Rural de Palermo
 FUENTE13|La Nacion
-NOTICIA14|Estafas por WhatsApp con el aguinaldo y los regalos de Navidad: los mensajes falsos más comu...
-DETALLE14|En diciembre aumentan las compras, las promociones y los trámites digitales, por lo que muchos aprovechan ese movimiento para enviar enlaces falsos
+NOTICIA14|El diputado de Santa Cruz que acusó a Santiago Caputo por la crisis en el PAMI votó en contr...
+DETALLE14|Se trata de Jairo Guzmán, el principal referente de La Libertad Avanza en la provincia que apuntó contra el asesor presidencial por la muerte de un funcionario; Paulon denunció una trama de corrupción para financiar al oficialismo
 FUENTE14|La Nacion
-NOTICIA15|Legoland: la red con la que servicios de inteligencia europeos hackean a Rusia a pedido de U...
-DETALLE15|El diario holandés de Volkskrant reveló que servicios de inteligencia de Países Bajos, el Reino Unido y otros países comparten información con Kiev y realizan sabotajes digitales contra Moscú, en una red tan reservada que ni la comisión parlamentaria que supervisa a los espías la conocía
-FUENTE15|Infobae Mundo
-NOTICIA16|El riesgo país se acerca a los 900 puntos tras la renovación del swap con el Tesoro de Estad...
-DETALLE16|El indicador elaborado por JP Morgan retrocede 39 unidades y los bonos soberanos extienden el rebote de ayer
+NOTICIA15|Premios ADEPA: LA NACION recibió el máximo galardón en la categoría de periodismo judicial
+DETALLE15|En el Palacio de Tribunales, con la presencia de destacados juristas y el presidente de la Corte Suprema, Horacio Rosatti, fue distinguida Camila Dolabjian por un trabajo sobre la causa Vialidad
+FUENTE15|La Nacion
+NOTICIA16|El video de Mirtha Legrand en el que anunció su retiro de la televisión a los 99 años
+DETALLE16|Durante un homenaje oficial en la Embajada de España, la histórica conductora sorprendió con una definición sobre el final de su carrera, aunque luego dejó abierta la puerta a posibles emisiones mensuales en 2027
 FUENTE16|La Nacion
-NOTICIA17|Polonia invertirá 4100 millones de dólares en refugios antiaéreos por temor a posibles ataqu...
-DETALLE17|El plan comenzará en 2027 y busca revertir décadas de abandono que dejaron al 96% de la población sin acceso a instalaciones adecuadas para resguardarse
+NOTICIA17|Fernando Bravo con Carlos Pagni
+DETALLE17|
 FUENTE17|La Nacion
-NOTICIA18|Quién toca hoy en el Movistar Arena: todos los recitales y shows de 2027
-DETALLE18|Artistas nacionales e internacionales confirmaron su presencia en el recinto ubicado en el barrio porteño de Villa Crespo
+NOTICIA18|Sesión en Diputados, EN VIVO: la eliminación de las PASO, biocombustibles y la ley Malvinas ...
+DETALLE18|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE18|La Nacion
-NOTICIA19|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE19|La divisa opera a $1650 para la venta en el Banco Nación; en tanto, el dólar blue se ubica en los $1695 para la misma operación
+NOTICIA19|La exnovia de un jugador de la selección argentina presentó a su nuevo novio con una foto qu...
+DETALLE19|Agustina Bascerano aprovechó la ocasión para felicitar a su actual pareja por su cumpleaños; las tiernas imágenes que compartió
 FUENTE19|La Nacion
-NOTICIA20|Mariana Fabbiani cambia de rumbo y busca sorprender en elnueve con una nueva propuesta y hor...
-DETALLE20|La venta de Mandarina al Grupo Octubre produce traslados, reacomodamientos y algo de incertidumbre
+NOTICIA20|De qué murió Daniel Rossi, el modelo argentino que conquistó a Madonna
+DETALLE20|El exmaniquí bonaerense falleció a los 55 años tras sufrir un episodio de salud agudo; su entorno confirmó la aparición de dolores intensos durante la jornada previa a su deceso
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
