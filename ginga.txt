@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.5 C - Despejado - Viento 35.4 km/h NO
-ACTUALIZADO|2026-12-16 05:01:17
+CLIMA|15.4 C - Despejado - Viento 35.2 km/h NO
+ACTUALIZADO|2026-12-16 05:25:53
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, EN VIVO: el mandatario sostuvo que la Argentina “no necesita tom...
-DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|“Es otra Miami”: Bal Harbour, la meca de los turistas que no deja de sorprender con su creci...
+DETALLE1|La ampliación de su paseo comercial es una de las novedades del distrito; las playas eternas y de arena blanca, cada vez más elegidas por familias argentinas
 FUENTE1|La Nacion
-NOTICIA2|¿Se pueden reciclar las cajas de pizza? Chicago dice que sí, siempre que estén vacías, inclu...
-DETALLE2|Nueva York, Chicago y Los Ángeles aplican diferentes reglas para desechar estos envases. Qué recomiendan los especialistas y cómo separar correctamente los residuos domésticos.
-FUENTE2|Clarin
-NOTICIA3|Rosa Regàs, escritora española, sobre qué nos ayuda a vivir con energía: "Seguir anhelando e...
-DETALLE3|Dejó aquella reflexión en su autobiografía, "Diario de una abuela de verano", publicada dos décadas antes de su fallecimiento.Las letras como su último refugio y su filosofía sobre los deseos inalcanzables.
+NOTICIA2|Javier Milei y sus medidas, EN VIVO: el mandatario sostuvo que la Argentina “no necesita tom...
+DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE2|La Nacion
+NOTICIA3|¿Se pueden reciclar las cajas de pizza? Chicago dice que sí, siempre que estén vacías, inclu...
+DETALLE3|Nueva York, Chicago y Los Ángeles aplican diferentes reglas para desechar estos envases. Qué recomiendan los especialistas y cómo separar correctamente los residuos domésticos.
 FUENTE3|Clarin
-NOTICIA4|Dólar blue hoy: a cuánto cotiza este miércoles 16 de diciembre
-DETALLE4|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
+NOTICIA4|Rosa Regàs, escritora española, sobre qué nos ayuda a vivir con energía: "Seguir anhelando e...
+DETALLE4|Dejó aquella reflexión en su autobiografía, "Diario de una abuela de verano", publicada dos décadas antes de su fallecimiento.Las letras como su último refugio y su filosofía sobre los deseos inalcanzables.
 FUENTE4|Clarin
-NOTICIA5|En medio de nuevos ataques, Witkoff y Kushner viajan a Bielorrusia para supervisar el canje ...
-DETALLE5|La operación prevé la liberación de 3.404 prisioneros de guerra de ambos países y constituye uno de los principales resultados de los esfuerzos diplomáticos de Washington. El viaje de los enviados de Trump se produce mientras las negociaciones para alcanzar un acuerdo de paz permanecen estancadas
-FUENTE5|Infobae Mundo
-NOTICIA6|Motín, toma de rehenes y fuga en un Instituto de Menores en Pablo Nogués
-DETALLE6|Quemaron colchones y tomaron cautivas a dos trabajadoras antes de escapar; tres ya fueron recapturados
-FUENTE6|La Nacion
-NOTICIA7|El tour del primer ministro vlogger por el megahotel de Donald Trump: así se filmó el mandat...
-DETALLE7|Nikol Pashinián es famoso por sus videos de recorridas que van desde los shows musicales y los paseos gastronómicos hasta pruebas de vestuario. "Es un campeón", lo elogió Trump durante una gala en Mar-a-Lago.
-FUENTE7|Clarin
-NOTICIA8|Una empresa rusa utilizó inteligencia artificial para reclutar a extranjeros y enviarlos a c...
-DETALLE8|Anthropic, OpenAI y Meta denunciaron que la operación apuntó a personas en situación de vulnerabilidad económica de hasta 20 países, principalmente africanos, a quienes ofrecían elevados contratos y salarios
-FUENTE8|Infobae Mundo
-NOTICIA9|Diputados: con dudas sobre Malvinas, el Gobierno busca sancionar la suspensión de las PASO y...
-DETALLE9|La Cámara baja sesionará desde las 12; el oficialismo espera capitalizar el acuerdo con los gobernadores aliados, aunque persisten resistencias a varios artículos del proyecto de defensa de la soberanía nacional
-FUENTE9|La Nacion
-NOTICIA10|Luz verde del FMI: pidió al Gobierno seguir sumando dólares a las reservas y darle flexibili...
-DETALLE10|El directorio del organismo aprobó la tercera revisión del acuerdo; hubo un waiver por el incumplimiento de la meta fiscal; pidió que las reformas redunden en más crecimiento empleo; reclamó además limitar intervenciones oficiales a “episodios de condiciones desordenadas en los mercados”
+NOTICIA5|Dólar blue hoy: a cuánto cotiza este miércoles 16 de diciembre
+DETALLE5|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
+FUENTE5|Clarin
+NOTICIA6|En medio de nuevos ataques, Witkoff y Kushner viajan a Bielorrusia para supervisar el canje ...
+DETALLE6|La operación prevé la liberación de 3.404 prisioneros de guerra de ambos países y constituye uno de los principales resultados de los esfuerzos diplomáticos de Washington. El viaje de los enviados de Trump se produce mientras las negociaciones para alcanzar un acuerdo de paz permanecen estancadas
+FUENTE6|Infobae Mundo
+NOTICIA7|Motín, toma de rehenes y fuga en un Instituto de Menores en Pablo Nogués
+DETALLE7|Quemaron colchones y tomaron cautivas a dos trabajadoras antes de escapar; tres ya fueron recapturados
+FUENTE7|La Nacion
+NOTICIA8|El tour del primer ministro vlogger por el megahotel de Donald Trump: así se filmó el mandat...
+DETALLE8|Nikol Pashinián es famoso por sus videos de recorridas que van desde los shows musicales y los paseos gastronómicos hasta pruebas de vestuario. "Es un campeón", lo elogió Trump durante una gala en Mar-a-Lago.
+FUENTE8|Clarin
+NOTICIA9|Una empresa rusa utilizó inteligencia artificial para reclutar a extranjeros y enviarlos a c...
+DETALLE9|Anthropic, OpenAI y Meta denunciaron que la operación apuntó a personas en situación de vulnerabilidad económica de hasta 20 países, principalmente africanos, a quienes ofrecían elevados contratos y salarios
+FUENTE9|Infobae Mundo
+NOTICIA10|Diputados: con dudas sobre Malvinas, el Gobierno busca sancionar la suspensión de las PASO y...
+DETALLE10|La Cámara baja sesionará desde las 12; el oficialismo espera capitalizar el acuerdo con los gobernadores aliados, aunque persisten resistencias a varios artículos del proyecto de defensa de la soberanía nacional
 FUENTE10|La Nacion
-NOTICIA11|Qatar y Estados Unidos reforzaron su coordinación diplomática para reducir las tensiones y m...
-DETALLE11|Los mandatarios de ambos países se reunieron al margen de la cumbre del G20 para reforzar los esfuerzos diplomáticos en busca de una mejor seguridad para los países del golfo Pérsico ante las amenazas de Irán
-FUENTE11|Infobae Mundo
-NOTICIA12|Caputo confirmó que analiza una recompra de deuda y que busca el respaldo de Estados Unidos
-DETALLE12|El ministro de Economía explicó que el Gobierno busca aprovechar el descuento al que cotizan los bonos argentinos; evitó precisar el monto de la eventual operación luego de su encuentro con Bessent
-FUENTE12|La Nacion
-NOTICIA13|El grupo terrorista Hezbollah convocó a una protesta masiva en Beirut para el domingo y anun...
-DETALLE13|La milicia chiíta cuestionará en la cita del próximo domingo el envío del expediente sobre la incautación de más de media tonelada de explosivos a la instancia encargada de examinar delitos graves contra la seguridad estatal
-FUENTE13|Infobae Mundo
-NOTICIA14|Aristóteles, filósofo griego: “Es evidente que la sabiduría es la más exacta de las ciencias”
-DETALLE14|Aristóteles, filósofo griego: “Es evidente que la sabiduría es la más exacta de las ciencias”
-FUENTE14|La Nacion
-NOTICIA15|Zelensky se reúne con Macron en París para avanzar en un sistema europeo de defensa antimisi...
-DETALLE15|El encuentro tendrá lugar en un contexto de creciente presión sobre las defensas ucranianas, ante el aumento de los bombardeos rusos contra infraestructura civil y la incertidumbre sobre la continuidad del respaldo de Estados Unidos
-FUENTE15|Infobae Mundo
-NOTICIA16|Un inmigrante revela cuánto dinero necesita para vivir cómodamente en Londres: “Se necesitan...
-DETALLE16|José, un hondureño que vive en la capital británica, contó cuánto paga por el alquiler, los servicios, la comida y el transporte.Aunque los gastos mensuales rondan las 2.600 libras, considera que hacen falta más para vivir con mayor tranquilidad en una de las ciudades más caras de Europa.
-FUENTE16|Clarin
-NOTICIA17|Ruido interno en la SIDE: un diputado de Karina Milei postergó el aval a la gestión de 2025 ...
-DETALLE17|Alineado con la hermana presidencial, Pareja resistió la presión de algunos legisladores para aprobar el balance anual del organismo; la oposición pidió citar a Auguadra tras el centenar de despidos
-FUENTE17|La Nacion
-NOTICIA18|La norma que favorece a los inmigrantes y frena a jueces que ahora no pueden cerrar casos de...
-DETALLE18|Jueces de inmigración ya no pueden usar poderes generales para pausar o terminar casos de deportación. Qué cambia para quienes piden asilo o green card.
+NOTICIA11|Luz verde del FMI: pidió al Gobierno seguir sumando dólares a las reservas y darle flexibili...
+DETALLE11|El directorio del organismo aprobó la tercera revisión del acuerdo; hubo un waiver por el incumplimiento de la meta fiscal; pidió que las reformas redunden en más crecimiento empleo; reclamó además limitar intervenciones oficiales a “episodios de condiciones desordenadas en los mercados”
+FUENTE11|La Nacion
+NOTICIA12|Qatar y Estados Unidos reforzaron su coordinación diplomática para reducir las tensiones y m...
+DETALLE12|Los mandatarios de ambos países se reunieron al margen de la cumbre del G20 para reforzar los esfuerzos diplomáticos en busca de una mejor seguridad para los países del golfo Pérsico ante las amenazas de Irán
+FUENTE12|Infobae Mundo
+NOTICIA13|Caputo confirmó que analiza una recompra de deuda y que busca el respaldo de Estados Unidos
+DETALLE13|El ministro de Economía explicó que el Gobierno busca aprovechar el descuento al que cotizan los bonos argentinos; evitó precisar el monto de la eventual operación luego de su encuentro con Bessent
+FUENTE13|La Nacion
+NOTICIA14|El grupo terrorista Hezbollah convocó a una protesta masiva en Beirut para el domingo y anun...
+DETALLE14|La milicia chiíta cuestionará en la cita del próximo domingo el envío del expediente sobre la incautación de más de media tonelada de explosivos a la instancia encargada de examinar delitos graves contra la seguridad estatal
+FUENTE14|Infobae Mundo
+NOTICIA15|Aristóteles, filósofo griego: “Es evidente que la sabiduría es la más exacta de las ciencias”
+DETALLE15|Aristóteles, filósofo griego: “Es evidente que la sabiduría es la más exacta de las ciencias”
+FUENTE15|La Nacion
+NOTICIA16|Zelensky se reúne con Macron en París para avanzar en un sistema europeo de defensa antimisi...
+DETALLE16|El encuentro tendrá lugar en un contexto de creciente presión sobre las defensas ucranianas, ante el aumento de los bombardeos rusos contra infraestructura civil y la incertidumbre sobre la continuidad del respaldo de Estados Unidos
+FUENTE16|Infobae Mundo
+NOTICIA17|Un inmigrante revela cuánto dinero necesita para vivir cómodamente en Londres: “Se necesitan...
+DETALLE17|José, un hondureño que vive en la capital británica, contó cuánto paga por el alquiler, los servicios, la comida y el transporte.Aunque los gastos mensuales rondan las 2.600 libras, considera que hacen falta más para vivir con mayor tranquilidad en una de las ciudades más caras de Europa.
+FUENTE17|Clarin
+NOTICIA18|Ruido interno en la SIDE: un diputado de Karina Milei postergó el aval a la gestión de 2025 ...
+DETALLE18|Alineado con la hermana presidencial, Pareja resistió la presión de algunos legisladores para aprobar el balance anual del organismo; la oposición pidió citar a Auguadra tras el centenar de despidos
 FUENTE18|La Nacion
-NOTICIA19|Lula reprochó a Trump no haber reconocido su victoria en Brasil y calificó de “error polític...
-DETALLE19|“Es desagradable que Estados Unidos se haya convertido en receptor de los milicianos de la familia Bolsonaro”, advirtió el líder del PT
+NOTICIA19|La norma que favorece a los inmigrantes y frena a jueces que ahora no pueden cerrar casos de...
+DETALLE19|Jueces de inmigración ya no pueden usar poderes generales para pausar o terminar casos de deportación. Qué cambia para quienes piden asilo o green card.
 FUENTE19|La Nacion
-NOTICIA20|Noticias del DHS: el Uscis publicó una regla de validez del TPS hasta el 12 de febrero de 20...
-DETALLE20|EE.UU. le puso fin al amparo migratorio y prorrogó de forma automática ciertas tarjetas EAD vencidas, mientras corre el plazo de 60 días previo a la cancelación.
+NOTICIA20|Lula reprochó a Trump no haber reconocido su victoria en Brasil y calificó de “error polític...
+DETALLE20|“Es desagradable que Estados Unidos se haya convertido en receptor de los milicianos de la familia Bolsonaro”, advirtió el líder del PT
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
