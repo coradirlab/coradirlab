@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|18.1 C - Nublado - Viento 27.7 km/h O
-ACTUALIZADO|2026-12-16 01:01:09
+ACTUALIZADO|2026-12-16 01:12:30
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|“¿Acaso se volvieron locos?”. Una misión imposible: nueve periodistas extranjeros quisieron ...
-DETALLE1|LA NACION se dio una vuelta por el mundo para conocer qué opinaban periodistas de distintos puntos cardinales sobre formatos y procedimientos del torneo argentino.
+NOTICIA1|Operó desde Buenos Aires a un paciente en Córdoba: así fue la primera telecirugía robótica u...
+DETALLE1|Un reconocido cirujano internacional extirpó la próstata de un paciente con cáncer mediante un robot que controló a cientos de kilómetros de distancia; oportunidades y desafíos frente a esta tecnología
 FUENTE1|La Nacion
-NOTICIA2|Lula apuntó contra Donald Trump en el G20: "Hasta ahora no ha querido reconocer públicamente...
-DETALLE2|El mandatario brasileño se refirió a declaraciones de su par estadounidense, quien había expresado dudas sobre la legitimidad del resultado de los comicios de octubre.Además, criticó que Estados Unidos le diese asilo a Flavio y Eduardo Bolsonaro.
-FUENTE2|Clarin
-NOTICIA3|La provincia de Buenos Aires anunció que usará drones con IA en las rutas durante el verano:...
-DETALLE3|La medida también busca evitar maniobras peligrosas, el consumo de bebidas al volante y que se transite por las banquinas
+NOTICIA2|El Gobierno promulgó la nueva ley de Discapacidad
+DETALLE2|El Poder Ejecutivo puso en marcha la Ley 27829, que establece nuevos requisitos para acceder a las pensiones no contributivas y garantiza su compatibilidad con el empleo formal bajo determinadas condiciones
+FUENTE2|La Nacion
+NOTICIA3|Cómo reinventar los clásicos adornos con flores, hojas y espíritu de verano
+DETALLE3|Coronas, arreglos de gran escala y originales arbolitos muestran cómo la naturaleza puede ser el eje de una decoración festiva diferente
 FUENTE3|La Nacion
-NOTICIA4|Lula reprochó a Trump no haber reconocido su victoria en Brasil y calificó de “error polític...
-DETALLE4|
+NOTICIA4|Javier Milei en la cumbre del G20, EN VIVO: el mandatario sostuvo que la Argentina “no neces...
+DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Giro periodístico en FM Now, cambios de horarios en Mitre y Urbana Play llega a la playa
-DETALLE5|La FM 97.9 planea convertirse en una radio 100% periodística y crece la incertidumbre entre sus figuras; Adrián Ventura asumirá la conducción de Aire de noticias y la 104.3 se muda a la Costa Atlántica
+NOTICIA5|“¿Acaso se volvieron locos?”. Una misión imposible: nueve periodistas extranjeros quisieron ...
+DETALLE5|LA NACION se dio una vuelta por el mundo para conocer qué opinaban periodistas de distintos puntos cardinales sobre formatos y procedimientos del torneo argentino.
 FUENTE5|La Nacion
-NOTICIA6|Lula reprochó a Trump que aún no reconociera su victoria electoral en Brasil y cuestionó que...
-DETALLE6|El presidente brasileño aseguró que su relación con el mandatario estadounidense está truncada y lo cuestionó por darle respaldo político a su principal rival en los comicios, Flávio Bolsonaro
-FUENTE6|Infobae Mundo
-NOTICIA7|Javier Milei en la cumbre del G20, EN VIVO: el mandatario sostuvo que la Argentina “no neces...
-DETALLE7|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA6|Lula apuntó contra Donald Trump en el G20: "Hasta ahora no ha querido reconocer públicamente...
+DETALLE6|El mandatario brasileño se refirió a declaraciones de su par estadounidense, quien había expresado dudas sobre la legitimidad del resultado de los comicios de octubre.Además, criticó que Estados Unidos le diese asilo a Flavio y Eduardo Bolsonaro.
+FUENTE6|Clarin
+NOTICIA7|La provincia de Buenos Aires anunció que usará drones con IA en las rutas durante el verano:...
+DETALLE7|La medida también busca evitar maniobras peligrosas, el consumo de bebidas al volante y que se transite por las banquinas
 FUENTE7|La Nacion
-NOTICIA8|El financiamiento de la infraestructura para el desarrollo
-DETALLE8|¿Hacia dónde debe dirigirse la Argentina, teniendo en cuenta nuestro potencial y los escenarios mundiales?
+NOTICIA8|Lula reprochó a Trump no haber reconocido su victoria en Brasil y calificó de “error polític...
+DETALLE8|
 FUENTE8|La Nacion
-NOTICIA9|La indeclinable relevancia del periodismo de calidad en la Argentina
-DETALLE9|Premios ADEPA: la sola enunciación de las notas distinguidas equivale a un breviario de qué ocurrió, qué temas sobresalieron, qué tipo de personajes prevalecieron en el espacio público o qué índole de cuestiones definieron la actualidad, en el país y en el mundo
+NOTICIA9|Giro periodístico en FM Now, cambios de horarios en Mitre y Urbana Play llega a la playa
+DETALLE9|La FM 97.9 planea convertirse en una radio 100% periodística y crece la incertidumbre entre sus figuras; Adrián Ventura asumirá la conducción de Aire de noticias y la 104.3 se muda a la Costa Atlántica
 FUENTE9|La Nacion
-NOTICIA10|EEUU anuncia inversión 300 millones de dólares en la infraestructura energética de Honduras
-DETALLE10|EE.UU. invertirá 300 millones en energía hondureña, fortaleciendo lazos bilaterales. La inversión es parte de un programa de desarrollo selecto.La cooperación busca mejorar la infraestructura y seguridad, enfrentando desafíos como el narcotráfico y corrupción, según el funcionario estadounidense.
-FUENTE10|Clarin
-NOTICIA11|Los homenajes y las virtudes
-DETALLE11|Conmemorar el legado de Raúl Alfonsín va mucho más allá de la foto que aprovechan algunos dirigentes olvidando su propio pasado
+NOTICIA10|Lula reprochó a Trump que aún no reconociera su victoria electoral en Brasil y cuestionó que...
+DETALLE10|El presidente brasileño aseguró que su relación con el mandatario estadounidense está truncada y lo cuestionó por darle respaldo político a su principal rival en los comicios, Flávio Bolsonaro
+FUENTE10|Infobae Mundo
+NOTICIA11|El financiamiento de la infraestructura para el desarrollo
+DETALLE11|¿Hacia dónde debe dirigirse la Argentina, teniendo en cuenta nuestro potencial y los escenarios mundiales?
 FUENTE11|La Nacion
-NOTICIA12|Malvinas y los hidrocarburos: qué le sobra y qué le falta al proyecto de ley
-DETALLE12|La iniciativa de Defensa de la Soberanía Nacional comenzará a tratarse hoy en Diputados
+NOTICIA12|La indeclinable relevancia del periodismo de calidad en la Argentina
+DETALLE12|Premios ADEPA: la sola enunciación de las notas distinguidas equivale a un breviario de qué ocurrió, qué temas sobresalieron, qué tipo de personajes prevalecieron en el espacio público o qué índole de cuestiones definieron la actualidad, en el país y en el mundo
 FUENTE12|La Nacion
-NOTICIA13|China vs EE.UU.: ¿quién gana la guerra comercial?
-DETALLE13|El gigante asiático controla una gran parte de las cadenas de valor que el mundo necesita, pero Pekín necesita de mercados externos para su producción
-FUENTE13|La Nacion
-NOTICIA14|Cartas de lectores: Candidatos, educación y pobreza, la muerte de Ramiro
-DETALLE14|
+NOTICIA13|EEUU anuncia inversión 300 millones de dólares en la infraestructura energética de Honduras
+DETALLE13|EE.UU. invertirá 300 millones en energía hondureña, fortaleciendo lazos bilaterales. La inversión es parte de un programa de desarrollo selecto.La cooperación busca mejorar la infraestructura y seguridad, enfrentando desafíos como el narcotráfico y corrupción, según el funcionario estadounidense.
+FUENTE13|Clarin
+NOTICIA14|Los homenajes y las virtudes
+DETALLE14|Conmemorar el legado de Raúl Alfonsín va mucho más allá de la foto que aprovechan algunos dirigentes olvidando su propio pasado
 FUENTE14|La Nacion
-NOTICIA15|Independiente: ¿crisis sin fin?
-DETALLE15|
+NOTICIA15|Malvinas y los hidrocarburos: qué le sobra y qué le falta al proyecto de ley
+DETALLE15|La iniciativa de Defensa de la Soberanía Nacional comenzará a tratarse hoy en Diputados
 FUENTE15|La Nacion
-NOTICIA16|Diputados: con dudas sobre Malvinas, el Gobierno busca sancionar la suspensión de las PASO y...
-DETALLE16|La Cámara baja sesionará desde las 12; el oficialismo espera capitalizar el acuerdo con los gobernadores aliados, aunque persisten resistencias a varios artículos del proyecto de defensa de la soberanía nacional
+NOTICIA16|Cartas de lectores: Candidatos, educación y pobreza, la muerte de Ramiro
+DETALLE16|
 FUENTE16|La Nacion
-NOTICIA17|Anastasia Soare, empresaria, sobre llegar a Estados Unidos con su hija y sin dinero: "Fue co...
-DETALLE17|Llegó desde Rumania sin dominar el inglés y con una hija pequeña.Décadas después, transformó una obsesión por las cejas en una marca global.
-FUENTE17|Clarin
-NOTICIA18|"El sentido de la vida que se manifiesta en nosotros"
+NOTICIA17|China vs EE.UU.: ¿quién gana la guerra comercial?
+DETALLE17|El gigante asiático controla una gran parte de las cadenas de valor que el mundo necesita, pero Pekín necesita de mercados externos para su producción
+FUENTE17|La Nacion
+NOTICIA18|Independiente: ¿crisis sin fin?
 DETALLE18|
-FUENTE18|Clarin
-NOTICIA19|Japón asegura que mantiene su "firme compromiso" con tres principios no nucleares
-DETALLE19|Japón reafirma su postura pacifista al mantener su compromiso con los principios que impiden el desarrollo y entrada de armas nucleares en el país.La ministra Takaichi solicitó al presidente anfitrión del G20 apoyo para liberar al periodista Imai, detenido por Rusia bajo acusaciones de espionaje.
-FUENTE19|Clarin
-NOTICIA20|EE.UU. anuncia unos 300 millones de dólares de la Cuenta del Milenio para Honduras
-DETALLE20|Honduras recibirá 300 millones de dólares de EE.UU. para mejorar su infraestructura energética, según el subsecretario Landau. Este apoyo es parte de un nuevo programa de cooperación.El anuncio se hizo junto al presidente Asfura, quien destacó la importancia de fortalecer lazos con EE.UU., mientras se discuten refor...
+FUENTE18|La Nacion
+NOTICIA19|Diputados: con dudas sobre Malvinas, el Gobierno busca sancionar la suspensión de las PASO y...
+DETALLE19|La Cámara baja sesionará desde las 12; el oficialismo espera capitalizar el acuerdo con los gobernadores aliados, aunque persisten resistencias a varios artículos del proyecto de defensa de la soberanía nacional
+FUENTE19|La Nacion
+NOTICIA20|Anastasia Soare, empresaria, sobre llegar a Estados Unidos con su hija y sin dinero: "Fue co...
+DETALLE20|Llegó desde Rumania sin dominar el inglés y con una hija pequeña.Décadas después, transformó una obsesión por las cejas en una marca global.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
