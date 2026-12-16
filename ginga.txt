@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|26.5 C - Mayormente despejado - Viento 33.1 km/h O
-ACTUALIZADO|2026-12-16 15:24:08
+CLIMA|27.2 C - Mayormente despejado - Viento 33.1 km/h O
+ACTUALIZADO|2026-12-16 16:01:19
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Avanza un frente de aire cálido y húmedo que traerá un marcado ascenso térmico, máximas supe...
-DETALLE1|El calor se intensificará antes del avance de un frente frío, con valores cercanos a los 40°C en sectores del NOA y Cuyo; la franja central tendrá precipitaciones abundantes y el AMBA espera su tarde más calurosa el jueves
-FUENTE1|La Nacion
-NOTICIA2|Daniel López Rosetti enumeró cuánto hay que caminar por semana para mejorar la salud mental
-DETALLE2|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+NOTICIA1|Un tribunal de Londres condenó a 20 años a un británico que planeó atacar a la familia real
+DETALLE1|La jueza Bobbie Cheema-Grubb ordenó el cumplimiento íntegro de la pena, sin libertad anticipada, tras la admisión de cargos por terrorismo, incendios provocados, posesión de información y amenaza de bomba
+FUENTE1|Infobae Mundo
+NOTICIA2|Así quedó la tabla histórica de campeones de la Copa Intercontinental, tras el título de PSG
+DETALLE2|El conjunto francés venció 2 a 0 a Mamelodi Sundowns de Sudáfrica en la definición y ganó su segunda estrella seguida
 FUENTE2|La Nacion
-NOTICIA3|Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud
-DETALLE3|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
+NOTICIA3|IA y talento: qué ven los líderes empresariales para el futuro de la Argentina
+DETALLE3|Ejecutivos de diferentes industrias conversaron sobre las oportunidades del país en tiempos de inteligencia artificial
 FUENTE3|La Nacion
-NOTICIA4|La reflexión de Marian Rojas Estapé, psiquiatra, sobre cómo mejorar los vínculos
-DETALLE4|La especialista advirtió sobre las consecuencias de vivir acelerados y consumir contenidos sin detenerse a reflexionar; además, señaló que el desarrollo exterior de la sociedad no estuvo acompañado por una mayor atención a las emociones
+NOTICIA4|La Justicia laboral falló a favor de Barrionuevo en su disputa con Pettovello por las elecci...
+DETALLE4|Un fallo ordenó al Gobierno a emitir el certificado de autoridades que reconoce al histórico sindicalista como jefe de la Unión de Trabajadores del Turismo, Hoteleros y Gastronómicos
 FUENTE4|La Nacion
-NOTICIA5|Qué podemos aprender de El Principito sobre el manejo de las emociones
-DETALLE5|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA5|Reabre la confitería de las medialunas más famosas de Mar del Plata
+DETALLE5|Después de Navidad, como mucho en los primeros días de enero, levantará su persiana “la Boston” con un local completamente restaurado
 FUENTE5|La Nacion
-NOTICIA6|Lionel Messi, a los 39 años, amplía su patrimonio: el imperio de hoteles boutique que constr...
-DETALLE6|El astro argentino adquirió el Hotel de Tredós, un establecimiento ubicado en el Valle de Arán, en los Pirineos, y con este ya son ocho los hoteles de su cartera
+NOTICIA6|Quién toca hoy en el Movistar Arena: todos los recitales y shows de 2027
+DETALLE6|Artistas nacionales e internacionales confirmaron su presencia en el recinto ubicado en el barrio porteño de Villa Crespo
 FUENTE6|La Nacion
-NOTICIA7|Richard Gere, 77 años, sobre un municipio de Galicia: “Se parece al lugar donde yo crecí, me...
-DETALLE7|El actor estadounidense y su esposa, Alejandra Silva, buscan un terreno cerca del mar para construir una residencia
+NOTICIA7|Ignacio Vago de Haedo, presidente de Vylor Cono Sur: “Es un tema importante el respeto a la ...
+DETALLE7|En una entrevista con LA NACION, el ejecutivo adelantó los planes de la compañía que heredó el negocio de semillas de Corteva, con nuevos desarrollos en maíz, soja y girasol; además, destacó el potencial productivo de la Argentina y advirtió sobre la necesidad de avanzar en el reconocimiento de la propiedad intelectual
 FUENTE7|La Nacion
-NOTICIA8|Cita del día, Pedro Lyra, ingeniero civil: “El límite real para construir los edificios más ...
-DETALLE8|En plena carrera por alcanzar nuevas alturas, la construcción de rascacielos plantea grandes desafíos para la ingeniería y la arquitectura
+NOTICIA8|Mirtha Legrand: del primer almuerzo con “las estrellas” al especial que podría marcar su ret...
+DETALLE8|
 FUENTE8|La Nacion
-NOTICIA9|Contra el reloj electoral: la materia pendiente del equipo económico de Milei
-DETALLE9|A tres años de gestión, el equipo de Caputo bajó la inflación, eliminó el cepo a personas y alcanzó el superávit fiscal, pero no logró volver a los mercados internacionales; con vencimientos por US$21.300 millones en 2027 y US$27.700 millones en 2028, el riesgo país volvió a rondar los 900 puntos
-FUENTE9|La Nacion
-NOTICIA10|PSG venció 2-0 a Mamelodi Sundowns y es bicampeón de la Copa Intercontinental
-DETALLE10|El equipo de Luis Enrique se impuso en Qatar con goles de Ferran Torres y Quentin Ndjantou y terminó con el sueño del campeón africano
+NOTICIA9|El papa León XIV dialogó con Isaac Herzog tras los ataques contra las iglesias en Cisjordania
+DETALLE9|La Santa Sede indicó que el pontífice pidió retomar las negociaciones para alcanzar una paz justa y duradera, tras alertar sobre la emergencia humanitaria y los ataques contra civiles palestinos
+FUENTE9|Infobae Mundo
+NOTICIA10|Violento asalto a un empresario y su pareja influencer en Milán: los ataron y robaron más de...
+DETALLE10|Una de las víctimas, la creadora de contenido María Sole Barbieri, contó que fueron cinco los hombres que se aparecieron en su casa; “Lo sabían todo”, aseguró
 FUENTE10|La Nacion
-NOTICIA11|La reacción de Pedro Rosemblat al nuevo video de Javier Milei hecho con IA contra periodista...
-DETALLE11|En el nuevo clip, el Presidente se muestra inmutable frente a distintas agresiones y construye un castillo con las rocas que le tiran; qué dijo el conductor de Gelatina en su programa y en las redes
+NOTICIA11|Derribó un molino eólico de 37 toneladas con tres tractores tras años sin funcionar y termin...
+DETALLE11|En Frisia Oriental, Alemania, un productor de 78 años tiró abajo con maquinaria agrícola una turbina en desuso y recibió una condena judicial por irregularidades en el procedimiento
 FUENTE11|La Nacion
-NOTICIA12|Thomas Noguchi, el médico que estudió las muertes más mediáticas de Estados Unidos
-DETALLE12|Entre sus casos más reconocidos estuvo Marilyn Monroe, Sharon Tate, Robert F. Kennedy y Natalie Wood; su carrera estuvo marcada por un ascenso meteórico, el afán de ganar notoriedad y la brusca caída a causa de sus ruedas de prensa
+NOTICIA12|Se despide Mirtha Legrand de la TV: cuándo es el último programa, a qué hora y quién es la i...
+DETALLE12|La emblemática conductora anunció el final de sus míticos almuerzos durante un homenaje en la Embajada de España; su último ciclo televisivo tendrá lugar el próximo lunes 21 de diciembre
 FUENTE12|La Nacion
-NOTICIA13|“Nos tomó por sorpresa”: desde la Patagonia, Tango fue elegido el mejor toro Hereford del mundo
-DETALLE13|El ejemplar de cabaña San Marón, de Sarmiento, Chubut, se consagró en el certamen Hereford Breeder Champion of the World Competition; también había ganado en la última Exposición Rural de Palermo
-FUENTE13|La Nacion
-NOTICIA14|El diputado de Santa Cruz que acusó a Santiago Caputo por la crisis en el PAMI votó en contr...
-DETALLE14|Se trata de Jairo Guzmán, el principal referente de La Libertad Avanza en la provincia que apuntó contra el asesor presidencial por la muerte de un funcionario; Paulon denunció una trama de corrupción para financiar al oficialismo
-FUENTE14|La Nacion
-NOTICIA15|Premios ADEPA: LA NACION recibió el máximo galardón en la categoría de periodismo judicial
-DETALLE15|En el Palacio de Tribunales, con la presencia de destacados juristas y el presidente de la Corte Suprema, Horacio Rosatti, fue distinguida Camila Dolabjian por un trabajo sobre la causa Vialidad
+NOTICIA13|Brasil: un ciudadano alemán fue detenido con casi 950 nidos de hormigas silvestres valuados ...
+DETALLE13|La Policía Federal interceptó al hombre en el aeropuerto de Guarulhos, en São Paulo, cuando se disponía a abordar su vuelo con especímenes recolectados sin autorización en una reserva natural de Espírito Santo
+FUENTE13|Infobae Mundo
+NOTICIA14|Tras su paso histórico por el Mundial 2026, Noruega elige “Ro!” como la palabra del año
+DETALLE14|El Consejo de la Lengua reconoció el grito que identificó a la selección durante su camino a los cuartos de final. La celebración incluyó una coreografía inspirada en los remeros vikingos, replicada por jugadores e hinchas en los estadios y las calles
+FUENTE14|Infobae Mundo
+NOTICIA15|Actualización de la banda cambiaria: a cuánto puede llegar el dólar en enero sin intervenció...
+DETALLE15|La entidad monetaria ajustó los límites del margen de flotación del tipo de cambio oficial para el próximo mes a partir del dato de IPC de noviembre
 FUENTE15|La Nacion
-NOTICIA16|El video de Mirtha Legrand en el que anunció su retiro de la televisión a los 99 años
-DETALLE16|Durante un homenaje oficial en la Embajada de España, la histórica conductora sorprendió con una definición sobre el final de su carrera, aunque luego dejó abierta la puerta a posibles emisiones mensuales en 2027
+NOTICIA16|PSG venció 2-0 a Mamelodi Sundowns y es bicampeón de la Copa Intercontinental
+DETALLE16|El equipo de Luis Enrique se impuso en Qatar con goles de Ferran Torres y Quentin Ndjantou y terminó con el sueño del campeón africano
 FUENTE16|La Nacion
-NOTICIA17|Fernando Bravo con Carlos Pagni
-DETALLE17|
+NOTICIA17|El diputado de Santa Cruz que acusó a Santiago Caputo por la crisis en el PAMI votó en contr...
+DETALLE17|Se trata de Jairo Guzmán, el principal referente de La Libertad Avanza en la provincia que apuntó contra el asesor presidencial por la muerte de un funcionario; Paulon denunció una trama de corrupción para financiar al oficialismo
 FUENTE17|La Nacion
 NOTICIA18|Sesión en Diputados, EN VIVO: la eliminación de las PASO, biocombustibles y la ley Malvinas ...
 DETALLE18|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE18|La Nacion
-NOTICIA19|La exnovia de un jugador de la selección argentina presentó a su nuevo novio con una foto qu...
-DETALLE19|Agustina Bascerano aprovechó la ocasión para felicitar a su actual pareja por su cumpleaños; las tiernas imágenes que compartió
+NOTICIA19|El empleo privado en blanco volvió a caer en septiembre y acumula 16 meses de retroceso
+DETALLE19|Desde la llegada de Milei, se perdieron casi 286.000 trabajos registrados en el sector privado
 FUENTE19|La Nacion
-NOTICIA20|De qué murió Daniel Rossi, el modelo argentino que conquistó a Madonna
-DETALLE20|El exmaniquí bonaerense falleció a los 55 años tras sufrir un episodio de salud agudo; su entorno confirmó la aparición de dolores intensos durante la jornada previa a su deceso
+NOTICIA20|Todas las películas y series que hay que ver para entender Avengers: Doomsday
+DETALLE20|El estreno de la nueva apuesta de Marvel Studios exige una preparación estratégica; los directores Joe y Anthony Russo sugieren focalizar la atención en algunas producciones para comprender la magnitud del conflicto multiversal de esta entrega
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
