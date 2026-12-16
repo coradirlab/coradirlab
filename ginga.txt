@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|18.3 C - Despejado - Viento 32.4 km/h O
-ACTUALIZADO|2026-12-16 08:53:12
+CLIMA|18.7 C - Despejado - Viento 32.1 km/h O
+ACTUALIZADO|2026-12-16 09:01:17
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, EN VIVO: el mandatario sostuvo que la Argentina “no necesita tom...
-DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Cerró el tradicional colegio de Belgrano al que iba la hija de Mariano Martínez y el actor p...
+DETALLE1|Tras confirmarse meses atrás que la histórica institución educativa no continuaría el próximo ciclo lectivo, el actor compartió su angustia en redes sociales; “Despedidas que no elegimos”, destacó
 FUENTE1|La Nacion
-NOTICIA2|La Anmat prohibió una serie de productos para la caída del cabello por irregularidades
-DETALLE2|El organismo ordenó dar de baja las publicaciones de tres artículos en todas las plataformas de venta online
+NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE2|Ayer la divisa cerró a $1650 para la venta en el Banco Nación; en tanto, el dólar blue se ubicó en los $1705 para la misma operación
 FUENTE2|La Nacion
-NOTICIA3|Las guerras de las que nadie habla: 16 fotos de la hambruna en medio del conflicto en Sudán
-DETALLE3|En Darfur, familias desplazadas por la guerra y golpeadas por la sequía reducen sus comidas a una al día, o ninguna. Las imágenes documentan una de las peores crisis alimentarias del mundo, que afecta a casi 20 millones de personas. IMÁGENES SENSIBLES
-FUENTE3|Infobae Mundo
-NOTICIA4|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE4|Ayer la divisa cerró a $1650 para la venta en el Banco Nación; en tanto, el dólar blue se ubicó en los $1705 para la misma operación
+NOTICIA3|Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud
+DETALLE3|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
+FUENTE3|La Nacion
+NOTICIA4|La reflexión de Marian Rojas Estapé, psiquiatra, sobre cómo mejorar los vínculos
+DETALLE4|La especialista advirtió sobre las consecuencias de vivir acelerados y consumir contenidos sin detenerse a reflexionar; además, señaló que el desarrollo exterior de la sociedad no estuvo acompañado por una mayor atención a las emociones
 FUENTE4|La Nacion
-NOTICIA5|Cerró el tradicional colegio de Belgrano al que iba la hija de Mariano Martínez y el actor p...
-DETALLE5|Tras confirmarse meses atrás que la histórica institución educativa no continuaría el próximo ciclo lectivo, el actor compartió su angustia en redes sociales
+NOTICIA5|Qué podemos aprender de El Principito sobre el manejo de las emociones
+DETALLE5|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE5|La Nacion
-NOTICIA6|Cuál es el pozo del Quini 6 para el sorteo de este miércoles 16 de diciembre
-DETALLE6|Esta noche, la Lotería de Santa Fe sortea un pozo estimado de $7500 millones; ¿a qué hora es el sorteo y cómo seguirlo en vivo?
+NOTICIA6|Luis Juez cuestiona la estrategia electoral de Karina Milei en Córdoba: “No hay margen para ...
+DETALLE6|El senador admite que quiere ser candidato a gobernador, a pesar de que la hermana del Presidente lanzó a Bornoroni; tensiones en una provincia clave
 FUENTE6|La Nacion
-NOTICIA7|China sigue siendo el país con más periodistas presos y Cuba es el que más prensa encarcela ...
-DETALLE7|El informe anual del Comité para la Protección de los Periodistas (CPJ) confirma que la cifra global supera los 300 por sexto año consecutivo. Más de la mitad de los detenidos enfrenta cargos contra el Estado, como terrorismo, sedición o espionaje
-FUENTE7|Infobae Mundo
-NOTICIA8|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
-DETALLE8|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
+NOTICIA7|Facundo Medina: “No hay que dejar que la opinión ajena te lastime”
+DETALLE7|La vida del defensor de la selección y Bayer Leverkusen, un viaje increíble de Villa Fiorito a su cuidado acento francés, adaptarse a Alemania y acompañar a Messi
+FUENTE7|La Nacion
+NOTICIA8|Javier Milei y sus medidas, EN VIVO: el mandatario sostuvo que la Argentina “no necesita tom...
+DETALLE8|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE8|La Nacion
-NOTICIA9|Qué dijo Mariana Fabbiani sobre la salud de su marido, Mariano Chihade, que fue operado de u...
-DETALLE9|Esta semana la conductora reapareció en las redes sociales para contar detalles de la evolución del productor y su propio futuro laboral
+NOTICIA9|La Anmat prohibió una serie de productos para la caída del cabello por irregularidades
+DETALLE9|El organismo ordenó dar de baja las publicaciones de tres artículos en todas las plataformas de venta online
 FUENTE9|La Nacion
-NOTICIA10|La empresa de US$5300 millones que desembarca en la Argentina
-DETALLE10|La neozelandesa Halter desarrolló collares electrónicos que permiten manejar el ganado desde un celular; su fundador confirmó a LA NACION que ya opera en campos argentinos y eligió al país como base para su expansión en América Latina
-FUENTE10|La Nacion
-NOTICIA11|Es oficial: se confirmó el primer feriado de 2027 en toda la Argentina
-DETALLE11|Ya se pueden adelantar los asuetos que habrá en el próximo año, que incluye períodos de descanso extendido
+NOTICIA10|Las guerras de las que nadie habla: 16 fotos de la hambruna en medio del conflicto en Sudán
+DETALLE10|En Darfur, familias desplazadas por la guerra y golpeadas por la sequía reducen sus comidas a una al día, o ninguna. Las imágenes documentan una de las peores crisis alimentarias del mundo, que afecta a casi 20 millones de personas. IMÁGENES SENSIBLES
+FUENTE10|Infobae Mundo
+NOTICIA11|Cuál es el pozo del Quini 6 para el sorteo de este miércoles 16 de diciembre
+DETALLE11|Esta noche, la Lotería de Santa Fe sortea un pozo estimado de $7500 millones; ¿a qué hora es el sorteo y cómo seguirlo en vivo?
 FUENTE11|La Nacion
-NOTICIA12|Feriados de carnaval 2027: qué días caen este año
-DETALLE12|El nuevo almanaque trae consigo los asuetos de los que podrán disfrutar los argentinos; conocé cada uno
-FUENTE12|La Nacion
-NOTICIA13|El VAR y la utopía del fútbol justo
-DETALLE13|El uso de la tecnología es el castigo autoinfligido ante tanta sospecha de protección a los más poderosos
+NOTICIA12|China sigue siendo el país con más periodistas presos y Cuba es el que más prensa encarcela ...
+DETALLE12|El informe anual del Comité para la Protección de los Periodistas (CPJ) confirma que la cifra global supera los 300 por sexto año consecutivo. Más de la mitad de los detenidos enfrenta cargos contra el Estado, como terrorismo, sedición o espionaje
+FUENTE12|Infobae Mundo
+NOTICIA13|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
+DETALLE13|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
 FUENTE13|La Nacion
-NOTICIA14|Pampita mostró su exigente entrenamiento y dejó un enigmático mensaje que descolocó a más de...
-DETALLE14|La modelo publicó en Instagram un video de su ejercitación y tuvo unas picantes palabras para los que siguen su actividad en las redes sociales
+NOTICIA14|Qué dijo Mariana Fabbiani sobre la salud de su marido, Mariano Chihade, que fue operado de u...
+DETALLE14|Esta semana la conductora reapareció en las redes sociales para contar detalles de la evolución del productor y su propio futuro laboral
 FUENTE14|La Nacion
-NOTICIA15|Nueva Zelanda pidió a la población prepararse para ciberataques: dinero en efectivo, aliment...
-DETALLE15|La Agencia Nacional de Gestión de Emergencias alertó ante riesgos asociados a herramientas de inteligencia artificial cada vez más sofisticadas
-FUENTE15|Infobae Mundo
-NOTICIA16|Fecha de cobro de Anses: el calendario de pagos para este miércoles 16 de diciembre
-DETALLE16|El organismo previsional continúa con los pagos de jubilaciones mínimas y AUH, entre otras prestaciones y asignaciones sociales
+NOTICIA15|La empresa de US$5300 millones que desembarca en la Argentina
+DETALLE15|La neozelandesa Halter desarrolló collares electrónicos que permiten manejar el ganado desde un celular; su fundador confirmó a LA NACION que ya opera en campos argentinos y eligió al país como base para su expansión en América Latina
+FUENTE15|La Nacion
+NOTICIA16|Es oficial: se confirmó el primer feriado de 2027 en toda la Argentina
+DETALLE16|Ya se pueden adelantar los asuetos que habrá en el próximo año, que incluye períodos de descanso extendido
 FUENTE16|La Nacion
-NOTICIA17|Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud
-DETALLE17|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
+NOTICIA17|Feriados de carnaval 2027: qué días caen este año
+DETALLE17|El nuevo almanaque trae consigo los asuetos de los que podrán disfrutar los argentinos; conocé cada uno
 FUENTE17|La Nacion
-NOTICIA18|La reflexión de Marian Rojas Estapé, psiquiatra, sobre cómo mejorar los vínculos
-DETALLE18|La especialista advirtió sobre las consecuencias de vivir acelerados y consumir contenidos sin detenerse a reflexionar; además, señaló que el desarrollo exterior de la sociedad no estuvo acompañado por una mayor atención a las emociones
+NOTICIA18|El VAR y la utopía del fútbol justo
+DETALLE18|El uso de la tecnología es el castigo autoinfligido ante tanta sospecha de protección a los más poderosos
 FUENTE18|La Nacion
-NOTICIA19|Qué podemos aprender de El Principito sobre el manejo de las emociones
-DETALLE19|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA19|Pampita mostró su exigente entrenamiento y dejó un enigmático mensaje que descolocó a más de...
+DETALLE19|La modelo publicó en Instagram un video de su ejercitación y tuvo unas picantes palabras para los que siguen su actividad en las redes sociales
 FUENTE19|La Nacion
-NOTICIA20|Este viernes llegan dos helicópteros Black Hawk comprados a los Estados Unidos y se espera u...
-DETALLE20|El ministerio de Defensa destacó su inminente llegada en redes sociales y Presti lo definió como “un paso más en la modernización” de la fuerza; en total, fueron adquiridos cuatro
-FUENTE20|La Nacion
+NOTICIA20|Nueva Zelanda pidió a la población prepararse para ciberataques: dinero en efectivo, aliment...
+DETALLE20|La Agencia Nacional de Gestión de Emergencias alertó ante riesgos asociados a herramientas de inteligencia artificial cada vez más sofisticadas
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
