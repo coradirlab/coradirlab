@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|21.8 C - Despejado - Viento 29.6 km/h O
-ACTUALIZADO|2026-12-16 11:01:23
+CLIMA|22.2 C - Mayormente despejado - Viento 29.6 km/h O
+ACTUALIZADO|2026-12-16 11:28:33
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La alegría de Xuxa al agotar un Vélez y agregar una nueva fecha: “Amo demasiado a la Argentina”
-DETALLE1|A través de sus historias de Instagram, la artista brasileña les dedicó un mensaje a los fans argentinos y mostró lo feliz que está por las repercusiones que tiene su regreso
+NOTICIA1|Internaron a Emiliano Pinsón y compartió un video desde el hospital para llevar calma: “Un s...
+DETALLE1|El periodista deportivo dio a conocer dónde se encuentra internado y qué diagnóstico le dieron los médicos mientras sufre el avance del Parkinson
 FUENTE1|La Nacion
-NOTICIA2|La angustia de Mariano Martínez por el cierre del tradicional colegio de Belgrano al que asi...
-DETALLE2|Tras confirmarse meses atrás que la histórica institución educativa no continuaría el próximo ciclo lectivo, el actor compartió su tristeza en redes sociales; “Despedidas que no elegimos”, destacó
-FUENTE2|La Nacion
-NOTICIA3|Aumentó la presión de los impuestos del Estado y pasaron a llevarse 6 de cada 10 pesos de lo...
-DETALLE3|Desde septiembre pasado, un indicador que mide la Fundación Agropecuaria para el Desarrollo de Argentina (FADA) subió del 58,2 al 60%; menores precios de los granos y más costos influyeron en la tendencia
+NOTICIA2|El régimen de Xi Jinping más allá de sus fronteras: espionaje, intimidación y control político
+DETALLE2|El sistema de seguridad chino combina inteligencia, presión diplomática, vigilancia digital y hostigamiento a familiares para controlar a disidentes y críticos fuera de sus límites geográficos
+FUENTE2|Infobae Mundo
+NOTICIA3|Un constructor en Texas dice que su negocio cayó a la mitad por las redadas del ICE: “Falta ...
+DETALLE3|Benigno Meléndez describió en una entrevista cómo los operativos migratorios afectaban sus obras en Weslaco; un informe de 2024 muestra el peso de los inmigrantes en el sector
 FUENTE3|La Nacion
-NOTICIA4|La FIFA aprobó más plazas para Sudamérica en el Mundial 2030: podría tener hasta 8 selecciones
-DETALLE4|Se confirmó que Argentina, Uruguay y Paraguay ya están clasificados para la próxima Copa del Mundo
-FUENTE4|La Nacion
-NOTICIA5|Murió Daniel Rossi, el modelo argentino que fue pareja de Madonna
-DETALLE5|Había alcanzado la fama internacional en los años 90 cuando tuvo un affaire con la cantante; también mantuvo una relación amorosa con Julieta Ortega
+NOTICIA4|Carne de hipopótamo infectada con ántrax mató a cinco personas y envió a 23 al hospital en K...
+DETALLE4|Otras 156 personas de aldeas cercanas al río Sabaki muestran síntomas de enfermedad y están siendo vigiladas por funcionarios de salud
+FUENTE4|Infobae Mundo
+NOTICIA5|Sofía Bonelli, novia de Claudio Paul Caniggia, celebró un importante logro académico junto a...
+DETALLE5|La mujer finalizó una especialización en gestión deportiva y compartió en sus redes sociales las postales de su graduación que se coronó con una cena con su pareja
 FUENTE5|La Nacion
 NOTICIA6|Avanza un frente de aire cálido y húmedo que traerá un marcado ascenso térmico, máximas supe...
 DETALLE6|El calor se intensificará antes del avance de un frente frío, con valores cercanos a los 40°C en sectores del NOA y Cuyo; la franja central tendrá precipitaciones abundantes y el AMBA espera su tarde más calurosa el jueves
 FUENTE6|La Nacion
-NOTICIA7|Rusia y Ucrania liberaron a 502 prisioneros de guerra cada uno como parte del megacanje supe...
-DETALLE7|Con mediación del país norteamericano y Emiratos Árabes Unidos, Moscú informó la repatriación de otro medio millar de militares rusos y la entrega de otros tantos ucranianos. El operativo global incluye a 3.404 personas y ya se cumplió más de la mitad del plan
-FUENTE7|Infobae Mundo
-NOTICIA8|Ante el crecimiento de la demanda: nace el primer programa de formación del país en ensayos ...
-DETALLE8|La propuesta busca dar respuesta a una industria que crece en el país; el nuevo plan académico apunta a jerarquizar el desempeño de profesionales de la salud en los centros especializados
+NOTICIA7|Daniel López Rosetti enumeró cuánto hay que caminar por semana para mejorar la salud mental
+DETALLE7|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+FUENTE7|La Nacion
+NOTICIA8|Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud
+DETALLE8|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
 FUENTE8|La Nacion
-NOTICIA9|Los insectos con pinzas que aparecen en Mar del Plata y suelen confundirse con escorpiones
-DETALLE9|Su presencia aumenta durante los meses cálidos y suelen refugiarse en jardines, parques y espacios húmedos; no poseen aguijón ni veneno y cumplen una función en el control de otras plagas
+NOTICIA9|La reflexión de Marian Rojas Estapé, psiquiatra, sobre cómo mejorar los vínculos
+DETALLE9|La especialista advirtió sobre las consecuencias de vivir acelerados y consumir contenidos sin detenerse a reflexionar; además, señaló que el desarrollo exterior de la sociedad no estuvo acompañado por una mayor atención a las emociones
 FUENTE9|La Nacion
-NOTICIA10|Así quedó conformada la final de la Copa Intercontinental 2026
-DETALLE10|París Saint Germain, que ya esperaba en la definición por ser campeón de la Champions League, se cruzará ante un sorprendente equipo africano
+NOTICIA10|Hay alerta amarilla por tormentas y lluvias para este miércoles 16 de diciembre: las provinc...
+DETALLE10|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la Ciudad la máxima será de 30°C
 FUENTE10|La Nacion
 NOTICIA11|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE11|La divisa opera a $1650 para la venta en el Banco Nación; en tanto, el dólar blue se ubica en los $1705 para la misma operación
+DETALLE11|La divisa opera a $1650 para la venta en el Banco Nación; en tanto, el dólar blue se ubica en los $1695 para la misma operación
 FUENTE11|La Nacion
-NOTICIA12|Plazo fijo: cuál es la tasa de interés banco por banco este miércoles 16 de diciembre
-DETALLE12|El Banco Central de la República Argentina (BCRA) les permite a los ahorristas conocer el rendimiento de estos instrumentos de inversión en pesos con una tabla comparativa de tasas
+NOTICIA12|Qué podemos aprender de El Principito sobre el manejo de las emociones
+DETALLE12|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE12|La Nacion
-NOTICIA13|Sesión en Diputados, EN VIVO: la eliminación de las PASO, biocombustibles y la ley Malvinas ...
-DETALLE13|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA13|La alegría de Xuxa al agotar un Vélez y agregar una nueva fecha: “Amo demasiado a la Argentina”
+DETALLE13|A través de sus historias de Instagram, la artista brasileña les dedicó un mensaje a los fans argentinos y mostró lo feliz que está por las repercusiones que tiene su regreso
 FUENTE13|La Nacion
-NOTICIA14|Ritondo habló antes del debate por la eliminación de las PASO: “El número está finito”
-DETALLE14|El presidente del bloque de Pro en Diputados admitió que el apoyo al proyecto oficialista “no es tan holgado como otras veces”
+NOTICIA14|Cómo funciona el swap con Estados Unidos por US$20.000 millones y qué margen tiene Trump par...
+DETALLE14|El acuerdo se renovó hasta 2027; por la activación en 2025, el BCRA pagó US$17,7 millones en intereses; qué puede cambiar con el nuevo Congreso estadounidense
 FUENTE14|La Nacion
-NOTICIA15|Cuándo cobran el aguinaldo los docentes en diciembre 2026
-DETALLE15|Se estima que las acreditaciones se realizarán antes de la Navidad; cuál es el motivo por el que no hay fecha confirmada
+NOTICIA15|Cita del día, Pedro Lyra, ingeniero civil: “El límite real para construir los edificios más ...
+DETALLE15|En plena carrera por alcanzar nuevas alturas, la construcción de rascacielos plantea grandes desafíos para la ingeniería y la arquitectura
 FUENTE15|La Nacion
-NOTICIA16|Fecha confirmada: cuándo se pagan los aguinaldos para los docentes y estatales de la provinc...
-DETALLE16|La Tesorería bonaerense fijó para el lunes 21 de diciembre el pago del medio aguinaldo; según el cronograma oficial, los fondos estarían depositados desde el sábado 19
+NOTICIA16|Qué dijo Riquelme: el presidente de Boca habló de Paredes, Arruabarrena y le respondió a Di ...
+DETALLE16|Hizo un balance de los tres títulos conquistados en 2026, un año que lo revitalizó como dirigente después de los duros cuestionamientos en el mundo xeneize
 FUENTE16|La Nacion
-NOTICIA17|El riesgo país cae y se acerca a los 900 puntos tras la confirmación del swap con el Tesoro ...
-DETALLE17|El indicador elaborado por JP Morgan abre la jornada bursátil con una baja de 45 unidades
+NOTICIA17|En Avengers: Doomsday, Marvel se entrega a sus fans y sacrifica la evolución de su universo ...
+DETALLE17|No faltan secuencias espectaculares y momentos de genuina emoción, pero este nuevo capítulo mantiene intactos los dilemas a los que se enfrenta el cine de superhéroes desde hace casi una década
 FUENTE17|La Nacion
-NOTICIA18|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
-DETALLE18|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
+NOTICIA18|La FIFA aprobó más plazas para Sudamérica en el Mundial 2030: podría tener hasta 8 selecciones
+DETALLE18|Se confirmó que Argentina, Uruguay y Paraguay ya están clasificados para la próxima Copa del Mundo
 FUENTE18|La Nacion
-NOTICIA19|Duna: Parte tres es una experiencia cinematográfica que asombra desde su espectacularidad y ...
-DETALLE19|El director Denis Villeneuve acierta con una narración clara, aunque no logra superar cierta frialdad emocional.
+NOTICIA19|Trump se instala 23 días en Florida y la Casa Blanca insiste en que no son vacaciones
+DETALLE19|El presidente pasará las fiestas en Florida, en la estadía más larga fuera de Washington de sus dos mandatos; la Casa Blanca asegura que mantendrá su agenda habitual, aunque el viaje le permitirá sumar días de golf
 FUENTE19|La Nacion
-NOTICIA20|Gordo de Navidad 2026: cuándo es el sorteo del gran premio de la lotería
-DETALLE20|El sorteo es una tradición de todos los años y lo realiza la Lotería de la Provincia de Buenos Aires; qué tener en cuenta
-FUENTE20|La Nacion
+NOTICIA20|Rusia y Ucrania liberaron a 502 prisioneros de guerra cada uno como parte del megacanje supe...
+DETALLE20|Con mediación del país norteamericano y Emiratos Árabes Unidos, Moscú informó la repatriación de otro medio millar de militares rusos y la entrega de otros tantos ucranianos. El operativo global incluye a 3.404 personas y ya se cumplió más de la mitad del plan
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
