@@ -1,10 +1,10 @@
 CANAL|CoradirLab TV
-CLIMA|23.2 C - Nublado - Viento 30.9 km/h O
-ACTUALIZADO|2026-12-16 12:01:21
+CLIMA|23.2 C - Nublado - Viento 31.6 km/h O
+ACTUALIZADO|2026-12-16 12:16:49
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Fiesta-Nacional-del-Chamame-gratis-parque-centenario-teresa-parodi-antonio-tarrago-ros
-DETALLE1|El espectáculo también contará con Exequiel Fernández y su conjunto; será el lanzamiento oficial de la 36ª Fiesta Nacional del Chamamé, que se realizará en Corrientes en enero de 2027
+NOTICIA1|Patricia Bullrich, en WCD 2026: un repaso de su carrera, el rol de la mujer en la política y...
+DETALLE1|La jefa del bloque libertario en el Senado lideró el panel “Liderar en la política” del evento “Reconocimiento a la Mujer Destacada en el Ámbito Empresarial”, organizado por LA NACION.
 FUENTE1|La Nacion
 NOTICIA2|El gobierno porteño relativiza el impacto del incendio del trambús y Jorge Macri cerró el añ...
 DETALLE2|Funcionarios porteños confían en que el episodio no los perjudicará en las encuestas, donde señalan que no surgen rivales capaces de disputarle la reelección
@@ -12,56 +12,56 @@ FUENTE2|La Nacion
 NOTICIA3|Sesión en Diputados, EN VIVO: la eliminación de las PASO, biocombustibles y la ley Malvinas ...
 DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Murió Daniel Rossi, el modelo argentino que fue pareja de Madonna
-DETALLE4|Había alcanzado la fama internacional en los años 90 cuando tuvo un affaire con la cantante; también mantuvo una relación amorosa con Julieta Ortega
+NOTICIA4|Migrante latino explica cómo terminó cantando con dos agentes del ICE durante su detención e...
+DETALLE4|Nicaragüense detenido por el ICE explica el video de “La Chona”: qué documentos dice que mostró, cómo salió de EE.UU. y qué protege un permiso de trabajo.
 FUENTE4|La Nacion
-NOTICIA5|La FIFA aprobó más plazas para Sudamérica en el Mundial 2030: podría tener hasta 8 selecciones
-DETALLE5|Se confirmó que Argentina, Uruguay y Paraguay ya están clasificados para la próxima Copa del Mundo
+NOTICIA5|Banksy se despide de 2026 con una ironía visual que critica el optimismo obligatorio
+DETALLE5|El famoso artista anónimo había estado siete meses tapado; ahora, tras el mural minimalista de Michael Caine que la semana pasada pintó en Londres, llama la atención en Gales con un “Smile” de fin de año que se adjudica como “The Office Party”
 FUENTE5|La Nacion
-NOTICIA6|Giro periodístico en FM Now, cambios de horarios en Mitre y Urbana Play llega a la playa
-DETALLE6|La FM 97.9 planea convertirse en una radio 100% periodística y crece la incertidumbre entre sus figuras; Adrián Ventura asumirá la conducción de Aire de noticias y la 104.3 se muda a la Costa Atlántica
+NOTICIA6|A qué hora juega PSG vs. Mamelodi Sundowns, por la Copa Intercontinental 2026
+DETALLE6|El combinado parisino y el conjunto sudafricano se enfrentan este miércoles en Qatar, con arbitraje del salvadoreño Iván Barton, por la final del certamen internacional
 FUENTE6|La Nacion
-NOTICIA7|Facundo Farías intimó a San Lorenzo por 100 mil dólares: la dirigencia tiene 48 horas para p...
-DETALLE7|El delantero intimó a la dirigencia de Boedo por una deuda salarial cercana a los 100 mil dólares y otorgó un plazo de 48 horas para regularizar el pago.Si no cancelan el monto adeudado, el atacante buscará rescindir su vínculo para retornar a Estudiantes de La Plata.
-FUENTE7|Clarin
-NOTICIA8|Un proyectil alcanza a un petrolero y provoca un incendio en el golfo
-DETALLE8|Un buque cisterna fue impactado por un proyectil en el Golfo, causando un incendio. El incidente ocurrió cerca de Arabia Saudita, según UKMTO.El ataque se suma a la escalada de agresiones en la región, donde Irán busca reafirmar su control pese a la presencia de escoltas de EE.UU.
-FUENTE8|Clarin
-NOTICIA9|El riesgo país perfora los 900 puntos tras la renovación del swap con el Tesoro de Estados U...
-DETALLE9|El indicador elaborado por JP Morgan registra una baja de 48 unidades y los bonos soberanos extienden el rebote de ayer; las acciones argentinas tienden al alza tanto en Wall Street como en el mercado local
+NOTICIA7|Detuvieron al marido de Brooke Shields, Chris Henchy, tras un accidente: sospechan que condu...
+DETALLE7|El productor pasó la noche en una comisaría; el informe policial detalla que se negó a la prueba de alcoholemia y contradice a su abogado
+FUENTE7|La Nacion
+NOTICIA8|“Un sueño navideño”: los semilleros del Colón y del San Martín bailan juntos, de día y al ai...
+DETALLE8|Con funciones en la sala y junto a la Floralis Genérica de Palermo, se duplican este año los “Cascanueces”; mientras el gran clásico, con entradas agotadas, se estrena mañana, esta versión para chicos trae a partir del fin de semana una mirada más contemporánea
+FUENTE8|La Nacion
+NOTICIA9|“Necesitamos una revolución”: fuerte llamado de atención en un evento del agro sobre la educ...
+DETALLE9|En el encuentro Argentina Visión 2040, referentes del sector privado y académico coincidieron en que el deterioro educativo es uno de los principales obstáculos para el crecimiento sostenido del país
 FUENTE9|La Nacion
-NOTICIA10|Perros mayores: cuáles son las señales de deterioro cognitivo que las familias pueden confun...
-DETALLE10|Perderse en casa o cambiar el sueño puede indicar algo más.La evaluación veterinaria ayuda a descartar otras causas y orientar los cuidados.
-FUENTE10|Clarin
-NOTICIA11|Jazmín Chebar desembarca en Madrid y acelera su expansión en México
-DETALLE11|La marca de indumentaria fundada en Buenos Aires profundiza una estrategia global basada en el diseño argentino como diferencial
+NOTICIA10|Fiesta Nacional del Chamame: cuándo y dónde toca gratis Teresa Parodi y Antonio Tarragó Ros
+DETALLE10|El espectáculo también contará con Exequiel Fernández y su conjunto; será el lanzamiento oficial de la 36ª Fiesta Nacional del Chamamé, que se realizará en Corrientes en enero de 2027
+FUENTE10|La Nacion
+NOTICIA11|¿Qué tan felices somos? Crece el nivel de insatisfacción con la vida de los argentinos y los...
+DETALLE11|El nivel de felicidad argentino es el más bajo desde 2018 y cayó por tercer año consecutivo, de acuerdo a un estudio nacional; los aspectos de la vida que más influyen
 FUENTE11|La Nacion
-NOTICIA12|Rating del martes: MasterChef Celebrity se impuso con su gala de última oportunidad, en la q...
-DETALLE12|El reality gastronómico conducido por Wanda Nara recreó unas vacaciones en la Costa Atlántica. Cómo les fue a los demás canales, en un día de promedios bajos.
-FUENTE12|Clarin
-NOTICIA13|Las cinco claves del G20 de Trump y los curiosos gestos que revelaron la trastienda del poder
-DETALLE13|La cumbre en Florida le dio una inesperada tribuna a Putin, dejó un saldo favorable para Xi y expuso las profundas diferencias entre las potencias sobre la guerra en Ucrania y la IA
+NOTICIA12|Murió Daniel Rossi, el modelo argentino que fue pareja de Madonna
+DETALLE12|Había alcanzado la fama internacional en los años 90 cuando tuvo un affaire con la cantante; también mantuvo una relación amorosa con Julieta Ortega
+FUENTE12|La Nacion
+NOTICIA13|La FIFA aprobó más plazas para Sudamérica en el Mundial 2030: podría tener hasta 8 selecciones
+DETALLE13|Se confirmó que Argentina, Uruguay y Paraguay ya están clasificados para la próxima Copa del Mundo
 FUENTE13|La Nacion
-NOTICIA14|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE14|La divisa opera a $1650 para la venta en el Banco Nación; en tanto, el dólar blue se ubica en los $1695 para la misma operación
+NOTICIA14|Giro periodístico en FM Now, cambios de horarios en Mitre y Urbana Play llega a la playa
+DETALLE14|La FM 97.9 planea convertirse en una radio 100% periodística y crece la incertidumbre entre sus figuras; Adrián Ventura asumirá la conducción de Aire de noticias y la 104.3 se muda a la Costa Atlántica
 FUENTE14|La Nacion
-NOTICIA15|Unas 130 centrales eléctricas previstas en EEUU para la IA contaminarían más que Alemania, s...
-DETALLE15|Estados Unidos planea construir 130 plantas de gas para centros de datos de IA, superando emisiones de Alemania, según un informe ambiental.La expansión contrasta con el rechazo ciudadano a proyectos de IA, generando una desconexión entre la política y el deseo popular.
+NOTICIA15|Facundo Farías intimó a San Lorenzo por 100 mil dólares: la dirigencia tiene 48 horas para p...
+DETALLE15|El delantero intimó a la dirigencia de Boedo por una deuda salarial cercana a los 100 mil dólares y otorgó un plazo de 48 horas para regularizar el pago.Si no cancelan el monto adeudado, el atacante buscará rescindir su vínculo para retornar a Estudiantes de La Plata.
 FUENTE15|Clarin
-NOTICIA16|La mayoría de aficionados al béisbol cree importante el tope salarial de acuerdo a sondeo
-DETALLE16|La encuesta revela que muchos seguidores del béisbol apoyan un límite salarial para garantizar la competitividad, aunque hay opiniones divididas.El conflicto laboral podría afectar la temporada 2027, con aficionados culpando tanto a jugadores como a propietarios por las posibles cancelaciones.
+NOTICIA16|Un proyectil alcanza a un petrolero y provoca un incendio en el golfo
+DETALLE16|Un buque cisterna fue impactado por un proyectil en el Golfo, causando un incendio. El incidente ocurrió cerca de Arabia Saudita, según UKMTO.El ataque se suma a la escalada de agresiones en la región, donde Irán busca reafirmar su control pese a la presencia de escoltas de EE.UU.
 FUENTE16|Clarin
-NOTICIA17|Seis pájaros y las sedes de las principales instituciones de la UE: así son los nuevos bille...
-DETALLE17|La propuesta llego por parte de un estudio de diseño alemán; la implementación de los nuevos billetes está estipulado para principios de la década del 2030
+NOTICIA17|El riesgo país perfora los 900 puntos tras la renovación del swap con el Tesoro de Estados U...
+DETALLE17|El indicador elaborado por JP Morgan registra una baja de 48 unidades y los bonos soberanos extienden el rebote de ayer; las acciones argentinas tienden al alza tanto en Wall Street como en el mercado local
 FUENTE17|La Nacion
-NOTICIA18|Maru Botana contó el secreto de su pan dulce casero para Navidad: cuánto cuesta y dónde se v...
-DETALLE18|La pastelera habló con LA NACION y dio detalles del secreto de su receta para estas Fiestas; a cuánto se vende este clásico y dónde podés conseguirlo
-FUENTE18|La Nacion
-NOTICIA19|Witkoff y Kushner hablaron tras el megacanje de prisioneros Rusia-Ucrania: “Construye confia...
-DETALLE19|Los enviados de Donald Trump presenciaron la llegada de los autobuses con prisioneros de ambas partes en Bielorrusia. Reclamaron “más compromiso” de Moscú y Kiev para evitar que nuevas olas de jóvenes vayan al frente
-FUENTE19|Infobae Mundo
-NOTICIA20|Un gigante da el primer paso: la Argentina exportará trigo a China por segundo año consecuti...
-DETALLE20|Ese mercado será uno de los destinos del cereal de la nueva cosecha
-FUENTE20|La Nacion
+NOTICIA18|Perros mayores: cuáles son las señales de deterioro cognitivo que las familias pueden confun...
+DETALLE18|Perderse en casa o cambiar el sueño puede indicar algo más.La evaluación veterinaria ayuda a descartar otras causas y orientar los cuidados.
+FUENTE18|Clarin
+NOTICIA19|Jazmín Chebar desembarca en Madrid y acelera su expansión en México
+DETALLE19|La marca de indumentaria fundada en Buenos Aires profundiza una estrategia global basada en el diseño argentino como diferencial
+FUENTE19|La Nacion
+NOTICIA20|Rating del martes: MasterChef Celebrity se impuso con su gala de última oportunidad, en la q...
+DETALLE20|El reality gastronómico conducido por Wanda Nara recreó unas vacaciones en la Costa Atlántica. Cómo les fue a los demás canales, en un día de promedios bajos.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
