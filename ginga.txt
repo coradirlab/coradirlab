@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.3 C - Despejado - Viento 12.5 km/h NE
-ACTUALIZADO|2026-12-17 20:28:52
+CLIMA|15 C - Despejado - Viento 9.8 km/h NE
+ACTUALIZADO|2026-12-17 20:57:30
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Los países nórdicos unen su poder aéreo para disuadir a Rusia tras décadas de diplomacia de paz
-DETALLE1|Suecia, Noruega, Finlandia y Dinamarca quieren que unos 250 cazas operen sin barreras entre sus territorios; las dudas sobre el respaldo de Washington aceleran un plan que todavía necesita una base legal común
-FUENTE1|Infobae Mundo
-NOTICIA2|Real Madrid pasó sin sobresaltos en la Copa del Rey: ganaba fácil, pero su arquero se hizo u...
-DETALLE2|El equipo de Mourinho se impuso con mayoría de suplentes; este viernes conocerá a su rival en la próxima instancia
+NOTICIA1|Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei
+DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE1|La Nacion
+NOTICIA2|Avanza un frente de aire cálido y húmedo que traerá un marcado ascenso térmico, máximas supe...
+DETALLE2|El calor se intensificará antes del avance de un frente frío, con valores cercanos a los 40°C en sectores del NOA y Cuyo; la franja central tendrá precipitaciones abundantes y el AMBA espera su tarde más calurosa este jueves
 FUENTE2|La Nacion
-NOTICIA3|Dieron de alta a los heridos: la policía confirmó la mecánica del choque entre el camión y e...
-DETALLE3|El impacto, sobre la ruta BR-386 en Rio Grande do Sul, provocó la muerte de los dos choferes; realizan peritajes para determinar las causas
+NOTICIA3|La reflexión de Marian Rojas Estapé, psiquiatra, sobre cómo mejorar los vínculos
+DETALLE3|La especialista advirtió sobre las consecuencias de vivir acelerados y consumir contenidos sin detenerse a reflexionar; además, señaló que el desarrollo exterior de la sociedad no estuvo acompañado por una mayor atención a las emociones
 FUENTE3|La Nacion
-NOTICIA4|Megasesión en el Senado: el Gobierno busca aprobar el presupuesto 2027, el Súper RIGI y la L...
-DETALLE4|La Cámara alta debate la ley de leyes, que volvería a Diputados tras el acuerdo con las universidades; la gestión de Milei debió postergar el tratamiento del pacto con EE.UU.
-FUENTE4|La Nacion
-NOTICIA5|Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei
-DETALLE5|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA4|Eisenkot recibió al jefe del Comando Central de Estados UNidos antes de su reunión con Donal...
+DETALLE4|El encuentro contó con la participación de los principales responsables militares y diplomáticos de ambos países, en medio de las tensiones por Irán, el Líbano y Gaza
+FUENTE4|Infobae Mundo
+NOTICIA5|Colesterol: qué hacer si tenés niveles altos y cuáles pueden ser los efectos adversos del tr...
+DETALLE5|Jorge Tartaglione, cardiólogo, advirtió en LN+ sobre la importancia de conocer los niveles de lípidos en sangre; destacó que el tratamiento requiere un enfoque multidisciplinario que combina alimentación, ejercicio y medicación nocturna
 FUENTE5|La Nacion
-NOTICIA6|Tres muertos y un herido grave tras un choque frontal entre una camioneta y un automóvil
-DETALLE6|El mortal accidente se registró en la ruta provincial 1, en los alrededores de la ciudad de Viedma
+NOTICIA6|La FIA homologó por primera vez un vehículo car cross diseñado en el país: “Hito histórico”
+DETALLE6|El ACA destacó que el reconocimiento puede tener un impacto en la “accesibilidad al automovilismo”
 FUENTE6|La Nacion
-NOTICIA7|Juan Grabois se lanzó como candidato a gobernador bonaerense y llamó a que la “inhumanidad” ...
-DETALLE7|“Por nuestra familia; por barrios dignos y paz”, resumió su propuesta el dirigente social; habló de la consigna de ‘Tierra, Techo y Trabajo’
+NOTICIA7|El verdadero lujo: el arte de saber hacer
+DETALLE7|Cada oficio encierra un saber que es fundamental transmitir de generación en generación
 FUENTE7|La Nacion
-NOTICIA8|Publicada en Estados Unidos: la nueva guía para prevenir infartos y ACV incluye un consejo i...
-DETALLE8|El documento, elaborado por un comité multidisciplinario, actualiza los criterios, los análisis diagnósticos y los tratamientos
+NOTICIA8|Un ciclista murió atropellado por un camión en Mar del Plata
+DETALLE8|El accidente ocurrió en la Avenida Peralta Ramos; la justicia investiga las circunstancias del accidente vial
 FUENTE8|La Nacion
-NOTICIA9|Boca y River, al bombo 1 del sorteo de la Copa Libertadores como cabezas de serie
-DETALLE9|Independiente Rivadavia jugará con The Strongest (Bolivia) en la fase 2 de la etapa preliminar
+NOTICIA9|Real Madrid pasó sin sobresaltos en la Copa del Rey: ganaba fácil, pero su arquero se hizo u...
+DETALLE9|El equipo de Mourinho se impuso con mayoría de suplentes; este viernes conocerá a su rival en la próxima instancia
 FUENTE9|La Nacion
-NOTICIA10|Siria dijo que el ataque de Israel que mató a cuatro cascos azules pone en riesgo la estabil...
-DETALLE10|La misión de observación señaló que otros siete miembros permanecían bajo cuidado médico en Camp Faouar, mientras cuatro heridos recibían atención en hospitales del país vecino tras el disparo ocurrido
+NOTICIA10|Los países nórdicos unen su poder aéreo para disuadir a Rusia tras décadas de diplomacia de paz
+DETALLE10|Suecia, Noruega, Finlandia y Dinamarca quieren que unos 250 cazas operen sin barreras entre sus territorios; las dudas sobre el respaldo de Washington aceleran un plan que todavía necesita una base legal común
 FUENTE10|Infobae Mundo
-NOTICIA11|Vive en la Patagonia, está en peligro de extinción y no es una especie muy conocida: buscan ...
-DETALLE11|El chinchillón anaranjado enfrenta una crisis poblacional en Santa Cruz; legisladores impulsan una ley para declararlo monumento natural provincial
+NOTICIA11|Dieron de alta a los heridos: la policía confirmó la mecánica del choque entre el camión y e...
+DETALLE11|El impacto, sobre la ruta BR-386 en Rio Grande do Sul, provocó la muerte de los dos choferes; realizan peritajes para determinar las causas
 FUENTE11|La Nacion
-NOTICIA12|La agenda de la TV del viernes: Lautaro Martínez con Inter en la Serie A y Bayern Munich en ...
-DETALLE12|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
+NOTICIA12|Megasesión en el Senado: el Gobierno busca aprobar el presupuesto 2027, el Súper RIGI y la L...
+DETALLE12|La Cámara alta debate la ley de leyes, que volvería a Diputados tras el acuerdo con las universidades; la gestión de Milei debió postergar el tratamiento del pacto con EE.UU.
 FUENTE12|La Nacion
-NOTICIA13|El modus operandi de agentes del ICE para aumentar las deportaciones que revelaron jueces al...
-DETALLE13|Agentes del ICE: jueces federales hallaron más de 40 veces datos falsos en registros o testimonios. Qué tácticas documentaron y qué responde el DHS.
+NOTICIA13|Tres muertos y un herido grave tras un choque frontal entre una camioneta y un automóvil
+DETALLE13|El mortal accidente se registró en la ruta provincial 1, en los alrededores de la ciudad de Viedma
 FUENTE13|La Nacion
-NOTICIA14|Suspenden al Banco MasVentas y pasan sus depositantes al Galicia
-DETALLE14|El BCRA lo dispuso por 30 días para avanzar en una reestructuración de esta entidad con sucursales en Salta y Jujuy
+NOTICIA14|Juan Grabois se lanzó como candidato a gobernador bonaerense y llamó a que la “inhumanidad” ...
+DETALLE14|“Por nuestra familia; por barrios dignos y paz”, resumió su propuesta el dirigente social; habló de la consigna de ‘Tierra, Techo y Trabajo’
 FUENTE14|La Nacion
-NOTICIA15|Kicillof aceptó que el presupuesto bonaerense incluya un fondo a repartir entre los 135 muni...
-DETALLE15|El Gobernador dio su aval para que ese rubro quede separado de la Ley de Financiamiento, que pasó para el año que viene; el pedido fue de intendentes y legisladores
+NOTICIA15|Publicada en Estados Unidos: la nueva guía para prevenir infartos y ACV incluye un consejo i...
+DETALLE15|El documento, elaborado por un comité multidisciplinario, actualiza los criterios, los análisis diagnósticos y los tratamientos
 FUENTE15|La Nacion
-NOTICIA16|Cambios en América: termina la primera temporada del ciclo de Tomás Rebord
-DETALLE16|El programa Dominbord se emite los domingos; el 20 se transmitirá el último
+NOTICIA16|Boca y River, al bombo 1 del sorteo de la Copa Libertadores como cabezas de serie
+DETALLE16|Independiente Rivadavia jugará con The Strongest (Bolivia) en la fase 2 de la etapa preliminar
 FUENTE16|La Nacion
-NOTICIA17|Grabois se lanzó como candidato a gobernador bonaerense y suma otro motivo de tensión entre ...
-DETALLE17|El diputado expresó su intención de postularse en la provincia con un video en redes sociales.Cercano a Cristina, respalda el proyecto presidencial de Kicillof. Pero los dos sectores impulsarán otros candidatos.
-FUENTE17|Clarin
-NOTICIA18|Entre la ideología y la “odiología”
-DETALLE18|Emerge la antipolítica: esa astuta manera de hacer política jurando que uno no es político y que detesta a la política.
-FUENTE18|Clarin
-NOTICIA19|Pastor en EEUU financiaba su lujosa vida con el dinero de sus feligreses pobres, según fiscalía
-DETALLE19|Un líder religioso es acusado de gastar millones en lujos mientras sus seguidores vivían en penuria, según fiscales estadounidenses. El sospechoso, detenido en California, enfrenta cargos de fraude por usar donaciones de su congregación para su beneficio personal.
-FUENTE19|Clarin
-NOTICIA20|Polémica: el Gobierno avanza sobre 1800 hectáreas administradas por el INTA que fueron donad...
-DETALLE20|Se trata de la Colonia Ferrari, en el partido bonaerense de Maipú; la AABE abrió un expediente para evaluar su eventual venta; una fundación que produce alimentos para 180 chicos y asiste a 300 familias recurrió a la Justicia
+NOTICIA17|Siria dijo que el ataque de Israel que mató a cuatro cascos azules pone en riesgo la estabil...
+DETALLE17|La misión de observación señaló que otros siete miembros permanecían bajo cuidado médico en Camp Faouar, mientras cuatro heridos recibían atención en hospitales del país vecino tras el disparo ocurrido
+FUENTE17|Infobae Mundo
+NOTICIA18|Vive en la Patagonia, está en peligro de extinción y no es una especie muy conocida: buscan ...
+DETALLE18|El chinchillón anaranjado enfrenta una crisis poblacional en Santa Cruz; legisladores impulsan una ley para declararlo monumento natural provincial
+FUENTE18|La Nacion
+NOTICIA19|La agenda de la TV del viernes: Lautaro Martínez con Inter en la Serie A y Bayern Munich en ...
+DETALLE19|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
+FUENTE19|La Nacion
+NOTICIA20|El modus operandi de agentes del ICE para aumentar las deportaciones que revelaron jueces al...
+DETALLE20|Agentes del ICE: jueces federales hallaron más de 40 veces datos falsos en registros o testimonios. Qué tácticas documentaron y qué responde el DHS.
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
