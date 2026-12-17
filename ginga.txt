@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|22.2 C - Despejado - Viento 29.2 km/h O
-ACTUALIZADO|2026-12-16 21:01:17
+CLIMA|21.4 C - Despejado - Viento 30.4 km/h O
+ACTUALIZADO|2026-12-16 21:41:29
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Yanina Latorre contó cuánto saben los hijos de Mauro Icardi y la China Suárez del embarazo
-DETALLE1|La conductora contó al aire que habló con Wanda Nara y aclaró que las nenas no tienen conocimiento de la noticia, mientras la licenciada Matera le pidió a la empresaria que les cuente sobre la llegada del hermanito
+NOTICIA1|La reacción de Luis Caputo luego de que el Indec oficializara la recesión técnica del primer...
+DETALLE1|“Un trimestre flojo y ya todos pidiendo emitir para ‘asegurar’ las elecciones”, tuiteó el ministro de Economía, al rechazar un eventual “plan platita”
 FUENTE1|La Nacion
-NOTICIA2|Día del Migrante: el Mercosur instituye el 18 de diciembre como fecha de interés regional
-DETALLE2|Además, creó la Semana de las Personas Migrantes que se celebrará cada año del 12 al 18; distinción para una asociación civil argentina
+NOTICIA2|El plan de Nithya Raman para frenar al ICE y reducir los operativos migratorios en Los Angeles
+DETALLE2|Plan de Nithya Raman contra el ICE: las seis medidas sobre policía, datos, propiedades y defensa legal en Los Angeles, y qué límites enfrenta la ciudad.
 FUENTE2|La Nacion
-NOTICIA3|Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud
-DETALLE3|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
-FUENTE3|La Nacion
-NOTICIA4|Daniel López Rosetti enumeró cuánto hay que caminar por semana para mejorar la salud mental
-DETALLE4|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+NOTICIA3|Zelensky se mostró dispuesto a reunirse con Putin para negociar una salida a la guerra en Uc...
+DETALLE3|El presidente ucraniano planteó la posibilidad de un encuentro en un país neutral y pidió que la tregua durante las fiestas de Navidad y Año Nuevo sirva para iniciar un cese de hostilidades más prolongado. También respaldó la mediación de Donald Trump y reclamó mayor coordinación militar europea
+FUENTE3|Infobae Mundo
+NOTICIA4|Sesión en Diputados, EN VIVO: la eliminación de las PASO, biocombustibles y la ley Malvinas ...
+DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|El primer ministro de Israel prometió castigar los ataques racistas contra árabes en las pro...
-DETALLE5|Gadi Eisenkot, en el cargo desde el 10 de diciembre gracias a los votos de un partido árabe, responsabilizó a años de incitación por las agresiones a conductores en Jerusalén y Tel Aviv. Benjamin Netanyahu convocó a otra marcha para el sábado
-FUENTE5|Infobae Mundo
-NOTICIA6|Sesión en Diputados, EN VIVO: la eliminación de las PASO, biocombustibles y la ley Malvinas ...
-DETALLE6|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA5|El blooper en la Copa de Portugal: un arquero le erró a la pelota y le marcaron un gol a los...
+DETALLE5|El español Fran Vieites protagonizó una increíble equivocación en el duelo entre Marítimo y Lusitânia de Lourosa
+FUENTE5|La Nacion
+NOTICIA6|El diputado libertario Agustín Romo reaccionó con insultos y descalificaciones a un reclamo ...
+DETALLE6|La exmilitante de LLA le reprochó al legislador bonaerense haber interrumpido el contacto con ella y provocó un fuerte cruce en X
 FUENTE6|La Nacion
-NOTICIA7|Faustino Oro se destaca en el torneo magistral de ajedrez Szmetan-Giardelli
-DETALLE7|El certamen evoca a los grandes maestros internacionales
+NOTICIA7|Mario Alonso Puig reveló cómo influye el amor en nuestro bienestar y felicidad
+DETALLE7|El cirujano y conferencista español reflexionó, en diálogo con LA NACION, sobre el bienestar, el amor y la importancia de aceptar las propias heridas
 FUENTE7|La Nacion
-NOTICIA8|El Niño: el verano comenzará con fuertes tormentas, de más de 100 milímetros, y temperaturas...
-DETALLE8|La Bolsa de Cereales de Buenos Aires anticipó importantes lluvias en distintas zonas de la región pampeana; hacia fin de año se espera el ingreso de un nuevo frente
+NOTICIA8|Yanina Latorre contó cuánto saben los hijos de Mauro Icardi y la China Suárez del embarazo
+DETALLE8|La conductora contó al aire que habló con Wanda Nara y aclaró que las nenas no tienen conocimiento de la noticia, mientras la licenciada Matera le pidió a la empresaria que les cuente sobre la llegada del hermanito
 FUENTE8|La Nacion
-NOTICIA9|Todas las películas y series que hay que ver para entender Avengers: Doomsday
-DETALLE9|El estreno de la nueva apuesta de Marvel Studios exige una preparación estratégica; los directores Joe y Anthony Russo sugieren poner la atención en algunas producciones para comprender la magnitud del conflicto multiversal
+NOTICIA9|Día del Migrante: el Mercosur instituye el 18 de diciembre como fecha de interés regional
+DETALLE9|Además, creó la Semana de las Personas Migrantes que se celebrará cada año del 12 al 18; distinción para una asociación civil argentina
 FUENTE9|La Nacion
-NOTICIA10|Antonela Roccuzzo compartió un video “bien argento” en las redes y dio indicios de que ya es...
-DETALLE10|La influencer y empresaria compartió un clásico porteño y revolucionó a sus seguidores; la gran pregunta es si ya está en Buenos Aires junto a Messi para presenciar el casamiento de Tini Stoessel y Rodrigo De Paul; los detalles en la nota
+NOTICIA10|Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud
+DETALLE10|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
 FUENTE10|La Nacion
-NOTICIA11|Dejó crecer un bosque en el jardín de su casa en La Lucila y hoy ofrece visitas guiadas
-DETALLE11|Ricardo Barbetti comenzó a cultivar especies nativas en su residencia en zona norte desde hace casi 50 años; el jardín fue declarado patrimonio local y recibe visitantes desde hace más de dos décadas; descubrí los detalles
+NOTICIA11|Daniel López Rosetti enumeró cuánto hay que caminar por semana para mejorar la salud mental
+DETALLE11|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
 FUENTE11|La Nacion
-NOTICIA12|Las fotos del cumpleaños de Sarah Burlando, la hija de Barby Franco
-DETALLE12|La pequeña celebró su cumpleaños en el Palacio Sans Souci entre animadores, calesitas, un show de Panam y golosinas gigantes; descubrí los detalles
-FUENTE12|La Nacion
-NOTICIA13|Maru Botana contó el secreto de su pan dulce casero para Navidad: cuánto cuesta y dónde se v...
-DETALLE13|La pastelera habló con LA NACION y dio detalles del secreto de su receta para estas Fiestas; a cuánto se vende este clásico y dónde podés conseguirlo; descubrí los detalles
+NOTICIA12|El primer ministro de Israel prometió castigar los ataques racistas contra árabes en las pro...
+DETALLE12|Gadi Eisenkot, en el cargo desde el 10 de diciembre gracias a los votos de un partido árabe, responsabilizó a años de incitación por las agresiones a conductores en Jerusalén y Tel Aviv. Benjamin Netanyahu convocó a otra marcha para el sábado
+FUENTE12|Infobae Mundo
+NOTICIA13|Faustino Oro se destaca en el torneo magistral de ajedrez Szmetan-Giardelli
+DETALLE13|El certamen evoca a los grandes maestros internacionales
 FUENTE13|La Nacion
-NOTICIA14|Internaron a Emiliano Pinsón y compartió un video desde el hospital para llevar calma: “Un s...
-DETALLE14|El periodista deportivo dio a conocer dónde se encuentra internado y qué diagnóstico le dieron los médicos mientras sufre el avance del Parkinson; descubrí los detalles
-FUENTE14|La Nacion
-NOTICIA15|La alegría de Xuxa al agotar un Vélez y agregar una nueva fecha: “Amo demasiado a la Argentina”
-DETALLE15|A través de sus historias de Instagram, la artista brasileña les dedicó un mensaje a los fans argentinos y mostró lo feliz que está por las repercusiones que tiene su regreso; descubrí los detalles
-FUENTE15|La Nacion
-NOTICIA16|Sofía Bonelli, novia de Claudio Paul Caniggia, celebró un importante logro académico junto a...
-DETALLE16|La mujer finalizó una especialización en gestión deportiva y compartió en sus redes sociales las postales de su graduación que se coronó con una cena con su pareja; descubrí los detalles
+NOTICIA14|Fallece a los 99 años el obispo de mayor edad de Estados Unidos, Daniel Cronin
+DETALLE14|El prelado, quien falleció a los 99 años, tuvo una destacada carrera eclesiástica, sirviendo en África y el Vaticano antes de liderar Hartford.Desde su posición, impulsó programas de ayuda social, estableció residencias para clérigos y continuó activo tras su retiro en 2003.
+FUENTE14|Clarin
+NOTICIA15|Ataque israelí en Siria: murieron cuatro cascos azules y el flamante primer ministro prometi...
+DETALLE15|El episodio representa un revés para los intentos de Gadi Eisenkot de recomponer los vínculos diplomáticos a una semana de suceder a Benjamin Netanyahu.Desde la ONU confirmaron que el gobierno de Israel reconoció la autoría de los disparos contra la posición de paz y aseguró que no fueron intencionados.
+FUENTE15|Clarin
+NOTICIA16|El Niño: el verano comenzará con fuertes tormentas, de más de 100 milímetros, y temperaturas...
+DETALLE16|La Bolsa de Cereales de Buenos Aires anticipó importantes lluvias en distintas zonas de la región pampeana; hacia fin de año se espera el ingreso de un nuevo frente
 FUENTE16|La Nacion
-NOTICIA17|Los secretos de Doña Petrona para el matambre arrollado perfecto para Navidad: “Se prepara c...
-DETALLE17|En vísperas de las Fiestas conocé cómo replicar esta receta tradicional argentina, pero con el toque especial de la famosa cocinera televisiva; descubrí los detalles
+NOTICIA17|Todas las películas y series que hay que ver para entender Avengers: Doomsday
+DETALLE17|El estreno de la nueva apuesta de Marvel Studios exige una preparación estratégica; los directores Joe y Anthony Russo sugieren poner la atención en algunas producciones para comprender la magnitud del conflicto multiversal
 FUENTE17|La Nacion
-NOTICIA18|La angustia de Mariano Martínez por el cierre del tradicional colegio de Belgrano al que asi...
-DETALLE18|Tras confirmarse meses atrás que la histórica institución educativa no continuaría el próximo ciclo lectivo, el actor compartió su tristeza en redes sociales; “Despedidas que no elegimos”, destacó; descubrí los detalles
+NOTICIA18|Antonela Roccuzzo compartió un video “bien argento” en las redes y dio indicios de que ya es...
+DETALLE18|La influencer y empresaria compartió un clásico porteño y revolucionó a sus seguidores; la gran pregunta es si ya está en Buenos Aires junto a Messi para presenciar el casamiento de Tini Stoessel y Rodrigo De Paul; los detalles en la nota
 FUENTE18|La Nacion
-NOTICIA19|Qué dijo Mariana Fabbiani sobre la salud de su marido, Mariano Chihade, que fue operado de u...
-DETALLE19|Esta semana la conductora reapareció en las redes sociales para contar detalles de la evolución del productor y su propio futuro laboral; descubrí los detalles
+NOTICIA19|Dejó crecer un bosque en el jardín de su casa en La Lucila y hoy ofrece visitas guiadas
+DETALLE19|Ricardo Barbetti comenzó a cultivar especies nativas en su residencia en zona norte desde hace casi 50 años; el jardín fue declarado patrimonio local y recibe visitantes desde hace más de dos décadas; descubrí los detalles
 FUENTE19|La Nacion
-NOTICIA20|Pampita mostró su exigente entrenamiento y dejó un enigmático mensaje que descolocó a más de...
-DETALLE20|La modelo publicó en Instagram un video de su ejercitación y tuvo unas picantes palabras para los que siguen su actividad en las redes sociales; descubrí los detalles
+NOTICIA20|Las fotos del cumpleaños de Sarah Burlando, la hija de Barby Franco
+DETALLE20|La pequeña celebró su cumpleaños en el Palacio Sans Souci entre animadores, calesitas, un show de Panam y golosinas gigantes; descubrí los detalles
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
