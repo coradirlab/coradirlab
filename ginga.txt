@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|22.6 C - Despejado - Viento 29.7 km/h O
-ACTUALIZADO|2026-12-16 20:55:16
+CLIMA|22.2 C - Despejado - Viento 29.2 km/h O
+ACTUALIZADO|2026-12-16 21:01:17
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud
-DETALLE1|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
+NOTICIA1|Yanina Latorre contó cuánto saben los hijos de Mauro Icardi y la China Suárez del embarazo
+DETALLE1|La conductora contó al aire que habló con Wanda Nara y aclaró que las nenas no tienen conocimiento de la noticia, mientras la licenciada Matera le pidió a la empresaria que les cuente sobre la llegada del hermanito
 FUENTE1|La Nacion
-NOTICIA2|Daniel López Rosetti enumeró cuánto hay que caminar por semana para mejorar la salud mental
-DETALLE2|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+NOTICIA2|Día del Migrante: el Mercosur instituye el 18 de diciembre como fecha de interés regional
+DETALLE2|Además, creó la Semana de las Personas Migrantes que se celebrará cada año del 12 al 18; distinción para una asociación civil argentina
 FUENTE2|La Nacion
-NOTICIA3|El primer ministro de Israel prometió castigar los ataques racistas contra árabes en las pro...
-DETALLE3|Gadi Eisenkot, en el cargo desde el 10 de diciembre gracias a los votos de un partido árabe, responsabilizó a años de incitación por las agresiones a conductores en Jerusalén y Tel Aviv. Benjamin Netanyahu convocó a otra marcha para el sábado
-FUENTE3|Infobae Mundo
-NOTICIA4|Sesión en Diputados, EN VIVO: la eliminación de las PASO, biocombustibles y la ley Malvinas ...
-DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud
+DETALLE3|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
+FUENTE3|La Nacion
+NOTICIA4|Daniel López Rosetti enumeró cuánto hay que caminar por semana para mejorar la salud mental
+DETALLE4|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
 FUENTE4|La Nacion
-NOTICIA5|Faustino Oro se destaca en el torneo magistral de ajedrez Szmetan-Giardelli
-DETALLE5|El certamen evoca a los grandes maestros internacionales
-FUENTE5|La Nacion
-NOTICIA6|El Niño: el verano comenzará con fuertes tormentas, de más de 100 milímetros, y temperaturas...
-DETALLE6|La Bolsa de Cereales de Buenos Aires anticipó importantes lluvias en distintas zonas de la región pampeana; hacia fin de año se espera el ingreso de un nuevo frente
+NOTICIA5|El primer ministro de Israel prometió castigar los ataques racistas contra árabes en las pro...
+DETALLE5|Gadi Eisenkot, en el cargo desde el 10 de diciembre gracias a los votos de un partido árabe, responsabilizó a años de incitación por las agresiones a conductores en Jerusalén y Tel Aviv. Benjamin Netanyahu convocó a otra marcha para el sábado
+FUENTE5|Infobae Mundo
+NOTICIA6|Sesión en Diputados, EN VIVO: la eliminación de las PASO, biocombustibles y la ley Malvinas ...
+DETALLE6|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|Todas las películas y series que hay que ver para entender Avengers: Doomsday
-DETALLE7|El estreno de la nueva apuesta de Marvel Studios exige una preparación estratégica; los directores Joe y Anthony Russo sugieren poner la atención en algunas producciones para comprender la magnitud del conflicto multiversal
+NOTICIA7|Faustino Oro se destaca en el torneo magistral de ajedrez Szmetan-Giardelli
+DETALLE7|El certamen evoca a los grandes maestros internacionales
 FUENTE7|La Nacion
-NOTICIA8|Antonela Roccuzzo compartió un video “bien argento” en las redes y dio indicios de que ya es...
-DETALLE8|La influencer y empresaria compartió un clásico porteño y revolucionó a sus seguidores; la gran pregunta es si ya está en Buenos Aires junto a Messi para presenciar el casamiento de Tini Stoessel y Rodrigo De Paul; los detalles en la nota
+NOTICIA8|El Niño: el verano comenzará con fuertes tormentas, de más de 100 milímetros, y temperaturas...
+DETALLE8|La Bolsa de Cereales de Buenos Aires anticipó importantes lluvias en distintas zonas de la región pampeana; hacia fin de año se espera el ingreso de un nuevo frente
 FUENTE8|La Nacion
-NOTICIA9|Dejó crecer un bosque en el jardín de su casa en La Lucila y hoy ofrece visitas guiadas
-DETALLE9|Ricardo Barbetti comenzó a cultivar especies nativas en su residencia en zona norte desde hace casi 50 años; el jardín fue declarado patrimonio local y recibe visitantes desde hace más de dos décadas; descubrí los detalles
+NOTICIA9|Todas las películas y series que hay que ver para entender Avengers: Doomsday
+DETALLE9|El estreno de la nueva apuesta de Marvel Studios exige una preparación estratégica; los directores Joe y Anthony Russo sugieren poner la atención en algunas producciones para comprender la magnitud del conflicto multiversal
 FUENTE9|La Nacion
-NOTICIA10|Las fotos del cumpleaños de Sarah Burlando, la hija de Barby Franco
-DETALLE10|La pequeña celebró su cumpleaños en el Palacio Sans Souci entre animadores, calesitas, un show de Panam y golosinas gigantes; descubrí los detalles
+NOTICIA10|Antonela Roccuzzo compartió un video “bien argento” en las redes y dio indicios de que ya es...
+DETALLE10|La influencer y empresaria compartió un clásico porteño y revolucionó a sus seguidores; la gran pregunta es si ya está en Buenos Aires junto a Messi para presenciar el casamiento de Tini Stoessel y Rodrigo De Paul; los detalles en la nota
 FUENTE10|La Nacion
-NOTICIA11|Maru Botana contó el secreto de su pan dulce casero para Navidad: cuánto cuesta y dónde se v...
-DETALLE11|La pastelera habló con LA NACION y dio detalles del secreto de su receta para estas Fiestas; a cuánto se vende este clásico y dónde podés conseguirlo; descubrí los detalles
+NOTICIA11|Dejó crecer un bosque en el jardín de su casa en La Lucila y hoy ofrece visitas guiadas
+DETALLE11|Ricardo Barbetti comenzó a cultivar especies nativas en su residencia en zona norte desde hace casi 50 años; el jardín fue declarado patrimonio local y recibe visitantes desde hace más de dos décadas; descubrí los detalles
 FUENTE11|La Nacion
-NOTICIA12|Internaron a Emiliano Pinsón y compartió un video desde el hospital para llevar calma: “Un s...
-DETALLE12|El periodista deportivo dio a conocer dónde se encuentra internado y qué diagnóstico le dieron los médicos mientras sufre el avance del Parkinson; descubrí los detalles
+NOTICIA12|Las fotos del cumpleaños de Sarah Burlando, la hija de Barby Franco
+DETALLE12|La pequeña celebró su cumpleaños en el Palacio Sans Souci entre animadores, calesitas, un show de Panam y golosinas gigantes; descubrí los detalles
 FUENTE12|La Nacion
-NOTICIA13|La alegría de Xuxa al agotar un Vélez y agregar una nueva fecha: “Amo demasiado a la Argentina”
-DETALLE13|A través de sus historias de Instagram, la artista brasileña les dedicó un mensaje a los fans argentinos y mostró lo feliz que está por las repercusiones que tiene su regreso; descubrí los detalles
+NOTICIA13|Maru Botana contó el secreto de su pan dulce casero para Navidad: cuánto cuesta y dónde se v...
+DETALLE13|La pastelera habló con LA NACION y dio detalles del secreto de su receta para estas Fiestas; a cuánto se vende este clásico y dónde podés conseguirlo; descubrí los detalles
 FUENTE13|La Nacion
-NOTICIA14|Sofía Bonelli, novia de Claudio Paul Caniggia, celebró un importante logro académico junto a...
-DETALLE14|La mujer finalizó una especialización en gestión deportiva y compartió en sus redes sociales las postales de su graduación que se coronó con una cena con su pareja; descubrí los detalles
+NOTICIA14|Internaron a Emiliano Pinsón y compartió un video desde el hospital para llevar calma: “Un s...
+DETALLE14|El periodista deportivo dio a conocer dónde se encuentra internado y qué diagnóstico le dieron los médicos mientras sufre el avance del Parkinson; descubrí los detalles
 FUENTE14|La Nacion
-NOTICIA15|Los secretos de Doña Petrona para el matambre arrollado perfecto para Navidad: “Se prepara c...
-DETALLE15|En vísperas de las Fiestas conocé cómo replicar esta receta tradicional argentina, pero con el toque especial de la famosa cocinera televisiva; descubrí los detalles
+NOTICIA15|La alegría de Xuxa al agotar un Vélez y agregar una nueva fecha: “Amo demasiado a la Argentina”
+DETALLE15|A través de sus historias de Instagram, la artista brasileña les dedicó un mensaje a los fans argentinos y mostró lo feliz que está por las repercusiones que tiene su regreso; descubrí los detalles
 FUENTE15|La Nacion
-NOTICIA16|La angustia de Mariano Martínez por el cierre del tradicional colegio de Belgrano al que asi...
-DETALLE16|Tras confirmarse meses atrás que la histórica institución educativa no continuaría el próximo ciclo lectivo, el actor compartió su tristeza en redes sociales; “Despedidas que no elegimos”, destacó; descubrí los detalles
+NOTICIA16|Sofía Bonelli, novia de Claudio Paul Caniggia, celebró un importante logro académico junto a...
+DETALLE16|La mujer finalizó una especialización en gestión deportiva y compartió en sus redes sociales las postales de su graduación que se coronó con una cena con su pareja; descubrí los detalles
 FUENTE16|La Nacion
-NOTICIA17|Qué dijo Mariana Fabbiani sobre la salud de su marido, Mariano Chihade, que fue operado de u...
-DETALLE17|Esta semana la conductora reapareció en las redes sociales para contar detalles de la evolución del productor y su propio futuro laboral; descubrí los detalles
+NOTICIA17|Los secretos de Doña Petrona para el matambre arrollado perfecto para Navidad: “Se prepara c...
+DETALLE17|En vísperas de las Fiestas conocé cómo replicar esta receta tradicional argentina, pero con el toque especial de la famosa cocinera televisiva; descubrí los detalles
 FUENTE17|La Nacion
-NOTICIA18|Pampita mostró su exigente entrenamiento y dejó un enigmático mensaje que descolocó a más de...
-DETALLE18|La modelo publicó en Instagram un video de su ejercitación y tuvo unas picantes palabras para los que siguen su actividad en las redes sociales; descubrí los detalles
+NOTICIA18|La angustia de Mariano Martínez por el cierre del tradicional colegio de Belgrano al que asi...
+DETALLE18|Tras confirmarse meses atrás que la histórica institución educativa no continuaría el próximo ciclo lectivo, el actor compartió su tristeza en redes sociales; “Despedidas que no elegimos”, destacó; descubrí los detalles
 FUENTE18|La Nacion
-NOTICIA19|Maru Botana saludó a su hijo Matías por su cumpleaños y sorprendió al mostrar cómo está hoy
-DETALLE19|El joven celebró sus 23 años y su madre le dedicó un conmovedor posteo en Instagram que incluyó imágenes que evidenciaron el paso del tiempo; descubrí los detalles
+NOTICIA19|Qué dijo Mariana Fabbiani sobre la salud de su marido, Mariano Chihade, que fue operado de u...
+DETALLE19|Esta semana la conductora reapareció en las redes sociales para contar detalles de la evolución del productor y su propio futuro laboral; descubrí los detalles
 FUENTE19|La Nacion
-NOTICIA20|Dick Van Dyke, a los 101 años: “Creo que la gente nace con una perspectiva determinada y ent...
-DETALLE20|El artista celebró en su casa de Malibú otro año más de vida; qué enseñanza dejó a lo largo de sus entrevistas acerca de su secreto para la longevidad; los detalles en la nota
+NOTICIA20|Pampita mostró su exigente entrenamiento y dejó un enigmático mensaje que descolocó a más de...
+DETALLE20|La modelo publicó en Instagram un video de su ejercitación y tuvo unas picantes palabras para los que siguen su actividad en las redes sociales; descubrí los detalles
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
