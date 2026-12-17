@@ -1,20 +1,20 @@
 CANAL|CoradirLab TV
-CLIMA|15.8 C - Despejado - Viento 28.2 km/h O
-ACTUALIZADO|2026-12-17 03:53:12
+CLIMA|15.4 C - Despejado - Viento 23.7 km/h O
+ACTUALIZADO|2026-12-17 04:01:20
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|MasterChef Celebrity: Edith Hermida insultó a dos compañeras y hartó a todos los participantes
-DETALLE1|En una nueva gala de eliminación, un participante quedó fuera del programa
+NOTICIA1|Por amplia mayoría, Diputados sancionó la nueva ley de biocombustibles
+DETALLE1|El nuevo régimen amplía los cortes obligatorios de biodiésel y bioetanol; la disputa por el reparto del mercado entre las pymes y las grandes aceiteras dividió a los bloques en función de los intereses productivos de las provincias
 FUENTE1|La Nacion
 NOTICIA2|Javier Milei y sus medidas, EN VIVO: los festejos del oficialismo luego de sus victorias leg...
 DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|El dictador norcoreano Kim Jong-un exigió ampliar la capacidad de producción de armas tras s...
-DETALLE3|La visita del miércoles se produjo mientras Pyongyang disparaba proyectiles balísticos de corto alcance al Mar Amarillo y después de anunciar que revisará su postura atómica ante amenazas regionales externas
-FUENTE3|Infobae Mundo
-NOTICIA4|Por amplia mayoría, Diputados sancionó la nueva ley de biocombustibles
-DETALLE4|El nuevo régimen amplía los cortes obligatorios de biodiésel y bioetanol; la disputa por el reparto del mercado entre las pymes y las grandes aceiteras dividió a los bloques en función de los intereses productivos de las provincias
-FUENTE4|La Nacion
+NOTICIA3|MasterChef Celebrity: Edith Hermida insultó a dos compañeras y hartó a todos los participantes
+DETALLE3|En una nueva gala de eliminación, un participante quedó fuera del programa
+FUENTE3|La Nacion
+NOTICIA4|El dictador norcoreano Kim Jong-un exigió ampliar la capacidad de producción de armas tras s...
+DETALLE4|La visita del miércoles se produjo mientras Pyongyang disparaba proyectiles balísticos de corto alcance al Mar Amarillo y después de anunciar que revisará su postura atómica ante amenazas regionales externas
+FUENTE4|Infobae Mundo
 NOTICIA5|Antonio Guterres planteó la posibilidad de designar un titular interino en la ONU ante la fa...
 DETALLE5|La idea se produjo después de que el Consejo de Seguridad fracasara el miércoles, por undécima vez, en la elección de un candidato para dirigir la organización
 FUENTE5|Infobae Mundo
