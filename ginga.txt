@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|14.3 C - Mayormente despejado - Viento 11.2 km/h SE
-ACTUALIZADO|2026-12-17 12:27:34
+CLIMA|14.9 C - Mayormente despejado - Viento 11.6 km/h SE
+ACTUALIZADO|2026-12-17 13:01:15
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Patricia Bullrich, en WCD 2026: un repaso de su carrera, el rol de la mujer en la política y...
-DETALLE1|La jefa del bloque libertario en el Senado lideró el panel “Liderar en la política” del evento “Reconocimiento a la Mujer Destacada en el Ámbito Empresarial”, organizado por LA NACION.
+NOTICIA1|Procesaron a “Roger”, el sádico narco que filmó las torturas de las víctimas del triple crim...
+DETALLE1|Lo resolvió la Justicia federal de Morón
 FUENTE1|La Nacion
-NOTICIA2|Desecharon miles de árboles de Navidad, los enterraron en la playa y formaron una “barrera” ...
-DETALLE2|En la costa de Lancashire, Reino Unido, voluntarios entierran pinos usados para formar dunas que frenan el avance del mar y recuperan hábitats naturales
+NOTICIA2|Una causa por drogas puso al descubierto el vínculo de un funcionario judicial con una banda...
+DETALLE2|El sospechoso, que cumplía funciones en el Juzgado Federal N° 2 de San Martín, fue detenido por orden de su superiora, la jueza Alicia Vence
 FUENTE2|La Nacion
-NOTICIA3|Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei
-DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Biocombustibles: los cambios en los cortes, los cupos y el negocio que divide a la industria
+DETALLE3|El nuevo régimen tendrá una vigencia de 15 años, modificará el sistema de comercialización y habilitará el ingreso gradual de las grandes aceiteras al mercado interno del biodiésel; las diferencias entre las cámaras empresariales
 FUENTE3|La Nacion
-NOTICIA4|Sala de navegantes y recreación de la cocina: así quedó la renovación de la histórica casa a...
-DETALLE4|Las modificaciones, además, incluyen un trabajo ligado a la conservación de la flora patagónica; todos los detalles, a continuación
+NOTICIA4|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE4|La divisa cotiza a $1645 para la venta en el Banco Nación, mientras que el dólar blue se ubica en los $1695 para la misma operación
 FUENTE4|La Nacion
-NOTICIA5|ATE convocó a un paro nacional para el lunes en Aeroparque y advirtió que podría bloquear va...
-DETALLE5|La medida se extendería durante 24 horas, en la antesala de las fiestas de fin de año, una fecha especialmente sensible para tránsito de pasajeros
+NOTICIA5|Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei
+DETALLE5|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE5|La Nacion
-NOTICIA6|Pronóstico del tiempo: cuándo será el día más caluroso de la semana en AMBA, según el SMN
-DETALLE6|Las temperaturas podrían acercarse a los 35°C antes de un cambio de tiempo; rige una alerta amarilla por tormentas para la noche de este jueves y la madrugada del viernes
+NOTICIA6|Un circuito gourmet que crece escondido entre casas y edificios en el norte de la ciudad
+DETALLE6|Cerca de las grandes avenidas y en algunos casos difíciles de hallar a simple vista, los nuevos espacios de este polo gastronómico atraen visitantes de otros barrios
 FUENTE6|La Nacion
-NOTICIA7|Quién quedó eliminado de MasterChef Celebrity este miércoles 16 de diciembre
-DETALLE7|Un nuevo participante abandonó las cocinas del certamen; la definición estuvo entre Grego Rossello y Edith Hermida
-FUENTE7|La Nacion
-NOTICIA8|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
-DETALLE8|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
+NOTICIA7|El secretario de Comercio de EEUU confirmó ante el Senado que chips de Nvidia llegaron a Chi...
+DETALLE7|Howard Lutnick compareció ante el Comité Bancario, donde legisladores de ambos partidos lo presionaron por la demora en sancionar a Megaspeed, la compañía de la amante de Jensen Huang. Dijo que espera que Alice Huang sea acusada formalmente “muy pronto”
+FUENTE7|Infobae Mundo
+NOTICIA8|Industria textil: extendieron hasta fin de año el acuerdo que reduce las cargas laborales
+DETALLE8|El esquema convierte en no remunerativo el 70% de los salarios y permite reducir los aportes y contribuciones patronales; las condiciones se mantienen sin cambios
 FUENTE8|La Nacion
-NOTICIA9|Investigación argentina: haber tenido un virus muy frecuente podría ayudar a combatir un tip...
-DETALLE9|El citomegalovirus genera poderosas células de defensa adaptadas, que un equipo de investigadores halló ahora dentro de tumores de mama
+NOTICIA9|Victoria Villarruel viajó a Córdoba y se mostró con la vicegobernadora
+DETALLE9|Habló de “federalismo”, visitó una empresa y participó de un encuentro sobre desarrollo
 FUENTE9|La Nacion
-NOTICIA10|$LIBRA: el fiscal de Casación presentó un recurso para llegar a la Corte
-DETALLE10|Javier de Luca cuestionó la forma en que se apartó del expediente a la camarista Ledesma, antes de que votara en un fallo clave para el futuro del caso
+NOTICIA10|El ministro de Transporte de la Provincia explicó cómo será la vigilancia de las rutas con d...
+DETALLE10|El funcionario bonaerense respondió a las críticas hacia la normativa anunciada y aclaró dudas sobre situaciones particulares, como tomar mate o el uso del celular
 FUENTE10|La Nacion
-NOTICIA11|Burnham anunció que Gran Bretaña eliminará su histórica Cámara de los Lores y la reemplazará...
-DETALLE11|El primer ministro laborista incluyó la medida en su plan a diez años, que busca que país sea “más justo, más seguro y más esperanzador”, según anunció
+NOTICIA11|Estados Unidos busca prohibir los autos chinos hasta 2042 y pone en riesgo los negocios de s...
+DETALLE11|Pekín convocó a representantes de los fabricantes norteamericanos y advirtió sobre posibles represalias; las consecuencias de una medida que busca proteger a la industria de Detroit, pero que podría debilitar su competitividad en el resto del mundo
 FUENTE11|La Nacion
-NOTICIA12|Investigan el caso de un joven de 30 años que quedó gravemente herido en Mar del Plata
-DETALLE12|Guido Jiménez, de 30 años, trabaja como bartender y es padre de un niño de un año; sufrió un traumatismo encéfalocraneano grave
-FUENTE12|La Nacion
-NOTICIA13|Cómo aliviar el estrés de diciembre: dos hábitos que pueden mejorar el bienestar
-DETALLE13|En medio de fin de año y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
+NOTICIA12|Indonesia: una niña de 4 años tiene un vínculo inesperado con una pitón
+DETALLE12|La menor Neng Ambar comparte juegos, baños y descanso con Abo en la vivienda familiar de Cipeundeuy, donde el reptil reticulado fue criado desde su nacimiento. Las imágenes recorrieron el mundo y abrieron un debate entre expertos en bienestar animal
+FUENTE12|Infobae Mundo
+NOTICIA13|Nicolás Mindlin: “Hay que terminar con la idea de que el mercado de capitales es timba”
+DETALLE13|El cofundador de Cocos Capital cuenta cómo aprendió de su padre y luego se lanzó a emprender; también habla sobre la transformación de la compañía, que ya tiene 2,5 millones de clientes, se convirtió en banco y prepara su desembarco en Brasil
 FUENTE13|La Nacion
-NOTICIA14|Polémica por la burla de Cristiano Ronaldo a un empleado de seguridad por su físico: “Nunca ...
-DETALLE14|El delantero del Al-Nassr fue captado por las cámaras del estadio haciendo comentarios sobre el físico de un trabajador
-FUENTE14|La Nacion
-NOTICIA15|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE15|La divisa cotiza a $1645 para la venta en el Banco Nación, mientras que el dólar blue se ubica en los $1700 para la misma operación
-FUENTE15|La Nacion
-NOTICIA16|Adiós al Orb: World retiró sus operaciones presenciales en la Argentina
-DETALLE16|El proyecto de identificación digital y criptomonedas cofundado por Sam Altman retiró sus dispositivos de escaneo de iris del país, que llegó a representar un tercio de las verificaciones mundiales
+NOTICIA14|Netanyahu condenó la violencia durante las protestas contra el Gobierno de Eisenkot y convoc...
+DETALLE14|El dirigente del Likud pidió acudir el sábado a las 20:30 a la intersección de Kaplan y Begin, aunque reclamó respeto por la ley después de denuncias de agresiones contra árabes israelíes
+FUENTE14|Infobae Mundo
+NOTICIA15|Israel aprobó más de 3.000 viviendas y regularizó tres puestos de avanzada de colonos en Cis...
+DETALLE15|La medida distribuirá los proyectos entre 14 localidades, con 1.065 unidades previstas en Talmon, y alcanzará a Noa, Geva Shomron y Emek Dotan, hasta ahora integrados por estructuras temporales sin autorización oficial
+FUENTE15|Infobae Mundo
+NOTICIA16|Pronóstico del tiempo: cuándo será el día más caluroso de la semana en AMBA, según el SMN
+DETALLE16|Las temperaturas podrían acercarse a los 35°C antes de un cambio de tiempo; rige una alerta amarilla por tormentas para la noche de este jueves y la madrugada del viernes
 FUENTE16|La Nacion
-NOTICIA17|Uruguay confirmó la relocalización de una refinería frente a Entre Ríos, tras protestas y re...
-DETALLE17|Yamandú Orsi y HIF Global oficializaron la mudanza dentro de Paysandú luego de negociaciones por denuncias del lado argentino; la reestructuración del proyecto pone en duda la inversión original récord por más de US$5300 millones
+NOTICIA17|River vs. Belgrano, por el Trofeo de Campeones 2026: día, horario, TV y cómo ver online
+DETALLE17|La definición está programada para este sábado a las 19.30 en el estadio Mario Alberto Kempes de Córdoba, con arbitraje de Nazareno Arasa
 FUENTE17|La Nacion
-NOTICIA18|Filtraron el sexo del bebé de la China Suárez y Mauro Icardi: “Está fascinado”
-DETALLE18|Karina Iavícoli contó en LAM (América TV) que la pareja ya sabe si tendrá un varón o una mujer; además trascendió el posible nombre que podrían ponerle
+NOTICIA18|El plan de Nithya Raman para frenar al ICE y reducir los operativos migratorios en Los Angeles
+DETALLE18|Plan de Nithya Raman contra el ICE: las seis medidas sobre policía, datos, propiedades y defensa legal en Los Angeles, y qué límites enfrenta la ciudad.
 FUENTE18|La Nacion
-NOTICIA19|Clark Gable vuelve a la pantalla recreado con inteligencia artificial
-DETALLE19|Con el aval de su hijo, el galán protagoniza The King of Hollywood, una serie de episodios de hasta dos minutos ambientada en Navidad que también incluye una versión digital de Bettie Page
+NOTICIA19|Real hoy: a cuánto cotiza la moneda brasilera oficial y el precio del blue este jueves 17 de...
+DETALLE19|Los movimientos de la divisa brasilera sirven para el cálculo de alojamiento, traslados y gastos diarios para los argentinos que vacacionan en Brasil
 FUENTE19|La Nacion
-NOTICIA20|Un ómnibus con turistas argentinos chocó contra un camión en Brasil: al menos dos muertos y ...
-DETALLE20|Las víctimas fatales fueron los conductores de ambos vehículos; la principal hipótesis es que uno de los choferes trató de hacer un sobrepaso, perdió el control y volcó sobre el carril contrario
+NOTICIA20|Patricia Bullrich, en WCD 2026: un repaso de su carrera, el rol de la mujer en la política y...
+DETALLE20|La jefa del bloque libertario en el Senado lideró el panel “Liderar en la política” del evento “Reconocimiento a la Mujer Destacada en el Ámbito Empresarial”, organizado por LA NACION.
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
