@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|13.8 C - Nublado - Viento 17.5 km/h S
-ACTUALIZADO|2026-12-17 10:01:19
+ACTUALIZADO|2026-12-17 10:07:44
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Juli Savioli, de hacer reír a millones a revelar el lado menos feliz del éxito: “Me cuesta m...
-DETALLE1|En diálogo con LA NACION, habla de los prejuicios que enfrenta por haber surgido de las redes, su inagotable autoexigencia, su relación con la fama y el lugar que ocupa el amor en su vida
+NOTICIA1|El Niño: el verano comenzará con fuertes tormentas, de más de 100 milímetros, y temperaturas...
+DETALLE1|La Bolsa de Cereales de Buenos Aires anticipó importantes lluvias en distintas zonas de la región pampeana; hacia fin de año se espera el ingreso de un nuevo frente
 FUENTE1|La Nacion
-NOTICIA2|Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei
-DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE2|La divisa cotiza a $1645 para la venta en el Banco Nación, mientras que el dólar blue se ubica en los $1700 para la misma operación
 FUENTE2|La Nacion
-NOTICIA3|Mirar el polo desde una platea única: la excusa perfecta para conocer un emprendimiento de l...
-DETALLE3|Con un 80 por ciento de avance de obra, el emprendimiento que se construye al lado de la cancha uno fue anfitrión de la final de la Triple Corona
+NOTICIA3|Burnham anunció que Gran Bretaña eliminará su histórica Cámara de los Lores y la reemplazará...
+DETALLE3|El primer ministro laborista incluyó la medida en su plan a diez años, que busca que país sea “más justo, más seguro y más esperanzador”, según anunció
 FUENTE3|La Nacion
-NOTICIA4|El primer ministro británico Andy Burnham propuso reemplazar la Cámara de los Lores con un S...
-DETALLE4|La iniciativa, incluida en el plan Hope for Britain, prevé una segunda instancia representativa y conservaría la preeminencia de los Comunes. Cómo se elegirían los integrantes y qué resistencia podría tener el proyecto
-FUENTE4|Infobae Mundo
-NOTICIA5|Un micro con turistas argentinos chocó contra un camión en Brasil: al menos dos muertos y va...
-DETALLE5|Las víctimas fatales fueron los conductores de ambos vehículos; la principal hipótesis es que uno de los choferes trató de hacer un sobrepaso, perdió el control y volcó sobre el carril contrario
+NOTICIA4|El súper festejo de Carla Pereyra por sus 40 años en Madrid junto al Cholo Simeone, sus hija...
+DETALLE4|La modelo compartió en sus redes sociales las mejores postales de su celebración y dejó una profunda reflexión sobre este cambio de década
+FUENTE4|La Nacion
+NOTICIA5|Pablo Alarcón: el día que creyó morir, el rol del galán y cómo logró revincularse con su exp...
+DETALLE5|El actor estrena una comedia en Carlos Paz, junto a su exmujer y a Miguel Habud
 FUENTE5|La Nacion
-NOTICIA6|En Núñez: una pareja de arquitectos construyó una casa-estudio sobre la base de un PH existente
-DETALLE6|Una pareja de arquitectos construyó una casa-estudio sobre la base de un PH existente e independiente para empezar su vida en común
+NOTICIA6|Juli Savioli, de hacer reír a millones a revelar el lado menos feliz del éxito: “Me cuesta m...
+DETALLE6|En diálogo con LA NACION, habla de los prejuicios que enfrenta por haber surgido de las redes, su inagotable autoexigencia, su relación con la fama y el lugar que ocupa el amor en su vida
 FUENTE6|La Nacion
-NOTICIA7|Cambian los horarios de los trenes: el Roca y el San Martín reducen su frecuencia durante el...
-DETALLE7|Las líneas de ferrocarriles cambiaron su cronograma de horarios a partir de los primeros días de diciembre
+NOTICIA7|Golpe al clan Duterte: destituyeron a la vicepresidenta de Filipinas y la inhabilitaron de p...
+DETALLE7|El Senado declaró culpable a Sara Duterte de ocultar un patrimonio de origen injustificado, lo que pone fin a sus aspiraciones presidenciales para 2028
 FUENTE7|La Nacion
-NOTICIA8|El Gobierno adjudicó los 50.000 cupos para importar autos sin arancel: el detalle por marca
-DETALLE8|Son 25.000 unidades para distribuir entre terminales y 25.000 restantes para importadores; todavía no se conocen los modelos que llegarán
+NOTICIA8|Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei
+DETALLE8|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE8|La Nacion
-NOTICIA9|El último adiós en fotos: Luisa Miguens Bemberg fue despedida por sus familiares y amigos en...
-DETALLE9|El viernes 11 de diciembre, sus hijos, sus hermanos y una multitud de parientes y de amigos la despidieron en Parque Memorial
+NOTICIA9|Mirar el polo desde una platea única: la excusa perfecta para conocer un emprendimiento de l...
+DETALLE9|Con un 80 por ciento de avance de obra, el emprendimiento que se construye al lado de la cancha uno fue anfitrión de la final de la Triple Corona
 FUENTE9|La Nacion
-NOTICIA10|La Unión Europea impone una multa millonaria a TikTok y le exige cambiar su diseño para segu...
-DETALLE10|La plataforma de videos breves más consumida por los adolescentes a nivel mundial deberá modificar su interfaz e implantar mecanismos de control y medidas de protección eficaces; la compañía anticipó que apelará
-FUENTE10|La Nacion
-NOTICIA11|La emoción de Abel Pintos al escuchar cantar a Maju Lozano en Es mi sueño: “Estoy muy orgull...
-DETALLE11|La dupla protagonizó uno de los momentos más conmovedores de la noche de eliminación; el artista destacó el crecimiento de la participante
+NOTICIA10|El primer ministro británico Andy Burnham propuso reemplazar la Cámara de los Lores con un S...
+DETALLE10|La iniciativa, incluida en el plan Hope for Britain, prevé una segunda instancia representativa y conservaría la preeminencia de los Comunes. Cómo se elegirían los integrantes y qué resistencia podría tener el proyecto
+FUENTE10|Infobae Mundo
+NOTICIA11|Un micro con turistas argentinos chocó contra un camión en Brasil: al menos dos muertos y va...
+DETALLE11|Las víctimas fatales fueron los conductores de ambos vehículos; la principal hipótesis es que uno de los choferes trató de hacer un sobrepaso, perdió el control y volcó sobre el carril contrario
 FUENTE11|La Nacion
-NOTICIA12|“Soberanía energética”: fuerte respaldo en la agroindustria a la sanción de la nueva ley de ...
-DETALLE12|Bolsas de cereales, exportadores y cámaras de la actividad destacaron la nueva norma por su impacto en la producción, el empleo y la generación de ingresos
+NOTICIA12|En Núñez: una pareja de arquitectos construyó una casa-estudio sobre la base de un PH existente
+DETALLE12|Una pareja de arquitectos construyó una casa-estudio sobre la base de un PH existente e independiente para empezar su vida en común
 FUENTE12|La Nacion
-NOTICIA13|Quién fue eliminado de MasterChef Celebrity ayer, miércoles 16 de diciembre
-DETALLE13|Un nuevo participante abandonó las cocinas del certamen; la definición estuvo entre Grego Rossello y Edith Hermida
+NOTICIA13|Cambian los horarios de los trenes: el Roca y el San Martín reducen su frecuencia durante el...
+DETALLE13|Las líneas de ferrocarriles cambiaron su cronograma de horarios a partir de los primeros días de diciembre
 FUENTE13|La Nacion
-NOTICIA14|Monto de la Asignación Universal por Hijo: de cuánto es la AUH en enero 2027, con el aumento...
-DETALLE14|En el primer mes del año la prestación aumenta un 1,52%, cuáles son los nuevos valores, según el caso
+NOTICIA14|El Gobierno adjudicó los 50.000 cupos para importar autos sin arancel: el detalle por marca
+DETALLE14|Son 25.000 unidades para distribuir entre terminales y 25.000 restantes para importadores; todavía no se conocen los modelos que llegarán
 FUENTE14|La Nacion
-NOTICIA15|Murió Roberto Plate, el artista que hizo del espacio una poética de la libertad
-DETALLE15|Lo conceptual, la instalación, el happening, la escenografía y la pintura confluyeron en la producción del argentino, que residía en París hace más de medio siglo; tenía 86 años
+NOTICIA15|El último adiós en fotos: Luisa Miguens Bemberg fue despedida por sus familiares y amigos en...
+DETALLE15|El viernes 11 de diciembre, sus hijos, sus hermanos y una multitud de parientes y de amigos la despidieron en Parque Memorial
 FUENTE15|La Nacion
-NOTICIA16|Zelensky se reúne con los líderes de la UE tras lanzar duras críticas a Donald Trump por su ...
-DETALLE16|El mandatario ucraniano calificó de absurdas las declaraciones del jefe de la Casa Blanca en Miami, donde sugirió que Moscú buscaba detener las hostilidades mientras Kiev pretendía continuar con los enfrentamientos armados
-FUENTE16|Infobae Mundo
-NOTICIA17|¿Hay más inundaciones que antes? Sí: el cambio climático y la expansión de las ciudades inte...
-DETALLE17|Desde hace tres años, el número de eventos que desembocaron en inundaciones ha superado los máximos al menos de los últimos 35 años
+NOTICIA16|La Unión Europea impone una multa millonaria a TikTok y le exige cambiar su diseño para segu...
+DETALLE16|La plataforma de videos breves más consumida por los adolescentes a nivel mundial deberá modificar su interfaz e implantar mecanismos de control y medidas de protección eficaces; la compañía anticipó que apelará
+FUENTE16|La Nacion
+NOTICIA17|La emoción de Abel Pintos al escuchar cantar a Maju Lozano en Es mi sueño: “Estoy muy orgull...
+DETALLE17|La dupla protagonizó uno de los momentos más conmovedores de la noche de eliminación; el artista destacó el crecimiento de la participante
 FUENTE17|La Nacion
-NOTICIA18|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE18|La divisa cotiza a $1645 para la venta en el Banco Nación, mientras que el dólar blue se ubica en los $1700 para la misma operación
+NOTICIA18|“Soberanía energética”: fuerte respaldo en la agroindustria a la sanción de la nueva ley de ...
+DETALLE18|Bolsas de cereales, exportadores y cámaras de la actividad destacaron la nueva norma por su impacto en la producción, el empleo y la generación de ingresos
 FUENTE18|La Nacion
-NOTICIA19|TV box Android sin certificar: por qué Google las bloquea y cómo saber si la tuya es segura
-DETALLE19|Estos dispositivos permiten transformar un televisor convencional en un Smart TV, pero no todos cumplen con los requisitos de seguridad; cuáles son las señales de alerta
+NOTICIA19|Quién fue eliminado de MasterChef Celebrity ayer, miércoles 16 de diciembre
+DETALLE19|Un nuevo participante abandonó las cocinas del certamen; la definición estuvo entre Grego Rossello y Edith Hermida
 FUENTE19|La Nacion
-NOTICIA20|A qué hora llegan las tormentas fuertes a Buenos Aires hoy, según el SMN
-DETALLE20|La advertencia alcanza al oeste bonaerense, con posibles lluvias abundantes, granizo y ráfagas; en el AMBA, la inestabilidad aumentará desde la noche de este jueves
+NOTICIA20|Monto de la Asignación Universal por Hijo: de cuánto es la AUH en enero 2027, con el aumento...
+DETALLE20|En el primer mes del año la prestación aumenta un 1,52%, cuáles son los nuevos valores, según el caso
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
