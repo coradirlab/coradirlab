@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|18.1 C - Despejado - Viento 32.6 km/h O
-ACTUALIZADO|2026-12-17 00:09:24
+CLIMA|17.3 C - Despejado - Viento 33.1 km/h O
+ACTUALIZADO|2026-12-17 00:49:17
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|¿Adónde se fueron las luciérnagas?
-DETALLE1|Cada diciembre notamos que ya no están, pero casi nunca nos preguntamos por qué. Con la educación, la pobreza y la ciencia nos pasa lo mismo: medimos la pérdida y discutimos el número, pero no el sistema que lo produce.
+NOTICIA1|Quiénes acompañaron al Gobierno y quiénes rechazaron la “Ley Malvinas”
+DETALLE1|
 FUENTE1|La Nacion
-NOTICIA2|Corrupción en PAMI: la interna salvaje por una caja política y una muerte dudosa
-DETALLE2|El deceso del jefe de Administración del organismo en Santa Cruz pone en evidencia una trama de denuncias por coimas y sobreprecios que es objeto ahora de dos investigaciones judiciales
+NOTICIA2|Con cambios, Diputados le dio media sanción a la ley Malvinas, que penaliza la explotación i...
+DETALLE2|Fue avalada por 138 apoyos y será girada al Senado; también reforma el sistema de defensa nacional e introduce nuevas figuras penales vinculadas con la injerencia extranjera; la influencia de Santiago Caputo
 FUENTE2|La Nacion
-NOTICIA3|Una insólita deportación
-DETALLE3|
+NOTICIA3|Sesión en Diputados, EN VIVO: la eliminación de las PASO, biocombustibles y la ley Malvinas ...
+DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Sesión en Diputados, EN VIVO: la eliminación de las PASO, biocombustibles y la ley Malvinas ...
-DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA4|¿Hay más inundaciones que antes? Sí: el cambio climático y la expansión de las ciudades inte...
+DETALLE4|Desde hace tres años, el número de eventos que desembocaron en inundaciones ha superado los máximos al menos de los últimos 35 años
 FUENTE4|La Nacion
-NOTICIA5|Termas y algo más
-DETALLE5|
+NOTICIA5|Cenar en un hotel para Navidad o Año Nuevo: 7 propuestas en Buenos Aires, sus menús y precios
+DETALLE5|Cenas gourmet, buffets, música en vivo, brindis en terrazas y hasta la posibilidad de quedarse a dormir. Una guía con las propuestas y los precios para celebrar Navidad y Año Nuevo sin ocuparse de nada
 FUENTE5|La Nacion
-NOTICIA6|El mensaje que cambió la vida de Mariana: alguien que había leído una historia en LA NACION ...
-DETALLE6|
+NOTICIA6|El mejor regalo de Navidad
+DETALLE6|No tuve dudas desde que lo conocí: no importaba dónde hubiera nacido, Nippur de Lagash era argentino. Pudo cabalgar con Los Infernales de Güemes; ser un expedicionario de la exploración antártica o marchar junto a Juana Azurduy; también pudo ser un héroe anónimo actual: bombero voluntario, médico sin fronteras, maes...
 FUENTE6|La Nacion
-NOTICIA7|Un circuito gourmet que crece escondido entre casas y edificios en el norte de la ciudad
-DETALLE7|Cerca de las grandes avenidas y en algunos casos difíciles de hallar a simple vista, los nuevos espacios de este polo gastronómico atraen visitantes de otros barrios
+NOTICIA7|El escándalo de la AFA: más propiedades, menos controles
+DETALLE7|Los éxitos deportivos no pueden reemplazar la rendición de cuentas en una institución cuya trascendencia social excede a quienes la dirigen
 FUENTE7|La Nacion
-NOTICIA8|Mercedes-Benz adelantó los nuevos SUV que traerá a la Argentina en 2027
-DETALLE8|La marca mostró un eléctrico con 647 kilómetros de autonomía declarada, un compacto con hasta siete plazas y las renovaciones de sus Sport Utility Vehicle más grandes; también presentó una van de lujo que todavía no tiene fecha ni confirmación para el país
+NOTICIA8|La logia del índice h
+DETALLE8|A raíz de la designación de la Secretaria de Innovación, Ciencia y Tecnología de la Nación, que despertó cuestionamientos en sectores de la comunidad científica, es oportuno reflexionar sobre ciertos aspectos que hacen a las designaciones para el ejercicio de la función pública en esa área
 FUENTE8|La Nacion
-NOTICIA9|Así anda el BYD Dolphin Mini, el auto eléctrico más vendido de la Argentina
-DETALLE9|El citycar del gigante asiático llegó hace poco más de un año y ya se convirtió en el auto eléctrico con más patentamientos del mercado; los motivos de su éxito, tras una semana de prueba de la versión GS
+NOTICIA9|¿Adónde se fueron las luciérnagas?
+DETALLE9|Cada diciembre notamos que ya no están, pero casi nunca nos preguntamos por qué. Con la educación, la pobreza y la ciencia nos pasa lo mismo: medimos la pérdida y discutimos el número, pero no el sistema que lo produce.
 FUENTE9|La Nacion
-NOTICIA10|En Núñez. Una pareja de arquitectos construyó una casa-estudio sobre la base de un PH existente
-DETALLE10|Una pareja de arquitectos construyó una casa-estudio sobre la base de un PH existente e independiente para empezar su vida en común
+NOTICIA10|Corrupción en PAMI: la interna salvaje por una caja política y una muerte dudosa
+DETALLE10|El deceso del jefe de Administración del organismo en Santa Cruz pone en evidencia una trama de denuncias por coimas y sobreprecios que es objeto ahora de dos investigaciones judiciales
 FUENTE10|La Nacion
-NOTICIA11|Se accidentó esquiando en Bariloche, permaneció 45 días en coma y no sabían si sobreviviría:...
-DETALLE11|Al borde de la muerte cerebral tuvo una impresionante recuperación, apoyada por familia y profesionales, que le permitió retomar su carrera como abogado internacional
+NOTICIA11|Cartas de lectores: El dato de la inflación, rutas, embajadores
+DETALLE11|
 FUENTE11|La Nacion
-NOTICIA12|Un viaje a las estrellas en busca de vida
-DETALLE12|El telescopio espacial Roman, de última generación,ya se encuentra operando en su posición orbital, a unos 1,5 millones de kilómetros de la Tierra
+NOTICIA12|Una insólita deportación
+DETALLE12|
 FUENTE12|La Nacion
-NOTICIA13|Polémica en Mendoza: un histórico geriátrico estatal cerrará y se desconoce el destino del p...
-DETALLE13|La Legislatura provincial aprobó una ley que habilita el traslado de los residentes y la venta del inmueble; vecinos y profesionales cuestionan presuntos intereses detrás del proyecto
+NOTICIA13|Termas y algo más
+DETALLE13|
 FUENTE13|La Nacion
-NOTICIA14|Con cambios, Diputados aprobó en general la ley Malvinas, que penaliza la explotación ilegal...
-DETALLE14|Fue avalado por 138 apoyos y será girado al Senado; también reforma el sistema de defensa nacional e introduce nuevas figuras penales vinculadas con la injerencia extranjera, un punto que genera resistencias; la influencia de Santiago Caputo
+NOTICIA14|El mensaje que cambió la vida de Mariana: alguien que había leído una historia en LA NACION ...
+DETALLE14|
 FUENTE14|La Nacion
-NOTICIA15|Tripulación Artemis II: los cuatro que volvieron a la Luna
-DETALLE15|
+NOTICIA15|Un circuito gourmet que crece escondido entre casas y edificios en el norte de la ciudad
+DETALLE15|Cerca de las grandes avenidas y en algunos casos difíciles de hallar a simple vista, los nuevos espacios de este polo gastronómico atraen visitantes de otros barrios
 FUENTE15|La Nacion
-NOTICIA16|Emerson Hilbrands, el niño de 12 años que comenzó a estudiar en casa y ya fue admitido en un...
-DETALLE16|Tuvo sus primeras experiencias universitarias cuando tenía y este último año completó 3 cursos escolares.
-FUENTE16|Clarin
-NOTICIA17|EEUU pone fin a la protección temporal contra la deportación para sudaneses
-DETALLE17|La administración de Trump revoca el estatus temporal que protegía de la expulsión a ciudadanos sudaneses, priorizando la seguridad nacional.Sudán, en medio de un conflicto civil, enfrenta una crisis humanitaria, mientras el gobierno estadounidense exige la salida de los afectados.
-FUENTE17|Clarin
-NOTICIA18|Juan Sebastián Verón criticó la gestión de ‘Chiqui’ Tapia al frente del fútbol: “Hay mucha c...
-DETALLE18|El presidente de Estudiantes de la Plata cargó contra el titular de la AFA y sostuvo que ser campeón “ya no es lo que era antes”
+NOTICIA16|En Núñez. Una pareja de arquitectos construyó una casa-estudio sobre la base de un PH existente
+DETALLE16|Una pareja de arquitectos construyó una casa-estudio sobre la base de un PH existente e independiente para empezar su vida en común
+FUENTE16|La Nacion
+NOTICIA17|Mercedes-Benz adelantó los nuevos SUV que traerá a la Argentina en 2027
+DETALLE17|La marca mostró un eléctrico con 647 kilómetros de autonomía declarada, un compacto con hasta siete plazas y las renovaciones de sus Sport Utility Vehicle más grandes; también presentó una van de lujo que todavía no tiene fecha ni confirmación para el país
+FUENTE17|La Nacion
+NOTICIA18|Así anda el BYD Dolphin Mini, el auto eléctrico más vendido de la Argentina
+DETALLE18|El citycar del gigante asiático llegó hace poco más de un año y ya se convirtió en el auto eléctrico con más patentamientos del mercado; los motivos de su éxito, tras una semana de prueba de la versión GS
 FUENTE18|La Nacion
-NOTICIA19|Los nuevos handicaps de polo: Tomás Panelo alcanzó los 10 goles y Facundo Pieres y Pablo Mac...
-DETALLE19|La Asociación valorizó a los jugadores de Triple Corona para la temporada 2027; otros ascensos y descensos
+NOTICIA19|Se accidentó esquiando en Bariloche, permaneció 45 días en coma y no sabían si sobreviviría:...
+DETALLE19|Al borde de la muerte cerebral tuvo una impresionante recuperación, apoyada por familia y profesionales, que le permitió retomar su carrera como abogado internacional
 FUENTE19|La Nacion
-NOTICIA20|Menos muertes en la Argentina: las principales causas, la situación provincia por provincia ...
-DETALLE20|El Ministerio de Salud de la Nación difundió el reporte con las Estadísticas Vitales 2025; enfermedades, mortalidad infatil y materna, y suicidios, bajo la lupa
+NOTICIA20|Un viaje a las estrellas en busca de vida
+DETALLE20|El telescopio espacial Roman, de última generación,ya se encuentra operando en su posición orbital, a unos 1,5 millones de kilómetros de la Tierra
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
