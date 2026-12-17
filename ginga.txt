@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|14.6 C - Despejado - Viento 16.7 km/h SO
-ACTUALIZADO|2026-12-17 05:02:19
+CLIMA|13.7 C - Despejado - Viento 14 km/h S
+ACTUALIZADO|2026-12-17 05:36:14
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, EN VIVO: los festejos del oficialismo luego de sus victorias leg...
-DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Un constructor en Texas dice que su negocio cayó a la mitad por las redadas del ICE: “Falta ...
+DETALLE1|Benigno Meléndez describió en una entrevista cómo los operativos migratorios afectaban sus obras en Weslaco; un informe de 2024 muestra el peso de los inmigrantes en el sector
 FUENTE1|La Nacion
-NOTICIA2|Por amplia mayoría, Diputados sancionó la nueva ley de biocombustibles
-DETALLE2|El nuevo régimen amplía los cortes obligatorios de biodiésel y bioetanol; la disputa por el reparto del mercado entre las pymes y las grandes aceiteras dividió a los bloques en función de los intereses productivos de las provincias
+NOTICIA2|Daniel López Rosetti y el balance de fin de año: “La vida es la administración del saldo, lo...
+DETALLE2|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE2|La Nacion
-NOTICIA3|Pilar Sordo propone aceptar la incomodidad para atravesar una crisis: “Mientras más rebelde ...
-DETALLE3|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA3|Darío Sztajnszrajber explica qué lugar tiene la filosofía en las preguntas de todos los días...
+DETALLE3|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE3|La Nacion
-NOTICIA4|Masterchef Celebrity: Edith Hermida insultó a dos compañeras y hartó a todos los participantes
-DETALLE4|En una nueva gala de eliminación, un participante quedó fuera del programa
+NOTICIA4|Javier Milei y sus medidas, EN VIVO: los festejos del oficialismo luego de sus victorias leg...
+DETALLE4|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|El dictador norcoreano Kim Jong-un exigió ampliar la capacidad de producción de armas tras s...
-DETALLE5|La visita del miércoles se produjo mientras Pyongyang disparaba proyectiles balísticos de corto alcance al Mar Amarillo y después de anunciar que revisará su postura atómica ante amenazas regionales externas
-FUENTE5|Infobae Mundo
-NOTICIA6|Antonio Guterres planteó la posibilidad de designar un titular interino en la ONU ante la fa...
-DETALLE6|La idea se produjo después de que el Consejo de Seguridad fracasara el miércoles, por undécima vez, en la elección de un candidato para dirigir la organización
-FUENTE6|Infobae Mundo
-NOTICIA7|Canadá eligió “Lago Ontario” como la expresión de 2026 tras el interés de Donald Trump por r...
-DETALLE7|La Sociedad del Inglés Canadiense informó que la consulta digital reunió a más de 1.400 participantes de todas las provincias y territorios tras conflicto por la denominación impulsada desde la Casa Blanca
-FUENTE7|Infobae Mundo
-NOTICIA8|La ANMAT prohibió varios productos cosméticos de dos marcas por irregularidades
-DETALLE8|El organismo detectó que los artículos se comercializaban sin inscripción sanitaria y que la firma responsable no contaba con habilitación para elaborarlos
-FUENTE8|La Nacion
-NOTICIA9|Bullrich celebró los triunfos legislativos del Gobierno en el Congreso: ¡Son ley!
-DETALLE9|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE9|La Nacion
-NOTICIA10|Diputados aprobó la reforma que suspende las PASO y establece la Ficha Limpia para los candi...
-DETALLE10|El proyecto del Gobierno fue avalado por 139 votos a favor, 113 en contra y una abstención; la iniciativa contempla el casillero de lista completa en la boleta única de papel; flexibiliza las restricciones de campaña y reduce el financiamiento público electoral
-FUENTE10|La Nacion
-NOTICIA11|Hay alerta naranja y amarilla por tormentas, lluvias y nevadas para este jueves 17 de diciem...
-DETALLE11|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la Ciudad la máxima será de 34°C
+NOTICIA5|Por amplia mayoría, Diputados sancionó la nueva ley de biocombustibles
+DETALLE5|El nuevo régimen amplía los cortes obligatorios de biodiésel y bioetanol; la disputa por el reparto del mercado entre las pymes y las grandes aceiteras dividió a los bloques en función de los intereses productivos de las provincias
+FUENTE5|La Nacion
+NOTICIA6|Pilar Sordo propone aceptar la incomodidad para atravesar una crisis: “Mientras más rebelde ...
+DETALLE6|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+FUENTE6|La Nacion
+NOTICIA7|Masterchef Celebrity: Edith Hermida insultó a dos compañeras y hartó a todos los participantes
+DETALLE7|En una nueva gala de eliminación, un participante quedó fuera del programa
+FUENTE7|La Nacion
+NOTICIA8|El dictador norcoreano Kim Jong-un exigió ampliar la capacidad de producción de armas tras s...
+DETALLE8|La visita del miércoles se produjo mientras Pyongyang disparaba proyectiles balísticos de corto alcance al Mar Amarillo y después de anunciar que revisará su postura atómica ante amenazas regionales externas
+FUENTE8|Infobae Mundo
+NOTICIA9|Antonio Guterres planteó la posibilidad de designar un titular interino en la ONU ante la fa...
+DETALLE9|La idea se produjo después de que el Consejo de Seguridad fracasara el miércoles, por undécima vez, en la elección de un candidato para dirigir la organización
+FUENTE9|Infobae Mundo
+NOTICIA10|Canadá eligió “Lago Ontario” como la expresión de 2026 tras el interés de Donald Trump por r...
+DETALLE10|La Sociedad del Inglés Canadiense informó que la consulta digital reunió a más de 1.400 participantes de todas las provincias y territorios tras conflicto por la denominación impulsada desde la Casa Blanca
+FUENTE10|Infobae Mundo
+NOTICIA11|La ANMAT prohibió varios productos cosméticos de dos marcas por irregularidades
+DETALLE11|El organismo detectó que los artículos se comercializaban sin inscripción sanitaria y que la firma responsable no contaba con habilitación para elaborarlos
 FUENTE11|La Nacion
-NOTICIA12|Se entregó el segundo sospechoso por el homicidio de Ramiro: también es menor de edad
-DETALLE12|El adolescente, de 15 años, se entregó ante el cuerpo de fiscales creado para la investigación; un tercer sospechoso permanece prófugo
+NOTICIA12|Bullrich celebró los triunfos legislativos del Gobierno en el Congreso: ¡Son ley!
+DETALLE12|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE12|La Nacion
-NOTICIA13|Migrante latino explica cómo terminó cantando con dos agentes del ICE durante su detención e...
-DETALLE13|Nicaragüense detenido por el ICE explica el video de “La Chona”: qué documentos dice que mostró, cómo salió de EE.UU. y qué protege un permiso de trabajo.
+NOTICIA13|Diputados aprobó la reforma que suspende las PASO y establece la Ficha Limpia para los candi...
+DETALLE13|El proyecto del Gobierno fue avalado por 139 votos a favor, 113 en contra y una abstención; la iniciativa contempla el casillero de lista completa en la boleta única de papel; flexibiliza las restricciones de campaña y reduce el financiamiento público electoral
 FUENTE13|La Nacion
-NOTICIA14|Sordo y sin un ojo, al enfermar su tutora fue transitado por una pareja que debió tomar una ...
-DETALLE14|Bocha es de raza Pitbull y había quedado desamparado, una joven pareja le abrió las puertas de su casa y de su corazón también
+NOTICIA14|Hay alerta naranja y amarilla por tormentas, lluvias y nevadas para este jueves 17 de diciem...
+DETALLE14|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la Ciudad la máxima será de 34°C
 FUENTE14|La Nacion
-NOTICIA15|Hubo una llamativa ausencia: la princesa Kate se lució como anfitriona de su cita navideña m...
-DETALLE15|Rodeada de gran parte de los Windsor y su familia, celebró la sexta edición de su tradicional concierto de Navidad, en el que destacó la importancia de los vínculos y la empatía
+NOTICIA15|Se entregó el segundo sospechoso por el homicidio de Ramiro: también es menor de edad
+DETALLE15|El adolescente, de 15 años, se entregó ante el cuerpo de fiscales creado para la investigación; un tercer sospechoso permanece prófugo
 FUENTE15|La Nacion
-NOTICIA16|Con sólo 17 años. Pertenece a una familia de estrellas, tiene raíces hawaianas y su debut en...
-DETALLE16|Nakoa-Wolf Manakauapo Namakaeha es el menor de los herederos de Jason Momoa y Lisa Bonet
+NOTICIA16|Migrante latino explica cómo terminó cantando con dos agentes del ICE durante su detención e...
+DETALLE16|Nicaragüense detenido por el ICE explica el video de “La Chona”: qué documentos dice que mostró, cómo salió de EE.UU. y qué protege un permiso de trabajo.
 FUENTE16|La Nacion
-NOTICIA17|Noticias del Uscis hoy: la advertencia del DHS sobre green cards y citas migratorias suspend...
-DETALLE17|El Uscis cierra el 24 de diciembre por orden de Trump: qué pasa con citas y entrevistas, y qué exige la nueva guía de cambio de dirección a residentes.
+NOTICIA17|Hubo una llamativa ausencia: la princesa Kate se lució como anfitriona de su cita navideña m...
+DETALLE17|Rodeada de gran parte de los Windsor y su familia, celebró la sexta edición de su tradicional concierto de Navidad, en el que destacó la importancia de los vínculos y la empatía
 FUENTE17|La Nacion
-NOTICIA18|Rating: cuánto midió la gala de eliminación de Masterchef Celebrity
-DETALLE18|El reality de cocina de Telefe fue seguido por más de 830.000 televidentes, sólo en AMBA, según la medidora Ibope
+NOTICIA18|Sordo y sin un ojo, al enfermar su tutora fue transitado por una pareja que debió tomar una ...
+DETALLE18|Bocha es de raza Pitbull y había quedado desamparado, una joven pareja le abrió las puertas de su casa y de su corazón también
 FUENTE18|La Nacion
-NOTICIA19|Del botox estético a la medicina: para qué se usa la toxina botulínica y en qué casos se indica
-DETALLE19|Jorge Tartaglione, médico, advirtió en LN+ sobre los riesgos de los procedimientos clandestinos y falsificados de la toxina botulínica; enumeró los casos en los que se recomienda utilizar
+NOTICIA19|Con sólo 17 años. Pertenece a una familia de estrellas, tiene raíces hawaianas y su debut en...
+DETALLE19|Nakoa-Wolf Manakauapo Namakaeha es el menor de los herederos de Jason Momoa y Lisa Bonet
 FUENTE19|La Nacion
-NOTICIA20|Bernardo Stamateas aborda el dolor que dejan los patrones familiares: “Hay que permitirse el...
-DETALLE20|En una entrevista exclusiva con Cristina Pérez para LN+, el especialista sostuvo que la sanación reside en interrumpir los mandatos recibidos
+NOTICIA20|Noticias del Uscis hoy: la advertencia del DHS sobre green cards y citas migratorias suspend...
+DETALLE20|El Uscis cierra el 24 de diciembre por orden de Trump: qué pasa con citas y entrevistas, y qué exige la nueva guía de cambio de dirección a residentes.
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
