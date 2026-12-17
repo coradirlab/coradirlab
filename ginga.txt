@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
-CLIMA|15.4 C - Despejado - Viento 23.7 km/h O
-ACTUALIZADO|2026-12-17 04:48:17
+CLIMA|14.6 C - Despejado - Viento 16.7 km/h SO
+ACTUALIZADO|2026-12-17 05:02:19
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Javier Milei y sus medidas, EN VIVO: los festejos del oficialismo luego de sus victorias leg...
@@ -30,38 +30,38 @@ FUENTE8|La Nacion
 NOTICIA9|Bullrich celebró los triunfos legislativos del Gobierno en el Congreso: ¡Son ley!
 DETALLE9|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE9|La Nacion
-NOTICIA10|China exalta vínculos con EEUU tras conversaciones en cumbre de G20
-DETALLE10|El jefe diplomático chino destacó avances con EE.UU. pese a disputas comerciales. La cumbre en Miami reforzó la esperanza mundial tras un año difícil.Trump y Xi acordaron seguir negociando sobre comercio y tecnología, extendiendo la tregua arancelaria. Semiconductores, un punto clave.
-FUENTE10|Clarin
-NOTICIA11|Diputados aprobó la reforma que suspende las PASO y establece la Ficha Limpia para los candi...
-DETALLE11|El proyecto del Gobierno fue avalado por 139 votos a favor, 113 en contra y una abstención; la iniciativa contempla el casillero de lista completa en la boleta única de papel; flexibiliza las restricciones de campaña y reduce el financiamiento público electoral
+NOTICIA10|Diputados aprobó la reforma que suspende las PASO y establece la Ficha Limpia para los candi...
+DETALLE10|El proyecto del Gobierno fue avalado por 139 votos a favor, 113 en contra y una abstención; la iniciativa contempla el casillero de lista completa en la boleta única de papel; flexibiliza las restricciones de campaña y reduce el financiamiento público electoral
+FUENTE10|La Nacion
+NOTICIA11|Hay alerta naranja y amarilla por tormentas, lluvias y nevadas para este jueves 17 de diciem...
+DETALLE11|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la Ciudad la máxima será de 34°C
 FUENTE11|La Nacion
-NOTICIA12|Kitty Sanders, la periodista rusa que se infiltró durante ocho años en redes de prostitución...
-DETALLE12|Durante ocho años recorrió prostíbulos de distintos países para investigar cómo operaban las redes de explotación sexual y trata de personas.Contó cómo logró rescatar a mujeres, por qué debió abandonar la infiltración en Chile y qué mecanismos de captación identifica hoy en las redes sociales.
-FUENTE12|Clarin
-NOTICIA13|Trump veta ley de transparencia en el caso del delincuente sexual Epstein
-DETALLE13|El mandatario estadounidense bloqueó una ley que buscaba liberar documentos sobre un caso de tráfico sexual, evitando su entrada en vigor.El veto enfrenta al líder del ejecutivo con el Congreso, que aprobó la medida con amplio respaldo, y podría ser ratificada por mayoría calificada.
-FUENTE13|Clarin
-NOTICIA14|Hay alerta naranja y amarilla por tormentas, lluvias y nevadas para este jueves 17 de diciem...
-DETALLE14|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la Ciudad la máxima será de 34°C
+NOTICIA12|Se entregó el segundo sospechoso por el homicidio de Ramiro: también es menor de edad
+DETALLE12|El adolescente, de 15 años, se entregó ante el cuerpo de fiscales creado para la investigación; un tercer sospechoso permanece prófugo
+FUENTE12|La Nacion
+NOTICIA13|Migrante latino explica cómo terminó cantando con dos agentes del ICE durante su detención e...
+DETALLE13|Nicaragüense detenido por el ICE explica el video de “La Chona”: qué documentos dice que mostró, cómo salió de EE.UU. y qué protege un permiso de trabajo.
+FUENTE13|La Nacion
+NOTICIA14|Sordo y sin un ojo, al enfermar su tutora fue transitado por una pareja que debió tomar una ...
+DETALLE14|Bocha es de raza Pitbull y había quedado desamparado, una joven pareja le abrió las puertas de su casa y de su corazón también
 FUENTE14|La Nacion
-NOTICIA15|Se entregó el segundo sospechoso por el homicidio de Ramiro: también es menor de edad
-DETALLE15|El adolescente, de 15 años, se entregó ante el cuerpo de fiscales creado para la investigación; un tercer sospechoso permanece prófugo
+NOTICIA15|Hubo una llamativa ausencia: la princesa Kate se lució como anfitriona de su cita navideña m...
+DETALLE15|Rodeada de gran parte de los Windsor y su familia, celebró la sexta edición de su tradicional concierto de Navidad, en el que destacó la importancia de los vínculos y la empatía
 FUENTE15|La Nacion
-NOTICIA16|Migrante latino explica cómo terminó cantando con dos agentes del ICE durante su detención e...
-DETALLE16|Nicaragüense detenido por el ICE explica el video de “La Chona”: qué documentos dice que mostró, cómo salió de EE.UU. y qué protege un permiso de trabajo.
+NOTICIA16|Con sólo 17 años. Pertenece a una familia de estrellas, tiene raíces hawaianas y su debut en...
+DETALLE16|Nakoa-Wolf Manakauapo Namakaeha es el menor de los herederos de Jason Momoa y Lisa Bonet
 FUENTE16|La Nacion
-NOTICIA17|Asesinan a puñaladas a un entrenador de Chacarita en San Martín: murió frente a sus hijos y ...
-DETALLE17|Fabián Dioses Dino Saavedra se desempeñaba en el fútbol infantil del Funebrero. Tenía 45 años. Fue asesinado, tras entablar una fuerte discusión con la pareja actual de su exmujer.
-FUENTE17|Clarin
-NOTICIA18|Alejandra Silva, 43 años, española y mujer de Richard Gere, revela su ritual para empezar el...
-DETALLE18|Los simples hábitos que sigue la publicista, empresaria y activista española.Su fanatismo por el yoga y cómo lo aplica en el día a día.
-FUENTE18|Clarin
-NOTICIA19|Lara Ferreiro, psicóloga, sobre Isabel Díaz Ayuso: "Una de las mayores paradojas es que una ...
-DETALLE19|La especialista se refirió a las revelaciones hechas por la presidenta de la Comunidad de Madrid en su reciente libro.Opinó acerca de la personalidad, la situación sentimental y demás aspectos de la referente política.
-FUENTE19|Clarin
-NOTICIA20|Lakers resisten para superar 121-118 a Timberwolves con 42 puntos de Luka Doncic
-DETALLE20|El regreso de Luka Doncic tras su lesión fue espectacular, anotando 31 puntos en el primer cuarto, un récord del equipo, y liderando a su conjunto a una victoria ajustada.Austin Reaves y Ayo Dosunmu fueron claves con sus aportes, mientras que LaMelo Ball falló en momentos cruciales, sellando la derrota de su equipo.
-FUENTE20|Clarin
+NOTICIA17|Noticias del Uscis hoy: la advertencia del DHS sobre green cards y citas migratorias suspend...
+DETALLE17|El Uscis cierra el 24 de diciembre por orden de Trump: qué pasa con citas y entrevistas, y qué exige la nueva guía de cambio de dirección a residentes.
+FUENTE17|La Nacion
+NOTICIA18|Rating: cuánto midió la gala de eliminación de Masterchef Celebrity
+DETALLE18|El reality de cocina de Telefe fue seguido por más de 830.000 televidentes, sólo en AMBA, según la medidora Ibope
+FUENTE18|La Nacion
+NOTICIA19|Del botox estético a la medicina: para qué se usa la toxina botulínica y en qué casos se indica
+DETALLE19|Jorge Tartaglione, médico, advirtió en LN+ sobre los riesgos de los procedimientos clandestinos y falsificados de la toxina botulínica; enumeró los casos en los que se recomienda utilizar
+FUENTE19|La Nacion
+NOTICIA20|Bernardo Stamateas aborda el dolor que dejan los patrones familiares: “Hay que permitirse el...
+DETALLE20|En una entrevista exclusiva con Cristina Pérez para LN+, el especialista sostuvo que la sanación reside en interrumpir los mandatos recibidos
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
