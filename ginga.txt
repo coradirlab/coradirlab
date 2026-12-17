@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.2 C - Despejado - Viento 13.8 km/h NE
-ACTUALIZADO|2026-12-17 18:16:24
+CLIMA|16 C - Despejado - Viento 13.3 km/h NE
+ACTUALIZADO|2026-12-17 18:54:45
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El canciller de Israel visitó Emiratos en su primer viaje internacional
-DETALLE1|Yair Lapid se reunió en Abu Dabi con Abdulá bin Zayed una semana después de asumir. El comunicado emiratí habló de Gaza y de la relación bilateral, sin mencionar los dos grupos que ambos países integran con Estados Unidos
-FUENTE1|Infobae Mundo
-NOTICIA2|La Conmebol definió las fechas de los partidos entre Boca y Palmeiras por la Recopa Sudameri...
-DETALLE2|La ida será el jueves 18 de febrero en la Bombonera; una semana después se jugará la revancha en San Pablo
+NOTICIA1|Cristina Kirchner salió al balcón tras el fallo que dispuso quitarle la tobillera electrónica
+DETALLE1|La exmnadataria se asomó y respondió los saludos de la militancia, que celebraron la decisión judicial con murga y cánticos
+FUENTE1|La Nacion
+NOTICIA2|Las razones de Milei detrás de la invitación a Pedro Rosemblat para que lo entreviste
+DETALLE2|El Presidente lo convocó a través de un tuit a que le haga un reportaje, que el Gobierno busca concretar la semana que viene; el detrás de escena del convite
 FUENTE2|La Nacion
-NOTICIA3|De las albóndigas a la berenjena: qué platos sirven los restaurantes italianos que seducen a...
-DETALLE3|Cinco propuestas en la ciudad de Buenos Aires y la zona norte del conurbano reflejan la evolución de la tradicional cantina ítalo-argentina entre recetas regionales y nuevas técnicas
+NOTICIA3|Javier Milei, en un foro empresarial en Miami: “Estamos aniquilando la inflación”
+DETALLE3|El Presidente expone en el estadio del equipo de la NBA Miami Heat, que se halla solo al 20% de su capacidad
 FUENTE3|La Nacion
-NOTICIA4|El Pentágono desclasificó nuevos archivos que revelan un supuesto encuentro cara a cara con ...
-DETALLE4|El Departamento de Guerra difundió nuevos registros sobre fenómenos anómalos; los documentos contienen un relato sobre la supuesta recuperación de restos biológicos en la década de 1960
+NOTICIA4|La Conmebol definió las fechas de los partidos entre Boca y Palmeiras por la Recopa Sudameri...
+DETALLE4|Los campeones de la Copa Libertadores y la Copa Sudamericana tienen fecha y horarios definidos para los duelos ida y vuelta del 2027
 FUENTE4|La Nacion
-NOTICIA5|Fibromialgia en mujeres: cómo se manifiesta y por qué es más frecuente en ellas
-DETALLE5|Jorge Tartaglione detalló en LN+ el impacto del diagnóstico en la vida diaria de las pacientes; señaló que el abordaje de esta patología debe ser multidisciplinario para mejorar la calidad de vida
+NOTICIA5|Escándalo: una causa por drogas puso al descubierto el vínculo de un funcionario judicial co...
+DETALLE5|El sospechoso, que cumplía funciones en el Juzgado Federal N° 2 de San Martín, fue detenido por orden de su superiora, la jueza Alicia Vence
 FUENTE5|La Nacion
-NOTICIA6|Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei
-DETALLE6|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA6|Bernardo Stamateas aborda el dolor que dejan los patrones familiares: “Hay que permitirse el...
+DETALLE6|En una entrevista exclusiva con Cristina Pérez para LN+, el especialista sostuvo que la sanación reside en interrumpir los mandatos recibidos
 FUENTE6|La Nacion
-NOTICIA7|Cuándo será el show de Margarita que se reprogramó por mal tiempo
-DETALLE7|El espectáculo estaba programado para este jueves 17 de diciembre
+NOTICIA7|Cómo aliviar el estrés de diciembre: dos hábitos que pueden mejorar el bienestar
+DETALLE7|En medio de fin de año y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
 FUENTE7|La Nacion
-NOTICIA8|Tramos críticos y alarmante mortalidad: cómo es la ruta clave para el turismo donde chocó el...
-DETALLE8|A la BR-386 se la conoce cómo la “ruta de la producción”; el alto tránsito de camiones convive en la época estival con los viajes turísticos; una sola calzada, curvas y deficiencias
+NOTICIA8|Burnham entra en rumbo de colisión con la aristocracia británica por su plan de abolir la Cá...
+DETALLE8|El premier británico presentó un plan para reemplazar la histórica Cámara alta por una asamblea que represente a las naciones y regiones del país; la iniciativa enfrenta resistencias políticas y abre un inusual frente de discusión con el Palacio de Buckingham
 FUENTE8|La Nacion
-NOTICIA9|El sur de Brasil espera récord de argentinos, a pesar del aumento en los alquileres
-DETALLE9|Los alojamientos en las playas de Santa Catarina registran un 50 por ciento de reservas; los precios aumentaron en reales; cómo evitar estafas
-FUENTE9|La Nacion
+NOTICIA9|El gobierno de Egipto entrenará a una nueva policía civil palestina para operar en Gaza
+DETALLE9|El convenio fue suscrito con la Junta para la Paz y el NCAG, organismos encargados de la gestión del enclave bajo el plan de posguerra respaldado por Estados Unidos en el territorio
+FUENTE9|Infobae Mundo
 NOTICIA10|El arco político reaccionó a la decisión de Casación de removerle la tobillera a Cristina Ki...
 DETALLE10|El kirchnerismo celebró la decisión judicial mientras el entorno libertario cuestionó el fallo; el duelo en redes
 FUENTE10|La Nacion
-NOTICIA11|Qué se sabe del micro con turistas argentinos que chocó contra un camión en Brasil
-DETALLE11|La unidad había partido de Posadas con 53 argentinos rumbo a Camboriú; murieron los conductores de ambos vehículos y al menos siete personas resultaron heridas
+NOTICIA11|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
+DETALLE11|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
 FUENTE11|La Nacion
-NOTICIA12|El BCRA cumplió su meta máxima anual de compra y sus reservas marcan un nuevo récord en la e...
-DETALLE12|Adquirió US$36 millones pero ya acumula US$17.002 millones en el año, y su tenencia total creció en US$1326 millones apoyada en el ingreso de US$845 millones del FMI
+NOTICIA12|Un apagón masivo afectó a seis provincias del noroeste en un día de temperaturas agobiantes
+DETALLE12|A las 14.46 salió de funcionamiento una estación transformadora clave del sistema de interconexión por causas que se desconocen; en la zona se registraba marcas cercanas a los 40 grados
 FUENTE12|La Nacion
-NOTICIA13|El atrapante thriller español que lidera el ranking de Netflix en la Argentina y donde nada ...
-DETALLE13|La producción dirigida por Oriol Paulo combina misterio, suspenso psicológico y giros inesperados; cuenta con la participación del argentino Nicolás Francella
+NOTICIA13|Milei invitó a Pedro Rosemblat a entrevistarlo en vivo en Casa Rosada: “Mano a mano”
+DETALLE13|El Presidente aseguró que coordinará la nota para que ocurra tras su regreso de Estados Unidos; “Es espectacular”, respondió el conductor de Gelatina en su programa
 FUENTE13|La Nacion
-NOTICIA14|Un grito desgarrador en la madrugada, la prueba clave para condenar a un femicida nueve años...
-DETALLE14|Además de la declaración de Sebastián Wagner, los jueces tuvieron en cuenta una serie de elementos para dictar la sentencia contra Néstor Pavón por el femicidio de Micaela García
+NOTICIA14|Se sumó otra denuncia y ya son cuatro las “acompañantes VIP” abusadas por un violador serial
+DETALLE14|En las próximas horas, el magistrado a cargo de la causa definirá la situación procesal de José David Garzón Obando, el acusado
 FUENTE14|La Nacion
-NOTICIA15|La profunda reflexión de Carolina Baldini por su cumpleaños 53
-DETALLE15|La exmodelo celebró su nueva vuelta al sol con una fiesta temática de motos, su familia y amigos, y compartió un mensaje íntimo en Instagram
+NOTICIA15|“Tienen perfiles, fotos, videos y direcciones”: los escabrosos detalles de la red de hombres...
+DETALLE15|Dos víctimas relataron en primera persona cómo se enteraron de que sus nombres figuraban en esa lista de Telegram; no hay legislación vigente para castigar a quienes producen imágenes de desnudez con IA
 FUENTE15|La Nacion
-NOTICIA16|Pronóstico del tiempo: cuándo será el día más caluroso de la semana en AMBA, según el SMN
-DETALLE16|Las temperaturas podrían acercarse a los 35°C antes de un cambio de tiempo; rige una alerta amarilla por tormentas para la noche de este jueves y la madrugada del viernes
+NOTICIA16|Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei
+DETALLE16|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE16|La Nacion
-NOTICIA17|Avanza un frente de aire cálido y húmedo que traerá un marcado ascenso térmico, máximas supe...
-DETALLE17|El calor se intensificará antes del avance de un frente frío, con valores cercanos a los 40°C en sectores del NOA y Cuyo; la franja central tendrá precipitaciones abundantes y el AMBA espera su tarde más calurosa este jueves
+NOTICIA17|Benjamín Vicuña rompió el silencio y habló del embarazo de la China Suárez con Mauro Icardi
+DETALLE17|El actor chileno reaccionó a la noticia sobre el embarazo de la madre de sus dos hijos menores; se suma a la ola de famosos que hablaron al respecto
 FUENTE17|La Nacion
-NOTICIA18|A qué hora llegan las tormentas fuertes a Buenos Aires hoy, según el SMN
-DETALLE18|La advertencia alcanza al oeste bonaerense, con posibles lluvias abundantes, granizo y ráfagas; en el AMBA, la inestabilidad aumentará desde la noche de este jueves
+NOTICIA18|Casación ordenó sacarle la tobillera a Cristina Kirchner y eliminó las restricciones que ten...
+DETALLE18|Por mayoría, el máximo tribunal penal falló a favor del reclamo de la expresidenta, condenada en la causa Vialidad; tras el fallo, la jefa del PJ salió al balcón pero en su entorno dicen que “no hay nada para festejar”
 FUENTE18|La Nacion
-NOTICIA19|Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud
-DETALLE19|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
+NOTICIA19|El verdadero lujo: el arte de saber hacer
+DETALLE19|Cada oficio encierra un saber que es fundamental transmitir de generación en generación
 FUENTE19|La Nacion
-NOTICIA20|La reflexión de Marian Rojas Estapé, psiquiatra, sobre cómo mejorar los vínculos
-DETALLE20|La especialista advirtió sobre las consecuencias de vivir acelerados y consumir contenidos sin detenerse a reflexionar; además, señaló que el desarrollo exterior de la sociedad no estuvo acompañado por una mayor atención a las emociones
+NOTICIA20|El árbol genealógico que cruza a la China Suárez, Wanda Nara, Vicuña, Pampita y Cabré
+DETALLE20|El reciente anuncio de embarazo generó confusión en más de un fanático; guía para entender a la familia ensamblada más compleja del país
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
