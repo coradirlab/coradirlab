@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|13.8 C - Mayormente despejado - Viento 12 km/h SE
-ACTUALIZADO|2026-12-17 11:49:54
+CLIMA|14.1 C - Mayormente despejado - Viento 11.3 km/h SE
+ACTUALIZADO|2026-12-17 12:01:31
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei
-DETALLE1|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Cómo aliviar el estrés de diciembre: dos hábitos que pueden mejorar el bienestar
+DETALLE1|En medio de fin de año y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
 FUENTE1|La Nacion
-NOTICIA2|Javier Milei será orador en un foro en Miami en el que dos horas antes se presentará Trump
-DETALLE2|La presencia del Presidente en el America Business Forum será una de sus últimas actividades de la gira antes del regreso a Buenos Aires, previsto para mañana
+NOTICIA2|Pronóstico del tiempo: cuándo será el día más caluroso de la semana en AMBA, según el SMN
+DETALLE2|Las temperaturas podrían acercarse a los 35°C antes de un cambio de tiempo; rige una alerta amarilla por tormentas para la noche de este jueves y la madrugada del viernes
 FUENTE2|La Nacion
-NOTICIA3|Cuánto cuesta el pan dulce de Artiaga, uno de los más emblemáticos de Buenos Aires
-DETALLE3|La panadería porteña ofrece a la venta sus productos tradicionales para la Navidad con diferentes precios y sabores; en diálogo con LA NACION, su dueño dio detalles
+NOTICIA3|Polémica por la burla de Cristiano Ronaldo a un empleado de seguridad por su físico: “Nunca ...
+DETALLE3|El delantero del Al-Nassr fue captado por las cámaras del estadio haciendo comentarios sobre el físico de un trabajador
 FUENTE3|La Nacion
-NOTICIA4|Sorteo extraordinario de Navidad: cuándo es, precio del billete y todo lo que hay que saber
-DETALLE4|El Gordo de Navidad se sortea el próximo 23 de diciembre con suculentos premios económicos para quienes sean los beneficiados
+NOTICIA4|Burnham anunció que Gran Bretaña eliminará su histórica Cámara de los Lores y la reemplazará...
+DETALLE4|El primer ministro laborista incluyó la medida en su plan a diez años, que busca que país sea “más justo, más seguro y más esperanzador”, según anunció
 FUENTE4|La Nacion
-NOTICIA5|Filtraron el sexo del bebé de la China Suárez y Mauro Icardi: “Está fascinado”
-DETALLE5|Karina Iavícoli contó en LAM (América TV) que la pareja ya sabe si tendrá a un varón o a una mujer; además trascendió el posible nombre que podrían ponerle
+NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE5|La divisa cotiza a $1645 para la venta en el Banco Nación, mientras que el dólar blue se ubica en los $1700 para la misma operación
 FUENTE5|La Nacion
-NOTICIA6|Tras la suspensión de las PASO, el peronismo tantea otra elección primaria para dirimir su i...
-DETALLE6|Se trata de la PASO bonaerense, que sigue en pie y podría realizarse en agosto; allí jugarán los candidatos de Kicillof, Massa, Cristina y Máximo Kirchner; el próximo lanzamiento de Grabois
+NOTICIA6|Adiós al Orb: World retiró sus operaciones presenciales en la Argentina
+DETALLE6|El proyecto de identificación digital y criptomonedas cofundado por Sam Altman retiró sus dispositivos de escaneo de iris del país, que llegó a representar un tercio de las verificaciones mundiales
 FUENTE6|La Nacion
-NOTICIA7|Murió a los 30 años una fisicoculturista francesa que se consagró campeona de Europa
-DETALLE7|La deportista había conseguido el segundo puesto en una competencia internacional a fines de noviembre; qué se sabe sobre su fallecimiento
+NOTICIA7|$LIBRA: el fiscal de Casación presentó un recurso para llegar a la Corte
+DETALLE7|Javier de Luca cuestionó la forma en que se apartó de la causa a la camarista Ledesma, antes de que votara en un fallo clave para el futuro de la causa
 FUENTE7|La Nacion
-NOTICIA8|Con las PASO caídas, qué opciones tienen el peronismo y el resto de los partidos para elegir...
-DETALLE8|Cada agrupación debe recurrir a su estatuto o carta orgánica.Cuáles son los principales problemas.
-FUENTE8|Clarin
-NOTICIA9|Tras la sanción de la ley en Buenos Aires, La Cámpora impulsa un proyecto contra la ludopatí...
-DETALLE9|La iniciativa prevé la prohibición de la publicidad de las apuestas y establece el aporte de empresas del juego al financiamiento de clubes de barrio
+NOTICIA8|Uruguay confirmó la relocalización de una refinería frente a Entre Ríos, tras protestas y re...
+DETALLE8|Yamandú Orsi y HIF Global oficializaron la mudanza dentro de Paysandú luego de negociaciones por denuncias del lado argentino; la reestructuración del proyecto pone en duda la inversión original récord por más de US$5300 millones
+FUENTE8|La Nacion
+NOTICIA9|Filtraron el sexo del bebé de la China Suárez y Mauro Icardi: “Está fascinado”
+DETALLE9|Karina Iavícoli contó en LAM (América TV) que la pareja ya sabe si tendrá un varón o una mujer; además trascendió el posible nombre que podrían ponerle
 FUENTE9|La Nacion
-NOTICIA10|El conmovedor mensaje de Nicolás Vázquez a su hermano fallecido: “No necesito verte para sen...
-DETALLE10|El actor compartió fotografías inéditas junto a Santiago Vázquez y habló de las señales que recibe desde su partida
+NOTICIA10|Clark Gable vuelve a la pantalla recreado con inteligencia artificial
+DETALLE10|Con el aval de su hijo, el galán protagoniza The King of Hollywood, una serie de episodios de hasta dos minutos ambientada en Navidad que también incluye una versión digital de Bettie Page
 FUENTE10|La Nacion
-NOTICIA11|El Gobierno busca reemplazar a varios embajadores con empresarios y dirigentes de confianza
-DETALLE11|Desde hace tiempo quieren cambiar por propios las jefaturas de varias embajadas.El caso de la embajada en Chile.
-FUENTE11|Clarin
-NOTICIA12|La despedida de Carlos Tevez transformó un hotel en Casa Apache: el epicentro de un festejo ...
-DETALLE12|En la entrada hay dos mangas y cuelga un telón azul y oro; en el patio, un chaperío típico de la Boca con bodegón.El fin de semana los huéspedes serán exclusivamente familiares, invitados y quienes paguen la experiencia completa.En una de las salas funciona un museo, con una obra de arte que se completará colectivam...
-FUENTE12|Clarin
-NOTICIA13|Quiniela de Santa Fe: resultado del sorteo de la Matutina de hoy, jueves 17 de diciembre
-DETALLE13|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE13|Clarin
-NOTICIA14|Crearon un microscopio con IA que promete acelerar los diagnósticos de biopsias
-DETALLE14|Desarrollado por la startup IMTERA, el sistema combina óptica y algoritmos para hacer que las biopsias se puedan realizar de manera más rápida y económica que el método tradicional
+NOTICIA11|Un ómnibus con turistas argentinos chocó contra un camión en Brasil: al menos dos muertos y ...
+DETALLE11|Las víctimas fatales fueron los conductores de ambos vehículos; la principal hipótesis es que uno de los choferes trató de hacer un sobrepaso, perdió el control y volcó sobre el carril contrario
+FUENTE11|La Nacion
+NOTICIA12|Qué se sabe del micro con turistas argentinos que chocó contra un camión en Brasil
+DETALLE12|La unidad había partido de Posadas con 53 argentinos rumbo a Camboriú; murieron los conductores de ambos vehículos y al menos siete personas resultaron heridas
+FUENTE12|La Nacion
+NOTICIA13|Avanza un frente de aire cálido y húmedo que traerá un marcado ascenso térmico, máximas supe...
+DETALLE13|El calor se intensificará antes del avance de un frente frío, con valores cercanos a los 40°C en sectores del NOA y Cuyo; la franja central tendrá precipitaciones abundantes y el AMBA espera su tarde más calurosa este jueves
+FUENTE13|La Nacion
+NOTICIA14|El origen de los helados porteños, una tradición que nació hace más de 180 años
+DETALLE14|El refrescante dulce, elaborado con hielo importado de Italia y Estados Unidos, comenzó a venderse en una confitería porteña en diciembre de 1844; luego se construyó una heladera gigante en el subsuelo del Teatro Colón
 FUENTE14|La Nacion
-NOTICIA15|Se despide Mirtha Legrand de la TV: cuándo es el último programa, a qué hora y quién es la i...
-DETALLE15|La emblemática conductora anunció el final de sus míticos almuerzos durante un homenaje en la Embajada de España; su último ciclo televisivo tendrá lugar el próximo lunes 21 de diciembre
+NOTICIA15|A qué hora llegan las tormentas fuertes a Buenos Aires hoy, según el SMN
+DETALLE15|La advertencia alcanza al oeste bonaerense, con posibles lluvias abundantes, granizo y ráfagas; en el AMBA, la inestabilidad aumentará desde la noche de este jueves
 FUENTE15|La Nacion
-NOTICIA16|Quiniela de Córdoba: resultado del sorteo de la Matutina de hoy, jueves 17 de diciembre
-DETALLE16|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE16|Clarin
-NOTICIA17|Congreso de EEUU se dispone a votar para sortear el veto de Trump a una nueva ley sobre el c...
-DETALLE17|El Congreso de EE.UU. busca anular el veto de Trump a una ley sobre archivos de Epstein. La medida, aprobada ampliamente, enfrenta resistencia presidencial.La ley busca transparencia en documentos del caso Epstein. Trump alega inconstitucionalidad y daño a víctimas. Demócratas critican la decisión.
-FUENTE17|Clarin
-NOTICIA18|Quiniela Nacional: resultado del sorteo de la Matutina de hoy, jueves 17 de diciembre
-DETALLE18|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE18|Clarin
-NOTICIA19|Un piloto y una azafata recrean una foto 32 años después: cómo se reencontraron antes de jub...
-DETALLE19|Una imagen tomada en 1994 volvió a reunirlos frente a una cámara.El próximo retiro del piloto convirtió el momento en una despedida especial.
-FUENTE19|Clarin
-NOTICIA20|El FMI reclamó la actualización del IPC y una ley para fortalecer la independencia del Indec
-DETALLE20|El Gobierno dijo que es una “prioridad” avanzar en ese sentido, pero que lo hará “una vez que la desinflación esté más firmemente establecida”; el Ejecutivo trabaja en un proyecto de “modernización” de la ley de estadística
+NOTICIA16|Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud
+DETALLE16|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
+FUENTE16|La Nacion
+NOTICIA17|La reflexión de Marian Rojas Estapé, psiquiatra, sobre cómo mejorar los vínculos
+DETALLE17|La especialista advirtió sobre las consecuencias de vivir acelerados y consumir contenidos sin detenerse a reflexionar; además, señaló que el desarrollo exterior de la sociedad no estuvo acompañado por una mayor atención a las emociones
+FUENTE17|La Nacion
+NOTICIA18|Daniel López Rosetti y el balance de fin de año: “La vida es la administración del saldo, lo...
+DETALLE18|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+FUENTE18|La Nacion
+NOTICIA19|Párense de Manos IV: cronograma completo y horarios
+DETALLE19|El viernes 18 de diciembre tendrá lugar una nueva edición del evento de boxeo amateur, esta vez en el estadio Ciudad de Vicente López; todos los detalles en la nota
+FUENTE19|La Nacion
+NOTICIA20|Darío Sztajnszrajber explica qué lugar tiene la filosofía en las preguntas de todos los días...
+DETALLE20|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
