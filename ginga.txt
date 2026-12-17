@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.8 C - Despejado - Viento 13.2 km/h NE
-ACTUALIZADO|2026-12-17 19:25:12
+CLIMA|15.6 C - Despejado - Viento 13.6 km/h NE
+ACTUALIZADO|2026-12-17 19:57:42
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Milei celebró la baja en la inflación mayorista y sugirió que podría dar otro recital: “Debe...
-DETALLE1|El Presidente bromeó con la posibilidad de brindar un nuevo concierto tras el 0% de aumento de precios en noviembre; elogios a Caputo
+NOTICIA1|Boca y River, al bombo 1 del sorteo de la Copa Libertadores como cabezas de serie
+DETALLE1|Independiente Rivadavia jugará con The Strongest (Bolivia) en la fase 2 de la etapa preliminar
 FUENTE1|La Nacion
-NOTICIA2|Milei invitó a Pedro Rosemblat a entrevistarlo en vivo en Casa Rosada: “Mano a mano”
-DETALLE2|El Presidente aseguró que coordinará la nota para que ocurra tras su regreso de Estados Unidos; “Es espectacular”, respondió el conductor de Gelatina en su programa
+NOTICIA2|Juan Grabois se lanzó como candidato a gobernador bonaerense
+DETALLE2|“Por nuestra familia; por barrios dignos y paz”, resumió su propuesta el dirigente social; habló de la consigna de ‘Tierra, Techo y Trabajo’
 FUENTE2|La Nacion
-NOTICIA3|Qué dice el fallo que ordenó sacarle la tobillera a Cristina Kirchner y flexibilizar restric...
-DETALLE3|La decisión contó con los votos de Mariano Borinsky y Diego Barroetaveña, mientras que Gustavo Hornos se pronunció en disidencia; los argumentos y posturas de los jueces de la Cámara Federal de Casación Penal
+NOTICIA3|Cambios en América: termina la primera temporada del ciclo de Tomás Rebord
+DETALLE3|El programa Dominbord se emite los domingos; el 20 se transmitirá el último
 FUENTE3|La Nacion
-NOTICIA4|Megasesión en el Senado: el Gobierno busca aprobar el presupuesto 2027, el Súper RIGI y la L...
-DETALLE4|La Cámara alta debate la ley de leyes, que volvería a Diputados tras el acuerdo con las universidades; la gestión de Milei debió postergar el tratamiento del pacto con EE.UU.
+NOTICIA4|Polémica: el Gobierno avanza sobre 1800 hectáreas administradas por el INTA que fueron donad...
+DETALLE4|Se trata de la Colonia Ferrari, en el partido bonaerense de Maipú; la AABE abrió un expediente para evaluar su eventual venta; una fundación que produce alimentos para 180 chicos y asiste a 300 familias recurrió a la Justicia
 FUENTE4|La Nacion
-NOTICIA5|La embajada británica calificó de “inapropiado y ofensivo” el gesto del diputado que rompió ...
-DETALLE5|La representación diplomática rechazó el gesto del legislador kirchnerista Aldo Leiva durante el debate por la ley de Defensa de la Soberanía Nacional; Londres advirtió también sobre posibles medidas si el proyecto avanza en el Senado
+NOTICIA5|Pronóstico del tiempo: cuándo será el día más caluroso de la semana en AMBA, según el SMN
+DETALLE5|Las temperaturas podrían acercarse a los 35°C antes de un cambio de tiempo; rige una alerta amarilla por tormentas para la noche de este jueves y la madrugada del viernes
 FUENTE5|La Nacion
-NOTICIA6|Desecharon miles de árboles de Navidad, los enterraron en la playa y formaron una “barrera” ...
-DETALLE6|En la costa de Lancashire, Reino Unido, voluntarios entierran pinos usados para formar dunas que frenan el avance del mar y recuperan hábitats naturales
+NOTICIA6|A qué hora llegan las tormentas fuertes a Buenos Aires hoy, según el SMN
+DETALLE6|La advertencia alcanza al oeste bonaerense, con posibles lluvias abundantes, granizo y ráfagas; en el AMBA, la inestabilidad aumentará desde la noche de este jueves
 FUENTE6|La Nacion
-NOTICIA7|21.000 trabajadores y cinco años de trabajo: la colosal obra de ingeniería que creó el embal...
-DETALLE7|La presa Hoover simbolizó la capacidad industrial del país frente a la Gran Depresión; su construcción controló el río Colorado y modificó el paisaje del oeste estadounidense
+NOTICIA7|Daniel López Rosetti y el balance de fin de año: “La vida es la administración del saldo, lo...
+DETALLE7|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE7|La Nacion
-NOTICIA8|San Isidro recupera casi 7000 m² de tierras costeras que un club náutico ocupaba sin permiso
-DETALLE8|La municipalidad acordó con la institución liberar parte de los terrenos, en Acassuso; seguirá funcionando, aunque deberá reorganizar sus actividades en una superficie menor
+NOTICIA8|Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud
+DETALLE8|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
 FUENTE8|La Nacion
-NOTICIA9|Paro de la CGT: qué servicios afectará y cómo funcionará el transporte
-DETALLE9|La central obrera convocó a un cese parcial de actividades de 10 a 14 horas este lunes 21 de diciembre que impactará en vuelos, bancos, organismos públicos y recolección de residuos
+NOTICIA9|Pilar Sordo propone aceptar la incomodidad para atravesar una crisis: “Mientras más rebelde ...
+DETALLE9|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE9|La Nacion
-NOTICIA10|Cocos hizo su primera emisión de una ON en dólares
-DETALLE10|Tomó del mercado US$15 millones a un año de plazo; lo usará para ofrecer crédito en esa moneda a sus clientes
+NOTICIA10|Darío Sztajnszrajber explica qué lugar tiene la filosofía en las preguntas de todos los días...
+DETALLE10|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE10|La Nacion
-NOTICIA11|Buenas noticias para los migrantes colombianos: confirman que eliminarán aranceles a ciertos...
-DETALLE11|Aranceles a Colombia: EE.UU. acordó quitar el recargo de 12,5% a flores, ropa y esmeraldas. El cambio aún no rige y otros productos pagarán 10%.
+NOTICIA11|Desvío de propofol en el Hospital Italiano: los dos médicos acusados acordaron una probation...
+DETALLE11|Estaban procesados por administración fraudulenta en perjuicio de la institución; harán tareas comunitarias y pagará $1.000.000 cada uno a una ONG; tratamiento por consumo
 FUENTE11|La Nacion
-NOTICIA12|Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei
-DETALLE12|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA12|El día que Max Verstappen dejó de ser un duro para soltar las emociones y despedir a su amig...
+DETALLE12|Trabajaron juntos durante una década exitosa en Red Bull. El tetracampeón se quebró a ver un video de los mejores momentos de la relación con su ingeniero de pista
 FUENTE12|La Nacion
-NOTICIA13|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
-DETALLE13|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
+NOTICIA13|Cómo puede manifestarse el Parkinson en las tareas del día a día, según un especialista
+DETALLE13|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
 FUENTE13|La Nacion
-NOTICIA14|Cristina Kirchner salió al balcón tras el fallo que dispuso quitarle la tobillera electrónica
-DETALLE14|La exmnadataria se asomó y respondió los saludos de la militancia, que celebraron la decisión judicial con murga y cánticos
+NOTICIA14|Quiénes son los jueces que le quitaron la tobillera a Cristina Kirchner, y habían sido cuest...
+DETALLE14|Diego Barroetaveña y Mariano Borinsky fueron observados por el máximo tribunal por resolver que la causa AFA quedara en el juzgado de Campana; el pedido de juicio político
 FUENTE14|La Nacion
-NOTICIA15|Las razones de Milei detrás de la invitación a Pedro Rosemblat para que lo entreviste
-DETALLE15|El Presidente lo convocó a través de un tuit a que le haga un reportaje, que el Gobierno busca concretar la semana que viene; el detrás de escena del convite
-FUENTE15|La Nacion
-NOTICIA16|Milei apuntó contra Lula en un foro en Miami: “Eso es lo que tenemos que terminar de sacar d...
-DETALLE16|El Presidente expuso en el America Business Forum; celebró la baja de la inflación mayorista y agradeció a Trump y Bessent por la renovación del swap
+NOTICIA15|La ONU votó una resolución sobre derechos humanos en Corea del Norte por primera vez en más ...
+DETALLE15|Estados Unidos rompió el consenso con el que se aprobaba la condena desde 2016 y se abstuvo por las referencias a la Corte Penal Internacional. El texto obtuvo 95 apoyos, 24 menos que en el recuento anterior
+FUENTE15|Infobae Mundo
+NOTICIA16|El atrapante thriller español que lidera el ranking de Netflix en la Argentina y donde nada ...
+DETALLE16|La producción dirigida por Oriol Paulo combina misterio, suspenso psicológico y giros inesperados; cuenta con la participación del argentino Nicolás Francella
 FUENTE16|La Nacion
-NOTICIA17|La Conmebol definió las fechas de los partidos entre Boca y Palmeiras por la Recopa Sudameri...
-DETALLE17|Los campeones de la Copa Libertadores y la Copa Sudamericana tienen fecha y horarios definidos para los duelos ida y vuelta del 2027
+NOTICIA17|Dos hermanitos grabaron sin saberlo el mejor video de sus vidas
+DETALLE17|El clip se viralizó en X y causó furor por la ternura que transmitieron en cámara; la reacción de los usuarios en las redes sociales
 FUENTE17|La Nacion
-NOTICIA18|Escándalo: una causa por drogas puso al descubierto el vínculo de un funcionario judicial co...
-DETALLE18|El sospechoso, que cumplía funciones en el Juzgado Federal N° 2 de San Martín, fue detenido por orden de su superiora, la jueza Alicia Vence
+NOTICIA18|La emoción de Abel Pintos al escuchar cantar a Maju Lozano en Es mi sueño: “Estoy muy orgull...
+DETALLE18|La dupla protagonizó uno de los momentos más conmovedores de la noche de eliminación; el artista destacó el crecimiento de la participante
 FUENTE18|La Nacion
-NOTICIA19|Bernardo Stamateas aborda el dolor que dejan los patrones familiares: “Hay que permitirse el...
-DETALLE19|En una entrevista exclusiva con Cristina Pérez para LN+, el especialista sostuvo que la sanación reside en interrumpir los mandatos recibidos
+NOTICIA19|Wanda Nara habló sobre el embarazo de China Suárez y Mauro Icardi: “Sorprendida como ustedes”
+DETALLE19|La conductora rompió el silencio luego de que su exmarido y padre de sus hijas anunciara públicamente que va a ser padre con la actriz
 FUENTE19|La Nacion
-NOTICIA20|Cómo aliviar el estrés de diciembre: dos hábitos que pueden mejorar el bienestar
-DETALLE20|En medio de fin de año y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
+NOTICIA20|Marta Fort reveló por qué no fue al cumpleaños del hijo de Rocío Marengo: “Lamentablemente”
+DETALLE20|La participante de MasterChef Celebrity habló del motivo de su ausencia en el festejo de un año de Isidro y reconoció que hay una interna familiar
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
