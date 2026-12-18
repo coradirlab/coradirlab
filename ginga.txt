@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.6 C - Nublado - Viento 21.2 km/h NE
-ACTUALIZADO|2026-12-18 11:17:13
+CLIMA|17.1 C - Nublado - Viento 22.5 km/h NE
+ACTUALIZADO|2026-12-18 12:00:39
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Hernán Piquín: “Si la popularidad de haber estado en un programa me va a ayudar con mis obje...
-DETALLE1|Oficialmente designado el fin de semana, el reconocido bailarín asume con entusiasmo la dirección del Ballet Oficial de Córdoba en el Teatro Libertad San Martín, faro cultural de la provincia; “quiero que el público no deje la butaca de las ganas de seguir aplaudiendo”
+NOTICIA1|Uber suma reservas de hoteles en la Argentina: competirá con Booking y Airbnb
+DETALLE1|La compañía incorporó una nueva función en alianza con Expedia Group que permitirá buscar, comparar y reservar alojamientos desde su aplicación; ingresa en un segmento en el que ya operan plataformas como Booking.com y Airbnb
 FUENTE1|La Nacion
-NOTICIA2|Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, d...
-DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|A un día de la boda de Tini y De Paul, Moria Casán contó qué le dijo la mamá de la cantante
+DETALLE2|La conductora contó que habla con Mariana Muzlera casi todas las semanas y que le propuso salir al aire, pero ella prefiere esperar hasta después del casamiento
 FUENTE2|La Nacion
-NOTICIA3|Intenso operativo en El Chaltén: una pareja hacía una travesía con amigos, decidió pegar la ...
-DETALLE3|Se trata de María José Sanabria y Mauro Alejandro Maidana; fueron vistos por última vez el lunes pasado
+NOTICIA3|De qué murió Michael Durrell, el actor de Beverly Hills 90210
+DETALLE3|El intérprete, conocido por su personaje del Dr. John Martin en la icónica serie de los noventa, falleció el 16 de diciembre en Los Ángeles
 FUENTE3|La Nacion
-NOTICIA4|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE4|La divisa se comercializa para la venta a $1645 mientras que el dólar blue se ubica en los $1695 para la misma operación
+NOTICIA4|Casamiento de Tini y Rodrigo De Paul: la lista de invitados completa
+DETALLE4|La boda del año tendrá lugar este sábado; Messi será la gran figura que acompañará a su amigo; todos los detalles de una noche que será única
 FUENTE4|La Nacion
-NOTICIA5|Los amores imposibles de Xuxa: la ansiedad de Van Damme, el contrato de Michael Jackson y el...
-DETALLE5|Jean-Claude Van Damme, Michael Jackson y John-John Kennedy fueron algunas de las figuras internacionales que estuvieron cerca de Xuxa
-FUENTE5|La Nacion
-NOTICIA6|River vs. Belgrano: cuándo es el partido del Trofeo de Campeones 2026
-DETALLE6|El último certamen de la temporada en la Primera División del fútbol argentino se juega en el estadio Mario Alberto Kempes
+NOTICIA5|Un petrolero vinculado a Arabia Saudita se incendia frente a Djibuti tras un presunto ataque...
+DETALLE5|La marina y la guardia costera del país africano tratan de ubicar a entre tres y siete personas que no pudieron ser rescatadas. La cantidad de tripulantes varía según diversas fuentes y el origen del ataque está bajo investigación
+FUENTE5|Infobae Mundo
+NOTICIA6|Ultra Buenos Aires 2027 con Armin van Buuren, DJ Snake y Steve Aoki: line up, fechas, precio...
+DETALLE6|El encuentro reunirá a más de 60 artistas distribuidos en cuatro escenarios; habrá dos debuts mundiales y tres presentaciones inéditas en Sudamérica
 FUENTE6|La Nacion
-NOTICIA7|La Policía desactivó un paquete bomba en el edificio central de YPF
-DETALLE7|La empresa petrolera publicó un comunicado sobre el episodio ocurrido ayer; intervino el Departamento Escuadrón Antibombas de la Policía de la Ciudad para desactivar el explosivo
+NOTICIA7|Dónde se casan Tini Stoessel y Rodrigo De Paul: así es El Dok Haras, la imponente estancia d...
+DETALLE7|Ubicada en Exaltación de la Cruz, se destaca por sus espacios al aire libre, rodeados de naturaleza, salones de temática campestre y comodidades para los novios e invitados
 FUENTE7|La Nacion
-NOTICIA8|Stephen King: “Que Trump estuvo involucrado con menores en la propiedad de Epstein ahora par...
-DETALLE8|En medio de vetos en el Congreso e investigaciones en la Justicia, el escritor contraatacó al presidente de los Estados Unidos en redes sociales; otros escritores y activistas opinaron sobre el caso
+NOTICIA8|Qué jugadores van a estar en la despedida de Carlos Tévez: la lista completa de los invitados
+DETALLE8|El gran evento que tendrá lugar el 20 de diciembre en la Bombonera reunirá a varias figuras; todos los detalles en la nota
 FUENTE8|La Nacion
-NOTICIA9|Carmen Barbieri otra vez internada: el motivo y la palabra de su hijo, Federico Bal
-DETALLE9|La actriz y conductora se sintió mal y a raíz de algunos problemas que viene atravesando decidió volver a consultar con los médicos
+NOTICIA9|De Córdoba a Sídney: convirtió las empanadas en un negocio con identidad propia
+DETALLE9|Tiene un local en Australia, vende en supermercados y busca conquistar el paladar australiano con un clásico argentino
 FUENTE9|La Nacion
-NOTICIA10|El plan de Nithya Raman para frenar al ICE y reducir los operativos migratorios en Los Ángeles
-DETALLE10|Plan de Nithya Raman contra el ICE: las seis medidas sobre policía, datos, propiedades y defensa legal en Los Angeles, y qué límites enfrenta la ciudad.
+NOTICIA10|El gremio aeronáutico que amenaza con medidas de fuerza en las Fiestas publicó una lista de ...
+DETALLE10|ATE ANAC definió el esquema de protesta entre el 22 y el 31 de diciembre; puede generar demoras en los despegues
 FUENTE10|La Nacion
-NOTICIA11|Bullrich volvió a advertir sobre la economía y planteó la necesidad de un acuerdo con Macri ...
-DETALLE11|La senadora oficialista pidió mirar “cómo está cada familia” y aseguró que eso implica “la diferencia entre ganar y perder” los comicios del año próximo
+NOTICIA11|“Una paradoja interesante”: ¿la IA está reemplazando a los ingenieros?
+DETALLE11|Distintas universidades del país analizan el impacto de la IA y de las tecnologías en la profesión
 FUENTE11|La Nacion
-NOTICIA12|La emotiva foto que compartió Antonela Roccuzzo por el cuarto aniversario del Mundial de Qatar
-DETALLE12|Como todos los años, este 18 de diciembre la rosarina se pronunció en sus redes sociales para rememorar una fecha especial e inolvidable
-FUENTE12|La Nacion
-NOTICIA13|Carlos Tevez presentó su partido de despedida: los invitados de lujo, el menú de la noche y ...
-DETALLE13|El evento se realizó en la Usina del Arte y contó con la participación de varias figuras del fútbol argentino: de Ramón “Wanchope” Ábila y Claudio Caniggia, a Rolando Schiavi y Juan Pablo Sorin
+NOTICIA12|La guerra de precios que destruyó los márgenes de la industria automotriz china: el ultimátu...
+DETALLE12|Los beneficios del sector cayeron del 8,1% al 1,4% en poco más de un año. Ahora el Gobierno obliga a 17 fabricantes a demostrar que pagan a tiempo a sus proveedores, mientras algunos ya encontraron formas de eludir la norma.
+FUENTE12|Infobae Mundo
+NOTICIA13|Histórico cambio en la NBA: sumaría un equipo en Las Vegas y el retorno de Seattle SuperSoni...
+DETALLE13|La liga estadounidense proyecta ampliar de 30 a 32 la cantidad de franquicias a partir de la temporada 2029-2030; el negocio ascendería a los 21.000 millones de dólares
 FUENTE13|La Nacion
-NOTICIA14|Efemérides del 18 de diciembre: ¿qué pasó un día como hoy?
-DETALLE14|Las efemérides de la jornada incluyen la consagración de la Argentina en el Mundial de Qatar 2022, entre otros aniversarios y eventos asociados a la fecha
+NOTICIA14|Real hoy: a cuánto cotiza la moneda brasilera oficial y el precio del blue este viernes 18 d...
+DETALLE14|Los movimientos de la divisa brasilera sirven para el cálculo de alojamiento, traslados y gastos diarios para los argentinos que vacacionan en Brasil
 FUENTE14|La Nacion
-NOTICIA15|Terremoto de 7,2 grados en Japón: el epicentro fue frente a las costas de Hokkaido
-DETALLE15|El sismo se produjo a las 21:55 horas (12:55 GMT) a una profundidad de unos 40 kilómetros. No se emitió ninguna alerta de tsunami
-FUENTE15|Infobae Mundo
-NOTICIA16|Mundial de rugby 2035: World Rugby visitó estadios, el Gobierno apoya y Argentina confía en ...
-DETALLE16|Una comitiva inspeccionó durante 14 días los nueve escenarios y se reunió con Karina Milei, Santilli y Scioli; la carrera con España y Japón
+NOTICIA15|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
+DETALLE15|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
+FUENTE15|La Nacion
+NOTICIA16|Casamiento de Tini y Rodrigo De Paul: a qué hora empieza, invitados y dónde verlo
+DETALLE16|La boda del año tendrá lugar este sábado; Messi será la gran figura que acompañará a su amigo; todos los detalles de una noche que será única
 FUENTE16|La Nacion
-NOTICIA17|Una nueva etapa en la evolución de la inteligencia humana
-DETALLE17|
+NOTICIA17|Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, d...
+DETALLE17|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE17|La Nacion
-NOTICIA18|Gibraltar: la histórica disputa territorial que enfrenta a la ultraderecha de España y el Re...
-DETALLE18|Pese a sus afinidades ideológicas, Santiago Abascal y Nigel Farage defienden posiciones irreconciliables sobre la soberanía del enclave británico, cuyo futuro vuelve al centro del debate tras el triunfo electoral del PP
+NOTICIA18|De la IA al consumidor: cómo las empresas están reinventando la interacción con sus clientes
+DETALLE18|La creación de experiencias potenciadas con inteligencia artificial permite conocer mejor las preferencias de los usuarios y anticipar sus necesidades; el desafío de no perder el componente humano, según ejecutivos de diferentes industrias
 FUENTE18|La Nacion
-NOTICIA19|Quién era Leonardo Galaburri, el ingeniero agrónomo que dejó su huella en la educación agrop...
-DETALLE19|El académico y funcionario dedicó más de tres décadas a la educación universitaria y a la gestión pública en el sector
+NOTICIA19|Martín Llaryora apura una reforma electoral en Córdoba y genera el rechazo de la oposición
+DETALLE19|El gobernador y referente del peronismo cordobés pretende ganar tiempo y acortar el plazo legal para hacer la convocatoria a los comicios; “No se pueden cambiar las reglas de juego a meses de votar”, dicen desde la UCR
 FUENTE19|La Nacion
-NOTICIA20|Chocaron dos camiones y un micro en la ruta 9 a la altura de Lima: hay un muerto
-DETALLE20|El incidente ocurrió a las 8.30 de la mañana en el kilómetro 96, a la altura de la localidad bonaerense de Lima, en el partido de Zárate
+NOTICIA20|Así viven Tini Stoessel y Rodrigo De Paul la cuenta regresiva para su boda
+DETALLE20|La cantante compartió en Instagram una imagen de los preparativos para la gran fiesta que tendrá lugar el sábado en Exaltación de la Cruz
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
