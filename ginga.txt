@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|14.1 C - Despejado - Viento 12.3 km/h NE
-ACTUALIZADO|2026-12-17 22:01:12
+CLIMA|13.9 C - Despejado - Viento 13.4 km/h NE
+ACTUALIZADO|2026-12-17 22:41:47
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Martín Menem opinó sobre la entrevista que Javier Milei le concedió a Pedro Rosemblat: “Se v...
-DETALLE1|El presidente de la Cámara de Diputados reconoció que el streamer es uno de los más “honestos intelectualmente” de la oposición y aseguró que podría ser una charla muy “fructífera”
+NOTICIA1|El día que Max Verstappen dejó de ser un duro para soltar las emociones y despedir a su amig...
+DETALLE1|Trabajaron juntos durante una década exitosa en Red Bull. El tetracampeón se quebró a ver un video de los mejores momentos de la relación con su ingeniero de pista
 FUENTE1|La Nacion
-NOTICIA2|Cristina Kirchner ya no tiene la tobillera, tras el fallo de Casación que ordenó quitársela ...
-DETALLE2|Por mayoría, el máximo tribunal penal falló a favor de la expresidenta, condenada por Vialidad; tras el fallo, la jefa del PJ salió al balcón y esta noche le sacaron el dispositivo
+NOTICIA2|Martín Menem opinó sobre la entrevista que Javier Milei le concedió a Pedro Rosemblat: “Se v...
+DETALLE2|El presidente de la Cámara de Diputados reconoció que el streamer es uno de los más “honestos intelectualmente” de la oposición y aseguró que podría ser una charla muy “fructífera”
 FUENTE2|La Nacion
-NOTICIA3|La economía de Irán se contrajo un 10,8% y se profundiza la crisis: cortes de luz programado...
-DETALLE3|El organismo estadístico informó que el producto interno bruto cayó entre marzo y septiembre, en un contexto bélico con Estados Unidos e Israel que agravó las dificultades financieras del país persa
-FUENTE3|Infobae Mundo
-NOTICIA4|Conrado Estol recomienda mantenerse en movimiento en la vejez: qué beneficios tiene y cómo e...
-DETALLE4|En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable
+NOTICIA3|Milei aludió a Lula en un foro en Miami: “Eso es lo que tenemos que terminar de sacar del co...
+DETALLE3|El Presidente expuso en el America Business Forum; celebró la baja de la inflación mayorista y agradeció a Trump y Bessent por la renovación del swap
+FUENTE3|La Nacion
+NOTICIA4|Poner límites sin miedo a decepcionar: el desafío que plantea Marian Rojas Estapé en los vín...
+DETALLE4|La especialista española reflexionó sobre la dificultad para aceptar que no siempre es posible responder a todas las exigencias; cómo elegir qué necesita mayor atención en cada etapa
 FUENTE4|La Nacion
-NOTICIA5|Eisenkot recibió al jefe del Comando Central de Estados Unidos antes de su reunión con Donal...
-DETALLE5|El encuentro contó con la participación de los principales responsables militares y diplomáticos de ambos países, en medio de las tensiones por Irán, el Líbano y Gaza
-FUENTE5|Infobae Mundo
-NOTICIA6|Irán atacó al menos ocho buques petroleros en 24 horas y desató la mayor escalada marítima d...
-DETALLE6|Los incidentes alcanzaron embarcaciones cerca de Irak y Emiratos Árabes Unidos, además de un petrolero que navegaba por el estrecho de Ormuz, una vía estratégica para el suministro mundial de hidrocarburos
-FUENTE6|Infobae Mundo
-NOTICIA7|Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei
-DETALLE7|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE7|La Nacion
-NOTICIA8|El Gobierno aprobó el presupuesto en el Senado y Patricia Bullrich capitalizó el acuerdo con...
-DETALLE8|La ley de leyes fue sancionada en general y se discute ahora en particular; vuelve a Diputados por los cambios en la Cámara alta; la sesión sigue con el Súper RIGI y la Ley de Hojarasca
-FUENTE8|La Nacion
-NOTICIA9|El régimen chino recurre a redes clandestinas para conseguir los chips de IA que Estados Uni...
-DETALLE9|Las empresas tecnológicas Tencent y Alibaba exploraron el alquiler de capacidad informática en centros de datos estadounidenses, mientras otros intermediarios buscan introducir procesadores de Nvidia a través de Europa y Asia
+NOTICIA5|Gabriel Rolón reflexiona sobre lo que perdemos del presente cuando nos aferramos al pasado
+DETALLE5|El escritor reflexionó sobre la felicidad, el peso de los recuerdos y la dificultad de vivir el presente en una entrevista con LA NACION
+FUENTE5|La Nacion
+NOTICIA6|Cristina Kirchner ya no tiene la tobillera, tras el fallo de Casación que ordenó quitársela ...
+DETALLE6|Por mayoría, el máximo tribunal penal falló a favor de la expresidenta, condenada por Vialidad; tras el fallo, la jefa del PJ salió al balcón y esta noche le sacaron el dispositivo
+FUENTE6|La Nacion
+NOTICIA7|Quiniela de la Provincia: resultado del sorteo de la Nocturna de hoy, jueves 17 de diciembre
+DETALLE7|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
+FUENTE7|Clarin
+NOTICIA8|Quiniela Nacional: resultado del sorteo de la Nocturna de hoy, jueves 17 de diciembre
+DETALLE8|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE8|Clarin
+NOTICIA9|La economía de Irán se contrajo un 10,8% y se profundiza la crisis: cortes de luz programado...
+DETALLE9|El organismo estadístico informó que el producto interno bruto cayó entre marzo y septiembre, en un contexto bélico con Estados Unidos e Israel que agravó las dificultades financieras del país persa
 FUENTE9|Infobae Mundo
-NOTICIA10|Milei inclina la cancha a su favor
-DETALLE10|Javier Mi
+NOTICIA10|Conrado Estol recomienda mantenerse en movimiento en la vejez: qué beneficios tiene y cómo e...
+DETALLE10|En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable
 FUENTE10|La Nacion
-NOTICIA11|Llevaron un iceberg de 10.000 años desde Alaska hasta Iowa para resolver la falta de agua: e...
-DETALLE11|En 1977, un bloque de más de una tonelada viajó miles de kilómetros para probar si el hielo polar podía abastecer zonas áridas, pero la logística chocó con la física
-FUENTE11|La Nacion
-NOTICIA12|Kicillof aceptó que el presupuesto bonaerense incluya un fondo a repartir entre los 135 muni...
-DETALLE12|El Gobernador dio su aval para que ese rubro quede separado de la Ley de Financiamiento, que pasó para el año que viene; el pedido fue de intendentes y legisladores
-FUENTE12|La Nacion
-NOTICIA13|Quiénes son los jueces que le quitaron la tobillera a Cristina Kirchner, y habían sido cuest...
-DETALLE13|Diego Barroetaveña y Mariano Borinsky fueron observados por el máximo tribunal por resolver que la causa AFA quedara en el juzgado de Campana; el pedido de juicio político
-FUENTE13|La Nacion
-NOTICIA14|Milei aludió a Lula en un foro en Miami: “Eso es lo que tenemos que terminar de sacar del co...
-DETALLE14|El Presidente expuso en el America Business Forum; celebró la baja de la inflación mayorista y agradeció a Trump y Bessent por la renovación del swap
-FUENTE14|La Nacion
-NOTICIA15|Ghi presentó la nueva Policía Municipal y dijo que “la sociedad no quiere excusas sino respu...
-DETALLE15|El intendente de Morón puso en funciones una nueva fuerza local, con 140 agentes; la seguridad es uno de los temas candentes en el conurbano
+NOTICIA11|Eisenkot recibió al jefe del Comando Central de Estados Unidos antes de su reunión con Donal...
+DETALLE11|El encuentro contó con la participación de los principales responsables militares y diplomáticos de ambos países, en medio de las tensiones por Irán, el Líbano y Gaza
+FUENTE11|Infobae Mundo
+NOTICIA12|Uno por uno, qué senadores votaron a favor y cuáles en contra del Presupuesto 2027
+DETALLE12|El proyecto fue aprobado con 44 votos positivos, 27 votos negativos y una abstención.Como el oficialismo tuvo que introducir cambios por los fondos para universidades, el proyecto debe volver a Diputados.
+FUENTE12|Clarin
+NOTICIA13|La cocina de Kevin Bacon apuesta por la madera y lo cotidiano: qué ideas se pueden adaptar a...
+DETALLE13|El actor y su esposa eligieron materiales naturales para crear un ambiente acogedor en su casa de campo de Connecticut. Una diseñadora de interiores explica cómo conseguir un efecto similar sin realizar grandes reformas.
+FUENTE13|Clarin
+NOTICIA14|Irán atacó al menos ocho buques petroleros en 24 horas y desató la mayor escalada marítima d...
+DETALLE14|Los incidentes alcanzaron embarcaciones cerca de Irak y Emiratos Árabes Unidos, además de un petrolero que navegaba por el estrecho de Ormuz, una vía estratégica para el suministro mundial de hidrocarburos
+FUENTE14|Infobae Mundo
+NOTICIA15|Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei
+DETALLE15|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE15|La Nacion
-NOTICIA16|Por qué mantener al día los controles ginecológicos cobra importancia a partir de los 40, se...
-DETALLE16|Jorge Tartaglione explicó por qué este chequeo resulta fundamental para detectar lesiones que todavía no pueden advertirse mediante el tacto; qué información brindan los controles
+NOTICIA16|El Gobierno aprobó el presupuesto en el Senado y Patricia Bullrich capitalizó el acuerdo con...
+DETALLE16|La ley de leyes fue sancionada en general y se discute ahora en particular; vuelve a Diputados por los cambios en la Cámara alta; la sesión sigue con el Súper RIGI y la Ley de Hojarasca
 FUENTE16|La Nacion
-NOTICIA17|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
-DETALLE17|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
-FUENTE17|La Nacion
-NOTICIA18|Exportaciones por US$5000 millones: piden eliminar las retenciones que quedan en la carne y ...
-DETALLE18|El presidente del Ipcva, Georges Breitschmitt, reclamó quitar la alícuota del 5% que aún pesa sobre el novillo; “sería un excelente mensaje para toda la cadena”, dijo
-FUENTE18|La Nacion
-NOTICIA19|Creyó estar enamorada de un multimillonario, entregó el dinero de su madre y terminó demanda...
-DETALLE19|2. Se enamoró de un falso empresario francés y perdió la fortuna de su madre: el caso que llegó a la Justicia de Florida.
-FUENTE19|Clarin
-NOTICIA20|La esperanza de vida en EEUU alcanzó otro récord en 2025
-DETALLE20|La expectativa de vida en EE.UU. superó los 79 años, impulsada por la caída en la mortalidad de enfermedades cardíacas y cáncer, según datos federales.Las muertes por sobredosis de drogas disminuyeron notablemente, aunque las de gripe y neumonía aumentaron. EE.UU. sigue rezagado frente a otros países.
-FUENTE20|Clarin
+NOTICIA17|Un gavilán colirrojo rescatado volvió a volar en libertad luego de superar problemas de salu...
+DETALLE17|El ave rapaz fue devuelta a la naturaleza tras un proceso de rehabilitación.El hecho ocurrió en el estado de Washington, EE. UU.
+FUENTE17|Clarin
+NOTICIA18|Tras el acuerdo con las universidades, el Senado aprobó el Presupuesto con cambios y volverá...
+DETALLE18|El texto obtuvo 44 votos a favor y 27 en contra.Será revisado por Diputados en una sesión prevista para el martes.Las universidades consiguieron un presupuesto de unos de $9,3 billones más beneficios en los aportes patronales.
+FUENTE18|Clarin
+NOTICIA19|El régimen chino recurre a redes clandestinas para conseguir los chips de IA que Estados Uni...
+DETALLE19|Las empresas tecnológicas Tencent y Alibaba exploraron el alquiler de capacidad informática en centros de datos estadounidenses, mientras otros intermediarios buscan introducir procesadores de Nvidia a través de Europa y Asia
+FUENTE19|Infobae Mundo
+NOTICIA20|Milei inclina la cancha a su favor
+DETALLE20|Javier Mi
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
