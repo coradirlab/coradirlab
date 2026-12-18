@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|14.8 C - Despejado - Viento 9.3 km/h NE
-ACTUALIZADO|2026-12-17 21:01:30
+CLIMA|14.3 C - Despejado - Viento 11.8 km/h NE
+ACTUALIZADO|2026-12-17 21:47:22
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Milei inclina la cancha a su favor
-DETALLE1|Javier Mi
-FUENTE1|La Nacion
-NOTICIA2|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
-DETALLE2|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
+NOTICIA1|La economía de Irán se contrajo un 10,8% y se profundiza la crisis: cortes de luz programado...
+DETALLE1|El organismo estadístico informó que el producto interno bruto cayó entre marzo y septiembre, en un contexto bélico con Estados Unidos e Israel que agravó las dificultades financieras del país persa
+FUENTE1|Infobae Mundo
+NOTICIA2|Cristina Kirchner ya no tiene la tobillera, tras el fallo de Casación que ordenó quitársela ...
+DETALLE2|Por mayoría, el máximo tribunal penal falló a favor de la expresidenta, condenada por Vialidad; tras el fallo, la jefa del PJ salió al balcón y esta noche le sacaron el dispositivo
 FUENTE2|La Nacion
-NOTICIA3|Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei
-DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Conrado Estol recomienda mantenerse en movimiento en la vejez: qué beneficios tiene y cómo e...
+DETALLE3|En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable
 FUENTE3|La Nacion
-NOTICIA4|Exportaciones por US$5000 millones: piden eliminar las retenciones que quedan en la carne y ...
-DETALLE4|El presidente del Ipcva, Georges Breitschmitt, reclamó quitar la alícuota del 5% que aún pesa sobre el novillo; “sería un excelente mensaje para toda la cadena”, dijo
-FUENTE4|La Nacion
-NOTICIA5|Avanza un frente de aire cálido y húmedo que traerá un marcado ascenso térmico, máximas supe...
-DETALLE5|El calor se intensificará antes del avance de un frente frío, con valores cercanos a los 40°C en sectores del NOA y Cuyo; la franja central tendrá precipitaciones abundantes y el AMBA espera su tarde más calurosa este jueves
+NOTICIA4|Eisenkot recibió al jefe del Comando Central de Estados Unidos antes de su reunión con Donal...
+DETALLE4|El encuentro contó con la participación de los principales responsables militares y diplomáticos de ambos países, en medio de las tensiones por Irán, el Líbano y Gaza
+FUENTE4|Infobae Mundo
+NOTICIA5|Martín Menem opinó sobre la entrevista que Javier Milei le concedió a Pedro Rosemblat: “Se v...
+DETALLE5|El presidente de la Cámara de Diputados reconoció que el streamer es uno de los más “honestos intelectualmente” de la oposición y aseguró que podría ser una charla muy “fructífera”
 FUENTE5|La Nacion
-NOTICIA6|La reflexión de Marian Rojas Estapé, psiquiatra, sobre cómo mejorar los vínculos
-DETALLE6|La especialista advirtió sobre las consecuencias de vivir acelerados y consumir contenidos sin detenerse a reflexionar; además, señaló que el desarrollo exterior de la sociedad no estuvo acompañado por una mayor atención a las emociones
-FUENTE6|La Nacion
-NOTICIA7|Eisenkot recibió al jefe del Comando Central de Estados UNidos antes de su reunión con Donal...
-DETALLE7|El encuentro contó con la participación de los principales responsables militares y diplomáticos de ambos países, en medio de las tensiones por Irán, el Líbano y Gaza
-FUENTE7|Infobae Mundo
-NOTICIA8|Colesterol: qué hacer si tenés niveles altos y cuáles pueden ser los efectos adversos del tr...
-DETALLE8|Jorge Tartaglione, cardiólogo, advirtió en LN+ sobre la importancia de conocer los niveles de lípidos en sangre; destacó que el tratamiento requiere un enfoque multidisciplinario que combina alimentación, ejercicio y medicación nocturna
+NOTICIA6|Irán atacó al menos ocho buques petroleros en 24 horas y desató la mayor escalada marítima d...
+DETALLE6|Los incidentes alcanzaron embarcaciones cerca de Irak y Emiratos Árabes Unidos, además de un petrolero que navegaba por el estrecho de Ormuz, una vía estratégica para el suministro mundial de hidrocarburos
+FUENTE6|Infobae Mundo
+NOTICIA7|Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei
+DETALLE7|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE7|La Nacion
+NOTICIA8|El Gobierno aprobó el presupuesto en el Senado y Patricia Bullrich capitalizó el acuerdo con...
+DETALLE8|La ley de leyes fue sancionada en general y se discute ahora en particular; vuelve a Diputados por los cambios en la Cámara alta; la sesión sigue con el Súper RIGI y la Ley de Hojarasca
 FUENTE8|La Nacion
-NOTICIA9|La FIA homologó por primera vez un vehículo car cross diseñado en el país: “Hito histórico”
-DETALLE9|El ACA destacó que el reconocimiento puede tener un impacto en la “accesibilidad al automovilismo”
-FUENTE9|La Nacion
-NOTICIA10|El verdadero lujo: el arte de saber hacer
-DETALLE10|Cada oficio encierra un saber que es fundamental transmitir de generación en generación
+NOTICIA9|El régimen chino recurre a redes clandestinas para conseguir los chips de IA que Estados Uni...
+DETALLE9|Las empresas tecnológicas Tencent y Alibaba exploraron el alquiler de capacidad informática en centros de datos estadounidenses, mientras otros intermediarios buscan introducir procesadores de Nvidia a través de Europa y Asia
+FUENTE9|Infobae Mundo
+NOTICIA10|Milei inclina la cancha a su favor
+DETALLE10|Javier Mi
 FUENTE10|La Nacion
-NOTICIA11|Un ciclista murió atropellado por un camión en Mar del Plata
-DETALLE11|El accidente ocurrió en la Avenida Peralta Ramos; la justicia investiga las circunstancias del accidente vial
+NOTICIA11|Llevaron un iceberg de 10.000 años desde Alaska hasta Iowa para resolver la falta de agua: e...
+DETALLE11|En 1977, un bloque de más de una tonelada viajó miles de kilómetros para probar si el hielo polar podía abastecer zonas áridas, pero la logística chocó con la física
 FUENTE11|La Nacion
-NOTICIA12|Real Madrid pasó sin sobresaltos en la Copa del Rey: ganaba fácil, pero su arquero se hizo u...
-DETALLE12|El equipo de Mourinho se impuso con mayoría de suplentes; este viernes conocerá a su rival en la próxima instancia
+NOTICIA12|Kicillof aceptó que el presupuesto bonaerense incluya un fondo a repartir entre los 135 muni...
+DETALLE12|El Gobernador dio su aval para que ese rubro quede separado de la Ley de Financiamiento, que pasó para el año que viene; el pedido fue de intendentes y legisladores
 FUENTE12|La Nacion
-NOTICIA13|Los países nórdicos unen su poder aéreo para disuadir a Rusia tras décadas de diplomacia de paz
-DETALLE13|Suecia, Noruega, Finlandia y Dinamarca quieren que unos 250 cazas operen sin barreras entre sus territorios; las dudas sobre el respaldo de Washington aceleran un plan que todavía necesita una base legal común
-FUENTE13|Infobae Mundo
-NOTICIA14|Dieron de alta a los heridos: la policía confirmó la mecánica del choque entre el camión y e...
-DETALLE14|El impacto, sobre la ruta BR-386 en Rio Grande do Sul, provocó la muerte de los dos choferes; realizan peritajes para determinar las causas
+NOTICIA13|Quiénes son los jueces que le quitaron la tobillera a Cristina Kirchner, y habían sido cuest...
+DETALLE13|Diego Barroetaveña y Mariano Borinsky fueron observados por el máximo tribunal por resolver que la causa AFA quedara en el juzgado de Campana; el pedido de juicio político
+FUENTE13|La Nacion
+NOTICIA14|Milei aludió a Lula en un foro en Miami: “Eso es lo que tenemos que terminar de sacar del co...
+DETALLE14|El Presidente expuso en el America Business Forum; celebró la baja de la inflación mayorista y agradeció a Trump y Bessent por la renovación del swap
 FUENTE14|La Nacion
-NOTICIA15|Megasesión en el Senado: el Gobierno busca aprobar el presupuesto 2027, el Súper RIGI y la L...
-DETALLE15|La Cámara alta debate la ley de leyes, que volvería a Diputados tras el acuerdo con las universidades; la gestión de Milei debió postergar el tratamiento del pacto con EE.UU.
+NOTICIA15|Ghi presentó la nueva Policía Municipal y dijo que “la sociedad no quiere excusas sino respu...
+DETALLE15|El intendente de Morón puso en funciones una nueva fuerza local, con 140 agentes; la seguridad es uno de los temas candentes en el conurbano
 FUENTE15|La Nacion
-NOTICIA16|Tres muertos y un herido grave tras un choque frontal entre una camioneta y un automóvil
-DETALLE16|El mortal accidente se registró en la ruta provincial 1, en los alrededores de la ciudad de Viedma
+NOTICIA16|Por qué mantener al día los controles ginecológicos cobra importancia a partir de los 40, se...
+DETALLE16|Jorge Tartaglione explicó por qué este chequeo resulta fundamental para detectar lesiones que todavía no pueden advertirse mediante el tacto; qué información brindan los controles
 FUENTE16|La Nacion
-NOTICIA17|Juan Grabois se lanzó como candidato a gobernador bonaerense y llamó a que la “inhumanidad” ...
-DETALLE17|“Por nuestra familia; por barrios dignos y paz”, resumió su propuesta el dirigente social; habló de la consigna de ‘Tierra, Techo y Trabajo’
+NOTICIA17|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
+DETALLE17|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
 FUENTE17|La Nacion
-NOTICIA18|Publicada en Estados Unidos: la nueva guía para prevenir infartos y ACV incluye un consejo i...
-DETALLE18|El documento, elaborado por un comité multidisciplinario, actualiza los criterios, los análisis diagnósticos y los tratamientos
+NOTICIA18|Exportaciones por US$5000 millones: piden eliminar las retenciones que quedan en la carne y ...
+DETALLE18|El presidente del Ipcva, Georges Breitschmitt, reclamó quitar la alícuota del 5% que aún pesa sobre el novillo; “sería un excelente mensaje para toda la cadena”, dijo
 FUENTE18|La Nacion
-NOTICIA19|Boca y River, al bombo 1 del sorteo de la Copa Libertadores como cabezas de serie
-DETALLE19|Independiente Rivadavia jugará con The Strongest (Bolivia) en la fase 2 de la etapa preliminar
-FUENTE19|La Nacion
-NOTICIA20|Siria dijo que el ataque de Israel que mató a cuatro cascos azules pone en riesgo la estabil...
-DETALLE20|La misión de observación señaló que otros siete miembros permanecían bajo cuidado médico en Camp Faouar, mientras cuatro heridos recibían atención en hospitales del país vecino tras el disparo ocurrido
-FUENTE20|Infobae Mundo
+NOTICIA19|Creyó estar enamorada de un multimillonario, entregó el dinero de su madre y terminó demanda...
+DETALLE19|2. Se enamoró de un falso empresario francés y perdió la fortuna de su madre: el caso que llegó a la Justicia de Florida.
+FUENTE19|Clarin
+NOTICIA20|La esperanza de vida en EEUU alcanzó otro récord en 2025
+DETALLE20|La expectativa de vida en EE.UU. superó los 79 años, impulsada por la caída en la mortalidad de enfermedades cardíacas y cáncer, según datos federales.Las muertes por sobredosis de drogas disminuyeron notablemente, aunque las de gripe y neumonía aumentaron. EE.UU. sigue rezagado frente a otros países.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
