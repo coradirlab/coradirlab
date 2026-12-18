@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|13.1 C - Parcialmente nublado - Viento 18.9 km/h NE
-ACTUALIZADO|2026-12-18 01:02:13
+CLIMA|13 C - Mayormente despejado - Viento 16.7 km/h NE
+ACTUALIZADO|2026-12-18 01:48:25
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La despedida de Carlos Tevez: un hincha de Boca viaja en bicicleta de Santiago del Estero a ...
-DETALLE1|Un cantante inició su viaje el sábado y planea estar este domingo en la Bombonera; pide aliento en las redes sociales
+NOTICIA1|El oficialismo consiguió la aprobación del Súper RIGI y avanza en el tratamiento de la ley d...
+DETALLE1|Con 42 votos a favor, 28 en contra y ninguna abstención, el Senado aprobó la iniciativa que ya contaba con media sanción en Diputados
 FUENTE1|La Nacion
-NOTICIA2|La sociedad civil, de nuevo al rescate de los valores democráticos
-DETALLE2|Sin estadísticas serias no se pueden elaborar ni implementar políticas públicas eficientes, y eso es imposible si hay miedo entre quienes las elaboran
+NOTICIA2|Lucas Borges, ex jugador de los Pumas, fue elegido presidente de la URBA
+DETALLE2|Símbolo de Pucará, el ex wing de la selección argentina accedió al cargo máximo tras integrar durante tres años el Consejo Directivo
 FUENTE2|La Nacion
-NOTICIA3|El restaurante escondido en Villa Crespo que recrea una cueva y propone una experiencia de 1...
-DETALLE3|Un pasillo de piedra conduce a dos barras donde los chefs despliegan un menú que combina cocina nikkei, productos de estación y una cuidada selección de vinos
+NOTICIA3|Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei
+DETALLE3|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Reforma electoral: reglas claras para una democracia de calidad
-DETALLE4|El Congreso ha dado un paso importante hacia la transparencia, el ahorro de recursos y el veto a la posibilidad de que delincuentes sean candidatos
-FUENTE4|La Nacion
-NOTICIA5|Una puerta que conviene cerrar
-DETALLE5|El dictamen del Comité de Derechos Humanos de la ONU sobre el caso del expresidente de Ecuador Rafael Correa constituye una advertencia para la Argentina: nuestro Código Procesal Penal permite reabrir condenas firmes a partir de pronunciamientos de organismos internacionales que no son vinculantes. Una puerta que po...
+NOTICIA4|La comisión australiana que investigó el atentado en Bondi Beach descartó fallos de intelige...
+DETALLE4|La Comisión Real formuló 74 recomendaciones y, entre ellas, propuso que todas las fuerzas policiales de Australia cuenten con una capacidad armada de respuesta rápida y que los agentes reciban formación sobre antisemitismo
+FUENTE4|Infobae Mundo
+NOTICIA5|Diego Alfaro Palma: las similitudes entre crear un jardín y escribir poesía
+DETALLE5|El escritor y horticultor aficionado reivindica el contacto con el suelo, la conservación de especies nativas y el valor de los ritmos lentos
 FUENTE5|La Nacion
-NOTICIA6|Una reforma tributaria para la competitividad de las empresas
-DETALLE6|
+NOTICIA6|La despedida de Carlos Tevez: un hincha de Boca viaja en bicicleta de Santiago del Estero a ...
+DETALLE6|Un cantante inició su viaje el sábado y planea estar este domingo en la Bombonera; pide aliento en las redes sociales
 FUENTE6|La Nacion
-NOTICIA7|Cartas de lectores: Ficha limpia, un comienzo, pavadas
-DETALLE7|
+NOTICIA7|La sociedad civil, de nuevo al rescate de los valores democráticos
+DETALLE7|Sin estadísticas serias no se pueden elaborar ni implementar políticas públicas eficientes, y eso es imposible si hay miedo entre quienes las elaboran
 FUENTE7|La Nacion
-NOTICIA8|Paridad e incertidumbre en una campaña inerte
-DETALLE8|Los mensajes de calma que llegan desde el exterior confirman que existe preocupación por la falta de certezas sobre la reelección de Javier Milei. La suspensión de las PASO devuelve al peronismo y a los libertarios al plano de la paridad que recogen los sondeos.
+NOTICIA8|El restaurante escondido en Villa Crespo que recrea una cueva y propone una experiencia de 1...
+DETALLE8|Un pasillo de piedra conduce a dos barras donde los chefs despliegan un menú que combina cocina nikkei, productos de estación y una cuidada selección de vinos
 FUENTE8|La Nacion
-NOTICIA9|El Gobierno aprobó el presupuesto en el Senado y Patricia Bullrich capitalizó el acuerdo con...
-DETALLE9|La ley de leyes fue sancionada en general y en particular; vuelve a Diputados por los cambios en la Cámara alta; la sesión sigue con el Súper RIGI y la Ley de Hojarasca
-FUENTE9|La Nacion
-NOTICIA10|“En educación, está en juego el futuro de miles de jóvenes”
-DETALLE10|
-FUENTE10|Clarin
-NOTICIA11|Kanae Hasegawa, escritora experta en casas japonesas: "En Japón es frecuente que una persona...
-DETALLE11|Es autora del libro "Vivir en una casa japonesa", publicado en 2026.Allí repasa 35 viviendas conocidas e inéditas, y la importancia del llamado "sistema ie" en al cultura.
-FUENTE11|Clarin
-NOTICIA12|De 1967. El sueño de un obrero vasco que se convirtió en un clásico marplatense
-DETALLE12|Está ubicado en Juan B. Justo y Entre Ríos y es un faro de la cultura euskera; Ringo Bonavena fue uno de sus clientes frecuentes, amante de los chipirones en su tinta o los callos a la vizcaína
+NOTICIA9|Maxey anota 31 y Embiid 30, 76ers vencen 111-108 a Mavs y arruinan 1er triple-doble de Flagg
+DETALLE9|Con 31 puntos de Maxey y 30 de Embiid, Filadelfia se impuso 111-108 a Dallas, cortando una racha de cuatro derrotas al hilo.Flagg, a punto de cumplir 20 años, logró su primer triple-doble con 19 puntos, 13 rebotes y 13 asistencias, aunque perdió 10 balones.
+FUENTE9|Clarin
+NOTICIA10|Reforma electoral: reglas claras para una democracia de calidad
+DETALLE10|El Congreso ha dado un paso importante hacia la transparencia, el ahorro de recursos y el veto a la posibilidad de que delincuentes sean candidatos
+FUENTE10|La Nacion
+NOTICIA11|Una puerta que conviene cerrar
+DETALLE11|El dictamen del Comité de Derechos Humanos de la ONU sobre el caso del expresidente de Ecuador Rafael Correa constituye una advertencia para la Argentina: nuestro Código Procesal Penal permite reabrir condenas firmes a partir de pronunciamientos de organismos internacionales que no son vinculantes. Una puerta que po...
+FUENTE11|La Nacion
+NOTICIA12|Una reforma tributaria para la competitividad de las empresas
+DETALLE12|
 FUENTE12|La Nacion
-NOTICIA13|Las deliberaciones en el juicio a soldado de EEUU que apostó sobre Maduro se reanudan el vie...
-DETALLE13|El jurado delibera sobre un soldado acusado de usar información secreta para apostar contra el líder venezolano. Sin veredicto aún, reanudarán mañana.La defensa sostiene que su cliente actuó sin mala intención, mientras la fiscalía afirma que el acusado mintió para justificar sus acciones.
-FUENTE13|Clarin
-NOTICIA14|Haití, laboratorio de la paz tercerizada
-DETALLE14|Una fuerza autorizada por la ONU, un ejército extranjero y una empresa militar privada combaten a las pandillas en Puerto Príncipe; una conducción fragmentada
+NOTICIA13|Cartas de lectores: Ficha limpia, un comienzo, pavadas
+DETALLE13|
+FUENTE13|La Nacion
+NOTICIA14|Paridad e incertidumbre en una campaña inerte
+DETALLE14|Los mensajes de calma que llegan desde el exterior confirman que existe preocupación por la falta de certezas sobre la reelección de Javier Milei. La suspensión de las PASO devuelve al peronismo y a los libertarios al plano de la paridad que recogen los sondeos.
 FUENTE14|La Nacion
-NOTICIA15|En una casona del siglo XVIII, un comedor renovado para hacerle honor al pasado y al presente
-DETALLE15|En Lima, Perú, tres diseñadores desarrollaron un proyecto de interiorismo en el que dos épocas dialogan
+NOTICIA15|El Gobierno aprobó el presupuesto en el Senado y Patricia Bullrich capitalizó el acuerdo con...
+DETALLE15|La ley de leyes fue sancionada en general y en particular; vuelve a Diputados por los cambios en la Cámara alta; la sesión sigue con el Súper RIGI y la Ley de Hojarasca
 FUENTE15|La Nacion
-NOTICIA16|Entra en vigor el 1 de enero: Florida elevará hasta 150.000 dólares la exención homestead pa...
-DETALLE16|Las modificaciones fueron aprobadas en un referéndum el pasado 3 de noviembre.Abarcan a los dueños de casas y apartamentos en todo el estado.
+NOTICIA16|“En educación, está en juego el futuro de miles de jóvenes”
+DETALLE16|
 FUENTE16|Clarin
-NOTICIA17|Cristian Sánchez: la historia del chofer de patrulla que logró salvar la vida de un bebé en ...
-DETALLE17|
-FUENTE17|La Nacion
-NOTICIA18|Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei
-DETALLE18|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA17|Kanae Hasegawa, escritora experta en casas japonesas: "En Japón es frecuente que una persona...
+DETALLE17|Es autora del libro "Vivir en una casa japonesa", publicado en 2026.Allí repasa 35 viviendas conocidas e inéditas, y la importancia del llamado "sistema ie" en al cultura.
+FUENTE17|Clarin
+NOTICIA18|De 1967. El sueño de un obrero vasco que se convirtió en un clásico marplatense
+DETALLE18|Está ubicado en Juan B. Justo y Entre Ríos y es un faro de la cultura euskera; Ringo Bonavena fue uno de sus clientes frecuentes, amante de los chipirones en su tinta o los callos a la vizcaína
 FUENTE18|La Nacion
-NOTICIA19|Del botox estético a la medicina: para qué se usa la toxina botulínica y en qué casos se indica
-DETALLE19|Jorge Tartaglione, médico, advirtió en LN+ sobre los riesgos de los procedimientos clandestinos y falsificados de la toxina botulínica; enumeró los casos en los que se recomienda utilizar
-FUENTE19|La Nacion
-NOTICIA20|Mo Brings Plenty destacó la valentía de Taylor Sheridan para contar las historias de los pue...
-DETALLE20|El actor destaca que las historias indígenas ocupen un lugar central.También ve en la pantalla una oportunidad para amplificar otras voces.
-FUENTE20|Clarin
+NOTICIA19|Las deliberaciones en el juicio a soldado de EEUU que apostó sobre Maduro se reanudan el vie...
+DETALLE19|El jurado delibera sobre un soldado acusado de usar información secreta para apostar contra el líder venezolano. Sin veredicto aún, reanudarán mañana.La defensa sostiene que su cliente actuó sin mala intención, mientras la fiscalía afirma que el acusado mintió para justificar sus acciones.
+FUENTE19|Clarin
+NOTICIA20|Haití, laboratorio de la paz tercerizada
+DETALLE20|Una fuerza autorizada por la ONU, un ejército extranjero y una empresa militar privada combaten a las pandillas en Puerto Príncipe; una conducción fragmentada
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
