@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.9 C - Llovizna - Viento 29.9 km/h NE
-ACTUALIZADO|2026-12-18 16:01:36
+CLIMA|16.8 C - Llovizna - Viento 25.8 km/h NE
+ACTUALIZADO|2026-12-18 16:28:57
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Qué hay detrás de la dificultad para desprenderse de objetos que ya no se utilizan, según la...
-DETALLE1|Los expertos también consideran que este comportamiento podría estar ligado a un trastorno
+NOTICIA1|El desempleo subió en el tercer trimestre y llegó al 8,3%, según el Indec
+DETALLE1|Aumentó 1,7 puntos porcentuales respecto de igual período de 2025 y 0,4 puntos frente al trimestre anterior; si se extrapola a toda la población, la cifra de desocupados llega a 1,92 millones de personas
 FUENTE1|La Nacion
-NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE2|La divisa se comercializa para la venta a $1650 mientras que el dólar blue se ubica en los $1690 para la misma operación
+NOTICIA2|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
+DETALLE2|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
 FUENTE2|La Nacion
-NOTICIA3|A qué hora se juega el Trofeo de Campeones 2026 entre River y Belgrano
-DETALLE3|El Millonario y el Pirata se enfrentan este sábado en el estadio Mario Alberto Kempes de Córdoba, con televisación de ESPN Premium y TNT Sports
+NOTICIA3|Núñez: construyen un edificio con departamentos para quienes tienen “perrhijos”
+DETALLE3|Entre los amenities se encuentra un un circuito de agility, un dog gym con cámaras de streaming para mirar al perro desde el celular, y un sector con ducha y Pet Spa
 FUENTE3|La Nacion
-NOTICIA4|Mirtha Legrand: frases icónicas, hitos y escándalos que marcaron el ADN de su histórico ciclo
-DETALLE4|Desde su estreno en 1968, el envío fue un termómetro de la realidad nacional y el lugar aspiracional para celebridades, figuras en ascenso y políticos en campaña, quienes generaron momentos imprevistos, difíciles e inolvidables
+NOTICIA4|Quiénes son los hijos de Rodrigo De Paul y cuántos años tienen
+DETALLE4|El futbolista tuvo una relación previa con Camila Homs, de quien se separó en 2021
 FUENTE4|La Nacion
-NOTICIA5|El Gobierno convocó a ATE a una audiencia el lunes para garantizar servicios mínimos en los ...
-DETALLE5|La cita se desarrollará a partir de las 12; el gremio de empleados estatales aseguró que asistirá, aunque mantendrá las medidas de fuerza
+NOTICIA5|Dejó su vida en Buenos Aires a los 50 años para instalarse en Traslasierra en una casa de ba...
+DETALLE5|Ana María dejó San Martín en plena pandemia y se embarcó en una travesía de la que hoy no se arrepiente; a sus 50 años y lejos de la gran ciudad, no necesita nada más
 FUENTE5|La Nacion
-NOTICIA6|Arqueólogos encontraron 220 litros de desechos humanos en Pompeya: podrían revelar cómo era ...
-DETALLE6|El descubrimiento ayudaría a conocer qué comían las personas, qué enfermedades padecían y cómo mantenían su higiene en el día a día
+NOTICIA6|Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, d...
+DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|Quién es Pedro Rosemblat, el streamer que entrevistará a Milei
-DETALLE7|El Presidente convocó al dueño de Gelatina a una entrevista en vivo, en la Casa Rosada, la semana próxima; en el oficialismo analizan la estrategia detrás de este movimiento
+NOTICIA7|Cuáles son los signos del Zodíaco menos sensibles
+DETALLE7|Los cinco signos que priorizan la racionalidad y el autocontrol antes de expresar una reacción emocional
 FUENTE7|La Nacion
-NOTICIA8|Paro de ATE: uno por uno, los 101 vuelos afectados para las Fiestas por la medida de fuerza
-DETALLE8|Impactará en 24 aeropuertos, donde se destacan los de mayor tráfico aéreo, como Ezeiza, Aeroparque, Córdoba y Rosario; qué se sabe y la reunión que podría destrabar el conflicto
+NOTICIA8|Qué hay detrás de la dificultad para desprenderse de objetos que ya no se utilizan, según la...
+DETALLE8|Los expertos también consideran que este comportamiento podría estar ligado a un trastorno
 FUENTE8|La Nacion
-NOTICIA9|Hugo Passalacqua convocó a elecciones para el 4 de abril y Misiones será la tercera provinci...
-DETALLE9|El gobernador, quien peleará por acceder a otro mandato, confirmó el calendario electoral; ya son seis los distritos que separarán los comicios locales de la contienda nacional
+NOTICIA9|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE9|La divisa se comercializa para la venta a $1650 mientras que el dólar blue se ubica en los $1690 para la misma operación
 FUENTE9|La Nacion
-NOTICIA10|Los amores imposibles de Xuxa: la ansiedad de Van Damme, el contrato de Michael Jackson y el...
-DETALLE10|Jean-Claude Van Damme, Michael Jackson y John-John Kennedy fueron algunas de las figuras internacionales que estuvieron cerca de Xuxa
+NOTICIA10|A qué hora se juega el Trofeo de Campeones 2026 entre River y Belgrano
+DETALLE10|El Millonario y el Pirata se enfrentan este sábado en el estadio Mario Alberto Kempes de Córdoba, con televisación de ESPN Premium y TNT Sports
 FUENTE10|La Nacion
-NOTICIA11|Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, d...
-DETALLE11|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA11|Mirtha Legrand: frases icónicas, hitos y escándalos que marcaron el ADN de su histórico ciclo
+DETALLE11|Desde su estreno en 1968, el envío fue un termómetro de la realidad nacional y el lugar aspiracional para celebridades, figuras en ascenso y políticos en campaña, quienes generaron momentos imprevistos, difíciles e inolvidables
 FUENTE11|La Nacion
-NOTICIA12|Así fue el último programa de Adrián Pallares y Rodrigo Lussich al frente de Intrusos: “Esta...
-DETALLE12|Los miembros de la histórica dupla se despidieron del clásico ciclo de chimentos, pero aseguraron que seguirán siendo amigos
-FUENTE12|La Nacion
-NOTICIA13|Gadi Eisenkot anunció una presencia militar prolongada de Israel en la Franja de Gaza
-DETALLE13|El primer ministro israelí sostuvo que el objetivo de desarticular a Hamás sigue sin cumplirse, más de tres años después del inicio de la guerra
-FUENTE13|Infobae Mundo
-NOTICIA14|Cómo fue la compleja cirugía que permitió salvar la vida de una niña de 10 años con un tumor...
-DETALLE14|Jorge Tartaglione, médico cardiólogo, relató en LN+ la intervención quirúrgica de la menor en una zona crítica; los especialistas del Garrahan utilizaron una técnica endonasal asistida por un sistema de geolocalización de alta precisión
-FUENTE14|La Nacion
-NOTICIA15|Daniel López Rosetti y el balance de fin de año: “La vida es la administración del saldo, lo...
-DETALLE15|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
-FUENTE15|La Nacion
-NOTICIA16|Gabriel Rolón reflexiona sobre lo que perdemos del presente cuando nos aferramos al pasado
-DETALLE16|El escritor reflexionó sobre la felicidad, el peso de los recuerdos y la dificultad de vivir el presente en una entrevista con LA NACION
+NOTICIA12|La radiografía de la crisis económica del fútbol argentino: entre 11 clubes deben más de $42...
+DETALLE12|Un informe relevó los datos del Banco Central sobre las deudas de instituciones de la Liga Profesional como Argentinos, Huracán o Newell's, y otras del ascenso.Durante 2026 se registraron más de mil documentos financieros sin fondos.
+FUENTE12|Clarin
+NOTICIA13|El Gobierno convocó a ATE a una audiencia el lunes para garantizar servicios mínimos en los ...
+DETALLE13|La cita se desarrollará a partir de las 12; el gremio de empleados estatales aseguró que asistirá, aunque mantendrá las medidas de fuerza
+FUENTE13|La Nacion
+NOTICIA14|Quiniela Nacional: resultado del sorteo de la Matutina de hoy, viernes 18 de diciembre
+DETALLE14|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE14|Clarin
+NOTICIA15|Quiniela de Santa Fe: resultado del sorteo de la Matutina de hoy, viernes 18 de diciembre
+DETALLE15|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE15|Clarin
+NOTICIA16|Arqueólogos encontraron 220 litros de desechos humanos en Pompeya: podrían revelar cómo era ...
+DETALLE16|El descubrimiento ayudaría a conocer qué comían las personas, qué enfermedades padecían y cómo mantenían su higiene en el día a día
 FUENTE16|La Nacion
-NOTICIA17|Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud
-DETALLE17|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
+NOTICIA17|Quién es Pedro Rosemblat, el streamer que entrevistará a Milei
+DETALLE17|El Presidente convocó al dueño de Gelatina a una entrevista en vivo, en la Casa Rosada, la semana próxima; en el oficialismo analizan la estrategia detrás de este movimiento
 FUENTE17|La Nacion
-NOTICIA18|Inflación: por qué el dato mayorista no implica un traslado directo a los precios al consumidor
-DETALLE18|Los expertos advierten sobre las diferencias metodológicas de la inflación mayorista con la minorista; además, sobre el impacto de la caída de los precios de la energía y las verduras
+NOTICIA18|Paro de ATE: uno por uno, los 101 vuelos afectados para las Fiestas por la medida de fuerza
+DETALLE18|Impactará en 24 aeropuertos, donde se destacan los de mayor tráfico aéreo, como Ezeiza, Aeroparque, Córdoba y Rosario; qué se sabe y la reunión que podría destrabar el conflicto
 FUENTE18|La Nacion
-NOTICIA19|Pronóstico del tiempo: hasta cuándo seguirá el calor intenso en AMBA, según el SMN
-DETALLE19|Las temperaturas podrían acercarse a los 35°C antes de un cambio de tiempo; rige una alerta amarilla por tormentas para la noche de este jueves y la madrugada del viernes
+NOTICIA19|Hugo Passalacqua convocó a elecciones para el 4 de abril y Misiones será la tercera provinci...
+DETALLE19|El gobernador, quien peleará por acceder a otro mandato, confirmó el calendario electoral; ya son seis los distritos que separarán los comicios locales de la contienda nacional
 FUENTE19|La Nacion
-NOTICIA20|Paro de la CGT: qué servicios afectará y cómo funcionará el transporte
-DETALLE20|La central obrera convocó a un cese parcial de actividades de 10 a 14 horas este lunes 21 de diciembre que impactará en vuelos, bancos, organismos públicos y recolección de residuos
+NOTICIA20|Los amores imposibles de Xuxa: la ansiedad de Van Damme, el contrato de Michael Jackson y el...
+DETALLE20|Jean-Claude Van Damme, Michael Jackson y John-John Kennedy fueron algunas de las figuras internacionales que estuvieron cerca de Xuxa
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
