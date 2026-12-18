@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|13.6 C - Despejado - Viento 16.8 km/h NE
-ACTUALIZADO|2026-12-17 23:26:33
+CLIMA|13.3 C - Mayormente despejado - Viento 19.7 km/h NE
+ACTUALIZADO|2026-12-18 00:01:13
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El Gobierno aprobó el presupuesto en el Senado y Patricia Bullrich capitalizó el acuerdo con...
-DETALLE1|La ley de leyes fue sancionada en general y en particular; vuelve a Diputados por los cambios en la Cámara alta; la sesión sigue con el Súper RIGI y la Ley de Hojarasca
+NOTICIA1|Haití, laboratorio de la paz tercerizada
+DETALLE1|Una fuerza autorizada por la ONU, un ejército extranjero y una empresa militar privada combaten a las pandillas en Puerto Príncipe; una conducción fragmentada
 FUENTE1|La Nacion
-NOTICIA2|Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei
-DETALLE2|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|En una casona del siglo XVIII, un comedor renovado para hacerle honor al pasado y al presente
+DETALLE2|En Lima, Perú, tres diseñadores desarrollaron un proyecto de interiorismo en el que dos épocas dialogan
 FUENTE2|La Nacion
-NOTICIA3|Faustino Oro
+NOTICIA3|Cristian Sánchez: la historia del chofer de patrulla que logró salvar la vida de un bebé en ...
 DETALLE3|
 FUENTE3|La Nacion
-NOTICIA4|Macaulay Culkin agradeció al director de Mi pobre angelito: "Yo tenía 9 años y él me trató c...
-DETALLE4|Durante una ceremonia en Hollywood, el actor recordó el apoyo que recibió del cineasta cuando comenzó su carrera y la amistad que mantienen desde entonces.
-FUENTE4|Clarin
-NOTICIA5|Franco Colapinto, el “maestro de la salvada”: el video de Fórmula 1 que lo aplaude por cuatr...
-DETALLE5|La categoría exaltó situaciones en que el argentino evitó choques en 2026 con grandes reflejos y precisión en diferentes condiciones
+NOTICIA4|El Gobierno aprobó el presupuesto en el Senado y Patricia Bullrich capitalizó el acuerdo con...
+DETALLE4|La ley de leyes fue sancionada en general y en particular; vuelve a Diputados por los cambios en la Cámara alta; la sesión sigue con el Súper RIGI y la Ley de Hojarasca
+FUENTE4|La Nacion
+NOTICIA5|Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei
+DETALLE5|El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE5|La Nacion
-NOTICIA6|La ley sobre archivos de Epstein entra en vigor en EEUU luego que Congreso anuló veto de Trump
-DETALLE6|El Congreso anuló el veto presidencial sobre una ley que exige más transparencia en el caso Epstein, destacando la presión bipartidista por divulgar archivos.El rechazo al veto revela tensiones entre Trump y su partido, mientras el Departamento de Justicia podría impugnar la legislación en tribunales.
-FUENTE6|Clarin
-NOTICIA7|Historia secreta del acuerdo con Bessent, una frase de Caputo y los temblores en el Mercosur
-DETALLE7|Washington va a jugar fuerte para la reelección de Milei: quiere consolidar su modelo económico y asegurarse un presidente leal en el Cono Sur del continente.
-FUENTE7|Clarin
-NOTICIA8|El día que Max Verstappen dejó de ser un duro para soltar las emociones y despedir a su amig...
-DETALLE8|Trabajaron juntos durante una década exitosa en Red Bull. El tetracampeón se quebró a ver un video de los mejores momentos de la relación con su ingeniero de pista
+NOTICIA6|Del botox estético a la medicina: para qué se usa la toxina botulínica y en qué casos se indica
+DETALLE6|Jorge Tartaglione, médico, advirtió en LN+ sobre los riesgos de los procedimientos clandestinos y falsificados de la toxina botulínica; enumeró los casos en los que se recomienda utilizar
+FUENTE6|La Nacion
+NOTICIA7|Noticias del Uscis hoy: la advertencia del DHS sobre green cards y citas migratorias suspend...
+DETALLE7|El Uscis cierra el 24 de diciembre por orden de Trump: qué pasa con citas y entrevistas, y qué exige la nueva guía de cambio de dirección a residentes.
+FUENTE7|La Nacion
+NOTICIA8|Magistral Szmetan-Giardelli: Faustino Oro hizo tablas con Aryan Tari y comparte la cima con ...
+DETALLE8|Con la piezas blancas y al cabo de 36 movidas, ambos grandes maestros pactaron el empate; llevan medio punto de ventaja
 FUENTE8|La Nacion
-NOTICIA9|La China Suárez mostró el emotivo gesto de su hija Rufina tras anunciar el embarazo con Maur...
-DETALLE9|La adolescente que tuvo con Nicolás Cabré expresó su felicidad ante la llegada de un nuevo bebé.La actriz compartió un especial momento que dejó en evidencia el apoyo de la menor.
+NOTICIA9|Macaulay Culkin agradeció al director de Mi pobre angelito: "Yo tenía 9 años y él me trató c...
+DETALLE9|Durante una ceremonia en Hollywood, el actor recordó el apoyo que recibió del cineasta cuando comenzó su carrera y la amistad que mantienen desde entonces.
 FUENTE9|Clarin
-NOTICIA10|Martín Menem opinó sobre la entrevista que Javier Milei le concedió a Pedro Rosemblat: “Se v...
-DETALLE10|El presidente de la Cámara de Diputados reconoció que el streamer es uno de los más “honestos intelectualmente” de la oposición y aseguró que podría ser una charla muy “fructífera”
+NOTICIA10|Franco Colapinto, el “maestro de la salvada”: el video de Fórmula 1 que lo aplaude por cuatr...
+DETALLE10|La categoría exaltó situaciones en que el argentino evitó choques en 2026 con grandes reflejos y precisión en diferentes condiciones
 FUENTE10|La Nacion
-NOTICIA11|Milei aludió a Lula en un foro en Miami: “Eso es lo que tenemos que terminar de sacar del co...
-DETALLE11|El Presidente expuso en el America Business Forum; celebró la baja de la inflación mayorista y agradeció a Trump y Bessent por la renovación del swap
-FUENTE11|La Nacion
-NOTICIA12|Irán afirma que cuatro petroleros explotaron tras chocar contra minas en el estrecho de Ormuz
-DETALLE12|Cuatro embarcaciones sufrieron explosiones tras impactar con minas en el estrecho de Ormuz, según la Guardia Revolucionaria iraní.Las tensiones crecen mientras Irán intensifica ataques a petroleros en respuesta a la presencia militar estadounidense en la región.
+NOTICIA11|La ley sobre archivos de Epstein entra en vigor en EEUU luego que Congreso anuló veto de Trump
+DETALLE11|El Congreso anuló el veto presidencial sobre una ley que exige más transparencia en el caso Epstein, destacando la presión bipartidista por divulgar archivos.El rechazo al veto revela tensiones entre Trump y su partido, mientras el Departamento de Justicia podría impugnar la legislación en tribunales.
+FUENTE11|Clarin
+NOTICIA12|Historia secreta del acuerdo con Bessent, una frase de Caputo y los temblores en el Mercosur
+DETALLE12|Washington va a jugar fuerte para la reelección de Milei: quiere consolidar su modelo económico y asegurarse un presidente leal en el Cono Sur del continente.
 FUENTE12|Clarin
-NOTICIA13|Horóscopo de hoy, viernes 18 de diciembre: las predicciones para la salud, el amor y el dinero
-DETALLE13|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
-FUENTE13|Clarin
-NOTICIA14|Horóscopo Piscis de hoy, 18 de diciembre de 2026: las predicciones para la salud, el amor y ...
-DETALLE14|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
+NOTICIA13|El día que Max Verstappen dejó de ser un duro para soltar las emociones y despedir a su amig...
+DETALLE13|Trabajaron juntos durante una década exitosa en Red Bull. El tetracampeón se quebró a ver un video de los mejores momentos de la relación con su ingeniero de pista
+FUENTE13|La Nacion
+NOTICIA14|La China Suárez mostró el emotivo gesto de su hija Rufina tras anunciar el embarazo con Maur...
+DETALLE14|La adolescente que tuvo con Nicolás Cabré expresó su felicidad ante la llegada de un nuevo bebé.La actriz compartió un especial momento que dejó en evidencia el apoyo de la menor.
 FUENTE14|Clarin
-NOTICIA15|Horóscopo Capricornio de hoy, 18 de diciembre de 2026: las predicciones para la salud, el am...
-DETALLE15|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
-FUENTE15|Clarin
-NOTICIA16|Horóscopo Acuario de hoy, 18 de diciembre de 2026: las predicciones para la salud, el amor y...
-DETALLE16|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
-FUENTE16|Clarin
-NOTICIA17|Horóscopo Sagitario de hoy, 18 de diciembre de 2026: las predicciones para la salud, el amor...
-DETALLE17|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
+NOTICIA15|Martín Menem opinó sobre la entrevista que Javier Milei le concedió a Pedro Rosemblat: “Se v...
+DETALLE15|El presidente de la Cámara de Diputados reconoció que el streamer es uno de los más “honestos intelectualmente” de la oposición y aseguró que podría ser una charla muy “fructífera”
+FUENTE15|La Nacion
+NOTICIA16|Milei aludió a Lula en un foro en Miami: “Eso es lo que tenemos que terminar de sacar del co...
+DETALLE16|El Presidente expuso en el America Business Forum; celebró la baja de la inflación mayorista y agradeció a Trump y Bessent por la renovación del swap
+FUENTE16|La Nacion
+NOTICIA17|Irán afirma que cuatro petroleros explotaron tras chocar contra minas en el estrecho de Ormuz
+DETALLE17|Cuatro embarcaciones sufrieron explosiones tras impactar con minas en el estrecho de Ormuz, según la Guardia Revolucionaria iraní.Las tensiones crecen mientras Irán intensifica ataques a petroleros en respuesta a la presencia militar estadounidense en la región.
 FUENTE17|Clarin
-NOTICIA18|Gabriel Rolón reflexiona sobre lo que perdemos del presente cuando nos aferramos al pasado
-DETALLE18|El escritor reflexionó sobre la felicidad, el peso de los recuerdos y la dificultad de vivir el presente en una entrevista con LA NACION
-FUENTE18|La Nacion
-NOTICIA19|Poner límites sin miedo a decepcionar: el desafío que plantea Marian Rojas Estapé en los vín...
-DETALLE19|La especialista española reflexionó sobre la dificultad para aceptar que no siempre es posible responder a todas las exigencias; cómo elegir qué necesita mayor atención en cada etapa
-FUENTE19|La Nacion
-NOTICIA20|Cristina Kirchner ya no tiene la tobillera, tras el fallo de Casación que ordenó quitársela ...
-DETALLE20|Por mayoría, el máximo tribunal penal falló a favor de la expresidenta, condenada por Vialidad; tras el fallo, la jefa del PJ salió al balcón y esta noche le sacaron el dispositivo
-FUENTE20|La Nacion
+NOTICIA18|Horóscopo de hoy, viernes 18 de diciembre: las predicciones para la salud, el amor y el dinero
+DETALLE18|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
+FUENTE18|Clarin
+NOTICIA19|Horóscopo Piscis de hoy, 18 de diciembre de 2026: las predicciones para la salud, el amor y ...
+DETALLE19|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
+FUENTE19|Clarin
+NOTICIA20|Horóscopo Capricornio de hoy, 18 de diciembre de 2026: las predicciones para la salud, el am...
+DETALLE20|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
