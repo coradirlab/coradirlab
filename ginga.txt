@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|13.3 C - Nublado - Viento 17.6 km/h NE
-ACTUALIZADO|2026-12-18 04:01:23
+CLIMA|13.3 C - Nublado - Viento 18.2 km/h NE
+ACTUALIZADO|2026-12-18 04:08:47
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El régimen de Irán lleva las armas a las aulas de primaria para adoctrinar niños y enseñar e...
-DETALLE1|El sistema educativo iraní incluye desde hace cuatro décadas una materia obligatoria de “preparación defensiva”. La Guardia Revolucionaria Islámica lanzó en marzo una convocatoria para reclutar a jóvenes desde los 12 años con destino a tareas militares y de seguridad
+NOTICIA1|Francia se prepara para un fin de semana de protestas ante llamados en redes sociales a come...
+DETALLE1|El Gobierno desplegará 70.000 efectivos de seguridad en todo el país ante las amenazas de disturbios. El ministro del Interior, Laurent Núñez, aseguró que las autoridades se toman “muy en serio” las convocatorias y advirtió que responderán con firmeza ante cualquier alteración del orden público
 FUENTE1|Infobae Mundo
-NOTICIA2|Pedido oficial: Trump busca restringir un programa de ayuda para hijos de inmigrantes con na...
-DETALLE2|Head Start: la propuesta de Trump dejaría fuera a niños ciudadanos si ningún padre califica; quiénes serían afectados y hasta cuándo se puede opinar
-FUENTE2|La Nacion
-NOTICIA3|Tras la presión de la Casa Rosada, el oficialismo tratará la semana próxima el acuerdo con E...
-DETALLE3|Diego Santilli se reunió con Patricia Bullrich y le transmitió la demanda del Ejecutivo de no postergar el Acuerdo sobre Comercio e Inversiones Recíprocos (ARTI) entre ambos países
+NOTICIA2|El régimen de Irán lleva las armas a las aulas de primaria para adoctrinar niños y enseñar e...
+DETALLE2|El sistema educativo iraní incluye desde hace cuatro décadas una materia obligatoria de “preparación defensiva”. La Guardia Revolucionaria Islámica lanzó en marzo una convocatoria para reclutar a jóvenes desde los 12 años con destino a tareas militares y de seguridad
+FUENTE2|Infobae Mundo
+NOTICIA3|Pedido oficial: Trump busca restringir un programa de ayuda para hijos de inmigrantes con na...
+DETALLE3|Head Start: la propuesta de Trump dejaría fuera a niños ciudadanos si ningún padre califica; quiénes serían afectados y hasta cuándo se puede opinar
 FUENTE3|La Nacion
-NOTICIA4|Cómo son los inviernos en Arizona y sus principales ciudades
-DETALLE4|Los inviernos en Arizona muestran fuertes contrastes entre regiones, desde frío en ciudades altas hasta climas más templados. Conoce cómo es la temporada en sus principales ciudades
+NOTICIA4|Tras la presión de la Casa Rosada, el oficialismo tratará la semana próxima el acuerdo con E...
+DETALLE4|Diego Santilli se reunió con Patricia Bullrich y le transmitió la demanda del Ejecutivo de no postergar el Acuerdo sobre Comercio e Inversiones Recíprocos (ARTI) entre ambos países
 FUENTE4|La Nacion
-NOTICIA5|Lidia Bedman, esposa de Santiago Abascal, y su escapada favorita: un valle de los Picos de E...
-DETALLE5|Al observar las redes sociales de la empresaria puede deducirse que hay un lugar de España que le gusta más que otros.Allí se producen algunos de los quesos más costosos del país.
-FUENTE5|Clarin
-NOTICIA6|Taiwán recibe tres aviones de combate de EEUU demorados
-DETALLE6|Tres cazas avanzados llegaron a la isla desde EE.UU., parte de una entrega mayor de aviones que se había retrasado por problemas logísticos. El Congreso aprobó medidas para acelerar futuras entregas, en medio de tensiones crecientes con Beijing por la presencia militar china en la región.
+NOTICIA5|Cómo son los inviernos en Arizona y sus principales ciudades
+DETALLE5|Los inviernos en Arizona muestran fuertes contrastes entre regiones, desde frío en ciudades altas hasta climas más templados. Conoce cómo es la temporada en sus principales ciudades
+FUENTE5|La Nacion
+NOTICIA6|Lidia Bedman, esposa de Santiago Abascal, y su escapada favorita: un valle de los Picos de E...
+DETALLE6|Al observar las redes sociales de la empresaria puede deducirse que hay un lugar de España que le gusta más que otros.Allí se producen algunos de los quesos más costosos del país.
 FUENTE6|Clarin
-NOTICIA7|Dama del cine. Trabajó con los mejores directores, se atrevió a un ménage à trois y atravesó...
-DETALLE7|A los ochenta, Charlotte Rampling sólo desea “disfrutar plenamente” de sus días
-FUENTE7|La Nacion
-NOTICIA8|Chatearon por una app de citas, él la quería conocer, ella tenía miedo de que él supiera de ...
-DETALLE8|Clara y Beltrán se conocieron por Happn, él quería conocerla y ella no se animaba a contarle la verdad sobre su discapacidad, ¿podría aceptarla como es?
+NOTICIA7|Taiwán recibe tres aviones de combate de EEUU demorados
+DETALLE7|Tres cazas avanzados llegaron a la isla desde EE.UU., parte de una entrega mayor de aviones que se había retrasado por problemas logísticos. El Congreso aprobó medidas para acelerar futuras entregas, en medio de tensiones crecientes con Beijing por la presencia militar china en la región.
+FUENTE7|Clarin
+NOTICIA8|Dama del cine. Trabajó con los mejores directores, se atrevió a un ménage à trois y atravesó...
+DETALLE8|A los ochenta, Charlotte Rampling sólo desea “disfrutar plenamente” de sus días
 FUENTE8|La Nacion
-NOTICIA9|A los 50: un café exitoso y déficit de atención fueron la clave de “Coco” para repensar su c...
-DETALLE9|Por curiosidad y aburrimiento incursionó en el mundo de la pizza, se formó con los mejores y decidió reinventarse
+NOTICIA9|Chatearon por una app de citas, él la quería conocer, ella tenía miedo de que él supiera de ...
+DETALLE9|Clara y Beltrán se conocieron por Happn, él quería conocerla y ella no se animaba a contarle la verdad sobre su discapacidad, ¿podría aceptarla como es?
 FUENTE9|La Nacion
-NOTICIA10|Netflix anunció un acuerdo millonario con la FIFA para transmitir los Mundiales de 2030 y 2034
-DETALLE10|El gigante del streaming obtuvo los derechos exclusivos para emitir los partidos en inglés y español, según confirmó Gianni Infantino, presidente de la FIFA
+NOTICIA10|A los 50: un café exitoso y déficit de atención fueron la clave de “Coco” para repensar su c...
+DETALLE10|Por curiosidad y aburrimiento incursionó en el mundo de la pizza, se formó con los mejores y decidió reinventarse
 FUENTE10|La Nacion
-NOTICIA11|Traspié de Milei con Trump: el Senado dilata la aprobación del acuerdo comercial con Estados...
-DETALLE11|Lo postergaron pero aseguraron que sesionarán para tratarlo el martes que viene.LLA tuvo que dividir el megaproyecto enviado por el Gobierno en 10 iniciativas distintas y así logró aprobar cinco tratados internacionales.
-FUENTE11|Clarin
-NOTICIA12|La advertencia de un psiquiatra para quienes duermen menos de siete horas: "A la larga, prod...
-DETALLE12|El especialista advierte sobre las consecuencias de recortar las horas de descanso y propone cambios en la rutina nocturna.Mantener horarios regulares y limitar las pantallas son algunas de las pautas que recomienda.
+NOTICIA11|Netflix anunció un acuerdo millonario con la FIFA para transmitir los Mundiales de 2030 y 2034
+DETALLE11|El gigante del streaming obtuvo los derechos exclusivos para emitir los partidos en inglés y español, según confirmó Gianni Infantino, presidente de la FIFA
+FUENTE11|La Nacion
+NOTICIA12|Traspié de Milei con Trump: el Senado dilata la aprobación del acuerdo comercial con Estados...
+DETALLE12|Lo postergaron pero aseguraron que sesionarán para tratarlo el martes que viene.LLA tuvo que dividir el megaproyecto enviado por el Gobierno en 10 iniciativas distintas y así logró aprobar cinco tratados internacionales.
 FUENTE12|Clarin
-NOTICIA13|El DHS propone cambios en los trámites y se podría duplicar la espera para inmigrantes solic...
-DETALLE13|La respuesta acelerada para EB-1A y EB-1B pasaría de 15 a 30 días hábiles; otros cambios en el reloj del Uscis alcanzarían también a las visas de trabajo
-FUENTE13|La Nacion
-NOTICIA14|Cómo votó cada senador el presupuesto 2027
-DETALLE14|
+NOTICIA13|La advertencia de un psiquiatra para quienes duermen menos de siete horas: "A la larga, prod...
+DETALLE13|El especialista advierte sobre las consecuencias de recortar las horas de descanso y propone cambios en la rutina nocturna.Mantener horarios regulares y limitar las pantallas son algunas de las pautas que recomienda.
+FUENTE13|Clarin
+NOTICIA14|El DHS propone cambios en los trámites y se podría duplicar la espera para inmigrantes solic...
+DETALLE14|La respuesta acelerada para EB-1A y EB-1B pasaría de 15 a 30 días hábiles; otros cambios en el reloj del Uscis alcanzarían también a las visas de trabajo
 FUENTE14|La Nacion
-NOTICIA15|Una pareja española llegó a Chile con fecha de regreso, pero el viaje les cambió los planes:...
-DETALLE15|Lo que iba a ser un viaje de apenas un mes terminó convirtiéndose en una estadía anual.Desde los bosques milenarios de La Araucanía hasta el desierto de Atacama y la Patagonia, recorrieron algunos de sus paisajes más impactantes.
-FUENTE15|Clarin
-NOTICIA16|Finalmente, el oficialismo del Senado sancionó la Ley Hojarasca que deroga una batería de no...
-DETALLE16|El proyecto, impulsado por el ministro de Desregulación Federico Sturzenegger, había sido enviado al Congreso en 2024.La convirtieron en ley con 40 votos positivos, 27 en contra y 1 abstención.
+NOTICIA15|Cómo votó cada senador el presupuesto 2027
+DETALLE15|
+FUENTE15|La Nacion
+NOTICIA16|Una pareja española llegó a Chile con fecha de regreso, pero el viaje les cambió los planes:...
+DETALLE16|Lo que iba a ser un viaje de apenas un mes terminó convirtiéndose en una estadía anual.Desde los bosques milenarios de La Araucanía hasta el desierto de Atacama y la Patagonia, recorrieron algunos de sus paisajes más impactantes.
 FUENTE16|Clarin
-NOTICIA17|MasterChef Celebrity: el beso en los labios de Wanda Nara que sonrojó a uno de los miembros ...
-DETALLE17|Este jueves comenzó una nueva ronda y los participantes debieron entrar al mercado con los ojos vendados
-FUENTE17|La Nacion
-NOTICIA18|Alexander-Walker anota 32 puntos, Hawks remontan y vencen a Nuggets por 122-115
-DETALLE18|Atlanta se impuso a Denver con una remontada liderada por Alexander-Walker y Flemings, quienes sumaron 51 puntos en conjunto. Los Nuggets, debilitados tras un canje reciente, no lograron mantener su ventaja inicial pese a los esfuerzos de Jokic y Murray.
-FUENTE18|Clarin
-NOTICIA19|Zelensky agradeció el respaldo europeo en el G20 y destacó la unidad en torno a Ucrania: “El...
-DETALLE19|El mandatario ucraniano calificó el apoyo europeo a Ucrania en la cumbre como una ayuda similar a cuando Rusia inició la invasión en 2022
-FUENTE19|Infobae Mundo
-NOTICIA20|Estados Unidos mantiene contactos preliminares con China para alentar a empresas energéticas...
-DETALLE20|El titular de Energía Chris Wright afirmó que cualquier acuerdo entre compañías tendrá carácter mercantil y no constituirá un pacto bilateral entre las administraciones de ambos países involucrados
+NOTICIA17|Finalmente, el oficialismo del Senado sancionó la Ley Hojarasca que deroga una batería de no...
+DETALLE17|El proyecto, impulsado por el ministro de Desregulación Federico Sturzenegger, había sido enviado al Congreso en 2024.La convirtieron en ley con 40 votos positivos, 27 en contra y 1 abstención.
+FUENTE17|Clarin
+NOTICIA18|MasterChef Celebrity: el beso en los labios de Wanda Nara que sonrojó a uno de los miembros ...
+DETALLE18|Este jueves comenzó una nueva ronda y los participantes debieron entrar al mercado con los ojos vendados
+FUENTE18|La Nacion
+NOTICIA19|Alexander-Walker anota 32 puntos, Hawks remontan y vencen a Nuggets por 122-115
+DETALLE19|Atlanta se impuso a Denver con una remontada liderada por Alexander-Walker y Flemings, quienes sumaron 51 puntos en conjunto. Los Nuggets, debilitados tras un canje reciente, no lograron mantener su ventaja inicial pese a los esfuerzos de Jokic y Murray.
+FUENTE19|Clarin
+NOTICIA20|Zelensky agradeció el respaldo europeo en el G20 y destacó la unidad en torno a Ucrania: “El...
+DETALLE20|El mandatario ucraniano calificó el apoyo europeo a Ucrania en la cumbre como una ayuda similar a cuando Rusia inició la invasión en 2022
 FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
