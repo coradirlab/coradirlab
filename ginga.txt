@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.7 C - Mayormente despejado - Viento 13.5 km/h NE
-ACTUALIZADO|2026-12-18 20:26:46
+CLIMA|17.9 C - Despejado - Viento 11.4 km/h N
+ACTUALIZADO|2026-12-18 20:57:03
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Horacio Marín sobre el episodio del paquete bomba en la sede de YPF: “No voy a bajar los bra...
-DETALLE1|El presidente de la empresa petrolera dijo que no tiene miedo y que continuará con su trabajo para “transformar el potencial energético de la Argentina”
+NOTICIA1|Milei definió el episodio en YPF como un “intento de atentado” y reveló que hubo otro envío ...
+DETALLE1|“Son infinitos los intereses enquistados de gente muy peligrosa que se cree con el derecho de seguir robándole a los argentinos”, manifestó el mandatario
 FUENTE1|La Nacion
-NOTICIA2|Milei definió el episodio en YPF como un “intento de atentado” y reveló que hubo otro envío ...
-DETALLE2|“Son infinitos los intereses enquistados de gente muy peligrosa que se cree con el derecho de seguir robándole a los argentinos”, manifestó el mandatario
+NOTICIA2|Salva tiene 8 años, sufre leucemia desde los 5 y necesita ahorrar 800.000 euros para seguir ...
+DETALLE2|En diálogo con LN+, la tía del menor relató el difícil momento que atraviesa tras la reaparición de la enfermedad; su familia apela a la solidaridad colectiva para costear una terapia de alta complejidad en Barcelona
 FUENTE2|La Nacion
-NOTICIA3|Un grupo de intelectuales criticó al Gobierno por los ataques a la prensa y a Agustín Salvia
-DETALLE3|En el Teatro El Picadero, escenario de la resistencia cultural durante la última dictadura militar, 16 referentes de distintos ámbitos cuestionaron el hostigamiento hacia quienes discrepan con el oficialismo.La convocatoria reunió más de 1.700 adhesiones.
-FUENTE3|Clarin
-NOTICIA4|Trump prevé que pasará "algo muy dramático y positivo" en Cuba en los próximos dos años
-DETALLE4|El mandatario estadounidense anticipa cambios significativos en la isla caribeña, sugiriendo posibles acciones antes de dos años.La presión económica y política de EE.UU. sobre La Habana se intensifica, avivando rumores de intervención militar.
-FUENTE4|Clarin
-NOTICIA5|"Es como estar atrapado": el crudo relato de Chano Charpentier sobre el disparo que casi le ...
-DETALLE5|El artista reflexionó sobre el dramático episodio que vivió durante una crisis de salud mental en 2021.Reconstruyó la secuencia previa al balazo y reveló las sensaciones que lo acompañan desde entonces.
-FUENTE5|Clarin
-NOTICIA6|Investigadores, intelectuales y periodistas respaldaron a Salvia y alertaron sobre las agres...
-DETALLE6|El ensayista Alejandro Katz y el economista Martín Rapetti convocaron a un amplio grupo de referentes de distintas áreas y firmaron un documento contra el tono hostil del Presidente
+NOTICIA3|Gabriel Rolón reflexiona sobre lo que perdemos del presente cuando nos aferramos al pasado
+DETALLE3|El escritor reflexionó sobre la felicidad, el peso de los recuerdos y la dificultad de vivir el presente en una entrevista con LA NACION
+FUENTE3|La Nacion
+NOTICIA4|Daniel López Rosetti y el balance de fin de año: “La vida es la administración del saldo, lo...
+DETALLE4|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+FUENTE4|La Nacion
+NOTICIA5|Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, d...
+DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE5|La Nacion
+NOTICIA6|La CGT endurece el paro del 21 de diciembre: habrá demoras en accesos de la Ciudad y rutas n...
+DETALLE6|La central obrera convocó a un cese de tareas de 10 a 14, con impacto en vuelos, bancos y organismos públicos; ATE realizará una huelga de 24 horas y marchará hacia Aeroparque
 FUENTE6|La Nacion
-NOTICIA7|Otra mujer fue detenida como parte de la red que facilitó la fuga del exterrorista italiano ...
-DETALLE7|La causa suma nueve sospechosos arrestados por colaborar con la evasión del hombre de 75 años
+NOTICIA7|Tenía 62 años: murió el ingeniero agrónomo que dedicó más de 30 años a la formación de profe...
+DETALLE7|Leonardo Galaburri, exdecano de la Facultad de Ciencias Agrarias de la Universidad de Belgrano; integró el equipo de Fernando Vilella en la Secretaría de Bioeconomía durante los primeros meses del gobierno de Javier Milei
 FUENTE7|La Nacion
-NOTICIA8|Trump descarta haber considerado a Bill Pulte como embajador en ONU, pero elogia su labor
-DETALLE8|Trump descarta nominar a Bill Pulte como embajador ante la ONU, pese a ser un candidato popular. Evalúa otras diez opciones para el cargo.Pulte, exdirector de inteligencia, es considerado cercano a Trump. Sin comentarios oficiales sobre su posible nominación a la ONU.
-FUENTE8|Clarin
-NOTICIA9|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
-DETALLE9|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
+NOTICIA8|Fallo histórico: la Justicia ordenó limpiar una estancia afectada por un basural a cielo abi...
+DETALLE8|En Río Gallegos, una jueza condenó al municipio y a la empresa a instalar pantallas contra el viento y a limpiar de basura 5400 hectáreas de la estancia Punta Loyola
+FUENTE8|La Nacion
+NOTICIA9|Horacio Marín habló sobre el paquete bomba que recibió en la sede de YPF y fue desactivado p...
+DETALLE9|El presidente de la empresa petrolera dijo que no bajará los brazos y que continuará con su trabajo para “transformar el potencial energético de la Argentina”
 FUENTE9|La Nacion
-NOTICIA10|Inter cerró su año goleando 5-1 a Lecce y no le pierde pisada al líder Lazio: las ¿dos? asis...
-DETALLE10|El conjunto de Milán mantuvo los cinco puntos de distancia con el líder; el bahiense contabiliza siete goles y cinco pases-gol
+NOTICIA10|Tiene 100 millones de consumidores: Vietnam habilitó más frigoríficos argentinos para la exp...
+DETALLE10|Con la incorporación de cuatro plantas, ascienden a 57 los establecimientos autorizados para vender a ese destino; además, se amplió la oferta de productos de otras cinco firmas y hay diez solicitudes de habilitación en evaluación
 FUENTE10|La Nacion
-NOTICIA11|Casamiento de Tini y Rodrigo De Paul: la lista de invitados completa
-DETALLE11|La boda del año tendrá lugar este sábado; Messi será la gran figura que acompañará a su amigo; todos los detalles de una noche que será única
+NOTICIA11|Franco Colapinto visitó el Parque Sarmiento, recibió un inesperado regalo y practicó uno de ...
+DETALLE11|El piloto de Fórmula 1 compartió en sus redes sociales la primera actividad recreativa que realizó en su llegada a Buenos Aires antes del partido despedida de Carlos Tevez
 FUENTE11|La Nacion
-NOTICIA12|Cuánto cuesta el pan dulce de Pertutti, con casi 100 años de historia
-DETALLE12|La panadería abrió en Avellaneda con un concepto “innovador” y se volvió una marca registrada de la Navidad en Buenos Aires y el AMBA; conocé el precio del famoso postre y su origen
+NOTICIA12|Investigadores, intelectuales y periodistas respaldaron a Salvia y alertaron sobre las agres...
+DETALLE12|El ensayista Alejandro Katz y el economista Martín Rapetti convocaron a un amplio grupo de referentes de distintas áreas y firmaron un documento contra el tono hostil del Presidente
 FUENTE12|La Nacion
-NOTICIA13|Homenaje a Francisco en el Vaticano: descubrieron una placa en la residencia de Santa Marta,...
-DETALLE13|La ceremonia tuvo lugar en el cuarto 201 del segundo piso de la residencia, al día siguiente de lo que habría sido el 90 cumpleaños de Jorge Bergoglio
+NOTICIA13|Revés para el Gobierno: la Justicia anuló una resolución que eliminaba el financiamiento de ...
+DETALLE13|El Juzgado Federal N° 2 de Mendoza declaró nula una resolución de la Secretaría de Agricultura que disponía el cierre de un plan y el cese de los aportes obligatorios a Coviar; advirtió que el Poder Ejecutivo excedió sus competencias
 FUENTE13|La Nacion
-NOTICIA14|Casamiento de Tini y Rodrigo De Paul: a qué hora empieza, invitados y dónde verlo
-DETALLE14|La boda del año tendrá lugar este sábado; Messi será la gran figura que acompañará a su amigo; todos los detalles de una noche que será única
+NOTICIA14|El juez Lijo resolvió que Adorni deje de ser investigado por corrupción y envió su caso al f...
+DETALLE14|El magistrado firmó el pase a la Justicia en lo Penal Económico, como había pedido el fiscal Gerardo Pollicita; el exfuncionario será ahora investigado por evasión fiscal
 FUENTE14|La Nacion
-NOTICIA15|Paro de la CGT: qué servicios afectará y cómo funcionará el transporte
-DETALLE15|La central obrera convocó a un cese parcial de actividades de 10 a 14 horas este lunes 21 de diciembre que impactará en vuelos, bancos, organismos públicos y recolección de residuos
-FUENTE15|La Nacion
-NOTICIA16|Qué hay detrás de la dificultad para desprenderse de objetos que ya no se utilizan, según la...
-DETALLE16|Los expertos también consideran que este comportamiento podría estar ligado a un trastorno
+NOTICIA15|Los hutíes atacaron instalaciones energéticas saudíes, incluida una refinería y una central ...
+DETALLE15|El portavoz Yahya Sarea afirmó que la ofensiva alcanzó además objetivos en Jazan y Hawiyah, mientras los enfrentamientos continuaban en Taiz y Al Jawf entre los insurgentes y fuerzas respaldadas por el reino
+FUENTE15|Infobae Mundo
+NOTICIA16|Arrestaron al tercer joven señalado como uno de los tiradores que mató al pequeño Ramiro Sosa
+DETALLE16|Fue detenido en la villa Santos Vega, en La Matanza, el sospechoso de 18 años
 FUENTE16|La Nacion
-NOTICIA17|Pronóstico del tiempo: hasta cuándo seguirá el calor intenso en AMBA, según el SMN
-DETALLE17|Las temperaturas podrían acercarse a los 35°C antes de un cambio de tiempo; rige una alerta amarilla por tormentas para la noche de este jueves y la madrugada del viernes
+NOTICIA17|Amigo de Kast, empresario, religioso y autor de una foto polémica: quién es el elegido para ...
+DETALLE17|Jorge O’ Reilly tuvo un pasado por la función pública con Sergio Massa; fue protagonista de un conflicto con Bergoglio; es la apuesta del oficialismo para reconstruir una relación sensible
 FUENTE17|La Nacion
-NOTICIA18|Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud
-DETALLE18|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
+NOTICIA18|Cami Mayan se impuso ante Luli González en Párense de Manos IV tras un fallo dividido
+DETALLE18|En una noche de alto voltaje en el estadio de Platense, la influencer se quedó con la victoria por las tarjetas y cerró el cruce con un discurso emotivo y un pase de facturas
 FUENTE18|La Nacion
-NOTICIA19|"Hice lo que pude, se me vino encima, perdón": las últimas palabras del chofer que murió en ...
-DETALLE19|Ángelo Diosnel Guerrero (33) era paraguayo y manejaba el micro que fue embestido por un camión en San José de Herval.Estuvo más de una hora atrapado entre los hierros del ómnibus y alcanzó a decir algunas palabras."Es un héroe. Hizo una maniobra para salvar a los pasajeros y recibir él todo el impacto del choque", c...
+NOTICIA19|Un grupo de intelectuales criticó al Gobierno por los ataques a la prensa y a Agustín Salvia
+DETALLE19|En el Teatro El Picadero, escenario de la resistencia cultural durante la última dictadura militar, 16 referentes de distintos ámbitos cuestionaron el hostigamiento hacia quienes discrepan con el oficialismo.La convocatoria reunió más de 1.700 adhesiones.
 FUENTE19|Clarin
-NOTICIA20|Retroceso económico en Cuba en 2026 será peor que durante la pandemia, por presión de EEUU
-DETALLE20|La economía cubana enfrenta una grave contracción del 12%, superando la caída durante la pandemia, debido a la presión de EE.UU. y sanciones económicas.Trump predice cambios en Cuba, mientras nuevas sanciones afectan sectores clave, agravando la crisis energética y financiera en la isla caribeña.
+NOTICIA20|Trump prevé que pasará "algo muy dramático y positivo" en Cuba en los próximos dos años
+DETALLE20|El mandatario estadounidense anticipa cambios significativos en la isla caribeña, sugiriendo posibles acciones antes de dos años.La presión económica y política de EE.UU. sobre La Habana se intensifica, avivando rumores de intervención militar.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
