@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|16.8 C - Llovizna - Viento 25.8 km/h NE
-ACTUALIZADO|2026-12-18 16:28:57
+ACTUALIZADO|2026-12-18 17:01:19
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El desempleo subió en el tercer trimestre y llegó al 8,3%, según el Indec
-DETALLE1|Aumentó 1,7 puntos porcentuales respecto de igual período de 2025 y 0,4 puntos frente al trimestre anterior; si se extrapola a toda la población, la cifra de desocupados llega a 1,92 millones de personas
+NOTICIA1|Fallo histórico: la Justicia ordenó limpiar una estancia afectada por un basural a cielo abi...
+DETALLE1|En Río Gallegos, una jueza condenó al municipio y a la empresa a instalar pantallas contra el viento y a limpiar de basura 5400 hectáreas de la estancia Punta Loyola
 FUENTE1|La Nacion
-NOTICIA2|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
-DETALLE2|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
+NOTICIA2|El riesgo país perfora los 800 puntos en una semana de buenas noticias para el Gobierno
+DETALLE2|El indicador elaborado por JP Morgan retrocede más de 170 unidades en cinco días; el dólar sube hasta los $1650
 FUENTE2|La Nacion
-NOTICIA3|Núñez: construyen un edificio con departamentos para quienes tienen “perrhijos”
-DETALLE3|Entre los amenities se encuentra un un circuito de agility, un dog gym con cámaras de streaming para mirar al perro desde el celular, y un sector con ducha y Pet Spa
+NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE3|La divisa se comercializa para la venta a $1650 en el Banco Nación, mientras que el dólar blue se ubica en los $1690 para la misma operación; qué pasó con el Merval
 FUENTE3|La Nacion
-NOTICIA4|Quiénes son los hijos de Rodrigo De Paul y cuántos años tienen
-DETALLE4|El futbolista tuvo una relación previa con Camila Homs, de quien se separó en 2021
+NOTICIA4|Investigan tres paquetes sospechosos que aparecieron en una sede de Correo Argentino tras el...
+DETALLE4|La División Antiterrorismo de la Policía de la Ciudad se acercó al establecimiento en el partido bonaerense Esteban Echeverría
 FUENTE4|La Nacion
-NOTICIA5|Dejó su vida en Buenos Aires a los 50 años para instalarse en Traslasierra en una casa de ba...
-DETALLE5|Ana María dejó San Martín en plena pandemia y se embarcó en una travesía de la que hoy no se arrepiente; a sus 50 años y lejos de la gran ciudad, no necesita nada más
+NOTICIA5|Salva tiene 8 años, sufre leucemia desde los 5 y necesita ahorrar 800.000 euros para seguir ...
+DETALLE5|En diálogo con LN+, la tía del menor relató el difícil momento que atraviesa tras la reaparición de la enfermedad; su familia apela a la solidaridad colectiva para costear una terapia de alta complejidad en Barcelona
 FUENTE5|La Nacion
 NOTICIA6|Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, d...
 DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|Cuáles son los signos del Zodíaco menos sensibles
-DETALLE7|Los cinco signos que priorizan la racionalidad y el autocontrol antes de expresar una reacción emocional
+NOTICIA7|Qué hay detrás de la dificultad para desprenderse de objetos que ya no se utilizan, según la...
+DETALLE7|Los expertos también consideran que este comportamiento podría estar ligado a un trastorno
 FUENTE7|La Nacion
-NOTICIA8|Qué hay detrás de la dificultad para desprenderse de objetos que ya no se utilizan, según la...
-DETALLE8|Los expertos también consideran que este comportamiento podría estar ligado a un trastorno
-FUENTE8|La Nacion
-NOTICIA9|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE9|La divisa se comercializa para la venta a $1650 mientras que el dólar blue se ubica en los $1690 para la misma operación
+NOTICIA8|Volodimir Zelensky ratificó que quiere convertir en permanentes las treguas de fin de año en...
+DETALLE8|El mandatario ucraniano le transmitió su deseo directamente a su par de Estados Unidos, Donald Trump, y pidió que los ceses del fuego pactados por Washington incluyan también las aguas del mar Negro
+FUENTE8|Infobae Mundo
+NOTICIA9|Cómo fue la compleja cirugía que permitió salvar la vida de una niña de 10 años con un tumor...
+DETALLE9|Jorge Tartaglione, médico cardiólogo, relató en LN+ la intervención quirúrgica de la menor en una zona crítica; los especialistas del Garrahan utilizaron una técnica endonasal asistida por un sistema de geolocalización de alta precisión
 FUENTE9|La Nacion
-NOTICIA10|A qué hora se juega el Trofeo de Campeones 2026 entre River y Belgrano
-DETALLE10|El Millonario y el Pirata se enfrentan este sábado en el estadio Mario Alberto Kempes de Córdoba, con televisación de ESPN Premium y TNT Sports
+NOTICIA10|Daniel López Rosetti y el balance de fin de año: “La vida es la administración del saldo, lo...
+DETALLE10|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE10|La Nacion
-NOTICIA11|Mirtha Legrand: frases icónicas, hitos y escándalos que marcaron el ADN de su histórico ciclo
-DETALLE11|Desde su estreno en 1968, el envío fue un termómetro de la realidad nacional y el lugar aspiracional para celebridades, figuras en ascenso y políticos en campaña, quienes generaron momentos imprevistos, difíciles e inolvidables
+NOTICIA11|Gabriel Rolón reflexiona sobre lo que perdemos del presente cuando nos aferramos al pasado
+DETALLE11|El escritor reflexionó sobre la felicidad, el peso de los recuerdos y la dificultad de vivir el presente en una entrevista con LA NACION
 FUENTE11|La Nacion
-NOTICIA12|La radiografía de la crisis económica del fútbol argentino: entre 11 clubes deben más de $42...
-DETALLE12|Un informe relevó los datos del Banco Central sobre las deudas de instituciones de la Liga Profesional como Argentinos, Huracán o Newell's, y otras del ascenso.Durante 2026 se registraron más de mil documentos financieros sin fondos.
-FUENTE12|Clarin
-NOTICIA13|El Gobierno convocó a ATE a una audiencia el lunes para garantizar servicios mínimos en los ...
-DETALLE13|La cita se desarrollará a partir de las 12; el gremio de empleados estatales aseguró que asistirá, aunque mantendrá las medidas de fuerza
+NOTICIA12|Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud
+DETALLE12|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
+FUENTE12|La Nacion
+NOTICIA13|Pronóstico del tiempo: hasta cuándo seguirá el calor intenso en AMBA, según el SMN
+DETALLE13|Las temperaturas podrían acercarse a los 35°C antes de un cambio de tiempo; rige una alerta amarilla por tormentas para la noche de este jueves y la madrugada del viernes
 FUENTE13|La Nacion
-NOTICIA14|Quiniela Nacional: resultado del sorteo de la Matutina de hoy, viernes 18 de diciembre
-DETALLE14|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE14|Clarin
-NOTICIA15|Quiniela de Santa Fe: resultado del sorteo de la Matutina de hoy, viernes 18 de diciembre
-DETALLE15|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE15|Clarin
-NOTICIA16|Arqueólogos encontraron 220 litros de desechos humanos en Pompeya: podrían revelar cómo era ...
-DETALLE16|El descubrimiento ayudaría a conocer qué comían las personas, qué enfermedades padecían y cómo mantenían su higiene en el día a día
+NOTICIA14|Conrado Estol alerta sobre una señal de la falta de descanso que suele confundirse con dormi...
+DETALLE14|El neurólogo subrayó la importancia de tener una conducta adecuada a la hora de dormir para poder descansar y rendir mejor al día siguiente
+FUENTE14|La Nacion
+NOTICIA15|La CGT endurece el paro del 21 de diciembre: habrá demoras en accesos de la Ciudad y rutas n...
+DETALLE15|La central obrera convocó a un cese de tareas de 10 a 14, con impacto en vuelos, bancos y organismos públicos; ATE realizará una huelga de 24 horas y marchará hacia Aeroparque
+FUENTE15|La Nacion
+NOTICIA16|Qué se sabe del robo de propofol en el Hospital Italiano y el acuerdo al que llegaron los an...
+DETALLE16|Hernán Boveri y Delfina Lanusse obtuvieron una probation por dos años; deberán realizar tareas comunitarias y donar un millón de pesos cada uno a una ONG, mientras que la exresidente tendrá que iniciar un tratamiento por consumo
 FUENTE16|La Nacion
-NOTICIA17|Quién es Pedro Rosemblat, el streamer que entrevistará a Milei
-DETALLE17|El Presidente convocó al dueño de Gelatina a una entrevista en vivo, en la Casa Rosada, la semana próxima; en el oficialismo analizan la estrategia detrás de este movimiento
+NOTICIA17|San Isidro pidió a la Justicia que suspenda el avance de un complejo de edificios en San Fer...
+DETALLE17|Se trata de un proyecto inmobiliario de gran escala ubicado en el límite entre ambos partidos; la administración sanisidrense pide que la Corte bonaerense declare la inconstitucionalidad de la ordenanza que habilitó la obra
 FUENTE17|La Nacion
-NOTICIA18|Paro de ATE: uno por uno, los 101 vuelos afectados para las Fiestas por la medida de fuerza
-DETALLE18|Impactará en 24 aeropuertos, donde se destacan los de mayor tráfico aéreo, como Ezeiza, Aeroparque, Córdoba y Rosario; qué se sabe y la reunión que podría destrabar el conflicto
+NOTICIA18|Casamiento de Tini y Rodrigo De Paul: a qué hora empieza, invitados y dónde verlo
+DETALLE18|La boda del año tendrá lugar este sábado; Messi será la gran figura que acompañará a su amigo; todos los detalles de una noche que será única
 FUENTE18|La Nacion
-NOTICIA19|Hugo Passalacqua convocó a elecciones para el 4 de abril y Misiones será la tercera provinci...
-DETALLE19|El gobernador, quien peleará por acceder a otro mandato, confirmó el calendario electoral; ya son seis los distritos que separarán los comicios locales de la contienda nacional
+NOTICIA19|Cierre de semana en positivo en el Mercado Agroganadero de Cañuelas
+DETALLE19|Con una entrada de 9333 cabezas, se pagó $4600 por novillos; el Índice Novillo del Mercado Agroganadero quedó en $3846,780
 FUENTE19|La Nacion
-NOTICIA20|Los amores imposibles de Xuxa: la ansiedad de Van Damme, el contrato de Michael Jackson y el...
-DETALLE20|Jean-Claude Van Damme, Michael Jackson y John-John Kennedy fueron algunas de las figuras internacionales que estuvieron cerca de Xuxa
+NOTICIA20|El saldo comercial en lo que va del año se acerca a los US$30.000 millones, impulsado por la...
+DETALLE20|En 2025 el acumulado de los primeros 11 meses había sido de US$9394 millones; las exportaciones del rubro combustibles y energía fueron las que más crecieron en 2026, llegando al 61%
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
