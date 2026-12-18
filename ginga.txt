@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|18.6 C - Llovizna - Viento 8.4 km/h N
-ACTUALIZADO|2026-12-18 19:01:13
+CLIMA|18.3 C - Mayormente despejado - Viento 8.7 km/h NE
+ACTUALIZADO|2026-12-18 19:23:53
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Milei confirmó cuándo será la entrevista “mano a mano” con Pedro Rosemblat
-DETALLE1|El Presidente conversará con el conductor de Gelatina en Casa Rosada; el martes por la noche brindará una cadena nacional
+NOTICIA1|Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, d...
+DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Operativo De Sol a Sol: desplegarán a 30.000 policías en los municipios turísticos de Buenos...
-DETALLE2|Presentaron en Mar del Plata el despliegue especial de seguridad para la temporada de verano
+NOTICIA2|Mirtha Legrand: las primeras imágenes de su última mesaza del año, entre figuras, emoción y ...
+DETALLE2|A poco más de dos meses de cumplir 100 años, la diva vuelve a ponerse al frente de su histórico ciclo con una emisión que promete ser inolvidable; Susana Giménez, su familia y grandes figuras del espectáculo, entre los protagonistas de la velada que se graba esta noche, pero que se emite el lunes próximo
 FUENTE2|La Nacion
-NOTICIA3|Cómo fue la compleja cirugía que permitió salvar la vida de una niña de 10 años con un tumor...
-DETALLE3|Jorge Tartaglione, médico cardiólogo, relató en LN+ la intervención quirúrgica de la menor en una zona crítica; los especialistas del Garrahan utilizaron una técnica endonasal asistida por un sistema de geolocalización de alta precisión
+NOTICIA3|Julián Alvarez puede perderse el último partido del año de Atlético y hay rumores de un pase...
+DETALLE3|Puede faltar este sábado contra Celta de Vigo; su escasez de tantos en 18 juegos lo pone bajo observación y suena la versión de un pase
 FUENTE3|La Nacion
-NOTICIA4|Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, d...
-DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE4|La Nacion
-NOTICIA5|Qué veo en Netflix: las mejores series y películas para disfrutar este fin de semana del 19 ...
-DETALLE5|La plataforma de streaming ya preparó su top ten de las producciones más vistas en el país para que puedas disfrutarlas en las próximas 48 horas
+NOTICIA4|La Unión Europea exigió a Irán el cese inmediato de los ataques contra buques mercantes en e...
+DETALLE4|El bloque comunitario calificó de inaceptables las agresiones en el estrecho de Ormuz, tras conocerse que ocho embarcaciones fueron alcanzadas en una jornada y advirtió sobre la navegación en esa ruta energética
+FUENTE4|Infobae Mundo
+NOTICIA5|El desafío de nadar en aguas abiertas: “Me interesa descubrir hasta dónde soy capaz de llegar”
+DETALLE5|Testimonios de los que encontraron en la natación en entornos naturales una fuente de bienestar; cómo iniciarse en la actividad, las exigencias y particularidades del entrenamiento y las claves para disfrutar de manera segura
 FUENTE5|La Nacion
-NOTICIA6|La Libertad Avanza incluye aportes de los afiliados que trabajan para el Estado
-DETALLE6|En al menos ocho provincias, el mecanismo forma parte de su reglamento interno; alcanzan hasta un 20% de los ingresos
+NOTICIA6|Revelan que el Pentágono analiza una posible operación en Cuba y el régimen promete defenderse
+DETALLE6|Fuentes militares dikeron a CNN que se está planificando un operativo de las fuerzas especiales; La Habana anunció medidas de refuerzo de su dispositivo defensivo
 FUENTE6|La Nacion
-NOTICIA7|Casamiento de Tini y Rodrigo De Paul: a qué hora empieza, invitados y dónde verlo
-DETALLE7|La boda del año tendrá lugar este sábado; Messi será la gran figura que acompañará a su amigo; todos los detalles de una noche que será única
+NOTICIA7|La semilla que puede contribuir al mantenimiento de la masa muscular y cómo consumirla duran...
+DETALLE7|El nutricionista Diego Sívori visitó los estudios de LN+ para analizar el contenido calórico de los alimentos más consumidos cuando hace calor; “La sandía y el melón hidratan y brindan saciedad”, reveló
 FUENTE7|La Nacion
-NOTICIA8|Por debajo de 2023: el ingreso disponible cayó en octubre, pero da señales de recuperación
-DETALLE8|Consultoras privadas estimaron que el ingreso disponible se retrajo en octubre, pero que podría haber crecido ya en noviembre; sigue por debajo de lo que marcaba en la previa de la llegada de Milei al poder
+NOTICIA8|Pilar Sordo plantea cómo la conciencia de la propia mortalidad puede transformar las priorid...
+DETALLE8|La psicóloga y escritora chilena habló en detalle sobre la finitud y el diálogo interno como base de la salud mental
 FUENTE8|La Nacion
-NOTICIA9|El verdadero lujo: el arte de saber hacer
-DETALLE9|Cada oficio encierra un saber que es fundamental transmitir de generación en generación
+NOTICIA9|Milei confirmó cuándo será la entrevista “mano a mano” con Pedro Rosemblat
+DETALLE9|El Presidente conversará con el conductor de Gelatina en Casa Rosada; el martes por la noche brindará una cadena nacional
 FUENTE9|La Nacion
-NOTICIA10|“Faltan varios pasos”: recién entre el segundo y tercer trimestre de 2027 se podría exportar...
-DETALLE10|Se aguarda una visita de autoridades japonesas y que luego se avance en la definición de los frigoríficos que venderán a ese mercado desde el norte de la Patagonia
+NOTICIA10|Operativo De Sol a Sol: desplegarán a 30.000 policías en los municipios turísticos de Buenos...
+DETALLE10|Presentaron en Mar del Plata el despliegue especial de seguridad para la temporada de verano
 FUENTE10|La Nacion
-NOTICIA11|Luigi Mangione fue condenado a 35 años de prisión por el asesinato de un CEO que generó un f...
-DETALLE11|El crimen reavivó la discusión sobre las prácticas de la industria de los seguros médicos y despertó muestras de apoyo al acusado
+NOTICIA11|Cómo fue la compleja cirugía que permitió salvar la vida de una niña de 10 años con un tumor...
+DETALLE11|Jorge Tartaglione, médico cardiólogo, relató en LN+ la intervención quirúrgica de la menor en una zona crítica; los especialistas del Garrahan utilizaron una técnica endonasal asistida por un sistema de geolocalización de alta precisión
 FUENTE11|La Nacion
-NOTICIA12|La mora bancaria volvió a bajar en octubre, pero entre las empresas alcanzó su mayor nivel d...
-DETALLE12|La mejora es porque los bancos aceleraron el proceso de saneamiento de sus carteras, pasando a pérdida más créditos
+NOTICIA12|Qué veo en Netflix: las mejores series y películas para disfrutar este fin de semana del 19 ...
+DETALLE12|La plataforma de streaming ya preparó su top ten de las producciones más vistas en el país para que puedas disfrutarlas en las próximas 48 horas
 FUENTE12|La Nacion
-NOTICIA13|Año Nuevo 2027: dónde cenar y festejar en hoteles de Buenos Aires, precios y reservas
-DETALLE13|Menús por pasos, banquetes, cocina de autor, barras libres y shows en vivo para despedir el año; cuánto cuesta cada propuesta y cómo reservar
+NOTICIA13|El financiamiento de La Libertad Avanza incluye aportes de los afiliados que trabajan para e...
+DETALLE13|En al menos ocho provincias, el mecanismo forma parte de sus reglamentos internos; alcanzan hasta un 20% de los ingresos
 FUENTE13|La Nacion
-NOTICIA14|Las fuerzas de paz en el Líbano continuarán sus misiones mientras reduce su presencia en 2027
-DETALLE14|La resolución aprobada con 13 votos favorables permite a los cascos azules escoltar ayuda, apoyar el desminado y asistir a la Armada libanesa mientras reduce su despliegue meridional durante un período de un año
-FUENTE14|Infobae Mundo
-NOTICIA15|La Cámara alta alemana respalda una revisión que podría conducir a la prohibición de la AfD
-DETALLE15|El canciller Friedrich Merz hasta ahora se resiste a impulsar una proscripción y espera un pronunciamiento judicial sobre su carácter extremista
+NOTICIA14|Casamiento de Tini y Rodrigo De Paul: a qué hora empieza, invitados y dónde verlo
+DETALLE14|La boda del año tendrá lugar este sábado; Messi será la gran figura que acompañará a su amigo; todos los detalles de una noche que será única
+FUENTE14|La Nacion
+NOTICIA15|Por debajo de 2023: el ingreso disponible cayó en octubre, pero da señales de recuperación
+DETALLE15|Consultoras privadas estimaron que el ingreso disponible se retrajo en octubre, pero que podría haber crecido ya en noviembre; sigue por debajo de lo que marcaba en la previa de la llegada de Milei al poder
 FUENTE15|La Nacion
-NOTICIA16|Salmón salvaje o de criadero: cuál conviene elegir y qué efectos tiene en el cuerpo
-DETALLE16|Es el único pescado que se importa en el país; cuáles son sus beneficios para el corazón y el cerebro, y qué otras alternativas más económicas existen
+NOTICIA16|El verdadero lujo: el arte de saber hacer
+DETALLE16|Cada oficio encierra un saber que es fundamental transmitir de generación en generación
 FUENTE16|La Nacion
-NOTICIA17|La noche de las librerías: dónde es y horarios para tener en cuenta
-DETALLE17|La 16ª edición del encuentro porteño desembarca este sábado 19 de diciembre con entrada libre, más de 70 actividades y un corredor peatonal sobre Avenida Corrientes
+NOTICIA17|“Faltan varios pasos”: recién entre el segundo y tercer trimestre de 2027 se podría exportar...
+DETALLE17|Se aguarda una visita de autoridades japonesas y que luego se avance en la definición de los frigoríficos que venderán a ese mercado desde el norte de la Patagonia
 FUENTE17|La Nacion
-NOTICIA18|Estados Unidos calificó de "inexacta" la versión difundida por China sobre los comentarios d...
-DETALLE18|Un portavoz del Departamento de Estado afirmó a AFP que Pekín atribuyó erróneamente unas palabras al mandatario tras su cena con Xi Jinping durante la cumbre del G20 en Florida
-FUENTE18|Infobae Mundo
-NOTICIA19|Cuánto cuesta el pan dulce de Pertutti, con casi 100 años de historia
-DETALLE19|La panadería abrió en Avellaneda con un concepto “innovador” y se volvió una marca registrada de la Navidad en Buenos Aires y el AMBA; conocé el precio del famoso postre y su origen
+NOTICIA18|Luigi Mangione fue condenado a 35 años de prisión por el asesinato de un CEO que generó un f...
+DETALLE18|El crimen reavivó la discusión sobre las prácticas de la industria de los seguros médicos y despertó muestras de apoyo al acusado
+FUENTE18|La Nacion
+NOTICIA19|La mora bancaria volvió a bajar en octubre, pero entre las empresas alcanzó su mayor nivel d...
+DETALLE19|La mejora es porque los bancos aceleraron el proceso de saneamiento de sus carteras, pasando a pérdida más créditos
 FUENTE19|La Nacion
-NOTICIA20|Tenía 62 años: murió el ingeniero agrónomo que dedicó más de 30 años a la formación de profe...
-DETALLE20|Leonardo Galaburri, exdecano de la Facultad de Ciencias Agrarias de la Universidad de Belgrano; integró el equipo de Fernando Vilella en la Secretaría de Bioeconomía durante los primeros meses del gobierno de Javier Milei
+NOTICIA20|Año Nuevo 2027: dónde cenar y festejar en hoteles de Buenos Aires, precios y reservas
+DETALLE20|Menús por pasos, banquetes, cocina de autor, barras libres y shows en vivo para despedir el año; cuánto cuesta cada propuesta y cómo reservar
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
