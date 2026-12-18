@@ -1,23 +1,23 @@
 CANAL|CoradirLab TV
-CLIMA|14.3 C - Despejado - Viento 11.8 km/h NE
-ACTUALIZADO|2026-12-17 21:47:22
+CLIMA|14.1 C - Despejado - Viento 12.3 km/h NE
+ACTUALIZADO|2026-12-17 22:01:12
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La economía de Irán se contrajo un 10,8% y se profundiza la crisis: cortes de luz programado...
-DETALLE1|El organismo estadístico informó que el producto interno bruto cayó entre marzo y septiembre, en un contexto bélico con Estados Unidos e Israel que agravó las dificultades financieras del país persa
-FUENTE1|Infobae Mundo
+NOTICIA1|Martín Menem opinó sobre la entrevista que Javier Milei le concedió a Pedro Rosemblat: “Se v...
+DETALLE1|El presidente de la Cámara de Diputados reconoció que el streamer es uno de los más “honestos intelectualmente” de la oposición y aseguró que podría ser una charla muy “fructífera”
+FUENTE1|La Nacion
 NOTICIA2|Cristina Kirchner ya no tiene la tobillera, tras el fallo de Casación que ordenó quitársela ...
 DETALLE2|Por mayoría, el máximo tribunal penal falló a favor de la expresidenta, condenada por Vialidad; tras el fallo, la jefa del PJ salió al balcón y esta noche le sacaron el dispositivo
 FUENTE2|La Nacion
-NOTICIA3|Conrado Estol recomienda mantenerse en movimiento en la vejez: qué beneficios tiene y cómo e...
-DETALLE3|En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable
-FUENTE3|La Nacion
-NOTICIA4|Eisenkot recibió al jefe del Comando Central de Estados Unidos antes de su reunión con Donal...
-DETALLE4|El encuentro contó con la participación de los principales responsables militares y diplomáticos de ambos países, en medio de las tensiones por Irán, el Líbano y Gaza
-FUENTE4|Infobae Mundo
-NOTICIA5|Martín Menem opinó sobre la entrevista que Javier Milei le concedió a Pedro Rosemblat: “Se v...
-DETALLE5|El presidente de la Cámara de Diputados reconoció que el streamer es uno de los más “honestos intelectualmente” de la oposición y aseguró que podría ser una charla muy “fructífera”
-FUENTE5|La Nacion
+NOTICIA3|La economía de Irán se contrajo un 10,8% y se profundiza la crisis: cortes de luz programado...
+DETALLE3|El organismo estadístico informó que el producto interno bruto cayó entre marzo y septiembre, en un contexto bélico con Estados Unidos e Israel que agravó las dificultades financieras del país persa
+FUENTE3|Infobae Mundo
+NOTICIA4|Conrado Estol recomienda mantenerse en movimiento en la vejez: qué beneficios tiene y cómo e...
+DETALLE4|En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable
+FUENTE4|La Nacion
+NOTICIA5|Eisenkot recibió al jefe del Comando Central de Estados Unidos antes de su reunión con Donal...
+DETALLE5|El encuentro contó con la participación de los principales responsables militares y diplomáticos de ambos países, en medio de las tensiones por Irán, el Líbano y Gaza
+FUENTE5|Infobae Mundo
 NOTICIA6|Irán atacó al menos ocho buques petroleros en 24 horas y desató la mayor escalada marítima d...
 DETALLE6|Los incidentes alcanzaron embarcaciones cerca de Irak y Emiratos Árabes Unidos, además de un petrolero que navegaba por el estrecho de Ormuz, una vía estratégica para el suministro mundial de hidrocarburos
 FUENTE6|Infobae Mundo
