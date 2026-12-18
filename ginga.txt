@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|19.3 C - Llovizna - Viento 20.9 km/h N
-ACTUALIZADO|2026-12-18 18:18:23
+CLIMA|18.8 C - Llovizna - Viento 11 km/h N
+ACTUALIZADO|2026-12-18 18:54:10
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Milei confirmó cuándo será la entrevista “mano a mano” con Pedro Rosemblat
-DETALLE1|El Presidente conversará con el conductor de Gelatina en Casa Rosada; el martes por la noche brindará una cadena nacional
+NOTICIA1|Cómo fue la compleja cirugía que permitió salvar la vida de una niña de 10 años con un tumor...
+DETALLE1|Jorge Tartaglione, médico cardiólogo, relató en LN+ la intervención quirúrgica de la menor en una zona crítica; los especialistas del Garrahan utilizaron una técnica endonasal asistida por un sistema de geolocalización de alta precisión
 FUENTE1|La Nacion
-NOTICIA2|Cuánto cuesta el pan dulce de Pertutti, con casi 100 años de historia
-DETALLE2|La panadería abrió en Avellaneda con un concepto “innovador” y se volvió una marca registrada de la Navidad en Buenos Aires y el AMBA; conocé el precio del famoso postre y su origen
+NOTICIA2|Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, d...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Tenía 62 años: murió el ingeniero agrónomo que dedicó más de 30 años a la formación de profe...
-DETALLE3|Leonardo Galaburri, exdecano de la Facultad de Ciencias Agrarias de la Universidad de Belgrano; integró el equipo de Fernando Vilella en la Secretaría de Bioeconomía durante los primeros meses del gobierno de Javier Milei
+NOTICIA3|Qué veo en Netflix: las mejores series y películas para disfrutar este fin de semana del 19 ...
+DETALLE3|La plataforma de streaming ya preparó su top ten de las producciones más vistas en el país para que puedas disfrutarlas en las próximas 48 horas
 FUENTE3|La Nacion
-NOTICIA4|En los fundamentos de la sentencia, los jueces dieron una dura respuesta a la defensa de Pit...
-DETALLE4|Hace un mes, el músico fue condenado a la pena de 12 años de cárcel por un homicidio cometido en 2018
+NOTICIA4|Milei confirmó cuándo será la entrevista “mano a mano” con Pedro Rosemblat
+DETALLE4|El Presidente conversará con el conductor de Gelatina en Casa Rosada; el martes por la noche brindará una cadena nacional
 FUENTE4|La Nacion
-NOTICIA5|Qué se sabe del nuevo registro automotor online
-DETALLE5|A partir del 4 de enero entrará en funcionamiento; qué cambios implementará; qué pasará con los trámites presenciales
+NOTICIA5|La Libertad Avanza incluye aportes de los afiliados que trabajan para el Estado
+DETALLE5|En al menos ocho provincias, el mecanismo forma parte de su reglamento interno; alcanzan hasta un 20% de los ingresos
 FUENTE5|La Nacion
-NOTICIA6|Casamiento de Tini y Rodrigo De Paul: la lista de invitados completa
+NOTICIA6|Casamiento de Tini y Rodrigo De Paul: a qué hora empieza, invitados y dónde verlo
 DETALLE6|La boda del año tendrá lugar este sábado; Messi será la gran figura que acompañará a su amigo; todos los detalles de una noche que será única
 FUENTE6|La Nacion
-NOTICIA7|Cómo se trabajan las cadenas miofasciales en pilates y qué ejercicios propone este enfoque
-DETALLE7|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+NOTICIA7|Por debajo de 2023: el ingreso disponible cayó en octubre, pero da señales de recuperación
+DETALLE7|Consultoras privadas estimaron que el ingreso disponible se retrajo en octubre, pero que podría haber crecido ya en noviembre; sigue por debajo de lo que marcaba en la previa de la llegada de Milei al poder
 FUENTE7|La Nacion
-NOTICIA8|Qué ocurre en el organismo cuando aumentan los niveles de glucosa en sangre, según un especi...
-DETALLE8|Jorge Tartaglione remarcó en LN+ la importancia del control de los niveles de azúcar en sangre, ya que funciona como una herramienta clave para evitar el desarrollo de patologías crónicas
+NOTICIA8|El verdadero lujo: el arte de saber hacer
+DETALLE8|Cada oficio encierra un saber que es fundamental transmitir de generación en generación
 FUENTE8|La Nacion
-NOTICIA9|Revelan que el Pentágono analiza una posible operación en Cuba y el régimen promete defenderse
-DETALLE9|Fuentes militares dikeron a CNN que se está planificando un operativo de las fuerzas especiales; La Habana anunció medidas de refuerzo de su dispositivo defensivo
+NOTICIA9|“Faltan varios pasos”: recién entre el segundo y tercer trimestre de 2027 se podría exportar...
+DETALLE9|Se aguarda una visita de autoridades japonesas y que luego se avance en la definición de los frigoríficos que venderán a ese mercado desde el norte de la Patagonia
 FUENTE9|La Nacion
-NOTICIA10|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
-DETALLE10|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
+NOTICIA10|Luigi Mangione fue condenado a 35 años de prisión por el asesinato de un CEO que generó un f...
+DETALLE10|El crimen reavivó la discusión sobre las prácticas de la industria de los seguros médicos y despertó muestras de apoyo al acusado
 FUENTE10|La Nacion
-NOTICIA11|La policía desactivó un paquete bomba en el edificio central de YPF: estaba dirigido a Horac...
-DETALLE11|La empresa petrolera publicó un comunicado sobre el episodio ocurrido ayer; intervino el Departamento Escuadrón Antibombas de la Policía de la Ciudad para desactivar el explosivo; hay un sospechoso
+NOTICIA11|La mora bancaria volvió a bajar en octubre, pero entre las empresas alcanzó su mayor nivel d...
+DETALLE11|La mejora es porque los bancos aceleraron el proceso de saneamiento de sus carteras, pasando a pérdida más créditos
 FUENTE11|La Nacion
-NOTICIA12|La historia de Luis Cuniberti, el expiloto argentino que fue secuestrado en Cuba, conoció a ...
-DETALLE12|Con 90 años y en una entrevista exclusiva para LA NACION, recorrió su trayectoria, atravesada por experiencias extraordinarias, y relató hechos que no solo marcaron su vida, sino la historia del país
+NOTICIA12|Año Nuevo 2027: dónde cenar y festejar en hoteles de Buenos Aires, precios y reservas
+DETALLE12|Menús por pasos, banquetes, cocina de autor, barras libres y shows en vivo para despedir el año; cuánto cuesta cada propuesta y cómo reservar
 FUENTE12|La Nacion
-NOTICIA13|Monto de la Asignación Universal por Hijo: de cuánto es la AUH en enero 2027, con el aumento...
-DETALLE13|En el primer mes del año la prestación aumenta un 1,52%, cuáles son los nuevos valores, según el caso
-FUENTE13|La Nacion
-NOTICIA14|Calendario Anses: cuándo cobro la AUH en diciembre 2026 si mi DNI termina en 4
-DETALLE14|El cronograma de pagos de la Anses para el último mes del año incluye la fecha de cobro de los beneficiarios de la Asignación Universal por Hijo con documento finalizado en 4
+NOTICIA13|Las fuerzas de paz en el Líbano continuarán sus misiones mientras reduce su presencia en 2027
+DETALLE13|La resolución aprobada con 13 votos favorables permite a los cascos azules escoltar ayuda, apoyar el desminado y asistir a la Armada libanesa mientras reduce su despliegue meridional durante un período de un año
+FUENTE13|Infobae Mundo
+NOTICIA14|La Cámara alta alemana respalda una revisión que podría conducir a la prohibición de la AfD
+DETALLE14|El canciller Friedrich Merz hasta ahora se resiste a impulsar una proscripción y espera un pronunciamiento judicial sobre su carácter extremista
 FUENTE14|La Nacion
-NOTICIA15|Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, d...
-DETALLE15|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA15|Salmón salvaje o de criadero: cuál conviene elegir y qué efectos tiene en el cuerpo
+DETALLE15|Es el único pescado que se importa en el país; cuáles son sus beneficios para el corazón y el cerebro, y qué otras alternativas más económicas existen
 FUENTE15|La Nacion
-NOTICIA16|Javi sin oposición, Cris sin tobillera; estalló la popular
-DETALLE16|
+NOTICIA16|La noche de las librerías: dónde es y horarios para tener en cuenta
+DETALLE16|La 16ª edición del encuentro porteño desembarca este sábado 19 de diciembre con entrada libre, más de 70 actividades y un corredor peatonal sobre Avenida Corrientes
 FUENTE16|La Nacion
-NOTICIA17|Reunión cumbre de bestsellers argentinos en la Noche de las Librerías
-DETALLE17|Este sábado, desde las 18 y hasta la 1 de la mañana, los libros y los lectores de todas las edades volverán a copar la avenida Corrientes; habrá más de 70 actividades gratuitas que se extenderán por los barrios porteños
-FUENTE17|La Nacion
-NOTICIA18|Cuándo es la entrevista de Pedro Rosemblat a Javier Milei: las últimas versiones sobre el en...
-DETALLE18|El Presidente confirmó la entrevista con el streamer en la Casa Rosada, mientras en el oficialismo analizan la estrategia detrás de este giro
+NOTICIA17|Estados Unidos calificó de "inexacta" la versión difundida por China sobre los comentarios d...
+DETALLE17|Un portavoz del Departamento de Estado afirmó a AFP que Pekín atribuyó erróneamente unas palabras al mandatario tras su cena con Xi Jinping durante la cumbre del G20 en Florida
+FUENTE17|Infobae Mundo
+NOTICIA18|Cuánto cuesta el pan dulce de Pertutti, con casi 100 años de historia
+DETALLE18|La panadería abrió en Avellaneda con un concepto “innovador” y se volvió una marca registrada de la Navidad en Buenos Aires y el AMBA; conocé el precio del famoso postre y su origen
 FUENTE18|La Nacion
-NOTICIA19|El cambio de look de Rodrigo De Paul antes de su casamiento con Tini Stoessel: “Nueva etapa”
-DETALLE19|El futbolista depositó su confianza en Dany Ale, el peluquero de la selección argentina, para que le deje el pelo y la barba impecables para la boda
+NOTICIA19|Tenía 62 años: murió el ingeniero agrónomo que dedicó más de 30 años a la formación de profe...
+DETALLE19|Leonardo Galaburri, exdecano de la Facultad de Ciencias Agrarias de la Universidad de Belgrano; integró el equipo de Fernando Vilella en la Secretaría de Bioeconomía durante los primeros meses del gobierno de Javier Milei
 FUENTE19|La Nacion
-NOTICIA20|Trabajo fragmentado: uno de cada tres argentinos tiene otra fuente de ingresos
-DETALLE20|Un relevamiento de la plataforma de trabajo Bumeran detalló que, entre quienes tienen más de un empleo, el 53% lo hace porque “no llega a fin de mes”
+NOTICIA20|En los fundamentos de la sentencia, los jueces dieron una dura respuesta a la defensa de Pit...
+DETALLE20|Hace un mes, el músico fue condenado a la pena de 12 años de cárcel por un homicidio cometido en 2018
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
