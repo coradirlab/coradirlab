@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.2 C - Nublado - Viento 21 km/h NE
-ACTUALIZADO|2026-12-18 11:01:16
+CLIMA|16.6 C - Nublado - Viento 21.2 km/h NE
+ACTUALIZADO|2026-12-18 11:17:13
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El plan de Nithya Raman para frenar al ICE y reducir los operativos migratorios en Los Ángeles
-DETALLE1|Plan de Nithya Raman contra el ICE: las seis medidas sobre policía, datos, propiedades y defensa legal en Los Angeles, y qué límites enfrenta la ciudad.
+NOTICIA1|Hernán Piquín: “Si la popularidad de haber estado en un programa me va a ayudar con mis obje...
+DETALLE1|Oficialmente designado el fin de semana, el reconocido bailarín asume con entusiasmo la dirección del Ballet Oficial de Córdoba en el Teatro Libertad San Martín, faro cultural de la provincia; “quiero que el público no deje la butaca de las ganas de seguir aplaudiendo”
 FUENTE1|La Nacion
-NOTICIA2|Bullrich volvió a advertir sobre la economía y planteó la necesidad de un acuerdo con Macri ...
-DETALLE2|La senadora oficialista pidió mirar “cómo está cada familia” y aseguró que eso implica “la diferencia entre ganar y perder” los comicios del año próximo
+NOTICIA2|Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, d...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|La emotiva foto que compartió Antonela Roccuzzo por el cuarto aniversario del Mundial de Qatar
-DETALLE3|Como todos los años, este 18 de diciembre la rosarina se pronunció en sus redes sociales para rememorar una fecha especial e inolvidable
+NOTICIA3|Intenso operativo en El Chaltén: una pareja hacía una travesía con amigos, decidió pegar la ...
+DETALLE3|Se trata de María José Sanabria y Mauro Alejandro Maidana; fueron vistos por última vez el lunes pasado
 FUENTE3|La Nacion
-NOTICIA4|Carlos Tevez presentó su partido de despedida: los invitados de lujo, el menú de la noche y ...
-DETALLE4|El evento se realizó en la Usina del Arte y contó con la participación de varias figuras del fútbol argentino: de Ramón “Wanchope” Ábila y Claudio Caniggia, a Rolando Schiavi y Juan Pablo Sorin
+NOTICIA4|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE4|La divisa se comercializa para la venta a $1645 mientras que el dólar blue se ubica en los $1695 para la misma operación
 FUENTE4|La Nacion
-NOTICIA5|Efemérides del 18 de diciembre: ¿qué pasó un día como hoy?
-DETALLE5|Las efemérides de la jornada incluyen la consagración de la Argentina en el Mundial de Qatar 2022, entre otros aniversarios y eventos asociados a la fecha
+NOTICIA5|Los amores imposibles de Xuxa: la ansiedad de Van Damme, el contrato de Michael Jackson y el...
+DETALLE5|Jean-Claude Van Damme, Michael Jackson y John-John Kennedy fueron algunas de las figuras internacionales que estuvieron cerca de Xuxa
 FUENTE5|La Nacion
-NOTICIA6|Terremoto de 7,2 grados en Japón: el epicentro fue frente a las costas de Hokkaido
-DETALLE6|El sismo se produjo a las 21:55 horas (12:55 GMT) a una profundidad de unos 40 kilómetros. No se emitió ninguna alerta de tsunami
-FUENTE6|Infobae Mundo
+NOTICIA6|River vs. Belgrano: cuándo es el partido del Trofeo de Campeones 2026
+DETALLE6|El último certamen de la temporada en la Primera División del fútbol argentino se juega en el estadio Mario Alberto Kempes
+FUENTE6|La Nacion
 NOTICIA7|La Policía desactivó un paquete bomba en el edificio central de YPF
 DETALLE7|La empresa petrolera publicó un comunicado sobre el episodio ocurrido ayer; intervino el Departamento Escuadrón Antibombas de la Policía de la Ciudad para desactivar el explosivo
 FUENTE7|La Nacion
-NOTICIA8|Mundial de rugby 2035: World Rugby visitó estadios, el Gobierno apoya y Argentina confía en ...
-DETALLE8|Una comitiva inspeccionó durante 14 días los nueve escenarios y se reunió con Karina Milei, Santilli y Scioli; la carrera con España y Japón
+NOTICIA8|Stephen King: “Que Trump estuvo involucrado con menores en la propiedad de Epstein ahora par...
+DETALLE8|En medio de vetos en el Congreso e investigaciones en la Justicia, el escritor contraatacó al presidente de los Estados Unidos en redes sociales; otros escritores y activistas opinaron sobre el caso
 FUENTE8|La Nacion
-NOTICIA9|Una nueva etapa en la evolución de la inteligencia humana
-DETALLE9|
+NOTICIA9|Carmen Barbieri otra vez internada: el motivo y la palabra de su hijo, Federico Bal
+DETALLE9|La actriz y conductora se sintió mal y a raíz de algunos problemas que viene atravesando decidió volver a consultar con los médicos
 FUENTE9|La Nacion
-NOTICIA10|Gibraltar: la histórica disputa territorial que enfrenta a la ultraderecha de España y el Re...
-DETALLE10|Pese a sus afinidades ideológicas, Santiago Abascal y Nigel Farage defienden posiciones irreconciliables sobre la soberanía del enclave británico, cuyo futuro vuelve al centro del debate tras el triunfo electoral del PP
+NOTICIA10|El plan de Nithya Raman para frenar al ICE y reducir los operativos migratorios en Los Ángeles
+DETALLE10|Plan de Nithya Raman contra el ICE: las seis medidas sobre policía, datos, propiedades y defensa legal en Los Angeles, y qué límites enfrenta la ciudad.
 FUENTE10|La Nacion
-NOTICIA11|Quién era Leonardo Galaburri, el ingeniero agrónomo que dejó su huella en la educación agrop...
-DETALLE11|El académico y funcionario dedicó más de tres décadas a la educación universitaria y a la gestión pública en el sector
+NOTICIA11|Bullrich volvió a advertir sobre la economía y planteó la necesidad de un acuerdo con Macri ...
+DETALLE11|La senadora oficialista pidió mirar “cómo está cada familia” y aseguró que eso implica “la diferencia entre ganar y perder” los comicios del año próximo
 FUENTE11|La Nacion
-NOTICIA12|Chocaron dos camiones y un micro en la ruta 9 a la altura de Lima: hay un muerto
-DETALLE12|El incidente ocurrió a las 8.30 de la mañana en el kilómetro 96, a la altura de la localidad bonaerense de Lima, en el partido de Zárate
+NOTICIA12|La emotiva foto que compartió Antonela Roccuzzo por el cuarto aniversario del Mundial de Qatar
+DETALLE12|Como todos los años, este 18 de diciembre la rosarina se pronunció en sus redes sociales para rememorar una fecha especial e inolvidable
 FUENTE12|La Nacion
-NOTICIA13|Lali y Miranda! debutaron como BOM y convirtieron el Movistar Arena en una gran fiesta tecnopop
-DETALLE13|En la primera fecha de su nuevo proyecto, Lali Espósito, Ale Sergi y Juliana Gattas desplegaron un repertorio de 31 canciones que combinó los temas de su nuevo disco con versiones electrónicas de sus grandes éxitos
+NOTICIA13|Carlos Tevez presentó su partido de despedida: los invitados de lujo, el menú de la noche y ...
+DETALLE13|El evento se realizó en la Usina del Arte y contó con la participación de varias figuras del fútbol argentino: de Ramón “Wanchope” Ábila y Claudio Caniggia, a Rolando Schiavi y Juan Pablo Sorin
 FUENTE13|La Nacion
-NOTICIA14|Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, d...
-DETALLE14|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA14|Efemérides del 18 de diciembre: ¿qué pasó un día como hoy?
+DETALLE14|Las efemérides de la jornada incluyen la consagración de la Argentina en el Mundial de Qatar 2022, entre otros aniversarios y eventos asociados a la fecha
 FUENTE14|La Nacion
-NOTICIA15|Mateo Sánchez, la promesa que perdió el techo de su casa, sufrió un robo y sube a la primera...
-DETALLE15|Se sobrepuso con colectas del club y de los hinchas; el 2 de enero empezará la preparación con el DT Arruabarrena, ya como profesional
-FUENTE15|La Nacion
-NOTICIA16|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE16|La divisa se comercializa para la venta a $1645 mientras que el dólar blue se ubica en los $1695 para la misma operación
+NOTICIA15|Terremoto de 7,2 grados en Japón: el epicentro fue frente a las costas de Hokkaido
+DETALLE15|El sismo se produjo a las 21:55 horas (12:55 GMT) a una profundidad de unos 40 kilómetros. No se emitió ninguna alerta de tsunami
+FUENTE15|Infobae Mundo
+NOTICIA16|Mundial de rugby 2035: World Rugby visitó estadios, el Gobierno apoya y Argentina confía en ...
+DETALLE16|Una comitiva inspeccionó durante 14 días los nueve escenarios y se reunió con Karina Milei, Santilli y Scioli; la carrera con España y Japón
 FUENTE16|La Nacion
-NOTICIA17|Icónico plato de Navidad: dentro de una medialuna y de bondiola ahumada, nueve versiones de ...
-DETALLE17|Del tradicional peceto a las preparaciones con lomo braseado, tapa de asado y ojo de bife a la parrilla, con salsas que incorporan wasabi o mostarda de peras; dónde probarlas, cuánto cuestan y qué distingue a cada propuesta
+NOTICIA17|Una nueva etapa en la evolución de la inteligencia humana
+DETALLE17|
 FUENTE17|La Nacion
-NOTICIA18|Menús ejecutivos en Buenos Aires: 12 restaurantes para almorzar desde $17.500
-DETALLE18|De los clásicos de bodegón a las creaciones de autor, referentes gastronómicos de la ciudad de Buenos Aires y Vicente López explican cómo equilibran calidad, variedad y tiempos de servicio; qué preparaciones tienen mayor aceptación y cómo cambiaron los hábitos de consumo durante la jornada laboral
+NOTICIA18|Gibraltar: la histórica disputa territorial que enfrenta a la ultraderecha de España y el Re...
+DETALLE18|Pese a sus afinidades ideológicas, Santiago Abascal y Nigel Farage defienden posiciones irreconciliables sobre la soberanía del enclave británico, cuyo futuro vuelve al centro del debate tras el triunfo electoral del PP
 FUENTE18|La Nacion
-NOTICIA19|De 1967. El sueño de un obrero vasco que se convirtió en un clásico marplatense
-DETALLE19|Está ubicado en Juan B. Justo y Entre Ríos y es un faro de la cultura euskera; Ringo Bonavena fue uno de sus clientes frecuentes, amante de los chipirones en su tinta o los callos a la vizcaína
+NOTICIA19|Quién era Leonardo Galaburri, el ingeniero agrónomo que dejó su huella en la educación agrop...
+DETALLE19|El académico y funcionario dedicó más de tres décadas a la educación universitaria y a la gestión pública en el sector
 FUENTE19|La Nacion
-NOTICIA20|Con el dato de inflación, las bandas del dólar se ajustarán un 1,5% y el techo superará los ...
-DETALLE20|La entidad monetaria ajustó los límites del margen de flotación del tipo de cambio oficial para el próximo mes del año a partir del dato de IPC de noviembre
+NOTICIA20|Chocaron dos camiones y un micro en la ruta 9 a la altura de Lima: hay un muerto
+DETALLE20|El incidente ocurrió a las 8.30 de la mañana en el kilómetro 96, a la altura de la localidad bonaerense de Lima, en el partido de Zárate
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
