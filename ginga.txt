@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|14.5 C - Llovizna - Viento 20.9 km/h NE
-ACTUALIZADO|2026-12-18 10:01:24
+CLIMA|14.9 C - Nublado - Viento 20.8 km/h NE
+ACTUALIZADO|2026-12-18 10:25:43
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Justin Timberlake reveló que fue abusado a los tres años: “Tenía el corazón roto”
-DETALLE1|El cantante habló por primera vez sobre lo que vivió de chico; lo hizo en el documental sobre su vida, donde también dieron testimonio sus padres
+NOTICIA1|Con el dato de inflación, las bandas del dólar se ajustarán un 1,5% y el techo superará los ...
+DETALLE1|La entidad monetaria ajustó los límites del margen de flotación del tipo de cambio oficial para el próximo mes a partir del dato de IPC de noviembre
 FUENTE1|La Nacion
-NOTICIA2|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
-DETALLE2|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
+NOTICIA2|Suspenden al Banco MasVentas y pasan sus depositantes al Galicia
+DETALLE2|El BCRA lo dispuso por 30 días para avanzar en una reestructuración de esta entidad con sucursales en Salta y Jujuy
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, d...
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Buscan a una pareja de turistas argentinos en El Chaltén: desparecieron cuando volvían de un...
+DETALLE3|María José Sanabria y Mauro Alejandro Maidana fueron vistos por última vez el lunes, cuando abandonaron su grupo en el campamento Toro para volver a la localidad santacruceña
 FUENTE3|La Nacion
-NOTICIA4|6 beneficios imbatibles
-DETALLE4|Marcas que todos conocen y disfrutan ofrecen descuentos de Club LA NACION
+NOTICIA4|Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, d...
+DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE5|La divisa se comercializa para la venta a $1645 mientras que el dólar blue se ubica en los $1695 para la misma operación
-FUENTE5|La Nacion
-NOTICIA6|El día que Wanda Nara predijo que la China Suárez y Mauro Icardi iban a tener un hijo juntos
-DETALLE6|Luego de que la pareja confirmara la noticia, se viralizaron antiguas entrevistas en las que la conductora anticipó que su exmarido iba a volver a ser padre
+NOTICIA5|Tailandia denunció que 35 ciudadanos fueron reclutados para combatir en las filas rusas cont...
+DETALLE5|El canciller Sihasak Phuangketkeow confirmó que uno de los afectados murió y otro está desaparecido. Bangkok entregó a Moscú una lista de nombres y exigió una investigación urgente
+FUENTE5|Infobae Mundo
+NOTICIA6|En su histórico edificio: la Bolsa de Comercio de Rosario abre un centro de innovación para ...
+DETALLE6|El espacio comenzará a funcionar durante el primer semestre de 2027; en su presentación se difundieron dos estudios sobre las inversiones en tecnología para el agro
 FUENTE6|La Nacion
-NOTICIA7|La historia de Luis Cuniberti, el expiloto argentino que fue secuestrado en Cuba, conoció a ...
-DETALLE7|Con 91 años y en una entrevista exclusiva para LA NACION, recorrió su trayectoria, atravesada por experiencias extraordinarias, y relató hechos que no solo marcaron su vida, sino la historia del país
+NOTICIA7|Paro de la CGT: qué servicios afectará y cómo funcionará el transporte
+DETALLE7|La central obrera convocó a un cese parcial de actividades de 10 a 14 horas este lunes 21 de diciembre que impactará en vuelos, bancos, organismos públicos y recolección de residuos
 FUENTE7|La Nacion
-NOTICIA8|Polémica por el anuncio de Burnham sobre la Cámara de los Lores: la inusual intervención del...
-DETALLE8|El Palacio de Buckingham, que suele mantenerse al margen de las políticas de gobierno, dijo que estaba en conversaciones con el líder laborista sobre su propuesta; el primer ministro señaló que la reforma será progresiva
+NOTICIA8|Ecobici: la Ciudad redujo el uso gratuito del servicio y subió los precios
+DETALLE8|El cambio rige desde el lunes próximo; habrá un viaje diario sin costos y no podrá superar los 20 minutos
 FUENTE8|La Nacion
-NOTICIA9|Cómo son los inviernos en Illinois y cuántas pulgadas de nieve suelen caer
-DETALLE9|Así son los inviernos en Nueva York: frío intenso, nevadas frecuentes y ciudades que pueden acumular más de 114 pulgadas de nieve por temporada. Conoce qué esperar
+NOTICIA9|Aguinaldo del IPS: cuándo cobran los jubilados estatales y docentes de la provincia de Bueno...
+DETALLE9|El Instituto de Previsión Social informó las fechas para el cobro del Sueldo Anual Complementario; todo lo que tenés que saber
 FUENTE9|La Nacion
-NOTICIA10|Cybill Shepherd, a los 76 años: el romance con Elvis, la tensión con Bruce Willis y el avanc...
-DETALLE10|De Taxi Driver a Luz de luna, la actriz construyó una carrera llena de éxitos, relaciones turbulentas y enfrentamientos que dejaron al descubierto el lado menos conocido de Hollywood
+NOTICIA10|Cuándo se paga el aguinaldo para empleadas domésticas en diciembre 2026
+DETALLE10|La segunda cuota del Sueldo Anual Complementario (SAC) tiene una fecha límite de cobro; conocé qué dice la normativa
 FUENTE10|La Nacion
-NOTICIA11|La Policía desactivó un paquete bomba en el edificio central de YPF
-DETALLE11|La empresa petrolífera publicó un comunicado sobre el episodio
+NOTICIA11|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE11|La divisa se comercializa para la venta a $1645 mientras que el dólar blue se ubica en los $1695 para la misma operación
 FUENTE11|La Nacion
-NOTICIA12|El cambio de look de Rodrigo De Paul antes de su casamiento con Tini Stoessel: “Nueva etapa”
-DETALLE12|El futbolista depositó su confianza en Dany Ale, el peluquero de la selección argentina, para que le deje el pelo y la barba impecables para la boda
+NOTICIA12|Justin Timberlake reveló que fue abusado a los tres años: “Tenía el corazón roto”
+DETALLE12|El cantante habló por primera vez sobre lo que vivió de chico; lo hizo en el documental sobre su vida, donde también dieron testimonio sus padres
 FUENTE12|La Nacion
-NOTICIA13|El inesperado hallazgo con el que la fundadora de Theranos busca salir de prisión tras el éx...
-DETALLE13|Elizabeth Holmes pidió que se anule su condena por fraude y acusó a los fiscales de ocultar millones de archivos que, según su defensa, demostrarían que su tecnología funcionaba
+NOTICIA13|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
+DETALLE13|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
 FUENTE13|La Nacion
-NOTICIA14|Dónde poner el árbol de Navidad para atraer prosperidad este 2026, según el Feng Shui
-DETALLE14|Las guías de esta tradición china vinculan la prosperidad con un sector de la casa, aunque no coinciden en cuál; qué sugieren sobre ambientes, colores y rincones que conviene evitar
+NOTICIA14|6 beneficios imbatibles
+DETALLE14|Marcas que todos conocen y disfrutan ofrecen descuentos de Club LA NACION
 FUENTE14|La Nacion
-NOTICIA15|No fue magia, es fútbol: Ponzio primero miró, después se hizo dueño y ahora todo River camin...
-DETALLE15|El entrenador tardó en tomar su rol de lleno, hasta que en una conferencia de prensa se plantó y encolumnó al resto; sembró las bases para un 2027 que debería ser mejor
+NOTICIA15|El día que Wanda Nara predijo que la China Suárez y Mauro Icardi iban a tener un hijo juntos
+DETALLE15|Luego de que la pareja confirmara la noticia, se viralizaron antiguas entrevistas en las que la conductora anticipó que su exmarido iba a volver a ser padre
 FUENTE15|La Nacion
-NOTICIA16|Aguinaldo del IPS: cuándo cobran los jubilados estatales y docentes de la provincia de Bueno...
-DETALLE16|El Instituto de Previsión Social informó las fechas para el cobro del Sueldo Anual Complementario; todo lo que tenés que saber
+NOTICIA16|La historia de Luis Cuniberti, el expiloto argentino que fue secuestrado en Cuba, conoció a ...
+DETALLE16|Con 91 años y en una entrevista exclusiva para LA NACION, recorrió su trayectoria, atravesada por experiencias extraordinarias, y relató hechos que no solo marcaron su vida, sino la historia del país
 FUENTE16|La Nacion
-NOTICIA17|Estados Unidos prepara una norma para rastrear chips y bloquear su uso en China
-DETALLE17|La iniciativa impondrá a los fabricantes de semiconductores que incluyan un software. La presión crece tras la confirmación del contrabando de estos productos claves para el desarrollo de IA
-FUENTE17|Infobae Mundo
-NOTICIA18|El calendario de diciembre 2026 para imprimir en papel en la Argentina
-DETALLE18|Para tener a mano las fechas importantes del último mes del año es sumamente útil la opción en papel
+NOTICIA17|Polémica por el anuncio de Burnham sobre la Cámara de los Lores: la inusual intervención del...
+DETALLE17|El Palacio de Buckingham, que suele mantenerse al margen de las políticas de gobierno, dijo que estaba en conversaciones con el líder laborista sobre su propuesta; el primer ministro señaló que la reforma será progresiva
+FUENTE17|La Nacion
+NOTICIA18|Cómo son los inviernos en Illinois y cuántas pulgadas de nieve suelen caer
+DETALLE18|Así son los inviernos en Nueva York: frío intenso, nevadas frecuentes y ciudades que pueden acumular más de 114 pulgadas de nieve por temporada. Conoce qué esperar
 FUENTE18|La Nacion
-NOTICIA19|25 de diciembre: ¿es feriado en Navidad en la Argentina?
-DETALLE19|Esta celebración que se da en los últimos días del año es considerada un asueto nacional; el resto de los feriados del mes
+NOTICIA19|Cybill Shepherd, a los 76 años: el romance con Elvis, la tensión con Bruce Willis y el avanc...
+DETALLE19|De Taxi Driver a Luz de luna, la actriz construyó una carrera llena de éxitos, relaciones turbulentas y enfrentamientos que dejaron al descubierto el lado menos conocido de Hollywood
 FUENTE19|La Nacion
-NOTICIA20|¿Es feriado el 1° de enero de 2027 en la Argentina?
-DETALLE20|La jornada es asueto en todo el país; qué día cae y cómo funcionana los servicios públicos
+NOTICIA20|La Policía desactivó un paquete bomba en el edificio central de YPF
+DETALLE20|La empresa petrolífera publicó un comunicado sobre el episodio
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
