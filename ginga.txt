@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|22.1 C - Parcialmente nublado - Viento 28.9 km/h NO
-ACTUALIZADO|2026-12-19 12:50:00
+CLIMA|22.2 C - Parcialmente nublado - Viento 28.3 km/h NO
+ACTUALIZADO|2026-12-19 13:01:18
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|José María Muscari celebró tres años de su familia con su hijo Lucio: “Todo es alegría”
+NOTICIA1|Con un emotivo gesto, José María Muscari celebró tres años junto a su hijo Lucio: “Todo es a...
 DETALLE1|A través de sus redes sociales, el productor reflexionó sobre lo que significó convertirse en padre y reveló cómo celebraron esta fecha especial pese a la distancia
 FUENTE1|La Nacion
-NOTICIA2|El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y las perlita...
-DETALLE2|Este sábado la cantante y el futbolista tendrán su boda de ensueño en el Dok Haras de Exaltación de la Cruz frente a sus familiares y amigos
-FUENTE2|La Nacion
-NOTICIA3|La Unión Europea condenó los ataques rusos contra buques en el Mar Negro: “Son una amenaza p...
-DETALLE3|El bloque continental se pronunció luego de que tres embarcaciones mercantes fueran alcanzadas por drones en aguas territoriales de Rumania, que responsabilizó a Moscú. Alemania dijo que la situación es “inaceptable”
-FUENTE3|Infobae Mundo
-NOTICIA4|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
-DETALLE4|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
+NOTICIA2|Ucrania atacó por novena vez en el año una de las mayores refinerías en el sur de Rusia
+DETALLE2|Las Fuerzas de Defensa de Kiev volvieron a impactar el complejo Ilski, en la región de Krasnodar, que surte de gasolina y diésel al Ejército ruso y a los territorios ocupados de Crimea
+FUENTE2|Infobae Mundo
+NOTICIA3|Elevan a juicio a los detenidos por intentar violentar el auto del presidente de la Corte Su...
+DETALLE3|Ocurrió el jueves al mediodía, frente al Palacio de Tribunales; los acusados tienen 18 años y quedaron bajo prisión preventiva
+FUENTE3|La Nacion
+NOTICIA4|El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y las perlita...
+DETALLE4|Este sábado la cantante y el futbolista tendrán su boda de ensueño en el Dok Haras de Exaltación de la Cruz frente a sus familiares y amigos
 FUENTE4|La Nacion
-NOTICIA5|Navidad 2026: todas las promociones y descuentos de bancos y billeteras virtuales
-DETALLE5|Distintas entidades financieras y fintechs ofrecen opciones de ahorro y financiamiento en cuotas en indumentaria, jugueterías, tecnología y supermercados
-FUENTE5|La Nacion
-NOTICIA6|Un fósil de 30 millones de años hallado en Nueva Zelanda reescribe la historia evolutiva de ...
-DETALLE6|El espécimen, bautizado con un nombre maorí en honor al pueblo indígena de la zona, sitúa a la especie cerca de la base del árbol genealógico de los cetáceos y desafía lo que se sabía sobre su distribución en el Pacífico
-FUENTE6|Infobae Mundo
-NOTICIA7|Apareció con vida a Delicia Mamani, la joven cordobesa que desapareció hace un año
-DETALLE7|Se presentó en la División de Trata y Tráfico de Personas de Potosí; el principal sospechoso es su cuñado, que está prófugo
+NOTICIA5|La Unión Europea condenó los ataques rusos contra buques en el Mar Negro: “Son una amenaza p...
+DETALLE5|El bloque continental se pronunció luego de que tres embarcaciones mercantes fueran alcanzadas por drones en aguas territoriales de Rumania, que responsabilizó a Moscú. Alemania dijo que la situación es “inaceptable”
+FUENTE5|Infobae Mundo
+NOTICIA6|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
+DETALLE6|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
+FUENTE6|La Nacion
+NOTICIA7|Navidad 2026: todas las promociones y descuentos de bancos y billeteras virtuales
+DETALLE7|Distintas entidades financieras y fintechs ofrecen opciones de ahorro y financiamiento en cuotas en indumentaria, jugueterías, tecnología y supermercados
 FUENTE7|La Nacion
-NOTICIA8|Dan el primer paso para la construcción de un nuevo reactor nuclear en la Argentina
-DETALLE8|El lunes se publicará la licitación en el Boletín Oficial; tiene como antecedente la iniciativa de la empresa norteamericana Meitner Energy; sería en el marco del Súper RIGI o del RIGI; se crearían unos 2000 empleos
-FUENTE8|La Nacion
-NOTICIA9|Margarita se despidió con una gran fiesta de casamiento en el Campo de Polo
-DETALLE9|Se celebró anoche la primera de las tres funciones del show que significa el cierre de esta gran historia creada por Cris Morena
+NOTICIA8|Un fósil de 30 millones de años hallado en Nueva Zelanda reescribe la historia evolutiva de ...
+DETALLE8|El espécimen, bautizado con un nombre maorí en honor al pueblo indígena de la zona, sitúa a la especie cerca de la base del árbol genealógico de los cetáceos y desafía lo que se sabía sobre su distribución en el Pacífico
+FUENTE8|Infobae Mundo
+NOTICIA9|Apareció con vida a Delicia Mamani, la joven cordobesa que desapareció hace un año
+DETALLE9|Se presentó en la División de Trata y Tráfico de Personas de Potosí; el principal sospechoso es su cuñado, que está prófugo
 FUENTE9|La Nacion
-NOTICIA10|Al ver que la Corte no le dará otra reelección, Insfrán prepara un plan B: su hija Yanina
-DETALLE10|Es diputada provincial y abogada de 44 años; el gobernador empezó a llevarla a todos los actos y se perfila como su sucesora, aunque el caudillo seguiría manejando el poder
+NOTICIA10|Dan el primer paso para la construcción de un nuevo reactor nuclear en la Argentina
+DETALLE10|El lunes se publicará la licitación en el Boletín Oficial; tiene como antecedente la iniciativa de la empresa norteamericana Meitner Energy; sería en el marco del Súper RIGI o del RIGI; se crearían unos 2000 empleos
 FUENTE10|La Nacion
-NOTICIA11|Robó mercadería de dos supermercados y atacó a los empleados con un lanzallamas casero: los ...
-DETALLE11|Robó en dos supermercados y atacó a los empleados con un lanzallamas improvisado.Los videos de los episodios fueron clave para su condena a ocho años de prisión.
-FUENTE11|Clarin
-NOTICIA12|Intelectuales, artistas y periodistas rechazan en un escrito la privatización de las emisora...
-DETALLE12|Bruno Gelber, Adriana Varela, Pablo Avelluto, Martín Kohan, Guillermo Martínez y Elena Roger, entre muchos otros, piden que no avance la concesión de dos radios que forman parte del patrimonio cultural porteño
+NOTICIA11|Margarita se despidió con una gran fiesta de casamiento en el Campo de Polo
+DETALLE11|Se celebró anoche la primera de las tres funciones del show que significa el cierre de esta gran historia creada por Cris Morena
+FUENTE11|La Nacion
+NOTICIA12|Al ver que la Corte no le dará otra reelección, Insfrán prepara un plan B: su hija Yanina
+DETALLE12|Es diputada provincial y abogada de 44 años; el gobernador empezó a llevarla a todos los actos y se perfila como su sucesora, aunque el caudillo seguiría manejando el poder
 FUENTE12|La Nacion
-NOTICIA13|De visitantes a públicos: el secreto del éxito del Museo del Prado en redes sociales
-DETALLE13|Dos expertos comparten las claves digitales usadas por una institución española con más de dos siglos de historia; el lunes se encontrarán con la comunidad argentina en Amigos del Bellas Artes
-FUENTE13|La Nacion
-NOTICIA14|Casamiento de Tini y Rodrigo De Paul: la lista de invitados completa
-DETALLE14|La boda del año tendrá lugar este sábado; Messi será la gran figura que acompañará a su amigo; todos los detalles de una noche que será única
+NOTICIA13|Robó mercadería de dos supermercados y atacó a los empleados con un lanzallamas casero: los ...
+DETALLE13|Robó en dos supermercados y atacó a los empleados con un lanzallamas improvisado.Los videos de los episodios fueron clave para su condena a ocho años de prisión.
+FUENTE13|Clarin
+NOTICIA14|Intelectuales, artistas y periodistas rechazan en un escrito la privatización de las emisora...
+DETALLE14|Bruno Gelber, Adriana Varela, Pablo Avelluto, Martín Kohan, Guillermo Martínez y Elena Roger, entre muchos otros, piden que no avance la concesión de dos radios que forman parte del patrimonio cultural porteño
 FUENTE14|La Nacion
-NOTICIA15|¿Están invitados los padres de Tini al casamiento con De Paul?
-DETALLE15|Alejando Stoessel y Mariana Muzlera quedaron en el ojo de la polémica por la pelea por los derechos y bienes de la artista; la posición que tomaron
+NOTICIA15|De visitantes a públicos: el secreto del éxito del Museo del Prado en redes sociales
+DETALLE15|Dos expertos comparten las claves digitales usadas por una institución española con más de dos siglos de historia; el lunes se encontrarán con la comunidad argentina en Amigos del Bellas Artes
 FUENTE15|La Nacion
-NOTICIA16|Jimena Barón se bautizó por decisión propia y compartió los motivos
-DETALLE16|Tras años de preguntas y dudas, la artista contó que eligió bautizarse este 17 de diciembre y publicó imágenes junto a su familia
+NOTICIA16|Casamiento de Tini y Rodrigo De Paul: la lista de invitados completa
+DETALLE16|La boda del año tendrá lugar este sábado; Messi será la gran figura que acompañará a su amigo; todos los detalles de una noche que será única
 FUENTE16|La Nacion
-NOTICIA17|Quiniela de Córdoba: resultado del sorteo de la Matutina de hoy, sábado 19 de diciembre
-DETALLE17|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE17|Clarin
-NOTICIA18|Bandejas amarillas: qué significa ese color a la hora de elegir la mejor carne
-DETALLE18|La elección del color en los envases responde a estrategias de marketing; no existen reglas universales que garanticen la calidad del producto por su tonalidad; descubrí los detalles
+NOTICIA17|¿Están invitados los padres de Tini al casamiento con De Paul?
+DETALLE17|Alejando Stoessel y Mariana Muzlera quedaron en el ojo de la polémica por la pelea por los derechos y bienes de la artista; la posición que tomaron
+FUENTE17|La Nacion
+NOTICIA18|Jimena Barón se bautizó por decisión propia y compartió los motivos
+DETALLE18|Tras años de preguntas y dudas, la artista contó que eligió bautizarse este 17 de diciembre y publicó imágenes junto a su familia
 FUENTE18|La Nacion
-NOTICIA19|La letra pequeña del acuerdo comercial con EE.UU. divide a los gremios del agro colombiano
-DETALLE19|Colombia celebra el fin del arancel del 12,5% a sus flores, impulsando un sector clave y preservando miles de empleos ante San Valentín.Preocupación en el agro por posibles cambios arancelarios que podrían afectar la producción local de leche, arroz y azúcar, según líderes gremiales.
+NOTICIA19|Quiniela de Córdoba: resultado del sorteo de la Matutina de hoy, sábado 19 de diciembre
+DETALLE19|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
 FUENTE19|Clarin
-NOTICIA20|Los modelos argentinos top de los 90 se reencontraron y mostraron cómo están hoy: “Buenas ép...
-DETALLE20|Conquistaron las pasarelas décadas atrás y ahora le contaron a LA NACION cómo un encuentro casual en pleno San Telmo derivó en un asado grupal entre excompañeros que llevaban décadas sin verse
+NOTICIA20|Bandejas amarillas: qué significa ese color a la hora de elegir la mejor carne
+DETALLE20|La elección del color en los envases responde a estrategias de marketing; no existen reglas universales que garanticen la calidad del producto por su tonalidad; descubrí los detalles
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
