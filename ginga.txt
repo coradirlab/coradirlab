@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.9 C - Despejado - Viento 11.5 km/h N
-ACTUALIZADO|2026-12-18 21:01:22
+CLIMA|17.5 C - Despejado - Viento 17.5 km/h N
+ACTUALIZADO|2026-12-18 21:45:25
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Milei definió el episodio en YPF como un “intento de atentado” y reveló que hubo otro envío ...
-DETALLE1|“Son infinitos los intereses enquistados de gente muy peligrosa que se cree con el derecho de seguir robándole a los argentinos”, manifestó el mandatario
+NOTICIA1|Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, d...
+DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Salva tiene 8 años, sufre leucemia desde los 5 y necesita ahorrar 800.000 euros para seguir ...
-DETALLE2|En diálogo con LN+, la tía del menor relató el difícil momento que atraviesa tras la reaparición de la enfermedad; su familia apela a la solidaridad colectiva para costear una terapia de alta complejidad en Barcelona
-FUENTE2|La Nacion
-NOTICIA3|Gabriel Rolón reflexiona sobre lo que perdemos del presente cuando nos aferramos al pasado
-DETALLE3|El escritor reflexionó sobre la felicidad, el peso de los recuerdos y la dificultad de vivir el presente en una entrevista con LA NACION
+NOTICIA2|Los ataques contra buques comerciales en Ormuz superan los 200 desde el inicio de la guerra
+DETALLE2|La recopilación de AFP, elaborada a partir de reportes de incidentes, contabiliza episodios verificados durante casi 300 días de conflicto entre Estados Unidos e Irán en esa ruta marítima estratégica
+FUENTE2|Infobae Mundo
+NOTICIA3|Los 40 de Wanda Nara: las sorpresas de la noche, los grandes ausentes y el look de los invit...
+DETALLE3|La conductora celebra el cambio de década con una megafiesta en el Palacio Sans Souci
 FUENTE3|La Nacion
-NOTICIA4|Daniel López Rosetti y el balance de fin de año: “La vida es la administración del saldo, lo...
-DETALLE4|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA4|El juez Lijo resolvió que Adorni deje de ser investigado por corrupción y envió su caso al f...
+DETALLE4|El magistrado firmó el pase a la Justicia en lo Penal Económico, como había pedido el fiscal Gerardo Pollicita; el exfuncionario será ahora investigado por evasión fiscal
 FUENTE4|La Nacion
-NOTICIA5|Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, d...
-DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA5|Rosatti consideró que los juicios por la violencia de los años 70 debieron alcanzar también ...
+DETALLE5|Durante la defensa de su tesis doctoral en Filosofía, el presidente de la Corte advirtió que el proceso de judicialización está llegando a su fin por “cuestiones biológicas” sin que se haya alcanzado una “reconciliación amplia”
 FUENTE5|La Nacion
-NOTICIA6|La CGT endurece el paro del 21 de diciembre: habrá demoras en accesos de la Ciudad y rutas n...
-DETALLE6|La central obrera convocó a un cese de tareas de 10 a 14, con impacto en vuelos, bancos y organismos públicos; ATE realizará una huelga de 24 horas y marchará hacia Aeroparque
+NOTICIA6|La noticia que puso fin a la euforia de Milei
+DETALLE6|Cuando parecía que el Gobierno recuperaba protagonismo en medio de victorias parlamentarias y de una baja del riesgo país, la suba del desempleo se coló en la agenda
 FUENTE6|La Nacion
-NOTICIA7|Tenía 62 años: murió el ingeniero agrónomo que dedicó más de 30 años a la formación de profe...
-DETALLE7|Leonardo Galaburri, exdecano de la Facultad de Ciencias Agrarias de la Universidad de Belgrano; integró el equipo de Fernando Vilella en la Secretaría de Bioeconomía durante los primeros meses del gobierno de Javier Milei
-FUENTE7|La Nacion
-NOTICIA8|Fallo histórico: la Justicia ordenó limpiar una estancia afectada por un basural a cielo abi...
-DETALLE8|En Río Gallegos, una jueza condenó al municipio y a la empresa a instalar pantallas contra el viento y a limpiar de basura 5400 hectáreas de la estancia Punta Loyola
-FUENTE8|La Nacion
-NOTICIA9|Horacio Marín habló sobre el paquete bomba que recibió en la sede de YPF y fue desactivado p...
-DETALLE9|El presidente de la empresa petrolera dijo que no bajará los brazos y que continuará con su trabajo para “transformar el potencial energético de la Argentina”
+NOTICIA7|Polémica en Provincia: Diputados aprobó una pensión vitalicia para travestis y trans víctima...
+DETALLE7|El beneficio contempla a mayores de 40 años que hayan sufrido detenciones o multas por su identidad de género. Será de más de un millón de pesos.El PRO votó en contra y cuestionó que el monto supere al que perciben los excombatientes de Malvinas.
+FUENTE7|Clarin
+NOTICIA8|Jueza de EEUU determina que el gobierno no puede detener a migrantes en Guantánamo
+DETALLE8|Una jueza federal dictaminó que el gobierno de EE. UU. no puede detener migrantes en Guantánamo, cuestionando la interpretación de la Ley de Inmigración.El plan de albergar a miles de migrantes en la base cubana es criticado por violaciones de derechos humanos, según informes y organizaciones internacionales.
+FUENTE8|Clarin
+NOTICIA9|Mario Alonso Puig analiza el impacto de reprimir las emociones sobre el bienestar: “Aguantar...
+DETALLE9|El cirujano y conferencista español reflexionó, en diálogo con LA NACION, sobre el amor y la importancia de aceptar las propias heridas; “Aguantarse, enferma; reír y llorar es lo que más cura”, advierte
 FUENTE9|La Nacion
-NOTICIA10|Tiene 100 millones de consumidores: Vietnam habilitó más frigoríficos argentinos para la exp...
-DETALLE10|Con la incorporación de cuatro plantas, ascienden a 57 los establecimientos autorizados para vender a ese destino; además, se amplió la oferta de productos de otras cinco firmas y hay diez solicitudes de habilitación en evaluación
+NOTICIA10|La emotiva foto que compartió Antonela Roccuzzo por el cuarto aniversario del Mundial de Qatar
+DETALLE10|Como todos los años, este 18 de diciembre la rosarina se pronunció en sus redes sociales para rememorar una fecha especial e inolvidable
 FUENTE10|La Nacion
-NOTICIA11|Franco Colapinto visitó el Parque Sarmiento, recibió un inesperado regalo y practicó uno de ...
-DETALLE11|El piloto de Fórmula 1 compartió en sus redes sociales la primera actividad recreativa que realizó en su llegada a Buenos Aires antes del partido despedida de Carlos Tevez
+NOTICIA11|Quién es Bruno Solari, el hijo de bajo perfil del Indio que hereda sus marcas y sus obras
+DETALLE11|Tiene 26 años y es fruto de la relación del músico con Virginia Mones Ruiz; qué se sabe sobre su vida personal y su recorrido profesional
 FUENTE11|La Nacion
-NOTICIA12|Investigadores, intelectuales y periodistas respaldaron a Salvia y alertaron sobre las agres...
-DETALLE12|El ensayista Alejandro Katz y el economista Martín Rapetti convocaron a un amplio grupo de referentes de distintas áreas y firmaron un documento contra el tono hostil del Presidente
+NOTICIA12|De qué murió Michael Durrell, el actor de Beverly Hills 90210
+DETALLE12|El intérprete, conocido por su personaje del Dr. John Martin en la icónica serie de los noventa, falleció el 16 de diciembre en Los Ángeles
 FUENTE12|La Nacion
-NOTICIA13|Revés para el Gobierno: la Justicia anuló una resolución que eliminaba el financiamiento de ...
-DETALLE13|El Juzgado Federal N° 2 de Mendoza declaró nula una resolución de la Secretaría de Agricultura que disponía el cierre de un plan y el cese de los aportes obligatorios a Coviar; advirtió que el Poder Ejecutivo excedió sus competencias
+NOTICIA13|Qué jugadores van a estar en la despedida de Carlos Tévez: la lista completa de los invitados
+DETALLE13|El gran evento que tendrá lugar el 20 de diciembre en la Bombonera reunirá a varias figuras; todos los detalles en la nota
 FUENTE13|La Nacion
-NOTICIA14|El juez Lijo resolvió que Adorni deje de ser investigado por corrupción y envió su caso al f...
-DETALLE14|El magistrado firmó el pase a la Justicia en lo Penal Económico, como había pedido el fiscal Gerardo Pollicita; el exfuncionario será ahora investigado por evasión fiscal
+NOTICIA14|El cambio de look de Rodrigo De Paul antes de su casamiento con Tini Stoessel: “Nueva etapa”
+DETALLE14|El futbolista depositó su confianza en Dany Ale, el peluquero de la selección argentina, para que le deje el pelo y la barba impecables para la boda
 FUENTE14|La Nacion
-NOTICIA15|Los hutíes atacaron instalaciones energéticas saudíes, incluida una refinería y una central ...
-DETALLE15|El portavoz Yahya Sarea afirmó que la ofensiva alcanzó además objetivos en Jazan y Hawiyah, mientras los enfrentamientos continuaban en Taiz y Al Jawf entre los insurgentes y fuerzas respaldadas por el reino
-FUENTE15|Infobae Mundo
-NOTICIA16|Arrestaron al tercer joven señalado como uno de los tiradores que mató al pequeño Ramiro Sosa
-DETALLE16|Fue detenido en la villa Santos Vega, en La Matanza, el sospechoso de 18 años
+NOTICIA15|Quiénes son los hijos de La China Suárez y cuántos años tienen
+DETALLE15|La actriz y Mauro Icardi confirmaron que están en la dulce espera a través de un posteo de Instagram
+FUENTE15|La Nacion
+NOTICIA16|El súper festejo de Carla Pereyra por sus 40 años en Madrid junto al Cholo Simeone, sus hija...
+DETALLE16|La modelo compartió en sus redes sociales las mejores postales de su celebración y dejó una profunda reflexión sobre este cambio de década
 FUENTE16|La Nacion
-NOTICIA17|Amigo de Kast, empresario, religioso y autor de una foto polémica: quién es el elegido para ...
-DETALLE17|Jorge O’ Reilly tuvo un pasado por la función pública con Sergio Massa; fue protagonista de un conflicto con Bergoglio; es la apuesta del oficialismo para reconstruir una relación sensible
+NOTICIA17|Bandejas amarillas: qué significa ese color a la hora de elegir la mejor carne
+DETALLE17|La elección del color en los envases responde a estrategias de marketing; no existen reglas universales que garanticen la calidad del producto por su tonalidad; descubrí los detalles
 FUENTE17|La Nacion
-NOTICIA18|Cami Mayan se impuso ante Luli González en Párense de Manos IV tras un fallo dividido
-DETALLE18|En una noche de alto voltaje en el estadio de Platense, la influencer se quedó con la victoria por las tarjetas y cerró el cruce con un discurso emotivo y un pase de facturas
+NOTICIA18|Benjamín Vicuña rompió el silencio y habló del embarazo de la China Suárez con Mauro Icardi
+DETALLE18|El actor chileno reaccionó a la noticia sobre el embarazo de la madre de sus dos hijos menores; se suma a la ola de famosos que hablaron al respecto
 FUENTE18|La Nacion
-NOTICIA19|Un grupo de intelectuales criticó al Gobierno por los ataques a la prensa y a Agustín Salvia
-DETALLE19|En el Teatro El Picadero, escenario de la resistencia cultural durante la última dictadura militar, 16 referentes de distintos ámbitos cuestionaron el hostigamiento hacia quienes discrepan con el oficialismo.La convocatoria reunió más de 1.700 adhesiones.
-FUENTE19|Clarin
-NOTICIA20|Trump prevé que pasará "algo muy dramático y positivo" en Cuba en los próximos dos años
-DETALLE20|El mandatario estadounidense anticipa cambios significativos en la isla caribeña, sugiriendo posibles acciones antes de dos años.La presión económica y política de EE.UU. sobre La Habana se intensifica, avivando rumores de intervención militar.
-FUENTE20|Clarin
+NOTICIA19|Sofía Bonelli, novia de Claudio Paul Caniggia, celebró un importante logro académico junto a...
+DETALLE19|La mujer finalizó una especialización en gestión deportiva y compartió en sus redes sociales las postales de su graduación que se coronó con una cena con su pareja; descubrí los detalles
+FUENTE19|La Nacion
+NOTICIA20|Jimena Barón se bautizó por decisión propia y compartió los motivos
+DETALLE20|Tras años de preguntas y dudas, la artista contó que eligió bautizarse este 17 de diciembre y publicó imágenes junto a su familia
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
