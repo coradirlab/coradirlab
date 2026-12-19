@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|23 C - Parcialmente nublado - Viento 25.1 km/h NO
-ACTUALIZADO|2026-12-19 19:04:33
+CLIMA|22.8 C - Parcialmente nublado - Viento 22.6 km/h NO
+ACTUALIZADO|2026-12-19 19:36:15
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El impactante doble noqueo en una velada de boxeo en Inglaterra: “No sé muy bien qué pasó”
-DETALLE1|Ashley Small venció a Tim Healy luego de que ambos cayeran a la lona tras recibir un golpe de puño en sus caras
+NOTICIA1|River vs. Belgrano, EN VIVO, por el Trofeo de Campeones: el minuto a minuto del partido
+DETALLE1|Millonarios y piratas se enfrentan en el estadio Kempes por una copa en el último partido de la temporada del fútbol nacional
 FUENTE1|La Nacion
-NOTICIA2|Qué hizo Cami Homs a horas del casamiento de su ex, Rodrigo de Paul, con Tini Stoessel
-DETALLE2|La modelo mostró días de playa y una salida nocturna en José Ignacio mientras en Buenos Aires se lleva a cabo la fiesta que reúne a más de 300 invitados y cuenta con la presencia de sus dos hijos mayores
+NOTICIA2|Deportivo Madryn vs. Colón, en vivo: el minuto a minuto de la final por el ascenso a Primera
+DETALLE2|Esta tarde protagonizan el desquite en Chubut; en caso de empate, habrá definición por penales
 FUENTE2|La Nacion
-NOTICIA3|Dirigentes políticos publicaron sentidos mensajes por la muerte de Luis Landriscina: “Nos hi...
-DETALLE3|Desde el gobernador de Chaco a dirigentes del peronismo y el PRO, todos destacaron la sabiduría popular y los “consejos” del artista; también hubo mensajes desde Uruguay
-FUENTE3|La Nacion
-NOTICIA4|“Veíamos destellos azules”: Christina Koch recuerda una de las experiencias que más la sorpr...
-DETALLE4|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA3|Tensión en Israel: al menos seis policías resultaron heridos durante las protestas contra el...
+DETALLE3|Los choques se produjeron cuando las fuerzas policiales intervinieron para dispersar a cientos de manifestantes que trataban de bloquear una de las principales autopistas de Tel Aviv
+FUENTE3|Infobae Mundo
+NOTICIA4|El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y las perlita...
+DETALLE4|Este sábado la cantante y el futbolista tendrán su boda de ensueño en el Dok Haras de Exaltación de la Cruz frente a sus familiares y amigos
 FUENTE4|La Nacion
-NOTICIA5|Daniel López Rosetti explica cuáles son los aportes del movimiento al bienestar físico y mental
-DETALLE5|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+NOTICIA5|Avengers: Doomsday, entre un rodaje caótico, las presiones de las estrellas y las dudas sobr...
+DETALLE5|Mientras sigue pulverizando récords y en la Argentina fue vista este viernes por 9 de cada 10 personas en los cines, revelan que la película se filmó casi sin guion y que algunas figuras reclamando más tiempo en pantalla
 FUENTE5|La Nacion
-NOTICIA6|Las claves para entender cómo se miden las variables económicas
-DETALLE6|Los indicadores económicos mencionados comúnmente plantean serios desafíos conceptuales y de estimación
+NOTICIA6|El impactante doble noqueo en una velada de boxeo en Inglaterra: “No sé muy bien qué pasó”
+DETALLE6|Ashley Small venció a Tim Healy luego de que ambos cayeran a la lona tras recibir un golpe de puño en sus caras
 FUENTE6|La Nacion
-NOTICIA7|Deportivo Madryn vs. Colón, en vivo: el minuto a minuto de la final por el ascenso a Primera
-DETALLE7|Esta tarde protagonizan el desquite en Chubut; en caso de empate, habrá definición por penales
+NOTICIA7|Dirigentes políticos publicaron sentidos mensajes por la muerte de Luis Landriscina: “Nos hi...
+DETALLE7|Desde el gobernador de Chaco a dirigentes del peronismo y el PRO, todos destacaron la sabiduría popular y los “consejos” del artista; también hubo mensajes desde Uruguay
 FUENTE7|La Nacion
-NOTICIA8|El régimen de Irán advirtió a EEUU sobre el peligro de una nueva guerra: “La vida de sus hij...
-DETALLE8|El jefe de las Fuerzas Armadas señaló que un nuevo choque armado pondría en serio peligro a los soldados norteamericanos ante el estancamiento diplomático en las negociaciones de paz del Golfo
-FUENTE8|Infobae Mundo
-NOTICIA9|River vs. Belgrano, EN VIVO, por el Trofeo de Campeones: el minuto a minuto del partido
-DETALLE9|Millonarios y piratas se enfrentan en el estadio Kempes por una copa en el último partido de la temporada del fútbol nacional
-FUENTE9|La Nacion
-NOTICIA10|El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y las perlita...
-DETALLE10|Este sábado la cantante y el futbolista tendrán su boda de ensueño en el Dok Haras de Exaltación de la Cruz frente a sus familiares y amigos
+NOTICIA8|Condenaron al joven argentino que propagaba ideas de odio tras ser reclutado por el Estado I...
+DETALLE8|David Nazareno Ávila alentaba con sus mensajes la preparación de atentados y anticipaba que era capaz de cometer una masacre en la Argentina
+FUENTE8|La Nacion
+NOTICIA9|Regalos de Navidad
+DETALLE9|El feminismo ha protagonizado la revolución social más profunda de todos los tiempos.
+FUENTE9|Clarin
+NOTICIA10|Qué hizo Cami Homs a horas del casamiento de su ex, Rodrigo de Paul, con Tini Stoessel
+DETALLE10|La modelo mostró días de playa y una salida nocturna en José Ignacio mientras en Buenos Aires se lleva a cabo la fiesta que reúne a más de 300 invitados y cuenta con la presencia de sus dos hijos mayores
 FUENTE10|La Nacion
-NOTICIA11|Eduardo Coudet, nuevo DT de Elche, de España: volverá a dirigir tras su mal paso por River
-DETALLE11|El contrato del Chacho es hasta junio de 2028; afronta así su tercera aventura en un club español, después de sus pasos por Celta de Vigo y Alavés
-FUENTE11|La Nacion
-NOTICIA12|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
-DETALLE12|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
+NOTICIA11|Los fanfarrones de siempre
+DETALLE11|Todo sería muy distinto si nuestros gobernantes fueran un poquito más humildes en lugar de presentarse como campeones del mundo mundial.
+FUENTE11|Clarin
+NOTICIA12|“Veíamos destellos azules”: Christina Koch recuerda una de las experiencias que más la sorpr...
+DETALLE12|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
 FUENTE12|La Nacion
-NOTICIA13|China amenazó con represalias tras las sanciones de Estados Unidos a empresas vinculadas con...
-DETALLE13|Beijing advirtió que protegerá sus intereses ante las medidas que apuntan a dos firmas implicadas en la importación de paneles solares chinos a la isla
-FUENTE13|Infobae Mundo
-NOTICIA14|Agua bendita y oraciones. Sacerdotes y voluntarios rezan con pasajeros de larga distancia y ...
-DETALLE14|En la Terminal de Ómnibus de Mendoza, la Iglesia avanza con el pedido que les hicieron Francisco y León XIV de “salir a las calles” al encuentro de los fieles y de los alejados de Dios
+NOTICIA13|Daniel López Rosetti explica cuáles son los aportes del movimiento al bienestar físico y mental
+DETALLE13|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+FUENTE13|La Nacion
+NOTICIA14|Las claves para entender cómo se miden las variables económicas
+DETALLE14|Los indicadores económicos mencionados comúnmente plantean serios desafíos conceptuales y de estimación
 FUENTE14|La Nacion
-NOTICIA15|Los mejores memes y reacciones de los usuarios en la previa de la boda de Tini Stoessel y Ro...
-DETALLE15|Mientras crece la expectativa por la celebración en El Dok Haras bajo estricto hermetismo, las redes sociales hicieron su propia fiesta con chistes, comparaciones de cuento de hadas y guiños mundialistas
-FUENTE15|La Nacion
-NOTICIA16|La Policía de la Ciudad festejó el décimo aniversario de su creación
-DETALLE16|La fuerza de seguridad porteña cuenta con 28.500 efectivos
-FUENTE16|La Nacion
-NOTICIA17|Murió Luis Landriscina, el gran narrador oral de la Argentina
-DETALLE17|A los 91 años y en el día de su cumpleaños, su familia anunció su fallecimiento; además informaron que mañana será despedido en el Automóvil Club Argentino, de 10 a 17
-FUENTE17|La Nacion
-NOTICIA18|¿Estados Unidos prepara una operación militar contra Cuba? Crecen las especulaciones y las d...
-DETALLE18|La CNN cita fuentes que afirman que el tema se ha discutido en el máximo nivel. Pero sería parte de la presión. No hay aún despliegue naval en el área.
-FUENTE18|Clarin
-NOTICIA19|Comando Sur de EEUU reporta 3 sobrevivientes tras un ataque a presunta embarcación de narcot...
-DETALLE19|El Ejército de EE.UU. atacó una embarcación en el Pacífico, dejando tres sobrevivientes en una campaña contra el narcotráfico latinoamericano.Críticos cuestionan la legalidad de estos ataques, alegando ejecuciones extrajudiciales y su efectividad en reducir el tráfico de drogas.
+NOTICIA15|El régimen de Irán advirtió a EEUU sobre el peligro de una nueva guerra: “La vida de sus hij...
+DETALLE15|El jefe de las Fuerzas Armadas señaló que un nuevo choque armado pondría en serio peligro a los soldados norteamericanos ante el estancamiento diplomático en las negociaciones de paz del Golfo
+FUENTE15|Infobae Mundo
+NOTICIA16|Mapa de las PASO: qué gobernadores las eliminan y cuáles aún dudan
+DETALLE16|Tras la aprobación de la reforma electoral en el Diputados esta semana, las provincias deben resolver cómo elegirán a sus candidatos en 2027.Qué distritos mantendrán el sistema y dónde sigue abierta la discusión.
+FUENTE16|Clarin
+NOTICIA17|¿Por qué importa Nvidia? El gigante de la IA es un Wall Street y de la economía de Estados U...
+DETALLE17|La tecnológica estadounidense, ahora envuelta en un escándalo por supuesto espionaje, es una de las principales empresas que cotizan en la Bolsa de Nueva York.Algunas claves de su crecimiento y su rol crucial como motor económico.
+FUENTE17|Clarin
+NOTICIA18|Eduardo Coudet, nuevo DT de Elche, de España: volverá a dirigir tras su mal paso por River
+DETALLE18|El contrato del Chacho es hasta junio de 2028; afronta así su tercera aventura en un club español, después de sus pasos por Celta de Vigo y Alavés
+FUENTE18|La Nacion
+NOTICIA19|Quiniela de la Provincia: resultado del sorteo de la Vespertina de hoy, sábado 19 de diciembre
+DETALLE19|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
 FUENTE19|Clarin
-NOTICIA20|Luis Landriscina: de la temprana muerte de su madre a los teatros y festivales que quedaron ...
-DETALLE20|Su consagración en el Festival de Cosquín en 1964 y el reconocimiento como cuentista que ganó con los años
-FUENTE20|La Nacion
+NOTICIA20|Quiniela de Córdoba: resultado del sorteo de la Vespertina de hoy, sábado 19 de diciembre
+DETALLE20|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
