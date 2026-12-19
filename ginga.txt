@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.5 C - Despejado - Viento 17.5 km/h N
-ACTUALIZADO|2026-12-18 21:45:25
+CLIMA|17.3 C - Despejado - Viento 19.3 km/h N
+ACTUALIZADO|2026-12-18 22:01:15
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, d...
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Un lujo de Camilo Ugo Carabelli para cerrar el año: el arte del contraataque con un tiro de ...
+DETALLE1|El argentino concretó un punto brillante en su victoria sobre Luciano Darderi
 FUENTE1|La Nacion
-NOTICIA2|Los ataques contra buques comerciales en Ormuz superan los 200 desde el inicio de la guerra
-DETALLE2|La recopilación de AFP, elaborada a partir de reportes de incidentes, contabiliza episodios verificados durante casi 300 días de conflicto entre Estados Unidos e Irán en esa ruta marítima estratégica
+NOTICIA2|Ante las crecientes bajas en Ucrania, Putin aprobó el quinto aumento del ejército ruso este año
+DETALLE2|En septiembre pasado el número de militares se incrementó en más de 15.000, en esta ocasión se sumarán al ejército poco más de 2.000 hombres
 FUENTE2|Infobae Mundo
-NOTICIA3|Los 40 de Wanda Nara: las sorpresas de la noche, los grandes ausentes y el look de los invit...
-DETALLE3|La conductora celebra el cambio de década con una megafiesta en el Palacio Sans Souci
+NOTICIA3|Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, d...
+DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|El juez Lijo resolvió que Adorni deje de ser investigado por corrupción y envió su caso al f...
-DETALLE4|El magistrado firmó el pase a la Justicia en lo Penal Económico, como había pedido el fiscal Gerardo Pollicita; el exfuncionario será ahora investigado por evasión fiscal
-FUENTE4|La Nacion
-NOTICIA5|Rosatti consideró que los juicios por la violencia de los años 70 debieron alcanzar también ...
-DETALLE5|Durante la defensa de su tesis doctoral en Filosofía, el presidente de la Corte advirtió que el proceso de judicialización está llegando a su fin por “cuestiones biológicas” sin que se haya alcanzado una “reconciliación amplia”
+NOTICIA4|Los ataques contra buques comerciales en Ormuz superan los 200 desde el inicio de la guerra
+DETALLE4|La recopilación de AFP, elaborada a partir de reportes de incidentes, contabiliza episodios verificados durante casi 300 días de conflicto entre Estados Unidos e Irán en esa ruta marítima estratégica
+FUENTE4|Infobae Mundo
+NOTICIA5|Los 40 de Wanda Nara: las sorpresas de la noche, los grandes ausentes y el look de los invit...
+DETALLE5|La conductora celebra el cambio de década con una megafiesta en el Palacio Sans Souci
 FUENTE5|La Nacion
-NOTICIA6|La noticia que puso fin a la euforia de Milei
-DETALLE6|Cuando parecía que el Gobierno recuperaba protagonismo en medio de victorias parlamentarias y de una baja del riesgo país, la suba del desempleo se coló en la agenda
+NOTICIA6|El juez Lijo resolvió que Adorni deje de ser investigado por corrupción y envió su caso al f...
+DETALLE6|El magistrado firmó el pase a la Justicia en lo Penal Económico, como había pedido el fiscal Gerardo Pollicita; el exfuncionario será ahora investigado por evasión fiscal
 FUENTE6|La Nacion
-NOTICIA7|Polémica en Provincia: Diputados aprobó una pensión vitalicia para travestis y trans víctima...
-DETALLE7|El beneficio contempla a mayores de 40 años que hayan sufrido detenciones o multas por su identidad de género. Será de más de un millón de pesos.El PRO votó en contra y cuestionó que el monto supere al que perciben los excombatientes de Malvinas.
-FUENTE7|Clarin
-NOTICIA8|Jueza de EEUU determina que el gobierno no puede detener a migrantes en Guantánamo
-DETALLE8|Una jueza federal dictaminó que el gobierno de EE. UU. no puede detener migrantes en Guantánamo, cuestionando la interpretación de la Ley de Inmigración.El plan de albergar a miles de migrantes en la base cubana es criticado por violaciones de derechos humanos, según informes y organizaciones internacionales.
-FUENTE8|Clarin
-NOTICIA9|Mario Alonso Puig analiza el impacto de reprimir las emociones sobre el bienestar: “Aguantar...
-DETALLE9|El cirujano y conferencista español reflexionó, en diálogo con LA NACION, sobre el amor y la importancia de aceptar las propias heridas; “Aguantarse, enferma; reír y llorar es lo que más cura”, advierte
-FUENTE9|La Nacion
-NOTICIA10|La emotiva foto que compartió Antonela Roccuzzo por el cuarto aniversario del Mundial de Qatar
-DETALLE10|Como todos los años, este 18 de diciembre la rosarina se pronunció en sus redes sociales para rememorar una fecha especial e inolvidable
-FUENTE10|La Nacion
-NOTICIA11|Quién es Bruno Solari, el hijo de bajo perfil del Indio que hereda sus marcas y sus obras
-DETALLE11|Tiene 26 años y es fruto de la relación del músico con Virginia Mones Ruiz; qué se sabe sobre su vida personal y su recorrido profesional
+NOTICIA7|Rosatti consideró que los juicios por la violencia de los años 70 debieron alcanzar también ...
+DETALLE7|Durante la defensa de su tesis doctoral en Filosofía, el presidente de la Corte advirtió que el proceso de judicialización está llegando a su fin por “cuestiones biológicas” sin que se haya alcanzado una “reconciliación amplia”
+FUENTE7|La Nacion
+NOTICIA8|La noticia que puso fin a la euforia de Milei
+DETALLE8|Cuando parecía que el Gobierno recuperaba protagonismo en medio de victorias parlamentarias y de una baja del riesgo país, la suba del desempleo se coló en la agenda
+FUENTE8|La Nacion
+NOTICIA9|Polémica en Provincia: Diputados aprobó una pensión vitalicia para travestis y trans víctima...
+DETALLE9|El beneficio contempla a mayores de 40 años que hayan sufrido detenciones o multas por su identidad de género. Será de más de un millón de pesos.El PRO votó en contra y cuestionó que el monto supere al que perciben los excombatientes de Malvinas.
+FUENTE9|Clarin
+NOTICIA10|Jueza de EEUU determina que el gobierno no puede detener a migrantes en Guantánamo
+DETALLE10|Una jueza federal dictaminó que el gobierno de EE. UU. no puede detener migrantes en Guantánamo, cuestionando la interpretación de la Ley de Inmigración.El plan de albergar a miles de migrantes en la base cubana es criticado por violaciones de derechos humanos, según informes y organizaciones internacionales.
+FUENTE10|Clarin
+NOTICIA11|Mario Alonso Puig analiza el impacto de reprimir las emociones sobre el bienestar: “Aguantar...
+DETALLE11|El cirujano y conferencista español reflexionó, en diálogo con LA NACION, sobre el amor y la importancia de aceptar las propias heridas; “Aguantarse, enferma; reír y llorar es lo que más cura”, advierte
 FUENTE11|La Nacion
-NOTICIA12|De qué murió Michael Durrell, el actor de Beverly Hills 90210
-DETALLE12|El intérprete, conocido por su personaje del Dr. John Martin en la icónica serie de los noventa, falleció el 16 de diciembre en Los Ángeles
+NOTICIA12|La emotiva foto que compartió Antonela Roccuzzo por el cuarto aniversario del Mundial de Qatar
+DETALLE12|Como todos los años, este 18 de diciembre la rosarina se pronunció en sus redes sociales para rememorar una fecha especial e inolvidable
 FUENTE12|La Nacion
-NOTICIA13|Qué jugadores van a estar en la despedida de Carlos Tévez: la lista completa de los invitados
-DETALLE13|El gran evento que tendrá lugar el 20 de diciembre en la Bombonera reunirá a varias figuras; todos los detalles en la nota
+NOTICIA13|Quién es Bruno Solari, el hijo de bajo perfil del Indio que hereda sus marcas y sus obras
+DETALLE13|Tiene 26 años y es fruto de la relación del músico con Virginia Mones Ruiz; qué se sabe sobre su vida personal y su recorrido profesional
 FUENTE13|La Nacion
-NOTICIA14|El cambio de look de Rodrigo De Paul antes de su casamiento con Tini Stoessel: “Nueva etapa”
-DETALLE14|El futbolista depositó su confianza en Dany Ale, el peluquero de la selección argentina, para que le deje el pelo y la barba impecables para la boda
+NOTICIA14|De qué murió Michael Durrell, el actor de Beverly Hills 90210
+DETALLE14|El intérprete, conocido por su personaje del Dr. John Martin en la icónica serie de los noventa, falleció el 16 de diciembre en Los Ángeles
 FUENTE14|La Nacion
-NOTICIA15|Quiénes son los hijos de La China Suárez y cuántos años tienen
-DETALLE15|La actriz y Mauro Icardi confirmaron que están en la dulce espera a través de un posteo de Instagram
+NOTICIA15|Qué jugadores van a estar en la despedida de Carlos Tévez: la lista completa de los invitados
+DETALLE15|El gran evento que tendrá lugar el 20 de diciembre en la Bombonera reunirá a varias figuras; todos los detalles en la nota
 FUENTE15|La Nacion
-NOTICIA16|El súper festejo de Carla Pereyra por sus 40 años en Madrid junto al Cholo Simeone, sus hija...
-DETALLE16|La modelo compartió en sus redes sociales las mejores postales de su celebración y dejó una profunda reflexión sobre este cambio de década
+NOTICIA16|El cambio de look de Rodrigo De Paul antes de su casamiento con Tini Stoessel: “Nueva etapa”
+DETALLE16|El futbolista depositó su confianza en Dany Ale, el peluquero de la selección argentina, para que le deje el pelo y la barba impecables para la boda
 FUENTE16|La Nacion
-NOTICIA17|Bandejas amarillas: qué significa ese color a la hora de elegir la mejor carne
-DETALLE17|La elección del color en los envases responde a estrategias de marketing; no existen reglas universales que garanticen la calidad del producto por su tonalidad; descubrí los detalles
+NOTICIA17|Quiénes son los hijos de La China Suárez y cuántos años tienen
+DETALLE17|La actriz y Mauro Icardi confirmaron que están en la dulce espera a través de un posteo de Instagram
 FUENTE17|La Nacion
-NOTICIA18|Benjamín Vicuña rompió el silencio y habló del embarazo de la China Suárez con Mauro Icardi
-DETALLE18|El actor chileno reaccionó a la noticia sobre el embarazo de la madre de sus dos hijos menores; se suma a la ola de famosos que hablaron al respecto
+NOTICIA18|El súper festejo de Carla Pereyra por sus 40 años en Madrid junto al Cholo Simeone, sus hija...
+DETALLE18|La modelo compartió en sus redes sociales las mejores postales de su celebración y dejó una profunda reflexión sobre este cambio de década
 FUENTE18|La Nacion
-NOTICIA19|Sofía Bonelli, novia de Claudio Paul Caniggia, celebró un importante logro académico junto a...
-DETALLE19|La mujer finalizó una especialización en gestión deportiva y compartió en sus redes sociales las postales de su graduación que se coronó con una cena con su pareja; descubrí los detalles
+NOTICIA19|Bandejas amarillas: qué significa ese color a la hora de elegir la mejor carne
+DETALLE19|La elección del color en los envases responde a estrategias de marketing; no existen reglas universales que garanticen la calidad del producto por su tonalidad; descubrí los detalles
 FUENTE19|La Nacion
-NOTICIA20|Jimena Barón se bautizó por decisión propia y compartió los motivos
-DETALLE20|Tras años de preguntas y dudas, la artista contó que eligió bautizarse este 17 de diciembre y publicó imágenes junto a su familia
+NOTICIA20|Benjamín Vicuña rompió el silencio y habló del embarazo de la China Suárez con Mauro Icardi
+DETALLE20|El actor chileno reaccionó a la noticia sobre el embarazo de la madre de sus dos hijos menores; se suma a la ola de famosos que hablaron al respecto
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
