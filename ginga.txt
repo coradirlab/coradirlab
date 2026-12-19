@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.5 C - Parcialmente nublado - Viento 29.6 km/h NO
-ACTUALIZADO|2026-12-19 07:44:38
+CLIMA|17.3 C - Parcialmente nublado - Viento 28.7 km/h NO
+ACTUALIZADO|2026-12-19 08:01:20
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Fallo histórico: la Justicia ordenó limpiar una estancia afectada por un basural a cielo abi...
-DETALLE1|En Río Gallegos, una jueza condenó al municipio y a la empresa a instalar pantallas contra el viento y a limpiar de basura 5400 hectáreas de la estancia Punta Loyola
-FUENTE1|La Nacion
-NOTICIA2|En busca del tiempo perdido
-DETALLE2|Un estudio sobre el uso del tiempo libre revela una paradoja de la vida digital: elegimos cómo entretenernos, pero muchas veces terminamos lamentando esa decisión
-FUENTE2|La Nacion
-NOTICIA3|24 horas en El Calafate: la experiencia inolvidable de ver y escuchar crujir el hielo
-DETALLE3|Recorrer las pasarelas del Parque Nacional Los Glaciares y navegar en barco frente al Perito Moreno, dos excursiones imperdibles
-FUENTE3|La Nacion
-NOTICIA4|Dólar hoy y dólar blue hoy: a cuánto cotiza este sábado 19 de diciembre
-DETALLE4|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
-FUENTE4|La Nacion
-NOTICIA5|¿Se terminan las luces de colores en el balcón para Navidad? La nueva tendencia elegante par...
-DETALLE5|La decoración hogareña transita un cambio que apunta más a la austeridad visual; los tonos cálidos reemplazan a los destellos estridentes para jerarquizar los espacios exteriores; los detalles en la nota
-FUENTE5|La Nacion
-NOTICIA6|Dólar MEP hoy: a cuánto cotiza este sábado 19 de diciembre
-DETALLE6|Mirá la cotización para la compra y venta del dólar MEP hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
+NOTICIA1|Dólar MEP hoy: a cuánto cotiza este sábado 19 de diciembre
+DETALLE1|Mirá la cotización para la compra y venta del dólar MEP hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
+FUENTE1|Clarin
+NOTICIA2|Hartos de estar hartos con un sector de la Justicia
+DETALLE2|
+FUENTE2|Clarin
+NOTICIA3|Una petrolera entregará 800 millones de pesos al hospital Garrahan como reparación por evadi...
+DETALLE3|La compañía pagó fuera del plazo que establece la ley los aportes de sus empleados.Llegó a un acuerdo con la Fiscalía para reparar el daño y donar el dinero. "Una prestación adicional de contenido social suficiente", sostuvo el fiscal.
+FUENTE3|Clarin
+NOTICIA4|Se conocieron en un taller, empezaron en un teatro de Abasto y hoy convocan a famosos para i...
+DETALLE4|La dupla está al frente de "Impro al 2020", el show que convoca a influencers, periodistas y actores de renombre a improvisar en cada función.Conversaron con Clarín sobre la popularidad que tiene el stand up, cómo lidian con los egos arriba del escenario y su elenco soñado."Más allá de toda ideología, puede ser dive...
+FUENTE4|Clarin
+NOTICIA5|Natalia Lartitegui, la viajera de 26 años que recorre África sola en bicicleta: "Conocí 16 p...
+DETALLE5|La joven bilbaína se propuso pedalear en solitario desde España hasta Sudáfrica.Está a tres fronteras de cumplir su meta y comparte los momentos más reveladores de su travesía.
+FUENTE5|Clarin
+NOTICIA6|USDA propone tarjetas SNAP con chip y tecnología sin contacto para reducir el robo de benefi...
+DETALLE6|El gobierno federal busca introducir modificaciones para mejorar la seguridad de las compras realizadas mediante el programa.La iniciativa responde a un aumento de las maniobras fraudulentas.
 FUENTE6|Clarin
-NOTICIA7|Hartos de estar hartos con un sector de la Justicia
-DETALLE7|
-FUENTE7|Clarin
-NOTICIA8|Una petrolera entregará 800 millones de pesos al hospital Garrahan como reparación por evadi...
-DETALLE8|La compañía pagó fuera del plazo que establece la ley los aportes de sus empleados.Llegó a un acuerdo con la Fiscalía para reparar el daño y donar el dinero. "Una prestación adicional de contenido social suficiente", sostuvo el fiscal.
+NOTICIA7|Alemania, Reino Unido, Francia y otros países pidieron evitar una nueva escalada en Medio Or...
+DETALLE7|La declaración del grupo E4+R4 expresó preocupación por la crisis regional, respaldó los contactos diplomáticos para impedir que se amplíe el conflicto y destacó la necesidad de seguridad en el corredor estratégico clave para el comercio internacional
+FUENTE7|Infobae Mundo
+NOTICIA8|Amina Aliako, refugiada siria que pasó de limpiar baños a vender comida en Filadelfia: "Fue ...
+DETALLE8|Había sido empresaria en Siria, pero al llegar como refugiada a Estados Unidos tuvo que comenzar desde cero.Un año después de limpiar el mismo mercado, consiguió instalar allí su propio puesto de comida.
 FUENTE8|Clarin
-NOTICIA9|Se conocieron en un taller, empezaron en un teatro de Abasto y hoy convocan a famosos para i...
-DETALLE9|La dupla está al frente de "Impro al 2020", el show que convoca a influencers, periodistas y actores de renombre a improvisar en cada función.Conversaron con Clarín sobre la popularidad que tiene el stand up, cómo lidian con los egos arriba del escenario y su elenco soñado."Más allá de toda ideología, puede ser dive...
+NOTICIA9|Solsticio del 21 de diciembre de 2026: a qué hora empieza el verano en Argentina y el invier...
+DETALLE9|El lunes 21 de diciembre se producirá el solsticio que marca el cambio de estación en ambos hemisferios. En Argentina comenzará el verano, mientras que en España y el resto del hemisferio norte llegará el invierno.
 FUENTE9|Clarin
-NOTICIA10|Natalia Lartitegui, la viajera de 26 años que recorre África sola en bicicleta: "Conocí 16 p...
-DETALLE10|La joven bilbaína se propuso pedalear en solitario desde España hasta Sudáfrica.Está a tres fronteras de cumplir su meta y comparte los momentos más reveladores de su travesía.
+NOTICIA10|Más allá de la sociedad: de qué trata la serie sobre la tragedia de los Andes y en qué se di...
+DETALLE10|Después de dos películas que recorrieron el mundo, Netflix estrenó una nueva producción que pone el foco en la parte menos contada de la tragedia de los Andes.
 FUENTE10|Clarin
-NOTICIA11|La soja y el otro lado de la moneda
-DETALLE11|En momentos en que se define la estrategia comercial de la campaña 2026/27, conviene tener en cuenta los factores que pueden influir para una eventual baja de precios
-FUENTE11|La Nacion
-NOTICIA12|USDA propone tarjetas SNAP con chip y tecnología sin contacto para reducir el robo de benefi...
-DETALLE12|El gobierno federal busca introducir modificaciones para mejorar la seguridad de las compras realizadas mediante el programa.La iniciativa responde a un aumento de las maniobras fraudulentas.
-FUENTE12|Clarin
-NOTICIA13|Alemania, Reino Unido, Francia y otros países pidieron evitar una nueva escalada en Medio Or...
-DETALLE13|La declaración del grupo E4+R4 expresó preocupación por la crisis regional, respaldó los contactos diplomáticos para impedir que se amplíe el conflicto y destacó la necesidad de seguridad en el corredor estratégico clave para el comercio internacional
-FUENTE13|Infobae Mundo
-NOTICIA14|Amina Aliako, refugiada siria que pasó de limpiar baños a vender comida en Filadelfia: "Fue ...
-DETALLE14|Había sido empresaria en Siria, pero al llegar como refugiada a Estados Unidos tuvo que comenzar desde cero.Un año después de limpiar el mismo mercado, consiguió instalar allí su propio puesto de comida.
-FUENTE14|Clarin
-NOTICIA15|Polémica: el Gobierno avanza sobre 1800 hectáreas administradas por el INTA que fueron donad...
-DETALLE15|Se trata de la Colonia Ferrari, en el partido bonaerense de Maipú; la AABE abrió un expediente para evaluar su eventual venta; una fundación que produce alimentos para 180 chicos y asiste a 300 familias recurrió a la Justicia
+NOTICIA11|“Fue algo que sin duda me marcó": A 25 años del 2001, Carlos Gamerro recuerda aquellos días
+DETALLE11|El corralito, la crisis económica y la insurrección popular de diciembre de 2001 dejaron marcas profundas en la sociedad argentina. Este fragmento del artículo "La pampa sin corralitos", de Carlos Gamerro forma parte del libro Que no quede ni uno solo. 2001, grado cero de la crisis argentina, compilado por Alejandro...
+FUENTE11|Clarin
+NOTICIA12|Por primera vez, la región pampeana no se divorcia de sus intereses
+DETALLE12|La aprobación de la ley de biocombustibles, con la fuerte intervención de los gobernadores de Córdoba, Santa Fe y Entre Ríos, marca un cambio de tendencia en el interés político en relación con el agro
+FUENTE12|La Nacion
+NOTICIA13|Dónde colocar la estrella federal para atraer prosperidad en la Navidad 2026
+DETALLE13|Las guías de esta tradición china la ubican en el sector sudeste de la casa, que asocian con la riqueza; qué cuidados necesita la planta y por qué conviene alejarla de perros y gatos
+FUENTE13|La Nacion
+NOTICIA14|La soja y el otro lado de la moneda
+DETALLE14|En momentos en que se define la estrategia comercial de la campaña 2026/27, conviene tener en cuenta los factores que pueden influir para una eventual baja de precios
+FUENTE14|La Nacion
+NOTICIA15|Del caballo al empedrado: Julián Centeya y el eco de un gaucho animado
+DETALLE15|El criollismo rural y el arrabal tanguero se unieron en figuras como las del popular poeta del lunfardo
 FUENTE15|La Nacion
-NOTICIA16|Picante, ácido y más chocolate: las nuevas tendencias que cambian el consumo de alimentos
-DETALLE16|La industria alimenticia amplía su oferta con sabores intensos, productos inspirados en tendencias virales y propuestas que mezclan categorías. la búsqueda de un consumidor que elegie experiencias diferentes, aunque cuida cada vez más el gasto
-FUENTE16|La Nacion
-NOTICIA17|La fórmula del líder global de la mayor cadena de hoteles de lujo del mundo
-DETALLE17|En una entrevista exclusiva con LA NACION, Alejandro Reynal, CEO y presidente de Four Seasons, admite que “la intención está para que algo ocurra en la Argentina”; por qué la Patagonia está en estudio, su visión para mantener una sola marca y la nueva apuesta por los yates y las residencias
+NOTICIA16|Francia moviliza 70.000 agentes y unidades de elite para afrontar nuevas protestas antes de ...
+DETALLE16|Según el ministro de Interior francés, Laurent Nuñez, el tono de los llamamientos a la movilización a nivel nacional “es extremadamente violento”, con consignas que invitan a una festividad "gratuita" ante la posible ola de saqueos y hechos delictivos
+FUENTE16|Infobae Mundo
+NOTICIA17|Mercado pesado para el maíz de la campaña 2026/27
+DETALLE17|Entre la cosecha récord de los EE.UU. y la firmeza del dólar, las cotizaciones del cereal tuvieron un fuerte descenso
 FUENTE17|La Nacion
-NOTICIA18|Solsticio del 21 de diciembre de 2026: a qué hora empieza el verano en Argentina y el invier...
-DETALLE18|El lunes 21 de diciembre se producirá el solsticio que marca el cambio de estación en ambos hemisferios. En Argentina comenzará el verano, mientras que en España y el resto del hemisferio norte llegará el invierno.
-FUENTE18|Clarin
-NOTICIA19|Tu mente te miente
-DETALLE19|Un especialista en neurociencia revela por qué modificamos nuestros recuerdos, creemos en mentiras repetidas y sobreestimamos nuestras posibilidades de éxito
+NOTICIA18|Fin de año: cómo hacer para cuidar las defensas y no enfermarnos tanto, pese al cansancio ac...
+DETALLE18|En LN+, Jorge Tartaglione advirtió sobre el impacto del estilo de vida en el sistema inmune, en especial en esta época; señaló que la clave para una mayor longevidad reside en la prevención y hábitos sostenibles
+FUENTE18|La Nacion
+NOTICIA19|Se viene un frente frío, muy activo, que traerá inestabilidad, tormentas intensas, granizo y...
+DETALLE19|El norte del Litoral concentrará las precipitaciones más abundantes este sábado, con acumulados que podrían superar los 100 milímetros; la situación genera preocupación por los elevados niveles de los ríos
 FUENTE19|La Nacion
-NOTICIA20|Más allá de la sociedad: de qué trata la serie sobre la tragedia de los Andes y en qué se di...
-DETALLE20|Después de dos películas que recorrieron el mundo, Netflix estrenó una nueva producción que pone el foco en la parte menos contada de la tragedia de los Andes.
-FUENTE20|Clarin
+NOTICIA20|Cita del día de Séneca sobre la suerte: qué lugar ocupan la preparación y la oportunidad
+DETALLE20|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
