@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|22.4 C - Parcialmente nublado - Viento 20.2 km/h O
-ACTUALIZADO|2026-12-19 20:04:33
+CLIMA|21.8 C - Parcialmente nublado - Viento 21 km/h O
+ACTUALIZADO|2026-12-19 20:31:52
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|River vs. Belgrano, EN VIVO, por el Trofeo de Campeones: el minuto a minuto del partido
-DETALLE1|Millonarios y piratas se enfrentan en el estadio Kempes por una copa en el último partido de la temporada del fútbol nacional
+NOTICIA1|JD Vance se desmarca de Trump y empieza a perfilarse como candidato republicano para 2028
+DETALLE1|El vicepresidente norteamericano aprovechó un evento de jóvenes conservadores para exponer su propia filosofía política; el apoyo y los abucheos expusieron las divisiones que atraviesa su partido
 FUENTE1|La Nacion
-NOTICIA2|Dirigentes políticos publicaron sentidos mensajes por la muerte de Luis Landriscina: “Nos hi...
-DETALLE2|Desde el gobernador de Chaco a dirigentes del peronismo y el PRO, todos destacaron la sabiduría popular y los “consejos” del artista; también hubo mensajes desde Uruguay
+NOTICIA2|El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y las perlita...
+DETALLE2|Este sábado la cantante y el futbolista tendrán su boda de ensueño en el Dok Haras de Exaltación de la Cruz frente a sus familiares y amigos
 FUENTE2|La Nacion
-NOTICIA3|El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y las perlita...
-DETALLE3|Este sábado la cantante y el futbolista tendrán su boda de ensueño en el Dok Haras de Exaltación de la Cruz frente a sus familiares y amigos
+NOTICIA3|Choque quíntuple de camiones en Pehuajó: al menos un muerto y cinco heridos
+DETALLE3|El siniestro ocurrió a la altura del kilómetro 361 de la Ruta Nacional Nº 5, que permanece cortada
 FUENTE3|La Nacion
-NOTICIA4|El Gobierno investiga los explosivos contra YPF y Parques Nacionales: intenta determinar el ...
-DETALLE4|Trabajan áreas de inteligencia y antiterrorismo que dependen de la Casa Rosada; en tanto, hay una causa judicial que llevan el juez Lijo y el fiscal Pollicita, con ayuda de la Policía de la Ciudad
+NOTICIA4|El narco más buscado. Detuvieron en el barrio de Almagro a Matías Gazzani, líder de la banda...
+DETALLE4|Estuvo dos años prófugo, había desplazado a Los Monos y se quedó con la barra de Rosario Central; está acusado de comandar una estructura que traía cocaína en avionetas desde Bolivia y de lavado de dinero
 FUENTE4|La Nacion
 NOTICIA5|Con dos goles polémicos, Deportivo Madryn le ganó la final a Colón y ascendió a la máxima ca...
 DETALLE5|El Aurinegro venció 3-2 al Sabalero, en el estadio Sastre, donde se transformó en el primer elenco patagónico en subir a la elite.
 FUENTE5|La Nacion
-NOTICIA6|El impactante look de Stefi Roitman para el casamiento de Tini Stoessel y Rodrigo De Paul
-DETALLE6|Entre videos compartidos junto a Ricky Montaner y la llegada de amigas como Lele Pons, la actriz apostó por un diseño luminoso con espalda descubierta para el casamiento del año
+NOTICIA6|River vs. Belgrano, EN VIVO, por el Trofeo de Campeones: el minuto a minuto del partido
+DETALLE6|Millonarios y piratas se enfrentan en el estadio Kempes por una copa en el último partido de la temporada del fútbol nacional
 FUENTE6|La Nacion
-NOTICIA7|Choque quíntuple de camiones en Pehuajó: al menos un muerto y cinco heridos
-DETALLE7|El siniestro ocurrió a la altura del kilómetro 361 de la Ruta Nacional Nº 5, que permanece cortada
-FUENTE7|La Nacion
-NOTICIA8|A qué hora es la despedida de Tevez
-DETALLE8|‘Carlitos’ tendrá su último baile este domingo en la Bombonera; hay varios invitados de renombre confirmados, entre los que sobresale Lionel Messi
+NOTICIA7|Tensión en Israel: al menos 29 policías heridos y más de 20 detenidos durante las protestas ...
+DETALLE7|Los choques se produjeron cuando las fuerzas policiales intervinieron para dispersar a cientos de manifestantes que trataban de bloquear una de las principales autopistas de Tel Aviv
+FUENTE7|Infobae Mundo
+NOTICIA8|Los mejores memes y reacciones de los usuarios en la previa de la boda de Tini Stoessel y Ro...
+DETALLE8|Mientras crece la expectativa por la celebración en El Dok Haras bajo estricto hermetismo, las redes sociales hicieron su propia fiesta con chistes, comparaciones de cuento de hadas y guiños mundialistas
 FUENTE8|La Nacion
-NOTICIA9|Tensión en Israel: al menos seis policías resultaron heridos durante las protestas contra el...
-DETALLE9|Los choques se produjeron cuando las fuerzas policiales intervinieron para dispersar a cientos de manifestantes que trataban de bloquear una de las principales autopistas de Tel Aviv
-FUENTE9|Infobae Mundo
-NOTICIA10|Avengers: Doomsday, entre un rodaje caótico, las presiones de las estrellas y las dudas sobr...
-DETALLE10|Mientras sigue pulverizando récords y en la Argentina fue vista este viernes por 9 de cada 10 personas en los cines, revelan que la película se filmó casi sin guion y que algunas figuras reclamando más tiempo en pantalla
+NOTICIA9|Operativo De Sol a Sol: desplegarán a 30.000 policías en los municipios turísticos de Buenos...
+DETALLE9|Presentaron en Necochea el despliegue especial de seguridad para la temporada de verano
+FUENTE9|La Nacion
+NOTICIA10|Dirigentes políticos publicaron sentidos mensajes por la muerte de Luis Landriscina: “Nos hi...
+DETALLE10|Desde el gobernador de Chaco a dirigentes del peronismo y el PRO, todos destacaron la sabiduría popular y los “consejos” del artista; también hubo mensajes desde Uruguay
 FUENTE10|La Nacion
-NOTICIA11|El impactante doble noqueo en una velada de boxeo en Inglaterra: “No sé muy bien qué pasó”
-DETALLE11|Ashley Small venció a Tim Healy luego de que ambos cayeran a la lona tras recibir un golpe de puño en sus caras
+NOTICIA11|Filtraron la primera foto del castillo de Tini Stoessel para su casamiento con De Paul
+DETALLE11|En medio del hermetismo, uno de los músicos de la celebración del año sorprendió al publicar dos imágenes sobre la temática elegida por los novios
 FUENTE11|La Nacion
-NOTICIA12|Condenaron al joven argentino que propagaba ideas de odio tras ser reclutado por el Estado I...
-DETALLE12|David Nazareno Ávila alentaba con sus mensajes la preparación de atentados y anticipaba que era capaz de cometer una masacre en la Argentina
-FUENTE12|La Nacion
-NOTICIA13|Regalos de Navidad
-DETALLE13|El feminismo ha protagonizado la revolución social más profunda de todos los tiempos.
+NOTICIA12|J.D. Vance afronta protestas y abucheos en un foro de jóvenes conservadores en EE.UU.
+DETALLE12|El vicepresidente estadounidense J.D. Vance enfrentó protestas durante un foro conservador en Arizona, desafiando a los manifestantes a expresar sus ideas.Los medios destacan su participación como un ensayo para una posible candidatura presidencial, en medio de críticas a las intervenciones extranjeras.
+FUENTE12|Clarin
+NOTICIA13|Monja, revolucionaria y maestra de Hitchcock
+DETALLE13|Menuda y muy simpática, Corita trató siempre de fusionar sus dos pasiones. Así terminó al frente del Departamento de Arte del Inmaculate Heart College.
 FUENTE13|Clarin
-NOTICIA14|Qué hizo Cami Homs a horas del casamiento de su ex, Rodrigo de Paul, con Tini Stoessel
-DETALLE14|La modelo mostró días de playa y una salida nocturna en José Ignacio mientras en Buenos Aires se lleva a cabo la fiesta que reúne a más de 300 invitados y cuenta con la presencia de sus dos hijos mayores
+NOTICIA14|El Gobierno investiga los explosivos contra YPF y Parques Nacionales: intenta determinar el ...
+DETALLE14|Trabajan áreas de inteligencia y antiterrorismo que dependen de la Casa Rosada; en tanto, hay una causa judicial que llevan el juez Lijo y el fiscal Pollicita, con ayuda de la Policía de la Ciudad
 FUENTE14|La Nacion
-NOTICIA15|Los fanfarrones de siempre
-DETALLE15|Todo sería muy distinto si nuestros gobernantes fueran un poquito más humildes en lugar de presentarse como campeones del mundo mundial.
+NOTICIA15|EE.UU. deportará a más de 4.000 somalíes tras quitarles su estatus de refugiados
+DETALLE15|La Casa Blanca anunció la deportación de más de 4.000 somalíes, al considerar que su permanencia representa un "riesgo" para la seguridad nacional.Trump y Rubio impulsan la medida, citando el terrorismo en Somalia y acusaciones de fraude en programas financiados por contribuyentes.
 FUENTE15|Clarin
-NOTICIA16|Daniel López Rosetti explica cuáles son los aportes del movimiento al bienestar físico y mental
-DETALLE16|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
-FUENTE16|La Nacion
-NOTICIA17|“Veíamos destellos azules”: Christina Koch recuerda una de las experiencias que más la sorpr...
-DETALLE17|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
-FUENTE17|La Nacion
-NOTICIA18|Las claves para entender cómo se miden las variables económicas
-DETALLE18|Los indicadores económicos mencionados comúnmente plantean serios desafíos conceptuales y de estimación
+NOTICIA16|La paradoja del modelo: en la cordillera hay más actividad, pero también mayor desocupación
+DETALLE16|El desempleo en Neuquén pasó de 3,3% a 5,4% en un año. Llega más gente a vivir que aún no compensa las subas que se registran en lugares como el GBA o Ushuaia.Opinan tres expertos: Nicolás Gadano, Rafael Rofman y Fabio Quetglas.
+FUENTE16|Clarin
+NOTICIA17|Ricardo Lorenzetti: "Ningún exceso de poder es bueno, ni siquiera el nuestro en la Corte"
+DETALLE17|Cara a cara con Clarín, el ministro de la Corte advirtió que "estamos asistiendo a una enorme desconexión de las instituciones con la sociedad, y eso es peligroso".Aunque cree que "el conflicto forma parte de la vida institucional y no hay que asustarse", advirtió por la pérdida de independencia de los jueces en tod...
+FUENTE17|Clarin
+NOTICIA18|El impactante look de Stefi Roitman para el casamiento de Tini Stoessel y Rodrigo De Paul
+DETALLE18|Entre videos compartidos junto a Ricky Montaner y la llegada de amigas como Lele Pons, la actriz apostó por un diseño luminoso con espalda descubierta para el casamiento del año
 FUENTE18|La Nacion
-NOTICIA19|El régimen de Irán advirtió a EEUU sobre el peligro de una nueva guerra: “La vida de sus hij...
-DETALLE19|El jefe de las Fuerzas Armadas señaló que un nuevo choque armado pondría en serio peligro a los soldados norteamericanos ante el estancamiento diplomático en las negociaciones de paz del Golfo
-FUENTE19|Infobae Mundo
-NOTICIA20|Mapa de las PASO: qué gobernadores las eliminan y cuáles aún dudan
-DETALLE20|Tras la aprobación de la reforma electoral en el Diputados esta semana, las provincias deben resolver cómo elegirán a sus candidatos en 2027.Qué distritos mantendrán el sistema y dónde sigue abierta la discusión.
-FUENTE20|Clarin
+NOTICIA19|Construyó una cadena de cafeterías en Europa y África y después empezó de nuevo en Nueva Yor...
+DETALLE19|La guerra en Ucrania lo obligó a dejar su país. En Manhattan, tuvo que invertir alrededor de US$250.000 para poner en marcha su primera cafetería.
+FUENTE19|Clarin
+NOTICIA20|A qué hora es la despedida de Tevez
+DETALLE20|‘Carlitos’ tendrá su último baile este domingo en la Bombonera; hay varios invitados de renombre confirmados, entre los que sobresale Lionel Messi
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
