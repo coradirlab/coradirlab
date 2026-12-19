@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.1 C - Parcialmente nublado - Viento 26 km/h NO
-ACTUALIZADO|2026-12-19 05:23:58
+CLIMA|15.1 C - Parcialmente nublado - Viento 27.9 km/h NO
+ACTUALIZADO|2026-12-19 06:00:37
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Del caballo al empedrado: Julián Centeya y el eco de un gaucho animado
-DETALLE1|El criollismo rural y el arrabal tanguero se unieron en figuras como las del popular poeta del lunfardo
+NOTICIA1|Por primera vez, la región pampeana no se divorcia de sus intereses
+DETALLE1|La aprobación de la ley de biocombustibles, con la fuerte intervención de los gobernadores de Córdoba, Santa Fe y Entre Ríos, marca un cambio de tendencia en el interés político en relación con el agro
 FUENTE1|La Nacion
-NOTICIA2|Francia moviliza 70.000 agentes y unidades de elite para afrontar nuevas protestas antes de ...
-DETALLE2|Según el ministro de Interior francés, Laurent Nuñez, el tono de los llamamientos a la movilización a nivel nacional “es extremadamente violento”, con consignas que invitan a una festividad "gratuita" ante la posible ola de saqueos y hechos delictivos
-FUENTE2|Infobae Mundo
-NOTICIA3|Mercado pesado para el maíz de la campaña 2026/27
-DETALLE3|Entre la cosecha récord de los EE.UU. y la firmeza del dólar, las cotizaciones del cereal tuvieron un fuerte descenso
+NOTICIA2|Dónde colocar la estrella federal para atraer prosperidad en la Navidad 2026
+DETALLE2|Las guías de esta tradición china la ubican en el sector sudeste de la casa, que asocian con la riqueza; qué cuidados necesita la planta y por qué conviene alejarla de perros y gatos
+FUENTE2|La Nacion
+NOTICIA3|La soja y el otro lado de la moneda
+DETALLE3|En momentos en que se define la estrategia comercial de la campaña 2026/27, conviene tener en cuenta los factores que pueden influir para una eventual baja de precios
 FUENTE3|La Nacion
-NOTICIA4|Fin de año: cómo hacer para cuidar las defensas y no enfermarnos tanto, pese al cansancio ac...
-DETALLE4|En LN+, Jorge Tartaglione advirtió sobre el impacto del estilo de vida en el sistema inmune, en especial en esta época; señaló que la clave para una mayor longevidad reside en la prevención y hábitos sostenibles
+NOTICIA4|Del caballo al empedrado: Julián Centeya y el eco de un gaucho animado
+DETALLE4|El criollismo rural y el arrabal tanguero se unieron en figuras como las del popular poeta del lunfardo
 FUENTE4|La Nacion
-NOTICIA5|Se viene un frente frío, muy activo, que traerá inestabilidad, tormentas intensas, granizo y...
-DETALLE5|El norte del Litoral concentrará las precipitaciones más abundantes este sábado, con acumulados que podrían superar los 100 milímetros; la situación genera preocupación por los elevados niveles de los ríos
-FUENTE5|La Nacion
-NOTICIA6|Dólar blue hoy: a cuánto cotiza este sábado 19 de diciembre
-DETALLE6|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
-FUENTE6|Clarin
-NOTICIA7|Cita del día de Séneca sobre la suerte: qué lugar ocupan la preparación y la oportunidad
-DETALLE7|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
-FUENTE7|La Nacion
-NOTICIA8|Conrado Estol advierte cuándo la ansiedad pasa a ser una señal de alerta y conviene hacer un...
-DETALLE8|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
-FUENTE8|La Nacion
-NOTICIA9|Carlos Tevez volvió a Fuerte Apache para jugar al fútbol con sus amigos, pero una multitud e...
-DETALLE9|A dos días de su despedida en la Bombonera, el ídolo xeneize regresó al barrio donde creció acompañado por estrellas mundiales; la expectativa, la devoción por el emblema y una noche que no terminó como esperaba
-FUENTE9|La Nacion
-NOTICIA10|Alejandro Kasuga revela la exigente cultura laboral de Japón: "Si tu jefe trabaja 80 horas, ...
-DETALLE10|El especialista en liderazgo empresarial reveló cómo las exigencias profesionales pueden condicionar la vida privada de los trabajadores.También explicó el verdadero significado del ikigai y su relación con la búsqueda del bienestar.
+NOTICIA5|Francia moviliza 70.000 agentes y unidades de elite para afrontar nuevas protestas antes de ...
+DETALLE5|Según el ministro de Interior francés, Laurent Nuñez, el tono de los llamamientos a la movilización a nivel nacional “es extremadamente violento”, con consignas que invitan a una festividad "gratuita" ante la posible ola de saqueos y hechos delictivos
+FUENTE5|Infobae Mundo
+NOTICIA6|Mercado pesado para el maíz de la campaña 2026/27
+DETALLE6|Entre la cosecha récord de los EE.UU. y la firmeza del dólar, las cotizaciones del cereal tuvieron un fuerte descenso
+FUENTE6|La Nacion
+NOTICIA7|Fue madre adolescente, vendía hipotecas y convirtió las recetas de su abuela en un negocio d...
+DETALLE7|Durante años trabajó vendiendo hipotecas y regalaba postres caseros a sus clientes.Cuando aquel sector se derrumbó, las recetas de su abuela terminaron convirtiéndose en su nueva profesión.
+FUENTE7|Clarin
+NOTICIA8|El campo cordobés que transformó su producción con el riego
+DETALLE8|El Espinillo sumó 18 equipos de riego que le permitieron diversificar sus cultivos y reducir la incertidumbre productiva. Lo hicieron de la mano de una firma con 30 años en Argentina que apuesta a la recuperación del financiamiento y a la demanda de tecnología.
+FUENTE8|Clarin
+NOTICIA9|Pedrito Sánchez, chef de Bagá, y el milagro de su pequeño restaurante con estrella Michelin:...
+DETALLE9|Ocho comensales por servicio, 45 metros cuadrados y una estrella Michelin.Su casa de Jaén recibe reservas desde el otro lado del planeta.
+FUENTE9|Clarin
+NOTICIA10|Trump dice que se reunirá con Kim Jong Un el "próximo año"
+DETALLE10|Trump planea reunirse con el líder norcoreano el próximo año, destacando su buena relación. La reunión aún no tiene sede definida.Durante el encuentro con el presidente surcoreano, Trump reiteró su intención de reducir la presencia militar en Corea del Sur.
 FUENTE10|Clarin
-NOTICIA11|Recorría Sudamérica y su sueño era llegar hasta Ushuaia en moto, pero se la robaron en La Pl...
-DETALLE11|David Saavedra tiene 34 años, es colombiano y ya había atravesado Ecuador, Perú, Bolivia y Paraguay. Salió desde Bogotá hace tres meses y el miércoles se la robaron en la capital de la Provincia. Ahora ofrece recompensa para poder recuperar su Honda XRE 300 y así, cumplir con su sueño.
-FUENTE11|Clarin
-NOTICIA12|Un hombre de EE.UU. se salvó gracias a un trasplante de corazón y se emocionó al conocer a l...
-DETALLE12|“Es realmente especial poder conocer al receptor del trasplante de corazón y escuchar los latidos en su pecho”, dijo el padre del donante.
-FUENTE12|Clarin
-NOTICIA13|El juez Lijo resolvió que Adorni deje de ser investigado por corrupción y envió su caso al f...
-DETALLE13|El magistrado firmó el pase a la Justicia en lo Penal Económico, como había pedido el fiscal Gerardo Pollicita; el exfuncionario será ahora investigado por evasión fiscal
-FUENTE13|La Nacion
-NOTICIA14|Qué se sabe de… El cumpleaños de Taylor Swift, el especial encuentro de la hija de Monica Be...
-DETALLE14|Cara Delevigne, Karlie Kloss y Sabrina Carpenter se sumaron a los festejos de la cantante estadounidense
-FUENTE14|La Nacion
-NOTICIA15|Pilar Sordo explica por qué la incomodidad de dejar la zona de confort puede llevar al creci...
-DETALLE15|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
-FUENTE15|La Nacion
-NOTICIA16|Donald Trump aseguró que en los próximos dos años “pasará algo muy dramático y positivo” en ...
-DETALLE16|Las palabras del mandatario norteamericano se dieron en medio de crecientes especulaciones sobre una posible acción militar estadounidense contra el gobierno de la isla
-FUENTE16|La Nacion
-NOTICIA17|El otro rating: los impresionantes números de Párense de manos
-DETALLE17|La transmisión fue seguida por más de 600.000 espectadores sólo por la red social Kick
+NOTICIA11|Fin de año: cómo hacer para cuidar las defensas y no enfermarnos tanto, pese al cansancio ac...
+DETALLE11|En LN+, Jorge Tartaglione advirtió sobre el impacto del estilo de vida en el sistema inmune, en especial en esta época; señaló que la clave para una mayor longevidad reside en la prevención y hábitos sostenibles
+FUENTE11|La Nacion
+NOTICIA12|Se viene un frente frío, muy activo, que traerá inestabilidad, tormentas intensas, granizo y...
+DETALLE12|El norte del Litoral concentrará las precipitaciones más abundantes este sábado, con acumulados que podrían superar los 100 milímetros; la situación genera preocupación por los elevados niveles de los ríos
+FUENTE12|La Nacion
+NOTICIA13|Entra en vigor el 1 de enero: en 16 estados aumentará el salario mínimo y confirman cuánto c...
+DETALLE13|Michigan tendrá el mayor incremento, mientras que Washington conservará el salario más alto del país.A nivel federal, se mantiene el mismo valor desde 2009.
+FUENTE13|Clarin
+NOTICIA14|Susanna Griso, 57 años, presentadora española, cuenta por qué lleva 20 años haciendo pilates...
+DETALLE14|La periodista española comenzó a practicar esta disciplina 15 días después de dar a luz a su hijo y desde entonces la mantiene en su rutina.Combina las clases semanales con entrenamiento de fuerza, running y paseos diarios con sus perros.
+FUENTE14|Clarin
+NOTICIA15|EEUU prepara una posible operación militar en Cuba, según CNN
+DETALLE15|EE.UU. prepara una posible acción militar en Cuba, liderada por altos mandos, aunque los objetivos y tiempos aún son inciertos. Las fuerzas especiales podrían ser clave, mientras se evalúa el uso de bases en Florida y el Caribe para operaciones rápidas.
+FUENTE15|Clarin
+NOTICIA16|Dólar blue hoy: a cuánto cotiza este sábado 19 de diciembre
+DETALLE16|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
+FUENTE16|Clarin
+NOTICIA17|Cita del día de Séneca sobre la suerte: qué lugar ocupan la preparación y la oportunidad
+DETALLE17|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
 FUENTE17|La Nacion
-NOTICIA18|Los Kings vencen 123-112 a los Pelicans con 22 puntos y 18 rebotes de Sabonis
-DETALLE18|Domantas Sabonis brilló con 22 puntos y 18 rebotes, guiando al conjunto californiano a superar a su rival con marcador de 123-112.Zion Williamson destacó con 20 unidades, pero su equipo no pudo revertir la ventaja obtenida por el conjunto visitante desde el tercer cuarto.
-FUENTE18|Clarin
-NOTICIA19|Alemania y otros siete países pidieron evitar una nueva escalada en Medio Oriente y garantiz...
-DETALLE19|La declaración del grupo E4+R4 expresó preocupación por la crisis regional, respaldó los contactos diplomáticos para impedir que se amplíe el conflicto y destacó la necesidad de seguridad en el corredor estratégico clave para el comercio internacional
-FUENTE19|Infobae Mundo
-NOTICIA20|El uruguayo Laborda le da el título de la MLS a Vancouver Whitecaps y Thomas Müller celebra ...
-DETALLE20|El equipo de Canadá se tomó revancha del año pasado y se coronó campeón de la liga norteamericana tras derrotar en la final a New England Revolution por 1-0. El alemán, que durante muchos años fue la Bestia Negra de la Pulga, jugó su segunda final consecutiva y revirtió la derrota del año pasado contra Inter Miami.
+NOTICIA18|Conrado Estol advierte cuándo la ansiedad pasa a ser una señal de alerta y conviene hacer un...
+DETALLE18|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
+FUENTE18|La Nacion
+NOTICIA19|Carlos Tevez volvió a Fuerte Apache para jugar al fútbol con sus amigos, pero una multitud e...
+DETALLE19|A dos días de su despedida en la Bombonera, el ídolo xeneize regresó al barrio donde creció acompañado por estrellas mundiales; la expectativa, la devoción por el emblema y una noche que no terminó como esperaba
+FUENTE19|La Nacion
+NOTICIA20|Alejandro Kasuga revela la exigente cultura laboral de Japón: "Si tu jefe trabaja 80 horas, ...
+DETALLE20|El especialista en liderazgo empresarial reveló cómo las exigencias profesionales pueden condicionar la vida privada de los trabajadores.También explicó el verdadero significado del ikigai y su relación con la búsqueda del bienestar.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
