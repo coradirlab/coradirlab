@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
-CLIMA|16 C - Parcialmente nublado - Viento 18.9 km/h NO
-ACTUALIZADO|2026-12-19 01:23:56
+CLIMA|15.7 C - Parcialmente nublado - Viento 15.9 km/h NO
+ACTUALIZADO|2026-12-19 02:01:15
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|El rincón que parece estar de más puede ser el mejor del jardín
@@ -12,56 +12,56 @@ FUENTE2|La Nacion
 NOTICIA3|Cómo transformar la mesa de las fiestas con flores comestibles
 DETALLE3|Para inspirarnos y darle un toque diferente a nuestro menú navideño, Paula Méndez Carreras nos comparte dos deliciosas recetas
 FUENTE3|La Nacion
-NOTICIA4|Rating: cuánto midió la gala de eliminación de Masterchef Junior
-DETALLE4|El reality de Telefe fue seguido por más de 410.000 televidentes, según la medidora Ibope, solo en AMBA
-FUENTE4|La Nacion
-NOTICIA5|Mirtha Legrand: la grabación de su última mesaza del año, entre figuras, emoción y una invit...
-DETALLE5|A poco más de dos meses de cumplir 100 años, la diva volvió a ponerse al frente de su histórico ciclo con una emisión que promete ser inolvidable; Susana Giménez, su familia y grandes figuras del espectáculo, entre los protagonistas de la velada que se verá el lunes próximo por el trece
-FUENTE5|La Nacion
-NOTICIA6|Los 40 de Wanda Nara: las sorpresas de la noche, los grandes ausentes y el look de los invit...
-DETALLE6|La conductora celebró el cambio de década con una megafiesta en el Palacio Sans Souci
-FUENTE6|La Nacion
-NOTICIA7|Reseña: “Podría morirme ahora”, de Liliana Escliar
-DETALLE7|El humor como trinchera frente al derrumbe
+NOTICIA4|Trump dice que se reunirá con Kim en 2027 y amenaza con retirar soldados de EEUU de Corea de...
+DETALLE4|Trump amenaza con retirar tropas de Corea del Sur si no se mejora el comercio y se reducen costos militares. Se planea reunión con líder norcoreano.El mandatario surcoreano destaca el compromiso de su país con la defensa nacional. La alianza con Seúl es crucial para la estabilidad regional.
+FUENTE4|Clarin
+NOTICIA5|Los Raptors vencen 115-112 a los Warriors con 30 puntos de Immanuel Quickley
+DETALLE5|Toronto rompe una racha negativa al vencer 115-112 a Golden State, con Barrett anotando la canasta decisiva. Quickley lideró con 30 puntos.Curry regresó tras una lesión, superó a Olajuwon y DeRozan en la lista de anotadores históricos, pero los Warriors sufrieron su tercera derrota seguida.
+FUENTE5|Clarin
+NOTICIA6|Jalen Suggs anota récord personal de 45 puntos y Magic vence a Nets por 101-97
+DETALLE6|El conjunto de Orlando venció a Brooklyn 101-97, con una actuación estelar de su base, quien anotó 45 puntos y definió el encuentro.El equipo visitante sigue en racha, logrando su sexta victoria consecutiva fuera de casa, mientras que los locales sufren su tercera derrota reciente.
+FUENTE6|Clarin
+NOTICIA7|Rating: cuánto midió la gala de eliminación de Masterchef Junior
+DETALLE7|El reality de Telefe fue seguido por más de 410.000 televidentes, según la medidora Ibope, solo en AMBA
 FUENTE7|La Nacion
-NOTICIA8|Joyas escondidas: 4 restaurantes en museos que vale la pena descubrir
-DETALLE8|Palacios, bibliotecas y salas de arte alojan cocinas con equipo, carta y público propios
-FUENTE8|La Nacion
-NOTICIA9|Un chef de renombre, un menú de $240.000 y una propuesta inédita: así es el nuevo omakase cr...
-DETALLE9|Después de años al frente de Chila, Pedro Bargero vuelve a una cocina con firma propia. En una barra de apenas 18 cubiertos, sin carta, propone un recorrido por los productos argentinos a través de un menú de pasos inspirado en el formato japonés.
+NOTICIA8|La “ruptura” del Mercosur favorece la integración en el mundo de Brasil y la Argentina
+DETALLE8|Surgida en los ‘90, la alianza encabezada por Brasil y Argentina es hoy profundamente anacrónica.
+FUENTE8|Clarin
+NOTICIA9|Mirtha Legrand: la grabación de su última mesaza del año, entre figuras, emoción y una invit...
+DETALLE9|A poco más de dos meses de cumplir 100 años, la diva volvió a ponerse al frente de su histórico ciclo con una emisión que promete ser inolvidable; Susana Giménez, su familia y grandes figuras del espectáculo, entre los protagonistas de la velada que se verá el lunes próximo por el trece
 FUENTE9|La Nacion
-NOTICIA10|De drama a la comedia, la montaña rusa en la que Milei se desliza hacia la reelección
-DETALLE10|
+NOTICIA10|Los 40 de Wanda Nara: las sorpresas de la noche, los grandes ausentes y el look de los invit...
+DETALLE10|La conductora celebró el cambio de década con una megafiesta en el Palacio Sans Souci
 FUENTE10|La Nacion
-NOTICIA11|Reseña: “En tus brazos morir”, de Guillermo Orsi
-DETALLE11|Un policial trepidante y esperpéntico
-FUENTE11|La Nacion
-NOTICIA12|Reseña: “Saber de memoria”, de Diego Tatián
-DETALLE12|Transmitir el amor por la lectura
-FUENTE12|La Nacion
-NOTICIA13|Reseña: Cuando seas feliz, golpea tú primero
-DETALLE13|Una dura historia de inmigración
+NOTICIA11|Tatum anota 35 y Celtics logran récord de la campaña con 28 triples para apalear 144-129 a Jazz
+DETALLE11|El conjunto de Boston logró su octava victoria consecutiva al superar a Utah con una destacada actuación de Jayson Tatum, quien sumó 35 puntos.Los locales alcanzaron su mejor marca de triples en la temporada, aunque no lograron igualar el récord de la liga debido a un bajón al final.
+FUENTE11|Clarin
+NOTICIA12|Un fallo parcial del radar obliga a restringir los vuelos hacia Los Ángeles
+DETALLE12|La FAA suspendió vuelos hacia Los Ángeles por una falla en el radar del sur de California, limitando llegadas pero sin cerrar la terminal.El problema técnico causó retrasos menores y activó un programa de gestión del tráfico aéreo, sin detalles sobre el origen de la falla.
+FUENTE12|Clarin
+NOTICIA13|Reseña: “Podría morirme ahora”, de Liliana Escliar
+DETALLE13|El humor como trinchera frente al derrumbe
 FUENTE13|La Nacion
-NOTICIA14|Formosa: la democracia no admite fronteras interiores
-DETALLE14|Ninguna provincia ni ningún mandatario tiene piedra libre para cercenar los derechos de elegir y de opinar con libertad
+NOTICIA14|Joyas escondidas: 4 restaurantes en museos que vale la pena descubrir
+DETALLE14|Palacios, bibliotecas y salas de arte alojan cocinas con equipo, carta y público propios
 FUENTE14|La Nacion
-NOTICIA15|A 25 años de la crisis de 2001. Liliana De Riz: “Corrido el velo de la convertibilidad, la i...
-DETALLE15|La crisis no encontró actores capaces de darle otra resolución que la catástrofe, dice la socióloga y analista política
+NOTICIA15|Un chef de renombre, un menú de $240.000 y una propuesta inédita: así es el nuevo omakase cr...
+DETALLE15|Después de años al frente de Chila, Pedro Bargero vuelve a una cocina con firma propia. En una barra de apenas 18 cubiertos, sin carta, propone un recorrido por los productos argentinos a través de un menú de pasos inspirado en el formato japonés.
 FUENTE15|La Nacion
-NOTICIA16|A 25 años de la crisis de 2001. Vicente Palermo: “De la Rúa decidió no decidir y la consecue...
-DETALLE16|El entonces presidente fue aconsejado a dejar la convertibilidad, pero no hay evidencia de que haya considerado la propuesta, dice el politólogo
+NOTICIA16|De drama a la comedia, la montaña rusa en la que Milei se desliza hacia la reelección
+DETALLE16|
 FUENTE16|La Nacion
-NOTICIA17|El fin de una era de agravios
-DETALLE17|Parecen soplar vientos de cambio en torno a una etapa difícil, agresiva; la nota preocupante es que las “condiciones materiales” de nuestra vida política siguen resultando alarmantes
+NOTICIA17|Reseña: “En tus brazos morir”, de Guillermo Orsi
+DETALLE17|Un policial trepidante y esperpéntico
 FUENTE17|La Nacion
-NOTICIA18|A 25 años de la crisis de 2001. Marcos Novaro: “La salida del pozo desembocó en una restaura...
-DETALLE18|Con el apoyo de Alfonsín, el gobierno de Duhalde logró enderezar la economía, dice el politólogo; después llegaron los Kirchner
+NOTICIA18|Reseña: “Saber de memoria”, de Diego Tatián
+DETALLE18|Transmitir el amor por la lectura
 FUENTE18|La Nacion
-NOTICIA19|25 años de la crisis de 2001. El recuerdo íntimo de una niña que vio cómo su madre se derrum...
-DETALLE19|
+NOTICIA19|Reseña: Cuando seas feliz, golpea tú primero
+DETALLE19|Una dura historia de inmigración
 FUENTE19|La Nacion
-NOTICIA20|Mara Malibrán: “Los hombres tienen que ser aliados del feminismo”
-DETALLE20|La periodista y escritora española acaba de publicar un libro donde rescata el papel central de las mujeres en sociedades primitivas y en el que investiga el momento histórico en que los hombres pasan a detentar el poder
+NOTICIA20|A 25 años de la crisis de 2001. Liliana De Riz: “Corrido el velo de la convertibilidad, la i...
+DETALLE20|La crisis no encontró actores capaces de darle otra resolución que la catástrofe, dice la socióloga y analista política
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
