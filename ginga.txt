@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
-CLIMA|15.7 C - Parcialmente nublado - Viento 16.7 km/h NO
-ACTUALIZADO|2026-12-19 03:11:25
+CLIMA|15.5 C - Parcialmente nublado - Viento 19.6 km/h NO
+ACTUALIZADO|2026-12-19 03:59:31
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|El juez Lijo resolvió que Adorni deje de ser investigado por corrupción y envió su caso al f...
@@ -18,50 +18,50 @@ FUENTE4|La Nacion
 NOTICIA5|El otro rating: los impresionantes números de Párense de manos
 DETALLE5|La transmisión fue seguida por más de 600.000 espectadores sólo por la red social Kick
 FUENTE5|La Nacion
-NOTICIA6|Alemania y otros siete países pidieron evitar una nueva escalada en Medio Oriente y garantiz...
-DETALLE6|La declaración del grupo E4+R4 expresó preocupación por la crisis regional, respaldó los contactos diplomáticos para impedir que se amplíe el conflicto y destacó la necesidad de seguridad en el corredor estratégico clave para el comercio internacional
-FUENTE6|Infobae Mundo
-NOTICIA7|La nueva cárcel de Marcos Paz, por dentro: modernidad, aire acondicionado y la curiosa queja...
-DETALLE7|LA NACION recorrió el flamante Complejo Penitenciario Federal VIII, que ofrece mejores condiciones edilicias para los reclusos en un predio amplio y rodeado de verde; sus familiares cuestionan la lejanía del nuevo destino en relación con el centenario penal de Villa Devoto, desde donde fueron trasladados los presos
-FUENTE7|La Nacion
-NOTICIA8|Gabriel Rolón y los momentos irrepetibles: por qué hay experiencias que solo pueden vivirse ...
-DETALLE8|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
-FUENTE8|La Nacion
-NOTICIA9|Joseph Pilates, creador del método que lleva su nombre, vinculaba la aparición de dolencias ...
-DETALLE9|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
-FUENTE9|La Nacion
-NOTICIA10|Eran mejores amigos, se convirtieron en socios y descubrieron el desafío de trabajar juntos:...
-DETALLE10|Javier Morales y Eric Vitorino se conocen desde la adolescencia y fundaron una empresa durante la pandemia. Tras seis años como socios, contaron cómo cambiaron sus vínculos personales y qué aprendieron sobre el manejo de los conflictos.
-FUENTE10|Clarin
-NOTICIA11|Devin Booker anota 34 y Suns vencen 119-113 a Bucks mermados para 3ra victoria seguida
-DETALLE11|Con 34 puntos, Booker lideró a Phoenix en su triunfo sobre Milwaukee, que sufrió su sexta derrota consecutiva sin sus principales anotadores. La salida temprana de Brooks y las ausencias clave en los Bucks marcaron el encuentro, destacando los 26 puntos de Bridges para los Suns.
-FUENTE11|Clarin
-NOTICIA12|"Hemos pasado años viviendo en diferentes ciudades para decidir a dónde mudarnos. Cada lugar...
-DETALLE12|Una pareja cuenta que está preparada para dar el salto, pero no encuentra el lugar perfecto.Cuál fue el rol de la familia "desparramada" por todo el país.
-FUENTE12|Clarin
-NOTICIA13|Suspender las PASO, otra ilusión
-DETALLE13|Con el paso de los días se sabrá si le conviene al gobierno haber suspendido un mecanismo que nació para beneficiar a quien gobierna y embromar a quien está en la oposición.
+NOTICIA6|Los Kings vencen 123-112 a los Pelicans con 22 puntos y 18 rebotes de Sabonis
+DETALLE6|Domantas Sabonis brilló con 22 puntos y 18 rebotes, guiando al conjunto californiano a superar a su rival con marcador de 123-112.Zion Williamson destacó con 20 unidades, pero su equipo no pudo revertir la ventaja obtenida por el conjunto visitante desde el tercer cuarto.
+FUENTE6|Clarin
+NOTICIA7|Alemania y otros siete países pidieron evitar una nueva escalada en Medio Oriente y garantiz...
+DETALLE7|La declaración del grupo E4+R4 expresó preocupación por la crisis regional, respaldó los contactos diplomáticos para impedir que se amplíe el conflicto y destacó la necesidad de seguridad en el corredor estratégico clave para el comercio internacional
+FUENTE7|Infobae Mundo
+NOTICIA8|El uruguayo Laborda le da el título de la MLS a Vancouver Whitecaps y Thomas Müller celebra ...
+DETALLE8|El equipo de Canadá se tomó revancha del año pasado y se coronó campeón de la liga norteamericana tras derrotar en la final a New England Revolution por 1-0. El alemán, que durante muchos años fue la Bestia Negra de la Pulga, jugó su segunda final consecutiva y revirtió la derrota del año pasado contra Inter Miami.
+FUENTE8|Clarin
+NOTICIA9|Los 24 puntos de Powell ayudan a Bulls a frenar a Wembanyama y Harper, 111-107
+DETALLE9|Norman Powell lidera a Chicago con 24 puntos en una ajustada victoria sobre San Antonio, cortando la racha de seis triunfos locales.Victor Wembanyama destaca con 28 puntos y 13 rebotes para los Spurs, que caen por primera vez desde finales de noviembre.
+FUENTE9|Clarin
+NOTICIA10|La nueva cárcel de Marcos Paz, por dentro: modernidad, aire acondicionado y la curiosa queja...
+DETALLE10|LA NACION recorrió el flamante Complejo Penitenciario Federal VIII, que ofrece mejores condiciones edilicias para los reclusos en un predio amplio y rodeado de verde; sus familiares cuestionan la lejanía del nuevo destino en relación con el centenario penal de Villa Devoto, desde donde fueron trasladados los presos
+FUENTE10|La Nacion
+NOTICIA11|Gabriel Rolón y los momentos irrepetibles: por qué hay experiencias que solo pueden vivirse ...
+DETALLE11|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+FUENTE11|La Nacion
+NOTICIA12|Joseph Pilates, creador del método que lleva su nombre, vinculaba la aparición de dolencias ...
+DETALLE12|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+FUENTE12|La Nacion
+NOTICIA13|Pistons cortan racha de 3 derrotas con triunfo 118-109 sobre Cavaliers
+DETALLE13|El conjunto de Detroit superó a su rival con una actuación destacada de Thompson, rompiendo una racha de derrotas y contando con un aporte uniforme del equipo.Cleveland, a pesar del liderazgo anotador de Mitchell, sigue en un periodo complicado, acumulando una serie de derrotas desde finales de noviembre.
 FUENTE13|Clarin
-NOTICIA14|Antetokounmpo anota 30 puntos y el Heat supera 117-106 a unos Clippers mermados
-DETALLE14|El conjunto de Miami remontó una desventaja inicial para superar a los de Los Ángeles 117-106, con destacada actuación de su jugador estrella.A pesar de las ausencias, el equipo local logró imponerse gracias al aporte de su banca y un sólido desempeño defensivo.
+NOTICIA14|Doncic y Reaves se combinan otra vez para 77 puntos en triunfo de Lakers 131-116 ante Timber...
+DETALLE14|Doncic lideró con 42 puntos y 11 asistencias la victoria de Los Ángeles sobre Minnesota, pese a su lesión en la pantorrilla.Reaves sumó 35 puntos para los angelinos, mientras Thybulle salió por lesión. Ball destacó en Minnesota con 28 puntos.
 FUENTE14|Clarin
-NOTICIA15|La concurrida grabación de la última mesaza de Mirtha Legrand: más de 120 invitados y la dis...
-DETALLE15|El especial que se emitirá el lunes por El Trece se registró este viernes en Villa Ortúzar. Entre un desfile de famosos por la alfombra roja y un importante despliegue de producción, la jornada se extendió hasta pasadas las 23.
+NOTICIA15|Sengun anota 25 puntos y da 7 asistencias en paliza de Rockets 131-104 a Grizzlies
+DETALLE15|Houston superó a Memphis con 25 puntos de Sengun y 22 de Smart, logrando una victoria contundente de 131-104, dominando desde el inicio.La defensa de los Rockets limitó a los Grizzlies, quienes fallaron 16 de sus primeros 17 tiros, y puso fin a su racha de tres victorias.
 FUENTE15|Clarin
-NOTICIA16|El rincón que parece estar de más puede ser el mejor del jardín
-DETALLE16|Con una buena estrategia de diseño, hasta los espacios más hostiles pueden convertirse en una oportunidad para sumar verde, textura y personalidad
-FUENTE16|La Nacion
-NOTICIA17|El truco de cultivo detrás de algunos agaves
-DETALLE17|Una maceta pequeña puede ayudar a conseguir ejemplares más compactos y con características bien marcadas
-FUENTE17|La Nacion
-NOTICIA18|Cómo transformar la mesa de las fiestas con flores comestibles
-DETALLE18|Para inspirarnos y darle un toque diferente a nuestro menú navideño, Paula Méndez Carreras nos comparte dos deliciosas recetas
-FUENTE18|La Nacion
-NOTICIA19|“Habrá una nueva forma de hacer marketing para los agentes de IA”
-DETALLE19|Franco Radavero, gerente general de Tiendanube y jurado de honor en los Premios PYME, analizó cuál será la próxima revolución del comercio electrónico.
+NOTICIA16|Eran mejores amigos, se convirtieron en socios y descubrieron el desafío de trabajar juntos:...
+DETALLE16|Javier Morales y Eric Vitorino se conocen desde la adolescencia y fundaron una empresa durante la pandemia. Tras seis años como socios, contaron cómo cambiaron sus vínculos personales y qué aprendieron sobre el manejo de los conflictos.
+FUENTE16|Clarin
+NOTICIA17|Devin Booker anota 34 y Suns vencen 119-113 a Bucks mermados para 3ra victoria seguida
+DETALLE17|Con 34 puntos, Booker lideró a Phoenix en su triunfo sobre Milwaukee, que sufrió su sexta derrota consecutiva sin sus principales anotadores. La salida temprana de Brooks y las ausencias clave en los Bucks marcaron el encuentro, destacando los 26 puntos de Bridges para los Suns.
+FUENTE17|Clarin
+NOTICIA18|"Hemos pasado años viviendo en diferentes ciudades para decidir a dónde mudarnos. Cada lugar...
+DETALLE18|Una pareja cuenta que está preparada para dar el salto, pero no encuentra el lugar perfecto.Cuál fue el rol de la familia "desparramada" por todo el país.
+FUENTE18|Clarin
+NOTICIA19|Suspender las PASO, otra ilusión
+DETALLE19|Con el paso de los días se sabrá si le conviene al gobierno haber suspendido un mecanismo que nació para beneficiar a quien gobierna y embromar a quien está en la oposición.
 FUENTE19|Clarin
-NOTICIA20|Trump dice que se reunirá con Kim en 2027 y amenaza con retirar soldados de EEUU de Corea de...
-DETALLE20|Trump amenaza con retirar tropas de Corea del Sur si no se mejora el comercio y se reducen costos militares. Se planea reunión con líder norcoreano.El mandatario surcoreano destaca el compromiso de su país con la defensa nacional. La alianza con Seúl es crucial para la estabilidad regional.
-FUENTE20|Clarin
+NOTICIA20|El rincón que parece estar de más puede ser el mejor del jardín
+DETALLE20|Con una buena estrategia de diseño, hasta los espacios más hostiles pueden convertirse en una oportunidad para sumar verde, textura y personalidad
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
