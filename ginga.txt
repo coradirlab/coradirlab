@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|22.4 C - Llovizna - Viento 24.8 km/h NO
-ACTUALIZADO|2026-12-19 18:05:38
+CLIMA|22.7 C - Parcialmente nublado - Viento 25.2 km/h NO
+ACTUALIZADO|2026-12-19 18:36:21
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Así es el lujoso camarín de Wanda Nara en Telefe: rosa, gigante y con doble baño
-DETALLE1|Paredes rosas, living con sillón de cuero, cocina propia, doble baño y un vestidor repleto de ropa, zapatos y accesorios; por qué lo comparan con el de Susana
+NOTICIA1|Eduardo Coudet, nuevo DT de Elche, de España: volverá a dirigir tras su mal paso por River
+DETALLE1|El contrato del Chacho es hasta junio de 2028; afronta así su tercera aventura en un club español, después de sus pasos por Celta de Vigo y Alavés
 FUENTE1|La Nacion
-NOTICIA2|Gabriel Rolón: qué papel tiene lo que nos falta en el deseo y cómo influye en nuestra conducta
-DETALLE2|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
+NOTICIA2|Deportivo Madryn vs. Colón, en vivo: el minuto a minuto de la final por el ascenso a Primera
+DETALLE2|Esta tarde protagonizan el desquite en Chubut; en caso de empate, habrá definición por penales
 FUENTE2|La Nacion
-NOTICIA3|Dormir a oscuras puede mejorar la calidad del sueño: cómo afecta al descanso la luz durante ...
-DETALLE3|En diálogo con LA NACION, Pablo Ferrero, neurólogo, detalló los aspectos clave para optimizar el descanso, desde la elección del equipamiento hasta los hábitos nocturnos necesarios
+NOTICIA3|River vs. Belgrano, EN VIVO, por el Trofeo de Campeones: el minuto a minuto del partido
+DETALLE3|Millonarios y piratas se enfrentan en el estadio Kempes por una copa en el último partido de la temporada del fútbol nacional
 FUENTE3|La Nacion
-NOTICIA4|Gustavo Álvarez, el entrenador elegido por la nueva conducción de Independiente
-DETALLE4|Fue campeón con Aldosivi de la B Nacional y con Huachipato en Chile; formó un gran equipo en la U de Chile y estuvo en Avellaneda la noche de la barbarie por la Copa Sudamericana; llega al Rojo, el club al que iba a ver de chico con su papá
+NOTICIA4|La Policía de la Ciudad festejó el décimo aniversario de su creación
+DETALLE4|La fuerza de seguridad porteña cuenta con 28.500 efectivos
 FUENTE4|La Nacion
-NOTICIA5|Deportivo Madryn vs. Colón, en vivo: el minuto a minuto de la final por el ascenso a Primera
-DETALLE5|Esta tarde protagonizan el desquite en Chubut; en caso de empate, habrá definición por penales
+NOTICIA5|Murió Luis Landriscina, el gran narrador oral de la Argentina
+DETALLE5|A los 91 años y en el día de su cumpleaños, su familia anunció su fallecimiento; además informaron que mañana será despedido en el Automóvil Club Argentino, de 10 a 17
 FUENTE5|La Nacion
-NOTICIA6|Cientos de detenidos en Francia en otro día de protestas violentas que mostró dos caras cont...
-DETALLE6|El Ministerio del Interior contabilizó 73.000 manifestantes en todo el país, la mitad que en noviembre; pese al fuerte despliegue policial, se registraron disturbios en varias ciudades y 662 arrestos
-FUENTE6|La Nacion
-NOTICIA7|Rumania acusa a Rusia por atacar tres buques mercantes en el mar Negro en una escalada de la...
-DETALLE7|El presidente rumano aseguró tener pruebas de que los drones eran de las fuerzas rusas, en otro episodio de la intimidación de Moscú a los países de la zona
-FUENTE7|La Nacion
-NOTICIA8|Disturbios y casi 400 detenidos en una nueva jornada de protestas en Francia en vísperas de ...
-DETALLE8|El despliegue de 70.000 agentes incluyó controles en estaciones y restricciones a los recorridos, mientras la policía dispersó grupos no autorizados con porras y gases lacrimógenos en varias ciudades del país
-FUENTE8|Infobae Mundo
-NOTICIA9|El modus operandi de agentes del ICE para aumentar las deportaciones que revelaron jueces al...
-DETALLE9|Agentes del ICE: jueces federales hallaron más de 40 veces datos falsos en registros o testimonios. Qué tácticas documentaron y qué responde el DHS.
-FUENTE9|La Nacion
+NOTICIA6|¿Estados Unidos prepara una operación militar contra Cuba? Crecen las especulaciones y las d...
+DETALLE6|La CNN cita fuentes que afirman que el tema se ha discutido en el máximo nivel. Pero sería parte de la presión. No hay aún despliegue naval en el área.
+FUENTE6|Clarin
+NOTICIA7|Comando Sur de EEUU reporta 3 sobrevivientes tras un ataque a presunta embarcación de narcot...
+DETALLE7|El Ejército de EE.UU. atacó una embarcación en el Pacífico, dejando tres sobrevivientes en una campaña contra el narcotráfico latinoamericano.Críticos cuestionan la legalidad de estos ataques, alegando ejecuciones extrajudiciales y su efectividad en reducir el tráfico de drogas.
+FUENTE7|Clarin
+NOTICIA8|Luis Landriscina: de la temprana muerte de su madre a los teatros y festivales que quedaron ...
+DETALLE8|Su consagración en el Festival de Cosquín en 1964 y el reconocimiento como cuentista que ganó con los años
+FUENTE8|La Nacion
+NOTICIA9|Alerta sanitaria en Santiago de Chile: 340 litros por segundo de metales disueltos cayeron h...
+DETALLE9|La falla ocurrió en la mina Los Bronces de Anglo American, en la comuna Lo Bernechea. La justicia ordenó la suspensión de las actividades de la empresa por 10 días.
+FUENTE9|Clarin
 NOTICIA10|El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y las perlita...
 DETALLE10|Este sábado la cantante y el futbolista tendrán su boda de ensueño en el Dok Haras de Exaltación de la Cruz frente a sus familiares y amigos
 FUENTE10|La Nacion
-NOTICIA11|Los 40 de Wanda Nara: las sorpresas de la noche, los grandes ausentes y el look de los invit...
-DETALLE11|La conductora celebró el cambio de década con una megafiesta en el Palacio Sans Souci
+NOTICIA11|El presidente de Cuba promete “el infierno en la Tierra para cualquier invasor” tras las ame...
+DETALLE11|El mandatario estadounidense había dicho que podría haber “cambios significativos” en la isla en los próximos dos años, luego de revelarse que el Pentágono estaría evaluando posibles operaciones militares
 FUENTE11|La Nacion
-NOTICIA12|Netanyahu llamó a sus seguidores a protestar contra el gobierno de Eisenkot "en todas partes...
-DETALLE12|El ex primer ministro israelí difundió un video ante miles de manifestantes en Tel Aviv, donde anunció que la disputa continuará en el Parlamento y pidió rechazar cualquier acto agresivo durante las movilizaciones
-FUENTE12|Infobae Mundo
-NOTICIA13|Según la psicología, las personas a las que les cuesta elegir no son indecisas, sino que est...
-DETALLE13|La investigación en toma de decisiones muestra que el bloqueo suele deberse a la intolerancia a la incertidumbre, la aversión a la pérdida y el peso del arrepentimiento anticipado
-FUENTE13|La Nacion
-NOTICIA14|La fractura de Occidente: el G20 debía reforzar el liderazgo de EE.UU., pero dejó al descubi...
-DETALLE14|La cumbre de Miami profundizó la distancia entre Washington y sus aliados europeos por la guerra en Ucrania, Rusia y el comercio; Brasil, México y Canadá también dieron señales de buscar un camino propio frente a la hegemonía de Trump
-FUENTE14|La Nacion
-NOTICIA15|Seguro de hogar antes de las vacaciones: qué cubre si entran a robar mientras no estás
-DETALLE15|Revisar las sumas aseguradas, las exclusiones, las condiciones de seguridad y los períodos máximos de desocupación permite conocer el alcance real de la protección contratada
+NOTICIA12|Gustavo Álvarez, el entrenador elegido por la nueva conducción de Independiente
+DETALLE12|Fue campeón con Aldosivi de la B Nacional y con Huachipato en Chile; formó un gran equipo en la U de Chile y estuvo en Avellaneda la noche de la barbarie por la Copa Sudamericana; llega al Rojo, el club al que iba a ver de chico con su papá
+FUENTE12|La Nacion
+NOTICIA13|La final entre Deportivo Madryn y Colón tardó apenas 37 segundos en quedar envuelta en una p...
+DETALLE13|Nazareno Solís abrió el marcador para el equipo patagónico tras un discutido contacto de Leonardo Marinucci sobre Facundo Castet.El árbitro Nazareno Arasa convalidó el gol y desde la cabina de Ezeiza no lo convocaron para revisar la jugada.
+FUENTE13|Clarin
+NOTICIA14|El fallo de la Cámara Federal decidirá si se investiga a todo el holding de Toviggino o si s...
+DETALLE14|La decisión determinará si Daniel Rafecas se focaliza en la mansión de Pilar y otros bienes en Buenos Aires o si extiende su causa al holding empresario del Tesorero de la AFA en Santiago del Estero.
+FUENTE14|Clarin
+NOTICIA15|River vs. Belgrano: por dónde se puede ver el partido por el Trofeo de Campeones
+DETALLE15|El encuentro entre el Millonario y el Pirata se disputa este sábado a las 19.30 en el estadio Mario Alberto Kempes, con arbitraje de Sebastián Zunino
 FUENTE15|La Nacion
-NOTICIA16|En qué canal pasan hoy River vs. Belgrano por el Trofeo de Campeones 2026
-DETALLE16|El encuentro entre el Millonario y el Pirata se disputa este sábado a las 19.30 en el estadio Mario Alberto Kempes, con arbitraje de Sebastián Zunino
-FUENTE16|La Nacion
-NOTICIA17|El Niño golpea a América del Sur con lluvias e inundaciones que dejan decenas de muertos y m...
-DETALLE17|Las autoridades paraguayas advirtieron que la situación en Asunción es “catastrófica”, mientras que en Ecuador y Perú continúan las búsquedas de desaparecidos tras los últimos aluviones
-FUENTE17|La Nacion
-NOTICIA18|Una gran tormenta amenaza los viajes antes de Navidad en el este de EEUU
-DETALLE18|Se pronostican intensas lluvias y nevadas en el este de EE.UU. antes de Navidad, afectando a millones de viajeros, advierten meteorólogos.El oeste del país ya enfrenta alertas invernales, con nevadas en zonas montañosas y riesgo de inundaciones costeras en el Pacífico.
+NOTICIA16|Quiniela de Santa Fe: resultado del sorteo de la Nocturna de hoy, sábado 19 de diciembre
+DETALLE16|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE16|Clarin
+NOTICIA17|Quiniela de Córdoba: resultado del sorteo de la Nocturna de hoy, sábado 19 de diciembre
+DETALLE17|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE17|Clarin
+NOTICIA18|Quiniela de la Provincia: resultado del sorteo de la Nocturna de hoy, sábado 19 de diciembre
+DETALLE18|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
 FUENTE18|Clarin
-NOTICIA19|El Leipzig de Demichelis bajó de la punta al Borussia Dortmund y sacudió la Bundesliga
-DETALLE19|El equipo del entrenador argentino se impuso por 2-0 con un doblete del francés Christopher Nkunku. La derrota del conjunto aurinegro, que terminó con nueve jugadores, dejó al Bayer Leverkusen como nuevo líder del campeonato alemán.
-FUENTE19|Clarin
-NOTICIA20|Gol de Nico Paz ante Milan: Como empató 1-1 y se mantiene como protagonista en la Serie A
-DETALLE20|El volante argentino tuvo un cruce con el arquero Maignan tras su tanto, por la reanudación del juego; festejo de Benjamín Domínguez en la goleada de Sassuolo
-FUENTE20|La Nacion
+NOTICIA19|Así es el lujoso camarín de Wanda Nara en Telefe: rosa, gigante y con doble baño
+DETALLE19|Paredes rosas, living con sillón de cuero, cocina propia, doble baño y un vestidor repleto de ropa, zapatos y accesorios; por qué lo comparan con el de Susana
+FUENTE19|La Nacion
+NOTICIA20|Crecer exige cambiar
+DETALLE20|Los recursos no garantizan el desarrollo: requieren estabilidad, capital humano, infraestructura e instituciones confiables.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
