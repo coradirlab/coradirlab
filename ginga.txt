@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.2 C - Despejado - Viento 21.5 km/h NO
-ACTUALIZADO|2026-12-18 22:41:11
+CLIMA|17.1 C - Despejado - Viento 23 km/h NO
+ACTUALIZADO|2026-12-18 23:01:13
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Sanciones a Olympique por incidentes y exceso de gastos: multa, puertas cerradas y descuento...
-DETALLE1|Disturbios que hirieron a 11 búlgaros y una masa salarial que no se redujo lo suficiente propiciaron castigos al club marsellés
+NOTICIA1|El precio que paga Milei por su fin de año feliz
+DETALLE1|Su política interna y externa quedó condicionada por la fragilidad de la economía; las alertas de Bullrich sobre la reelección, el papel del embajador Lamelas y el riesgo de subestimar al peronismo
 FUENTE1|La Nacion
-NOTICIA2|Cómo son los inviernos en Arizona y sus principales ciudades
-DETALLE2|Los inviernos en Arizona muestran fuertes contrastes entre regiones, desde frío en ciudades altas hasta climas más templados. Conoce cómo es la temporada en sus principales ciudades
+NOTICIA2|Un lujo de Camilo Ugo Carabelli para cerrar el año: el arte del contraataque con un tiro de ...
+DETALLE2|El argentino concretó un punto brillante en su victoria sobre Luciano Darderi
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, d...
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Elisa Carrió, exdiputada nacional: “Me parece bien que le saquen la tobillera a Cristina Kir...
+DETALLE3|La fundadora de la Coalición Cívica opinó sobre el fallo judicial que flexibilizó la prisión domiciliaria de la expresidenta y explicó: “Siempre quise justicia y que devuelvan el dinero”
 FUENTE3|La Nacion
-NOTICIA4|Elisa Carrió, exdiputada nacional: “Me parece bien que le saquen la tobillera a Cristina Kir...
-DETALLE4|La fundadora de Coalición Cívica opinó sobre el fallo judicial que flexibilizó la prisión domiciliaria de la expresidenta y explicó: “Siempre quise justicia y que devuelvan el dinero”
+NOTICIA4|Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, d...
+DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|El juez Lijo envió la causa contra Manuel Adorni a Penal Económico y ya no lo investigan por...
-DETALLE5|El magistrado federal aceptó el dictamen de Gerardo Pollicita tras descartar que el incremento patrimonial del exfuncionario se originara durante su paso por la gestión pública.El expediente continuará bajo la hipótesis de presunta evasión tributaria, una figura que podría resolverse mediante el pago de la deuda imp...
-FUENTE5|Clarin
-NOTICIA6|Horóscopo de hoy, sábado 19 de diciembre: las predicciones para la salud, el amor y el dinero
-DETALLE6|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
-FUENTE6|Clarin
-NOTICIA7|Horóscopo Piscis de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor y ...
-DETALLE7|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
+NOTICIA5|Sanciones a Olympique por incidentes y exceso de gastos: multa, puertas cerradas y descuento...
+DETALLE5|Disturbios que hirieron a 11 búlgaros y una masa salarial que no se redujo lo suficiente propiciaron castigos al club marsellés
+FUENTE5|La Nacion
+NOTICIA6|Cómo son los inviernos en Arizona y sus principales ciudades
+DETALLE6|Los inviernos en Arizona muestran fuertes contrastes entre regiones, desde frío en ciudades altas hasta climas más templados. Conoce cómo es la temporada en sus principales ciudades
+FUENTE6|La Nacion
+NOTICIA7|El juez Lijo envió la causa contra Manuel Adorni a Penal Económico y ya no lo investigan por...
+DETALLE7|El magistrado federal aceptó el dictamen de Gerardo Pollicita tras descartar que el incremento patrimonial del exfuncionario se originara durante su paso por la gestión pública.El expediente continuará bajo la hipótesis de presunta evasión tributaria, una figura que podría resolverse mediante el pago de la deuda imp...
 FUENTE7|Clarin
-NOTICIA8|Rubio determina que los refugiados somalíes sin residencia permanente pueden ser deportados ...
-DETALLE8|El jefe diplomático de EE.UU. considera que miles de refugiados somalíes podrían ser expulsados al no obtener residencia permanente. La medida busca mitigar riesgos de seguridad nacional, alegando que Somalia es un punto de partida para amenazas terroristas.
+NOTICIA8|Horóscopo de hoy, sábado 19 de diciembre: las predicciones para la salud, el amor y el dinero
+DETALLE8|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
 FUENTE8|Clarin
-NOTICIA9|Horóscopo Acuario de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor y...
-DETALLE9|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
+NOTICIA9|Horóscopo Piscis de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor y ...
+DETALLE9|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
 FUENTE9|Clarin
-NOTICIA10|Horóscopo Capricornio de hoy, 19 de diciembre de 2026: las predicciones para la salud, el am...
-DETALLE10|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
+NOTICIA10|Rubio determina que los refugiados somalíes sin residencia permanente pueden ser deportados ...
+DETALLE10|El jefe diplomático de EE.UU. considera que miles de refugiados somalíes podrían ser expulsados al no obtener residencia permanente. La medida busca mitigar riesgos de seguridad nacional, alegando que Somalia es un punto de partida para amenazas terroristas.
 FUENTE10|Clarin
-NOTICIA11|Horóscopo Escorpio de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor ...
-DETALLE11|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
+NOTICIA11|Horóscopo Acuario de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor y...
+DETALLE11|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
 FUENTE11|Clarin
-NOTICIA12|Horóscopo Sagitario de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor...
-DETALLE12|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
+NOTICIA12|Horóscopo Capricornio de hoy, 19 de diciembre de 2026: las predicciones para la salud, el am...
+DETALLE12|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
 FUENTE12|Clarin
-NOTICIA13|Horóscopo Libra de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor y e...
-DETALLE13|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de septiembre y el 23 de octubre en este día de la semana.
+NOTICIA13|Horóscopo Escorpio de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor ...
+DETALLE13|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
 FUENTE13|Clarin
-NOTICIA14|Horóscopo Leo de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor y el ...
-DETALLE14|Enterate qué dice el horóscopo de hoy para los nacidos entre el 22 de julio y el 21 de agosto en este día de la semana.
+NOTICIA14|Horóscopo Sagitario de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor...
+DETALLE14|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
 FUENTE14|Clarin
-NOTICIA15|Gabriel Rolón desmitifica la búsqueda de la felicidad permanente: “Es una ilusión que conduc...
-DETALLE15|El reconocido psicólogo y escritor compartió con LA NACION su visión sobre el concepto y propuso una alternativa para evitar frustraciones en la vida diaria
-FUENTE15|La Nacion
-NOTICIA16|Un lujo de Camilo Ugo Carabelli para cerrar el año: el arte del contraataque con un tiro de ...
-DETALLE16|El argentino concretó un punto brillante en su victoria sobre Luciano Darderi
-FUENTE16|La Nacion
-NOTICIA17|Ante las crecientes bajas en Ucrania, Putin aprobó el quinto aumento del ejército ruso este año
-DETALLE17|En septiembre pasado el número de militares se incrementó en más de 15.000, en esta ocasión se sumarán al ejército poco más de 2.000 hombres
-FUENTE17|Infobae Mundo
-NOTICIA18|Los ataques contra buques comerciales en Ormuz superan los 200 desde el inicio de la guerra
-DETALLE18|La recopilación de AFP, elaborada a partir de reportes de incidentes, contabiliza episodios verificados durante casi 300 días de conflicto entre Estados Unidos e Irán en esa ruta marítima estratégica
+NOTICIA15|Horóscopo Libra de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor y e...
+DETALLE15|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de septiembre y el 23 de octubre en este día de la semana.
+FUENTE15|Clarin
+NOTICIA16|Horóscopo Leo de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor y el ...
+DETALLE16|Enterate qué dice el horóscopo de hoy para los nacidos entre el 22 de julio y el 21 de agosto en este día de la semana.
+FUENTE16|Clarin
+NOTICIA17|Gabriel Rolón desmitifica la búsqueda de la felicidad permanente: “Es una ilusión que conduc...
+DETALLE17|El reconocido psicólogo y escritor compartió con LA NACION su visión sobre el concepto y propuso una alternativa para evitar frustraciones en la vida diaria
+FUENTE17|La Nacion
+NOTICIA18|Ante las crecientes bajas en Ucrania, Putin aprobó el quinto aumento del ejército ruso este año
+DETALLE18|En septiembre pasado el número de militares se incrementó en más de 15.000, en esta ocasión se sumarán al ejército poco más de 2.000 hombres
 FUENTE18|Infobae Mundo
-NOTICIA19|Los 40 de Wanda Nara: las sorpresas de la noche, los grandes ausentes y el look de los invit...
-DETALLE19|La conductora celebra el cambio de década con una megafiesta en el Palacio Sans Souci
-FUENTE19|La Nacion
-NOTICIA20|El juez Lijo resolvió que Adorni deje de ser investigado por corrupción y envió su caso al f...
-DETALLE20|El magistrado firmó el pase a la Justicia en lo Penal Económico, como había pedido el fiscal Gerardo Pollicita; el exfuncionario será ahora investigado por evasión fiscal
+NOTICIA19|Los ataques contra buques comerciales en Ormuz superan los 200 desde el inicio de la guerra
+DETALLE19|La recopilación de AFP, elaborada a partir de reportes de incidentes, contabiliza episodios verificados durante casi 300 días de conflicto entre Estados Unidos e Irán en esa ruta marítima estratégica
+FUENTE19|Infobae Mundo
+NOTICIA20|Los 40 de Wanda Nara: las sorpresas de la noche, los grandes ausentes y el look de los invit...
+DETALLE20|La conductora celebra el cambio de década con una megafiesta en el Palacio Sans Souci
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
