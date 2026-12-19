@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.1 C - Despejado - Viento 23 km/h NO
-ACTUALIZADO|2026-12-18 23:01:13
+CLIMA|16.9 C - Despejado - Viento 23 km/h NO
+ACTUALIZADO|2026-12-18 23:28:16
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El precio que paga Milei por su fin de año feliz
-DETALLE1|Su política interna y externa quedó condicionada por la fragilidad de la economía; las alertas de Bullrich sobre la reelección, el papel del embajador Lamelas y el riesgo de subestimar al peronismo
+NOTICIA1|Agenda de TV y streaming del sábado: Belgrano - River, Madryn - Colón, ligas europeas y tenis
+DETALLE1|Fútbol local y exterior, Top 14 de Francia y semifinales de exhibición en el Lawn Tennis integran la oferta deportiva del día en las pantallas
 FUENTE1|La Nacion
-NOTICIA2|Un lujo de Camilo Ugo Carabelli para cerrar el año: el arte del contraataque con un tiro de ...
-DETALLE2|El argentino concretó un punto brillante en su victoria sobre Luciano Darderi
+NOTICIA2|Javier Milei hablará en cadena nacional el próximo martes 22 de diciembre a las 20.30
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Elisa Carrió, exdiputada nacional: “Me parece bien que le saquen la tobillera a Cristina Kir...
-DETALLE3|La fundadora de la Coalición Cívica opinó sobre el fallo judicial que flexibilizó la prisión domiciliaria de la expresidenta y explicó: “Siempre quise justicia y que devuelvan el dinero”
+NOTICIA3|Jorge Sampaoli anunció que “iniciará acciones legales” contra L’equipe por acusarlo de fumar...
+DETALLE3|El exentrenador de la selección argentina compartió un comunicado en Instagram, donde apuntó contra el diario francés: “Es falso y nadie me contactó antes de publicarlo”
 FUENTE3|La Nacion
-NOTICIA4|Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, d...
-DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA4|Un lujo de Camilo Ugo Carabelli para cerrar el año: el arte del contraataque con un tiro de ...
+DETALLE4|El argentino concretó un punto brillante en su victoria sobre Luciano Darderi
 FUENTE4|La Nacion
-NOTICIA5|Sanciones a Olympique por incidentes y exceso de gastos: multa, puertas cerradas y descuento...
-DETALLE5|Disturbios que hirieron a 11 búlgaros y una masa salarial que no se redujo lo suficiente propiciaron castigos al club marsellés
-FUENTE5|La Nacion
-NOTICIA6|Cómo son los inviernos en Arizona y sus principales ciudades
-DETALLE6|Los inviernos en Arizona muestran fuertes contrastes entre regiones, desde frío en ciudades altas hasta climas más templados. Conoce cómo es la temporada en sus principales ciudades
+NOTICIA5|El IRS confirmó que los pagos de alivio de 300 dólares de Maine no están sujetos al impuesto...
+DETALLE5|El gobierno estatal había enviado los cheques a las familias de ingresos bajos y moderados.Tampoco pagarán los impuestos estatales sobre los ingresos.
+FUENTE5|Clarin
+NOTICIA6|El precio que paga Milei por su fin de año feliz
+DETALLE6|Su política interna y externa quedó condicionada por la fragilidad de la economía; las alertas de Bullrich sobre la reelección, el papel del embajador Lamelas y el riesgo de subestimar al peronismo
 FUENTE6|La Nacion
-NOTICIA7|El juez Lijo envió la causa contra Manuel Adorni a Penal Económico y ya no lo investigan por...
-DETALLE7|El magistrado federal aceptó el dictamen de Gerardo Pollicita tras descartar que el incremento patrimonial del exfuncionario se originara durante su paso por la gestión pública.El expediente continuará bajo la hipótesis de presunta evasión tributaria, una figura que podría resolverse mediante el pago de la deuda imp...
-FUENTE7|Clarin
-NOTICIA8|Horóscopo de hoy, sábado 19 de diciembre: las predicciones para la salud, el amor y el dinero
-DETALLE8|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
-FUENTE8|Clarin
-NOTICIA9|Horóscopo Piscis de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor y ...
-DETALLE9|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
-FUENTE9|Clarin
-NOTICIA10|Rubio determina que los refugiados somalíes sin residencia permanente pueden ser deportados ...
-DETALLE10|El jefe diplomático de EE.UU. considera que miles de refugiados somalíes podrían ser expulsados al no obtener residencia permanente. La medida busca mitigar riesgos de seguridad nacional, alegando que Somalia es un punto de partida para amenazas terroristas.
+NOTICIA7|Elisa Carrió, exdiputada nacional: “Me parece bien que le saquen la tobillera a Cristina Kir...
+DETALLE7|La fundadora de la Coalición Cívica opinó sobre el fallo judicial que flexibilizó la prisión domiciliaria de la expresidenta y explicó: “Siempre quise justicia y que devuelvan el dinero”
+FUENTE7|La Nacion
+NOTICIA8|Sanciones a Olympique por incidentes y exceso de gastos: multa, puertas cerradas y descuento...
+DETALLE8|Disturbios que hirieron a 11 búlgaros y una masa salarial que no se redujo lo suficiente propiciaron castigos al club marsellés
+FUENTE8|La Nacion
+NOTICIA9|Cómo son los inviernos en Arizona y sus principales ciudades
+DETALLE9|Los inviernos en Arizona muestran fuertes contrastes entre regiones, desde frío en ciudades altas hasta climas más templados. Conoce cómo es la temporada en sus principales ciudades
+FUENTE9|La Nacion
+NOTICIA10|Párense de Manos IV: Emiliano Vecchio le ganó a Brian Sarmiento en una pelea picante, con un...
+DETALLE10|El ex Rosario Central y Racing se impuso en fallo dividido en la velada boxística organizada por Luquitas Rodríguez en la cancha de Platense.Sarmiento cuestionó la diferencia de peso y lanzó una catarata de insultos contra su rival: "No me pudiste noquear".
 FUENTE10|Clarin
-NOTICIA11|Horóscopo Acuario de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor y...
-DETALLE11|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
+NOTICIA11|El juez Lijo envió la causa contra Manuel Adorni a Penal Económico y ya no lo investigan por...
+DETALLE11|El magistrado federal aceptó el dictamen de Gerardo Pollicita tras descartar que el incremento patrimonial del exfuncionario se originara durante su paso por la gestión pública.El expediente continuará bajo la hipótesis de presunta evasión tributaria, una figura que podría resolverse mediante el pago de la deuda imp...
 FUENTE11|Clarin
-NOTICIA12|Horóscopo Capricornio de hoy, 19 de diciembre de 2026: las predicciones para la salud, el am...
-DETALLE12|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
+NOTICIA12|Horóscopo de hoy, sábado 19 de diciembre: las predicciones para la salud, el amor y el dinero
+DETALLE12|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
 FUENTE12|Clarin
-NOTICIA13|Horóscopo Escorpio de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor ...
-DETALLE13|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
+NOTICIA13|Horóscopo Piscis de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor y ...
+DETALLE13|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
 FUENTE13|Clarin
-NOTICIA14|Horóscopo Sagitario de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor...
-DETALLE14|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
+NOTICIA14|Rubio determina que los refugiados somalíes sin residencia permanente pueden ser deportados ...
+DETALLE14|El jefe diplomático de EE.UU. considera que miles de refugiados somalíes podrían ser expulsados al no obtener residencia permanente. La medida busca mitigar riesgos de seguridad nacional, alegando que Somalia es un punto de partida para amenazas terroristas.
 FUENTE14|Clarin
-NOTICIA15|Horóscopo Libra de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor y e...
-DETALLE15|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de septiembre y el 23 de octubre en este día de la semana.
+NOTICIA15|Horóscopo Acuario de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor y...
+DETALLE15|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
 FUENTE15|Clarin
-NOTICIA16|Horóscopo Leo de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor y el ...
-DETALLE16|Enterate qué dice el horóscopo de hoy para los nacidos entre el 22 de julio y el 21 de agosto en este día de la semana.
+NOTICIA16|Horóscopo Capricornio de hoy, 19 de diciembre de 2026: las predicciones para la salud, el am...
+DETALLE16|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
 FUENTE16|Clarin
-NOTICIA17|Gabriel Rolón desmitifica la búsqueda de la felicidad permanente: “Es una ilusión que conduc...
-DETALLE17|El reconocido psicólogo y escritor compartió con LA NACION su visión sobre el concepto y propuso una alternativa para evitar frustraciones en la vida diaria
-FUENTE17|La Nacion
-NOTICIA18|Ante las crecientes bajas en Ucrania, Putin aprobó el quinto aumento del ejército ruso este año
-DETALLE18|En septiembre pasado el número de militares se incrementó en más de 15.000, en esta ocasión se sumarán al ejército poco más de 2.000 hombres
-FUENTE18|Infobae Mundo
-NOTICIA19|Los ataques contra buques comerciales en Ormuz superan los 200 desde el inicio de la guerra
-DETALLE19|La recopilación de AFP, elaborada a partir de reportes de incidentes, contabiliza episodios verificados durante casi 300 días de conflicto entre Estados Unidos e Irán en esa ruta marítima estratégica
-FUENTE19|Infobae Mundo
-NOTICIA20|Los 40 de Wanda Nara: las sorpresas de la noche, los grandes ausentes y el look de los invit...
-DETALLE20|La conductora celebra el cambio de década con una megafiesta en el Palacio Sans Souci
-FUENTE20|La Nacion
+NOTICIA17|Horóscopo Escorpio de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor ...
+DETALLE17|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
+FUENTE17|Clarin
+NOTICIA18|Horóscopo Sagitario de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor...
+DETALLE18|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
+FUENTE18|Clarin
+NOTICIA19|Gabriel Rolón desmitifica la búsqueda de la felicidad permanente: “Es una ilusión que conduc...
+DETALLE19|El reconocido psicólogo y escritor compartió con LA NACION su visión sobre el concepto y propuso una alternativa para evitar frustraciones en la vida diaria
+FUENTE19|La Nacion
+NOTICIA20|Ante las crecientes bajas en Ucrania, Putin aprobó el quinto aumento del ejército ruso este año
+DETALLE20|En septiembre pasado el número de militares se incrementó en más de 15.000, en esta ocasión se sumarán al ejército poco más de 2.000 hombres
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
