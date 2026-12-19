@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.1 C - Mayormente despejado - Viento 19.8 km/h NO
-ACTUALIZADO|2026-12-19 01:01:11
+CLIMA|16 C - Parcialmente nublado - Viento 18.9 km/h NO
+ACTUALIZADO|2026-12-19 01:23:56
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Rating: cuánto midió la gala de eliminación de Masterchef Junior
-DETALLE1|El reality de Telefe fue seguido por más de 410.000 televidentes, según la medidora Ibope, solo en AMBA
+NOTICIA1|El rincón que parece estar de más puede ser el mejor del jardín
+DETALLE1|Con una buena estrategia de diseño, hasta los espacios más hostiles pueden convertirse en una oportunidad para sumar verde, textura y personalidad
 FUENTE1|La Nacion
-NOTICIA2|Mirtha Legrand: la grabación de su última mesaza del año, entre figuras, emoción y una invit...
-DETALLE2|A poco más de dos meses de cumplir 100 años, la diva volvió a ponerse al frente de su histórico ciclo con una emisión que promete ser inolvidable; Susana Giménez, su familia y grandes figuras del espectáculo, entre los protagonistas de la velada que se verá el lunes próximo por el trece
+NOTICIA2|El truco de cultivo detrás de algunos agaves
+DETALLE2|Una maceta pequeña puede ayudar a conseguir ejemplares más compactos y con características bien marcadas
 FUENTE2|La Nacion
-NOTICIA3|Los 40 de Wanda Nara: las sorpresas de la noche, los grandes ausentes y el look de los invit...
-DETALLE3|La conductora celebró el cambio de década con una megafiesta en el Palacio Sans Souci
+NOTICIA3|Cómo transformar la mesa de las fiestas con flores comestibles
+DETALLE3|Para inspirarnos y darle un toque diferente a nuestro menú navideño, Paula Méndez Carreras nos comparte dos deliciosas recetas
 FUENTE3|La Nacion
-NOTICIA4|Reseña: “Podría morirme ahora”, de Liliana Escliar
-DETALLE4|El humor como trinchera frente al derrumbe
+NOTICIA4|Rating: cuánto midió la gala de eliminación de Masterchef Junior
+DETALLE4|El reality de Telefe fue seguido por más de 410.000 televidentes, según la medidora Ibope, solo en AMBA
 FUENTE4|La Nacion
-NOTICIA5|Joyas escondidas: 4 restaurantes en museos que vale la pena descubrir
-DETALLE5|Palacios, bibliotecas y salas de arte alojan cocinas con equipo, carta y público propios
+NOTICIA5|Mirtha Legrand: la grabación de su última mesaza del año, entre figuras, emoción y una invit...
+DETALLE5|A poco más de dos meses de cumplir 100 años, la diva volvió a ponerse al frente de su histórico ciclo con una emisión que promete ser inolvidable; Susana Giménez, su familia y grandes figuras del espectáculo, entre los protagonistas de la velada que se verá el lunes próximo por el trece
 FUENTE5|La Nacion
-NOTICIA6|Un chef de renombre, un menú de $240.000 y una propuesta inédita: así es el nuevo omakase cr...
-DETALLE6|Después de años al frente de Chila, Pedro Bargero vuelve a una cocina con firma propia. En una barra de apenas 18 cubiertos, sin carta, propone un recorrido por los productos argentinos a través de un menú de pasos inspirado en el formato japonés.
+NOTICIA6|Los 40 de Wanda Nara: las sorpresas de la noche, los grandes ausentes y el look de los invit...
+DETALLE6|La conductora celebró el cambio de década con una megafiesta en el Palacio Sans Souci
 FUENTE6|La Nacion
-NOTICIA7|De drama a la comedia, la montaña rusa en la que Milei se desliza hacia la reelección
-DETALLE7|
+NOTICIA7|Reseña: “Podría morirme ahora”, de Liliana Escliar
+DETALLE7|El humor como trinchera frente al derrumbe
 FUENTE7|La Nacion
-NOTICIA8|Reseña: “En tus brazos morir”, de Guillermo Orsi
-DETALLE8|Un policial trepidante y esperpéntico
+NOTICIA8|Joyas escondidas: 4 restaurantes en museos que vale la pena descubrir
+DETALLE8|Palacios, bibliotecas y salas de arte alojan cocinas con equipo, carta y público propios
 FUENTE8|La Nacion
-NOTICIA9|Reseña: “Saber de memoria”, de Diego Tatián
-DETALLE9|Transmitir el amor por la lectura
+NOTICIA9|Un chef de renombre, un menú de $240.000 y una propuesta inédita: así es el nuevo omakase cr...
+DETALLE9|Después de años al frente de Chila, Pedro Bargero vuelve a una cocina con firma propia. En una barra de apenas 18 cubiertos, sin carta, propone un recorrido por los productos argentinos a través de un menú de pasos inspirado en el formato japonés.
 FUENTE9|La Nacion
-NOTICIA10|Reseña: Cuando seas feliz, golpea tú primero
-DETALLE10|Una dura historia de inmigración
+NOTICIA10|De drama a la comedia, la montaña rusa en la que Milei se desliza hacia la reelección
+DETALLE10|
 FUENTE10|La Nacion
-NOTICIA11|Formosa: la democracia no admite fronteras interiores
-DETALLE11|Ninguna provincia ni ningún mandatario tiene piedra libre para cercenar los derechos de elegir y de opinar con libertad
+NOTICIA11|Reseña: “En tus brazos morir”, de Guillermo Orsi
+DETALLE11|Un policial trepidante y esperpéntico
 FUENTE11|La Nacion
-NOTICIA12|A 25 años de la crisis de 2001. Liliana De Riz: “Corrido el velo de la convertibilidad, la i...
-DETALLE12|La crisis no encontró actores capaces de darle otra resolución que la catástrofe, dice la socióloga y analista política
+NOTICIA12|Reseña: “Saber de memoria”, de Diego Tatián
+DETALLE12|Transmitir el amor por la lectura
 FUENTE12|La Nacion
-NOTICIA13|A 25 años de la crisis de 2001. Vicente Palermo: “De la Rúa decidió no decidir y la consecue...
-DETALLE13|El entonces presidente fue aconsejado a dejar la convertibilidad, pero no hay evidencia de que haya considerado la propuesta, dice el politólogo
+NOTICIA13|Reseña: Cuando seas feliz, golpea tú primero
+DETALLE13|Una dura historia de inmigración
 FUENTE13|La Nacion
-NOTICIA14|El fin de una era de agravios
-DETALLE14|Parecen soplar vientos de cambio en torno a una etapa difícil, agresiva; la nota preocupante es que las “condiciones materiales” de nuestra vida política siguen resultando alarmantes
+NOTICIA14|Formosa: la democracia no admite fronteras interiores
+DETALLE14|Ninguna provincia ni ningún mandatario tiene piedra libre para cercenar los derechos de elegir y de opinar con libertad
 FUENTE14|La Nacion
-NOTICIA15|A 25 años de la crisis de 2001. Marcos Novaro: “La salida del pozo desembocó en una restaura...
-DETALLE15|Con el apoyo de Alfonsín, el gobierno de Duhalde logró enderezar la economía, dice el politólogo; después llegaron los Kirchner
+NOTICIA15|A 25 años de la crisis de 2001. Liliana De Riz: “Corrido el velo de la convertibilidad, la i...
+DETALLE15|La crisis no encontró actores capaces de darle otra resolución que la catástrofe, dice la socióloga y analista política
 FUENTE15|La Nacion
-NOTICIA16|25 años de la crisis de 2001. El recuerdo íntimo de una niña que vio cómo su madre se derrum...
-DETALLE16|
+NOTICIA16|A 25 años de la crisis de 2001. Vicente Palermo: “De la Rúa decidió no decidir y la consecue...
+DETALLE16|El entonces presidente fue aconsejado a dejar la convertibilidad, pero no hay evidencia de que haya considerado la propuesta, dice el politólogo
 FUENTE16|La Nacion
-NOTICIA17|Mara Malibrán: “Los hombres tienen que ser aliados del feminismo”
-DETALLE17|La periodista y escritora española acaba de publicar un libro donde rescata el papel central de las mujeres en sociedades primitivas y en el que investiga el momento histórico en que los hombres pasan a detentar el poder
+NOTICIA17|El fin de una era de agravios
+DETALLE17|Parecen soplar vientos de cambio en torno a una etapa difícil, agresiva; la nota preocupante es que las “condiciones materiales” de nuestra vida política siguen resultando alarmantes
 FUENTE17|La Nacion
-NOTICIA18|El regreso de Corina Machado
-DETALLE18|
+NOTICIA18|A 25 años de la crisis de 2001. Marcos Novaro: “La salida del pozo desembocó en una restaura...
+DETALLE18|Con el apoyo de Alfonsín, el gobierno de Duhalde logró enderezar la economía, dice el politólogo; después llegaron los Kirchner
 FUENTE18|La Nacion
-NOTICIA19|Ricos pero honestos
+NOTICIA19|25 años de la crisis de 2001. El recuerdo íntimo de una niña que vio cómo su madre se derrum...
 DETALLE19|
 FUENTE19|La Nacion
-NOTICIA20|Cartas de lectores: ¿Cómo se explica?, indignante, otra vergüenza
-DETALLE20|
+NOTICIA20|Mara Malibrán: “Los hombres tienen que ser aliados del feminismo”
+DETALLE20|La periodista y escritora española acaba de publicar un libro donde rescata el papel central de las mujeres en sociedades primitivas y en el que investiga el momento histórico en que los hombres pasan a detentar el poder
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
