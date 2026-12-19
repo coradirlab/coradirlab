@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|18.4 C - Parcialmente nublado - Viento 32.3 km/h NO
-ACTUALIZADO|2026-12-19 08:45:48
+CLIMA|18.8 C - Parcialmente nublado - Viento 33.1 km/h NO
+ACTUALIZADO|2026-12-19 09:01:16
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Los multimillonarios Jeff Bezos y Lauren Sánchez donan US$5 millones para ampliar la ayuda a...
-DETALLE1|La pareja realizó una nueva contribución a la organización que trabaja para ofrecer vivienda y asistencia laboral.
-FUENTE1|Clarin
-NOTICIA2|Por qué conviene apuntar el ventilador hacia la ventana cuando refresca afuera
-DETALLE2|Un cambio en la orientación del aparato volvió a circular como truco para pasar mejor las noches de calor dentro de casa.No requiere comprar un modelo más potente ni sumar accesorios, aunque depende del horario y de cómo está armada la vivienda.
+NOTICIA1|Francia avanza con un proyecto para restringir las redes sociales a menores de 15 años
+DETALLE1|La iniciativa apunta a plataformas con funciones como el desplazamiento infinito, la reproducción automática de videos y las recomendaciones de cuentas. Se prevé que la norma entre en vigor el 1 de abril de 2027
+FUENTE1|Infobae Mundo
+NOTICIA2|Los multimillonarios Jeff Bezos y Lauren Sánchez donan US$5 millones para ampliar la ayuda a...
+DETALLE2|La pareja realizó una nueva contribución a la organización que trabaja para ofrecer vivienda y asistencia laboral.
 FUENTE2|Clarin
-NOTICIA3|Le prometieron consolidación política a cambio de una fortuna y terminó enterrado debajo de ...
-DETALLE3|Un político malasio recurrió a las prácticas esotéricas con la intención de consolidar su carrera.Su brutal asesinato convirtió a una cantante frustrada en una de las figuras criminales más infames del país.
+NOTICIA3|Por qué conviene apuntar el ventilador hacia la ventana cuando refresca afuera
+DETALLE3|Un cambio en la orientación del aparato volvió a circular como truco para pasar mejor las noches de calor dentro de casa.No requiere comprar un modelo más potente ni sumar accesorios, aunque depende del horario y de cómo está armada la vivienda.
 FUENTE3|Clarin
-NOTICIA4|Súper Niño en Argentina, EN VIVO: prevén más crecidas de los ríos, inundaciones y evacuacion...
-DETALLE4|Las proyecciones del Instituto Nacional del Agua advierten sobre cotas críticas en el Paraná y el Uruguay, mientras la región ya registra evacuados y alertas.
+NOTICIA4|Le prometieron consolidación política a cambio de una fortuna y terminó enterrado debajo de ...
+DETALLE4|Un político malasio recurrió a las prácticas esotéricas con la intención de consolidar su carrera.Su brutal asesinato convirtió a una cantante frustrada en una de las figuras criminales más infames del país.
 FUENTE4|Clarin
-NOTICIA5|Euro hoy en Venezuela: precio y cotización de la divisa este sábado 19 de diciembre de 2026
-DETALLE5|Mirá la cotización del euro en Venezuela, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+NOTICIA5|Súper Niño en Argentina, EN VIVO: prevén más crecidas de los ríos, inundaciones y evacuacion...
+DETALLE5|Las proyecciones del Instituto Nacional del Agua advierten sobre cotas críticas en el Paraná y el Uruguay, mientras la región ya registra evacuados y alertas.
 FUENTE5|Clarin
-NOTICIA6|Euro hoy en Uruguay: precio y cotización de la divisa este sábado 19 de diciembre de 2026
-DETALLE6|Mirá la cotización del euro en Uruguay, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+NOTICIA6|Euro hoy en Venezuela: precio y cotización de la divisa este sábado 19 de diciembre de 2026
+DETALLE6|Mirá la cotización del euro en Venezuela, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE6|Clarin
-NOTICIA7|Euro hoy en Perú: precio y cotización de la divisa este sábado 19 de diciembre de 2026
-DETALLE7|Mirá la cotización del euro en Perú, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+NOTICIA7|Euro hoy en Uruguay: precio y cotización de la divisa este sábado 19 de diciembre de 2026
+DETALLE7|Mirá la cotización del euro en Uruguay, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE7|Clarin
-NOTICIA8|Euro hoy en Paraguay: precio y cotización de la divisa este sábado 19 de diciembre de 2026
-DETALLE8|Mirá la cotización del euro en Paraguay, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+NOTICIA8|Euro hoy en Perú: precio y cotización de la divisa este sábado 19 de diciembre de 2026
+DETALLE8|Mirá la cotización del euro en Perú, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE8|Clarin
-NOTICIA9|Euro hoy en Panamá: precio y cotización de la divisa este sábado 19 de diciembre de 2026
-DETALLE9|Mirá la cotización del euro en Panamá, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+NOTICIA9|Euro hoy en Paraguay: precio y cotización de la divisa este sábado 19 de diciembre de 2026
+DETALLE9|Mirá la cotización del euro en Paraguay, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE9|Clarin
-NOTICIA10|Euro hoy en México: precio y cotización de la divisa este sábado 19 de diciembre de 2026
-DETALLE10|Mirá la cotización del euro en México, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+NOTICIA10|Euro hoy en Panamá: precio y cotización de la divisa este sábado 19 de diciembre de 2026
+DETALLE10|Mirá la cotización del euro en Panamá, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE10|Clarin
-NOTICIA11|Alemania, Reino Unido, Francia y otros países pidieron evitar una nueva escalada en Medio Or...
-DETALLE11|La declaración del grupo E4+R4 expresó preocupación por la crisis regional, respaldó los contactos diplomáticos para impedir que se amplíe el conflicto y destacó la necesidad de seguridad en el corredor estratégico clave para el comercio internacional
-FUENTE11|Infobae Mundo
-NOTICIA12|Por primera vez, la región pampeana no se divorcia de sus intereses
-DETALLE12|La aprobación de la ley de biocombustibles, con la fuerte intervención de los gobernadores de Córdoba, Santa Fe y Entre Ríos, marca un cambio de tendencia en el interés político en relación con el agro
-FUENTE12|La Nacion
-NOTICIA13|"Dumb phones", celulares básicos con menos distracciones y más autonomía para adultos mayore...
-DETALLE13|Son teléfonos con botones físicos, menús sencillos y baterías de larga duración.Qué características tener en cuenta antes de comprar uno.Cuánto cuestan y en qué casos conviene elegirlos en lugar de un smartphone.
-FUENTE13|Clarin Tecnologia
-NOTICIA14|Dónde colocar la estrella federal para atraer prosperidad en la Navidad 2026
-DETALLE14|Las guías de esta tradición china la ubican en el sector sudeste de la casa, que asocian con la riqueza; qué cuidados necesita la planta y por qué conviene alejarla de perros y gatos
-FUENTE14|La Nacion
-NOTICIA15|La soja y el otro lado de la moneda
-DETALLE15|En momentos en que se define la estrategia comercial de la campaña 2026/27, conviene tener en cuenta los factores que pueden influir para una eventual baja de precios
+NOTICIA11|Euro hoy en México: precio y cotización de la divisa este sábado 19 de diciembre de 2026
+DETALLE11|Mirá la cotización del euro en México, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+FUENTE11|Clarin
+NOTICIA12|Alemania, Reino Unido, Francia y otros países pidieron evitar una nueva escalada en Medio Or...
+DETALLE12|La declaración del grupo E4+R4 expresó preocupación por la crisis regional, respaldó los contactos diplomáticos para impedir que se amplíe el conflicto y destacó la necesidad de seguridad en el corredor estratégico clave para el comercio internacional
+FUENTE12|Infobae Mundo
+NOTICIA13|Por primera vez, la región pampeana no se divorcia de sus intereses
+DETALLE13|La aprobación de la ley de biocombustibles, con la fuerte intervención de los gobernadores de Córdoba, Santa Fe y Entre Ríos, marca un cambio de tendencia en el interés político en relación con el agro
+FUENTE13|La Nacion
+NOTICIA14|"Dumb phones", celulares básicos con menos distracciones y más autonomía para adultos mayore...
+DETALLE14|Son teléfonos con botones físicos, menús sencillos y baterías de larga duración.Qué características tener en cuenta antes de comprar uno.Cuánto cuestan y en qué casos conviene elegirlos en lugar de un smartphone.
+FUENTE14|Clarin Tecnologia
+NOTICIA15|Dónde colocar la estrella federal para atraer prosperidad en la Navidad 2026
+DETALLE15|Las guías de esta tradición china la ubican en el sector sudeste de la casa, que asocian con la riqueza; qué cuidados necesita la planta y por qué conviene alejarla de perros y gatos
 FUENTE15|La Nacion
-NOTICIA16|Del caballo al empedrado: Julián Centeya y el eco de un gaucho animado
-DETALLE16|El criollismo rural y el arrabal tanguero se unieron en figuras como las del popular poeta del lunfardo
+NOTICIA16|La soja y el otro lado de la moneda
+DETALLE16|En momentos en que se define la estrategia comercial de la campaña 2026/27, conviene tener en cuenta los factores que pueden influir para una eventual baja de precios
 FUENTE16|La Nacion
-NOTICIA17|Francia moviliza 70.000 agentes y unidades de elite para afrontar nuevas protestas antes de ...
-DETALLE17|Según el ministro de Interior francés, Laurent Nuñez, el tono de los llamamientos a la movilización a nivel nacional “es extremadamente violento”, con consignas que invitan a una festividad "gratuita" ante la posible ola de saqueos y hechos delictivos
-FUENTE17|Infobae Mundo
-NOTICIA18|Mercado pesado para el maíz de la campaña 2026/27
-DETALLE18|Entre la cosecha récord de los EE.UU. y la firmeza del dólar, las cotizaciones del cereal tuvieron un fuerte descenso
-FUENTE18|La Nacion
-NOTICIA19|Fin de año: cómo hacer para cuidar las defensas y no enfermarnos tanto, pese al cansancio ac...
-DETALLE19|En LN+, Jorge Tartaglione advirtió sobre el impacto del estilo de vida en el sistema inmune, en especial en esta época; señaló que la clave para una mayor longevidad reside en la prevención y hábitos sostenibles
+NOTICIA17|Del caballo al empedrado: Julián Centeya y el eco de un gaucho animado
+DETALLE17|El criollismo rural y el arrabal tanguero se unieron en figuras como las del popular poeta del lunfardo
+FUENTE17|La Nacion
+NOTICIA18|Francia moviliza 70.000 agentes y unidades de elite para afrontar nuevas protestas antes de ...
+DETALLE18|Según el ministro de Interior francés, Laurent Nuñez, el tono de los llamamientos a la movilización a nivel nacional “es extremadamente violento”, con consignas que invitan a una festividad "gratuita" ante la posible ola de saqueos y hechos delictivos
+FUENTE18|Infobae Mundo
+NOTICIA19|Mercado pesado para el maíz de la campaña 2026/27
+DETALLE19|Entre la cosecha récord de los EE.UU. y la firmeza del dólar, las cotizaciones del cereal tuvieron un fuerte descenso
 FUENTE19|La Nacion
-NOTICIA20|Se viene un frente frío, muy activo, que traerá inestabilidad, tormentas intensas, granizo y...
-DETALLE20|El norte del Litoral concentrará las precipitaciones más abundantes este sábado, con acumulados que podrían superar los 100 milímetros; la situación genera preocupación por los elevados niveles de los ríos
+NOTICIA20|Fin de año: cómo hacer para cuidar las defensas y no enfermarnos tanto, pese al cansancio ac...
+DETALLE20|En LN+, Jorge Tartaglione advirtió sobre el impacto del estilo de vida en el sistema inmune, en especial en esta época; señaló que la clave para una mayor longevidad reside en la prevención y hábitos sostenibles
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
