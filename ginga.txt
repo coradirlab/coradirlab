@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|23.5 C - Mayormente despejado - Viento 3.1 km/h E
-ACTUALIZADO|2026-12-20 15:20:53
+CLIMA|22.9 C - Mayormente despejado - Viento 10.4 km/h E
+ACTUALIZADO|2026-12-20 16:01:16
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Los cuatro Superclásicos entre River y Boca en 2027: por qué y cuando jugarían
-DETALLE1|Los dos clubes más importantes de la Argentina tienen varios partidos entre sí confirmados y la cifra puede crecer hasta 10
+NOTICIA1|Por dónde pasan el partido despedida de Tevez y qué canal lo transmite en vivo
+DETALLE1|El evento se realiza este domingo en la Bombonera, donde el encuentro está previsto a las 19; Lionel Messi juega para Los Apaches
 FUENTE1|La Nacion
-NOTICIA2|Huevos rellenos: así es la receta de la abuela para hacer en Navidad
-DETALLE2|Prestá atención a la siguiente guía para replicar en tu casa uno de los platos más tradicionales de la mesa navideña argentina; ¡poné manos a la obra!
+NOTICIA2|Un adolescente de 13 años activó un tótem de seguridad tras un robo en Villa Soldati: detuvi...
+DETALLE2|Tras montarse un operativo, el ladrón de 44 años, con varios antecedentes penales, fue detenido
 FUENTE2|La Nacion
-NOTICIA3|El campeón del mundo que faltó al casamiento de Rodrigo De Paul y Tini Stoessel y el motivo ...
-DETALLE3|Enzo Fernández no concurrió a la boda celebrada en Exaltación de la Cruz; la alta competencia de la Premier League impidió su traslado a la Argentina
+NOTICIA3|Temporada de Capricornio: cómo aprovechar la energía del mes zodiacal según tu signo y tu as...
+DETALLE3|El Sol es la fuente vital del Zodíaco y ahora se encuentra transitando por Capricornio; conocé qué trae esta temporada, según tu signo y tu ascendente
 FUENTE3|La Nacion
-NOTICIA4|El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y las perlita...
-DETALLE4|Este sábado la cantante y el futbolista tuvieron su boda de ensueño en el Dok Haras de Exaltación de la Cruz frente a sus familiares y amigos
-FUENTE4|La Nacion
-NOTICIA5|La Fórmula 1 destacó una espectacular maniobra de Franco Colapinto en el GP de Australia
-DETALLE5|“Momentos de control del monoplaza en 2026, pero cada vez más locos... ¿Acertamos con el ranking?”, publicó la cuenta oficial en sus redes al mostrar un compilado donde se ven distintas acciones de varios de los pilotos
-FUENTE5|La Nacion
-NOTICIA6|Reemplazar el azúcar por edulcorantes: qué beneficios y riesgos tiene
-DETALLE6|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
+NOTICIA4|Persecución en Irán: el régimen arrestó a 26 personas antes del primer aniversario de las pr...
+DETALLE4|Las autoridades aseguraron que los sospechosos integraban una red que planeaba atentados con explosivos y asesinatos selectivos. También confirmaron el arresto de un periodista que investigaba la corrupción en el sector petrolero
+FUENTE4|Infobae Mundo
+NOTICIA5|Dos petroleros fueron alcanzados por un dron de origen desconocido en aguas iraquíes del gol...
+DETALLE5|El aparato impactó en el SHT2 durante una transferencia de crudo frente a Basora y sus restos cayeron sobre el Ophelia 1. Es el tercer ataque contra buques en cinco días en la única salida al mar de Irak, por donde el país despacha casi todo su petróleo
+FUENTE5|Infobae Mundo
+NOTICIA6|La ley que busca abolir el uso de guantes con descargas eléctricas del ICE en operativos con...
+DETALLE6|Dos proyectos de ley buscan prohibir los guantes con descargas eléctricas del ICE. Qué dicen, cuánto costó el contrato y qué pasa con la ley de California.
 FUENTE6|La Nacion
-NOTICIA7|Cada animal cuenta: el proyecto clave para una especie que la caza furtiva y la deforestació...
-DETALLE7|El Plan de Suplementación de Tapires de Jujuy une al gobierno provincial con la Fundación Franz Weber, Rewilding Argentina, el Ecoparque porteño y una reserva privada
+NOTICIA7|Stan Wawrinka y su último revés: una despedida feliz, acompañado por Federer, Murray y Monfils
+DETALLE7|Tras casi 25 años de carrera, el tres veces campeón de Grand Slam tuvo un emotivo adiós en Ginebra
 FUENTE7|La Nacion
-NOTICIA8|Familiares, amigos y colegas despiden a Luis Landriscina en la sede del Automóvil Club Argen...
-DETALLE8|El gran humorista y maestro de la palabra murió ayer, en el día de su cumpleaños 91
+NOTICIA8|Deportivo Madryn: el nuevo integrante de la Liga Profesional que regresa el fútbol de primer...
+DETALLE8|Tiene un estadio para 25 mil personas habilitado por la Conmebol y una estrecha relación con la política local
 FUENTE8|La Nacion
-NOTICIA9|Detuvieron a dos adolescentes en París por planear un atentado contra el partido de izquierd...
-DETALLE9|Los jóvenes, de 17 y 18 años, fueron detenidos en noviembre y quedaron en prisión preventiva; según reveló Le Monde, habían elaborado distintos proyectos de ataque, entre ellos el envío de cartas con ricina a la sede parisina de La Francia Insumisa
+NOTICIA9|El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y las perlita...
+DETALLE9|Este sábado la cantante y el futbolista tuvieron su boda de ensueño en el Dok Haras de Exaltación de la Cruz frente a sus familiares y amigos
 FUENTE9|La Nacion
-NOTICIA10|La revelación del director del ICE en San Francisco: “Agentes detenían a inmigrantes sin ord...
-DETALLE10|Julio Hernandez declaró ante un juez federal que supo de la práctica por las demandas de cinco hombres latinos y que hace dos semanas se exige esperar la orden
+NOTICIA10|Las predicciones de Jimena La Torre: conocé tu horóscopo para la semana del 20 al 26 de dici...
+DETALLE10|La especialista en artes esotéricos brindó el escenario astrológico para cada signo del Zodíaco; descubrí el detalle de cada uno de ellos
 FUENTE10|La Nacion
-NOTICIA11|Deportivo Madryn: el nuevo integrante de la Liga Profesional que llevará el fútbol de primer...
-DETALLE11|Tiene un estadio para 25 mil personas habilitado por la Conmebol y una estrecha relación con la política local
+NOTICIA11|Antes de comprar un celular de regalo: cuánto dura la garantía en la Argentina y qué hacer s...
+DETALLE11|Los teléfonos nuevos tienen una garantía legal de seis meses en el país; todo lo que hay que saber al respecto, a continuación
 FUENTE11|La Nacion
-NOTICIA12|Oriana Sabatini faltó al casamiento de Tini Stoessel y Rodrigo De Paul y mostró dónde estuvo
-DETALLE12|La actriz tenía otro compromiso previo y tuvo que ausentarse de la gran boda del año; Paulo Dybala tampoco estuvo presente por sus partidos con la Roma
+NOTICIA12|Los cuatro Superclásicos entre River y Boca en 2027: por qué y cuando jugarían
+DETALLE12|Los dos clubes más importantes de la Argentina tienen varios partidos entre sí confirmados y la cifra puede crecer hasta 10
 FUENTE12|La Nacion
-NOTICIA13|Paulo Londra se casó con Martina Quetglas en Córdoba: las fotos y los detalles de una boda s...
-DETALLE13|El cantante compartió en sus redes sociales diferentes videos e imágenes de la celebración con la que selló su relación de cuatro años
+NOTICIA13|Huevos rellenos: así es la receta de la abuela para hacer en Navidad
+DETALLE13|Prestá atención a la siguiente guía para replicar en tu casa uno de los platos más tradicionales de la mesa navideña argentina; ¡poné manos a la obra!
 FUENTE13|La Nacion
-NOTICIA14|A qué hora es la despedida de Tevez y por dónde se puede ver en vivo
-DETALLE14|El evento se realiza este domingo en la Bombonera con la presencia de grandes figuras, entre las que sobresale Lionel Messi
+NOTICIA14|El campeón del mundo que faltó al casamiento de Rodrigo De Paul y Tini Stoessel y el motivo ...
+DETALLE14|Enzo Fernández no concurrió a la boda celebrada en Exaltación de la Cruz; la alta competencia de la Premier League impidió su traslado a la Argentina
 FUENTE14|La Nacion
-NOTICIA15|Quiénes son los hijos de Rodrigo De Paul y cuántos años tienen
-DETALLE15|El futbolista tuvo una relación previa con Camila Homs, de quien se separó en 2021
+NOTICIA15|La Fórmula 1 destacó una espectacular maniobra de Franco Colapinto en el GP de Australia
+DETALLE15|“Momentos de control del monoplaza en 2026, pero cada vez más locos... ¿Acertamos con el ranking?”, publicó la cuenta oficial en sus redes al mostrar un compilado donde se ven distintas acciones de varios de los pilotos
 FUENTE15|La Nacion
-NOTICIA16|Es hijo de inmigrantes, completó 12 cursos avanzados y consiguió una beca completa para estu...
-DETALLE16|Había decidido que ese momento no lo encontraría solo. Lo que sucedió frente a sus compañeros quedó registrado en una escena que emocionó a millones de personas.
+NOTICIA16|Conmoción en el fútbol: un jugador del Mamelodi, subcampeón de la Copa Intercontinental, est...
+DETALLE16|Se trata de Arthur Sales, delantero brasileño de 24 años y que hace cuatro días enfrentó al PSG en Qatar. El comunicado del club sudafricano confirmó que tuvo que ser operado inmediatamente.
 FUENTE16|Clarin
-NOTICIA17|Hígado graso: qué comer para cuidarlo y por qué conviene moderar un endulzante
-DETALLE17|Aceite de oliva, pescado, frutos secos, frutas, verduras y legumbres aparecen entre los alimentos más recomendados para cuidar la salud hepática; en el otro extremo se encuentran algunos productos ricos en azúcares añadidos y endulzantes industriales.
+NOTICIA17|Reemplazar el azúcar por edulcorantes: qué beneficios y riesgos tiene
+DETALLE17|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
 FUENTE17|La Nacion
-NOTICIA18|Una niña de 13 años desafió al régimen iraní: invadió una cancha de fútbol sin hiyab para ab...
-DETALLE18|Arefeh Azimi cruzó el campo en pleno partido para saludar al albanés Jasi Asani y se ganó la ovación de las mujeres que estaban en las gradas. Luego fue retirada por las agentes de la Policía de la Moral
-FUENTE18|Infobae Mundo
-NOTICIA19|Júlia Farré, nutricionista, sobre cenar yogur y fruta: "Si lo convertimos en nuestra cena ha...
-DETALLE19|La especialista ofrece alternativas sencillas para preparar cenas saludables. Además, nos advierte de los riesgos de comer demasiado poco por la noche.
-FUENTE19|Clarin
-NOTICIA20|Por qué Belgrano sufrió una goleada histórica ante River y qué lecciones debe aprender de ca...
-DETALLE20|El mes sin competencia y las decisiones futbolísticas de Ricardo Zielinski, entre las claves del 0-4 en el Kempes.El campeón del Apertura deberá revisar sus errores y repensar el armado del plantel para 2027.
+NOTICIA18|Cada animal cuenta: el proyecto clave para una especie que la caza furtiva y la deforestació...
+DETALLE18|El Plan de Suplementación de Tapires de Jujuy une al gobierno provincial con la Fundación Franz Weber, Rewilding Argentina, el Ecoparque porteño y una reserva privada
+FUENTE18|La Nacion
+NOTICIA19|Familiares, amigos y colegas despiden a Luis Landriscina en la sede del Automóvil Club Argen...
+DETALLE19|El gran humorista y maestro de la palabra murió ayer, en el día de su cumpleaños 91
+FUENTE19|La Nacion
+NOTICIA20|Las autoridades de Irán detienen a 26 personas antes de aniversario de ola de protestas
+DETALLE20|Veintiséis sospechosos de integrar una célula insurgente fueron arrestados en Hamedán, evitando posibles ataques violentos. La acción conjunta de seguridad iraní se produce en la antesala del aniversario de las protestas masivas del año pasado.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
