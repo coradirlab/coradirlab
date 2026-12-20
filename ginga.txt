@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|22.9 C - Mayormente despejado - Viento 10.4 km/h E
-ACTUALIZADO|2026-12-20 16:01:16
+CLIMA|24.9 C - Mayormente despejado - Viento 10.4 km/h E
+ACTUALIZADO|2026-12-20 16:09:38
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Por dónde pasan el partido despedida de Tevez y qué canal lo transmite en vivo
-DETALLE1|El evento se realiza este domingo en la Bombonera, donde el encuentro está previsto a las 19; Lionel Messi juega para Los Apaches
+NOTICIA1|El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y las perlita...
+DETALLE1|Este sábado la cantante y el futbolista tuvieron su boda de ensueño en el Dok Haras de Exaltación de la Cruz frente a sus familiares y amigos
 FUENTE1|La Nacion
-NOTICIA2|Un adolescente de 13 años activó un tótem de seguridad tras un robo en Villa Soldati: detuvi...
-DETALLE2|Tras montarse un operativo, el ladrón de 44 años, con varios antecedentes penales, fue detenido
+NOTICIA2|Horacio Marín contó por qué le molestó que Macri lo propusiera como jefe de Gabinete: “Me co...
+DETALLE2|El presidente de YPF aseguró que el exmandatario no lo consultó antes de sugerir su nombre a Javier Milei como candidato al puesto
 FUENTE2|La Nacion
-NOTICIA3|Temporada de Capricornio: cómo aprovechar la energía del mes zodiacal según tu signo y tu as...
-DETALLE3|El Sol es la fuente vital del Zodíaco y ahora se encuentra transitando por Capricornio; conocé qué trae esta temporada, según tu signo y tu ascendente
+NOTICIA3|Mareos y desmayos: cuándo pueden ser señal de un problema de salud
+DETALLE3|Jorge Tartaglione, médico cardiólogo, explicó en LN+ cómo distinguir las distintas sensaciones y qué circunstancias requieren especial atención; además, detalló cómo asistir a una persona que pierde el conocimiento
 FUENTE3|La Nacion
-NOTICIA4|Persecución en Irán: el régimen arrestó a 26 personas antes del primer aniversario de las pr...
-DETALLE4|Las autoridades aseguraron que los sospechosos integraban una red que planeaba atentados con explosivos y asesinatos selectivos. También confirmaron el arresto de un periodista que investigaba la corrupción en el sector petrolero
-FUENTE4|Infobae Mundo
-NOTICIA5|Dos petroleros fueron alcanzados por un dron de origen desconocido en aguas iraquíes del gol...
-DETALLE5|El aparato impactó en el SHT2 durante una transferencia de crudo frente a Basora y sus restos cayeron sobre el Ophelia 1. Es el tercer ataque contra buques en cinco días en la única salida al mar de Irak, por donde el país despacha casi todo su petróleo
-FUENTE5|Infobae Mundo
-NOTICIA6|La ley que busca abolir el uso de guantes con descargas eléctricas del ICE en operativos con...
-DETALLE6|Dos proyectos de ley buscan prohibir los guantes con descargas eléctricas del ICE. Qué dicen, cuánto costó el contrato y qué pasa con la ley de California.
+NOTICIA4|Por dónde pasan el partido despedida de Tevez y qué canal lo transmite en vivo
+DETALLE4|El evento se realiza este domingo en la Bombonera, donde el encuentro está previsto a las 19; Lionel Messi juega para Los Apaches
+FUENTE4|La Nacion
+NOTICIA5|Un adolescente de 13 años activó un tótem de seguridad tras un robo en Villa Soldati: detuvi...
+DETALLE5|Tras montarse un operativo, el ladrón de 44 años, con varios antecedentes penales, fue detenido
+FUENTE5|La Nacion
+NOTICIA6|Temporada de Capricornio: cómo aprovechar la energía del mes zodiacal según tu signo y tu as...
+DETALLE6|El Sol es la fuente vital del Zodíaco y ahora se encuentra transitando por Capricornio; conocé qué trae esta temporada, según tu signo y tu ascendente
 FUENTE6|La Nacion
-NOTICIA7|Stan Wawrinka y su último revés: una despedida feliz, acompañado por Federer, Murray y Monfils
-DETALLE7|Tras casi 25 años de carrera, el tres veces campeón de Grand Slam tuvo un emotivo adiós en Ginebra
-FUENTE7|La Nacion
-NOTICIA8|Deportivo Madryn: el nuevo integrante de la Liga Profesional que regresa el fútbol de primer...
-DETALLE8|Tiene un estadio para 25 mil personas habilitado por la Conmebol y una estrecha relación con la política local
-FUENTE8|La Nacion
-NOTICIA9|El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y las perlita...
-DETALLE9|Este sábado la cantante y el futbolista tuvieron su boda de ensueño en el Dok Haras de Exaltación de la Cruz frente a sus familiares y amigos
+NOTICIA7|Persecución en Irán: el régimen arrestó a 26 personas antes del primer aniversario de las pr...
+DETALLE7|Las autoridades aseguraron que los sospechosos integraban una red que planeaba atentados con explosivos y asesinatos selectivos. También confirmaron el arresto de un periodista que investigaba la corrupción en el sector petrolero
+FUENTE7|Infobae Mundo
+NOTICIA8|Dos petroleros fueron alcanzados por un dron de origen desconocido en aguas iraquíes del gol...
+DETALLE8|El aparato impactó en el SHT2 durante una transferencia de crudo frente a Basora y sus restos cayeron sobre el Ophelia 1. Es el tercer ataque contra buques en cinco días en la única salida al mar de Irak, por donde el país despacha casi todo su petróleo
+FUENTE8|Infobae Mundo
+NOTICIA9|La ley que busca abolir el uso de guantes con descargas eléctricas del ICE en operativos con...
+DETALLE9|Dos proyectos de ley buscan prohibir los guantes con descargas eléctricas del ICE. Qué dicen, cuánto costó el contrato y qué pasa con la ley de California.
 FUENTE9|La Nacion
-NOTICIA10|Las predicciones de Jimena La Torre: conocé tu horóscopo para la semana del 20 al 26 de dici...
-DETALLE10|La especialista en artes esotéricos brindó el escenario astrológico para cada signo del Zodíaco; descubrí el detalle de cada uno de ellos
+NOTICIA10|Stan Wawrinka y su último revés: una despedida feliz, acompañado por Federer, Murray y Monfils
+DETALLE10|Tras casi 25 años de carrera, el tres veces campeón de Grand Slam tuvo un emotivo adiós en Ginebra
 FUENTE10|La Nacion
-NOTICIA11|Antes de comprar un celular de regalo: cuánto dura la garantía en la Argentina y qué hacer s...
-DETALLE11|Los teléfonos nuevos tienen una garantía legal de seis meses en el país; todo lo que hay que saber al respecto, a continuación
+NOTICIA11|Deportivo Madryn: el nuevo integrante de la Liga Profesional que regresa el fútbol de primer...
+DETALLE11|Tiene un estadio para 25 mil personas habilitado por la Conmebol y una estrecha relación con la política local
 FUENTE11|La Nacion
-NOTICIA12|Los cuatro Superclásicos entre River y Boca en 2027: por qué y cuando jugarían
-DETALLE12|Los dos clubes más importantes de la Argentina tienen varios partidos entre sí confirmados y la cifra puede crecer hasta 10
+NOTICIA12|Las predicciones de Jimena La Torre: conocé tu horóscopo para la semana del 20 al 26 de dici...
+DETALLE12|La especialista en artes esotéricos brindó el escenario astrológico para cada signo del Zodíaco; descubrí el detalle de cada uno de ellos
 FUENTE12|La Nacion
-NOTICIA13|Huevos rellenos: así es la receta de la abuela para hacer en Navidad
-DETALLE13|Prestá atención a la siguiente guía para replicar en tu casa uno de los platos más tradicionales de la mesa navideña argentina; ¡poné manos a la obra!
+NOTICIA13|Antes de comprar un celular de regalo: cuánto dura la garantía en la Argentina y qué hacer s...
+DETALLE13|Los teléfonos nuevos tienen una garantía legal de seis meses en el país; todo lo que hay que saber al respecto, a continuación
 FUENTE13|La Nacion
-NOTICIA14|El campeón del mundo que faltó al casamiento de Rodrigo De Paul y Tini Stoessel y el motivo ...
-DETALLE14|Enzo Fernández no concurrió a la boda celebrada en Exaltación de la Cruz; la alta competencia de la Premier League impidió su traslado a la Argentina
+NOTICIA14|Los cuatro Superclásicos entre River y Boca en 2027: por qué y cuando jugarían
+DETALLE14|Los dos clubes más importantes de la Argentina tienen varios partidos entre sí confirmados y la cifra puede crecer hasta 10
 FUENTE14|La Nacion
-NOTICIA15|La Fórmula 1 destacó una espectacular maniobra de Franco Colapinto en el GP de Australia
-DETALLE15|“Momentos de control del monoplaza en 2026, pero cada vez más locos... ¿Acertamos con el ranking?”, publicó la cuenta oficial en sus redes al mostrar un compilado donde se ven distintas acciones de varios de los pilotos
+NOTICIA15|Huevos rellenos: así es la receta de la abuela para hacer en Navidad
+DETALLE15|Prestá atención a la siguiente guía para replicar en tu casa uno de los platos más tradicionales de la mesa navideña argentina; ¡poné manos a la obra!
 FUENTE15|La Nacion
-NOTICIA16|Conmoción en el fútbol: un jugador del Mamelodi, subcampeón de la Copa Intercontinental, est...
-DETALLE16|Se trata de Arthur Sales, delantero brasileño de 24 años y que hace cuatro días enfrentó al PSG en Qatar. El comunicado del club sudafricano confirmó que tuvo que ser operado inmediatamente.
-FUENTE16|Clarin
-NOTICIA17|Reemplazar el azúcar por edulcorantes: qué beneficios y riesgos tiene
-DETALLE17|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
+NOTICIA16|El campeón del mundo que faltó al casamiento de Rodrigo De Paul y Tini Stoessel y el motivo ...
+DETALLE16|Enzo Fernández no concurrió a la boda celebrada en Exaltación de la Cruz; la alta competencia de la Premier League impidió su traslado a la Argentina
+FUENTE16|La Nacion
+NOTICIA17|La Fórmula 1 destacó una espectacular maniobra de Franco Colapinto en el GP de Australia
+DETALLE17|“Momentos de control del monoplaza en 2026, pero cada vez más locos... ¿Acertamos con el ranking?”, publicó la cuenta oficial en sus redes al mostrar un compilado donde se ven distintas acciones de varios de los pilotos
 FUENTE17|La Nacion
-NOTICIA18|Cada animal cuenta: el proyecto clave para una especie que la caza furtiva y la deforestació...
-DETALLE18|El Plan de Suplementación de Tapires de Jujuy une al gobierno provincial con la Fundación Franz Weber, Rewilding Argentina, el Ecoparque porteño y una reserva privada
-FUENTE18|La Nacion
-NOTICIA19|Familiares, amigos y colegas despiden a Luis Landriscina en la sede del Automóvil Club Argen...
-DETALLE19|El gran humorista y maestro de la palabra murió ayer, en el día de su cumpleaños 91
+NOTICIA18|Conmoción en el fútbol: un jugador del Mamelodi, subcampeón de la Copa Intercontinental, est...
+DETALLE18|Se trata de Arthur Sales, delantero brasileño de 24 años y que hace cuatro días enfrentó al PSG en Qatar. El comunicado del club sudafricano confirmó que tuvo que ser operado inmediatamente.
+FUENTE18|Clarin
+NOTICIA19|Reemplazar el azúcar por edulcorantes: qué beneficios y riesgos tiene
+DETALLE19|Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar
 FUENTE19|La Nacion
-NOTICIA20|Las autoridades de Irán detienen a 26 personas antes de aniversario de ola de protestas
-DETALLE20|Veintiséis sospechosos de integrar una célula insurgente fueron arrestados en Hamedán, evitando posibles ataques violentos. La acción conjunta de seguridad iraní se produce en la antesala del aniversario de las protestas masivas del año pasado.
-FUENTE20|Clarin
+NOTICIA20|Cada animal cuenta: el proyecto clave para una especie que la caza furtiva y la deforestació...
+DETALLE20|El Plan de Suplementación de Tapires de Jujuy une al gobierno provincial con la Fundación Franz Weber, Rewilding Argentina, el Ecoparque porteño y una reserva privada
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
