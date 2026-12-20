@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24.6 C - Parcialmente nublado - Viento 2.4 km/h N
-ACTUALIZADO|2026-12-20 18:17:47
+CLIMA|24.2 C - Parcialmente nublado - Viento 3.5 km/h N
+ACTUALIZADO|2026-12-20 19:01:14
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La despedida de Carlos Tevez, en vivo: el minuto a minuto en la Bombonera
-DETALLE1|El exfutbolista vivirá su homenaje en el club que lo formó y fue ídolo
+NOTICIA1|Cierra un paso fronterizo clave entre la Argentina y Paraguay por la crecida del río Pilcomayo
+DETALLE1|La medida rige desde las 00 de este lunes y afecta al puente internacional San Ignacio de Loyola, que une Clorinda, en Formosa, con Puerto Falcón, del lado paraguayo; la inundación del área de controles impide realizar los trámites fronterizos con seguridad
 FUENTE1|La Nacion
-NOTICIA2|Sturzenegger defendió la derogación de la ley que obligaba a construir teatros cuando se dem...
-DETALLE2|La normativa declaraba de interés nacional la actividad teatral; desde la Asociación Argentina de Actores y Actrices denunciaron un “nuevo ataque a la cultura argentina”
+NOTICIA2|La despedida de Carlos Tevez, en vivo: el minuto a minuto en la Bombonera
+DETALLE2|El exfutbolista vivirá su homenaje en el club que lo formó y fue ídolo
 FUENTE2|La Nacion
-NOTICIA3|Artemis II: Victor Glover relató cómo se siente el despegue de una misión espacial
-DETALLE3|El astronauta describió una de las sensaciones más extremas del reingreso a la Tierra; la tripulación también repasó los hitos de una misión histórica
+NOTICIA3|Los bancos internacionales preparan créditos multimillonarios para Vaca Muerta pese al salto...
+DETALLE3|Argentina LNG y TGS avanzan en la obtención de fondos para sus proyectos de inversión; el contraste con el freno de las emisiones de deuda de empresas y provincias y las dificultades del Gobierno para volver a Wall Street
 FUENTE3|La Nacion
-NOTICIA4|El “zar de la frontera” reaparece y advierte que las deportaciones del ICE continuarán por a...
-DETALLE4|Tom Homan advirtió que los operativos masivos del ICE en ciudades santuario seguirán dos años más.
+NOTICIA4|El permiso de trabajo EAD ya no es automático para los inmigrantes y el Uscis aplica una reg...
+DETALLE4|Las renovaciones presentadas desde el 30 de octubre de 2025 ya no prolongan la validez del permiso mientras se tramitan; la regla final rige desde octubre de 2026.
 FUENTE4|La Nacion
-NOTICIA5|El ejercicio que ayuda a prevenir la pérdida de masa muscular y se puede hacer sin ir al gim...
-DETALLE5|El entrenador Álvaro Puche planteó una alternativa para poner en práctica a partir de los 60 años orientada a preservar la calidad de vida en esta etapa
+NOTICIA5|Arsenal 3 vs. Manchester United 2: el líder le ganó al último de la Premier League en un par...
+DETALLE5|Sigue apartado de la convocatoria Lisandro Martínez en Manchester United
 FUENTE5|La Nacion
-NOTICIA6|La OMS informó que China registró tres casos de coronavirus MERS: una de las personas infect...
-DETALLE6|El organismo internacional recibió la notificación el 18 de diciembre y señaló que los afectados no salieron de la localidad durante las dos semanas previas a los síntomas ni compartían nexos epidemiológicos directos
-FUENTE6|Infobae Mundo
-NOTICIA7|Incendio en Recoleta: humo y un amplio operativo en un edificio de avenida Callao y Juncal
-DETALLE7|El incidente tuvo lugar en el inmueble situado sobre avenida Callao al 1356, entre Juncal y Pacheco de Melo; al menos siete móviles del SAME trabajan en el lugar
+NOTICIA6|Borracho, perdió el control del auto y subió a la vereda: chocó ocho motos y dos bicicletas
+DETALLE6|Ocurrió en Olazábal al 5400, Villa Urquiza
+FUENTE6|La Nacion
+NOTICIA7|Intendentes irán a la Corte Suprema contra el gobierno nacional por los subsidios al transporte
+DETALLE7|Encabezan la movida el cordobés Daniel Passerini y el rosarino Pablo Javkin; el máximo tribunal hace dos meses aceptó un planteo del gobernador bonaerense Kicillof
 FUENTE7|La Nacion
-NOTICIA8|La mirada de River más allá de los dos títulos: volvió a sentirse orgulloso de su fútbol
-DETALLE8|Con la obtención del Clausura y el Trofeo de Campeones, el equipo de Ponzio se sintió representativo de un estilo histórico
+NOTICIA8|Deportivo Madryn: el nuevo integrante de la Liga Profesional que regresa el fútbol de primer...
+DETALLE8|Tiene un estadio para 25 mil personas habilitado por la Conmebol y una estrecha relación con la política local
 FUENTE8|La Nacion
-NOTICIA9|Caputo recibe a la UIA en medio de la preocupación de los industriales por la actividad, el ...
-DETALLE9|Una de cada cuatro empresas prevé reducir personal en los próximos 12 meses; la entidad busca avanzar en un pacto fiscal federal para mejorar la competitividad
+NOTICIA9|Sturzenegger defendió la derogación de la ley que obligaba a construir teatros cuando se dem...
+DETALLE9|La normativa declaraba de interés nacional la actividad teatral; desde la Asociación Argentina de Actores y Actrices denunciaron un “nuevo ataque a la cultura argentina”
 FUENTE9|La Nacion
-NOTICIA10|El PP y Vox presionan a Sánchez para que no indulte al ex fiscal general antes de dejar el p...
-DETALLE10|Los partidos cuestionan que el presidente en funciones pueda conceder el perdón a Álvaro García Ortiz en su último Consejo de Ministros, previsto para este lunes
-FUENTE10|La Nacion
-NOTICIA11|Quiénes juegan el partido despedida de Tevez: esta es la lista de los invitados que confirma...
-DETALLE11|La organización anunció en la previa cómo están conformados los equipos, el Boca de Carlos Bianchi y Los Apache de Roberto Mancini
+NOTICIA10|Estados Unidos y China, un año de treguas y cumbres que no frenan su creciente rivalidad global
+DETALLE10|Los cuatro encuentros del año entre Donald Trump y Xi Jinping sentaron las bases de una estabilidad estratégica, pero no frenaron la pugna por el liderazgo productivo y digital.Mientras Washington intenta recortar su dependencia en componentes electrónicos y minerales críticos, Beijing acelera la búsqueda de autosuf...
+FUENTE10|Clarin
+NOTICIA11|Artemis II: Victor Glover relató cómo se siente el despegue de una misión espacial
+DETALLE11|El astronauta describió una de las sensaciones más extremas del reingreso a la Tierra; la tripulación también repasó los hitos de una misión histórica
 FUENTE11|La Nacion
-NOTICIA12|La historia y los nexos del Kirchner que quedó involucrado en el caso de corrupción y muerte...
-DETALLE12|Rodrigo Carlos Kirchner es el hijo de Carlos Kirchner, el primo del ex presidente y ex funcionario que estuvo preso por la corrupción K. Apareció mencionado en la estructura de coimas de la delegación del PAMI provincial y maneja una inmobiliaria en el sur.
-FUENTE12|Clarin
-NOTICIA13|Economía de la innovación, un motor oculto detrás de nuestra matriz productiva
-DETALLE13|La creación de valor emerge cuando ese conocimiento se vuelve aplicado, penetra en los procesos productivos y transforma la materia.
-FUENTE13|Clarin
-NOTICIA14|El Foro de Davos puso a la salud del cerebro humano en la agenda: el expositor argentino y l...
-DETALLE14|La cita de la élite mundial de los negocios prestará especial atención a lo que se ha dado en llamar Capital cerebral. Invitaron al neurólogo Facundo Manes a exponer ante el Foro que arranca el 18 de enero en la villa alpina suiza.La presencia argentina.
-FUENTE14|Clarin
-NOTICIA15|Ingresos Brutos, el impuesto que enfrenta a Caputo con los gobernadores, suma el reclamo de ...
-DETALLE15|La carga tributaria sobre ese segmento creció 49,6% entre 2010 y este año. La Cámara Argentina de Mayoristas advierte por el efecto acumulativo
+NOTICIA12|El “zar de la frontera” reaparece y advierte que las deportaciones del ICE continuarán por a...
+DETALLE12|Tom Homan advirtió que los operativos masivos del ICE en ciudades santuario seguirán dos años más.
+FUENTE12|La Nacion
+NOTICIA13|El ejercicio que ayuda a prevenir la pérdida de masa muscular y se puede hacer sin ir al gim...
+DETALLE13|El entrenador Álvaro Puche planteó una alternativa para poner en práctica a partir de los 60 años orientada a preservar la calidad de vida en esta etapa
+FUENTE13|La Nacion
+NOTICIA14|La OMS informó que China registró tres casos de coronavirus MERS: una de las personas infect...
+DETALLE14|El organismo internacional recibió la notificación el 18 de diciembre y señaló que los afectados no salieron de la localidad durante las dos semanas previas a los síntomas ni compartían nexos epidemiológicos directos
+FUENTE14|Infobae Mundo
+NOTICIA15|Incendio en Recoleta: humo y un amplio operativo en un edificio de avenida Callao y Juncal
+DETALLE15|El incidente tuvo lugar en el inmueble situado sobre avenida Callao al 1356, entre Juncal y Pacheco de Melo; al menos siete móviles del SAME trabajan en el lugar
 FUENTE15|La Nacion
-NOTICIA16|Al filo del fin de año, el peronismo no resigna su jugada por la reelección indefinida de lo...
-DETALLE16|El justicialismo evalúa una avanzada final en la Legislatura provincial; expectantes, los intendentes no descartan intentos el año que viene
+NOTICIA16|La mirada de River más allá de los dos títulos: volvió a sentirse orgulloso de su fútbol
+DETALLE16|Con la obtención del Clausura y el Trofeo de Campeones, el equipo de Ponzio se sintió representativo de un estilo histórico
 FUENTE16|La Nacion
-NOTICIA17|Abel Pintos sorprendió a los fieles en la Basílica de San Nicolás
-DETALLE17|El músico se presentará esta noche en la localidad bonaerense
-FUENTE17|La Nacion
-NOTICIA18|Gobernador de Florida dice que mandar tropas de EEUU a Cuba "no tendría éxito"
-DETALLE18|DeSantis descarta intervención militar en Cuba, sugiriendo que un cambio efectivo debe surgir de la población local. Destaca intentos fallidos previos.Mientras aumentan rumores sobre acciones militares, Trump y Rubio coinciden en la necesidad de un cambio, aunque advierten que tomará tiempo. Díaz-Canel rechaza inter...
-FUENTE18|Clarin
-NOTICIA19|El oficialismo busca cerrar el paquete de extraordinarias con una jornada de doble sesión
-DETALLE19|Diputados tratará las modificaciones al Presupuesto y al Súper RIGI para darles sanción definitiva al filo de las sesiones extraordinarias.En paralelo, el Senado se reunirá de forma exclusiva para respaldar el tratado bilateral con la administración norteamericana tras el reclamo del Ejecutivo.
-FUENTE19|Clarin
-NOTICIA20|Estados Unidos mató a otras cuatro personas en un ataque contra una lancha en el Caribe y ya...
-DETALLE20|La ofensiva del gobierno de Donald Trump contra presuntos narcotraficantes en América Latina también dejó tres sobrevivientes en un operativo en el Pacífico; crecen los cuestionamientos sobre la legalidad de los ataques
-FUENTE20|La Nacion
+NOTICIA17|Crece la polémica por la tobillera de Cristina Kirchner: la Corte ya había ratificado que te...
+DETALLE17|Sin embargo, los jueces Borinsky y Barroetaveña de la Casación avalaron que se la saquen y le flexibilicen las visitas. La fiscalía estudia si apela la decisión.
+FUENTE17|Clarin
+NOTICIA18|Caputo recibe a la UIA en medio de la preocupación de los industriales por la actividad, el ...
+DETALLE18|Una de cada cuatro empresas prevé reducir personal en los próximos 12 meses; la entidad busca avanzar en un pacto fiscal federal para mejorar la competitividad
+FUENTE18|La Nacion
+NOTICIA19|El PP y Vox presionan a Sánchez para que no indulte al ex fiscal general antes de dejar el p...
+DETALLE19|Los partidos cuestionan que el presidente en funciones pueda conceder el perdón a Álvaro García Ortiz en su último Consejo de Ministros, previsto para este lunes
+FUENTE19|La Nacion
+NOTICIA20|El último adiós a Luis Landriscina: la emotiva despedida de familiares y amigos
+DETALLE20|Su círculo íntimo y referentes de la cultura dijeron presente en el Automóvil Club Argentino, para rendirle homenaje.El artista chaqueño falleció el sábado, el mismo día en que cumplía 91 años.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
