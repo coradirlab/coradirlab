@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.2 C - Despejado - Viento 30 km/h O
-ACTUALIZADO|2026-12-20 06:30:22
+CLIMA|15.6 C - Despejado - Viento 29.2 km/h O
+ACTUALIZADO|2026-12-20 07:01:18
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Vivían en un lugar que la erupción de un volcán destruyó, volvieron e hicieron “un barrio” d...
-DETALLE1|Ubicada en Cabo Verde, sobre la isla de Fogo, esta comunidad de 950 habitantes está asentada dentro de una caldera del volcán
-FUENTE1|La Nacion
-NOTICIA2|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
-DETALLE2|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
+NOTICIA1|Eisenkot prometió que “no se rendirá ante la violencia” tras las protestas contra su gobiern...
+DETALLE1|Las autoridades detuvieron a 45 personas y 43 policías resultaron heridos durante los disturbios que estallaron en Tel Aviv el sábado por la noche. La manifestación de la derecha había sido convocada por el ex primer ministro Benjamin Netanyahu, desplazado del poder este mes
+FUENTE1|Infobae Mundo
+NOTICIA2|Vivían en un lugar que la erupción de un volcán destruyó, volvieron e hicieron “un barrio” d...
+DETALLE2|Ubicada en Cabo Verde, sobre la isla de Fogo, esta comunidad de 950 habitantes está asentada dentro de una caldera del volcán
 FUENTE2|La Nacion
 NOTICIA3|Horóscopo: cómo será tu semana del 20 al 26 de diciembre de 2026
 DETALLE3|Las predicciones de Kirón sobre el amor, el dinero y la suerte
 FUENTE3|La Nacion
-NOTICIA4|Seguridad vial: subieron el 30% los casos de conductores alcoholizados y en una provincia la...
-DETALLE4|Preocupa en Mendoza la situación, aunque paradójicamente bajó la mortalidad en siniestros viales; más controles en las calles
+NOTICIA4|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
+DETALLE4|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
 FUENTE4|La Nacion
-NOTICIA5|"Pensé que estaría bien cuando perdí mi empleo a los 66, pero no fue así" una mujer cuenta c...
-DETALLE5|Luego del despido envió más de 200 solicitudes y tuvo 32 entrevistas, pero nadie la contrató.Usaban eufemismos para decirle que era “demasiado vieja” para volver a trabajar.
-FUENTE5|Clarin
-NOTICIA6|Ucrania lanzó un segundo bombardeo contra el puente de Crimea en menos de tres días: suspend...
-DETALLE6|Las autoridades locales señalaron que la ofensiva superó los 200 aparatos y proyectiles lanzados, mientras la operadora de cercanías confirmó la paralización del servicio por segunda vez en una semana
-FUENTE6|Infobae Mundo
-NOTICIA7|Entra en vigor el 1 de enero: el Gobierno eleva los límites de los préstamos hipotecarios pa...
-DETALLE7|La Administración Federal de Vivienda o FHA publicó cuánto se podrá financiar según el valor de la vivienda y el condado de residencia.
-FUENTE7|Clarin
-NOTICIA8|Gabriella de Mónaco cumplió 12 años y su maquillaje abrió un debate entre expertos: "Una niñ...
-DETALLE8|La hija de Alberto II y Charlène de Mónaco volvió a llamar la atención por sus apariciones públicas y sus elecciones de belleza. Dos maquilladores analizaron sus looks y dieron opiniones diferentes sobre cuánto maquillaje es apropiado a esa edad.
+NOTICIA5|Seguridad vial: subieron el 30% los casos de conductores alcoholizados y en una provincia la...
+DETALLE5|Preocupa en Mendoza la situación, aunque paradójicamente bajó la mortalidad en siniestros viales; más controles en las calles
+FUENTE5|La Nacion
+NOTICIA6|"Pensé que estaría bien cuando perdí mi empleo a los 66, pero no fue así" una mujer cuenta c...
+DETALLE6|Luego del despido envió más de 200 solicitudes y tuvo 32 entrevistas, pero nadie la contrató.Usaban eufemismos para decirle que era “demasiado vieja” para volver a trabajar.
+FUENTE6|Clarin
+NOTICIA7|Ucrania lanzó un segundo bombardeo contra el puente de Crimea en menos de tres días: suspend...
+DETALLE7|Las autoridades locales señalaron que la ofensiva superó los 200 aparatos y proyectiles lanzados, mientras la operadora de cercanías confirmó la paralización del servicio por segunda vez en una semana
+FUENTE7|Infobae Mundo
+NOTICIA8|Entra en vigor el 1 de enero: el Gobierno eleva los límites de los préstamos hipotecarios pa...
+DETALLE8|La Administración Federal de Vivienda o FHA publicó cuánto se podrá financiar según el valor de la vivienda y el condado de residencia.
 FUENTE8|Clarin
-NOTICIA9|Anna Starobinets, periodista y escritora rusa en Barcelona, explica cómo anticipar lo que es...
-DETALLE9|Una novela de 2011 imaginó un mundo dependiente de un sistema que piensa por todos.Su autora no se declara optimista.
+NOTICIA9|Gabriella de Mónaco cumplió 12 años y su maquillaje abrió un debate entre expertos: "Una niñ...
+DETALLE9|La hija de Alberto II y Charlène de Mónaco volvió a llamar la atención por sus apariciones públicas y sus elecciones de belleza. Dos maquilladores analizaron sus looks y dieron opiniones diferentes sobre cuánto maquillaje es apropiado a esa edad.
 FUENTE9|Clarin
-NOTICIA10|Abdirahman Kahin, inmigrante de Djibouti y fundador de Afro Deli, sobre su camino al reconoc...
-DETALLE10|Llegó a Estados Unidos en 1996 y años después abrió un restaurante de comida africana en Minnesota.En 2023 terminó recibiendo en Washington el mayor reconocimiento de la SBA para un pequeño empresario.
+NOTICIA10|Anna Starobinets, periodista y escritora rusa en Barcelona, explica cómo anticipar lo que es...
+DETALLE10|Una novela de 2011 imaginó un mundo dependiente de un sistema que piensa por todos.Su autora no se declara optimista.
 FUENTE10|Clarin
-NOTICIA11|La Despedida de Tevez, del Faena a Fuerte Apache: invitados de lujo, paquetes VIP y el magne...
-DETALLE11|Caniggia, Sorín, Abila y Cagna jugarán el domingo y repasan su vínculo con el Apache.El partido es la culminación de una serie de eventos que lo tienen como protagonista.
+NOTICIA11|Abdirahman Kahin, inmigrante de Djibouti y fundador de Afro Deli, sobre su camino al reconoc...
+DETALLE11|Llegó a Estados Unidos en 1996 y años después abrió un restaurante de comida africana en Minnesota.En 2023 terminó recibiendo en Washington el mayor reconocimiento de la SBA para un pequeño empresario.
 FUENTE11|Clarin
-NOTICIA12|Síndrome del Grinch: por qué algunas personas rechazan la Navidad y cómo reconocerlo
-DETALLE12|La psicóloga Beatriz Goldberg analizó en LN+ las causas detrás del malestar emocional y el rechazo a los festejos de fin de año; propuso herramientas para enfrentar esa melancolía y saber gestionar el “peso de los balances” de diciembre
-FUENTE12|La Nacion
-NOTICIA13|Se avecinan 48 horas calurosas, inestables y con precipitaciones intermitentes: las zonas af...
-DETALLE13|El AMBA tendrá máximas cercanas a los 31°C y posibilidades de lluvias aisladas durante el domingo y el lunes; qué anticipan las primeras tendencias para Nochebuena y Navidad
+NOTICIA12|La Despedida de Tevez, del Faena a Fuerte Apache: invitados de lujo, paquetes VIP y el magne...
+DETALLE12|Caniggia, Sorín, Abila y Cagna jugarán el domingo y repasan su vínculo con el Apache.El partido es la culminación de una serie de eventos que lo tienen como protagonista.
+FUENTE12|Clarin
+NOTICIA13|Síndrome del Grinch: por qué algunas personas rechazan la Navidad y cómo reconocerlo
+DETALLE13|La psicóloga Beatriz Goldberg analizó en LN+ las causas detrás del malestar emocional y el rechazo a los festejos de fin de año; propuso herramientas para enfrentar esa melancolía y saber gestionar el “peso de los balances” de diciembre
 FUENTE13|La Nacion
-NOTICIA14|El Congreso aprueba una amplia reforma del deporte universitario y la envía a Trump
-DETALLE14|El Senado de EE.UU. aprobó una reforma que regula la compensación y traspasos en deportes universitarios, avanzando hacia una legislación histórica. El proyecto, respaldado por Trump, limita jugadores internacionales y gastos contractuales, generando críticas por posibles restricciones a deportistas.
-FUENTE14|Clarin
-NOTICIA15|Gadi Eisenkot conversó con el presidente Emiratos Árabes Unidos y acordaron desarrollar la c...
-DETALLE15|El jefe de Gobierno israelí elogió durante la llamada la “decisión histórica” del líder emiratí de suscribir los Acuerdos de Abraham y ratificó su intención de fortalecer el vínculo entre los dos Estados
-FUENTE15|Infobae Mundo
-NOTICIA16|Un herrero creó su orfebrería en el sótano de su casa y ahora está en el distrito de moda de...
-DETALLE16|Michael Studebaker empezó a trabajar el metal con un martillo y un yunque en el sótano de su casa.Un pedido grande puso a prueba el taller y ayudó a abrir el camino hacia una de las zonas más exclusivas de la ciudad.
-FUENTE16|Clarin
-NOTICIA17|"Alto riesgo, alta recompensa": cómo dos organizaciones latinas en San Francisco y Phoenix c...
-DETALLE17|Comenzó como una propuesta lúdica, basada en un tradicional juego mexicano.En cinco años consiguió ayudar a decenas de dueños de comercios.
+NOTICIA14|Se avecinan 48 horas calurosas, inestables y con precipitaciones intermitentes: las zonas af...
+DETALLE14|El AMBA tendrá máximas cercanas a los 31°C y posibilidades de lluvias aisladas durante el domingo y el lunes; qué anticipan las primeras tendencias para Nochebuena y Navidad
+FUENTE14|La Nacion
+NOTICIA15|El Congreso aprueba una amplia reforma del deporte universitario y la envía a Trump
+DETALLE15|El Senado de EE.UU. aprobó una reforma que regula la compensación y traspasos en deportes universitarios, avanzando hacia una legislación histórica. El proyecto, respaldado por Trump, limita jugadores internacionales y gastos contractuales, generando críticas por posibles restricciones a deportistas.
+FUENTE15|Clarin
+NOTICIA16|Gadi Eisenkot conversó con el presidente Emiratos Árabes Unidos y acordaron desarrollar la c...
+DETALLE16|El jefe de Gobierno israelí elogió durante la llamada la “decisión histórica” del líder emiratí de suscribir los Acuerdos de Abraham y ratificó su intención de fortalecer el vínculo entre los dos Estados
+FUENTE16|Infobae Mundo
+NOTICIA17|Un herrero creó su orfebrería en el sótano de su casa y ahora está en el distrito de moda de...
+DETALLE17|Michael Studebaker empezó a trabajar el metal con un martillo y un yunque en el sótano de su casa.Un pedido grande puso a prueba el taller y ayudó a abrir el camino hacia una de las zonas más exclusivas de la ciudad.
 FUENTE17|Clarin
-NOTICIA18|Dólar blue hoy: a cuánto cotiza este domingo 20 de diciembre
-DETALLE18|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
+NOTICIA18|"Alto riesgo, alta recompensa": cómo dos organizaciones latinas en San Francisco y Phoenix c...
+DETALLE18|Comenzó como una propuesta lúdica, basada en un tradicional juego mexicano.En cinco años consiguió ayudar a decenas de dueños de comercios.
 FUENTE18|Clarin
-NOTICIA19|El actual jefe de la SIDE, Cristian Auguadra, gestionó bienes de la familia de Lázaro Báez
-DETALLE19|Asesoró al hijo menor y a la exesposa del presunto testaferro de los Kirchner tras el divorcio y el reparto de los bienes gananciales, incluso cuando ya era el “Señor 5″ de la inteligencia argentina
-FUENTE19|La Nacion
-NOTICIA20|Mauro Peinipil fue increpado por un hincha tras su expulsión en la final por el ascenso ante...
-DETALLE20|Recibió dos amarillas antes de que termine el primer tiempo y, minutos antes, había pedido el cambio; tras las acusaciones, cerró sus redes sociales
+NOTICIA19|Dólar blue hoy: a cuánto cotiza este domingo 20 de diciembre
+DETALLE19|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
+FUENTE19|Clarin
+NOTICIA20|El actual jefe de la SIDE, Cristian Auguadra, gestionó bienes de la familia de Lázaro Báez
+DETALLE20|Asesoró al hijo menor y a la exesposa del presunto testaferro de los Kirchner tras el divorcio y el reparto de los bienes gananciales, incluso cuando ya era el “Señor 5″ de la inteligencia argentina
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
