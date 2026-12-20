@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|17.2 C - Despejado - Viento 31.8 km/h O
-ACTUALIZADO|2026-12-20 01:01:11
+ACTUALIZADO|2026-12-20 01:05:00
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Tini Stoessel y Rodrigo De Paul dieron el “sí” en una ceremonia simbólica
@@ -36,23 +36,23 @@ FUENTE10|La Nacion
 NOTICIA11|Victorias y amenazas de Milei
 DETALLE11|
 FUENTE11|La Nacion
-NOTICIA12|Usuario y contraseña
-DETALLE12|“Creo que no chocó porque [el árbol] no está documentado” (De Pablo Bereciartua, ministro de Movilidad porteño sobre el incendio del Trambús)
+NOTICIA12|El “empresario de Dios”
+DETALLE12|
 FUENTE12|La Nacion
 NOTICIA13|La reactivación hay que merecerla
 DETALLE13|El crecimiento sostenido exige confianza, y la confianza precisa terminar con creencias asociadas al Viva la Pepa de las soluciones fáciles, siempre fracasadas
 FUENTE13|La Nacion
-NOTICIA14|El “empresario de Dios”
-DETALLE14|
+NOTICIA14|Usuario y contraseña
+DETALLE14|“Creo que no chocó porque [el árbol] no está documentado” (De Pablo Bereciartua, ministro de Movilidad porteño sobre el incendio del Trambús)
 FUENTE14|La Nacion
 NOTICIA15|Lo encontraron dentro de una caja de cartón cuando le quedaban apenas unos instantes de vida...
 DETALLE15|
 FUENTE15|La Nacion
-NOTICIA16|Periodismo y política: el legado de un padre
-DETALLE16|Que un inminente aniversario sirva para reafirmar los valores más nobles de la política y la misión del periodismo profesional
+NOTICIA16|Cartas de lectores: La alegría de la Navidad, la paciencia de los argebtinos, más allá de la...
+DETALLE16|
 FUENTE16|La Nacion
-NOTICIA17|Cartas de lectores: La alegría de la Navidad, la paciencia de los argebtinos, más allá de la...
-DETALLE17|
+NOTICIA17|Periodismo y política: el legado de un padre
+DETALLE17|Que un inminente aniversario sirva para reafirmar los valores más nobles de la política y la misión del periodismo profesional
 FUENTE17|La Nacion
 NOTICIA18|Mirtha, la reina madre argenta, vuelve a su trono
 DETALLE18|
@@ -60,8 +60,8 @@ FUENTE18|La Nacion
 NOTICIA19|Así construyó Elizabeth Holmes el colosal fraude que captó a millonarios y poderosos
 DETALLE19|El documental que muestra la intimidad de la exempresaria antes de ingresar en prisión ya es un fenómeno; las fallas que facilitaron la estafa de la que habló el mundo
 FUENTE19|La Nacion
-NOTICIA20|Dulce de batata en el museo
-DETALLE20|Una obra conjunta que resume 40 mil años de historia del arte con erudición y síntesis, para entendidos y novatos
+NOTICIA20|El 2026 fue el año de la IA y en el 2027 decidiremos si nos subimos a la nueva ola
+DETALLE20|La elección de 2027 resultará crucial para determinar el rol que cumplirá la Argentina en esta revolución sin precedentes
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
