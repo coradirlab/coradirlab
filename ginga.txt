@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24.5 C - Mayormente despejado - Viento 6.3 km/h O
-ACTUALIZADO|2026-12-20 20:01:18
+CLIMA|24.5 C - Mayormente despejado - Viento 7.8 km/h O
+ACTUALIZADO|2026-12-20 20:22:18
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|La despedida de Carlos Tevez, en vivo: el minuto a minuto en la Bombonera
 DETALLE1|El exfutbolista vivirá su homenaje en el club que lo formó y fue ídolo
 FUENTE1|La Nacion
-NOTICIA2|Un leal a Lula asumirá en la cancillería con el desafío de encauzar el vínculo con Trump y M...
-DETALLE2|El presidente brasileño designó a Audo Faleiro, un diplomático de estrecha confianza política, para conducir Itamaraty desde enero
+NOTICIA2|Las perlitas del partido de despedida de Carlos Tevez: del golpe de Sorín al error en el anu...
+DETALLE2|Ambos episodios, cargados de humor, ocurrieron durante el ingreso de las figuras que participarán del amistoso, que enfrentará a dos equipos: Boca Juniors y Los Apaches
 FUENTE2|La Nacion
 NOTICIA3|Leo Messi, en la despedida de Tevez: “Mi viejo también quería eso, que estuviera dentro de u...
 DETALLE3|El excapitán de la selección argentina recordó a su padre, Jorge, y contó cómo el acompañamiento de su familia y del cuerpo técnico de Lionel Scaloni lo ayudó a atravesar uno de los momentos más difíciles de su vida
 FUENTE3|La Nacion
-NOTICIA4|Israel advirtió a la Junta de Paz que intervendrá militarmente contra Hamas si el grupo terr...
-DETALLE4|El ultimátum fue transmitido por el ministro de Defensa, Avigdor Liberman, a los principales representantes del organismo, encargado de supervisar la implementación del plan de Donald Trump para la administración y reconstrucción de Gaza
-FUENTE4|Infobae Mundo
-NOTICIA5|León XIV celebró la liberación de presos en la isla, pero crecen los reclamos por los deteni...
-DETALLE5|Durante el Ángelus, el Papa valoró el indulto de 709 personas anunciado por el gobierno de Miguel Díaz-Canel y pidió que otros países sigan el ejemplo
+NOTICIA4|La ciudad de California que busca prohibir operativos de ICE en propiedades municipales y am...
+DETALLE4|Nithya Raman propone ampliar la prohibición de operativos del ICE en Los Ángeles y más fondos para defensa legal. Qué rige hoy y qué falta definir.
+FUENTE4|La Nacion
+NOTICIA5|Joseph Pilates y su explicación de por qué los malos hábitos pueden dañar nuestra salud
+DETALLE5|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
 FUENTE5|La Nacion
-NOTICIA6|Martín Quiroz, abogado de inmigración, sobre el nuevo requisito del Uscis: “Hay que manejar ...
-DETALLE6|Nuevo requisito del Uscis: el abogado Martín Quiroz explica qué deben saber los inmigrantes sobre sus redes sociales y los contenidos vinculados con ideologías políticas
+NOTICIA6|Un leal a Lula asumirá en la cancillería con el desafío de encauzar el vínculo con Trump y M...
+DETALLE6|El presidente brasileño designó a Audo Faleiro, un diplomático de estrecha confianza política, para conducir Itamaraty desde enero
 FUENTE6|La Nacion
-NOTICIA7|Atlético Madrid ganó 2-0 pese a no tener a Julián Alvarez y Real Madrid goleó 3-0 por Mbappé...
-DETALLE7|En Vigo, los de Simeone se impusieron por aportes de sus defensores; el Merengue jugó incómodo en Galicia, pero lo resolvió fácil
-FUENTE7|La Nacion
-NOTICIA8|Cierra un paso fronterizo clave entre la Argentina y Paraguay por la crecida de los ríos
-DETALLE8|La medida rige desde las 00 de este lunes y afecta al puente internacional San Ignacio de Loyola, que une Clorinda, en Formosa, con Puerto Falcón, del lado paraguayo; la inundación del área de controles impide realizar los trámites fronterizos con seguridad
+NOTICIA7|Israel advirtió a la Junta de Paz que intervendrá militarmente contra Hamas si el grupo terr...
+DETALLE7|El ultimátum fue transmitido por el ministro de Defensa, Avigdor Liberman, a los principales representantes del organismo, encargado de supervisar la implementación del plan de Donald Trump para la administración y reconstrucción de Gaza
+FUENTE7|Infobae Mundo
+NOTICIA8|León XIV celebró la liberación de presos en la isla, pero crecen los reclamos por los deteni...
+DETALLE8|Durante el Ángelus, el Papa valoró el indulto de 709 personas anunciado por el gobierno de Miguel Díaz-Canel y pidió que otros países sigan el ejemplo
 FUENTE8|La Nacion
-NOTICIA9|Boca y Palmeiras: cuándo se juega la Recopa Sudamericana 2027
-DETALLE9|La definición será con partidos de ida y vuelta, primero en Buenos Aires y después en San Pablo
+NOTICIA9|Martín Quiroz, abogado de inmigración, sobre el nuevo requisito del Uscis: “Hay que manejar ...
+DETALLE9|Nuevo requisito del Uscis: el abogado Martín Quiroz explica qué deben saber los inmigrantes sobre sus redes sociales y los contenidos vinculados con ideologías políticas
 FUENTE9|La Nacion
-NOTICIA10|Tierra del Fuego: en una semana se suicidaron dos adolescentes de 18 y se reaviva el debate ...
-DETALLE10|Los casos de Tolhuin y Ushuaia vuelven a conmocionar a una provincia cuya tasa de suicidio supera a la nacional desde hace casi una década; piden guardias de salud mental activas las 24 horas
+NOTICIA10|Atlético Madrid ganó 2-0 pese a no tener a Julián Alvarez y Real Madrid goleó 3-0 por Mbappé...
+DETALLE10|En Vigo, los de Simeone se impusieron por aportes de sus defensores; el Merengue jugó incómodo en Galicia, pero lo resolvió fácil
 FUENTE10|La Nacion
-NOTICIA11|Fito Páez anunció que dejará de tocar para dedicarse a estudiar música en 2027
-DETALLE11|El músico sorprendió en Rosario con la revelación al público que asistió anoche al primero de los tres conciertos para despedir el año
+NOTICIA11|Cierra un paso fronterizo clave entre la Argentina y Paraguay por la crecida de los ríos
+DETALLE11|La medida rige desde las 00 de este lunes y afecta al puente internacional San Ignacio de Loyola, que une Clorinda, en Formosa, con Puerto Falcón, del lado paraguayo; la inundación del área de controles impide realizar los trámites fronterizos con seguridad
 FUENTE11|La Nacion
-NOTICIA12|Avengers: Doomsday domina la taquilla global mientras Duna: parte 3 enfrenta una crisis inte...
-DETALLE12|El film de Marvel sumó 975 millones de dólares de recaudación durante sus primeros días en las salas de cine todo el mundo
+NOTICIA12|Boca y Palmeiras: cuándo se juega la Recopa Sudamericana 2027
+DETALLE12|La definición será con partidos de ida y vuelta, primero en Buenos Aires y después en San Pablo
 FUENTE12|La Nacion
-NOTICIA13|La Federación Argentina de Box habló sobre el evento Párense de Manos: “Ponen en riesgo la s...
-DETALLE13|Desde la asociación que preside Luis Arturo Doff calificaron este tipo de certámenes como “espectáculos mediáticos” y aclararon que no tienen vínculo con su organización
+NOTICIA13|Tierra del Fuego: en una semana se suicidaron dos adolescentes de 18 y se reaviva el debate ...
+DETALLE13|Los casos de Tolhuin y Ushuaia vuelven a conmocionar a una provincia cuya tasa de suicidio supera a la nacional desde hace casi una década; piden guardias de salud mental activas las 24 horas
 FUENTE13|La Nacion
-NOTICIA14|Alexander Zverev y Nico Hülkenberg, presuntas víctimas de una estafa millonaria de un expilo...
-DETALLE14|El tenista alemán le habría prestado 2,8 millones de euros a Adrian Sutil a cambio de un exclusivo superdeportivo que nunca recibió.El acusado está en prisión preventiva y la Fiscalía alemana calcula un perjuicio económico de al menos 48 millones de euros.
-FUENTE14|Clarin
-NOTICIA15|Aria Vega, la revelación del año en la música latina: el fenómeno que puso a hablar a todos ...
-DETALLE15|La nacida en Barranquilla logró su consolidación definitiva en este 2026, que lo cierra con el Grammy Latino a Mejor Artista Nuevo.A fuerza de un estilo propio, afianzó dos hits que se destacaron en distintos rankings y son virales en redes sociales.
-FUENTE15|Clarin
-NOTICIA16|Desde la medianoche cierran el paso fronterizo Clorinda-Puerto Falcón entre Argentina y Para...
-DETALLE16|La crecida del río Pilcomayo anegó el área de control del lado paraguayo y obligó a interrumpir el tránsito.Más temprano se había informado el cierre del paso fronterizo Puerto Formosa–Puerto Alberdi.
-FUENTE16|Clarin
-NOTICIA17|Los bancos internacionales preparan créditos multimillonarios para Vaca Muerta pese al salto...
-DETALLE17|Argentina LNG y TGS avanzan en la obtención de fondos para sus proyectos de inversión; el contraste con el freno de las emisiones de deuda de empresas y provincias y las dificultades del Gobierno para volver a Wall Street
-FUENTE17|La Nacion
-NOTICIA18|El Congreso de EEUU se apresura a endurecer controles de exportación de IA tras pesquisas a ...
-DETALLE18|El Senado de EE.UU. aprobó un paquete de leyes para frenar la exportación de chips avanzados a China, buscando proteger la seguridad nacional. Los proyectos de ley, que cuentan con apoyo bipartidista, incluyen medidas para rastrear exportaciones y evitar que la tecnología caiga en manos de adversarios.
+NOTICIA14|Fito Páez anunció que dejará de tocar para dedicarse a estudiar música en 2027
+DETALLE14|El músico sorprendió en Rosario con la revelación al público que asistió anoche al primero de los tres conciertos para despedir el año
+FUENTE14|La Nacion
+NOTICIA15|Avengers: Doomsday domina la taquilla global mientras Duna: parte 3 enfrenta una crisis inte...
+DETALLE15|El film de Marvel sumó 975 millones de dólares de recaudación durante sus primeros días en las salas de cine todo el mundo
+FUENTE15|La Nacion
+NOTICIA16|La Federación Argentina de Box habló sobre el evento Párense de Manos: “Ponen en riesgo la s...
+DETALLE16|Desde la asociación que preside Luis Arturo Doff calificaron este tipo de certámenes como “espectáculos mediáticos” y aclararon que no tienen vínculo con su organización
+FUENTE16|La Nacion
+NOTICIA17|Alexander Zverev y Nico Hülkenberg, presuntas víctimas de una estafa millonaria de un expilo...
+DETALLE17|El tenista alemán le habría prestado 2,8 millones de euros a Adrian Sutil a cambio de un exclusivo superdeportivo que nunca recibió.El acusado está en prisión preventiva y la Fiscalía alemana calcula un perjuicio económico de al menos 48 millones de euros.
+FUENTE17|Clarin
+NOTICIA18|Aria Vega, la revelación del año en la música latina: el fenómeno que puso a hablar a todos ...
+DETALLE18|La nacida en Barranquilla logró su consolidación definitiva en este 2026, que lo cierra con el Grammy Latino a Mejor Artista Nuevo.A fuerza de un estilo propio, afianzó dos hits que se destacaron en distintos rankings y son virales en redes sociales.
 FUENTE18|Clarin
-NOTICIA19|El permiso de trabajo EAD ya no es automático para los inmigrantes y el Uscis aplica una reg...
-DETALLE19|Las renovaciones presentadas desde el 30 de octubre de 2025 ya no prolongan la validez del permiso mientras se tramitan; la regla final rige desde octubre de 2026.
-FUENTE19|La Nacion
-NOTICIA20|Arsenal 3 vs. Manchester United 2: el líder le ganó al último de la Premier League en un par...
-DETALLE20|Sigue apartado de la convocatoria Lisandro Martínez en Manchester United
+NOTICIA19|Desde la medianoche cierran el paso fronterizo Clorinda-Puerto Falcón entre Argentina y Para...
+DETALLE19|La crecida del río Pilcomayo anegó el área de control del lado paraguayo y obligó a interrumpir el tránsito.Más temprano se había informado el cierre del paso fronterizo Puerto Formosa–Puerto Alberdi.
+FUENTE19|Clarin
+NOTICIA20|Los bancos internacionales preparan créditos multimillonarios para Vaca Muerta pese al salto...
+DETALLE20|Argentina LNG y TGS avanzan en la obtención de fondos para sus proyectos de inversión; el contraste con el freno de las emisiones de deuda de empresas y provincias y las dificultades del Gobierno para volver a Wall Street
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
