@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.3 C - Despejado - Viento 31.5 km/h O
-ACTUALIZADO|2026-12-20 04:31:41
+CLIMA|15.1 C - Despejado - Viento 31.1 km/h O
+ACTUALIZADO|2026-12-20 05:01:19
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Dólar blue hoy: a cuánto cotiza este domingo 20 de diciembre
-DETALLE1|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
-FUENTE1|Clarin
-NOTICIA2|El Senado confirma a más de 100 nominados de Trump antes de perder la mayoría republicana
-DETALLE2|El Senado de EE.UU. confirmó a más de 100 nominados del ejecutivo antes de que los demócratas asuman el control. Incluye embajadores y fiscales.Nuevas reglas permitieron la aprobación rápida de múltiples candidatos. Los demócratas podrían bloquear futuras nominaciones de Trump.
+NOTICIA1|Gadi Eisenkot conversó con el presidente Emiratos Árabes Unidos y acordaron desarrollar la c...
+DETALLE1|El jefe de Gobierno israelí elogió durante la llamada la “decisión histórica” del líder emiratí de suscribir los Acuerdos de Abraham y ratificó su intención de fortalecer el vínculo entre los dos Estados
+FUENTE1|Infobae Mundo
+NOTICIA2|Dólar blue hoy: a cuánto cotiza este domingo 20 de diciembre
+DETALLE2|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
 FUENTE2|Clarin
-NOTICIA3|Han Kang, escritora surcoreana y Nobel de Literatura, sobre el poder de los libros frente al...
-DETALLE3|La escritora surcoreana recibió la máxima distinción literaria en 2024.Su infancia rodeada de libros hasta el techo, los aprendizajes como artista y su reflexión sobre la humanidad.
+NOTICIA3|El Senado confirma a más de 100 nominados de Trump antes de perder la mayoría republicana
+DETALLE3|El Senado de EE.UU. confirmó a más de 100 nominados del ejecutivo antes de que los demócratas asuman el control. Incluye embajadores y fiscales.Nuevas reglas permitieron la aprobación rápida de múltiples candidatos. Los demócratas podrían bloquear futuras nominaciones de Trump.
 FUENTE3|Clarin
-NOTICIA4|El actual jefe de la SIDE, Cristian Auguadra, gestionó bienes de la familia de Lázaro Báez
-DETALLE4|Asesoró al hijo menor y a la exesposa del presunto testaferro de los Kirchner tras el divorcio y el reparto de los bienes gananciales, incluso cuando ya era el “Señor 5″ de la inteligencia argentina
-FUENTE4|La Nacion
-NOTICIA5|Transformó una propiedad abandonada en un espacio para el barrio: la historia detrás del pro...
-DETALLE5|Sam Smith compró una mansión deteriorada de Englewood con la intención de renovarla y venderla. Después de sobrevivir a un incendio, el proyecto tomó un rumbo diferente.
-FUENTE5|Clarin
-NOTICIA6|Mauro Peinipil fue increpado por un hincha tras su expulsión en la final por el ascenso ante...
-DETALLE6|Recibió dos amarillas antes de que termine el primer tiempo y, minutos antes, había pedido el cambio; tras las acusaciones, cerró sus redes sociales
-FUENTE6|La Nacion
-NOTICIA7|Cristina de Hoyos, dermatóloga, sobre el cuidado facial: "Si notás la cara tirante después d...
-DETALLE7|La especialista explicó por qué la sensación de tirantez después de lavarse la cara no es una señal de limpieza más profunda.También detalló cómo elegir los productos según el tipo de piel y por qué conviene evitar el agua demasiado caliente.
-FUENTE7|Clarin
-NOTICIA8|A metros del Lago Buenos Aires: prueban el futuro del maíz en cuatro localidades estratégica...
-DETALLE8|El gobierno de Santa Cruz sembró híbridos franceses de ciclo extremadamente corto
-FUENTE8|La Nacion
-NOTICIA9|Tini Stoessel y Rodrigo De Paul dieron el “sí” en una ceremonia simbólica
-DETALLE9|Si bien los novios y sus familiares intentan evitar que se filtre demasiada información sobre el gran día, cómo fue la gran fiesta en el Dok Haras
+NOTICIA4|Han Kang, escritora surcoreana y Nobel de Literatura, sobre el poder de los libros frente al...
+DETALLE4|La escritora surcoreana recibió la máxima distinción literaria en 2024.Su infancia rodeada de libros hasta el techo, los aprendizajes como artista y su reflexión sobre la humanidad.
+FUENTE4|Clarin
+NOTICIA5|El actual jefe de la SIDE, Cristian Auguadra, gestionó bienes de la familia de Lázaro Báez
+DETALLE5|Asesoró al hijo menor y a la exesposa del presunto testaferro de los Kirchner tras el divorcio y el reparto de los bienes gananciales, incluso cuando ya era el “Señor 5″ de la inteligencia argentina
+FUENTE5|La Nacion
+NOTICIA6|Transformó una propiedad abandonada en un espacio para el barrio: la historia detrás del pro...
+DETALLE6|Sam Smith compró una mansión deteriorada de Englewood con la intención de renovarla y venderla. Después de sobrevivir a un incendio, el proyecto tomó un rumbo diferente.
+FUENTE6|Clarin
+NOTICIA7|Mauro Peinipil fue increpado por un hincha tras su expulsión en la final por el ascenso ante...
+DETALLE7|Recibió dos amarillas antes de que termine el primer tiempo y, minutos antes, había pedido el cambio; tras las acusaciones, cerró sus redes sociales
+FUENTE7|La Nacion
+NOTICIA8|Cristina de Hoyos, dermatóloga, sobre el cuidado facial: "Si notás la cara tirante después d...
+DETALLE8|La especialista explicó por qué la sensación de tirantez después de lavarse la cara no es una señal de limpieza más profunda.También detalló cómo elegir los productos según el tipo de piel y por qué conviene evitar el agua demasiado caliente.
+FUENTE8|Clarin
+NOTICIA9|A metros del Lago Buenos Aires: prueban el futuro del maíz en cuatro localidades estratégica...
+DETALLE9|El gobierno de Santa Cruz sembró híbridos franceses de ciclo extremadamente corto
 FUENTE9|La Nacion
-NOTICIA10|El Gobierno de Australia sufrió un nuevo “incidente cibernético” en medio de una ola de cibe...
-DETALLE10|El ministro del Interior Tony Burke advirtió que el país debía prepararse para una nueva etapa de ataques informáticos facilitados por la inteligencia artificial. IronSights indicó que más de 90 organizaciones australianas sufrieron este tipo de incidentes en diciembre
-FUENTE10|Infobae Mundo
-NOTICIA11|Viajaban a Concordia, pero una mala indicación del GPS los hizo volcar en la Ruta 18: un hom...
-DETALLE11|El incidente vial se produjo en el kilómetro 195 a la altura de la localidad entrerriana de San Salvador. Se produjo luego de que la app les indicara ir por un lugar que no estaba habilitado: no pudieron esquivar un gran montículo de tierra.
-FUENTE11|Clarin
-NOTICIA12|El escudo legal que Newsom deja en California y se aplica a familias migrantes desde 2026
-DETALLE12|La ley AB 495 permite a los padres designar cuidadores y tutores conjuntos ante una detención migratoria y prohíbe a las guarderías pedir datos de estatus
-FUENTE12|La Nacion
-NOTICIA13|“Ya está volando”. Es hija de un verdadero ícono de belleza y se presenta como uno de los ro...
-DETALLE13|Debutó en la pasarela con Dolce & Gabbana y protagoniza una campaña para Roger Vivier
+NOTICIA10|Tini Stoessel y Rodrigo De Paul dieron el “sí” en una ceremonia simbólica
+DETALLE10|Si bien los novios y sus familiares intentan evitar que se filtre demasiada información sobre el gran día, cómo fue la gran fiesta en el Dok Haras
+FUENTE10|La Nacion
+NOTICIA11|El Gobierno de Australia sufrió un nuevo “incidente cibernético” en medio de una ola de cibe...
+DETALLE11|El ministro del Interior Tony Burke advirtió que el país debía prepararse para una nueva etapa de ataques informáticos facilitados por la inteligencia artificial. IronSights indicó que más de 90 organizaciones australianas sufrieron este tipo de incidentes en diciembre
+FUENTE11|Infobae Mundo
+NOTICIA12|Viajaban a Concordia, pero una mala indicación del GPS los hizo volcar en la Ruta 18: un hom...
+DETALLE12|El incidente vial se produjo en el kilómetro 195 a la altura de la localidad entrerriana de San Salvador. Se produjo luego de que la app les indicara ir por un lugar que no estaba habilitado: no pudieron esquivar un gran montículo de tierra.
+FUENTE12|Clarin
+NOTICIA13|El escudo legal que Newsom deja en California y se aplica a familias migrantes desde 2026
+DETALLE13|La ley AB 495 permite a los padres designar cuidadores y tutores conjuntos ante una detención migratoria y prohíbe a las guarderías pedir datos de estatus
 FUENTE13|La Nacion
-NOTICIA14|Nuria dejó España para trabajar con marcas internacionales y hoy puede vivir viajando por el...
-DETALLE14|Retoca fotos para campañas de moda, publicidad y automóviles, y trabaja con clientes de Londres y Nueva York.Cuenta cómo consigue clientes, qué herramientas usa y por qué cree que la IA no puede reemplazarla.
-FUENTE14|Clarin
-NOTICIA15|Reaves anota 27 tantos y Lakers sin Doncic vencen a Nuggets por 114-106
-DETALLE15|Los Ángeles superó a Denver 114-106, con Reaves liderando con 27 puntos, a pesar de las bajas significativas en el equipo visitante.Debutaron tres nuevos jugadores en Denver, pero no lograron evitar la segunda derrota consecutiva del conjunto local.
+NOTICIA14|“Ya está volando”. Es hija de un verdadero ícono de belleza y se presenta como uno de los ro...
+DETALLE14|Debutó en la pasarela con Dolce & Gabbana y protagoniza una campaña para Roger Vivier
+FUENTE14|La Nacion
+NOTICIA15|Nuria dejó España para trabajar con marcas internacionales y hoy puede vivir viajando por el...
+DETALLE15|Retoca fotos para campañas de moda, publicidad y automóviles, y trabaja con clientes de Londres y Nueva York.Cuenta cómo consigue clientes, qué herramientas usa y por qué cree que la IA no puede reemplazarla.
 FUENTE15|Clarin
-NOTICIA16|Aurinegros: nuestra casa, nuestra historia
-DETALLE16|
-FUENTE16|La Nacion
-NOTICIA17|4 muertos y 3 sobrevivientes en ataques de EEUU a supuestos traficantes en el Caribe y el Pa...
-DETALLE17|El Ejército de EE.UU. ejecuta ataques en el Caribe y Pacífico, matando a cuatro en una embarcación y dejando tres sobrevivientes en otra. Las acciones forman parte de una campaña contra el tráfico de drogas en América Latina.La Guardia Costera rescató a los sobrevivientes, que serán trasladados a Colombia. Críticos ...
-FUENTE17|Clarin
-NOTICIA18|Bernardo Stamateas y una reflexión para gestionar mejor las emociones: “Cuando luchamos, ell...
-DETALLE18|En una entrevista exclusiva con Cristina Pérez para LN+, el especialista sostuvo que la sanación reside en interrumpir los mandatos recibidos
-FUENTE18|La Nacion
-NOTICIA19|Gabriel Rolón explicó por qué nuestros deseos y miedos cambian con el paso del tiempo
-DETALLE19|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+NOTICIA16|Reaves anota 27 tantos y Lakers sin Doncic vencen a Nuggets por 114-106
+DETALLE16|Los Ángeles superó a Denver 114-106, con Reaves liderando con 27 puntos, a pesar de las bajas significativas en el equipo visitante.Debutaron tres nuevos jugadores en Denver, pero no lograron evitar la segunda derrota consecutiva del conjunto local.
+FUENTE16|Clarin
+NOTICIA17|Aurinegros: nuestra casa, nuestra historia
+DETALLE17|
+FUENTE17|La Nacion
+NOTICIA18|4 muertos y 3 sobrevivientes en ataques de EEUU a supuestos traficantes en el Caribe y el Pa...
+DETALLE18|El Ejército de EE.UU. ejecuta ataques en el Caribe y Pacífico, matando a cuatro en una embarcación y dejando tres sobrevivientes en otra. Las acciones forman parte de una campaña contra el tráfico de drogas en América Latina.La Guardia Costera rescató a los sobrevivientes, que serán trasladados a Colombia. Críticos ...
+FUENTE18|Clarin
+NOTICIA19|Bernardo Stamateas y una reflexión para gestionar mejor las emociones: “Cuando luchamos, ell...
+DETALLE19|En una entrevista exclusiva con Cristina Pérez para LN+, el especialista sostuvo que la sanación reside en interrumpir los mandatos recibidos
 FUENTE19|La Nacion
-NOTICIA20|De la segregación a construir una empresa de transporte multimillonaria: la historia de John...
-DETALLE20|Comenzó con un solo camión en el garaje de su tío y enfrentó años de disputas legales. Su compañía logística llegó a generar ingresos anuales de US$1.300 millones.
-FUENTE20|Clarin
+NOTICIA20|Gabriel Rolón explicó por qué nuestros deseos y miedos cambian con el paso del tiempo
+DETALLE20|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
