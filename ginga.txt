@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|18.2 C - Despejado - Viento 31.7 km/h O
-ACTUALIZADO|2026-12-19 23:48:13
+CLIMA|18 C - Despejado - Viento 31.5 km/h O
+ACTUALIZADO|2026-12-20 00:01:19
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El plan de Nithya Raman para frenar al ICE y reducir los operativos migratorios en Los Ángeles
-DETALLE1|Plan de Nithya Raman contra el ICE: las seis medidas sobre policía, datos, propiedades y defensa legal en Los Angeles, y qué límites enfrenta la ciudad.
+NOTICIA1|Gloria Cisneros: es maestra rural de El Impenetrable chaqueño y obtuvo un importante reconoc...
+DETALLE1|
 FUENTE1|La Nacion
-NOTICIA2|Tensión en Israel: al menos 43 policías heridos y más de 45 detenidos durante las protestas ...
-DETALLE2|Los choques se produjeron cuando las fuerzas policiales intervinieron para dispersar a cientos de manifestantes que trataban de bloquear una de las principales autopistas de Tel Aviv
-FUENTE2|Infobae Mundo
-NOTICIA3|El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y las perlita...
-DETALLE3|Este sábado la cantante y el futbolista tuvieron su boda de ensueño en el Dok Haras de Exaltación de la Cruz frente a sus familiares y amigos
+NOTICIA2|El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y las perlita...
+DETALLE2|Este sábado la cantante y el futbolista tuvieron su boda de ensueño en el Dok Haras de Exaltación de la Cruz frente a sus familiares y amigos
+FUENTE2|La Nacion
+NOTICIA3|El plan de Nithya Raman para frenar al ICE y reducir los operativos migratorios en Los Ángeles
+DETALLE3|Plan de Nithya Raman contra el ICE: las seis medidas sobre policía, datos, propiedades y defensa legal en Los Angeles, y qué límites enfrenta la ciudad.
 FUENTE3|La Nacion
-NOTICIA4|La conquista de River en el Trofeo de Campeones dispara tres superclásicos por copas
-DETALLE4|Aún sin fechas ni sedes confirmadas, se cruzarán en dos definiciones en 2027 y un triangular en 2028; la última final en la que se cruzaron fue en la Libertadores 2018
-FUENTE4|La Nacion
-NOTICIA5|La furia de Zielinski contra dos campeones mundiales en el tumulto en River vs. Belgrano
-DETALLE5|El DT del Pirata tuvo un cruce con Gonzalo Montiel y Marcos Acuña; la picante reacción de Lucas Passerini
+NOTICIA4|Tensión en Israel: al menos 43 policías heridos y más de 45 detenidos durante las protestas ...
+DETALLE4|Los choques se produjeron cuando las fuerzas policiales intervinieron para dispersar a cientos de manifestantes que trataban de bloquear una de las principales autopistas de Tel Aviv
+FUENTE4|Infobae Mundo
+NOTICIA5|La conquista de River en el Trofeo de Campeones dispara tres superclásicos por copas
+DETALLE5|Aún sin fechas ni sedes confirmadas, se cruzarán en dos definiciones en 2027 y un triangular en 2028; la última final en la que se cruzaron fue en la Libertadores 2018
 FUENTE5|La Nacion
-NOTICIA6|River, ganador del Trofeo de Campones: Montiel y Correa se lucieron y apoyaron al DT Leonard...
-DETALLE6|Como el equipo, ambos campeones mundiales jugaron en alto nivel en el 4-0 a Belgrano en Córdoba y rescataron al entrenador
+NOTICIA6|La furia de Zielinski contra dos campeones mundiales en el tumulto en River vs. Belgrano
+DETALLE6|El DT del Pirata tuvo un cruce con Gonzalo Montiel y Marcos Acuña; la picante reacción de Lucas Passerini
 FUENTE6|La Nacion
-NOTICIA7|En fotos: de Stefi Roitman a Jimena Barón, los mejores looks de la boda de Tini Stoessel y R...
-DETALLE7|La celebración en Exaltación de la Cruz reunió a figuras de la música, la televisión y el fútbol; la consigna para vestirse tomó como referencia la Met Gala y la moda de fines de los 90 y principios de los 2000
+NOTICIA7|River, ganador del Trofeo de Campones: Montiel y Correa se lucieron y apoyaron al DT Leonard...
+DETALLE7|Como el equipo, ambos campeones mundiales jugaron en alto nivel en el 4-0 a Belgrano en Córdoba y rescataron al entrenador
 FUENTE7|La Nacion
-NOTICIA8|El ingrediente de lata que puede convertir un puré de papas en una guarnición cremosa en poc...
-DETALLE8|Un producto de despensa permite reemplazar la salsa tradicional y realzar el sabor de las papas, incluso cuando se prepara una versión instantánea.
-FUENTE8|Clarin
-NOTICIA9|El impactante outfit de Pampita para el casamiento de Tini Stoessel y Rodrigo De Paul
-DETALLE9|La modelo apostó por un vestido negro audaz y revolucionó no solo a los presentes, sino a su comunidad en Instagram, donde compartió la previa del evento del año
-FUENTE9|La Nacion
-NOTICIA10|La cuerda futbolística de River no se acaba: sobredosis de festejos en una semana
-DETALLE10|En una de sus mejores producciones del año goleó 4-0 a Belgrano y obtuvo el Trofeo de Campeones; ya quedaron determinadas dos finales con Boca en 2027
+NOTICIA8|En fotos: de Stefi Roitman a Jimena Barón, los mejores looks de la boda de Tini Stoessel y R...
+DETALLE8|La celebración en Exaltación de la Cruz reunió a figuras de la música, la televisión y el fútbol; la consigna para vestirse tomó como referencia la Met Gala y la moda de fines de los 90 y principios de los 2000
+FUENTE8|La Nacion
+NOTICIA9|El ingrediente de lata que puede convertir un puré de papas en una guarnición cremosa en poc...
+DETALLE9|Un producto de despensa permite reemplazar la salsa tradicional y realzar el sabor de las papas, incluso cuando se prepara una versión instantánea.
+FUENTE9|Clarin
+NOTICIA10|El impactante outfit de Pampita para el casamiento de Tini Stoessel y Rodrigo De Paul
+DETALLE10|La modelo apostó por un vestido negro audaz y revolucionó no solo a los presentes, sino a su comunidad en Instagram, donde compartió la previa del evento del año
 FUENTE10|La Nacion
-NOTICIA11|¿Qué significa que un familiar regale sus cosas valiosas en vida?
-DETALLE11|Desprendimiento, revisión de la propia historia o señales de alerta: qué miran los expertos y cómo debería reaccionar la familia
+NOTICIA11|La cuerda futbolística de River no se acaba: sobredosis de festejos en una semana
+DETALLE11|En una de sus mejores producciones del año goleó 4-0 a Belgrano y obtuvo el Trofeo de Campeones; ya quedaron determinadas dos finales con Boca en 2027
 FUENTE11|La Nacion
-NOTICIA12|Con un emotivo gesto, José María Muscari celebró tres años junto a su hijo Lucio: “Todo es a...
-DETALLE12|A través de sus redes sociales, el productor reflexionó sobre lo que significó convertirse en padre y reveló cómo celebraron esta fecha especial pese a la distancia
+NOTICIA12|¿Qué significa que un familiar regale sus cosas valiosas en vida?
+DETALLE12|Desprendimiento, revisión de la propia historia o señales de alerta: qué miran los expertos y cómo debería reaccionar la familia
 FUENTE12|La Nacion
-NOTICIA13|Bandejas amarillas: qué significa ese color a la hora de elegir la mejor carne
-DETALLE13|La elección del color en los envases responde a estrategias de marketing; no existen reglas universales que garanticen la calidad del producto por su tonalidad; descubrí los detalles
+NOTICIA13|Con un emotivo gesto, José María Muscari celebró tres años junto a su hijo Lucio: “Todo es a...
+DETALLE13|A través de sus redes sociales, el productor reflexionó sobre lo que significó convertirse en padre y reveló cómo celebraron esta fecha especial pese a la distancia
 FUENTE13|La Nacion
-NOTICIA14|Los modelos argentinos top de los 90 se reencontraron y mostraron cómo están hoy: “Buenas ép...
-DETALLE14|Conquistaron las pasarelas décadas atrás y ahora le contaron a LA NACION cómo un encuentro casual en pleno San Telmo derivó en un asado grupal entre excompañeros que llevaban décadas sin verse
+NOTICIA14|Bandejas amarillas: qué significa ese color a la hora de elegir la mejor carne
+DETALLE14|La elección del color en los envases responde a estrategias de marketing; no existen reglas universales que garanticen la calidad del producto por su tonalidad; descubrí los detalles
 FUENTE14|La Nacion
-NOTICIA15|El contundente mensaje de Cami Mayan tras ganar en Párense de Manos IV: “Revancha”
-DETALLE15|La influencer se enfrentó a Luli González en el estadio de Platense y, tras imponerse por un fallo dividido, compartió una llamativa reflexión en sus redes sociales
+NOTICIA15|Los modelos argentinos top de los 90 se reencontraron y mostraron cómo están hoy: “Buenas ép...
+DETALLE15|Conquistaron las pasarelas décadas atrás y ahora le contaron a LA NACION cómo un encuentro casual en pleno San Telmo derivó en un asado grupal entre excompañeros que llevaban décadas sin verse
 FUENTE15|La Nacion
-NOTICIA16|La reflexión del filósofo Diógenes de Sinope: “La educación es para los jóvenes templanza, p...
-DETALLE16|Figura central de la escuela cínica, el pensador del siglo IV a. C. dejó una máxima que trasciende el aula y plantea al conocimiento como un recurso vital para la libertad y el carácter
+NOTICIA16|El contundente mensaje de Cami Mayan tras ganar en Párense de Manos IV: “Revancha”
+DETALLE16|La influencer se enfrentó a Luli González en el estadio de Platense y, tras imponerse por un fallo dividido, compartió una llamativa reflexión en sus redes sociales
 FUENTE16|La Nacion
-NOTICIA17|Quiénes son los hijos de Rodrigo De Paul y cuántos años tienen
-DETALLE17|El futbolista tuvo una relación previa con Camila Homs, de quien se separó en 2021
+NOTICIA17|La reflexión del filósofo Diógenes de Sinope: “La educación es para los jóvenes templanza, p...
+DETALLE17|Figura central de la escuela cínica, el pensador del siglo IV a. C. dejó una máxima que trasciende el aula y plantea al conocimiento como un recurso vital para la libertad y el carácter
 FUENTE17|La Nacion
-NOTICIA18|Eclipse solar anular de 2027: las localidades argentinas desde donde se podrá ver el “anillo...
-DETALLE18|El fenómeno astronómico tendrá lugar el sábado 6 de febrero y atravesará el territorio nacional de oeste a este; a qué hora se podrá observar
+NOTICIA18|Quiénes son los hijos de Rodrigo De Paul y cuántos años tienen
+DETALLE18|El futbolista tuvo una relación previa con Camila Homs, de quien se separó en 2021
 FUENTE18|La Nacion
-NOTICIA19|Dejó su vida en Buenos Aires a los 50 años para instalarse en Traslasierra en una casa de ba...
-DETALLE19|Ana María dejó San Martín en plena pandemia y se embarcó en una travesía de la que hoy no se arrepiente; a sus 50 años y lejos de la gran ciudad, no necesita nada más
+NOTICIA19|Eclipse solar anular de 2027: las localidades argentinas desde donde se podrá ver el “anillo...
+DETALLE19|El fenómeno astronómico tendrá lugar el sábado 6 de febrero y atravesará el territorio nacional de oeste a este; a qué hora se podrá observar
 FUENTE19|La Nacion
-NOTICIA20|La emotiva despedida de las nietas de Luis Landriscina tras su muerte a los 91 años: “Sos et...
-DETALLE20|Las jóvenes replicaron el comunicado con el que su familia confirmó la noticia y expresaron su admiración por el reconocido artista chaqueño
+NOTICIA20|Dejó su vida en Buenos Aires a los 50 años para instalarse en Traslasierra en una casa de ba...
+DETALLE20|Ana María dejó San Martín en plena pandemia y se embarcó en una travesía de la que hoy no se arrepiente; a sus 50 años y lejos de la gran ciudad, no necesita nada más
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
