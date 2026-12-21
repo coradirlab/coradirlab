@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|20 C - Nublado - Viento 21 km/h O
-ACTUALIZADO|2026-12-21 00:15:48
+CLIMA|19.5 C - Nublado - Viento 20.2 km/h O
+ACTUALIZADO|2026-12-21 01:01:12
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La historia detrás de estas casas circulares que enamoran a quienes visitan las costas itali...
-DETALLE1|Estas construcciones, conocidas como trulli representan uno de los sistemas de edificación en piedra seca más sofisticados y persistentes del Mediterráneo.
+NOTICIA1|Javier Milei y sus medidas, en vivo: “Hay que tener una personalidad de titanio para hacer l...
+DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Docencia con impacto
-DETALLE2|
+NOTICIA2|Cada animal cuenta: el proyecto clave para una especie que la caza furtiva y la deforestació...
+DETALLE2|El Plan de Suplementación de Tapires de Jujuy une al gobierno provincial con la Fundación Franz Weber, Rewilding Argentina, el Ecoparque porteño y una reserva privada
 FUENTE2|La Nacion
-NOTICIA3|Cartas de lectores: ¿Iguales?, Papá Noel, defraudada
-DETALLE3|
+NOTICIA3|Familiares, amigos y colegas despidieron a Luis Landriscina en la sede del Automóvil Club Ar...
+DETALLE3|El gran humorista y maestro de la palabra murió ayer, en el día de su cumpleaños 91
 FUENTE3|La Nacion
-NOTICIA4|Una panadería de más 60 años sigue horneando recetas alemanas en un rincón de Florida
-DETALLE4|Los Vom Brocke mantienen vigente una de las más tradicionales panaderías de zona norte; en época de Fiestas se luce su stollen
+NOTICIA4|Argentina ya tiene diez pueblos reconocidos como joyas de turismo alternativo
+DETALLE4|Podría sumar dos más: uno en Córdoba y otro en Misiones que se encuentran bajo mentoría internacional de Naciones Unidas.
 FUENTE4|La Nacion
-NOTICIA5|Solo en Off Mario Firmenich y una presentación fantasma de su libro sobre la militancia
-DETALLE5|Michetti, entre Lacunza y Milei; el Presidente, entre luces bajas y autógrafos en Boca Ratón; nadie se quiso perder la despedida de Mirtha Legrand
+NOTICIA5|Fentanilo: falta ir al fondo de la trama mortal
+DETALLE5|Más allá de la condena penal por las muertes, urge saber quiénes hicieron posible que se continuara operando a pesar de conocer los riesgos
 FUENTE5|La Nacion
-NOTICIA6|La CGT cierra el año con un mini paro de cuatro horas y la promesa del Gobierno de abrir un ...
-DETALLE6|Sin poder ni consenso para activar una huelga general, la central obrera busca frenar la actividad entre las 10 y las 14; se espera que la protesta tenga poco impacto; Pettovello citó a los sindicalistas para el 29 de diciembre
+NOTICIA6|La historia detrás de estas casas circulares que enamoran a quienes visitan las costas itali...
+DETALLE6|Estas construcciones, conocidas como trulli representan uno de los sistemas de edificación en piedra seca más sofisticados y persistentes del Mediterráneo.
 FUENTE6|La Nacion
-NOTICIA7|Javier Milei y sus medidas, en vivo: “Hay que tener una personalidad de titanio para hacer l...
-DETALLE7|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA7|Cartas de lectores: ¿Iguales?, Papá Noel, defraudada
+DETALLE7|
 FUENTE7|La Nacion
-NOTICIA8|Rancière y las buenas prácticas democráticas
-DETALLE8|Al cumplirse 30 años de la publicación de “El des-acuerdo” es saludable volver a los principios del filósofo francés
+NOTICIA8|Docencia con impacto
+DETALLE8|
 FUENTE8|La Nacion
-NOTICIA9|Tres escenas para esta Navidad: rayas, cuadros y un bosque sobre la mesa
-DETALLE9|En una casona histórica de Corrientes, tres mesas navideñas combinan estampados, texturas y detalles inesperados. Ideas para inspirarse.
+NOTICIA9|Una panadería de más 60 años sigue horneando recetas alemanas en un rincón de Florida
+DETALLE9|Los Vom Brocke mantienen vigente una de las más tradicionales panaderías de zona norte; en época de Fiestas se luce su stollen
 FUENTE9|La Nacion
-NOTICIA10|Los tres ejes de la flamante reforma política
-DETALLE10|La suspensión de las PASO para los comicios nacionales del año próximo, la consagración de la “ficha limpia” y la modificación del sistema de elección de los representantes que la Argentina envía al Parlamento del Mercosur son el núcleo de la nueva ley
+NOTICIA10|Solo en Off Mario Firmenich y una presentación fantasma de su libro sobre la militancia
+DETALLE10|Michetti, entre Lacunza y Milei; el Presidente, entre luces bajas y autógrafos en Boca Ratón; nadie se quiso perder la despedida de Mirtha Legrand
 FUENTE10|La Nacion
-NOTICIA11|Nahuel Gallo: el gendarme que volvió del infierno venezolano
-DETALLE11|
+NOTICIA11|La CGT cierra el año con un mini paro de cuatro horas y la promesa del Gobierno de abrir un ...
+DETALLE11|Sin poder ni consenso para activar una huelga general, la central obrera busca frenar la actividad entre las 10 y las 14; se espera que la protesta tenga poco impacto; Pettovello citó a los sindicalistas para el 29 de diciembre
 FUENTE11|La Nacion
-NOTICIA12|La lista de jugadores internacionales que participaron en la despedida de Tevez
-DETALLE12|A pesar de la ausencia de Cristiano Ronaldo, muchas otras figuras extranjeras estuvieron en el adiós al Apache
-FUENTE12|La Nacion
-NOTICIA13|“Vamos al fin del mundo por él”: Salva tiene 8 años, lucha contra la leucemia y necesita la ...
-DETALLE13|Tras varias recaídas y un trasplante de médula donado por su hermanita, en el país ya no quedan alternativas y la familia lanzó una campaña para que lo sigan atendiendo en Barcelona
+NOTICIA12|Estados Unidos atacó una supuesta embarcación narco y mató a cuatro personas en el Caribe
+DETALLE12|El bombardeo norteamericano destruyó el barco en cuestión de segundos.Se estima que la campaña de Washington contra el narcotráfico lleva cerca de 260 muertos.
+FUENTE12|Clarin
+NOTICIA13|Rancière y las buenas prácticas democráticas
+DETALLE13|Al cumplirse 30 años de la publicación de “El des-acuerdo” es saludable volver a los principios del filósofo francés
 FUENTE13|La Nacion
-NOTICIA14|La hinchada de Boca ovacionó a los ídolos y abrazó a Tevez con el recuerdo fresco del tricam...
-DETALLE14|La 12 también fue protagonista: gritó los goles del equipo xeneize, ovacionó a Bianchi y Palermo, le hizo un reconocimiento a Messi y cantó para el Apache cada vez que se emocionó
+NOTICIA14|Tres escenas para esta Navidad: rayas, cuadros y un bosque sobre la mesa
+DETALLE14|En una casona histórica de Corrientes, tres mesas navideñas combinan estampados, texturas y detalles inesperados. Ideas para inspirarse.
 FUENTE14|La Nacion
-NOTICIA15|Caputo confirmó que China desembolsó US$1800 millones del swap y que va a recomprar deuda
-DETALLE15|El Gobierno pidió US$5000 millones y el primer giro llegó el viernes; por otro lado, la recompra se haría con asistencia del Tesoro de Estados Unidos; el ministro advirtió que así harán frente a una eventual “incertidumbre”
+NOTICIA15|Los tres ejes de la flamante reforma política
+DETALLE15|La suspensión de las PASO para los comicios nacionales del año próximo, la consagración de la “ficha limpia” y la modificación del sistema de elección de los representantes que la Argentina envía al Parlamento del Mercosur son el núcleo de la nueva ley
 FUENTE15|La Nacion
-NOTICIA16|Santiago Kovadloff: la pregunta que lo desvela, su definición de libertad y por qué vivimos ...
-DETALLE16|El filósofo reflexionó sobre algunas de las problemáticas sociales más importantes de los últimos años; abordó las tensiones entre las convicciones individuales y el pensamiento colectivo, y planteó la importancia de mantener una actitud abierta frente a las ideas ajenas
-FUENTE16|La Nacion
-NOTICIA17|Daniel Szylder, socio fundador de Brickell Developers:“los contextos pueden cambiar, pero el...
-DETALLE17|Desarrolladores, brokers y ejecutivos tecnológicos debatieron el impacto de la incertidumbre política, la volatilidad internacional y el rol de la inteligencia artificial en la velocidad de obra y los valores de lanzamiento
+NOTICIA16|Messi y Tevez, una charla ultra íntima en el vestuario de la Bombonera: los planes en Miami ...
+DETALLE16|Antes del partido despedida del Apache, los dos cracks mantuvieron un diálogo distendido sobre su vida familiar y su futuro.Carlitos reveló que estuvo mirando una casa en Fort Lauderdale y Leo dejó abierta la posibilidad de seguir viviendo en Estados Unidos.
+FUENTE16|Clarin
+NOTICIA17|Nahuel Gallo: el gendarme que volvió del infierno venezolano
+DETALLE17|
 FUENTE17|La Nacion
-NOTICIA18|Vivían en un lugar que la erupción de un volcán destruyó, volvieron e hicieron “un barrio” d...
-DETALLE18|Ubicada en Cabo Verde, sobre la isla de Fogo, esta comunidad de 950 habitantes está asentada dentro de una caldera del volcán
+NOTICIA18|La lista de jugadores internacionales que participaron en la despedida de Tevez
+DETALLE18|A pesar de la ausencia de Cristiano Ronaldo, muchas otras figuras extranjeras estuvieron en el adiós al Apache
 FUENTE18|La Nacion
-NOTICIA19|Seguro de hogar antes de las vacaciones: qué cubre si entran a robar mientras no estás
-DETALLE19|Revisar las sumas aseguradas, las exclusiones, las condiciones de seguridad y los períodos máximos de desocupación permite conocer el alcance real de la protección contratada
-FUENTE19|La Nacion
-NOTICIA20|La sorpresa que ni Tevez conocía: cómo recrearon a Maradona y a su padre para la despedida e...
-DETALLE20|En diálogo con LA NACION, el director creativo del estudio responsable del homenaje reveló cómo combinaron inteligencia artificial y técnicas cinematográficas para concretar el regalo de la familia del Apache
-FUENTE20|La Nacion
+NOTICIA19|El restaurante que prepara la mejor carne a la barbacoa, según un prestigioso ranking gastro...
+DETALLE19|Un restaurante de Austin se distingue por su carne de res ahumada y una técnica de cocción que requiere varias horas.
+FUENTE19|Clarin
+NOTICIA20|Cavaliers vencen a Jazz 119-115 para su primera victoria en casa en un mes
+DETALLE20|Mobley aseguró el triunfo de los Cavaliers ante Utah con un triple decisivo, rompiendo una mala racha en casa que se extendía desde noviembre.Mitchell y Harden lideraron el ataque con 28 y 22 puntos, respectivamente, mientras que Utah sufrió su quinta derrota consecutiva.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
