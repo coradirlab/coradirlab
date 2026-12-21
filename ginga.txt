@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.2 C - Nublado - Viento 7.9 km/h SE
-ACTUALIZADO|2026-12-21 15:01:19
+CLIMA|17.2 C - Llovizna - Viento 7.1 km/h E
+ACTUALIZADO|2026-12-21 15:41:01
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|“Nunca hiciste nada malo”: Nan Goldin sorprende en Gran Bretaña con una galería a cielo abie...
-DETALLE1|Mientras en Londres se lleva a cabo una megamuestra de trabajos de la artista estadounidense, imágenes a gran escala sorprenden en las calles de Glasgow, Bristol, Manchester y Edimburgo
+NOTICIA1|Javier Milei y sus medidas, en vivo: “Hay que tener una personalidad de titanio para hacer l...
+DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|La primera foto de Tini y De Paul en El Dok Haras: el look de novia de ella y el detalle de ...
-DETALLE2|Jorgelina Cardoso compartió la intimidad del día después del casamiento en Exaltación de la Cruz; las fotos y un emotivo mensaje para la cantante
+NOTICIA2|Jessica Watkins, comandante de la NASA: “Es increíble y un poco irónico pensar que es un via...
+DETALLE2|Jessica Watkins, comandante de la misión Crew-13 de NASA y SpaceX, agradeció a los equipos en tierra y reflexionó sobre su experiencia en el espacio
 FUENTE2|La Nacion
-NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE3|La divisa oficial se comercializa a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1690 para la misma operación
+NOTICIA3|Tras agotar diez Movistar Arena, Andrés Calamaro anunció un nuevo recital en Buenos Aires
+DETALLE3|El autor de “Flaca” y “Sin documentos” dará inicio a su gira Bien Servido 2027 en la capital porteña; cuándo comienza la preventa, qué beneficios bancarios habrá y desde qué día será la venta general
 FUENTE3|La Nacion
-NOTICIA4|Murió Frankie Valli, el cantante que conquistó al mundo con su extraordinaria voz y fue un m...
-DETALLE4|Tenía 92 años; formó parte de The Four Seasons, el grupo vocal que inspiró al musical y la película Jersey Boys
+NOTICIA4|El Gobierno le libera a la CGT $426.000 millones para cubrir gastos de las obras sociales
+DETALLE4|Apeló a un fondo de emergencia para hacer frente a la demanda sindical por los altos costos del sistema de salud; la resolución oficial se publicó hoy en medio del miniparo
 FUENTE4|La Nacion
-NOTICIA5|El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y las perlita...
-DETALLE5|Este sábado la cantante y el futbolista tuvieron su boda de ensueño en el Dok Haras de Exaltación de la Cruz frente a sus familiares y amigos
+NOTICIA5|Buenos Aires se prepara para 72 horas con lluvias antes de Navidad, según el último pronósti...
+DETALLE5|Las tormentas fuertes llegarán esta noche a la Ciudad y el conurbano; se espera que las precipitaciones seguirán hasta el miércoles 23
 FUENTE5|La Nacion
-NOTICIA6|Javier Milei y sus medidas, en vivo: “Hay que tener una personalidad de titanio para hacer l...
-DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA6|Hasta cuándo siguen las lluvias y el calor en AMBA, según el SMN
+DETALLE6|Tras un fin de semana caracterizado por las altas temperaturas, el organismo anticipa mal tiempo; previsiones para lunes y la semana
 FUENTE6|La Nacion
-NOTICIA7|Fue el padre más querido de la TV, recibió amenazas y sufrió hasta sus últimos días por no h...
-DETALLE7|Conrad Bain, o el inolvidable Mr. Drummond para los nostálgicos, tuvo una extensa carrera en Broadway y en el cine, pero nunca vivió tanto éxito como en la serie Diff’rent Strokes (Blanco y negro)
+NOTICIA7|Se avecinan 24 horas calurosas, inestables y con precipitaciones intermitentes: las zonas af...
+DETALLE7|El AMBA tendrá máximas cercanas a los 31°C y posibilidades de lluvias aisladas durante el lunes; qué anticipan las primeras tendencias para Nochebuena y Navidad
 FUENTE7|La Nacion
-NOTICIA8|Receta simple de pan dulce casero esponjoso en pocos pasos, ideal para la Navidad
-DETALLE8|A pocos días de celebrar el natalicio de Jesús, aprendé a preparar en casa este clásico de origen italiano que conquistó el paladar de los argentinos
+NOTICIA8|Estrés de fin de año: cómo afrontar las exigencias de diciembre cuando estamos colapsados
+DETALLE8|Ante la acumulación de cansancio y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
 FUENTE8|La Nacion
-NOTICIA9|Los rituales por el solsticio de verano 2026
-DETALLE9|Este momento astronómico tiene lugar este lunes 21 de diciembre; qué tener en cuenta
+NOTICIA9|Envejecimiento activo, según Conrado Estol: por dónde empezar a moverse y qué beneficios tie...
+DETALLE9|En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable
 FUENTE9|La Nacion
-NOTICIA10|¿Hay bancos el 24 y el 31 de diciembre? La definición del BCRA sobre la previa de Navidad y ...
-DETALLE10|El asueto decretado por el Gobierno alcanza únicamente a los empleados públicos; de qué depende si afecta o no a la actividad bancaria
+NOTICIA10|Daniel López Rosetti comparte sus claves para desconectarse del trabajo y recuperar la calma...
+DETALLE10|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE10|La Nacion
-NOTICIA11|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
-DETALLE11|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22; todos los detalles de la última “mesaza”
+NOTICIA11|Qué aporta la filosofía a las decisiones y preguntas de todos los días, en la mirada de Darí...
+DETALLE11|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE11|La Nacion
-NOTICIA12|Navidad 2026 EN VIVO: clima en Nochebuena, frases y recetas en la cuenta regresiva para Noch...
-DETALLE12|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
+NOTICIA12|Aceptar lo que sentimos cuando algo duele: la enseñanza de Pilar Sordo para atravesar el mal...
+DETALLE12|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE12|La Nacion
-NOTICIA13|Infraestructura: el Estado cede a Chaco un centro de acopio de 100.000 toneladas de la exJun...
-DETALLE13|Se promulgó una ley que dispuso la cesión gratuita de un predio de más de seis hectáreas que perteneció a la exJunta Nacional de Granos; la provincia deberá destinarlo a la modernización y explotación de un complejo logístico multimodal
+NOTICIA13|Qué enseña El Principito sobre el manejo de las emociones
+DETALLE13|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE13|La Nacion
-NOTICIA14|Estuvo 19 meses en cautiverio ruso, perdió 20 kilos y fue torturada: hoy la médica militar u...
-DETALLE14|Halyna Fedyshyn atendía heridos en Mariúpol cuando fue capturada en 2022. Su relato sobre las condiciones en Olenivka, la liberación en un canje de prisioneros y la vida después del horror
-FUENTE14|Infobae Mundo
-NOTICIA15|Sánchez indultó al ex fiscal general condenado por revelar secretos vinculados a Díaz Ayuso ...
-DETALLE15|El gobierno saliente redujo de dos años a un mes la inhabilitación de Álvaro García Ortiz, condenado por filtrar información sobre una causa de fraude fiscal
+NOTICIA14|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE14|La divisa oficial se comercializa a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1690 para la misma operación
+FUENTE14|La Nacion
+NOTICIA15|Estados Unidos eligió al español Roberto Martínez como relevo de Mauricio Pochettino para la...
+DETALLE15|El flamante conductor venía de dirigir a Portugal
 FUENTE15|La Nacion
-NOTICIA16|La pirámide de 62 metros que se construyó para reunir a líderes religiosos del mundo
-DETALLE16|El Palacio de la Paz y la Reconciliación, ubicado en Kazajistán, fue diseñado por Norman Foster e inaugurado en 2006. Alberga el Congreso de Líderes de Religiones Mundiales y Tradicionales, además de un teatro de ópera y espacios culturales
-FUENTE16|Infobae Mundo
-NOTICIA17|La tormenta Diane dejó un muerto y varios heridos tras su paso por España y Portugal
-DETALLE17|Con ráfagas de más de 100 km/h, el temporal causó destrozos en la costa norte de la península ibérica, obligó a cerrar siete puertos y provocó interrupciones en el servicio ferroviario
+NOTICIA16|Belgrano Cargas: cuatro ofertas, sin jugadores grandes y con la ausencia de las cerealeras y...
+DETALLE16|La apertura de sobres dejó afuera a los dueños de la carga y al único gigante ferroviario que se había interesado; compiten constructoras, una eléctrica mendocina ligada a Vila-Manzano y un broker con foco en Vaca Muerta
+FUENTE16|La Nacion
+NOTICIA17|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
+DETALLE17|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22; todos los detalles de la última “mesaza”
 FUENTE17|La Nacion
-NOTICIA18|Belgrano Cargas: cuatro ofertas, sin jugadores grandes y con la ausencia de las cerealeras y...
-DETALLE18|La apertura de sobres dejó afuera a los dueños de la carga y al único gigante ferroviario que se había interesado; compiten constructoras, una eléctrica mendocina ligada a Vila-Manzano y un broker con foco en Vaca Muerta
+NOTICIA18|El “infarto navideño” es real: cómo evitar problemas cardíacos en las fiestas
+DETALLE18|Por qué aumenta el riesgo de problemas cardíacos durante las fiestas; no hace falta ser un Grinch para cuidar el corazón en diciembre
 FUENTE18|La Nacion
-NOTICIA19|Caputo se reunión con la UIA
-DETALLE19|
+NOTICIA19|Presos reacondicionaron 24 computadoras y las donaron a escuelas de tres provincias
+DETALLE19|Los equipos fueron restaurados por personas privadas de libertad que participaron de cursos de operador y reparación de PC, en el marco del programa Segunda Oportunidad
 FUENTE19|La Nacion
-NOTICIA20|Vuela en Chicago: la soja empezó la semana con importantes subas
-DETALLE20|Problemas climáticos en Brasil y un adelanto de exportaciones de Estados Unidos presionan sobre el mercado internacional, que gana más de 8 dólares por tonelada
+NOTICIA20|Navidad 2026 EN VIVO: clima en Nochebuena, frases y recetas en la cuenta regresiva para Noch...
+DETALLE20|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
