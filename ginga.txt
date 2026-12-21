@@ -1,66 +1,66 @@
 CANAL|CoradirLab TV
-CLIMA|17.5 C - Llovizna - Viento 11.8 km/h S
-ACTUALIZADO|2026-12-21 12:45:23
+CLIMA|17.1 C - Llovizna - Viento 11.1 km/h S
+ACTUALIZADO|2026-12-21 13:01:31
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, en vivo: “Hay que tener una personalidad de titanio para hacer l...
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
+DETALLE1|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22; todos los detalles de la última “mesaza”
 FUENTE1|La Nacion
-NOTICIA2|Vuela en Chicago: la soja empezó la semana con importantes subas
-DETALLE2|Problemas climáticos en Brasil y un adelanto de exportaciones de Estados Unidos presionan sobre el mercado internacional, que gana casi 9 dólares por tonelada
+NOTICIA2|China reportó tres casos de un coronavirus que provocó casi 1000 muertes en el mundo
+DETALLE2|Uno de los pacientes falleció y las autoridades todavía desconocen cómo se produjeron los contagios; la OMS identificó 367 contactos y mantiene bajo vigilancia la situación
 FUENTE2|La Nacion
-NOTICIA3|Un influencer italiano escaló sin permiso la Gran Pirámide de Egipto y desató una polémica q...
-DETALLE3|El Ministerio de Turismo y Antigüedades de Egipto analiza las imágenes para determinar si presenta cargos por el ascenso nocturno no autorizado al monumento de Guiza, declarado patrimonio mundial por la Unesco
-FUENTE3|Infobae Mundo
-NOTICIA4|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
-DETALLE4|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
+NOTICIA3|En qué canal pasan los premios Olimpia 2026
+DETALLE3|La ceremonia se realiza este lunes a las 21 en Tango Porteño; hay 41 disciplinas y varios ternados candidatos al Oro
+FUENTE3|La Nacion
+NOTICIA4|En fotos: de Antonela Roccuzzo a María Becerra, todos los looks del casamiento de Tini Stoes...
+DETALLE4|Los invitados tenían como código de vestimenta tomar referencias de la Met Gala y las red carpets de fines de los 90 y principios de los 2000
 FUENTE4|La Nacion
-NOTICIA5|Una niña de 13 años desafió al régimen iraní y se metió en una cancha de fútbol sin usar hiyab
-DETALLE5|El episodio ocurrió durante un partido del equipo local Esteghlal; las mujeres que se encontraban en el lugar la aplaudieron y pidieron que no fuera detenida
-FUENTE5|La Nacion
-NOTICIA6|Líbano ordenó arrestar a un ex primer ministro y a altos mandos militares por la explosión d...
-DETALLE6|El juez Tarek Bitar, que retomó la causa en 2025 tras años de bloqueos políticos, también apuntó contra el poderoso ex jefe de la agencia de Seguridad General, detenido en un hospital de la capital
-FUENTE6|Infobae Mundo
-NOTICIA7|Detuvieron a un ladrón de 71 años acusado de robarles a pacientes en salas de espera de cons...
-DETALLE7|El delincuente, de nacionalidad peruana, fue atrapado en un hotel de Constitución, menos de 24 horas después de que una paciente denunciara la sustracción de un maletín
+NOTICIA5|Las bolsas abren la semana de Navidad en alza por el rebote de las tecnológicas y la IA
+DETALLE5|Tras semanas de ventas por las dudas sobre cuándo dará frutos el gasto billonario en esa tecnología, anuncios de Apple, Samsung y Nvidia devolvieron a los compradores. El Nasdaq sube cerca de 1%
+FUENTE5|Infobae Mundo
+NOTICIA6|Javier Milei y sus medidas, en vivo: “Hay que tener una personalidad de titanio para hacer l...
+DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE6|La Nacion
+NOTICIA7|Vuela en Chicago: la soja empezó la semana con importantes subas
+DETALLE7|Problemas climáticos en Brasil y un adelanto de exportaciones de Estados Unidos presionan sobre el mercado internacional, que gana casi 9 dólares por tonelada
 FUENTE7|La Nacion
-NOTICIA8|Mercados: con el pago de enero prácticamente asegurado, el riesgo país perfora los 800 puntos
-DETALLE8|El BCRA confirmó el uso de US$1788 millones del swap con China; los bonos soberanos extienden las subas y el Merval avanza 2,3%
-FUENTE8|La Nacion
-NOTICIA9|Condenaron a cadena perpetua al ex concejal británico que drogó a su esposa y la expuso al a...
-DETALLE9|Philip Young recibió la máxima pena por por la gravedad de los delitos y el peligro que representaría para las mujeres si fuera liberado. Joanne Young, la víctima, renunció a su anonimato para que su ex marido fuera identificado, en un caso que recuerda al de Gisèle Pelicot
-FUENTE9|Infobae Mundo
-NOTICIA10|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE10|La divisa oficial se comercializa a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1690 para la misma operación
+NOTICIA8|Un influencer italiano escaló sin permiso la Gran Pirámide de Egipto y desató una polémica q...
+DETALLE8|El Ministerio de Turismo y Antigüedades de Egipto analiza las imágenes para determinar si presenta cargos por el ascenso nocturno no autorizado al monumento de Guiza, declarado patrimonio mundial por la Unesco
+FUENTE8|Infobae Mundo
+NOTICIA9|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
+DETALLE9|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
+FUENTE9|La Nacion
+NOTICIA10|Una niña de 13 años desafió al régimen iraní y se metió en una cancha de fútbol sin usar hiyab
+DETALLE10|El episodio ocurrió durante un partido del equipo local Esteghlal; las mujeres que se encontraban en el lugar la aplaudieron y pidieron que no fuera detenida
 FUENTE10|La Nacion
-NOTICIA11|Arsenal ascendió a la Primera Nacional y Julio Ricardo Grondona dejó una picante frase por e...
-DETALLE11|Luego de 442 días, los del Viaducto sellaron su regreso a Segunda División al imponerse 4-2 por penales.En medio de los festejos, el hijo del fallecido expresidente de la AFA remarcó que el logro se consiguió exclusivamente por méritos propios.
-FUENTE11|Clarin
-NOTICIA12|Navidad 2026 EN VIVO: clima en Nochebuena, frases y recetas en la cuenta regresiva para Noch...
-DETALLE12|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
+NOTICIA11|Líbano ordenó arrestar a un ex primer ministro y a altos mandos militares por la explosión d...
+DETALLE11|El juez Tarek Bitar, que retomó la causa en 2025 tras años de bloqueos políticos, también apuntó contra el poderoso ex jefe de la agencia de Seguridad General, detenido en un hospital de la capital
+FUENTE11|Infobae Mundo
+NOTICIA12|Detuvieron a un ladrón de 71 años acusado de robarles a pacientes en salas de espera de cons...
+DETALLE12|El delincuente, de nacionalidad peruana, fue atrapado en un hotel de Constitución, menos de 24 horas después de que una paciente denunciara la sustracción de un maletín
 FUENTE12|La Nacion
-NOTICIA13|Cecilia Ponce, nutricionista: “No se trata de prohibir el placer de comer, sino de evitar qu...
-DETALLE13|La especialista en sensibilidades alimentarias y envejecimiento celular asegura que los hábitos y lo que se consume pueden frenar el deterioro
+NOTICIA13|Mercados: con el pago de enero prácticamente asegurado, el riesgo país perfora los 800 puntos
+DETALLE13|El BCRA confirmó el uso de US$1788 millones del swap con China; los bonos soberanos extienden las subas y el Merval avanza 2,3%
 FUENTE13|La Nacion
-NOTICIA14|La sorpresa que ni Tevez conocía: cómo recrearon a Maradona y a su padre para la despedida e...
-DETALLE14|Más de 30 profesionales trabajaron durante siete días en el espectáculo audiovisual de cierre que combinó animación, inteligencia artificial y tecnología holográfica para homenajear al Apache en la Bombonera
-FUENTE14|La Nacion
-NOTICIA15|Quiniela de Santa Fe: resultado del sorteo de la Primera de hoy, lunes 21 de diciembre
-DETALLE15|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE15|Clarin
-NOTICIA16|Quiniela Nacional: resultado del sorteo de la Primera de hoy, lunes 21 de diciembre
-DETALLE16|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+NOTICIA14|Condenaron a cadena perpetua al ex concejal británico que drogó a su esposa y la expuso al a...
+DETALLE14|Philip Young recibió la máxima pena por por la gravedad de los delitos y el peligro que representaría para las mujeres si fuera liberado. Joanne Young, la víctima, renunció a su anonimato para que su ex marido fuera identificado, en un caso que recuerda al de Gisèle Pelicot
+FUENTE14|Infobae Mundo
+NOTICIA15|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE15|La divisa oficial se comercializa a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1690 para la misma operación
+FUENTE15|La Nacion
+NOTICIA16|Arsenal ascendió a la Primera Nacional y Julio Ricardo Grondona dejó una picante frase por e...
+DETALLE16|Luego de 442 días, los del Viaducto sellaron su regreso a Segunda División al imponerse 4-2 por penales.En medio de los festejos, el hijo del fallecido expresidente de la AFA remarcó que el logro se consiguió exclusivamente por méritos propios.
 FUENTE16|Clarin
-NOTICIA17|24 horas en El Calafate: la experiencia inolvidable de ver y escuchar crujir el hielo
-DETALLE17|Recorrer las pasarelas del Parque Nacional Los Glaciares y navegar en barco frente al Perito Moreno, dos excursiones imperdibles
+NOTICIA17|Navidad 2026 EN VIVO: clima en Nochebuena, frases y recetas en la cuenta regresiva para Noch...
+DETALLE17|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
 FUENTE17|La Nacion
-NOTICIA18|Pochettino y una Navidad de pesadilla en Manchester: el fantasma del descenso y las lapidari...
-DETALLE18|Los Diablos Rojos perdieron 3-2 ante Arsenal y pasarán las fiestas en el último puesto del campeonato inglés por primera vez en 90 años. El entrenador argentino apenas ganó uno de sus seis partidos en la Premier League. Qué dijeron Roy Keane, Gary Neville, Wayne Rooney y Paul Scholes
-FUENTE18|Clarin
-NOTICIA19|Si te suspendieron la pensión por discapacidad, tenés hasta el 15 de febrero para evitar la ...
-DETALLE19|La Secretaría Nacional de Discapacidad publicó un edicto con los pasos para solicitar la rehabilitación de las prestaciones y evitar que caduquen.Qué documentación deben presentar y cómo consultar si están incluidos.
-FUENTE19|Clarin
-NOTICIA20|Quiniela de Córdoba: resultado del sorteo de la Primera de hoy, lunes 21 de diciembre
+NOTICIA18|Cecilia Ponce, nutricionista: “No se trata de prohibir el placer de comer, sino de evitar qu...
+DETALLE18|La especialista en sensibilidades alimentarias y envejecimiento celular asegura que los hábitos y lo que se consume pueden frenar el deterioro
+FUENTE18|La Nacion
+NOTICIA19|La sorpresa que ni Tevez conocía: cómo recrearon a Maradona y a su padre para la despedida e...
+DETALLE19|Más de 30 profesionales trabajaron durante siete días en el espectáculo audiovisual de cierre que combinó animación, inteligencia artificial y tecnología holográfica para homenajear al Apache en la Bombonera
+FUENTE19|La Nacion
+NOTICIA20|Quiniela de Santa Fe: resultado del sorteo de la Primera de hoy, lunes 21 de diciembre
 DETALLE20|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
