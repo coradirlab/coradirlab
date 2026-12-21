@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|21.8 C - Nublado - Viento 18.3 km/h NO
-ACTUALIZADO|2026-12-20 22:21:51
+CLIMA|21.5 C - Nublado - Viento 19.1 km/h O
+ACTUALIZADO|2026-12-20 23:01:19
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La despedida de Carlos Tevez, en vivo: el minuto a minuto en la Bombonera
-DETALLE1|El exfutbolista vivirá su homenaje en el club que lo formó y fue ídolo
+NOTICIA1|Santiago Kovadloff: la pregunta que lo desvela, su definición de libertad y por qué vivimos ...
+DETALLE1|El filósofo reflexionó sobre algunas de las problemáticas sociales más importantes de los últimos años; abordó las tensiones entre las convicciones individuales y el pensamiento colectivo, y planteó la importancia de mantener una actitud abierta frente a las ideas ajenas
 FUENTE1|La Nacion
-NOTICIA2|La jugada de Talleres de Córdoba: echó a De Felippe para que vuelva Kudelka y contrató a Pavón
-DETALLE2|En medio de una “reestructuración deportiva”, el club cordobés también resolvió la llegada de Mariano Andújar como mánager; el delantero firmó un contrato por tres años
+NOTICIA2|La despedida de Tevez: la noche en que el chico de Fuerte Apache reunió al mundo en la Bombo...
+DETALLE2|Excompañeros, estrellas del fútbol mundial y figuras de otros deportes homenajearon a Carlitos, que se despidió entre lágrimas: “Ni en los mejores sueños pude imaginar esto”
 FUENTE2|La Nacion
-NOTICIA3|Qué números salieron en el Quini 6 de Navidad que repartió 3 millones de dólares
-DETALLE3|El suculento premio será pagado en pesos, de acuerdo al cambio vendedor de Banco Nación; cuáles fueron los números de la suerte
+NOTICIA3|Las perlitas del partido de despedida de Carlos Tevez: del golpe de Sorin al error en el anu...
+DETALLE3|Ambos episodios, cargados de humor, ocurrieron durante el ingreso de las figuras que participarán del amistoso, que enfrentará a dos equipos: Boca Juniors y Los Apaches
 FUENTE3|La Nacion
-NOTICIA4|Pinamar prohíbe instalar gazebos en ciertos sectores de playa: qué establece la ordenanza ap...
-DETALLE4|El Concejo Deliberante sancionó una restricción total para los toldos estructurales portátiles frente a balnearios concesionados; regirá desde este verano
+NOTICIA4|Marco Rubio, sobre un posible cambio en Cuba desde EE.UU.: “No va a ocurrir de la noche a la...
+DETALLE4|Marco Rubio afirmó que el cambio en Cuba llevará tiempo. Qué dijo, qué reportes hay de acción militar y cómo cambiaron los plazos de Washington en 2026.
 FUENTE4|La Nacion
-NOTICIA5|Por un problema de salud de uno de los jueces, postergan una semana el veredicto del juicio ...
-DETALLE5|El fallo en el proceso que enfrenta Felicitas Alvite por haber causado la muerte del motociclista Rubén Armand se conocerá el 28 de diciembre
+NOTICIA5|Lionel Messi, rendido ante el cariño de la Bombonera: ovaciones, reencuentros y confesiones ...
+DETALLE5|El rosarino disfrutó de una jornada entre amigos, recibió el reconocimiento de los hinchas de Boca y habló sobre su retiro de la selección argentina, en su último partido del año en el país
 FUENTE5|La Nacion
-NOTICIA6|Caputo confirmó que China le giró US$1800 millones del swap y que va a recomprar deuda
-DETALLE6|El Gobierno pidió US$5000 millones y el primer giro llegó el viernes; por otro lado, la recompra se haría con asistencia del Tesoro de Estados Unidos; el ministro advirtió que así harán frente a una eventual “incertidumbre”
+NOTICIA6|La despedida de Tevez: el partido con las figuras, el abrazo con Messi y los recuerdos de Ma...
+DETALLE6|El exfutbolista vivirá su homenaje en el club que lo formó y fue ídolo
 FUENTE6|La Nacion
-NOTICIA7|Las perlitas del partido de despedida de Carlos Tevez: del golpe de Sorin al error en el anu...
-DETALLE7|Ambos episodios, cargados de humor, ocurrieron durante el ingreso de las figuras que participarán del amistoso, que enfrentará a dos equipos: Boca Juniors y Los Apaches
+NOTICIA7|La jugada de Talleres de Córdoba: echó a De Felippe para que vuelva Kudelka y contrató a Pavón
+DETALLE7|En medio de una “reestructuración deportiva”, el club cordobés también resolvió la llegada de Mariano Andújar como mánager; el delantero firmó un contrato por tres años
 FUENTE7|La Nacion
-NOTICIA8|El Parque le ganó a San Patricio y se consagró campeón del Campeonato Abierto de pato
-DETALLE8|Liderado por el experimentado Martín Lemme, el conjunto de Intendente Alvear se impuso por 16-12
-FUENTE8|La Nacion
-NOTICIA9|Presupuesto 2027: el Gobierno concedió $2,6 billones a aliados y gobernadores a cambio suspe...
-DETALLE9|La suba del gasto no alterará el resultado superavitario estimado para el año próximo; habrá más recursos para universidades, discapacidad y exenciones impositivas
-FUENTE9|La Nacion
-NOTICIA10|En “Adiós Apache”, la Bombonera explotó en la bienvenida a Martín Palermo, que tuvo una emoc...
-DETALLE10|El Titán recibió el amor incondicional de la gente de Boca
-FUENTE10|La Nacion
-NOTICIA11|La divertida aparición de Colapinto antes de la despedida de Tevez: “Yo soy bastante patadur...
-DETALLE11|El piloto dijo que es “una vergüenza” que participe en el partido y celebró la presencia de Lionel Messi en la Bombonera
-FUENTE11|La Nacion
-NOTICIA12|Tras un exitoso plan: una provincia cubrirá casi un millón de hectáreas de cultivos con un s...
-DETALLE12|Se trata del segundo año de un multirriesgo de Córdoba contra diversas adversidades climáticas
-FUENTE12|La Nacion
-NOTICIA13|A metros del Lago Buenos Aires: prueban el futuro del maíz en cuatro localidades estratégica...
-DETALLE13|El gobierno de Santa Cruz sembró híbridos franceses de ciclo extremadamente corto
-FUENTE13|La Nacion
-NOTICIA14|Millones de dólares en riesgo: una iniciativa en Europa sobre biocombustibles dejaría a la A...
-DETALLE14|En ese bloque se puso a consideración un borrador con fuertes exigencias que impedirían, según los exportadores, la comercialización de cultivos con destino a la aviación sostenible; también incluye obligaciones para el biodiésel de soja
-FUENTE14|La Nacion
-NOTICIA15|Un leal a Lula asumirá en la cancillería con el desafío de encauzar el vínculo con Trump y M...
-DETALLE15|El presidente brasileño designó a Audo Faleiro, un diplomático de estrecha confianza política, para conducir Itamaraty desde enero
-FUENTE15|La Nacion
-NOTICIA16|Jefe del DHS: “Si Texas dejara de cooperar con el ICE y se convirtiera en un estado santuari...
-DETALLE16|La cooperación con ICE en Texas depende de leyes estatales vigentes. Qué dijo el DHS, qué cambió en Houston y qué puede variar cuando Hinojosa asuma.
-FUENTE16|La Nacion
-NOTICIA17|Gabriel Rolón y por qué nos cuesta valorar lo que tenemos
-DETALLE17|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
-FUENTE17|La Nacion
-NOTICIA18|Qué enseña El Principito sobre el manejo de las emociones
-DETALLE18|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA8|Horóscopo de hoy, lunes 21 de diciembre: las predicciones para la salud, el amor y el dinero
+DETALLE8|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
+FUENTE8|Clarin
+NOTICIA9|Aumento de tasas de la Fed afectará más a quienes tienen deudas de tarjetas de crédito en EEUU
+DETALLE9|El alza de tasas de interés por la Reserva Federal impacta a millones de estadounidenses con deudas de tarjetas, elevando costos de financiamiento.El endeudamiento crece, mientras los consumidores buscan alternativas como préstamos personales y asesoría crediticia para mitigar la carga financiera.
+FUENTE9|Clarin
+NOTICIA10|Horóscopo Capricornio de hoy, 21 de diciembre de 2026: las predicciones para la salud, el am...
+DETALLE10|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
+FUENTE10|Clarin
+NOTICIA11|Horóscopo Acuario de hoy, 21 de diciembre de 2026: las predicciones para la salud, el amor y...
+DETALLE11|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
+FUENTE11|Clarin
+NOTICIA12|Horóscopo Piscis de hoy, 21 de diciembre de 2026: las predicciones para la salud, el amor y ...
+DETALLE12|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
+FUENTE12|Clarin
+NOTICIA13|Horóscopo Sagitario de hoy, 21 de diciembre de 2026: las predicciones para la salud, el amor...
+DETALLE13|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
+FUENTE13|Clarin
+NOTICIA14|Horóscopo Libra de hoy, 21 de diciembre de 2026: las predicciones para la salud, el amor y e...
+DETALLE14|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de septiembre y el 23 de octubre en este día de la semana.
+FUENTE14|Clarin
+NOTICIA15|Horóscopo Escorpio de hoy, 21 de diciembre de 2026: las predicciones para la salud, el amor ...
+DETALLE15|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
+FUENTE15|Clarin
+NOTICIA16|Horóscopo Virgo de hoy, 21 de diciembre de 2026: las predicciones para la salud, el amor y e...
+DETALLE16|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de agosto y el 23 de septiembre en este día de la semana.
+FUENTE16|Clarin
+NOTICIA17|Horóscopo Cáncer de hoy, 21 de diciembre de 2026: las predicciones para la salud, el amor y ...
+DETALLE17|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de junio y el 23 de julio en este día de la semana.
+FUENTE17|Clarin
+NOTICIA18|Qué números salieron en el Quini 6 de Navidad que repartió 3 millones de dólares
+DETALLE18|El suculento premio será pagado en pesos, de acuerdo al cambio vendedor de Banco Nación; cuáles fueron los números de la suerte
 FUENTE18|La Nacion
-NOTICIA19|Virginia podría tener algunas de las facturas de electricidad más elevadas del país: qué señ...
-DETALLE19|Los hogares de Virginia pagan cada vez más por el servicio eléctrico y los últimos aumentos podrían agravar esa tendencia.
-FUENTE19|Clarin
-NOTICIA20|Agenda de TV y streaming del lunes: Chelsea - Aston Villa, la entrega de premios Olimpia y l...
-DETALLE20|La actividad deportiva en el inicio de la semana, disponible a través de las pantallas
+NOTICIA19|Pinamar prohíbe instalar gazebos en ciertos sectores de playa: qué establece la ordenanza ap...
+DETALLE19|El Concejo Deliberante sancionó una restricción total para los toldos estructurales portátiles frente a balnearios concesionados; regirá desde este verano
+FUENTE19|La Nacion
+NOTICIA20|Por un problema de salud de uno de los jueces, postergan una semana el veredicto del juicio ...
+DETALLE20|El fallo en el proceso que enfrenta Felicitas Alvite por haber causado la muerte del motociclista Rubén Armand se conocerá el 28 de diciembre
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
