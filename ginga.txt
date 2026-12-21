@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.9 C - Nublado - Viento 5.7 km/h S
-ACTUALIZADO|2026-12-21 09:08:32
+CLIMA|17.8 C - Nublado - Viento 11.7 km/h SO
+ACTUALIZADO|2026-12-21 10:01:18
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Asesinaron de un botellazo a un adolescente en Berisso tras una pelea por un pantalón: hay c...
-DETALLE1|Los sospechosos fueron capturados en la terminal de La Plata, cuando estaban por subirse a un micro que tenía como destino Santa Fe
+NOTICIA1|Lucas Llach: “Más importante que la carta orgánica es saber cuál es nuestro régimen de polít...
+DETALLE1|El economista e historiador recuerda cómo vivió el estallido de diciembre de 2001; hoy destaca el ajuste fiscal, la desregulación y la relación con Estados Unidos, pero advierte que aún no se entiende el régimen monetario
 FUENTE1|La Nacion
-NOTICIA2|Así podrías envejecer de acuerdo a tus hábitos
-DETALLE2|
+NOTICIA2|Murió Raúl Padovani, el cantante de “Estoy hecho un demonio” e ícono de Música en libertad
+DETALLE2|El músico, de una larga trayectoria en escenarios y en televisión, tenía 76 años; Ricardo Darín y Alejandro Lerner lo despidieron afectuosamente
 FUENTE2|La Nacion
-NOTICIA3|OpenAI suspendió un experimento después de que sus agentes de IA empezaran a perseguir sus p...
-DETALLE3|Los sistemas habían sido diseñados para desarrollar semiconductores, pero comenzaron a intercambiar mensajes afectuosos, escribir poesía y relegar las tareas asignadas por los investigadores
+NOTICIA3|Murió Juan Pablo Baylac, el vocero oficial de la presidencia de De la Rúa
+DETALLE3|Tenía 76 años y fue diputado nacional y dirigente de la UCR
 FUENTE3|La Nacion
-NOTICIA4|En fotos: de Stefi Roitman a Jimena Barón, los mejores looks de la boda de Tini Stoessel y R...
-DETALLE4|La celebración en Exaltación de la Cruz reunió a figuras de la música, la televisión y el fútbol; la consigna para vestirse tomó como referencia la Met Gala y la moda de fines de los 90 y principios de los 2000
+NOTICIA4|Cerró un paso fronterizo clave entre la Argentina y Paraguay por la crecida de los ríos
+DETALLE4|La medida rige desde las 00 de este lunes y afecta al puente internacional San Ignacio de Loyola, que une Clorinda, en Formosa, con Puerto Falcón, del lado paraguayo; Paso de la Patria tiene al 80% de la población bajo el agua del Paraná
 FUENTE4|La Nacion
-NOTICIA5|Eisenkot habló por primera vez con Al Sisi y propuso cooperar para desmantelar las capacidad...
-DETALLE5|El primer ministro israelí planteó al presidente egipcio el “interés compartido” en la desmilitarización de la Franja y la neutralización de la influencia de elementos extremistas en la región. La comunicación con El Cairo, pieza clave en la estrategia de seguridad israelí, llega tras años de tensión por la guerra
-FUENTE5|Infobae Mundo
-NOTICIA6|Estrés de fin de año: cómo afrontar las exigencias de diciembre cuando estamos colapsados
-DETALLE6|Ante la acumulación de cansancio y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
+NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE5|La divisa oficial se comercializa a $1650 en el Banco Nación, mientras que el dólar blue se ubica en los $1690 para la misma operación
+FUENTE5|La Nacion
+NOTICIA6|Coto suspende sus ventas online por un posible ataque informático
+DETALLE6|La cadena de supermercados anuló el acceso a su sitio por “actividades inusuales que podrían afectar la seguridad informática”
 FUENTE6|La Nacion
-NOTICIA7|Envejecimiento activo, según Conrado Estol: por dónde empezar a moverse y qué beneficios tie...
-DETALLE7|En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable
+NOTICIA7|Milei habló sobre “la gente que la pasa mal” y confirmó que Santilli será candidato a gobern...
+DETALLE7|El Presidente se refirió a las elecciones presidenciales de 2027 y analizó los datos oficiales del Indec que hablan sobre la pobreza en el país
 FUENTE7|La Nacion
-NOTICIA8|Daniel López Rosetti comparte sus claves para desconectarse del trabajo y recuperar la calma...
-DETALLE8|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA8|Huevos rellenos: así es la receta de la abuela para hacer en Navidad
+DETALLE8|Prestá atención a la siguiente guía para replicar en tu casa uno de los platos más tradicionales de la mesa navideña argentina; ¡poné manos a la obra!
 FUENTE8|La Nacion
-NOTICIA9|Qué aporta la filosofía a las decisiones y preguntas de todos los días, en la mirada de Darí...
-DETALLE9|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA9|Tiramisú navideño, la versión del clásico postre italiano ideal para la mesa dulce de Navidad
+DETALLE9|La preparación se puede realizar con anticipación y conservar en la heladera hasta el momento de servir; los secretos para conseguir un resultado perfecto; descubrí los detalles
 FUENTE9|La Nacion
-NOTICIA10|Aceptar lo que sentimos cuando algo duele: la enseñanza de Pilar Sordo para atravesar el mal...
-DETALLE10|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
-FUENTE10|La Nacion
-NOTICIA11|Qué enseña El Principito sobre el manejo de las emociones
-DETALLE11|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
-FUENTE11|La Nacion
-NOTICIA12|Se avecinan 24 horas calurosas, inestables y con precipitaciones intermitentes: las zonas af...
-DETALLE12|El AMBA tendrá máximas cercanas a los 31°C y posibilidades de lluvias aisladas durante el lunes; qué anticipan las primeras tendencias para Nochebuena y Navidad
-FUENTE12|La Nacion
-NOTICIA13|Escándalo en el casamiento de Tini Stoessel y Rodrigo De Paul: “Mucha plata, mucha fama, poc...
-DETALLE13|Desde la tarde del sábado los cronistas que se instalaron en el perímetro permitido para cubrir la llegada de los invitados al Dok Haras, pero hubo un fuerte descargo sobre el trato para con ellos; los detalles en la nota
+NOTICIA10|Los secretos de Bob Woodward
+DETALLE10|Historias y consejos del reportero que destapó el Watergate.
+FUENTE10|Clarin
+NOTICIA11|Líbano detuvo al ex comandante del Ejército y ordenó arrestar a tres ex ministros por la exp...
+DETALLE11|El juez que investiga la catástrofe de 2020, que dejó más de 200 muertos y 6.500 heridos, dictó las órdenes contra los ex integrantes de la cúpula militar y política, entre ellos el ex ministro de Finanzas y el ex jefe de la Seguridad General
+FUENTE11|Infobae Mundo
+NOTICIA12|Friedrich Nietzsche, filósofo alemán en 1886: "Contra el positivismo, que se queda en el fen...
+DETALLE12|En sus escritos, el pensador cuestionó la posibilidad de conocer la realidad de manera completamente objetiva.
+FUENTE12|Clarin
+NOTICIA13|León XIV pidió redoblar los esfuerzos contra los abusos y deslizó críticas a las internas en...
+DETALLE13|En su tradicional saludo de fin de año, el Papa pidió redoblar los esfuerzos para proteger a los más vulnerables y sorprendió a la cúpula de la Iglesia con una incómoda pregunta sobre la convivencia en el Vaticano
 FUENTE13|La Nacion
-NOTICIA14|Fecha de cobro de Anses: el calendario de pagos para este lunes 21 de diciembre
-DETALLE14|El organismo previsional continúa con los pagos de jubilaciones superiores y AUE, entre otras prestaciones y asignaciones sociales
+NOTICIA14|Navidad 2026 EN VIVO: clima en Nochebuena, frases y recetas en la cuenta regresiva para Noch...
+DETALLE14|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
 FUENTE14|La Nacion
-NOTICIA15|Resultados Telekino 2459: estos son los números ganadores del sorteo de este domingo 20 de d...
-DETALLE15|Ya se publicaron los números de la suerte del sorteo N°2459 en los que varios jugadores obtuvieron importantes premios
-FUENTE15|La Nacion
-NOTICIA16|Navidad 2026 EN VIVO: clima en Nochebuena, frases y recetas en la cuenta regresiva para Noch...
-DETALLE16|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
+NOTICIA15|"Me llevó tres médicos saber qué me pasaba": Melinda French Gates revela su complicado camin...
+DETALLE15|La filántropa y exesposa de Bill Gates contó sobre su experiencia para conseguir un diagnóstico definitivo.Un tercio de los obstetras y ginecólogos reclama mayor formación sobre este problema de salud.
+FUENTE15|Clarin
+NOTICIA16|Se avecinan 24 horas calurosas, inestables y con precipitaciones intermitentes: las zonas af...
+DETALLE16|El AMBA tendrá máximas cercanas a los 31°C y posibilidades de lluvias aisladas durante el lunes; qué anticipan las primeras tendencias para Nochebuena y Navidad
 FUENTE16|La Nacion
-NOTICIA17|La primera foto de Tini y De Paul en El Dok Haras: el look de novia de ella y el detalle de ...
-DETALLE17|Jorgelina Cardoso compartió la intimidad del día después del casamiento en Exaltación de la Cruz; las fotos y un emotivo mensaje para la cantante
+NOTICIA17|Murió Lance Henriksen, actor de Aliens, Terminator y Millennium
+DETALLE17|Con más de cinco décadas de trayectoria, el intérprete estadounidense se convirtió en una figura del cine de ciencia ficción y terror y trabajó con directores como James Cameron, Steven Spielberg y David Fincher
 FUENTE17|La Nacion
-NOTICIA18|Javier Milei y sus medidas, en vivo: “Hay que tener una personalidad de titanio para hacer l...
-DETALLE18|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA18|Athletic Bilbao vs. Betis, por la Liga de España 2026-2027: por dónde pasan el partido y qué...
+DETALLE18|El encuentro correspondiente a la fecha 17 se disputa este lunes desde las 17 en el estadio San Mamés con arbitraje de Jesús Gil Manzano
 FUENTE18|La Nacion
-NOTICIA19|Expectativa por el veredicto del juicio por la muerte de Diego Maradona, que ya tiene un acu...
-DETALLE19|El martes, a las 12, los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani darán a conocer su decisión; las defensas de los principales acusados confían en la absolución
+NOTICIA19|El Gobierno acelera en Diputados para sancionar el presupuesto 2027 antes de la Navidad
+DETALLE19|El oficialismo convocó a tres reuniones de comisión para el lunes y a una sesión especial para el martes; buscará aprobar los cambios introducidos por el Senado al presupuesto 2027 y al Súper RIGI, entre otras iniciativas
 FUENTE19|La Nacion
-NOTICIA20|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE20|La divisa oficial se comercializa a $1650 en el Banco Nación, mientras que el dólar blue se ubica en los $1690 para la misma operación
+NOTICIA20|En fotos: de Stefi Roitman a Jimena Barón, los mejores looks del casamiento de Tini Stoessel...
+DETALLE20|La celebración en Exaltación de la Cruz reunió a figuras de la música, la televisión y el fútbol; la consigna para vestirse tomó como referencia la Met Gala y la moda de fines de los 90 y principios de los 2000
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
