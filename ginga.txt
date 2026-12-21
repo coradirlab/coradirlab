@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|19.2 C - Llovizna - Viento 9 km/h E
-ACTUALIZADO|2026-12-21 17:09:56
+CLIMA|19.8 C - Nublado - Viento 7.8 km/h SO
+ACTUALIZADO|2026-12-21 17:50:59
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El “Príncipe Mago” y la reina Isetnofret I: hallan en la necrópolis de Saqqara la tumba de l...
-DETALLE1|Un pozo funerario de unos 3.200 años permaneció sellado hasta este lunes, cuando una misión conjunta confirmó la identidad de ambos féretros de granito rosa a partir de sus inscripciones
-FUENTE1|Infobae Mundo
-NOTICIA2|No se desactiva un reclamo gremial por la ley de ludopatía a pesar de un fondo especial que ...
-DETALLE2|En la redacción final aprobada en la Legislatura provincial la semana pasada, se buscó garantizar los ingresos de los trabajadores de casinos; el sindicato Aleara alerta sobre posibles despidos
+NOTICIA1|El Gobierno dictó la conciliación obligatoria y frenó el paro aeronáutico previsto para las ...
+DETALLE1|La medida tendrá una vigencia de 15 días y obliga al gremio a suspender las acciones directas; el conflicto se originó por reclamos de recomposición salarial y la falta de avances en la negociación paritaria de los trabajadores de la ANAC.
+FUENTE1|La Nacion
+NOTICIA2|Javier Milei y sus medidas, en vivo: “Si no hubiéramos hecho lo que hicimos, la piña que nos...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Andrés Calamaro anunció un nuevo recital en Buenos Aires tras agotar diez Movistar Arena
-DETALLE3|El autor de “Flaca” y “Sin documentos” dará inicio a su gira Bien Servido 2027 en la capital porteña; cuándo comienza la preventa, qué beneficios bancarios habrá y desde qué día será la venta general
+NOTICIA3|Ley de Cabotaje: expectativa por una importante reforma que busca reducir los costos logísti...
+DETALLE3|Diputados debatirá este martes el proyecto que propone abrir el transporte marítimo y fluvial a embarcaciones extranjeras; en algunas localidades, los ahorros frente al traslado por camión podrían alcanzar el 85%
 FUENTE3|La Nacion
-NOTICIA4|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
-DETALLE4|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22; todos los detalles de la última “mesaza”
+NOTICIA4|Coto suspende sus ventas online por un posible ataque informático
+DETALLE4|La cadena de supermercados anuló el acceso a su sitio por “actividades inusuales que podrían afectar la seguridad informática”
 FUENTE4|La Nacion
-NOTICIA5|Controles ginecológicos después de los 40: qué importancia tienen y por qué conviene evitar ...
-DETALLE5|Jorge Tartaglione explicó por qué este chequeo resulta fundamental para detectar lesiones que todavía no pueden advertirse mediante el tacto; qué información brindan los controles
+NOTICIA5|Victoria Tolosa Paz lanzó su candidatura a gobernadora por la provincia de Buenos Aires
+DETALLE5|La diputada nacional dijo que trabajará para construir su postulación desde Peronismo Federal; hace una semana, Juan Grabois también anunció su postulación
 FUENTE5|La Nacion
-NOTICIA6|“Importantes desafíos”: por qué las grandes cerealeras se bajaron de la licitación del Belgr...
-DETALLE6|Empresas del sector analizaron durante 18 meses su participación, pero no se les aceptó un pedido de prórroga que hicieron
+NOTICIA6|Navidad 2026 EN VIVO: clima en Nochebuena, frases y recetas en la cuenta regresiva para Noch...
+DETALLE6|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
 FUENTE6|La Nacion
-NOTICIA7|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE7|La divisa oficial se comercializa a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
+NOTICIA7|Volverán a investigar a los responsables de la feria de La Salada por lavado de dinero
+DETALLE7|La Cámara de Casación anuló el fallo que los había sobreseído; estaban presos y acusados de asociación ilícita y blanqueo, pero fueron liberados
 FUENTE7|La Nacion
-NOTICIA8|La billetera digital de YPF ahora permite pagar con QR en comercios de todo el país
-DETALLE8|App YPF se convirtió en una billetera interoperable que permitirá a los más de 3 millones de usuarios utilizar su dinero en cuenta para pagos en comercios fuera de YPF
+NOTICIA8|Avengers: Doomsday dominó la taquilla argentina con más de un millón de entradas vendidas a ...
+DETALLE8|Duna: Parte 3 se ubicó en un lejano segundo puesto con 82.690 espectadores
 FUENTE8|La Nacion
-NOTICIA9|Un juez frenó el juicio contra el exministro bonaerense Jorge D’Onofrio, acusado de negociad...
-DETALLE9|El juez provincial Juan Pablo Masi anuló la elevación a juicio que había presentado el fiscal Garganta; al exfuncionario del gobierno Kicillof le imputaron una presunta maniobra para beneficiar a determinadas empresas a cambio de coimas
+NOTICIA9|Omar De Felipe habló tras ser despedido en Talleres y dejó mensajes entre líneas para el pre...
+DETALLE9|En la danza de los técnicos, Eduardo Berizzo fue presentado en Newell’s
 FUENTE9|La Nacion
-NOTICIA10|Fiestas en Punta del Este 2027: agenda, precios de las entradas, DJs internacionales y dónde...
-DETALLE10|Más de 50 eventos están previstos para esta temporada en el balneario uruguayo; las restricciones de ingreso según la edad, los artistas internacionales más convocantes y la agenda de fiestas entre el 27 de diciembre y el 6 de enero
+NOTICIA10|Adiós Gavin Newsom: cuándo asume Xavier Becerra como nuevo gobernador de California
+DETALLE10|Xavier Becerra asumirá como nuevo gobernador de California en una celebración de dos días. Conoce cuándo será la ceremonia y los detalles de su investidura
 FUENTE10|La Nacion
-NOTICIA11|Navidad 2026 EN VIVO: clima en Nochebuena, frases y recetas en la cuenta regresiva para Noch...
-DETALLE11|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
+NOTICIA11|El vestido de princesa que usó Francesca De Paul para el casamiento de su papá con Tini Stoe...
+DETALLE11|Aunque todavía no se difundieron imágenes oficiales de la boda, un video que circuló en las redes sociales permitió conocer algunos detalles del look que lució la hija que el mediocampista tuvo con Camila Homs
 FUENTE11|La Nacion
-NOTICIA12|Javier Milei y sus medidas, en vivo: “Hay que tener una personalidad de titanio para hacer l...
-DETALLE12|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA12|El polémico video entre Martín Migueles y Grego Rosello cerca de Wanda Nara: “Es fuerte”
+DETALLE12|El humorista salió a explicar qué ocurrió después de que el empresario lo confrontara por acercarse a su novia, la conductora de MasterChef; ¿qué hubo detrás?
 FUENTE12|La Nacion
-NOTICIA13|Eisenkot confirmó que Irán será el eje de su primera reunión con Trump y advirtió: “No habrá...
-DETALLE13|El primer ministro israelí también abordará con el presidente estadounidense el futuro de Gaza, el desarme del grupo terrorista Hamas y la situación de seguridad en Medio Oriente
-FUENTE13|Infobae Mundo
-NOTICIA14|Boom de dólares: las exportaciones de carne vacuna crecieron un 34,5% en valor y llegaron ca...
-DETALLE14|Entre enero y noviembre se embarcaron 690.351 toneladas peso producto, un 5,1% más que en igual período de 2025; la recuperación de los precios internacionales impulsó la facturación de la industria frigorífica
+NOTICIA13|El Gobierno busca conseguir hasta US$8000 millones con respaldo de Estados Unidos
+DETALLE13|El esquema combinaría garantías del BID y seguros de riesgo político de la DFC para obtener financiamiento a tasas más bajas y aprovechar el descuento al que cotizan los bonos argentinos para recomprar deuda
+FUENTE13|La Nacion
+NOTICIA14|El Gobierno le libera a la CGT $426.000 millones para cubrir gastos de las obras sociales
+DETALLE14|Apeló a un fondo de emergencia para hacer frente a la demanda sindical por los altos costos del sistema de salud; la resolución oficial se publicó hoy en medio del miniparo
 FUENTE14|La Nacion
-NOTICIA15|Apareció el “parche” y reflotan el programa financiero para 2027
-DETALLE15|El Gobierno busca mostrar que el problema del flujo para atender los pagos de 2027 está resuelto y que no afectará el poder de fuego previsto para enfrentar posibles corridas
+NOTICIA15|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
+DETALLE15|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22; todos los detalles de la última “mesaza”
 FUENTE15|La Nacion
-NOTICIA16|Nicolás Massot dice que el Gobierno eliminó las PASO para facilitar un triunfo de Milei en p...
-DETALLE16|El diputado, que votó en contra de la reforma electoral, señala que la ley complica los armados opositores y cuestiona la postura del Pro y de la UCR
-FUENTE16|La Nacion
-NOTICIA17|Mielofibrosis: el tipo de cáncer de sangre que puede confundirse con una gripe persistente y...
-DETALLE17|Los avances terapéuticos permiten mejorar la calidad de vida de los pacientes, aunque persisten desafíos en el diagnóstico y el acceso al trasplante
+NOTICIA16|Netanyahu dijo que Eisenkot canceló un ataque a gran escala contra Irán
+DETALLE16|El ex primer ministro asegura que dio la orden el 9 de diciembre, un día antes de dejar el cargo. Su ex ministro de Defensa había atribuido la suspensión a Estados Unidos. El cruce llega en la víspera de la primera reunión entre Eisenkot y Donald Trump
+FUENTE16|Infobae Mundo
+NOTICIA17|Buenos Aires se prepara para 72 horas con lluvias antes de Navidad, según el último pronósti...
+DETALLE17|Las tormentas fuertes llegarán esta noche a la Ciudad y el conurbano; se espera que las precipitaciones seguirán hasta el miércoles 23
 FUENTE17|La Nacion
-NOTICIA18|Milei puso bajo la lupa al jefe de la SIDE por sus vínculos con la familia Báez y respaldó a...
-DETALLE18|El Presidente dejó abierta la posibilidad de desplazar a Cristian Auguadra si se comprueban irregularidades. Fue después de que trascendieran sus relaciones profesionales con el entorno del empresario kirchnerista."Es quien mejor entiende la coordinación", dijo del asesor.
-FUENTE18|Clarin
-NOTICIA19|El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y las perlita...
-DETALLE19|Este sábado la cantante y el futbolista tuvieron su boda de ensueño en el Dok Haras de Exaltación de la Cruz frente a sus familiares y amigos
+NOTICIA18|Aceptar lo que sentimos cuando algo duele: la enseñanza de Pilar Sordo para atravesar el mal...
+DETALLE18|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+FUENTE18|La Nacion
+NOTICIA19|Qué aporta la filosofía a las decisiones y preguntas de todos los días, en la mirada de Darí...
+DETALLE19|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE19|La Nacion
-NOTICIA20|Murió Raúl Padovani, el cantante de “Estoy hecho un demonio” e ícono de Música en libertad
-DETALLE20|El músico, de una larga trayectoria en escenarios y en televisión, tenía 77 años; Ricardo Darín y Alejandro Lerner lo despidieron afectuosamente
+NOTICIA20|Daniel López Rosetti comparte sus claves para desconectarse del trabajo y recuperar la calma...
+DETALLE20|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
