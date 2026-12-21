@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|19.7 C - Nublado - Viento 6.8 km/h S
-ACTUALIZADO|2026-12-21 19:08:01
+CLIMA|17.9 C - Parcialmente nublado - Viento 11 km/h SE
+ACTUALIZADO|2026-12-21 19:46:31
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Lula invitó a Villarruel a su asunción, pero todavía no a Milei
-DETALLE1|El gesto del mandatario brasileño se da en medio de la crisis diplomática entre ambos países y del distanciamiento político con el Presidente; Cristina y Máximo Kirchner también figuran entre los invitados al acto del próximo 5 de enero en Brasilia
+NOTICIA1|Las impactantes imágenes del fuerte temporal que azota la provincia de Buenos Aires, Córdoba...
+DETALLE1|Las tormentas afectan a distintas localidades del centro del país; el Servicio Meteorológico Nacional emitió alertas por fenómenos severos, con ráfagas que pueden superar los 90 kilómetros por hora y abundantes precipitaciones
 FUENTE1|La Nacion
-NOTICIA2|Una joven se salvó por centímetros de ser aplastada por un balcón que se desplomó en Caseros
-DETALLE2|Micaela paseaba a su perro por la calle cuando parte de la construcción se vino abajo en un instante; la joven contó en diálogo con LN+ cómo evitó que le impactaran los escombros
+NOTICIA2|La mamá de Tini Stoessel rompió el silencio en medio del casamiento de su hija con Rodrigo D...
+DETALLE2|Mientras se desarrollaba la boda en Exaltación de la Cruz sin su presencia ni la de Alejandro Stoessel, Mariana Muzlera intercambió mensajes con Cora Debarbieri en Secretos Verdaderos; los detalles en la nota
 FUENTE2|La Nacion
-NOTICIA3|El Gobierno consiguió los dictámenes y mañana buscará convertir en ley el presupuesto 2027 y...
-DETALLE3|El oficialismo avanzó sin cambios con todas las iniciativas que puso a consideración; también despachó cinco tratados internacionales vinculados a la alianza con Estados Unidos; se debatirán en el recinto este martes
+NOTICIA3|Mirtha Legrand hoy: a qué hora ver su despedida y qué hábitos diarios la acercan a los 100 años
+DETALLE3|Tras varios meses alejada de la televisión por problemas de salud, la diva se despide esta noche de su público; cuáles son los hábitos que la sostuvieron todo este tiempo
 FUENTE3|La Nacion
-NOTICIA4|Las impactantes imágenes del fuerte temporal que azota la provincia de Buenos Aires, Córdoba...
-DETALLE4|Las tormentas afectan a distintas localidades del centro del país; el Servicio Meteorológico Nacional emitió alertas por fenómenos severos, con ráfagas que pueden superar los 90 kilómetros por hora y abundantes precipitaciones
+NOTICIA4|Javier Milei y sus medidas, en vivo: “Si no hubiéramos hecho lo que hicimos, la piña que nos...
+DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Javier Milei y sus medidas, en vivo: “Si no hubiéramos hecho lo que hicimos, la piña que nos...
-DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE5|La Nacion
-NOTICIA6|Faustino Oro fue segundo en el magistral Szmetan-Giardelli y terminó invicto la gira por la ...
-DETALLE6|El argentino ahora tendrá por delante el desafío más duro de su carrera
-FUENTE6|La Nacion
-NOTICIA7|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
-DETALLE7|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22; todos los detalles de la última “mesaza”
+NOTICIA5|Las autoridades francesas frustraron un plan terrorista de dos adolescentes contra dirigente...
+DETALLE5|Los dos detenidos, de 17 y 18 años, habrían apuntado a referentes de Francia Insumisa y de Agrupación Nacional
+FUENTE5|Infobae Mundo
+NOTICIA6|Las empresas de defensa europeas refuerzan la seguridad ante amenazas rusas
+DETALLE6|Directivos del sector adoptan escoltas permanentes, teléfonos desechables, rutas variables y perfiles discretos después de que varios gobiernos advirtieran sobre espionaje, sabotajes y operaciones clandestinas vinculadas al conflicto ucraniano
+FUENTE6|Infobae Mundo
+NOTICIA7|Avanza una tormenta sobre Buenos Aires y el Conurbano: se prevén lluvias de variada intensid...
+DETALLE7|El Servicio Meteorológico Nacional anticipa tormentas fuertes desde las 21 h., con granizo y ráfagas de hasta 90 km/h; el aviso rige en la Ciudad y en el conurbano hasta la madrugada del martes
 FUENTE7|La Nacion
-NOTICIA8|El Congreso de Estados Unidos aprobó nuevas restricciones a la exportación de chips a China
-DETALLE8|La iniciativa reúne tres proyectos de ley que endurecen los controles sobre los semiconductores avanzados y la maquinaria para fabricarlos
+NOTICIA8|“¿Vos sabés quién los casó?”: Daniel Gómez Rinaldi cuestionó la boda de Tini y De Paul
+DETALLE8|El periodista cuestionó la validez legal del evento realizado en Exaltación de la Cruz; calificó la ceremonia como una celebración “ficticia e infantil”
 FUENTE8|La Nacion
-NOTICIA9|Aliados de la OTAN enviaron equipos antidrones a Rumania tras los ataques a barcos mercantes...
-DETALLE9|Los sistemas de interferencia e interceptación estarán operativos en enero. Al menos 18 buques han sido alcanzados desde octubre frente a las costas rumanas y búlgaras, y Bucarest acusa a Rusia
-FUENTE9|Infobae Mundo
-NOTICIA10|El Gobierno dictó la conciliación obligatoria y frenó el paro aeronáutico previsto para las ...
-DETALLE10|La medida tendrá una vigencia de 15 días y obliga al gremio a suspender las acciones directas; el conflicto se originó por reclamos de recomposición salarial y la falta de avances en la negociación paritaria de los trabajadores de la ANAC
+NOTICIA9|A qué hora es el programa despedida de Mirtha Legrand de la TV y qué canal lo transmite en vivo
+DETALLE9|La diva anticipó que sería su última emisión televisiva; quiénes son los invitados y cómo seguir la última Mesaza
+FUENTE9|La Nacion
+NOTICIA10|Marco Rubio, sobre un posible cambio en Cuba desde EE.UU.: “No va a ocurrir de la noche a la...
+DETALLE10|Marco Rubio afirmó que el cambio en Cuba llevará tiempo. Qué dijo, qué reportes hay de acción militar y cómo cambiaron los plazos de Washington en 2026.
 FUENTE10|La Nacion
-NOTICIA11|Música electrónica entre las montañas: cómo será la nueva edición del festival Walüng en la ...
-DETALLE11|La novena edición del evento tendrá lugar el 29 y 30 de enero en San Martín de los Andes. Además de los shows, habrá actividades deportivas y recreativas en contacto con la naturaleza.
-FUENTE11|Clarin
-NOTICIA12|Quiniela Nacional: resultado del sorteo de la Vespertina de hoy, lunes 21 de diciembre
-DETALLE12|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE12|Clarin
-NOTICIA13|Quiniela de Santa Fe: resultado del sorteo de la Vespertina de hoy, lunes 21 de diciembre
-DETALLE13|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE13|Clarin
-NOTICIA14|“Catástrofe histórica” en Paraguay por la crecida del río: el agua avanza hacia Asunción y c...
-DETALLE14|El desborde fluvial alcanzó el subsuelo del Congreso Nacional e interrumpió la atención al público en diversas dependencias oficiales.Ya se contabilizan al menos veinticinco víctimas fatales desde el inicio del temporal a comienzos de diciembre.
-FUENTE14|Clarin
-NOTICIA15|Mirtha Legrand hoy: a qué hora ver su despedida y qué hábitos diarios la acercan a los 100 años
-DETALLE15|Tras varios meses alejada de la televisión por problemas de salud, la diva se despide esta noche de su público; cuáles son los hábitos que la sostuvieron todo este tiempo
+NOTICIA11|Daniel López Rosetti comparte sus claves para desconectarse del trabajo y recuperar la calma...
+DETALLE11|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+FUENTE11|La Nacion
+NOTICIA12|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
+DETALLE12|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22.30; todos los detalles de la última “mesaza”
+FUENTE12|La Nacion
+NOTICIA13|Tom Homan anticipa más deportaciones en Estados Unidos: “No han visto nada todavía. Esperen ...
+DETALLE13|El ICE cerró el año fiscal 2026 con un récord de más de 491.000 arrestos migratorios y los demócratas planean investigar a la agencia desde enero.
+FUENTE13|La Nacion
+NOTICIA14|Lula invitó a Villarruel a su asunción, pero todavía no a Milei
+DETALLE14|El gesto del mandatario brasileño se da en medio de la crisis diplomática entre ambos países y del distanciamiento político con el Presidente; Cristina y Máximo Kirchner también figuran entre los invitados al acto del próximo 5 de enero en Brasilia
+FUENTE14|La Nacion
+NOTICIA15|Una joven se salvó por centímetros de ser aplastada por un balcón que se desplomó en Caseros
+DETALLE15|Micaela paseaba a su perro por la calle cuando parte de la construcción se vino abajo en un instante; la joven contó en diálogo con LN+ cómo evitó que le impactaran los escombros
 FUENTE15|La Nacion
-NOTICIA16|Impacto en Chicago: la soja empezó la semana con importantes subas y ganó más de US$8
-DETALLE16|Problemas climáticos en Brasil y un adelanto de exportaciones de Estados Unidos presionaron sobre el mercado internacional
+NOTICIA16|El Gobierno consiguió los dictámenes y mañana buscará convertir en ley el presupuesto 2027 y...
+DETALLE16|El oficialismo avanzó sin cambios con todas las iniciativas que puso a consideración; también despachó cinco tratados internacionales vinculados a la alianza con Estados Unidos; se debatirán en el recinto este martes
 FUENTE16|La Nacion
-NOTICIA17|Quiniela de Córdoba: resultado del sorteo de la Vespertina de hoy, lunes 21 de diciembre
-DETALLE17|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE17|Clarin
-NOTICIA18|El ICE llegó de sorpresa a un Walmart , pero una mujer alertó a inmigrantes por los parlante...
-DETALLE18|En San Diego, el ICE también ha realizado arrestos en bases militares, cerca de escuelas, en cárceles, fuera de salas judiciales y durante trámites de residencia permanente.
+NOTICIA17|Faustino Oro fue segundo en el magistral Szmetan-Giardelli y terminó invicto la gira por la ...
+DETALLE17|El argentino ahora tendrá por delante el desafío más duro de su carrera
+FUENTE17|La Nacion
+NOTICIA18|El Congreso de Estados Unidos aprobó nuevas restricciones a la exportación de chips a China
+DETALLE18|La iniciativa reúne tres proyectos de ley que endurecen los controles sobre los semiconductores avanzados y la maquinaria para fabricarlos
 FUENTE18|La Nacion
-NOTICIA19|Detuvieron a cuatro extranjeros y a una argentina acusados de reclutar a jóvenes que viven e...
-DETALLE19|El grupo estaba formado por dos rusos, un canadiense y un letón, que buscaban varones en la Ciudad de Buenos Aires.Los acusan por presunta trata de personas con fines de explotación.
-FUENTE19|Clarin
-NOTICIA20|Noticias del Uscis hoy: un informe revela el estancamiento en el procesamiento de los pedido...
-DETALLE20|Noticias del Uscis hoy: un informe revela demoras en el procesamiento de solicitudes de asilo en EE.UU., con 140.097 casos pendientes y más de 2000 aprobaciones
+NOTICIA19|Aliados de la OTAN enviaron equipos antidrones a Rumania tras los ataques a barcos mercantes...
+DETALLE19|Los sistemas de interferencia e interceptación estarán operativos en enero. Al menos 18 buques han sido alcanzados desde octubre frente a las costas rumanas y búlgaras, y Bucarest acusa a Rusia
+FUENTE19|Infobae Mundo
+NOTICIA20|El Gobierno dictó la conciliación obligatoria y frenó el paro aeronáutico previsto para las ...
+DETALLE20|La medida tendrá una vigencia de 15 días y obliga al gremio a suspender las acciones directas; el conflicto se originó por reclamos de recomposición salarial y la falta de avances en la negociación paritaria de los trabajadores de la ANAC
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
