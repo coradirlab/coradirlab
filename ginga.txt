@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.4 C - Mayormente despejado - Viento 11.3 km/h SE
-ACTUALIZADO|2026-12-21 20:01:18
+CLIMA|17 C - Parcialmente nublado - Viento 10.1 km/h SE
+ACTUALIZADO|2026-12-21 20:20:04
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, en vivo: el presidente recibe a sus legisladores y prepara la ca...
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Freno en la campaña: una inusual tormenta con fuertes lluvias y granizo golpea a la principa...
+DETALLE1|En la región agrícola núcleo se registran importantes acumulados de precipitaciones en un momento donde venía con demoras la siembra de soja y de maíz y falta terminar la recolección del trigo
 FUENTE1|La Nacion
-NOTICIA2|La Justicia confirmó la prisión preventiva y la incomunicación de Lázaro Báez porque puede e...
-DETALLE2|Así lo sostuvieron dos jueces de revisión que rechazaron la impugnación de la defensa del empresario kirchnerista; afirmaron que aún desde la cárcel puede impartir órdenes a sus allegados
+NOTICIA2|Las impactantes imágenes del fuerte temporal que azota a la provincia de Buenos Aires, Córdo...
+DETALLE2|Las tormentas afectan a distintas localidades del centro del país; el Servicio Meteorológico Nacional emitió alertas por fenómenos severos, con ráfagas que pueden superar los 90 kilómetros por hora y abundantes precipitaciones
 FUENTE2|La Nacion
-NOTICIA3|Las impactantes imágenes del fuerte temporal que azota la provincia de Buenos Aires, Córdoba...
-DETALLE3|Las tormentas afectan a distintas localidades del centro del país; el Servicio Meteorológico Nacional emitió alertas por fenómenos severos, con ráfagas que pueden superar los 90 kilómetros por hora y abundantes precipitaciones
+NOTICIA3|Javier Milei y sus medidas, en vivo: el presidente recibe a sus legisladores y prepara la ca...
+DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|“Son fruto del trabajo diario”: el gobierno porteño compartió los resultados de sus últimas ...
-DETALLE4|Los alumnos de primaria mejoraron en ambas asignaturas, de acuerdo a los resultados compartidos por el Ministerio de Educación de la Ciudad
+NOTICIA4|La campaña de lobby de Nvidia para flexibilizar los controles de exportaciones de microchips...
+DETALLE4|Una investigación de The New York Times reconstruyó cómo la fabricante de chips multiplicó su lobby, presionó a sus críticos e intentó desplazar a funcionarios que consideraba obstáculos para sus exportaciones
 FUENTE4|La Nacion
-NOTICIA5|Frávega colocó un fideicomiso por más de $10.000 millones respaldado por ventas con tarjeta
-DETALLE5|La cadena de electrodomésticos recibió ofertas por $20.652 millones, el doble del monto que buscaba captar; utilizará los fondos para capital de trabajo, reposición de stock y financiamiento de nuevas ventas en cuotas
+NOTICIA5|Qué aporta la filosofía a las decisiones y preguntas de todos los días, en la mirada de Darí...
+DETALLE5|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE5|La Nacion
-NOTICIA6|Un ataque con dron contra un vehículo en Irak abatió a cuatro personas, entre ellas tres ira...
-DETALLE6|Fuentes cercanas a Kataeb Hezbollah dicen que también murió un comandante de la milicia, a la que Bagdad ordenó la semana pasada disolver tres brigadas. El Gobierno iraquí condenó la operación y abrió una investigación
-FUENTE6|Infobae Mundo
-NOTICIA7|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
-DETALLE7|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22.30; todos los detalles de la última “mesaza”
+NOTICIA6|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
+DETALLE6|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22.30; todos los detalles de la última “mesaza”
+FUENTE6|La Nacion
+NOTICIA7|A Dibu Martínez le salió todo mal: recibió dos goles en tres llegadas y fue abucheado por hi...
+DETALLE7|Chelsea perdió 2-0 y el arquero de la selección fue repudiado a causa de sus declaraciones sobre la ciudad de Birmingham
 FUENTE7|La Nacion
-NOTICIA8|Metro y Splendid se apagan en enero para renovar su propuesta
-DETALLE8|Las dos emisoras entrarán en una etapa de rediseño de sus perfiles con alianzas con el streaming; mientras tanto transmitirán solo música
+NOTICIA8|La Justicia confirmó la prisión preventiva y la incomunicación de Lázaro Báez porque puede e...
+DETALLE8|Así lo sostuvieron dos jueces de revisión que rechazaron la impugnación de la defensa del empresario kirchnerista; afirmaron que aún desde la cárcel puede impartir órdenes a sus allegados
 FUENTE8|La Nacion
-NOTICIA9|La mamá de Tini Stoessel rompió el silencio en medio del casamiento de su hija con Rodrigo D...
-DETALLE9|Mientras se desarrollaba la boda en Exaltación de la Cruz sin su presencia ni la de Alejandro Stoessel, Mariana Muzlera intercambió mensajes con Cora Debarbieri en Secretos Verdaderos; los detalles en la nota
+NOTICIA9|“Son fruto del trabajo diario”: el gobierno porteño compartió los resultados de sus últimas ...
+DETALLE9|Los alumnos de primaria mejoraron en ambas asignaturas, de acuerdo a los resultados compartidos por el Ministerio de Educación de la Ciudad
 FUENTE9|La Nacion
-NOTICIA10|Mirtha Legrand hoy: a qué hora ver su despedida y qué hábitos diarios la acercan a los 100 años
-DETALLE10|Tras varios meses alejada de la televisión por problemas de salud, la diva se despide esta noche de su público; cuáles son los hábitos que la sostuvieron todo este tiempo
+NOTICIA10|Frávega colocó un fideicomiso por más de $10.000 millones respaldado por ventas con tarjeta
+DETALLE10|La cadena de electrodomésticos recibió ofertas por $20.652 millones, el doble del monto que buscaba captar; utilizará los fondos para capital de trabajo, reposición de stock y financiamiento de nuevas ventas en cuotas
 FUENTE10|La Nacion
-NOTICIA11|Las autoridades francesas frustraron un plan terrorista de dos adolescentes contra dirigente...
-DETALLE11|Los dos detenidos, de 17 y 18 años, habrían apuntado a referentes de Francia Insumisa y de Agrupación Nacional
+NOTICIA11|Un ataque con dron contra un vehículo en Irak abatió a cuatro personas, entre ellas tres ira...
+DETALLE11|Fuentes cercanas a Kataeb Hezbollah dicen que también murió un comandante de la milicia, a la que Bagdad ordenó la semana pasada disolver tres brigadas. El Gobierno iraquí condenó la operación y abrió una investigación
 FUENTE11|Infobae Mundo
-NOTICIA12|Las empresas de defensa europeas refuerzan la seguridad ante amenazas rusas
-DETALLE12|Directivos del sector adoptan escoltas permanentes, teléfonos desechables, rutas variables y perfiles discretos después de que varios gobiernos advirtieran sobre espionaje, sabotajes y operaciones clandestinas vinculadas al conflicto ucraniano
-FUENTE12|Infobae Mundo
-NOTICIA13|Avanza una tormenta sobre Buenos Aires y el Conurbano: se prevén lluvias de variada intensid...
-DETALLE13|El Servicio Meteorológico Nacional anticipa tormentas fuertes desde las 21 h., con granizo y ráfagas de hasta 90 km/h; el aviso rige en la Ciudad y en el conurbano hasta la madrugada del martes
-FUENTE13|La Nacion
-NOTICIA14|“¿Vos sabés quién los casó?”: Daniel Gómez Rinaldi cuestionó la boda de Tini y De Paul
-DETALLE14|El periodista cuestionó la validez legal del evento realizado en Exaltación de la Cruz; calificó la ceremonia como una celebración “ficticia e infantil”
-FUENTE14|La Nacion
-NOTICIA15|A qué hora es el programa despedida de Mirtha Legrand de la TV y qué canal lo transmite en vivo
-DETALLE15|La diva anticipó que sería su última emisión televisiva; quiénes son los invitados y cómo seguir la última Mesaza
+NOTICIA12|Metro y Splendid se apagan en enero para renovar su propuesta
+DETALLE12|Las dos emisoras entrarán en una etapa de rediseño de sus perfiles con alianzas con el streaming; mientras tanto transmitirán solo música
+FUENTE12|La Nacion
+NOTICIA13|SpaceX logró lanzar Starship 16 y ya recapturó el propulsor: qué falta para que se convierta...
+DETALLE13|La compañía de Elon Musk había tenido que abortar la misión el domingo, pero un día después tuvo éxito.Cómo fue el regreso de Super Heavy a la plataforma y el desafío de recapturar la nave.
+FUENTE13|Clarin
+NOTICIA14|Un crucero quedó varado en el Amazonas y advierten sobre los riesgos de El Niño para las exp...
+DETALLE14|Anticipan que la caída del nivel de los ríos podría limitar la cantidad de granos que transportan los barcos de carga.
+FUENTE14|Clarin
+NOTICIA15|La mamá de Tini Stoessel rompió el silencio en medio del casamiento de su hija con Rodrigo D...
+DETALLE15|Mientras se desarrollaba la boda en Exaltación de la Cruz sin su presencia ni la de Alejandro Stoessel, Mariana Muzlera intercambió mensajes con Cora Debarbieri en Secretos Verdaderos; los detalles en la nota
 FUENTE15|La Nacion
-NOTICIA16|Marco Rubio, sobre un posible cambio en Cuba desde EE.UU.: “No va a ocurrir de la noche a la...
-DETALLE16|Marco Rubio afirmó que el cambio en Cuba llevará tiempo. Qué dijo, qué reportes hay de acción militar y cómo cambiaron los plazos de Washington en 2026.
+NOTICIA16|Mirtha Legrand hoy: a qué hora ver su despedida y qué hábitos diarios la acercan a los 100 años
+DETALLE16|Tras varios meses alejada de la televisión por problemas de salud, la diva se despide esta noche de su público; cuáles son los hábitos que la sostuvieron todo este tiempo
 FUENTE16|La Nacion
-NOTICIA17|Daniel López Rosetti comparte sus claves para desconectarse del trabajo y recuperar la calma...
-DETALLE17|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
-FUENTE17|La Nacion
-NOTICIA18|Tom Homan anticipa más deportaciones en Estados Unidos: “No han visto nada todavía. Esperen ...
-DETALLE18|El ICE cerró el año fiscal 2026 con un récord de más de 491.000 arrestos migratorios y los demócratas planean investigar a la agencia desde enero.
-FUENTE18|La Nacion
-NOTICIA19|Lula invitó a Villarruel a su asunción, pero todavía no a Milei
-DETALLE19|El gesto del mandatario brasileño se da en medio de la crisis diplomática entre ambos países y del distanciamiento político con el Presidente; Cristina y Máximo Kirchner también figuran entre los invitados al acto del próximo 5 de enero en Brasilia
-FUENTE19|La Nacion
-NOTICIA20|Una joven se salvó por centímetros de ser aplastada por un balcón que se desplomó en Caseros
-DETALLE20|Micaela paseaba a su perro por la calle cuando parte de la construcción se vino abajo en un instante; la joven contó en diálogo con LN+ cómo evitó que le impactaran los escombros
+NOTICIA17|Las autoridades francesas frustraron un plan terrorista de dos adolescentes contra dirigente...
+DETALLE17|Los dos detenidos, de 17 y 18 años, habrían apuntado a referentes de Francia Insumisa y de Agrupación Nacional
+FUENTE17|Infobae Mundo
+NOTICIA18|Las empresas de defensa europeas refuerzan la seguridad ante amenazas rusas
+DETALLE18|Directivos del sector adoptan escoltas permanentes, teléfonos desechables, rutas variables y perfiles discretos después de que varios gobiernos advirtieran sobre espionaje, sabotajes y operaciones clandestinas vinculadas al conflicto ucraniano
+FUENTE18|Infobae Mundo
+NOTICIA19|Abrió un pequeño local en plena crisis de 2008 y ahora vende tres millones de empanadas al a...
+DETALLE19|Tras estar al borde de la quiebra, esta emprendedora pudo convertir su marca en un negocio con presencia en aeropuertos, universidades y hospitales de distintos estados.Cómo logró construir una empresa que emplea principalmente a mujeres latinas.
+FUENTE19|Clarin
+NOTICIA20|Avanza una tormenta sobre Buenos Aires y el Conurbano: se prevén lluvias de variada intensid...
+DETALLE20|El Servicio Meteorológico Nacional anticipa tormentas fuertes desde las 21 h., con granizo y ráfagas de hasta 90 km/h; el aviso rige en la Ciudad y en el conurbano hasta la madrugada del martes
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
