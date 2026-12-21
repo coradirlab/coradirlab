@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.5 C - Llovizna - Viento 8.6 km/h S
-ACTUALIZADO|2026-12-21 14:01:24
+CLIMA|16.6 C - Nublado - Viento 8.2 km/h SE
+ACTUALIZADO|2026-12-21 14:15:53
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El mercado navideño que se celebra entre túneles y paredes de caliza
-DETALLE1|La antigua cantera de Valkenburg, en el sur de los Países Bajos, recibe a miles de visitantes con puestos, luces y bebidas calientes durante diciembre
-FUENTE1|Infobae Mundo
-NOTICIA2|Javier Milei y sus medidas, en vivo: “Hay que tener una personalidad de titanio para hacer l...
-DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Caputo se reunión con la UIA
+DETALLE1|
+FUENTE1|La Nacion
+NOTICIA2|El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y las perlita...
+DETALLE2|Este sábado la cantante y el futbolista tuvieron su boda de ensueño en el Dok Haras de Exaltación de la Cruz frente a sus familiares y amigos
 FUENTE2|La Nacion
-NOTICIA3|Los 10 multimillonarios que más ganaron en 2026, según Forbes
-DETALLE3|El grupo sumó USD 572.000 millones desde enero, con Elon Musk, Jeff Bezos y Michael Dell al frente por el impulso de la inteligencia artificial, los servidores y el sector espacial
-FUENTE3|Infobae Mundo
-NOTICIA4|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
-DETALLE4|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22; todos los detalles de la última “mesaza”
+NOTICIA3|Vuela en Chicago: la soja empezó la semana con importantes subas
+DETALLE3|Problemas climáticos en Brasil y un adelanto de exportaciones de Estados Unidos presionan sobre el mercado internacional, que gana más de 8 dólares por tonelada
+FUENTE3|La Nacion
+NOTICIA4|La sorpresa que ni Tevez conocía: cómo recrearon a Maradona y a su padre para la despedida e...
+DETALLE4|Más de 30 profesionales trabajaron durante siete días en el espectáculo audiovisual de cierre que combinó animación, inteligencia artificial y tecnología holográfica para homenajear al Apache en la Bombonera
 FUENTE4|La Nacion
-NOTICIA5|Navidad 2026 EN VIVO: clima en Nochebuena, frases y recetas en la cuenta regresiva para Noch...
-DETALLE5|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
-FUENTE5|La Nacion
-NOTICIA6|Empezó con un chiste por un lechón y terminó por cumplir el sueño a niños de un hogar: la co...
-DETALLE6|La actriz y cantante participó en una acción benéfica para ayudar a un establecimiento de Miramar; ahora los chicos tendrán su regalo de Navidad
-FUENTE6|La Nacion
-NOTICIA7|$LIBRA: la fiscalía cuestionó por arbitrario un fallo de Casación y pidió que la Corte inter...
-DETALLE7|Javier de Luca presentó un recurso extraordinario contra la sentencia que rechazó los pedidos de inversores que reclaman ser repuestos como querellantes; buscan reabrir el caso en el que sobreseyeron a Javier Milei
-FUENTE7|La Nacion
-NOTICIA8|El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y las perlita...
-DETALLE8|Este sábado la cantante y el futbolista tuvieron su boda de ensueño en el Dok Haras de Exaltación de la Cruz frente a sus familiares y amigos
-FUENTE8|La Nacion
-NOTICIA9|Miles de Papás Noel corrieron y desfilaron en Grecia, España y Portugal en una jornada navid...
-DETALLE9|Las actividades celebradas el 20 de diciembre de 2026 incluyeron pruebas atléticas, un desfile de motocicletas y acciones comunitarias con más de 6.000 participantes
-FUENTE9|Infobae Mundo
-NOTICIA10|Nuevo alcalde de Santa Ana desafía al fiscal federal por las restricciones al ICE: “Impúgnel...
-DETALLE10|El alcalde de Santa Ana, Dan Shimell, desafió al fiscal federal por las restricciones al ICE y defendió su normativa ante posibles disputas judiciales
-FUENTE10|La Nacion
-NOTICIA11|La ciudad de California que busca prohibir operativos del ICE en propiedades municipales y a...
-DETALLE11|Nithya Raman propone ampliar la prohibición de operativos del ICE en Los Ángeles y más fondos para defensa legal. Qué rige hoy y qué falta definir.
-FUENTE11|La Nacion
-NOTICIA12|Dictan prisión preventiva para cuatro extranjeros acusados de reclutar a jóvenes en situació...
-DETALLE12|La investigación del caso se originó a partir de la denuncia de un empleado del Aeropuerto de Ezeiza, que reconoció a uno de los captores; todavía hay cinco víctimas que permanecen con paradero desconocido
+NOTICIA5|La pirámide de 62 metros que se construyó para reunir a líderes religiosos del mundo
+DETALLE5|El Palacio de la Paz y la Reconciliación, ubicado en Kazajistán, fue diseñado por Norman Foster e inaugurado en 2006. Alberga el Congreso de Líderes de Religiones Mundiales y Tradicionales, además de un teatro de ópera y espacios culturales
+FUENTE5|Infobae Mundo
+NOTICIA6|Polémica en España: a un jugador del Atlético de Madrid lo silbaron en Celta de Vigo y acusó...
+DETALLE6|Luego de ser abucheado en el estadio rival, Marcos Llorente consideró que los insultos recibidos fueron por cuestiones políticas.Por otra parte, valoró el aporte ofensivo de los defensores del conjunto madrileño, que ya acumulan 15 tantos en la actual temporada de La Liga.
+FUENTE6|Clarin
+NOTICIA7|Javier Milei aseguró que no dudará en tomar medidas si detectan irregularidades en la SIDE: ...
+DETALLE7|El mandatario habló sobre la situación en la secretaria de inteligencia luego de que se revelara un vínculo entre su director y la familia de Lázaro Baez.
+FUENTE7|Clarin
+NOTICIA8|Ferran Adrià, chef catalán de 64 años: "Lo primero que quiero es un buen servicio y comer bi...
+DETALLE8|El cocinero reveló qué busca cuando sale a comer y explicó por qué considera que el servicio es más importante que la cocina.Además, contó cómo cambian sus preferencias gastronómicas según la ocasión.
+FUENTE8|Clarin
+NOTICIA9|Dormir sin ropa: por qué puede ayudar a mejorar la calidad del sueño
+DETALLE9|En diálogo con LA NACION, Pablo Ferrero, neurólogo, detalló los aspectos clave para optimizar el descanso, desde la elección del equipamiento hasta los hábitos nocturnos necesarios
+FUENTE9|La Nacion
+NOTICIA10|La China Suárez mostró el reencuentro de Mauro Icardi con su madre y reavivó una vieja inter...
+DETALLE10|La actriz publicó una foto del futbolista junto a Analía Rivero, quien llegó a la Argentina para pasar las fiestas.El vínculo entre ambos está quebrado desde hace 15 años y las razones del distanciamiento siempre estuvieron rodeadas de versiones.
+FUENTE10|Clarin
+NOTICIA11|El mercado navideño que se celebra entre túneles y paredes de caliza
+DETALLE11|La antigua cantera de Valkenburg, en el sur de los Países Bajos, recibe a miles de visitantes con puestos, luces y bebidas calientes durante diciembre
+FUENTE11|Infobae Mundo
+NOTICIA12|Navidad 2026 EN VIVO: clima en Nochebuena, frases y recetas en la cuenta regresiva para Noch...
+DETALLE12|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
 FUENTE12|La Nacion
-NOTICIA13|Alerta invernal por la tormenta con ola de frío polar que se acerca a EE.UU. en plena semana...
-DETALLE13|Antes del frío, el Atlántico medio y el Noreste podrían registrar máximas récord el miércoles y el jueves, con pocas posibilidades de Navidad blanca con nieve en EE.UU.
+NOTICIA13|Buenos Aires se prepara para 72 horas con lluvias antes de Navidad, según el último pronósti...
+DETALLE13|Las tormentas fuertes llegarán esta noche a la Ciudad y el conurbano; se espera que las precipitaciones seguirán hasta el miércoles 23
 FUENTE13|La Nacion
-NOTICIA14|Plazo fijo: cuál es la tasa de interés banco por banco este lunes 21 de diciembre
-DETALLE14|El Banco Central de la República Argentina (BCRA) les permite a los ahorristas conocer el rendimiento de estos instrumentos de inversión en pesos con una tabla comparativa de tasas
+NOTICIA14|Hasta cuándo siguen las lluvias y el calor en AMBA, según el SMN
+DETALLE14|Tras un fin de semana caracterizado por las altas temperaturas, el organismo anticipa mal tiempo; previsiones para lunes y la semana
 FUENTE14|La Nacion
-NOTICIA15|A qué hora es el programa despedida de Mirtha Legrand de la TV y qué canal lo transmite en vivo
-DETALLE15|La diva anticipó que sería su última emisión televisiva; quiénes son los invitados y cómo seguir la última Mesaza
+NOTICIA15|Resultado de la LVBP y tabla de posiciones con el número mágico del Round Robin 2027 en Vene...
+DETALLE15|El Round Robin 2027 de la LVBP comienza el 2 de enero, con cinco equipos y 16 juegos por club, y la Serie Final arranca el 23 de enero, al mejor de siete juegos
 FUENTE15|La Nacion
-NOTICIA16|Cecilia Ponce, nutricionista: “No se trata de prohibir el placer de comer, sino de evitar qu...
-DETALLE16|La especialista en sensibilidades alimentarias y envejecimiento celular asegura que los hábitos y lo que se consume pueden frenar el deterioro
-FUENTE16|La Nacion
-NOTICIA17|Susana Giménez y Marcela Tinayre hablaron tras la grabación del programa Mirtha Legrand: “Yo...
-DETALLE17|La diva contó cómo vio a su amiga y qué pasó cuando se apagaron las cámaras; en tanto, la hija de la conductora puso en duda que la de hoy sea la última mesaza
+NOTICIA16|Furor por BOM: Lali y Miranda! agotaron otras dos funciones y anunciaron tres nuevos shows e...
+DETALLE16|El proyecto musical que reúne a los tres referentes del pop argentino regresará a Buenos Aires en marzo de 2027.Cuándo serán las próximas presentaciones y dónde conseguir las entradas.
+FUENTE16|Clarin
+NOTICIA17|Se avecinan 24 horas calurosas, inestables y con precipitaciones intermitentes: las zonas af...
+DETALLE17|El AMBA tendrá máximas cercanas a los 31°C y posibilidades de lluvias aisladas durante el lunes; qué anticipan las primeras tendencias para Nochebuena y Navidad
 FUENTE17|La Nacion
-NOTICIA18|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE18|La divisa oficial se comercializa a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1690 para la misma operación
+NOTICIA18|Estrés de fin de año: cómo afrontar las exigencias de diciembre cuando estamos colapsados
+DETALLE18|Ante la acumulación de cansancio y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
 FUENTE18|La Nacion
-NOTICIA19|Caso Pelicot británico: cadena perpetua para un exconcejal que drogaba a su esposa y la "ofr...
-DETALLE19|Philip Young fue condenado este lunes y se espera sentencia para al menos cinco cómplices.La víctima reveló hoy que sufrió un aborto espontáneo tras los abusos que sufrió durante años.
-FUENTE19|Clarin
-NOTICIA20|El banco central alemán estimó que la competencia china le costó 9,3% de crecimiento a las e...
-DETALLE20|El Bundesbank documentó el impacto estructural de la competencia de Beijing en los mercados internacionales y descarta el proteccionismo como salida, apostando por la innovación y nuevos tratados comerciales
-FUENTE20|Infobae Mundo
+NOTICIA19|Envejecimiento activo, según Conrado Estol: por dónde empezar a moverse y qué beneficios tie...
+DETALLE19|En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable
+FUENTE19|La Nacion
+NOTICIA20|Daniel López Rosetti comparte sus claves para desconectarse del trabajo y recuperar la calma...
+DETALLE20|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
