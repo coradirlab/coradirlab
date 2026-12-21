@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|19.7 C - Nublado - Viento 6.8 km/h S
-ACTUALIZADO|2026-12-21 19:01:16
+ACTUALIZADO|2026-12-21 19:08:01
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Lula invitó a Villarruel a su asunción, pero todavía no a Milei
 DETALLE1|El gesto del mandatario brasileño se da en medio de la crisis diplomática entre ambos países y del distanciamiento político con el Presidente; Cristina y Máximo Kirchner también figuran entre los invitados al acto del próximo 5 de enero en Brasilia
 FUENTE1|La Nacion
-NOTICIA2|El Congreso de Estados Unidos aprobó nuevas restricciones a la exportación de chips a China
-DETALLE2|La iniciativa reúne tres proyectos de ley que endurecen los controles sobre los semiconductores avanzados y la maquinaria para fabricarlos
+NOTICIA2|Una joven se salvó por centímetros de ser aplastada por un balcón que se desplomó en Caseros
+DETALLE2|Micaela paseaba a su perro por la calle cuando parte de la construcción se vino abajo en un instante; la joven contó en diálogo con LN+ cómo evitó que le impactaran los escombros
 FUENTE2|La Nacion
-NOTICIA3|Aliados de la OTAN enviaron equipos antidrones a Rumania tras los ataques a barcos mercantes...
-DETALLE3|Los sistemas de interferencia e interceptación estarán operativos en enero. Al menos 18 buques han sido alcanzados desde octubre frente a las costas rumanas y búlgaras, y Bucarest acusa a Rusia
-FUENTE3|Infobae Mundo
+NOTICIA3|El Gobierno consiguió los dictámenes y mañana buscará convertir en ley el presupuesto 2027 y...
+DETALLE3|El oficialismo avanzó sin cambios con todas las iniciativas que puso a consideración; también despachó cinco tratados internacionales vinculados a la alianza con Estados Unidos; se debatirán en el recinto este martes
+FUENTE3|La Nacion
 NOTICIA4|Las impactantes imágenes del fuerte temporal que azota la provincia de Buenos Aires, Córdoba...
 DETALLE4|Las tormentas afectan a distintas localidades del centro del país; el Servicio Meteorológico Nacional emitió alertas por fenómenos severos, con ráfagas que pueden superar los 90 kilómetros por hora y abundantes precipitaciones
 FUENTE4|La Nacion
-NOTICIA5|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
-DETALLE5|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22; todos los detalles de la última “mesaza”
+NOTICIA5|Javier Milei y sus medidas, en vivo: “Si no hubiéramos hecho lo que hicimos, la piña que nos...
+DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE5|La Nacion
-NOTICIA6|El Gobierno dictó la conciliación obligatoria y frenó el paro aeronáutico previsto para las ...
-DETALLE6|La medida tendrá una vigencia de 15 días y obliga al gremio a suspender las acciones directas; el conflicto se originó por reclamos de recomposición salarial y la falta de avances en la negociación paritaria de los trabajadores de la ANAC
+NOTICIA6|Faustino Oro fue segundo en el magistral Szmetan-Giardelli y terminó invicto la gira por la ...
+DETALLE6|El argentino ahora tendrá por delante el desafío más duro de su carrera
 FUENTE6|La Nacion
-NOTICIA7|Mirtha Legrand hoy: a qué hora ver su despedida y qué hábitos diarios la acercan a los 100 años
-DETALLE7|Tras varios meses alejada de la televisión por problemas de salud, la diva se despide esta noche de su público; cuáles son los hábitos que la sostuvieron todo este tiempo
+NOTICIA7|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
+DETALLE7|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22; todos los detalles de la última “mesaza”
 FUENTE7|La Nacion
-NOTICIA8|Javier Milei y sus medidas, en vivo: “Si no hubiéramos hecho lo que hicimos, la piña que nos...
-DETALLE8|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA8|El Congreso de Estados Unidos aprobó nuevas restricciones a la exportación de chips a China
+DETALLE8|La iniciativa reúne tres proyectos de ley que endurecen los controles sobre los semiconductores avanzados y la maquinaria para fabricarlos
 FUENTE8|La Nacion
-NOTICIA9|Impacto en Chicago: la soja empezó la semana con importantes subas y ganó más de US$8
-DETALLE9|Problemas climáticos en Brasil y un adelanto de exportaciones de Estados Unidos presionaron sobre el mercado internacional
-FUENTE9|La Nacion
-NOTICIA10|El ICE llegó de sorpresa a un Walmart , pero una mujer alertó a inmigrantes por los parlante...
-DETALLE10|En San Diego, el ICE también ha realizado arrestos en bases militares, cerca de escuelas, en cárceles, fuera de salas judiciales y durante trámites de residencia permanente.
+NOTICIA9|Aliados de la OTAN enviaron equipos antidrones a Rumania tras los ataques a barcos mercantes...
+DETALLE9|Los sistemas de interferencia e interceptación estarán operativos en enero. Al menos 18 buques han sido alcanzados desde octubre frente a las costas rumanas y búlgaras, y Bucarest acusa a Rusia
+FUENTE9|Infobae Mundo
+NOTICIA10|El Gobierno dictó la conciliación obligatoria y frenó el paro aeronáutico previsto para las ...
+DETALLE10|La medida tendrá una vigencia de 15 días y obliga al gremio a suspender las acciones directas; el conflicto se originó por reclamos de recomposición salarial y la falta de avances en la negociación paritaria de los trabajadores de la ANAC
 FUENTE10|La Nacion
-NOTICIA11|Noticias del Uscis hoy: un informe revela el estancamiento en el procesamiento de los pedido...
-DETALLE11|Noticias del Uscis hoy: un informe revela demoras en el procesamiento de solicitudes de asilo en EE.UU., con 140.097 casos pendientes y más de 2000 aprobaciones
-FUENTE11|La Nacion
-NOTICIA12|¿Cuánto de tus ahorros poner en cripto? La regla para dormir tranquilo
-DETALLE12|Una promesa de 10% mensual es una señal de alerta; cómo elegir una plataforma para comprar criptomonedas, qué cuidados tomar con las claves y qué lugar darles dentro de una cartera
-FUENTE12|La Nacion
-NOTICIA13|Qué regalarle a alguien que tiene todo: 10 ideas originales para Navidad 2026
-DETALLE13|Desde experiencias sin pantalla hasta objetos con memoria propia y pequeños lujos cotidianos
-FUENTE13|La Nacion
-NOTICIA14|Estrés de fin de año: cómo afrontar las exigencias de diciembre cuando estamos colapsados
-DETALLE14|Ante la acumulación de cansancio y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
-FUENTE14|La Nacion
-NOTICIA15|Buenos Aires se prepara para 72 horas con lluvias antes de Navidad, según el último pronósti...
-DETALLE15|Las tormentas fuertes llegarán esta noche a la Ciudad y el conurbano; se espera que las precipitaciones seguirán hasta el miércoles 23
+NOTICIA11|Música electrónica entre las montañas: cómo será la nueva edición del festival Walüng en la ...
+DETALLE11|La novena edición del evento tendrá lugar el 29 y 30 de enero en San Martín de los Andes. Además de los shows, habrá actividades deportivas y recreativas en contacto con la naturaleza.
+FUENTE11|Clarin
+NOTICIA12|Quiniela Nacional: resultado del sorteo de la Vespertina de hoy, lunes 21 de diciembre
+DETALLE12|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE12|Clarin
+NOTICIA13|Quiniela de Santa Fe: resultado del sorteo de la Vespertina de hoy, lunes 21 de diciembre
+DETALLE13|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE13|Clarin
+NOTICIA14|“Catástrofe histórica” en Paraguay por la crecida del río: el agua avanza hacia Asunción y c...
+DETALLE14|El desborde fluvial alcanzó el subsuelo del Congreso Nacional e interrumpió la atención al público en diversas dependencias oficiales.Ya se contabilizan al menos veinticinco víctimas fatales desde el inicio del temporal a comienzos de diciembre.
+FUENTE14|Clarin
+NOTICIA15|Mirtha Legrand hoy: a qué hora ver su despedida y qué hábitos diarios la acercan a los 100 años
+DETALLE15|Tras varios meses alejada de la televisión por problemas de salud, la diva se despide esta noche de su público; cuáles son los hábitos que la sostuvieron todo este tiempo
 FUENTE15|La Nacion
-NOTICIA16|Controles ginecológicos después de los 40: qué importancia tienen y por qué conviene evitar ...
-DETALLE16|Jorge Tartaglione explicó por qué este chequeo resulta fundamental para detectar lesiones que todavía no pueden advertirse mediante el tacto; qué información brindan los controles
+NOTICIA16|Impacto en Chicago: la soja empezó la semana con importantes subas y ganó más de US$8
+DETALLE16|Problemas climáticos en Brasil y un adelanto de exportaciones de Estados Unidos presionaron sobre el mercado internacional
 FUENTE16|La Nacion
-NOTICIA17|Otro gol de Diablito Echeverri para Benfica, que venció a Rio Ave por 5-2 en la Liga de Port...
-DETALLE17|El argentino marcó el cuarto tanto; también fue titular Prestianni
-FUENTE17|La Nacion
-NOTICIA18|Coronavirus MERS en China: qué dicen los infectólogos argentinos sobre el riesgo de que el v...
-DETALLE18|Los especialistas Ricardo Teijeiro y Hugo Pizzi analizan la alerta de la OMS por los tres contagios en Urumqi y explican por qué el patógeno tiene baja capacidad de transmisión entre humanos
+NOTICIA17|Quiniela de Córdoba: resultado del sorteo de la Vespertina de hoy, lunes 21 de diciembre
+DETALLE17|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE17|Clarin
+NOTICIA18|El ICE llegó de sorpresa a un Walmart , pero una mujer alertó a inmigrantes por los parlante...
+DETALLE18|En San Diego, el ICE también ha realizado arrestos en bases militares, cerca de escuelas, en cárceles, fuera de salas judiciales y durante trámites de residencia permanente.
 FUENTE18|La Nacion
-NOTICIA19|Navidad 2026 EN VIVO: clima en Nochebuena, frases y recetas en la cuenta regresiva para Noch...
-DETALLE19|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
-FUENTE19|La Nacion
-NOTICIA20|Viajó tres meses desde Colombia en moto, soñaba con llegar a Ushuaia y un robo en La Plata f...
-DETALLE20|David Saavedra recorrió cinco países en su Honda XRE 300 antes de ser víctima de motochorros en la capital bonaerense; el viajero ofrece una recompensa para recuperar el vehículo y continuar su ruta al sur
+NOTICIA19|Detuvieron a cuatro extranjeros y a una argentina acusados de reclutar a jóvenes que viven e...
+DETALLE19|El grupo estaba formado por dos rusos, un canadiense y un letón, que buscaban varones en la Ciudad de Buenos Aires.Los acusan por presunta trata de personas con fines de explotación.
+FUENTE19|Clarin
+NOTICIA20|Noticias del Uscis hoy: un informe revela el estancamiento en el procesamiento de los pedido...
+DETALLE20|Noticias del Uscis hoy: un informe revela demoras en el procesamiento de solicitudes de asilo en EE.UU., con 140.097 casos pendientes y más de 2000 aprobaciones
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
