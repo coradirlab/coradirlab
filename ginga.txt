@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.6 C - Nublado - Viento 12.9 km/h O
-ACTUALIZADO|2026-12-21 07:01:35
+CLIMA|17.2 C - Nublado - Viento 11.8 km/h O
+ACTUALIZADO|2026-12-21 07:32:48
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Paro de la CGT y ATE: qué servicios se verán afectados este lunes y en qué horarios
-DETALLE1|La principal sindical del país convocó a un cese de actividades entre las 10 y las 14, mientras que el gremio de los trabajadores estatales realizará una huelga durante toda la jornada con una movilización a Aeroparque; habrá interrupciones en vuelos y subtes, atención bancaria reducida y servicios públicos con guar...
+NOTICIA1|Los impactantes looks de Antonela Roccuzzo y Lionel Messi para el casamiento de Tini y De Paul
+DETALLE1|El excapitán de la selección argentina estuvo presente en el casamiento de su amigo y lució un traje muy elegante; su mujer deslumbró con un jugado vestido violeta
 FUENTE1|La Nacion
-NOTICIA2|Separaron a un director y una docente por el suicidio de un alumno de 17 años: la familia de...
-DETALLE2|Cursaba el último año del secundario en San Fernando y había realizado una monografía sobre autolesiones e ideas suicidas; los padres impulsan una causa penal y piden que se investigue
+NOTICIA2|Hay alerta naranja y amarilla por tormentas y calor extremo para este lunes 21 de diciembre:...
+DETALLE2|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires la máxima será de 33 grados
 FUENTE2|La Nacion
-NOTICIA3|Cerró un paso fronterizo clave entre la Argentina y Paraguay por la crecida de los ríos
-DETALLE3|La medida rige desde las 00 de este lunes y afecta al puente internacional San Ignacio de Loyola, que une Clorinda, en Formosa, con Puerto Falcón, del lado paraguayo; la inundación del área de controles impide realizar los trámites fronterizos con seguridad
-FUENTE3|La Nacion
-NOTICIA4|Caputo confirmó que China desembolsó US$1800 millones del swap y que va a recomprar deuda
-DETALLE4|El Gobierno pidió US$5000 millones y el primer giro llegó el viernes; por otro lado, la recompra se haría con asistencia del Tesoro de Estados Unidos; el ministro advirtió que así harán frente a una eventual “incertidumbre”
+NOTICIA3|La Justicia de Líbano ordenó detener al ex jefe del Ejército por la explosión de 2020 en el ...
+DETALLE3|El estallido devastó amplias zonas de la capital tras un incendio en un depósito con 2.750 toneladas de nitrato de amonio, almacenadas durante años en condiciones precarias, pese a reiteradas advertencias sobre el riesgo
+FUENTE3|Infobae Mundo
+NOTICIA4|Javier Milei y sus medidas, en vivo: “Hay que tener una personalidad de titanio para hacer l...
+DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Siempre más alto debo subir
-DETALLE5|
-FUENTE5|La Nacion
-NOTICIA6|Sturzenegger defendió la derogación de la ley que obligaba a construir teatros cuando se dem...
-DETALLE6|La normativa declaraba de interés nacional la actividad teatral; desde la Asociación Argentina de Actores y Actrices denunciaron un “nuevo ataque a la cultura argentina”
+NOTICIA5|Ucrania estimó que Rusia ya sufrió cerca de 1,7 millones de bajas desde 2022, con un ritmo r...
+DETALLE5|La cifra supera en medio millón la que Kiev daba hace un año. El Estado Mayor ucraniano, que cuenta muertos y heridos, informó además 1.950 bajas en un solo día. Moscú no publica balances oficiales desde hace meses
+FUENTE5|Infobae Mundo
+NOTICIA6|Escándalo en el casamiento de Tini Stoessel y Rodrigo De Paul: “Mucha plata, mucha fama, poc...
+DETALLE6|Desde la tarde del sábado los cronistas que se instalaron en el perímetro permitido para cubrir la llegada de los invitados al Dok Haras, pero hubo un fuerte descargo sobre el trato para con ellos; los detalles en la nota
 FUENTE6|La Nacion
-NOTICIA7|Expectativa por el veredicto del juicio por la muerte de Diego Maradona, que ya tiene un acu...
-DETALLE7|El martes, a las 12, los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani darán a conocer su decisión; las defensas de los principales acusados confían en la absolución
+NOTICIA7|Cecilia Ponce, nutricionista: “No se trata de prohibir el placer de comer, sino de evitar qu...
+DETALLE7|La especialista en sensibilidades alimentarias y envejecimiento celular asegura que los hábitos y lo que se consume pueden frenar el deterioro
 FUENTE7|La Nacion
-NOTICIA8|Javier Milei y sus medidas, en vivo: “Hay que tener una personalidad de titanio para hacer l...
-DETALLE8|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA8|El Gobierno oficializó la salida del titular de la DGI y nombró a su reemplazante
+DETALLE8|A través del Decreto 1514/2026, el Ejecutivo aceptó la renuncia de Mariano Mengochea y designó al contador público Ricardo Salomón Satalovsky al frente del organismo
 FUENTE8|La Nacion
-NOTICIA9|Menos trigo, pero más dólares: el factor que permitiría superar los ingresos de una campaña ...
-DETALLE9|Se aguarda un muy buen ingreso de divisas y, por ahora, las cotizaciones son superiores a los del ciclo previo
-FUENTE9|La Nacion
-NOTICIA10|El Gobierno oficializó los asuetos de Navidad y Año Nuevo: quiénes tendrán dos fines de sema...
-DETALLE10|La medida alcanza al personal de la Administración Pública Nacional y establece asueto para las vísperas de las fiestas; los bancos y las entidades financieras quedaron excluidos
+NOTICIA9|Se amplía el escándalo de Nvidia: Singapur investigará a Megaspeed y a otras tres empresas p...
+DETALLE9|El Gobierno singapurense responde a nuevas denuncias surgidas en la prensa y en audiencias del Congreso de Estados Unidos. La pesquisa apunta a una red de firmas sospechada de eludir los controles de exportación de Washington sobre semiconductores avanzados
+FUENTE9|Infobae Mundo
+NOTICIA10|Giuseppe Cipriani, empresario: “Punta del Este puede ser la próxima Saint-Tropez”
+DETALLE10|El empresario planea abrir el hotel San Rafael a fines de 2027 e inaugurar la primera torre residencial del megaemprendimiento en 2028: cuánto cuestan los departamentos
 FUENTE10|La Nacion
-NOTICIA11|El permiso de trabajo EAD ya no es automático para los inmigrantes y el Uscis aplica una reg...
-DETALLE11|Las renovaciones presentadas desde el 30 de octubre de 2025 ya no prolongan la validez del permiso mientras se tramitan; la regla final rige desde octubre de 2026.
+NOTICIA11|Cerró un paso fronterizo clave entre la Argentina y Paraguay por la crecida de los ríos
+DETALLE11|La medida rige desde las 00 de este lunes y afecta al puente internacional San Ignacio de Loyola, que une Clorinda, en Formosa, con Puerto Falcón, del lado paraguayo; la inundación del área de controles impide realizar los trámites fronterizos con seguridad
 FUENTE11|La Nacion
-NOTICIA12|21.000 trabajadores y cinco años de trabajo: la colosal obra de ingeniería que creó el embal...
-DETALLE12|La presa Hoover simbolizó la capacidad industrial del país frente a la Gran Depresión; su construcción controló el río Colorado y modificó el paisaje del oeste estadounidense
+NOTICIA12|Paro de la CGT y ATE: qué servicios se verán afectados este lunes y en qué horarios
+DETALLE12|La principal sindical del país convocó a un cese de actividades entre las 10 y las 14, mientras que el gremio de los trabajadores estatales realizará una huelga durante toda la jornada con una movilización a Aeroparque; habrá interrupciones en vuelos y subtes, atención bancaria reducida y servicios públicos con guar...
 FUENTE12|La Nacion
-NOTICIA13|Giuseppe Cipriani, empresario: “Punta del Este puede ser la próxima Saint-Tropez”
-DETALLE13|El empresario planea abrir el hotel San Rafael a fines de 2027 e inaugurar la primera torre residencial del megaemprendimiento en 2028: cuánto cuestan los departamentos
+NOTICIA13|Separaron a un director y una docente por el suicidio de un alumno de 17 años: la familia de...
+DETALLE13|Cursaba el último año del secundario en San Fernando y había realizado una monografía sobre autolesiones e ideas suicidas; los padres impulsan una causa penal y piden que se investigue
 FUENTE13|La Nacion
-NOTICIA14|Una biblioteca reúne 1.984 ediciones de la novela '1984' de George Orwell
-DETALLE14|La instalación creada por el artista Hans K. Clausen reúne ejemplares de la novela distópica en más de treinta idiomas. La colección incluye ediciones intervenidas por estudiantes, una versión en braille y una novela gráfica donada por el hijo adoptivo del escritor. El proyecto busca mantener abierto el debate sobre...
-FUENTE14|Clarin
-NOTICIA15|Favaloro y ese desfile inolvidable de corazones
+NOTICIA14|Caputo confirmó que China desembolsó US$1800 millones del swap y que va a recomprar deuda
+DETALLE14|El Gobierno pidió US$5000 millones y el primer giro llegó el viernes; por otro lado, la recompra se haría con asistencia del Tesoro de Estados Unidos; el ministro advirtió que así harán frente a una eventual “incertidumbre”
+FUENTE14|La Nacion
+NOTICIA15|Siempre más alto debo subir
 DETALLE15|
-FUENTE15|Clarin
-NOTICIA16|Paisajismo funcional: cómo aprovechar la sombra, el agua y el viento para mejorar el confort...
-DETALLE16|Más allá de su valor ornamental, el diseño del paisaje puede intervenir en las condiciones ambientales de una vivienda. Tres especialistas explican cómo integrar la vegetación, los recursos naturales y la arquitectura para crear espacios más confortables.
-FUENTE16|Clarin
-NOTICIA17|Ludovico Di Santo: de los rechazos y las pérdidas que forjaron su carácter a la rutina que e...
-DETALLE17|El actor que supo conquistar la pantalla chica vuelve a escena, recargado; en diálogo con LA NACION, recuerda sus primeros pasos y la oscuridad de sus papeles y habla de sus cuentas pendientes
-FUENTE17|La Nacion
-NOTICIA18|Advierten por un curioso síndrome en alza en la nueva guía médica para evitar los golpes de ...
-DETALLE18|Los pediatras emitieron un documento que actualiza las pautas de prevención y cuidado en el inicio del verano.Allí advierten sobre el auge de una distracción peligrosa: el "síndrome del niño olvidado en vehículos".
-FUENTE18|Clarin
-NOTICIA19|Cuánto hay que chatear antes de la primera cita y cómo influye en el encuentro cara a cara
-DETALLE19|Aunque al 40% de los usuarios les cuesta coquetear cara a cara, muchos buscan acelerar los encuentros para evitar desilusiones.La falta de contacto directo aumenta la idealización y oculta elementos importantes, como la espontaneidad o el tono de voz.
+FUENTE15|La Nacion
+NOTICIA16|Sturzenegger defendió la derogación de la ley que obligaba a construir teatros cuando se dem...
+DETALLE16|La normativa declaraba de interés nacional la actividad teatral; desde la Asociación Argentina de Actores y Actrices denunciaron un “nuevo ataque a la cultura argentina”
+FUENTE16|La Nacion
+NOTICIA17|Antístenes de Atenas, filósofo cínico, y su reflexión sobre la prudencia: "El muro más fuert...
+DETALLE17|Discípulo de Sócrates y una de las figuras vinculadas con el nacimiento de la escuela cínica, defendió que la verdadera fortaleza no depende de las riquezas ni de las circunstancias externas, sino de la virtud y el pensamiento. Una de sus reflexiones más conocidas propone construir una defensa que ninguna adversidad...
+FUENTE17|Clarin
+NOTICIA18|Expectativa por el veredicto del juicio por la muerte de Diego Maradona, que ya tiene un acu...
+DETALLE18|El martes, a las 12, los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani darán a conocer su decisión; las defensas de los principales acusados confían en la absolución
+FUENTE18|La Nacion
+NOTICIA19|Una brigada ecológica tomó el Riachuelo para sembrar árboles y crear un bosque de agua
+DETALLE19|Con bombas de semillas, plantines de ceibo y una expedición en embarcaciones, el artista Nicolás Rodríguez puso en marcha una intervención que combina arte, activismo ambiental y recuperación del paisaje ribereño.
 FUENTE19|Clarin
-NOTICIA20|Premios Olimpia 2026: Messi, Cairó, Hein y Oro, los cuatro grandes candidatos a la máxima di...
-DETALLE20|El Círculo de Periodistas Deportivos distinguirá este lunes a los mejores atletas del año en el teatro Tango Porteño.Los méritos de cada uno de los favoritos y los argumentos que justifican la posibilidad de entregar un galardón compartido.
-FUENTE20|Clarin
+NOTICIA20|Menos trigo, pero más dólares: el factor que permitiría superar los ingresos de una campaña ...
+DETALLE20|Se aguarda un muy buen ingreso de divisas y, por ahora, las cotizaciones son superiores a los del ciclo previo
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
