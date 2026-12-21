@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.9 C - Llovizna - Viento 10.4 km/h S
-ACTUALIZADO|2026-12-21 13:29:12
+CLIMA|16.5 C - Llovizna - Viento 8.6 km/h S
+ACTUALIZADO|2026-12-21 14:01:24
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|A qué hora es el programa despedida de Mirtha Legrand de la TV y qué canal lo transmite en vivo
-DETALLE1|La diva anticipó que sería su última emisión televisiva; quiénes son los invitados y cómo seguir la última Mesaza
-FUENTE1|La Nacion
+NOTICIA1|El mercado navideño que se celebra entre túneles y paredes de caliza
+DETALLE1|La antigua cantera de Valkenburg, en el sur de los Países Bajos, recibe a miles de visitantes con puestos, luces y bebidas calientes durante diciembre
+FUENTE1|Infobae Mundo
 NOTICIA2|Javier Milei y sus medidas, en vivo: “Hay que tener una personalidad de titanio para hacer l...
 DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Cecilia Ponce, nutricionista: “No se trata de prohibir el placer de comer, sino de evitar qu...
-DETALLE3|La especialista en sensibilidades alimentarias y envejecimiento celular asegura que los hábitos y lo que se consume pueden frenar el deterioro
-FUENTE3|La Nacion
+NOTICIA3|Los 10 multimillonarios que más ganaron en 2026, según Forbes
+DETALLE3|El grupo sumó USD 572.000 millones desde enero, con Elon Musk, Jeff Bezos y Michael Dell al frente por el impulso de la inteligencia artificial, los servidores y el sector espacial
+FUENTE3|Infobae Mundo
 NOTICIA4|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
 DETALLE4|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22; todos los detalles de la última “mesaza”
 FUENTE4|La Nacion
-NOTICIA5|El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y las perlita...
-DETALLE5|Este sábado la cantante y el futbolista tuvieron su boda de ensueño en el Dok Haras de Exaltación de la Cruz frente a sus familiares y amigos
+NOTICIA5|Navidad 2026 EN VIVO: clima en Nochebuena, frases y recetas en la cuenta regresiva para Noch...
+DETALLE5|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
 FUENTE5|La Nacion
-NOTICIA6|Susana Giménez y Marcela Tinayre hablaron tras la grabación del programa Mirtha Legrand: “Yo...
-DETALLE6|La diva contó cómo vio a su amiga y qué pasó cuando se apagaron las cámaras; en tanto, la hija de la conductora puso en duda que la de hoy sea la última mesaza
+NOTICIA6|Empezó con un chiste por un lechón y terminó por cumplir el sueño a niños de un hogar: la co...
+DETALLE6|La actriz y cantante participó en una acción benéfica para ayudar a un establecimiento de Miramar; ahora los chicos tendrán su regalo de Navidad
 FUENTE6|La Nacion
-NOTICIA7|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE7|La divisa oficial se comercializa a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1690 para la misma operación
+NOTICIA7|$LIBRA: la fiscalía cuestionó por arbitrario un fallo de Casación y pidió que la Corte inter...
+DETALLE7|Javier de Luca presentó un recurso extraordinario contra la sentencia que rechazó los pedidos de inversores que reclaman ser repuestos como querellantes; buscan reabrir el caso en el que sobreseyeron a Javier Milei
 FUENTE7|La Nacion
-NOTICIA8|El banco central alemán estimó que la competencia china le costó 9,3% de crecimiento a las e...
-DETALLE8|El Bundesbank documentó el impacto estructural de la competencia de Beijing en los mercados internacionales y descarta el proteccionismo como salida, apostando por la innovación y nuevos tratados comerciales
-FUENTE8|Infobae Mundo
-NOTICIA9|Navidad 2026 EN VIVO: clima en Nochebuena, frases y recetas en la cuenta regresiva para Noch...
-DETALLE9|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
-FUENTE9|La Nacion
-NOTICIA10|El Gobierno aprobó dos nuevos proyectos RIGI que suman US$6000 millones
-DETALLE10|La compañía que conduce Miguel Galuccio desarrollará el bloque Bandurria Norte, donde prevé perforar más de 300 pozos; el otro es una iniciativa de Trafigura
+NOTICIA8|El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y las perlita...
+DETALLE8|Este sábado la cantante y el futbolista tuvieron su boda de ensueño en el Dok Haras de Exaltación de la Cruz frente a sus familiares y amigos
+FUENTE8|La Nacion
+NOTICIA9|Miles de Papás Noel corrieron y desfilaron en Grecia, España y Portugal en una jornada navid...
+DETALLE9|Las actividades celebradas el 20 de diciembre de 2026 incluyeron pruebas atléticas, un desfile de motocicletas y acciones comunitarias con más de 6.000 participantes
+FUENTE9|Infobae Mundo
+NOTICIA10|Nuevo alcalde de Santa Ana desafía al fiscal federal por las restricciones al ICE: “Impúgnel...
+DETALLE10|El alcalde de Santa Ana, Dan Shimell, desafió al fiscal federal por las restricciones al ICE y defendió su normativa ante posibles disputas judiciales
 FUENTE10|La Nacion
-NOTICIA11|China reportó tres casos de un coronavirus que provocó casi 1000 muertes en el mundo
-DETALLE11|Uno de los pacientes falleció y las autoridades todavía desconocen cómo se produjeron los contagios; la OMS identificó 367 contactos y mantiene bajo vigilancia la situación
+NOTICIA11|La ciudad de California que busca prohibir operativos del ICE en propiedades municipales y a...
+DETALLE11|Nithya Raman propone ampliar la prohibición de operativos del ICE en Los Ángeles y más fondos para defensa legal. Qué rige hoy y qué falta definir.
 FUENTE11|La Nacion
-NOTICIA12|En qué canal pasan los premios Olimpia 2026
-DETALLE12|La ceremonia se realiza este lunes a las 21 en Tango Porteño; hay 41 disciplinas y varios ternados candidatos al Oro
+NOTICIA12|Dictan prisión preventiva para cuatro extranjeros acusados de reclutar a jóvenes en situació...
+DETALLE12|La investigación del caso se originó a partir de la denuncia de un empleado del Aeropuerto de Ezeiza, que reconoció a uno de los captores; todavía hay cinco víctimas que permanecen con paradero desconocido
 FUENTE12|La Nacion
-NOTICIA13|En fotos: de Antonela Roccuzzo a María Becerra, todos los looks del casamiento de Tini Stoes...
-DETALLE13|Los invitados tenían como código de vestimenta tomar referencias de la Met Gala y las red carpets de fines de los 90 y principios de los 2000
+NOTICIA13|Alerta invernal por la tormenta con ola de frío polar que se acerca a EE.UU. en plena semana...
+DETALLE13|Antes del frío, el Atlántico medio y el Noreste podrían registrar máximas récord el miércoles y el jueves, con pocas posibilidades de Navidad blanca con nieve en EE.UU.
 FUENTE13|La Nacion
-NOTICIA14|Las bolsas abren la semana de Navidad en alza por el rebote de las tecnológicas y la IA
-DETALLE14|Tras semanas de ventas por las dudas sobre cuándo dará frutos el gasto billonario en esa tecnología, anuncios de Apple, Samsung y Nvidia devolvieron a los compradores. El Nasdaq sube cerca de 1%
-FUENTE14|Infobae Mundo
-NOTICIA15|Vuela en Chicago: la soja empezó la semana con importantes subas
-DETALLE15|Problemas climáticos en Brasil y un adelanto de exportaciones de Estados Unidos presionan sobre el mercado internacional, que gana casi 9 dólares por tonelada
+NOTICIA14|Plazo fijo: cuál es la tasa de interés banco por banco este lunes 21 de diciembre
+DETALLE14|El Banco Central de la República Argentina (BCRA) les permite a los ahorristas conocer el rendimiento de estos instrumentos de inversión en pesos con una tabla comparativa de tasas
+FUENTE14|La Nacion
+NOTICIA15|A qué hora es el programa despedida de Mirtha Legrand de la TV y qué canal lo transmite en vivo
+DETALLE15|La diva anticipó que sería su última emisión televisiva; quiénes son los invitados y cómo seguir la última Mesaza
 FUENTE15|La Nacion
-NOTICIA16|Un influencer italiano escaló sin permiso la Gran Pirámide de Egipto y desató una polémica q...
-DETALLE16|El Ministerio de Turismo y Antigüedades de Egipto analiza las imágenes para determinar si presenta cargos por el ascenso nocturno no autorizado al monumento de Guiza, declarado patrimonio mundial por la Unesco
-FUENTE16|Infobae Mundo
-NOTICIA17|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
-DETALLE17|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
+NOTICIA16|Cecilia Ponce, nutricionista: “No se trata de prohibir el placer de comer, sino de evitar qu...
+DETALLE16|La especialista en sensibilidades alimentarias y envejecimiento celular asegura que los hábitos y lo que se consume pueden frenar el deterioro
+FUENTE16|La Nacion
+NOTICIA17|Susana Giménez y Marcela Tinayre hablaron tras la grabación del programa Mirtha Legrand: “Yo...
+DETALLE17|La diva contó cómo vio a su amiga y qué pasó cuando se apagaron las cámaras; en tanto, la hija de la conductora puso en duda que la de hoy sea la última mesaza
 FUENTE17|La Nacion
-NOTICIA18|Una niña de 13 años desafió al régimen iraní y se metió en una cancha de fútbol sin usar hiyab
-DETALLE18|El episodio ocurrió durante un partido del equipo local Esteghlal; las mujeres que se encontraban en el lugar la aplaudieron y pidieron que no fuera detenida
+NOTICIA18|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE18|La divisa oficial se comercializa a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1690 para la misma operación
 FUENTE18|La Nacion
-NOTICIA19|Líbano ordenó arrestar a un ex primer ministro y a altos mandos militares por la explosión d...
-DETALLE19|El juez Tarek Bitar, que retomó la causa en 2025 tras años de bloqueos políticos, también apuntó contra el poderoso ex jefe de la agencia de Seguridad General, detenido en un hospital de la capital
-FUENTE19|Infobae Mundo
-NOTICIA20|Detuvieron a un ladrón de 71 años acusado de robarles a pacientes en salas de espera de cons...
-DETALLE20|El delincuente, de nacionalidad peruana, fue atrapado en un hotel de Constitución, menos de 24 horas después de que una paciente denunciara la sustracción de un maletín
-FUENTE20|La Nacion
+NOTICIA19|Caso Pelicot británico: cadena perpetua para un exconcejal que drogaba a su esposa y la "ofr...
+DETALLE19|Philip Young fue condenado este lunes y se espera sentencia para al menos cinco cómplices.La víctima reveló hoy que sufrió un aborto espontáneo tras los abusos que sufrió durante años.
+FUENTE19|Clarin
+NOTICIA20|El banco central alemán estimó que la competencia china le costó 9,3% de crecimiento a las e...
+DETALLE20|El Bundesbank documentó el impacto estructural de la competencia de Beijing en los mercados internacionales y descarta el proteccionismo como salida, apostando por la innovación y nuevos tratados comerciales
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
