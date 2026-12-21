@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17 C - Parcialmente nublado - Viento 10.1 km/h SE
-ACTUALIZADO|2026-12-21 20:20:04
+CLIMA|16.3 C - Nublado - Viento 5.1 km/h E
+ACTUALIZADO|2026-12-21 20:54:27
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Freno en la campaña: una inusual tormenta con fuertes lluvias y granizo golpea a la principa...
-DETALLE1|En la región agrícola núcleo se registran importantes acumulados de precipitaciones en un momento donde venía con demoras la siembra de soja y de maíz y falta terminar la recolección del trigo
+NOTICIA1|Las impactantes imágenes del fuerte temporal que azota a las provincias de Buenos Aires, Cór...
+DETALLE1|Las tormentas afectan a distintas localidades del centro del país; el Servicio Meteorológico Nacional emitió alertas por fenómenos severos, con ráfagas que pueden superar los 90 kilómetros por hora y abundantes precipitaciones
 FUENTE1|La Nacion
-NOTICIA2|Las impactantes imágenes del fuerte temporal que azota a la provincia de Buenos Aires, Córdo...
-DETALLE2|Las tormentas afectan a distintas localidades del centro del país; el Servicio Meteorológico Nacional emitió alertas por fenómenos severos, con ráfagas que pueden superar los 90 kilómetros por hora y abundantes precipitaciones
+NOTICIA2|Golpe en la campaña: una inusual tormenta con fuertes lluvias y granizo sorprendió a la prin...
+DETALLE2|En la región núcleo, en las últimas horas se registraron importantes acumulados en un momento donde venía con demora la siembra de soja y de maíz y falta terminar la recolección del trigo
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: el presidente recibe a sus legisladores y prepara la ca...
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
+DETALLE3|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22.30; todos los detalles de la última “mesaza”
 FUENTE3|La Nacion
-NOTICIA4|La campaña de lobby de Nvidia para flexibilizar los controles de exportaciones de microchips...
-DETALLE4|Una investigación de The New York Times reconstruyó cómo la fabricante de chips multiplicó su lobby, presionó a sus críticos e intentó desplazar a funcionarios que consideraba obstáculos para sus exportaciones
+NOTICIA4|Javier Milei y sus medidas, en vivo: el presidente recibe a sus legisladores y prepara la ca...
+DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Qué aporta la filosofía a las decisiones y preguntas de todos los días, en la mirada de Darí...
-DETALLE5|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA5|El “zar de la frontera” reaparece y advierte que las deportaciones del ICE continuarán por a...
+DETALLE5|Tom Homan advirtió que los operativos masivos del ICE en ciudades santuario seguirán dos años más.
 FUENTE5|La Nacion
-NOTICIA6|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
-DETALLE6|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22.30; todos los detalles de la última “mesaza”
+NOTICIA6|Milei reúne a sus legisladores en una cena en la quinta de Olivos y mañana brindará con el G...
+DETALLE6|Esta noche recibe a diputados y senadores junto a su hermana Karina Milei; el martes, tras la grabación de la cadena nacional, brindará con sus ministros y principales colaboradores
 FUENTE6|La Nacion
-NOTICIA7|A Dibu Martínez le salió todo mal: recibió dos goles en tres llegadas y fue abucheado por hi...
-DETALLE7|Chelsea perdió 2-0 y el arquero de la selección fue repudiado a causa de sus declaraciones sobre la ciudad de Birmingham
+NOTICIA7|La campaña de lobby de Nvidia para flexibilizar los controles de exportaciones de microchips...
+DETALLE7|Una investigación de The New York Times reconstruyó cómo la fabricante de chips multiplicó su lobby, presionó a sus críticos e intentó desplazar a funcionarios que consideraba obstáculos para sus exportaciones
 FUENTE7|La Nacion
-NOTICIA8|La Justicia confirmó la prisión preventiva y la incomunicación de Lázaro Báez porque puede e...
-DETALLE8|Así lo sostuvieron dos jueces de revisión que rechazaron la impugnación de la defensa del empresario kirchnerista; afirmaron que aún desde la cárcel puede impartir órdenes a sus allegados
+NOTICIA8|Qué aporta la filosofía a las decisiones y preguntas de todos los días, en la mirada de Darí...
+DETALLE8|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE8|La Nacion
-NOTICIA9|“Son fruto del trabajo diario”: el gobierno porteño compartió los resultados de sus últimas ...
-DETALLE9|Los alumnos de primaria mejoraron en ambas asignaturas, de acuerdo a los resultados compartidos por el Ministerio de Educación de la Ciudad
+NOTICIA9|A Dibu Martínez le salió todo mal: recibió dos goles en tres llegadas y fue abucheado por hi...
+DETALLE9|Chelsea perdió 2-0 y el arquero de la selección fue repudiado a causa de sus declaraciones sobre la ciudad de Birmingham
 FUENTE9|La Nacion
-NOTICIA10|Frávega colocó un fideicomiso por más de $10.000 millones respaldado por ventas con tarjeta
-DETALLE10|La cadena de electrodomésticos recibió ofertas por $20.652 millones, el doble del monto que buscaba captar; utilizará los fondos para capital de trabajo, reposición de stock y financiamiento de nuevas ventas en cuotas
+NOTICIA10|La Justicia confirmó la prisión preventiva y la incomunicación de Lázaro Báez porque puede e...
+DETALLE10|Así lo sostuvieron dos jueces de revisión que rechazaron la impugnación de la defensa del empresario kirchnerista; afirmaron que aún desde la cárcel puede impartir órdenes a sus allegados
 FUENTE10|La Nacion
-NOTICIA11|Un ataque con dron contra un vehículo en Irak abatió a cuatro personas, entre ellas tres ira...
-DETALLE11|Fuentes cercanas a Kataeb Hezbollah dicen que también murió un comandante de la milicia, a la que Bagdad ordenó la semana pasada disolver tres brigadas. El Gobierno iraquí condenó la operación y abrió una investigación
-FUENTE11|Infobae Mundo
-NOTICIA12|Metro y Splendid se apagan en enero para renovar su propuesta
-DETALLE12|Las dos emisoras entrarán en una etapa de rediseño de sus perfiles con alianzas con el streaming; mientras tanto transmitirán solo música
+NOTICIA11|“Son fruto del trabajo diario”: el gobierno porteño compartió los resultados de sus últimas ...
+DETALLE11|Los alumnos de primaria mejoraron en ambas asignaturas, de acuerdo a los resultados compartidos por el Ministerio de Educación de la Ciudad
+FUENTE11|La Nacion
+NOTICIA12|Frávega colocó un fideicomiso por más de $10.000 millones respaldado por ventas con tarjeta
+DETALLE12|La cadena de electrodomésticos recibió ofertas por $20.652 millones, el doble del monto que buscaba captar; utilizará los fondos para capital de trabajo, reposición de stock y financiamiento de nuevas ventas en cuotas
 FUENTE12|La Nacion
-NOTICIA13|SpaceX logró lanzar Starship 16 y ya recapturó el propulsor: qué falta para que se convierta...
-DETALLE13|La compañía de Elon Musk había tenido que abortar la misión el domingo, pero un día después tuvo éxito.Cómo fue el regreso de Super Heavy a la plataforma y el desafío de recapturar la nave.
-FUENTE13|Clarin
-NOTICIA14|Un crucero quedó varado en el Amazonas y advierten sobre los riesgos de El Niño para las exp...
-DETALLE14|Anticipan que la caída del nivel de los ríos podría limitar la cantidad de granos que transportan los barcos de carga.
-FUENTE14|Clarin
-NOTICIA15|La mamá de Tini Stoessel rompió el silencio en medio del casamiento de su hija con Rodrigo D...
-DETALLE15|Mientras se desarrollaba la boda en Exaltación de la Cruz sin su presencia ni la de Alejandro Stoessel, Mariana Muzlera intercambió mensajes con Cora Debarbieri en Secretos Verdaderos; los detalles en la nota
-FUENTE15|La Nacion
-NOTICIA16|Mirtha Legrand hoy: a qué hora ver su despedida y qué hábitos diarios la acercan a los 100 años
-DETALLE16|Tras varios meses alejada de la televisión por problemas de salud, la diva se despide esta noche de su público; cuáles son los hábitos que la sostuvieron todo este tiempo
-FUENTE16|La Nacion
-NOTICIA17|Las autoridades francesas frustraron un plan terrorista de dos adolescentes contra dirigente...
-DETALLE17|Los dos detenidos, de 17 y 18 años, habrían apuntado a referentes de Francia Insumisa y de Agrupación Nacional
-FUENTE17|Infobae Mundo
-NOTICIA18|Las empresas de defensa europeas refuerzan la seguridad ante amenazas rusas
-DETALLE18|Directivos del sector adoptan escoltas permanentes, teléfonos desechables, rutas variables y perfiles discretos después de que varios gobiernos advirtieran sobre espionaje, sabotajes y operaciones clandestinas vinculadas al conflicto ucraniano
-FUENTE18|Infobae Mundo
-NOTICIA19|Abrió un pequeño local en plena crisis de 2008 y ahora vende tres millones de empanadas al a...
-DETALLE19|Tras estar al borde de la quiebra, esta emprendedora pudo convertir su marca en un negocio con presencia en aeropuertos, universidades y hospitales de distintos estados.Cómo logró construir una empresa que emplea principalmente a mujeres latinas.
-FUENTE19|Clarin
-NOTICIA20|Avanza una tormenta sobre Buenos Aires y el Conurbano: se prevén lluvias de variada intensid...
-DETALLE20|El Servicio Meteorológico Nacional anticipa tormentas fuertes desde las 21 h., con granizo y ráfagas de hasta 90 km/h; el aviso rige en la Ciudad y en el conurbano hasta la madrugada del martes
-FUENTE20|La Nacion
+NOTICIA13|Un ataque con dron contra un vehículo en Irak abatió a cuatro personas, entre ellas tres ira...
+DETALLE13|Fuentes cercanas a Kataeb Hezbollah dicen que también murió un comandante de la milicia, a la que Bagdad ordenó la semana pasada disolver tres brigadas. El Gobierno iraquí condenó la operación y abrió una investigación
+FUENTE13|Infobae Mundo
+NOTICIA14|Metro y Splendid se apagan en enero para renovar su propuesta
+DETALLE14|Las dos emisoras entrarán en una etapa de rediseño de sus perfiles con alianzas con el streaming; mientras tanto transmitirán solo música
+FUENTE14|La Nacion
+NOTICIA15|SpaceX logró lanzar Starship 16 y ya recapturó el propulsor: qué falta para que se convierta...
+DETALLE15|La compañía de Elon Musk había tenido que abortar la misión el domingo, pero un día después tuvo éxito.Cómo fue el regreso de Super Heavy a la plataforma y el desafío de recapturar la nave.
+FUENTE15|Clarin
+NOTICIA16|Un crucero quedó varado en el Amazonas y advierten sobre los riesgos de El Niño para las exp...
+DETALLE16|Anticipan que la caída del nivel de los ríos podría limitar la cantidad de granos que transportan los barcos de carga.
+FUENTE16|Clarin
+NOTICIA17|La mamá de Tini Stoessel rompió el silencio en medio del casamiento de su hija con Rodrigo D...
+DETALLE17|Mientras se desarrollaba la boda en Exaltación de la Cruz sin su presencia ni la de Alejandro Stoessel, Mariana Muzlera intercambió mensajes con Cora Debarbieri en Secretos Verdaderos; los detalles en la nota
+FUENTE17|La Nacion
+NOTICIA18|Mirtha Legrand hoy: a qué hora ver su despedida y qué hábitos diarios la acercan a los 100 años
+DETALLE18|Tras varios meses alejada de la televisión por problemas de salud, la diva se despide esta noche de su público; cuáles son los hábitos que la sostuvieron todo este tiempo
+FUENTE18|La Nacion
+NOTICIA19|Las autoridades francesas frustraron un plan terrorista de dos adolescentes contra dirigente...
+DETALLE19|Los dos detenidos, de 17 y 18 años, habrían apuntado a referentes de Francia Insumisa y de Agrupación Nacional
+FUENTE19|Infobae Mundo
+NOTICIA20|Las empresas de defensa europeas refuerzan la seguridad ante amenazas rusas
+DETALLE20|Directivos del sector adoptan escoltas permanentes, teléfonos desechables, rutas variables y perfiles discretos después de que varios gobiernos advirtieran sobre espionaje, sabotajes y operaciones clandestinas vinculadas al conflicto ucraniano
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
