@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|20 C - Nublado - Viento 7 km/h SO
-ACTUALIZADO|2026-12-21 18:01:23
+CLIMA|20 C - Nublado - Viento 6.3 km/h SO
+ACTUALIZADO|2026-12-21 18:25:52
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, en vivo: “Si no hubiéramos hecho lo que hicimos, la piña que nos...
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Lula invitó a Villarruel a su asunción, pero todavía no a Milei
+DETALLE1|
 FUENTE1|La Nacion
-NOTICIA2|El Gobierno dictó la conciliación obligatoria y frenó el paro aeronáutico previsto para las ...
-DETALLE2|La medida tendrá una vigencia de 15 días y obliga al gremio a suspender las acciones directas; el conflicto se originó por reclamos de recomposición salarial y la falta de avances en la negociación paritaria de los trabajadores de la ANAC.
+NOTICIA2|Noticias del Uscis hoy: un informe revela el estancamiento en el procesamiento de los pedido...
+DETALLE2|Noticias del Uscis hoy: un informe revela demoras en el procesamiento de solicitudes de asilo en EE.UU., con 140.097 casos pendientes y más de 2000 aprobaciones
 FUENTE2|La Nacion
-NOTICIA3|Viajó tres meses desde Colombia en moto, soñaba con llegar a Ushuaia y un robo en La Plata f...
-DETALLE3|David Saavedra recorrió cinco países en su Honda XRE 300 antes de ser víctima de motochorros en la capital bonaerense; el viajero ofrece una recompensa para recuperar el vehículo y continuar su ruta al sur
+NOTICIA3|¿Cuánto de tus ahorros poner en cripto? La regla para dormir tranquilo
+DETALLE3|Una promesa de 10% mensual es una señal de alerta; cómo elegir una plataforma para comprar criptomonedas, qué cuidados tomar con las claves y qué lugar darles dentro de una cartera
 FUENTE3|La Nacion
-NOTICIA4|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
-DETALLE4|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22; todos los detalles de la última “mesaza”
+NOTICIA4|Qué regalarle a alguien que tiene todo: 10 ideas originales para Navidad 2026
+DETALLE4|Desde experiencias sin pantalla hasta objetos con memoria propia y pequeños lujos cotidianos
 FUENTE4|La Nacion
-NOTICIA5|Ley de Cabotaje: expectativa por una importante reforma que busca reducir los costos logísti...
-DETALLE5|Diputados debatirá este martes el proyecto que propone abrir el transporte marítimo y fluvial a embarcaciones extranjeras; en algunas localidades, los ahorros frente al traslado por camión podrían alcanzar el 85%
+NOTICIA5|El Gobierno dictó la conciliación obligatoria y frenó el paro aeronáutico previsto para las ...
+DETALLE5|La medida tendrá una vigencia de 15 días y obliga al gremio a suspender las acciones directas; el conflicto se originó por reclamos de recomposición salarial y la falta de avances en la negociación paritaria de los trabajadores de la ANAC
 FUENTE5|La Nacion
-NOTICIA6|Coto suspende sus ventas online por un posible ataque informático
-DETALLE6|La cadena de supermercados anuló el acceso a su sitio por “actividades inusuales que podrían afectar la seguridad informática”
+NOTICIA6|Estrés de fin de año: cómo afrontar las exigencias de diciembre cuando estamos colapsados
+DETALLE6|Ante la acumulación de cansancio y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
 FUENTE6|La Nacion
-NOTICIA7|Victoria Tolosa Paz lanzó su candidatura a gobernadora por la provincia de Buenos Aires
-DETALLE7|La diputada nacional dijo que trabajará para construir su postulación desde Peronismo Federal; hace una semana, Juan Grabois también anunció su postulación
+NOTICIA7|Buenos Aires se prepara para 72 horas con lluvias antes de Navidad, según el último pronósti...
+DETALLE7|Las tormentas fuertes llegarán esta noche a la Ciudad y el conurbano; se espera que las precipitaciones seguirán hasta el miércoles 23
 FUENTE7|La Nacion
-NOTICIA8|Navidad 2026 EN VIVO: clima en Nochebuena, frases y recetas en la cuenta regresiva para Noch...
-DETALLE8|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
+NOTICIA8|Controles ginecológicos después de los 40: qué importancia tienen y por qué conviene evitar ...
+DETALLE8|Jorge Tartaglione explicó por qué este chequeo resulta fundamental para detectar lesiones que todavía no pueden advertirse mediante el tacto; qué información brindan los controles
 FUENTE8|La Nacion
-NOTICIA9|Volverán a investigar a los responsables de la feria de La Salada por lavado de dinero
-DETALLE9|La Cámara de Casación anuló el fallo que los había sobreseído; estaban presos y acusados de asociación ilícita y blanqueo, pero fueron liberados
+NOTICIA9|Otro gol de Diablito Echeverri para Benfica, que venció a Rio Ave por 5-2 en la Liga de Port...
+DETALLE9|El argentino marcó el cuarto tanto; también fue titular Prestianni
 FUENTE9|La Nacion
-NOTICIA10|Avengers: Doomsday dominó la taquilla argentina con más de un millón de entradas vendidas a ...
-DETALLE10|Duna: Parte 3 se ubicó en un lejano segundo puesto con 82.690 espectadores
+NOTICIA10|Coronavirus MERS en China: qué dicen los infectólogos argentinos sobre el riesgo de que el v...
+DETALLE10|Los especialistas Ricardo Teijeiro y Hugo Pizzi analizan la alerta de la OMS por los tres contagios en Urumqi y explican por qué el patógeno tiene baja capacidad de transmisión entre humanos
 FUENTE10|La Nacion
-NOTICIA11|Omar De Felipe habló tras ser despedido en Talleres y dejó mensajes entre líneas para el pre...
-DETALLE11|En la danza de los técnicos, Eduardo Berizzo fue presentado en Newell’s
+NOTICIA11|Javier Milei y sus medidas, en vivo: “Si no hubiéramos hecho lo que hicimos, la piña que nos...
+DETALLE11|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE11|La Nacion
-NOTICIA12|Adiós Gavin Newsom: cuándo asume Xavier Becerra como nuevo gobernador de California
-DETALLE12|Xavier Becerra asumirá como nuevo gobernador de California en una celebración de dos días. Conoce cuándo será la ceremonia y los detalles de su investidura
+NOTICIA12|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
+DETALLE12|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22; todos los detalles de la última “mesaza”
 FUENTE12|La Nacion
-NOTICIA13|El vestido de princesa que usó Francesca De Paul para el casamiento de su papá con Tini Stoe...
-DETALLE13|Aunque todavía no se difundieron imágenes oficiales de la boda, un video que circuló en las redes sociales permitió conocer algunos detalles del look que lució la hija que el mediocampista tuvo con Camila Homs
+NOTICIA13|Navidad 2026 EN VIVO: clima en Nochebuena, frases y recetas en la cuenta regresiva para Noch...
+DETALLE13|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
 FUENTE13|La Nacion
-NOTICIA14|El polémico video entre Martín Migueles y Grego Rosello cerca de Wanda Nara: “Es fuerte”
-DETALLE14|El humorista salió a explicar qué ocurrió después de que el empresario lo confrontara por acercarse a su novia, la conductora de MasterChef; ¿qué hubo detrás?
+NOTICIA14|Viajó tres meses desde Colombia en moto, soñaba con llegar a Ushuaia y un robo en La Plata f...
+DETALLE14|David Saavedra recorrió cinco países en su Honda XRE 300 antes de ser víctima de motochorros en la capital bonaerense; el viajero ofrece una recompensa para recuperar el vehículo y continuar su ruta al sur
 FUENTE14|La Nacion
-NOTICIA15|El Gobierno busca conseguir hasta US$8000 millones con respaldo de Estados Unidos
-DETALLE15|El esquema combinaría garantías del BID y seguros de riesgo político de la DFC para obtener financiamiento a tasas más bajas y aprovechar el descuento al que cotizan los bonos argentinos para recomprar deuda
+NOTICIA15|Ley de Cabotaje: expectativa por una importante reforma que busca reducir los costos logísti...
+DETALLE15|Diputados debatirá este martes el proyecto que propone abrir el transporte marítimo y fluvial a embarcaciones extranjeras; en algunas localidades, los ahorros frente al traslado por camión podrían alcanzar el 85%
 FUENTE15|La Nacion
-NOTICIA16|El Gobierno le libera a la CGT $426.000 millones para cubrir gastos de las obras sociales
-DETALLE16|Apeló a un fondo de emergencia para hacer frente a la demanda sindical por los altos costos del sistema de salud; la resolución oficial se publicó hoy en medio del miniparo
+NOTICIA16|Coto suspende sus ventas online por un posible ataque informático
+DETALLE16|La cadena de supermercados anuló el acceso a su sitio por “actividades inusuales que podrían afectar la seguridad informática”
 FUENTE16|La Nacion
-NOTICIA17|Netanyahu dijo que Eisenkot canceló un ataque a gran escala contra Irán
-DETALLE17|El ex primer ministro asegura que dio la orden el 9 de diciembre, un día antes de dejar el cargo. Su ex ministro de Defensa había atribuido la suspensión a Estados Unidos. El cruce llega en la víspera de la primera reunión entre Eisenkot y Donald Trump
-FUENTE17|Infobae Mundo
-NOTICIA18|Buenos Aires se prepara para 72 horas con lluvias antes de Navidad, según el último pronósti...
-DETALLE18|Las tormentas fuertes llegarán esta noche a la Ciudad y el conurbano; se espera que las precipitaciones seguirán hasta el miércoles 23
+NOTICIA17|Victoria Tolosa Paz lanzó su candidatura a gobernadora por la provincia de Buenos Aires
+DETALLE17|La diputada nacional dijo que trabajará para construir su postulación desde Peronismo Federal; hace una semana, Juan Grabois también anunció su postulación
+FUENTE17|La Nacion
+NOTICIA18|Volverán a investigar a los responsables de la feria de La Salada por lavado de dinero
+DETALLE18|La Cámara de Casación anuló el fallo que los había sobreseído; estaban presos y acusados de asociación ilícita y blanqueo, pero fueron liberados
 FUENTE18|La Nacion
-NOTICIA19|Aceptar lo que sentimos cuando algo duele: la enseñanza de Pilar Sordo para atravesar el mal...
-DETALLE19|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA19|Avengers: Doomsday dominó la taquilla argentina con más de un millón de entradas vendidas a ...
+DETALLE19|Duna: Parte 3 se ubicó en un lejano segundo puesto con 82.690 espectadores
 FUENTE19|La Nacion
-NOTICIA20|Qué aporta la filosofía a las decisiones y preguntas de todos los días, en la mirada de Darí...
-DETALLE20|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA20|Omar De Felipe habló tras ser despedido en Talleres y dejó mensajes entre líneas para el pre...
+DETALLE20|En la danza de los técnicos, Eduardo Berizzo fue presentado en Newell’s
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
