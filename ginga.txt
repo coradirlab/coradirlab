@@ -1,25 +1,25 @@
 CANAL|CoradirLab TV
-CLIMA|17.2 C - Llovizna - Viento 7.1 km/h E
-ACTUALIZADO|2026-12-21 15:41:01
+CLIMA|17 C - Llovizna - Viento 7.2 km/h E
+ACTUALIZADO|2026-12-21 16:01:19
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, en vivo: “Hay que tener una personalidad de titanio para hacer l...
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|El romántico vestido que lució Francesca De Paul en el casamiento de Tini y su papá: rosa em...
+DETALLE1|Verónica de la Canal fue la encargada de diseñar este modelo que convirtió a la pequeña en una verdadera princesa
 FUENTE1|La Nacion
-NOTICIA2|Jessica Watkins, comandante de la NASA: “Es increíble y un poco irónico pensar que es un via...
-DETALLE2|Jessica Watkins, comandante de la misión Crew-13 de NASA y SpaceX, agradeció a los equipos en tierra y reflexionó sobre su experiencia en el espacio
+NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE2|La divisa oficial se comercializa a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
 FUENTE2|La Nacion
-NOTICIA3|Tras agotar diez Movistar Arena, Andrés Calamaro anunció un nuevo recital en Buenos Aires
-DETALLE3|El autor de “Flaca” y “Sin documentos” dará inicio a su gira Bien Servido 2027 en la capital porteña; cuándo comienza la preventa, qué beneficios bancarios habrá y desde qué día será la venta general
-FUENTE3|La Nacion
-NOTICIA4|El Gobierno le libera a la CGT $426.000 millones para cubrir gastos de las obras sociales
-DETALLE4|Apeló a un fondo de emergencia para hacer frente a la demanda sindical por los altos costos del sistema de salud; la resolución oficial se publicó hoy en medio del miniparo
+NOTICIA3|Hallan un mosaico de 2.300 años bajo el gimnasio real donde Alejandro Magno se formó junto a...
+DETALLE3|El descubrimiento, hecho en Mieza durante la última temporada de excavaciones, es considerado por las autoridades griegas como la pieza de este tipo más grande y bella de toda la era clásica
+FUENTE3|Infobae Mundo
+NOTICIA4|Buenos Aires se prepara para 72 horas con lluvias antes de Navidad, según el último pronósti...
+DETALLE4|Las tormentas fuertes llegarán esta noche a la Ciudad y el conurbano; se espera que las precipitaciones seguirán hasta el miércoles 23
 FUENTE4|La Nacion
-NOTICIA5|Buenos Aires se prepara para 72 horas con lluvias antes de Navidad, según el último pronósti...
-DETALLE5|Las tormentas fuertes llegarán esta noche a la Ciudad y el conurbano; se espera que las precipitaciones seguirán hasta el miércoles 23
+NOTICIA5|Hasta cuándo siguen las lluvias y el calor en AMBA, según el SMN
+DETALLE5|Tras un fin de semana caracterizado por las altas temperaturas, el organismo anticipa mal tiempo; previsiones para lunes y la semana
 FUENTE5|La Nacion
-NOTICIA6|Hasta cuándo siguen las lluvias y el calor en AMBA, según el SMN
-DETALLE6|Tras un fin de semana caracterizado por las altas temperaturas, el organismo anticipa mal tiempo; previsiones para lunes y la semana
+NOTICIA6|El enfático pedido de Sheinbaum a Trump ante las versiones de una ofensiva militar en Cuba
+DETALLE6|La mandataria mexicana afirmó que los cubanos son los que tienen que definir el futuro de su país en medio de las especulaciones de una intervención estadounidense
 FUENTE6|La Nacion
 NOTICIA7|Se avecinan 24 horas calurosas, inestables y con precipitaciones intermitentes: las zonas af...
 DETALLE7|El AMBA tendrá máximas cercanas a los 31°C y posibilidades de lluvias aisladas durante el lunes; qué anticipan las primeras tendencias para Nochebuena y Navidad
@@ -42,26 +42,26 @@ FUENTE12|La Nacion
 NOTICIA13|Qué enseña El Principito sobre el manejo de las emociones
 DETALLE13|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE13|La Nacion
-NOTICIA14|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE14|La divisa oficial se comercializa a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1690 para la misma operación
+NOTICIA14|El juez Barroetaveña no intervendrá para decidir sobre el procesamiento de Chiqui Tapia por ...
+DETALLE14|Sus colegas de la Cámara de Casación admitieron que se aparte por “violencia moral” tras el fallo de la Corte por la quinta de Pilar
 FUENTE14|La Nacion
-NOTICIA15|Estados Unidos eligió al español Roberto Martínez como relevo de Mauricio Pochettino para la...
-DETALLE15|El flamante conductor venía de dirigir a Portugal
+NOTICIA15|El Gobierno acelera en el Senado el acuerdo con Estados Unidos, pero posterga la ley de Malv...
+DETALLE15|El oficialismo convocó a una sesión para este martes en la que solo se tratará el acuerdo con la administración de Trump; gestiones de funcionarios y del embajador Lamelas
 FUENTE15|La Nacion
-NOTICIA16|Belgrano Cargas: cuatro ofertas, sin jugadores grandes y con la ausencia de las cerealeras y...
-DETALLE16|La apertura de sobres dejó afuera a los dueños de la carga y al único gigante ferroviario que se había interesado; compiten constructoras, una eléctrica mendocina ligada a Vila-Manzano y un broker con foco en Vaca Muerta
+NOTICIA16|El Gobierno le libera a la CGT $426.000 millones para cubrir gastos de las obras sociales
+DETALLE16|Apeló a un fondo de emergencia para hacer frente a la demanda sindical por los altos costos del sistema de salud; la resolución oficial se publicó hoy en medio del miniparo
 FUENTE16|La Nacion
 NOTICIA17|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
 DETALLE17|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22; todos los detalles de la última “mesaza”
 FUENTE17|La Nacion
-NOTICIA18|El “infarto navideño” es real: cómo evitar problemas cardíacos en las fiestas
-DETALLE18|Por qué aumenta el riesgo de problemas cardíacos durante las fiestas; no hace falta ser un Grinch para cuidar el corazón en diciembre
+NOTICIA18|Boom de dólares: las exportaciones de carne vacuna crecieron un 34,5% en valor y llegaron ca...
+DETALLE18|Entre enero y noviembre se embarcaron 690.351 toneladas peso producto, un 5,1% más que en igual período de 2025; la recuperación de los precios internacionales impulsó la facturación de la industria frigorífica
 FUENTE18|La Nacion
-NOTICIA19|Presos reacondicionaron 24 computadoras y las donaron a escuelas de tres provincias
-DETALLE19|Los equipos fueron restaurados por personas privadas de libertad que participaron de cursos de operador y reparación de PC, en el marco del programa Segunda Oportunidad
+NOTICIA19|Navidad 2026 EN VIVO: clima en Nochebuena, frases y recetas en la cuenta regresiva para Noch...
+DETALLE19|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
 FUENTE19|La Nacion
-NOTICIA20|Navidad 2026 EN VIVO: clima en Nochebuena, frases y recetas en la cuenta regresiva para Noch...
-DETALLE20|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
+NOTICIA20|Tini Stoessel rompió el silencio y compartió su primera foto con Rodrigo De Paul tras el cas...
+DETALLE20|En medio del hermetismo que rodeó la celebración, la cantante reapareció en sus redes sociales con una imagen junto al futbolista, Ángel Di María y Jorgelina Cardoso
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
