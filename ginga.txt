@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.1 C - Nublado - Viento 13.5 km/h O
-ACTUALIZADO|2026-12-21 06:40:52
+CLIMA|16.6 C - Nublado - Viento 12.9 km/h O
+ACTUALIZADO|2026-12-21 07:01:35
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Expectativa por el veredicto del juicio por la muerte de Diego Maradona, que ya tiene un acu...
-DETALLE1|El martes, a las 12, los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani darán a conocer su decisión; las defensas de los principales acusados confían en la absolución
+NOTICIA1|Paro de la CGT y ATE: qué servicios se verán afectados este lunes y en qué horarios
+DETALLE1|La principal sindical del país convocó a un cese de actividades entre las 10 y las 14, mientras que el gremio de los trabajadores estatales realizará una huelga durante toda la jornada con una movilización a Aeroparque; habrá interrupciones en vuelos y subtes, atención bancaria reducida y servicios públicos con guar...
 FUENTE1|La Nacion
-NOTICIA2|Javier Milei y sus medidas, en vivo: “Hay que tener una personalidad de titanio para hacer l...
-DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|Separaron a un director y una docente por el suicidio de un alumno de 17 años: la familia de...
+DETALLE2|Cursaba el último año del secundario en San Fernando y había realizado una monografía sobre autolesiones e ideas suicidas; los padres impulsan una causa penal y piden que se investigue
 FUENTE2|La Nacion
-NOTICIA3|Menos trigo, pero más dólares: el factor que permitiría superar los ingresos de una campaña ...
-DETALLE3|Se aguarda un muy buen ingreso de divisas y, por ahora, las cotizaciones son superiores a los del ciclo previo
+NOTICIA3|Cerró un paso fronterizo clave entre la Argentina y Paraguay por la crecida de los ríos
+DETALLE3|La medida rige desde las 00 de este lunes y afecta al puente internacional San Ignacio de Loyola, que une Clorinda, en Formosa, con Puerto Falcón, del lado paraguayo; la inundación del área de controles impide realizar los trámites fronterizos con seguridad
 FUENTE3|La Nacion
-NOTICIA4|El Gobierno oficializó los asuetos de Navidad y Año Nuevo: quiénes tendrán dos fines de sema...
-DETALLE4|La medida alcanza al personal de la Administración Pública Nacional y establece asueto para las vísperas de las fiestas; los bancos y las entidades financieras quedaron excluidos
+NOTICIA4|Caputo confirmó que China desembolsó US$1800 millones del swap y que va a recomprar deuda
+DETALLE4|El Gobierno pidió US$5000 millones y el primer giro llegó el viernes; por otro lado, la recompra se haría con asistencia del Tesoro de Estados Unidos; el ministro advirtió que así harán frente a una eventual “incertidumbre”
 FUENTE4|La Nacion
-NOTICIA5|El permiso de trabajo EAD ya no es automático para los inmigrantes y el Uscis aplica una reg...
-DETALLE5|Las renovaciones presentadas desde el 30 de octubre de 2025 ya no prolongan la validez del permiso mientras se tramitan; la regla final rige desde octubre de 2026.
+NOTICIA5|Siempre más alto debo subir
+DETALLE5|
 FUENTE5|La Nacion
-NOTICIA6|21.000 trabajadores y cinco años de trabajo: la colosal obra de ingeniería que creó el embal...
-DETALLE6|La presa Hoover simbolizó la capacidad industrial del país frente a la Gran Depresión; su construcción controló el río Colorado y modificó el paisaje del oeste estadounidense
+NOTICIA6|Sturzenegger defendió la derogación de la ley que obligaba a construir teatros cuando se dem...
+DETALLE6|La normativa declaraba de interés nacional la actividad teatral; desde la Asociación Argentina de Actores y Actrices denunciaron un “nuevo ataque a la cultura argentina”
 FUENTE6|La Nacion
-NOTICIA7|Giuseppe Cipriani, empresario: “Punta del Este puede ser la próxima Saint-Tropez”
-DETALLE7|El empresario planea abrir el hotel San Rafael a fines de 2027 e inaugurar la primera torre residencial del megaemprendimiento en 2028: cuánto cuestan los departamentos
+NOTICIA7|Expectativa por el veredicto del juicio por la muerte de Diego Maradona, que ya tiene un acu...
+DETALLE7|El martes, a las 12, los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani darán a conocer su decisión; las defensas de los principales acusados confían en la absolución
 FUENTE7|La Nacion
-NOTICIA8|Una biblioteca reúne 1.984 ediciones de la novela '1984' de George Orwell
-DETALLE8|La instalación creada por el artista Hans K. Clausen reúne ejemplares de la novela distópica en más de treinta idiomas. La colección incluye ediciones intervenidas por estudiantes, una versión en braille y una novela gráfica donada por el hijo adoptivo del escritor. El proyecto busca mantener abierto el debate sobre...
-FUENTE8|Clarin
-NOTICIA9|Favaloro y ese desfile inolvidable de corazones
-DETALLE9|
-FUENTE9|Clarin
-NOTICIA10|Paisajismo funcional: cómo aprovechar la sombra, el agua y el viento para mejorar el confort...
-DETALLE10|Más allá de su valor ornamental, el diseño del paisaje puede intervenir en las condiciones ambientales de una vivienda. Tres especialistas explican cómo integrar la vegetación, los recursos naturales y la arquitectura para crear espacios más confortables.
-FUENTE10|Clarin
-NOTICIA11|Ludovico Di Santo: de los rechazos y las pérdidas que forjaron su carácter a la rutina que e...
-DETALLE11|El actor que supo conquistar la pantalla chica vuelve a escena, recargado; en diálogo con LA NACION, recuerda sus primeros pasos y la oscuridad de sus papeles y habla de sus cuentas pendientes
+NOTICIA8|Javier Milei y sus medidas, en vivo: “Hay que tener una personalidad de titanio para hacer l...
+DETALLE8|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE8|La Nacion
+NOTICIA9|Menos trigo, pero más dólares: el factor que permitiría superar los ingresos de una campaña ...
+DETALLE9|Se aguarda un muy buen ingreso de divisas y, por ahora, las cotizaciones son superiores a los del ciclo previo
+FUENTE9|La Nacion
+NOTICIA10|El Gobierno oficializó los asuetos de Navidad y Año Nuevo: quiénes tendrán dos fines de sema...
+DETALLE10|La medida alcanza al personal de la Administración Pública Nacional y establece asueto para las vísperas de las fiestas; los bancos y las entidades financieras quedaron excluidos
+FUENTE10|La Nacion
+NOTICIA11|El permiso de trabajo EAD ya no es automático para los inmigrantes y el Uscis aplica una reg...
+DETALLE11|Las renovaciones presentadas desde el 30 de octubre de 2025 ya no prolongan la validez del permiso mientras se tramitan; la regla final rige desde octubre de 2026.
 FUENTE11|La Nacion
-NOTICIA12|Advierten por un curioso síndrome en alza en la nueva guía médica para evitar los golpes de ...
-DETALLE12|Los pediatras emitieron un documento que actualiza las pautas de prevención y cuidado en el inicio del verano.Allí advierten sobre el auge de una distracción peligrosa: el "síndrome del niño olvidado en vehículos".
-FUENTE12|Clarin
-NOTICIA13|Cuánto hay que chatear antes de la primera cita y cómo influye en el encuentro cara a cara
-DETALLE13|Aunque al 40% de los usuarios les cuesta coquetear cara a cara, muchos buscan acelerar los encuentros para evitar desilusiones.La falta de contacto directo aumenta la idealización y oculta elementos importantes, como la espontaneidad o el tono de voz.
-FUENTE13|Clarin
-NOTICIA14|Premios Olimpia 2026: Messi, Cairó, Hein y Oro, los cuatro grandes candidatos a la máxima di...
-DETALLE14|El Círculo de Periodistas Deportivos distinguirá este lunes a los mejores atletas del año en el teatro Tango Porteño.Los méritos de cada uno de los favoritos y los argumentos que justifican la posibilidad de entregar un galardón compartido.
+NOTICIA12|21.000 trabajadores y cinco años de trabajo: la colosal obra de ingeniería que creó el embal...
+DETALLE12|La presa Hoover simbolizó la capacidad industrial del país frente a la Gran Depresión; su construcción controló el río Colorado y modificó el paisaje del oeste estadounidense
+FUENTE12|La Nacion
+NOTICIA13|Giuseppe Cipriani, empresario: “Punta del Este puede ser la próxima Saint-Tropez”
+DETALLE13|El empresario planea abrir el hotel San Rafael a fines de 2027 e inaugurar la primera torre residencial del megaemprendimiento en 2028: cuánto cuestan los departamentos
+FUENTE13|La Nacion
+NOTICIA14|Una biblioteca reúne 1.984 ediciones de la novela '1984' de George Orwell
+DETALLE14|La instalación creada por el artista Hans K. Clausen reúne ejemplares de la novela distópica en más de treinta idiomas. La colección incluye ediciones intervenidas por estudiantes, una versión en braille y una novela gráfica donada por el hijo adoptivo del escritor. El proyecto busca mantener abierto el debate sobre...
 FUENTE14|Clarin
-NOTICIA15|Leonardo Ponzio y la química que transformó a River: un ritual folclórico, la unión del vest...
-DETALLE15|El entrenador logró construir un vínculo especial con sus futbolistas que quedó reflejado en los festejos en Córdoba. La importancia del trabajo de Sandra Rossi y los desafíos que vienen para el técnico, ya confirmado en el cargo.
+NOTICIA15|Favaloro y ese desfile inolvidable de corazones
+DETALLE15|
 FUENTE15|Clarin
-NOTICIA16|Matías Gazzani, el capo narco que se encomendaba a San La Muerte, el Gauchito Gil, San Jorge...
-DETALLE16|El jefe de la banda rosarina "Los Menores" cayó el sábado en un maxikiosco de Almagro.Llevaba 1.033 días prófugo y vivía en un departamento de la calle Yatay al 700.Allí había montado un altar de protección, sin distinción de credos.
+NOTICIA16|Paisajismo funcional: cómo aprovechar la sombra, el agua y el viento para mejorar el confort...
+DETALLE16|Más allá de su valor ornamental, el diseño del paisaje puede intervenir en las condiciones ambientales de una vivienda. Tres especialistas explican cómo integrar la vegetación, los recursos naturales y la arquitectura para crear espacios más confortables.
 FUENTE16|Clarin
-NOTICIA17|Navidad en Benevento, la ciudad italiana donde hasta las brujas van a misa
-DETALLE17|La ciudad está en el sur de Italia, en la región de Campania.Antiguas supersticiones y tradiciones religiosas conviven con recetas que pasan de generación en generación.
-FUENTE17|Clarin
-NOTICIA18|Construir una casa: cuánto cuesta hacerlo en seco o con ladrillos y qué sistema conviene más
-DETALLE18|La diferencia de costos entre ambos métodos es inferior al 2% en los modelos de viviendas analizados.En uno de los casos estudiados, la construcción en seco permite acortar cuatro meses los plazos de obra.
+NOTICIA17|Ludovico Di Santo: de los rechazos y las pérdidas que forjaron su carácter a la rutina que e...
+DETALLE17|El actor que supo conquistar la pantalla chica vuelve a escena, recargado; en diálogo con LA NACION, recuerda sus primeros pasos y la oscuridad de sus papeles y habla de sus cuentas pendientes
+FUENTE17|La Nacion
+NOTICIA18|Advierten por un curioso síndrome en alza en la nueva guía médica para evitar los golpes de ...
+DETALLE18|Los pediatras emitieron un documento que actualiza las pautas de prevención y cuidado en el inicio del verano.Allí advierten sobre el auge de una distracción peligrosa: el "síndrome del niño olvidado en vehículos".
 FUENTE18|Clarin
-NOTICIA19|Filarmónica de Buenos Aires: cuatro historias de vida de una orquesta que celebra sus 80 año...
-DETALLE19|Como cierre festivo de la temporada que celebra el 80º aniversario de su creación, la OFBA ofrecerá un concierto especial esta noche en el Teatro Colón
-FUENTE19|La Nacion
-NOTICIA20|Separaron a un director y una docente por el suicidio de un alumno de 17 años: la familia de...
-DETALLE20|Cursaba el último año del secundario en San Fernando y había realizado una monografía sobre autolesiones e ideas suicidas; los padres presentaron una denuncia penal y piden que se investigue
-FUENTE20|La Nacion
+NOTICIA19|Cuánto hay que chatear antes de la primera cita y cómo influye en el encuentro cara a cara
+DETALLE19|Aunque al 40% de los usuarios les cuesta coquetear cara a cara, muchos buscan acelerar los encuentros para evitar desilusiones.La falta de contacto directo aumenta la idealización y oculta elementos importantes, como la espontaneidad o el tono de voz.
+FUENTE19|Clarin
+NOTICIA20|Premios Olimpia 2026: Messi, Cairó, Hein y Oro, los cuatro grandes candidatos a la máxima di...
+DETALLE20|El Círculo de Periodistas Deportivos distinguirá este lunes a los mejores atletas del año en el teatro Tango Porteño.Los méritos de cada uno de los favoritos y los argumentos que justifican la posibilidad de entregar un galardón compartido.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
