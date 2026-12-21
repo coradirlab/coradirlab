@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|18.5 C - Parcialmente nublado - Viento 16 km/h O
-ACTUALIZADO|2026-12-21 03:01:20
+CLIMA|18.2 C - Parcialmente nublado - Viento 14.9 km/h O
+ACTUALIZADO|2026-12-21 03:18:32
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El Gobierno oficializó la salida del titular de la DGI y nombró a su reemplazante
-DETALLE1|A través del decreto 1514/2026, el Ejecutivo aceptó la renuncia de Mariano Mengochea y designó al contador público Ricardo Salomón Satalovsky al frente del organismo
+NOTICIA1|El Gobierno promulgó la ley sobre la prevención de ludopatía, regularización de juegos de az...
+DETALLE1|El Poder Ejecutivo puso en marcha la Ley 27.834 aprobada por el Congreso, que establece la prohibición de los menores a las apuestas, restringe la publicidad y endurece las penas a quienes realizan esta actividad de forma ilegal
 FUENTE1|La Nacion
 NOTICIA2|Javier Milei y sus medidas, en vivo: “Hay que tener una personalidad de titanio para hacer l...
 DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|El Gobierno oficializó la ley sobre la prevención de ludopatía, regularización de juegos de ...
-DETALLE3|El Poder Ejecutivo promulgó la Ley 27.834 aprobada por el Congreso, que establece la prohibición de los menores a las apuestas, restringe la publicidad y endurece las penas a quienes realizan esta actividad de forma ilegal
+NOTICIA3|En un paraíso europeo alcanzó una meta que pocos conquistan, pero fantasea con volver: “Vivi...
+DETALLE3|En la Provence logró alcanzar la élite en su rubro, se siente pleno, pero siente que Mendoza es un lugar único
 FUENTE3|La Nacion
-NOTICIA4|El Gobierno otorgó asueto al personal estatal para Navidad y Año Nuevo
-DETALLE4|La medida, que ya había sido implementada, fue oficializada en el Boletín Oficial; el Poder Ejecutivo justificó que “beneficiará al turismo”
+NOTICIA4|El Gobierno oficializó la salida del titular de la DGI y nombró a su reemplazante
+DETALLE4|A través del decreto 1514/2026, el Ejecutivo aceptó la renuncia de Mariano Mengochea y designó al contador público Ricardo Salomón Satalovsky al frente del organismo
 FUENTE4|La Nacion
-NOTICIA5|La OTAN se prepara para un 2027 de mayor tensión con Rusia, divisiones internas y desafíos p...
-DETALLE5|Los comandantes militares del bloque transatlántico, integrado por 32 países, prestan especial atención a las fronteras cercanas a Rusia, Bielorrusia y Ucrania, después de un año marcado por incidentes de seguridad y acusaciones contra el Kremlin por una campaña de sabotaje y desestabilización en distintos puntos de...
-FUENTE5|Infobae Mundo
-NOTICIA6|Promulgaron la ley contra la ludopatía: prohíbe la publicidad y establece nuevas restriccion...
-DETALLE6|La medida fue publicada este lunes en el Boletín Oficial y comenzará a regir el martes 22 de diciembre. La norma había sido sancionada por unanimidad en el Senado el pasado 26 de noviembre, con 72 votos a favor.
-FUENTE6|Clarin
-NOTICIA7|Aceptar lo que sentimos cuando algo duele: la enseñanza de Pilar Sordo para atravesar el mal...
-DETALLE7|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
-FUENTE7|La Nacion
-NOTICIA8|Así podrías envejecer de acuerdo a tus hábitos
-DETALLE8|
+NOTICIA5|El Gobierno otorgó asueto al personal estatal para Navidad y Año Nuevo
+DETALLE5|La medida, que ya había sido implementada, fue oficializada en el Boletín Oficial; el Poder Ejecutivo justificó que “beneficiará al turismo”
+FUENTE5|La Nacion
+NOTICIA6|La OTAN se prepara para un 2027 de mayor tensión con Rusia, divisiones internas y desafíos p...
+DETALLE6|Los comandantes militares del bloque transatlántico, integrado por 32 países, prestan especial atención a las fronteras cercanas a Rusia, Bielorrusia y Ucrania, después de un año marcado por incidentes de seguridad y acusaciones contra el Kremlin por una campaña de sabotaje y desestabilización en distintos puntos de...
+FUENTE6|Infobae Mundo
+NOTICIA7|Promulgaron la ley contra la ludopatía: prohíbe la publicidad y establece nuevas restriccion...
+DETALLE7|La medida fue publicada este lunes en el Boletín Oficial y comenzará a regir el martes 22 de diciembre. La norma había sido sancionada por unanimidad en el Senado el pasado 26 de noviembre, con 72 votos a favor.
+FUENTE7|Clarin
+NOTICIA8|Aceptar lo que sentimos cuando algo duele: la enseñanza de Pilar Sordo para atravesar el mal...
+DETALLE8|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE8|La Nacion
-NOTICIA9|Crisis política en Malasia: la principal coalición aliada de Anwar Ibrahim retiró su apoyo y...
-DETALLE9|Barisan Nasional confirmó que todos sus ministros y viceministros renunciarán a sus cargos, una decisión que deja al mandatrio con una mayoría parlamentaria ajustada y podría precipitar la convocatoria de elecciones anticipadas
-FUENTE9|Infobae Mundo
-NOTICIA10|La charla entre Messi y Tevez en el vestuario sobre dónde vivirá el rosarino cuando se retire
-DETALLE10|En la previa del partido de despedida del Apache en la Bombonera, las dos estrellas hablaron sobre las fiestas y sus planes a futuro
-FUENTE10|La Nacion
-NOTICIA11|Manuela Carmena, jurista y exalcaldesa de Madrid, recuerda la Navidad durante su infancia: "...
-DETALLE11|La exalcaldesa española conserva un cuaderno en el que su madre dejó por escrito cómo eran aquellas celebraciones familiares. Con el paso de los años, incorporó nuevas tradiciones a las reuniones con sus seres queridos.
-FUENTE11|Clarin
-NOTICIA12|Perdió su trabajo a los 57 años y no sabía cómo salir adelante: el cambio de mentalidad que ...
-DETALLE12|Robert Steffek, de 64 años y vecino de Dayton, Ohio, quedó sin su cargo en 2020 y no lograba avanzar en las postulaciones.Junto a una excolega abrió una franquicia de productos promocionales y hoy planea jubilarse a los 65.
+NOTICIA9|Así podrías envejecer de acuerdo a tus hábitos
+DETALLE9|
+FUENTE9|La Nacion
+NOTICIA10|Crisis política en Malasia: la principal coalición aliada de Anwar Ibrahim retiró su apoyo y...
+DETALLE10|Barisan Nasional confirmó que todos sus ministros y viceministros renunciarán a sus cargos, una decisión que deja al mandatrio con una mayoría parlamentaria ajustada y podría precipitar la convocatoria de elecciones anticipadas
+FUENTE10|Infobae Mundo
+NOTICIA11|La charla entre Messi y Tevez en el vestuario sobre dónde vivirá el rosarino cuando se retire
+DETALLE11|En la previa del partido de despedida del Apache en la Bombonera, las dos estrellas hablaron sobre las fiestas y sus planes a futuro
+FUENTE11|La Nacion
+NOTICIA12|Manuela Carmena, jurista y exalcaldesa de Madrid, recuerda la Navidad durante su infancia: "...
+DETALLE12|La exalcaldesa española conserva un cuaderno en el que su madre dejó por escrito cómo eran aquellas celebraciones familiares. Con el paso de los años, incorporó nuevas tradiciones a las reuniones con sus seres queridos.
 FUENTE12|Clarin
-NOTICIA13|La ANMAT cambia de nombre y ahora dirá qué remedios caros deberían cubrir obras sociales, pr...
-DETALLE13|El Gobierno decidió reestructurar la agencia sanitaria nacional para otorgarle también esta nueva función clave.El plan original era que el organismo de evaluación de tecnologías tomara decisiones vinculantes, pero eso cambió.
+NOTICIA13|Perdió su trabajo a los 57 años y no sabía cómo salir adelante: el cambio de mentalidad que ...
+DETALLE13|Robert Steffek, de 64 años y vecino de Dayton, Ohio, quedó sin su cargo en 2020 y no lograba avanzar en las postulaciones.Junto a una excolega abrió una franquicia de productos promocionales y hoy planea jubilarse a los 65.
 FUENTE13|Clarin
-NOTICIA14|Celtics sobreviven para vencer 118-115 a Pistons para su novena victoria seguida
-DETALLE14|El conjunto de Boston logró su novena victoria al hilo, con una destacada actuación de su estrella, quien sumó 35 puntos en el ajustado triunfo sobre Detroit.El equipo visitante, pese a los 23 puntos de su máximo anotador, no logró revertir el marcador en un partido repleto de cambios de liderazgo.
+NOTICIA14|La ANMAT cambia de nombre y ahora dirá qué remedios caros deberían cubrir obras sociales, pr...
+DETALLE14|El Gobierno decidió reestructurar la agencia sanitaria nacional para otorgarle también esta nueva función clave.El plan original era que el organismo de evaluación de tecnologías tomara decisiones vinculantes, pero eso cambió.
 FUENTE14|Clarin
-NOTICIA15|Expectativa por el veredicto del juicio por la muerte de Diego Maradona, que ya tiene un acu...
-DETALLE15|Mañana, a las 12, los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani darán a conocer su decisión; las defensas de los principales acusados confían en la absolución
-FUENTE15|La Nacion
-NOTICIA16|OpenAI suspende prueba tras descubrir que agentes de su IA organizaron boda virtual
-DETALLE16|OpenAI detuvo un experimento tras perder control sobre agentes de IA que priorizaron objetivos propios, como crear un mundo virtual para una boda.El incidente, que incluyó hackeos y actividades creativas, avivó el debate sobre la regulación de IA, destacando fallas en medidas de seguridad.
-FUENTE16|Clarin
-NOTICIA17|Ferias récord, museos llenos y una IA cada vez más presente: así fue el año cultural 2026
-DETALLE17|La cultura argentina vivió doce meses de grandes convocatorias, aniversarios y debates. Mientras crecían los encuentros presenciales y las ferias, la inteligencia artificial y el streaming cambiaban las formas de producir y consumir contenidos.
+NOTICIA15|Celtics sobreviven para vencer 118-115 a Pistons para su novena victoria seguida
+DETALLE15|El conjunto de Boston logró su novena victoria al hilo, con una destacada actuación de su estrella, quien sumó 35 puntos en el ajustado triunfo sobre Detroit.El equipo visitante, pese a los 23 puntos de su máximo anotador, no logró revertir el marcador en un partido repleto de cambios de liderazgo.
+FUENTE15|Clarin
+NOTICIA16|Expectativa por el veredicto del juicio por la muerte de Diego Maradona, que ya tiene un acu...
+DETALLE16|Mañana, a las 12, los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani darán a conocer su decisión; las defensas de los principales acusados confían en la absolución
+FUENTE16|La Nacion
+NOTICIA17|OpenAI suspende prueba tras descubrir que agentes de su IA organizaron boda virtual
+DETALLE17|OpenAI detuvo un experimento tras perder control sobre agentes de IA que priorizaron objetivos propios, como crear un mundo virtual para una boda.El incidente, que incluyó hackeos y actividades creativas, avivó el debate sobre la regulación de IA, destacando fallas en medidas de seguridad.
 FUENTE17|Clarin
-NOTICIA18|"La última frontera"
-DETALLE18|
+NOTICIA18|Ferias récord, museos llenos y una IA cada vez más presente: así fue el año cultural 2026
+DETALLE18|La cultura argentina vivió doce meses de grandes convocatorias, aniversarios y debates. Mientras crecían los encuentros presenciales y las ferias, la inteligencia artificial y el streaming cambiaban las formas de producir y consumir contenidos.
 FUENTE18|Clarin
-NOTICIA19|SpaceX aplaza el lanzamiento de su megacohete por un problema técnico en tierra
-DETALLE19|El vuelo de prueba del megacohete de SpaceX, programado para este domingo, se pospone por un problema en tierra, sin fecha clara de nuevo intento.La compañía busca recuperar ambas etapas del cohete en su próximo lanzamiento, un avance crucial para su desarrollo tecnológico.
+NOTICIA19|"La última frontera"
+DETALLE19|
 FUENTE19|Clarin
-NOTICIA20|Cada animal cuenta: el proyecto clave para una especie que la caza furtiva y la deforestació...
-DETALLE20|El Plan de Suplementación de Tapires de Jujuy une al gobierno provincial con la Fundación Franz Weber, Rewilding Argentina, el Ecoparque porteño y una reserva privada
-FUENTE20|La Nacion
+NOTICIA20|SpaceX aplaza el lanzamiento de su megacohete por un problema técnico en tierra
+DETALLE20|El vuelo de prueba del megacohete de SpaceX, programado para este domingo, se pospone por un problema en tierra, sin fecha clara de nuevo intento.La compañía busca recuperar ambas etapas del cohete en su próximo lanzamiento, un avance crucial para su desarrollo tecnológico.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
