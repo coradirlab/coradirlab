@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|20 C - Nublado - Viento 6.3 km/h SO
-ACTUALIZADO|2026-12-21 18:25:52
+CLIMA|19.7 C - Nublado - Viento 6.8 km/h S
+ACTUALIZADO|2026-12-21 19:01:16
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Lula invitó a Villarruel a su asunción, pero todavía no a Milei
-DETALLE1|
+DETALLE1|El gesto del mandatario brasileño se da en medio de la crisis diplomática entre ambos países y del distanciamiento político con el Presidente; Cristina y Máximo Kirchner también figuran entre los invitados al acto del próximo 5 de enero en Brasilia
 FUENTE1|La Nacion
-NOTICIA2|Noticias del Uscis hoy: un informe revela el estancamiento en el procesamiento de los pedido...
-DETALLE2|Noticias del Uscis hoy: un informe revela demoras en el procesamiento de solicitudes de asilo en EE.UU., con 140.097 casos pendientes y más de 2000 aprobaciones
+NOTICIA2|El Congreso de Estados Unidos aprobó nuevas restricciones a la exportación de chips a China
+DETALLE2|La iniciativa reúne tres proyectos de ley que endurecen los controles sobre los semiconductores avanzados y la maquinaria para fabricarlos
 FUENTE2|La Nacion
-NOTICIA3|¿Cuánto de tus ahorros poner en cripto? La regla para dormir tranquilo
-DETALLE3|Una promesa de 10% mensual es una señal de alerta; cómo elegir una plataforma para comprar criptomonedas, qué cuidados tomar con las claves y qué lugar darles dentro de una cartera
-FUENTE3|La Nacion
-NOTICIA4|Qué regalarle a alguien que tiene todo: 10 ideas originales para Navidad 2026
-DETALLE4|Desde experiencias sin pantalla hasta objetos con memoria propia y pequeños lujos cotidianos
+NOTICIA3|Aliados de la OTAN enviaron equipos antidrones a Rumania tras los ataques a barcos mercantes...
+DETALLE3|Los sistemas de interferencia e interceptación estarán operativos en enero. Al menos 18 buques han sido alcanzados desde octubre frente a las costas rumanas y búlgaras, y Bucarest acusa a Rusia
+FUENTE3|Infobae Mundo
+NOTICIA4|Las impactantes imágenes del fuerte temporal que azota la provincia de Buenos Aires, Córdoba...
+DETALLE4|Las tormentas afectan a distintas localidades del centro del país; el Servicio Meteorológico Nacional emitió alertas por fenómenos severos, con ráfagas que pueden superar los 90 kilómetros por hora y abundantes precipitaciones
 FUENTE4|La Nacion
-NOTICIA5|El Gobierno dictó la conciliación obligatoria y frenó el paro aeronáutico previsto para las ...
-DETALLE5|La medida tendrá una vigencia de 15 días y obliga al gremio a suspender las acciones directas; el conflicto se originó por reclamos de recomposición salarial y la falta de avances en la negociación paritaria de los trabajadores de la ANAC
+NOTICIA5|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
+DETALLE5|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22; todos los detalles de la última “mesaza”
 FUENTE5|La Nacion
-NOTICIA6|Estrés de fin de año: cómo afrontar las exigencias de diciembre cuando estamos colapsados
-DETALLE6|Ante la acumulación de cansancio y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
+NOTICIA6|El Gobierno dictó la conciliación obligatoria y frenó el paro aeronáutico previsto para las ...
+DETALLE6|La medida tendrá una vigencia de 15 días y obliga al gremio a suspender las acciones directas; el conflicto se originó por reclamos de recomposición salarial y la falta de avances en la negociación paritaria de los trabajadores de la ANAC
 FUENTE6|La Nacion
-NOTICIA7|Buenos Aires se prepara para 72 horas con lluvias antes de Navidad, según el último pronósti...
-DETALLE7|Las tormentas fuertes llegarán esta noche a la Ciudad y el conurbano; se espera que las precipitaciones seguirán hasta el miércoles 23
+NOTICIA7|Mirtha Legrand hoy: a qué hora ver su despedida y qué hábitos diarios la acercan a los 100 años
+DETALLE7|Tras varios meses alejada de la televisión por problemas de salud, la diva se despide esta noche de su público; cuáles son los hábitos que la sostuvieron todo este tiempo
 FUENTE7|La Nacion
-NOTICIA8|Controles ginecológicos después de los 40: qué importancia tienen y por qué conviene evitar ...
-DETALLE8|Jorge Tartaglione explicó por qué este chequeo resulta fundamental para detectar lesiones que todavía no pueden advertirse mediante el tacto; qué información brindan los controles
+NOTICIA8|Javier Milei y sus medidas, en vivo: “Si no hubiéramos hecho lo que hicimos, la piña que nos...
+DETALLE8|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE8|La Nacion
-NOTICIA9|Otro gol de Diablito Echeverri para Benfica, que venció a Rio Ave por 5-2 en la Liga de Port...
-DETALLE9|El argentino marcó el cuarto tanto; también fue titular Prestianni
+NOTICIA9|Impacto en Chicago: la soja empezó la semana con importantes subas y ganó más de US$8
+DETALLE9|Problemas climáticos en Brasil y un adelanto de exportaciones de Estados Unidos presionaron sobre el mercado internacional
 FUENTE9|La Nacion
-NOTICIA10|Coronavirus MERS en China: qué dicen los infectólogos argentinos sobre el riesgo de que el v...
-DETALLE10|Los especialistas Ricardo Teijeiro y Hugo Pizzi analizan la alerta de la OMS por los tres contagios en Urumqi y explican por qué el patógeno tiene baja capacidad de transmisión entre humanos
+NOTICIA10|El ICE llegó de sorpresa a un Walmart , pero una mujer alertó a inmigrantes por los parlante...
+DETALLE10|En San Diego, el ICE también ha realizado arrestos en bases militares, cerca de escuelas, en cárceles, fuera de salas judiciales y durante trámites de residencia permanente.
 FUENTE10|La Nacion
-NOTICIA11|Javier Milei y sus medidas, en vivo: “Si no hubiéramos hecho lo que hicimos, la piña que nos...
-DETALLE11|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA11|Noticias del Uscis hoy: un informe revela el estancamiento en el procesamiento de los pedido...
+DETALLE11|Noticias del Uscis hoy: un informe revela demoras en el procesamiento de solicitudes de asilo en EE.UU., con 140.097 casos pendientes y más de 2000 aprobaciones
 FUENTE11|La Nacion
-NOTICIA12|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
-DETALLE12|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22; todos los detalles de la última “mesaza”
+NOTICIA12|¿Cuánto de tus ahorros poner en cripto? La regla para dormir tranquilo
+DETALLE12|Una promesa de 10% mensual es una señal de alerta; cómo elegir una plataforma para comprar criptomonedas, qué cuidados tomar con las claves y qué lugar darles dentro de una cartera
 FUENTE12|La Nacion
-NOTICIA13|Navidad 2026 EN VIVO: clima en Nochebuena, frases y recetas en la cuenta regresiva para Noch...
-DETALLE13|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
+NOTICIA13|Qué regalarle a alguien que tiene todo: 10 ideas originales para Navidad 2026
+DETALLE13|Desde experiencias sin pantalla hasta objetos con memoria propia y pequeños lujos cotidianos
 FUENTE13|La Nacion
-NOTICIA14|Viajó tres meses desde Colombia en moto, soñaba con llegar a Ushuaia y un robo en La Plata f...
-DETALLE14|David Saavedra recorrió cinco países en su Honda XRE 300 antes de ser víctima de motochorros en la capital bonaerense; el viajero ofrece una recompensa para recuperar el vehículo y continuar su ruta al sur
+NOTICIA14|Estrés de fin de año: cómo afrontar las exigencias de diciembre cuando estamos colapsados
+DETALLE14|Ante la acumulación de cansancio y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
 FUENTE14|La Nacion
-NOTICIA15|Ley de Cabotaje: expectativa por una importante reforma que busca reducir los costos logísti...
-DETALLE15|Diputados debatirá este martes el proyecto que propone abrir el transporte marítimo y fluvial a embarcaciones extranjeras; en algunas localidades, los ahorros frente al traslado por camión podrían alcanzar el 85%
+NOTICIA15|Buenos Aires se prepara para 72 horas con lluvias antes de Navidad, según el último pronósti...
+DETALLE15|Las tormentas fuertes llegarán esta noche a la Ciudad y el conurbano; se espera que las precipitaciones seguirán hasta el miércoles 23
 FUENTE15|La Nacion
-NOTICIA16|Coto suspende sus ventas online por un posible ataque informático
-DETALLE16|La cadena de supermercados anuló el acceso a su sitio por “actividades inusuales que podrían afectar la seguridad informática”
+NOTICIA16|Controles ginecológicos después de los 40: qué importancia tienen y por qué conviene evitar ...
+DETALLE16|Jorge Tartaglione explicó por qué este chequeo resulta fundamental para detectar lesiones que todavía no pueden advertirse mediante el tacto; qué información brindan los controles
 FUENTE16|La Nacion
-NOTICIA17|Victoria Tolosa Paz lanzó su candidatura a gobernadora por la provincia de Buenos Aires
-DETALLE17|La diputada nacional dijo que trabajará para construir su postulación desde Peronismo Federal; hace una semana, Juan Grabois también anunció su postulación
+NOTICIA17|Otro gol de Diablito Echeverri para Benfica, que venció a Rio Ave por 5-2 en la Liga de Port...
+DETALLE17|El argentino marcó el cuarto tanto; también fue titular Prestianni
 FUENTE17|La Nacion
-NOTICIA18|Volverán a investigar a los responsables de la feria de La Salada por lavado de dinero
-DETALLE18|La Cámara de Casación anuló el fallo que los había sobreseído; estaban presos y acusados de asociación ilícita y blanqueo, pero fueron liberados
+NOTICIA18|Coronavirus MERS en China: qué dicen los infectólogos argentinos sobre el riesgo de que el v...
+DETALLE18|Los especialistas Ricardo Teijeiro y Hugo Pizzi analizan la alerta de la OMS por los tres contagios en Urumqi y explican por qué el patógeno tiene baja capacidad de transmisión entre humanos
 FUENTE18|La Nacion
-NOTICIA19|Avengers: Doomsday dominó la taquilla argentina con más de un millón de entradas vendidas a ...
-DETALLE19|Duna: Parte 3 se ubicó en un lejano segundo puesto con 82.690 espectadores
+NOTICIA19|Navidad 2026 EN VIVO: clima en Nochebuena, frases y recetas en la cuenta regresiva para Noch...
+DETALLE19|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
 FUENTE19|La Nacion
-NOTICIA20|Omar De Felipe habló tras ser despedido en Talleres y dejó mensajes entre líneas para el pre...
-DETALLE20|En la danza de los técnicos, Eduardo Berizzo fue presentado en Newell’s
+NOTICIA20|Viajó tres meses desde Colombia en moto, soñaba con llegar a Ushuaia y un robo en La Plata f...
+DETALLE20|David Saavedra recorrió cinco países en su Honda XRE 300 antes de ser víctima de motochorros en la capital bonaerense; el viajero ofrece una recompensa para recuperar el vehículo y continuar su ruta al sur
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
