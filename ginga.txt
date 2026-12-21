@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|19 C - Nublado - Viento 19.7 km/h O
-ACTUALIZADO|2026-12-21 02:01:21
+CLIMA|18.9 C - Nublado - Viento 19 km/h O
+ACTUALIZADO|2026-12-21 02:18:43
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Así podrías envejecer de acuerdo a tus hábitos
-DETALLE1|
-FUENTE1|La Nacion
-NOTICIA2|Javier Milei y sus medidas, en vivo: “Hay que tener una personalidad de titanio para hacer l...
-DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|La OTAN se prepara para un 2027 de mayor tensión con Rusia, divisiones internas y desafíos p...
+DETALLE1|Los comandantes militares del bloque transatlántico, integrado por 32 países, prestan especial atención a las fronteras cercanas a Rusia, Bielorrusia y Ucrania, después de un año marcado por incidentes de seguridad y acusaciones contra el Kremlin por una campaña de sabotaje y desestabilización en distintos puntos de...
+FUENTE1|Infobae Mundo
+NOTICIA2|Aceptar lo que sentimos cuando algo duele: la enseñanza de Pilar Sordo para atravesar el mal...
+DETALLE2|En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE2|La Nacion
-NOTICIA3|Crisis política en Malasia: la principal coalición aliada de Anwar Ibrahim retiró su apoyo y...
-DETALLE3|Barisan Nasional confirmó que todos sus ministros y viceministros renunciarán a sus cargos, una decisión que deja al mandatrio con una mayoría parlamentaria ajustada y podría precipitar la convocatoria de elecciones anticipadas
-FUENTE3|Infobae Mundo
-NOTICIA4|La charla entre Messi y Tevez en el vestuario sobre dónde vivirá el rosarino cuando se retire
-DETALLE4|En la previa del partido de despedida del Apache en la Bombonera, las dos estrellas hablaron sobre las fiestas y sus planes a futuro
+NOTICIA3|Así podrías envejecer de acuerdo a tus hábitos
+DETALLE3|
+FUENTE3|La Nacion
+NOTICIA4|Javier Milei y sus medidas, en vivo: “Hay que tener una personalidad de titanio para hacer l...
+DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Expectativa por el veredicto del juicio por la muerte de Diego Maradona, que ya tiene un acu...
-DETALLE5|Mañana, a las 12, los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani darán a conocer su decisión; las defensas de los principales acusados confían en la absolución
-FUENTE5|La Nacion
-NOTICIA6|SpaceX aplaza el lanzamiento de su megacohete por un problema técnico en tierra
-DETALLE6|El vuelo de prueba del megacohete de SpaceX, programado para este domingo, se pospone por un problema en tierra, sin fecha clara de nuevo intento.La compañía busca recuperar ambas etapas del cohete en su próximo lanzamiento, un avance crucial para su desarrollo tecnológico.
-FUENTE6|Clarin
-NOTICIA7|Cada animal cuenta: el proyecto clave para una especie que la caza furtiva y la deforestació...
-DETALLE7|El Plan de Suplementación de Tapires de Jujuy une al gobierno provincial con la Fundación Franz Weber, Rewilding Argentina, el Ecoparque porteño y una reserva privada
+NOTICIA5|Crisis política en Malasia: la principal coalición aliada de Anwar Ibrahim retiró su apoyo y...
+DETALLE5|Barisan Nasional confirmó que todos sus ministros y viceministros renunciarán a sus cargos, una decisión que deja al mandatrio con una mayoría parlamentaria ajustada y podría precipitar la convocatoria de elecciones anticipadas
+FUENTE5|Infobae Mundo
+NOTICIA6|La charla entre Messi y Tevez en el vestuario sobre dónde vivirá el rosarino cuando se retire
+DETALLE6|En la previa del partido de despedida del Apache en la Bombonera, las dos estrellas hablaron sobre las fiestas y sus planes a futuro
+FUENTE6|La Nacion
+NOTICIA7|Expectativa por el veredicto del juicio por la muerte de Diego Maradona, que ya tiene un acu...
+DETALLE7|Mañana, a las 12, los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani darán a conocer su decisión; las defensas de los principales acusados confían en la absolución
 FUENTE7|La Nacion
-NOTICIA8|Con 27 puntos y 12 rebotes, Wembanyama guía victoria 109-96 de Spurs ante Pelicans
-DETALLE8|El conjunto texano se impuso con autoridad en su visita, liderado por una actuación destacada de su joven estrella, quien dominó en ambos tableros.A pesar de un intento de remontada local antes del descanso, la diferencia fue insalvable, marcando otra derrota para el equipo anfitrión.
+NOTICIA8|SpaceX aplaza el lanzamiento de su megacohete por un problema técnico en tierra
+DETALLE8|El vuelo de prueba del megacohete de SpaceX, programado para este domingo, se pospone por un problema en tierra, sin fecha clara de nuevo intento.La compañía busca recuperar ambas etapas del cohete en su próximo lanzamiento, un avance crucial para su desarrollo tecnológico.
 FUENTE8|Clarin
-NOTICIA9|Familiares, amigos y colegas despidieron a Luis Landriscina en la sede del Automóvil Club Ar...
-DETALLE9|El gran humorista y maestro de la palabra murió ayer, en el día de su cumpleaños 91
+NOTICIA9|Cada animal cuenta: el proyecto clave para una especie que la caza furtiva y la deforestació...
+DETALLE9|El Plan de Suplementación de Tapires de Jujuy une al gobierno provincial con la Fundación Franz Weber, Rewilding Argentina, el Ecoparque porteño y una reserva privada
 FUENTE9|La Nacion
-NOTICIA10|Argentina ya tiene diez pueblos reconocidos como joyas de turismo alternativo
-DETALLE10|Podría sumar dos más: uno en Córdoba y otro en Misiones que se encuentran bajo mentoría internacional de Naciones Unidas.
-FUENTE10|La Nacion
-NOTICIA11|Shai Gilgeous-Alexander anota 34 en triunfo 120-110 del Thunder ante Hawks
-DETALLE11|El conjunto visitante se impuso 120-110 con una destacada actuación de su base, quien sumó 34 puntos, y un novato que logró su mejor marca del año.El equipo local igualó el marcador en el segundo cuarto, pero no pudo contener el embate final del rival, que selló su victoria con una racha decisiva.
-FUENTE11|Clarin
-NOTICIA12|Fentanilo: falta ir al fondo de la trama mortal
-DETALLE12|Más allá de la condena penal por las muertes, urge saber quiénes hicieron posible que se continuara operando a pesar de conocer los riesgos
+NOTICIA10|Con 27 puntos y 12 rebotes, Wembanyama guía victoria 109-96 de Spurs ante Pelicans
+DETALLE10|El conjunto texano se impuso con autoridad en su visita, liderado por una actuación destacada de su joven estrella, quien dominó en ambos tableros.A pesar de un intento de remontada local antes del descanso, la diferencia fue insalvable, marcando otra derrota para el equipo anfitrión.
+FUENTE10|Clarin
+NOTICIA11|Familiares, amigos y colegas despidieron a Luis Landriscina en la sede del Automóvil Club Ar...
+DETALLE11|El gran humorista y maestro de la palabra murió ayer, en el día de su cumpleaños 91
+FUENTE11|La Nacion
+NOTICIA12|Argentina ya tiene diez pueblos reconocidos como joyas de turismo alternativo
+DETALLE12|Podría sumar dos más: uno en Córdoba y otro en Misiones que se encuentran bajo mentoría internacional de Naciones Unidas.
 FUENTE12|La Nacion
-NOTICIA13|"Estamos abortando": por una fuga, SpaceX tuvo que suspender su histórica misión de recupera...
-DETALLE13|La compañía de Elon Musk dijo que hubo una falla en el sistema de propelentes en tierra.La nave buscará recobrar las dos partes de su megacohete. Habrá un nuevo intento de lanzamiento.
+NOTICIA13|Shai Gilgeous-Alexander anota 34 en triunfo 120-110 del Thunder ante Hawks
+DETALLE13|El conjunto visitante se impuso 120-110 con una destacada actuación de su base, quien sumó 34 puntos, y un novato que logró su mejor marca del año.El equipo local igualó el marcador en el segundo cuarto, pero no pudo contener el embate final del rival, que selló su victoria con una racha decisiva.
 FUENTE13|Clarin
-NOTICIA14|La historia detrás de estas casas circulares que enamoran a quienes visitan las costas itali...
-DETALLE14|Estas construcciones, conocidas como trulli representan uno de los sistemas de edificación en piedra seca más sofisticados y persistentes del Mediterráneo.
+NOTICIA14|Fentanilo: falta ir al fondo de la trama mortal
+DETALLE14|Más allá de la condena penal por las muertes, urge saber quiénes hicieron posible que se continuara operando a pesar de conocer los riesgos
 FUENTE14|La Nacion
-NOTICIA15|Cartas de lectores: ¿Iguales?, Papá Noel, defraudada
-DETALLE15|
-FUENTE15|La Nacion
-NOTICIA16|Docencia con impacto
-DETALLE16|
+NOTICIA15|"Estamos abortando": por una fuga, SpaceX tuvo que suspender su histórica misión de recupera...
+DETALLE15|La compañía de Elon Musk dijo que hubo una falla en el sistema de propelentes en tierra.La nave buscará recobrar las dos partes de su megacohete. Habrá un nuevo intento de lanzamiento.
+FUENTE15|Clarin
+NOTICIA16|La historia detrás de estas casas circulares que enamoran a quienes visitan las costas itali...
+DETALLE16|Estas construcciones, conocidas como trulli representan uno de los sistemas de edificación en piedra seca más sofisticados y persistentes del Mediterráneo.
 FUENTE16|La Nacion
-NOTICIA17|Una panadería de más 60 años sigue horneando recetas alemanas en un rincón de Florida
-DETALLE17|Los Vom Brocke mantienen vigente una de las más tradicionales panaderías de zona norte; en época de Fiestas se luce su stollen
+NOTICIA17|Cartas de lectores: ¿Iguales?, Papá Noel, defraudada
+DETALLE17|
 FUENTE17|La Nacion
-NOTICIA18|Solo en Off Mario Firmenich y una presentación fantasma de su libro sobre la militancia
-DETALLE18|Michetti, entre Lacunza y Milei; el Presidente, entre luces bajas y autógrafos en Boca Ratón; nadie se quiso perder la despedida de Mirtha Legrand
+NOTICIA18|Docencia con impacto
+DETALLE18|
 FUENTE18|La Nacion
-NOTICIA19|La CGT cierra el año con un mini paro de cuatro horas y la promesa del Gobierno de abrir un ...
-DETALLE19|Sin poder ni consenso para activar una huelga general, la central obrera busca frenar la actividad entre las 10 y las 14; se espera que la protesta tenga poco impacto; Pettovello citó a los sindicalistas para el 29 de diciembre
+NOTICIA19|Una panadería de más 60 años sigue horneando recetas alemanas en un rincón de Florida
+DETALLE19|Los Vom Brocke mantienen vigente una de las más tradicionales panaderías de zona norte; en época de Fiestas se luce su stollen
 FUENTE19|La Nacion
-NOTICIA20|Estados Unidos atacó una supuesta embarcación narco y mató a cuatro personas en el Caribe
-DETALLE20|El bombardeo norteamericano destruyó el barco en cuestión de segundos.Se estima que la campaña de Washington contra el narcotráfico lleva cerca de 260 muertos.
-FUENTE20|Clarin
+NOTICIA20|Solo en Off Mario Firmenich y una presentación fantasma de su libro sobre la militancia
+DETALLE20|Michetti, entre Lacunza y Milei; el Presidente, entre luces bajas y autógrafos en Boca Ratón; nadie se quiso perder la despedida de Mirtha Legrand
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
