@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24.1 C - Parcialmente nublado - Viento 11.9 km/h O
-ACTUALIZADO|2026-12-20 21:01:19
+CLIMA|22 C - Nublado - Viento 17.5 km/h NO
+ACTUALIZADO|2026-12-20 22:01:13
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La despedida de Carlos Tevez, en vivo: el minuto a minuto en la Bombonera
-DETALLE1|El exfutbolista vivirá su homenaje en el club que lo formó y fue ídolo
+NOTICIA1|Qué números salieron en el Quini 6 de Navidad que repartió 3 millones de dólares
+DETALLE1|El suculento premio será pagado en pesos, de acuerdo al cambio vendedor de Banco Nación; cuáles fueron los números de la suerte
 FUENTE1|La Nacion
-NOTICIA2|Una fuga de combustible obligó a SpaceX a cancelar el lanzamiento de Starship, el cohete más...
-DETALLE2|El desperfecto en la plataforma de Texas interrumpió la cuenta regresiva cuando el vehículo tenía cargada la mitad de su capacidad; Elon Musk espera realizar un nuevo intento el lunes
+NOTICIA2|La jugada de Talleres de Córdoba: echó a De Felippe para que vuelva Kudelka y contrató a Pavón
+DETALLE2|En medio de una “reestructuración deportiva”, el club cordobés también resolvió la llegada de Mariano Andújar como mánager; el delantero firmó un contrato por tres años
 FUENTE2|La Nacion
-NOTICIA3|Las perlitas del partido de despedida de Carlos Tevez: del golpe de Sorin al error en el anu...
-DETALLE3|Ambos episodios, cargados de humor, ocurrieron durante el ingreso de las figuras que participarán del amistoso, que enfrentará a dos equipos: Boca Juniors y Los Apaches
+NOTICIA3|La despedida de Carlos Tevez, en vivo: el minuto a minuto en la Bombonera
+DETALLE3|El exfutbolista vivirá su homenaje en el club que lo formó y fue ídolo
 FUENTE3|La Nacion
-NOTICIA4|Hay alerta naranja y amarilla por tormentas y calor extremo para este lunes 21 de diciembre:...
-DETALLE4|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires la máxima será de 33 °C
+NOTICIA4|Pinamar prohíbe instalar gazebos en ciertos sectores de playa: qué establece la ordenanza ap...
+DETALLE4|El Concejo Deliberante aprobó la restricción para la disposición de toldos estructurales portátiles frente a balnearios concesionados; regirá desde este verano
 FUENTE4|La Nacion
-NOTICIA5|La divertida aparición de Colapinto antes de la despedida de Tevez: “Yo soy bastante patadur...
-DETALLE5|El piloto dijo que es “una vergüenza” que participe en el partido y celebró la presencia de Lionel Messi en la Bombonera
+NOTICIA5|Por un problema de salud de uno de los jueces, postergan una semana el veredicto del juicio ...
+DETALLE5|El fallo en el proceso que enfrenta Felicitas Alvite por haber causado la muerte del motociclista Rubén Armand se conocerá el 28 de diciembre
 FUENTE5|La Nacion
-NOTICIA6|Los hutíes reivindicaron nuevos ataques contra dos puertos y el principal oleoducto de Arabi...
-DETALLE6|La milicia yemení apuntó contra una estación de bombeo del oleoducto Este-Oeste, la ruta por la que Riad exporta su crudo al mar Rojo desde el bloqueo del estrecho de Ormuz
-FUENTE6|Infobae Mundo
-NOTICIA7|Leo Messi, en la despedida de Tevez: “Mi viejo también quería eso, que estuviera dentro de u...
-DETALLE7|El excapitán de la selección argentina recordó a su padre, Jorge, y contó cómo el acompañamiento de su familia y del cuerpo técnico de Lionel Scaloni lo ayudó a atravesar uno de los momentos más difíciles de su vida
+NOTICIA6|Caputo confirmó que China le giró US$1800 millones del swap y que va a recomprar deuda
+DETALLE6|El Gobierno pidió US$5000 millones y el primer giro llegó el viernes; por otro lado, la recompra se haría con asistencia del Tesoro de Estados Unidos; el ministro advirtió que así harán frente a una eventual “incertidumbre”
+FUENTE6|La Nacion
+NOTICIA7|Las perlitas del partido de despedida de Carlos Tevez: del golpe de Sorin al error en el anu...
+DETALLE7|Ambos episodios, cargados de humor, ocurrieron durante el ingreso de las figuras que participarán del amistoso, que enfrentará a dos equipos: Boca Juniors y Los Apaches
 FUENTE7|La Nacion
-NOTICIA8|Arsenal derrotó a Camioneros por penales y logró el segundo ascenso a la Primera Nacional
-DETALLE8|Los del Viaducto habían descendido la temporada pasada, pero de inmediato pudieron regresar a la segunda categoría del fútbol argentino
+NOTICIA8|El Parque le ganó a San Patricio y se consagró campeón del Campeonato Abierto de pato
+DETALLE8|Liderado por el experimentado Martín Lemme, el conjunto de Intendente Alvear se impuso por 16-12
 FUENTE8|La Nacion
-NOTICIA9|Juicio por la muerte de Maradona: expectativa por el veredicto del juicio, que ya tiene un a...
-DETALLE9|El martes próximo, a las 12, los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani darán a conocer su decisión; las defensas de los principales acusados confían en la absolución
+NOTICIA9|Presupuesto 2027: el Gobierno concedió $2,6 billones a aliados y gobernadores a cambio suspe...
+DETALLE9|La suba del gasto no alterará el resultado superavitario estimado para el año próximo; habrá más recursos para universidades, discapacidad y exenciones impositivas
 FUENTE9|La Nacion
-NOTICIA10|Faustino Oro sigue invicto en el torneo Szmetan-Giardelli y está cerca de un récord
-DETALLE10|A los 13 años, el argentino estable nuevos parámetros en la disciplina
+NOTICIA10|En “Adiós Apache”, la Bombonera explotó en la bienvenida a Martín Palermo, que tuvo una emoc...
+DETALLE10|El Titán recibió el amor incondicional de la gente de Boca
 FUENTE10|La Nacion
-NOTICIA11|La ciudad de California que busca prohibir operativos de ICE en propiedades municipales y am...
-DETALLE11|Nithya Raman propone ampliar la prohibición de operativos del ICE en Los Ángeles y más fondos para defensa legal. Qué rige hoy y qué falta definir.
+NOTICIA11|La divertida aparición de Colapinto antes de la despedida de Tevez: “Yo soy bastante patadur...
+DETALLE11|El piloto dijo que es “una vergüenza” que participe en el partido y celebró la presencia de Lionel Messi en la Bombonera
 FUENTE11|La Nacion
-NOTICIA12|Las otras PASO que pueden ser claves y el contraste económico que más preocupa
-DETALLE12|La anulación de las primarias nacionales traslada el centro de la disputa electoral al territorio bonaerense, donde el peronismo evalúa definir sus liderazgos.El nivel de inversión extranjera directa, contrasta con los compromisos de inversión del RIGI y, a su vez, con el salto en el desempleo.
-FUENTE12|Clarin
-NOTICIA13|Joseph Pilates y su explicación de por qué los malos hábitos pueden dañar nuestra salud
-DETALLE13|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+NOTICIA12|Tras un exitoso plan: una provincia cubrirá casi un millón de hectáreas de cultivos con un s...
+DETALLE12|Se trata del segundo año de un multirriesgo de Córdoba contra diversas adversidades climáticas
+FUENTE12|La Nacion
+NOTICIA13|A metros del Lago Buenos Aires: prueban el futuro del maíz en cuatro localidades estratégica...
+DETALLE13|El gobierno de Santa Cruz sembró híbridos franceses de ciclo extremadamente corto
 FUENTE13|La Nacion
-NOTICIA14|Un leal a Lula asumirá en la cancillería con el desafío de encauzar el vínculo con Trump y M...
-DETALLE14|El presidente brasileño designó a Audo Faleiro, un diplomático de estrecha confianza política, para conducir Itamaraty desde enero
+NOTICIA14|Millones de dólares en riesgo: una iniciativa en Europa sobre biocombustibles dejaría a la A...
+DETALLE14|En ese bloque se puso a consideración un borrador con fuertes exigencias que impedirían, según los exportadores, la comercialización de cultivos con destino a la aviación sostenible; también incluye obligaciones para el biodiésel de soja
 FUENTE14|La Nacion
-NOTICIA15|El Senado de EEUU prohíbe el sexo con empleados tras un periodo marcado por escándalos
-DETALLE15|El Senado de EE.UU. prohíbe a sus miembros relaciones con empleados tras escándalos de abuso, en una medida respaldada por ambos partidos.La nueva norma surge tras renuncias de congresistas por acoso, reflejando un esfuerzo por separar lo profesional de lo personal en el Congreso.
-FUENTE15|Clarin
-NOTICIA16|Israel advirtió a la Junta de Paz que intervendrá militarmente contra Hamas si el grupo terr...
-DETALLE16|El ultimátum fue transmitido por el ministro de Defensa, Avigdor Liberman, a los principales representantes del organismo, encargado de supervisar la implementación del plan de Donald Trump para la administración y reconstrucción de Gaza
-FUENTE16|Infobae Mundo
-NOTICIA17|León XIV celebró la liberación de presos en la isla, pero crecen los reclamos por los deteni...
-DETALLE17|Durante el Ángelus, el Papa valoró el indulto de 709 personas anunciado por el gobierno de Miguel Díaz-Canel y pidió que otros países sigan el ejemplo
+NOTICIA15|Un leal a Lula asumirá en la cancillería con el desafío de encauzar el vínculo con Trump y M...
+DETALLE15|El presidente brasileño designó a Audo Faleiro, un diplomático de estrecha confianza política, para conducir Itamaraty desde enero
+FUENTE15|La Nacion
+NOTICIA16|Jefe del DHS: “Si Texas dejara de cooperar con el ICE y se convirtiera en un estado santuari...
+DETALLE16|La cooperación con ICE en Texas depende de leyes estatales vigentes. Qué dijo el DHS, qué cambió en Houston y qué puede variar cuando Hinojosa asuma.
+FUENTE16|La Nacion
+NOTICIA17|Gabriel Rolón y por qué nos cuesta valorar lo que tenemos
+DETALLE17|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
 FUENTE17|La Nacion
-NOTICIA18|Lionel Messi, a corazón abierto en la despedida de Carlos Tevez: la intimidad de su último M...
-DETALLE18|El rosarino llegó a la Bombonera acompañado por Leandro Paredes y Cristian Kily González, un día después del casamiento de Rodrigo De Paul y Tini Stoessel. Habló del difícil momento familiar que atravesó durante la Copa del Mundo y contó cómo lo convenció el Apache para participar de su homenaje.
-FUENTE18|Clarin
-NOTICIA19|Martín Quiroz, abogado de inmigración, sobre el nuevo requisito del Uscis: “Hay que manejar ...
-DETALLE19|Nuevo requisito del Uscis: el abogado Martín Quiroz explica qué deben saber los inmigrantes sobre sus redes sociales y los contenidos vinculados con ideologías políticas
-FUENTE19|La Nacion
-NOTICIA20|Atlético Madrid ganó 2-0 pese a no tener a Julián Alvarez y Real Madrid goleó 3-0 por Mbappé...
-DETALLE20|En Vigo, los de Simeone se impusieron por aportes de sus defensores; el Merengue jugó incómodo en Galicia, pero lo resolvió fácil
+NOTICIA18|Qué enseña El Principito sobre el manejo de las emociones
+DETALLE18|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+FUENTE18|La Nacion
+NOTICIA19|Virginia podría tener algunas de las facturas de electricidad más elevadas del país: qué señ...
+DETALLE19|Los hogares de Virginia pagan cada vez más por el servicio eléctrico y los últimos aumentos podrían agravar esa tendencia.
+FUENTE19|Clarin
+NOTICIA20|Agenda de TV y streaming del lunes: Chelsea - Aston Villa, la entrega de premios Olimpia y l...
+DETALLE20|La actividad deportiva en el inicio de la semana, disponible a través de las pantallas
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
