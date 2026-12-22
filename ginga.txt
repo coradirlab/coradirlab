@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|13.6 C - Parcialmente nublado - Viento 2.6 km/h SO
-ACTUALIZADO|2026-12-22 00:01:19
+CLIMA|13.5 C - Llovizna - Viento 2.7 km/h SO
+ACTUALIZADO|2026-12-22 00:25:38
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
 DETALLE1|Minutos antes de las 22.30, eltrece dio comienzo al especial con el que la diva marca su retiro de la pantalla
 FUENTE1|La Nacion
-NOTICIA2|Sofía Cairó, la Leona que salió de un humilde club de Moreno para conquistar el mundo
-DETALLE2|Del ascenso del hockey bonaerense al premio que la consagró como la mejor jugadora del planeta: la historia de una Leona que nunca abandonó sus raíces
+NOTICIA2|La emblemática isla de Bariloche que se renovó, recuperó su restaurante y parte de su historia
+DETALLE2|En el corazón del Nahuel Huapi, Isla Victoria recuperó parte de su patrimonio arquitectónico con su restaurante histórico y la puesta en valor de la Casa Anchorena
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: el Presidente recibe a sus legisladores y prepara la ca...
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE3|La Nacion
-NOTICIA4|El DHS, sobre los nuevos operativos del ICE en el norte de Virginia: “Hacemos cumplir las le...
-DETALLE4|Redadas del ICE en Virginia: reportan 40 detenidos en el primer día de operativos. Conoce qué dijo el DHS sobre las acciones de sus agentes migratorios
+NOTICIA3|Bajo una alerta antiaérea casi constante, los ucranianos siguen con sus rutinas pese a los a...
+DETALLE3|En los últimos tres meses, las sirenas antiaéreas sonaron en la capital ucraniana un promedio de más de seis veces al día. Los ataques rusos se intensificaron a lo largo de 2026 y ya no se limitan a las horas de la noche
+FUENTE3|Infobae Mundo
+NOTICIA4|La inquietante tesis de Rosatti
+DETALLE4|La inmoralidad de juzgar a supuestos responsables de la represión de los años 70 y no a los líderes de las organizaciones terroristas es una doble vara que interpela a la sociedad
 FUENTE4|La Nacion
-NOTICIA5|Alerta invernal por la tormenta con ola de frío polar que se acerca a EE.UU. en plena semana...
-DETALLE5|Antes del frío, el Atlántico medio y el Noreste podrían registrar máximas récord el miércoles y el jueves, con pocas posibilidades de Navidad blanca con nieve en EE.UU.
+NOTICIA5|La Constitución Nacional exige una reforma del Consejo de la Magistratura
+DETALLE5|El sistema de selección de jueces creado en 1994 necesita una revisión, porque la decisión política no puede desconocer el mérito
 FUENTE5|La Nacion
-NOTICIA6|Leandro Paredes ganó el Olimpia de Oro en la gran fiesta del deporte argentino
-DETALLE6|El capitán de Boca fue el gran triunfador de una emotiva noche; Riquelme y Chiqui Tapia, con premios especiales
+NOTICIA6|Cartas de lectores: Ejército electoral, perplejidad y desánimo, qué hacer ahora
+DETALLE6|
 FUENTE6|La Nacion
-NOTICIA7|Leandro Paredes, Olimpia de Oro: uno por uno, los ganadores de todos los años
-DETALLE7|La ceremonia se realizó este lunes en Tango Porteño, donde el volante de Boca recibió la distinción en fútbol y fue elegido el mejor deportista del año
+NOTICIA7|Salvajes paros con rehenes
+DETALLE7|
 FUENTE7|La Nacion
-NOTICIA8|Todos los ganadores de los premios Olimpia, terna por terna
-DETALLE8|La gala se desarrolló este lunes en Tango Porteño; Leandro Paredes recibió la distinción de Oro y Lionel de Messi, la de Brillantes; ambos ganaron también la terna en fútbol
+NOTICIA8|Los dogmas de Milei demandan una alternativa
+DETALLE8|Después de tres años de mandato la estabilización macroeconómica sólo fue parcial y los resultados están muy lejos de las expectativas generadas
 FUENTE8|La Nacion
-NOTICIA9|Mirtha Legrand contó en su último programa los detalles desconocidos de su internación
-DETALLE9|Reveló que tuvo una bronquitis “muy fuerte” y que lo que más extrañaba era a su familia; “Estoy espléndida”, señaló
+NOTICIA9|Noche de paz: ángeles y pastores de la Navidad
+DETALLE9|Han existido discrepancias en torno a una frase en particular en la narración sobre el anuncio del nacimiento de Jesús
 FUENTE9|La Nacion
-NOTICIA10|Así fue el mega repaso por la carrera de Mirtha Legrand en su último programa
-DETALLE10|La emblemática conductora cerró su histórica trayectoria con un especial cargado de recuerdos, música en vivo y una reflexión sobre el origen de las mesazas que marcaron la televisión argentina
+NOTICIA10|Milei confirmó que Diego Santilli será candidato a gobernador de la provincia de Buenos Aires
+DETALLE10|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE10|La Nacion
-NOTICIA11|Asumió Berizzo: “Quiero devolver un poco de lo mucho que Newell’s le dio a mi vida”
-DETALLE11|Se formó en el club rojinegro y como futbolista obtuvo tres títulos; reemplaza a Kudelka y promete un equipo ofensivo
+NOTICIA11|Elena Roger y Abel Pintos cantaron “Honrar la vida” y emocionaron a Mirtha Legrand: “Desde e...
+DETALLE11|La Chiqui fue sorprendida por los cantantes y, luego, por una tribuna de amigos famosos que cantó por ella; mirá el video
 FUENTE11|La Nacion
-NOTICIA12|El último programa de Mirtha Legrand: las redes reaccionaron con emotivos mensajes
-DETALLE12|La Chiqui emocionó a más de uno con su última aparición al frente de su histórico ciclo; los usuarios pidieron que continúe
+NOTICIA12|La voluntad argentina
+DETALLE12|Perdura el poder formativo de aquella visionaria literatura clásica del país
 FUENTE12|La Nacion
-NOTICIA13|Quería ser abogado, pero su primer jefe le cambió la vida: así construyó Costco, un gigante ...
-DETALLE13|Jim Sinegal comenzó a trabajar mientras estudiaba y pensaba convertirse en abogado. Un empresario cambió su vocación y marcó su manera de dirigir la compañía.
-FUENTE13|Clarin
-NOTICIA14|Hay alerta naranja y amarilla por tormentas fuertes y calor extremo para este martes 22 de d...
-DETALLE14|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires la máxima será de 31°C
+NOTICIA13|Mitos y verdades sobre los efectos de El Niño durante el verano
+DETALLE13|
+FUENTE13|La Nacion
+NOTICIA14|Las impactantes imágenes del fuerte temporal que azota a las provincias de Buenos Aires, Cór...
+DETALLE14|Las tormentas afectan a distintas localidades del centro del país; el Servicio Meteorológico Nacional emitió alertas por fenómenos severos, con ráfagas que pueden superar los 90 kilómetros por hora y abundantes precipitaciones
 FUENTE14|La Nacion
-NOTICIA15|Insólito. El jurado popular debía decidir si condenaba a un productor cordobés por femicidio...
-DETALLE15|Las altas temperaturas provocaron la caída del servicio de energía en los tribunales de Villa Dolores, en Córdoba; el acusado, Mario Alejandro Abreu, fue llevado a su casa, con custodia; la sentencia será este martes
+NOTICIA15|Las crisis que benefician a Milei
+DETALLE15|El Presidente tiene por el momento tres espejos que funcionan como ventajas competitivas: la comparación con el 2001 de De la Rúa, el 2023 de Alberto Fernández y con sus propios tropiezos de 2025
 FUENTE15|La Nacion
-NOTICIA16|Tiramisú navideño, la versión del clásico postre italiano ideal para la mesa dulce de Navidad
-DETALLE16|La preparación se puede realizar con anticipación y conservar en la heladera hasta el momento de servir; los secretos para conseguir un resultado perfecto; los detalles en la nota
+NOTICIA16|Auguadra participó de gestiones con la DGI para acomodar los papeles de los Báez al final de...
+DETALLE16|El actual jefe de la SIDE viajó a la Patagonia para reunirse con funcionarios tributarios de alto rango en busca de resolver problemas contables del empresario
 FUENTE16|La Nacion
-NOTICIA17|Huevos rellenos: así es la receta de la abuela para hacer en Navidad
-DETALLE17|Prestá atención a la siguiente guía para replicar en tu casa uno de los platos más tradicionales de la mesa navideña argentina; descubrí los detalles
+NOTICIA17|La escuela que creció gracias a los lectores de LA NACION ya tiene sus primeros egresados
+DETALLE17|
 FUENTE17|La Nacion
-NOTICIA18|El enigmático mensaje de Martín Migueles a Wanda Nara que alimentó rumores de casamiento
-DETALLE18|El empresario dedicó palabras afectuosas a la conductora tras su festejo en el Palacio Sans Souci; el evento disparó versiones sobre un posible compromiso matrimonial; descubrí los detalles
+NOTICIA18|La desopilante anécdota de Susana Giménez sobre su perro Jazmín en la despedida de Mirtha Le...
+DETALLE18|La diva de la televisión argentina recordó a su histórica mascota en la última mesa de la conductora de 99 años; compartió detalles insólitos sobre el origen de su nombre y el vínculo que los unió durante años
 FUENTE18|La Nacion
-NOTICIA19|Paulo Londra se casó con Martina Quetglas en Córdoba: las fotos y los detalles de una boda s...
-DETALLE19|El cantante compartió en sus redes sociales diferentes videos e imágenes de la celebración con la que selló su relación de cuatro años; descubrí los detalles
+NOTICIA19|(Casi) todos los caminos conducen a Pekín
+DETALLE19|Mientras la mayoría de los países intenta abrir el juego y diversificar sus socios, la Argentina redobla la apuesta por un alineamiento automático con Washington
 FUENTE19|La Nacion
-NOTICIA20|El impactante vestido que lució la mamá de Rodrigo De Paul para el casamiento de su hijo con...
-DETALLE20|La mujer lució un diseño de Claudio Cosano, quien más tarde compartió el boceto de la pieza; según trascendió, el vínculo entre ambos habría sido propiciado por Celia Cuccittini, madre de Lionel Messi; descubrí los detalles
+NOTICIA20|Stellantis frenará la producción en nueve plantas de América del Norte ante la acumulación d...
+DETALLE20|El grupo automotor programó interrupciones de hasta ocho semanas para el primer trimestre de 2027; sus acciones tocaron mínimos históricos y crecen las dudas sobre el plan de recuperación impulsado por Antonio Filosa
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
