@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24.5 C - Despejado - Viento 23.6 km/h NO
-ACTUALIZADO|2026-12-22 19:15:33
+CLIMA|24.1 C - Mayormente despejado - Viento 25 km/h NO
+ACTUALIZADO|2026-12-22 19:53:06
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La confianza del consumidor subió en diciembre un 4,8%, potenciada por los hogares de ingres...
-DETALLE1|El índice que elabora la Universidad Torcuato Di Tella aumentó en relación a noviembre, pero retrocedió un 5,70% a nivel interanual
+NOTICIA1|Operativo León: Ponzio pasó de entrenador interino a firmar un contrato por dos temporadas e...
+DETALLE1|Los dos títulos y la conexión con el plantel y la gente definieron la continuidad del joven conductor; el nuevo cuerpo técnico y otros anuncios
 FUENTE1|La Nacion
-NOTICIA2|La Corte dejó firme el sobreseimiento de Domingo Cavallo por la venta del predio a la Socied...
-DETALLE2|El máximo tribunal rechazó una queja del fiscal Raúl Pleé contra el fallo que había anulado las condenas por el paso del tiempo; no se pronunció sobre Carlos Menem porque la acción se extinguió con su muerte
+NOTICIA2|El temporal con granizo ya dejó hasta 24.000 hectáreas afectadas en la principal zona agrícola
+DETALLE2|Hay productores que deberán volver a sembrar y preocupa el impacto sobre el trigo pendiente de cosechar
 FUENTE2|La Nacion
-NOTICIA3|Eisenkot se reúne por primera vez con Trump para abrir una nueva etapa en la relación entre ...
-DETALLE3|El flamante primer ministro israelí mantendrá un encuentro con el presidente estadounidense en Mar-a-Lago y adelantó que Irán será el principal tema de la agenda, junto con la seguridad regional, la situación en Gaza y los vínculos con los países vecinos
-FUENTE3|Infobae Mundo
-NOTICIA4|Los Tipitos, de tocar en la calle a llenar teatros: una historia que siguen escribiendo
-DETALLE4|De las rondas callejeras en Villa Gesell y Mar del Plata a la calle Corrientes, la banda recorrió un extenso camino, plagó de clásicos su repertorio y sigue mirando el horizonte
+NOTICIA3|Cadena nacional de Javier Milei hoy, EN VIVO: habla el Presidente, en un día clave de sesión...
+DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE3|La Nacion
+NOTICIA4|YPF, Shell, Pluspetrol y la petrolera de Neuquen presentaron un RIGI por US$23.068 millones ...
+DETALLE4|El proyecto comprende las áreas La Escalonada y Rincón de la Ceniza y prevé exportaciones por más de US$52.000 millones; es la tercera iniciativa de un plan de inversiones por US$44.000 millones
 FUENTE4|La Nacion
-NOTICIA5|Hubo varios momentos de descontrol en Diputados, con Milei y su hermana en uno de los palcos
-DETALLE5|Los legisladores de UP pidieron que dos hombres se retiraran del recinto tras burlarse de una exposición de Jimena López que hablaba de “violación” de peronistas
-FUENTE5|La Nacion
-NOTICIA6|Cadena nacional de Javier Milei hoy, EN VIVO: habla el Presidente, en un día clave de sesión...
-DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA5|Los ataques rusos paralizan los puentes de Zaporizhzhia y dividen a la ciudad
+DETALLE5|Los residentes relatan jornadas marcadas por sirenas constantes y desplazamientos que pueden extenderse hasta cinco horas por la destrucción de los cruces sobre el río Dniéper
+FUENTE5|Infobae Mundo
+NOTICIA6|Incautaron un avión proveniente de Bolivia con 450 kilos de cocaína: hay cinco detenidos
+DETALLE6|El operativo se realizó en la localidad de Piquillín, 40 kilómetros al este de la ciudad de Córdoba
 FUENTE6|La Nacion
-NOTICIA7|Operativo León: Ponzio pasó de entrenador interino a firmar un contrato por dos temporadas e...
-DETALLE7|Los dos títulos y la conexión con el plantel y la gente definieron la continuidad del joven conductor; el nuevo cuerpo técnico y otros anuncios
+NOTICIA7|Neymar renovó con Santos: de evitar el descenso a soñar con volver a conquistar la Copa Libe...
+DETALLE7|El brasileño extendió su vínculo hasta diciembre de 2027; el impacto de su regreso al club que lo formó y el desafío que afrontará a los 35 años
 FUENTE7|La Nacion
-NOTICIA8|Estados Unidos inutilizó un carguero en el golfo de Omán tras un nuevo intento de evadir el ...
-DETALLE8|El M/V Ken G, registrado en Panamá, perdió su capacidad de navegación tras recibir un impacto de precisión en la popa. El CENTCOM confirmó que sus tripulantes resultaron ilesos
-FUENTE8|Infobae Mundo
-NOTICIA9|Escapó de la guerra en Ucrania, vive en Lisboa y cruzó el Atlántico para fotografiar a Tevez...
-DETALLE9|Alina Kvitka estuvo acreditada en el partido de despedida del Apache; “Ver a personas de todas las edades unidas por el mismo amor por el fútbol me resultó conmovedor”, sostuvo a LA NACION
+NOTICIA8|Allanan el estudio de Flavio Bolsonaro en Brasilia por la causa de lavado que precipitó su f...
+DETALLE8|El operativo, bautizado Aposta Fugaz (“Apuesta fugaz”), fue autorizado por el juez Alexandre de Moraes y afectó también a un abogado cercano al senador
+FUENTE8|La Nacion
+NOTICIA9|Revés: la Justicia declaró inconstitucionales cinco resoluciones del Senasa sobre la importa...
+DETALLE9|La Cámara Federal de La Plata hizo lugar al amparo de un laboratorio argentino y cuestionó la falta de respaldo técnico del régimen de autorización por equivalencia, que incluye a las vacunas contra la fiebre aftosa; la empresa pedirá una cautelar para impedir que continúe su aplicación
 FUENTE9|La Nacion
-NOTICIA10|Créditos hipotecarios UVA: el fallo de la Corte preocupa pese a la baja morosidad
-DETALLE10|El fallo de la Corte Suprema de este martes encendió las alertas en el sector financiero; cómo podría afectar al mercado actual
+NOTICIA10|Para los jueces, “una atención oportuna y coordinada” podría haber evitado la muerte de Mara...
+DETALLE10|En los fundamentos de su fallo afirmaron que la esperable intervención de cada profesional ante los signos de deterioro de la salud del paciente marcó la línea divisoria entre la actuación dolosa y la culposa
 FUENTE10|La Nacion
-NOTICIA11|Milei grabó la cadena nacional de fin de año en la Casa Rosada: los detalles y los ausentes
-DETALLE11|El Presidente anticipó que su mensaje, de 16 minutos, será “un informe de 2026”, un año que calificó como “muy duro”; lo acompaña el Gabinete completo
+NOTICIA11|Murió Alberto Poletti: un arquero fantástico, un guapo que jamás tembló en ningún estadio
+DETALLE11|Histórico de Estudiantes de la Plata, brilló durante el ciclo de Osvaldo Zubeldía en los años sesenta
 FUENTE11|La Nacion
-NOTICIA12|Formalizaron la acusación contra Manuel Adorni por evasión
-DETALLE12|La fiscal Gabriela Ruiz Morales imputó también a su esposa, Bettina Angeletti, y pidió que ARCA determine la deuda tributaria de ambos
+NOTICIA12|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
+DETALLE12|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
 FUENTE12|La Nacion
-NOTICIA13|El permiso de trabajo EAD ya no es automático para los inmigrantes y el Uscis aplica una reg...
-DETALLE13|Las renovaciones presentadas desde el 30 de octubre de 2025 ya no prolongan la validez del permiso mientras se tramitan; la regla final rige desde octubre de 2026.
+NOTICIA13|Alerta amarilla por tormentas en el AMBA para la noche del martes 22 de diciembre: los horar...
+DETALLE13|El SMN prevé tormentas fuertes en la Ciudad y el conurbano desde las 21 h. hasta las 3 h.; Zárate y Campana quedaron en naranja en la misma franja
 FUENTE13|La Nacion
-NOTICIA14|El Congreso prorrogó por cinco años los beneficios fiscales para la industria automotriz
-DETALLE14|El Presupuesto 2027 contempla la extensión de los regímenes de promoción de inversiones y de integración de autopartes nacionales, dos herramientas destinadas a fortalecer la producción local
+NOTICIA14|Ángel de Brito reveló la condición que Javier Milei le habría puesto a Pedro Rosemblat para ...
+DETALLE14|El Presidente exige un debate exclusivo sobre política y economía durante el encuentro en la Casa Rosada; el periodista Ángel de Brito confirmó el acuerdo tras consultar a fuentes oficiales
 FUENTE14|La Nacion
-NOTICIA15|El insólito “sorteo” del fútbol argentino: micrófonos abiertos, dirigentes confundidos y una...
-DETALLE15|Con Claudio Tapia a la cabeza, se presentó el fixture de la Liga Profesional 2027, en una reunión que por momentos rozó lo bizarro
+NOTICIA15|La confianza del consumidor subió en diciembre un 4,8%, potenciada por los hogares de ingres...
+DETALLE15|El índice que elabora la Universidad Torcuato Di Tella aumentó en relación a noviembre, pero retrocedió un 5,70% a nivel interanual
 FUENTE15|La Nacion
-NOTICIA16|El temporal con granizo ya dejó hasta 24.000 hectáreas afectadas en la principal zona agrícola
-DETALLE16|Hay productores que deberán volver a sembrar y preocupa el impacto sobre el trigo pendiente de cosechar
+NOTICIA16|La Corte dejó firme el sobreseimiento de Domingo Cavallo por la venta del predio a la Socied...
+DETALLE16|El máximo tribunal rechazó una queja del fiscal Raúl Pleé contra el fallo que había anulado las condenas por el paso del tiempo; no se pronunció sobre Carlos Menem porque la acción se extinguió con su muerte
 FUENTE16|La Nacion
-NOTICIA17|La Justicia condenó a los seis acusados de la muerte de Diego Armando Maradona
-DETALLE17|El Tribunal Oral en lo Criminal (TOC) N° 7 de San Isidro dio a conocer el veredicto del juicio por el fallecimiento del astro mundial del fútbol
-FUENTE17|La Nacion
-NOTICIA18|Impactante alud en Perú: hay al menos 23 muertos y 120 heridos
-DETALLE18|El deslizamiento de lodo y piedras sepultó y arrastró vehículos que se encontraban en la vía Interoceánica a un río
+NOTICIA17|Eisenkot se reúne por primera vez con Trump para abrir una nueva etapa en la relación entre ...
+DETALLE17|El flamante primer ministro israelí mantendrá un encuentro con el presidente estadounidense en Mar-a-Lago y adelantó que Irán será el principal tema de la agenda, junto con la seguridad regional, la situación en Gaza y los vínculos con los países vecinos
+FUENTE17|Infobae Mundo
+NOTICIA18|Los Tipitos, de tocar en la calle a llenar teatros: una historia que siguen escribiendo
+DETALLE18|De las rondas callejeras en Villa Gesell y Mar del Plata a la calle Corrientes, la banda recorrió un extenso camino, plagó de clásicos su repertorio y sigue mirando el horizonte
 FUENTE18|La Nacion
-NOTICIA19|Las fotos subidas de tono de Zaira Nara desde Río de Janeiro: “48 horas nunca son suficientes”
-DETALLE19|Tras la ausencia en el cumpleaños número de 40 de Wanda, la modelo compartió una serie de imágenes y los detalles de un evento que terminó junto a Katy Perry
+NOTICIA19|Momentos de descontrol en Diputados, con Milei y su hermana en uno de los palcos
+DETALLE19|Hubo escenas de tensión, gritos y el desalojo de un militante de Martín Menem del recinto
 FUENTE19|La Nacion
-NOTICIA20|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
-DETALLE20|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
-FUENTE20|La Nacion
+NOTICIA20|Estados Unidos inutilizó un carguero en el golfo de Omán tras un nuevo intento de evadir el ...
+DETALLE20|El M/V Ken G, registrado en Panamá, perdió su capacidad de navegación tras recibir un impacto de precisión en la popa. El CENTCOM confirmó que sus tripulantes resultaron ilesos
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
