@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|18 C - Parcialmente nublado - Viento 9.1 km/h N
-ACTUALIZADO|2026-12-22 08:56:18
+CLIMA|18.6 C - Parcialmente nublado - Viento 9.9 km/h N
+ACTUALIZADO|2026-12-22 09:01:20
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Ruta 5 fatal: un joven falleció tras chocar de frente contra un camión a la altura de la ciu...
+NOTICIA1|Choque en la ruta 5: un joven de 19 años falleció tras impactar de frente contra un camión
 DETALLE1|La víctima tenía 19 años y jugaba al fútbol en un club local; se mantiene el reclamo para que esa vía se vuelva una autopista
 FUENTE1|La Nacion
-NOTICIA2|“Supercelda destructiva”: vientos de hasta 120 kilómetros arrasaron con localidades en el su...
-DETALLE2|Monte Maíz, Isla Verde, Corral de Bustos y Arias registraron caída de árboles y daños en galpones, sin víctimas, mientras la inestabilidad seguirá hasta el jueves
+NOTICIA2|El plan de Nithya Raman para frenar al ICE y reducir los operativos migratorios en Los Ángeles
+DETALLE2|Plan de Nithya Raman contra el ICE: las seis medidas sobre policía, datos, propiedades y defensa legal en Los Angeles, y qué límites enfrenta la ciudad.
 FUENTE2|La Nacion
-NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE3|La divisa oficial cerró a $1655 en el Banco Nación, mientras que el dólar blue se ubicó en los $1705 para la misma operación
+NOTICIA3|Sesión en el Senado y Diputados, EN VIVO: presupuesto 2027, súper RIGI y acuerdo con EE.UU. ...
+DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Alerta invernal por la tormenta con ola de frío polar que se acerca a EE.UU. en plena semana...
-DETALLE4|Antes del frío, el Atlántico medio y el Noreste podrían registrar máximas récord el miércoles y el jueves, con pocas posibilidades de Navidad blanca con nieve en EE.UU.
+NOTICIA4|Juicio por la muerte de Maradona EN VIVO: se conoce la sentencia en el Tribunal de San Isidr...
+DETALLE4|Los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani darán a conocer al mediodía su decisión; las defensas de los principales acusados confían en la absolución
 FUENTE4|La Nacion
-NOTICIA5|Hospitalizaron a Jimmy Lai, el magnate de la prensa prodemocracia de Hong Kong condenado a 2...
-DETALLE5|El fundador del ya desaparecido periódico Apple Daily, fue ingresado en el Hospital Queen Mary. Fue condenado en febrero por connivencia con fuerzas extranjeras y publicación de material sedicioso, bajo la norma que China impuso al territorio en 2020. Reporteros Sin Fronteras habla de un “rápido deterioro” y de “ser...
-FUENTE5|Infobae Mundo
-NOTICIA6|Tom Homan, sobre las redadas del ICE: “En los próximos dos años, seguimos haciendo operacion...
-DETALLE6|Tom Homan anunció que continuarán los operativos del ICE a gran escala en ciudades santuario y cuestionó las restricciones de acceso a cárceles locales
+NOTICIA5|Súper Niño: la ONU estima hasta cuándo seguirá el fenómeno y el mes de su pico máximo
+DETALLE5|También se advirtió sobre temperaturas récord para 2027; estimó en un 80% la probabilidad de que persista hasta el período marzo-mayo
+FUENTE5|La Nacion
+NOTICIA6|Navidad 2026 EN VIVO: ¿llueve en Nochebuena? y todo lo que hay que saber para el 24 de dicie...
+DETALLE6|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
 FUENTE6|La Nacion
-NOTICIA7|PNC de Anses: cuál es el monto de las Pensiones No Contributivas en enero de 2027
-DETALLE7|Las pensiones aumentan un 1,52%; cuáles son las cifras con el bono para el primer mes del año
+NOTICIA7|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE7|La divisa oficial cerró a $1655 en el Banco Nación, mientras que el dólar blue se ubicó en los $1705 para la misma operación
 FUENTE7|La Nacion
-NOTICIA8|Martín Quiroz, abogado de inmigración, sobre el nuevo requisito del Uscis: “Hay que manejar ...
-DETALLE8|Nuevo requisito del Uscis: el abogado Martín Quiroz explica qué deben saber los inmigrantes sobre sus redes sociales y los contenidos vinculados con ideologías políticas
+NOTICIA8|“Supercelda destructiva”: vientos de hasta 120 kilómetros arrasaron con localidades en el su...
+DETALLE8|Monte Maíz, Isla Verde, Corral de Bustos y Arias registraron caída de árboles y daños en galpones, sin víctimas, mientras la inestabilidad seguirá hasta el jueves
 FUENTE8|La Nacion
-NOTICIA9|China amenazó con contramedidas tras la aprobación de restricciones a las exportaciones de c...
-DETALLE9|El portavoz de Comercio de Beijing sostuvo que el paquete amplía de forma desmesurada la seguridad nacional y advirtió que defenderá la soberanía, las empresas locales y las cadenas mundiales de suministro
-FUENTE9|Infobae Mundo
-NOTICIA10|El Gobierno reestructuró la Anmat: le cambió el nombre y tendrá nuevas funciones a cargo
-DETALLE10|El Poder Ejecutivo anunció modificaciones, como la redistribución de sus tareas, y enumeró cuáles serán los organismos que tomarán algunas de sus actividades de control
-FUENTE10|La Nacion
-NOTICIA11|De California a Colorado: por dónde avanza la tormenta de nieve y ola de frío polar con vuel...
-DETALLE11|Una tormenta de nieve y frío polar avanza desde California hacia Colorado y afecta vuelos en EE.UU. Conoce su trayectoria y las zonas bajo alerta
+NOTICIA9|Alerta invernal por la tormenta con ola de frío polar que se acerca a EE.UU. en plena semana...
+DETALLE9|Antes del frío, el Atlántico medio y el Noreste podrían registrar máximas récord el miércoles y el jueves, con pocas posibilidades de Navidad blanca con nieve en EE.UU.
+FUENTE9|La Nacion
+NOTICIA10|Hospitalizaron a Jimmy Lai, el magnate de la prensa prodemocracia de Hong Kong condenado a 2...
+DETALLE10|El fundador del ya desaparecido periódico Apple Daily, fue ingresado en el Hospital Queen Mary. Fue condenado en febrero por connivencia con fuerzas extranjeras y publicación de material sedicioso, bajo la norma que China impuso al territorio en 2020. Reporteros Sin Fronteras habla de un “rápido deterioro” y de “ser...
+FUENTE10|Infobae Mundo
+NOTICIA11|Tom Homan, sobre las redadas del ICE: “En los próximos dos años, seguimos haciendo operacion...
+DETALLE11|Tom Homan anunció que continuarán los operativos del ICE a gran escala en ciudades santuario y cuestionó las restricciones de acceso a cárceles locales
 FUENTE11|La Nacion
-NOTICIA12|Sesión en el Senado y Diputados, EN VIVO: presupuesto 2027, súper RIGI y acuerdo con EE.UU. ...
-DETALLE12|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA12|PNC de Anses: cuál es el monto de las Pensiones No Contributivas en enero de 2027
+DETALLE12|Las pensiones aumentan un 1,52%; cuáles son las cifras con el bono para el primer mes del año
 FUENTE12|La Nacion
-NOTICIA13|Qué va a pasar con el precio del Bitcoin: cayó 50% este año y borró las ganancias desde el d...
-DETALLE13|La criptomoneda se encamina a registrar pérdidas anuales consecutivas por primera vez en casi dos décadas, mientras los fondos estadounidenses anotan retiros netos por unos USD 7.400 millones en lo que va de 2026
-FUENTE13|Infobae Mundo
-NOTICIA14|Javier Milei hablará por cadena nacional; se conoce hoy el veredicto en el juicio por la mue...
-DETALLE14|Además, el Gobierno dictó la conciliación obligatoria y habrá vuelos durante las Fiestas; Diputados debate el Presupuesto y el Súper RIGI; Mirtha Legrand se despidió de la televisión. Estas son las noticias de la mañana del martes 22 de diciembre de 2026
-FUENTE14|La Nacion
-NOTICIA15|La exorbitante cifra que habría gastado la China Suárez en los regalos para Navidad
-DETALLE15|La actriz hizo algunas compras festivas para sus familiares y amigos y, según trascendió, estarían valuadas en una importante suma de dinero
+NOTICIA13|Martín Quiroz, abogado de inmigración, sobre el nuevo requisito del Uscis: “Hay que manejar ...
+DETALLE13|Nuevo requisito del Uscis: el abogado Martín Quiroz explica qué deben saber los inmigrantes sobre sus redes sociales y los contenidos vinculados con ideologías políticas
+FUENTE13|La Nacion
+NOTICIA14|China amenazó con contramedidas tras la aprobación de restricciones a las exportaciones de c...
+DETALLE14|El portavoz de Comercio de Beijing sostuvo que el paquete amplía de forma desmesurada la seguridad nacional y advirtió que defenderá la soberanía, las empresas locales y las cadenas mundiales de suministro
+FUENTE14|Infobae Mundo
+NOTICIA15|El Gobierno reestructuró la Anmat: le cambió el nombre y tendrá nuevas funciones a cargo
+DETALLE15|El Poder Ejecutivo anunció modificaciones, como la redistribución de sus tareas, y enumeró cuáles serán los organismos que tomarán algunas de sus actividades de control
 FUENTE15|La Nacion
-NOTICIA16|Juicio por la muerte de Maradona EN VIVO: se conoce la sentencia en el Tribunal de San Isidr...
-DETALLE16|Los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani darán a conocer al mediodía su decisión; las defensas de los principales acusados confían en la absolución
+NOTICIA16|De California a Colorado: por dónde avanza la tormenta de nieve y ola de frío polar con vuel...
+DETALLE16|Una tormenta de nieve y frío polar avanza desde California hacia Colorado y afecta vuelos en EE.UU. Conoce su trayectoria y las zonas bajo alerta
 FUENTE16|La Nacion
-NOTICIA17|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
-DETALLE17|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
-FUENTE17|La Nacion
-NOTICIA18|Aumenta la AUH: de cuánto es la la Asignación Universal por Hijo en enero 2027
-DETALLE18|En el primer mes del año la ayuda económica se incrementa en un 1,52%, cuáles son los nuevos valores, según el caso
+NOTICIA17|Qué va a pasar con el precio del Bitcoin: cayó 50% este año y borró las ganancias desde el d...
+DETALLE17|La criptomoneda se encamina a registrar pérdidas anuales consecutivas por primera vez en casi dos décadas, mientras los fondos estadounidenses anotan retiros netos por unos USD 7.400 millones en lo que va de 2026
+FUENTE17|Infobae Mundo
+NOTICIA18|Javier Milei hablará por cadena nacional; se conoce hoy el veredicto en el juicio por la mue...
+DETALLE18|Además, el Gobierno dictó la conciliación obligatoria y habrá vuelos durante las Fiestas; Diputados debate el Presupuesto y el Súper RIGI; Mirtha Legrand se despidió de la televisión. Estas son las noticias de la mañana del martes 22 de diciembre de 2026
 FUENTE18|La Nacion
-NOTICIA19|Jubilaciones de Anses: cuánto cobro en enero 2027 con el aumento y el bono
-DETALLE19|Los haberes previsionales aumentan un 1,52%, de acuerdo al último índice de inflación que publicó el Indec; cuáles son las cifras para el primer mes del año
+NOTICIA19|La exorbitante cifra que habría gastado la China Suárez en los regalos para Navidad
+DETALLE19|La actriz hizo algunas compras festivas para sus familiares y amigos y, según trascendió, estarían valuadas en una importante suma de dinero
 FUENTE19|La Nacion
-NOTICIA20|Monto de la Asignación Universal por Hijo: de cuánto es la AUH en enero 2027, con el aumento...
-DETALLE20|En el primer mes del año la prestación aumenta un 1,52%, cuáles son los nuevos valores, según el caso
+NOTICIA20|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
+DETALLE20|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
