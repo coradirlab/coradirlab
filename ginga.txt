@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24.2 C - Despejado - Viento 25.9 km/h O
-ACTUALIZADO|2026-12-22 19:01:15
+CLIMA|24.5 C - Despejado - Viento 23.6 km/h NO
+ACTUALIZADO|2026-12-22 19:15:33
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Estados Unidos inutilizó un carguero en el golfo de Omán tras un nuevo intento de evadir el ...
-DETALLE1|El M/V Ken G, registrado en Panamá, perdió su capacidad de navegación tras recibir un impacto de precisión en la popa. El CENTCOM confirmó que sus tripulantes resultaron ilesos
-FUENTE1|Infobae Mundo
-NOTICIA2|Operativo León: Ponzio pasó de entrenador interino a firmar un contrato por dos temporadas e...
-DETALLE2|Los dos títulos y la conexión con el plantel y la gente definieron la continuidad del joven conductor; el nuevo cuerpo técnico y otros anuncios
+NOTICIA1|La confianza del consumidor subió en diciembre un 4,8%, potenciada por los hogares de ingres...
+DETALLE1|El índice que elabora la Universidad Torcuato Di Tella aumentó en relación a noviembre, pero retrocedió un 5,70% a nivel interanual
+FUENTE1|La Nacion
+NOTICIA2|La Corte dejó firme el sobreseimiento de Domingo Cavallo por la venta del predio a la Socied...
+DETALLE2|El máximo tribunal rechazó una queja del fiscal Raúl Pleé contra el fallo que había anulado las condenas por el paso del tiempo; no se pronunció sobre Carlos Menem porque la acción se extinguió con su muerte
 FUENTE2|La Nacion
-NOTICIA3|Escapó de la guerra en Ucrania, vive en Lisboa y cruzó el Atlántico para fotografiar a Tevez...
-DETALLE3|Alina Kvitka estuvo acreditada en el partido de despedida del Apache; “Ver a personas de todas las edades unidas por el mismo amor por el fútbol me resultó conmovedor”, sostuvo a LA NACION
-FUENTE3|La Nacion
-NOTICIA4|Créditos hipotecarios UVA: el fallo de la Corte preocupa pese a la baja morosidad
-DETALLE4|El fallo de la Corte Suprema de este martes encendió las alertas en el sector financiero; cómo podría afectar al mercado actual
+NOTICIA3|Eisenkot se reúne por primera vez con Trump para abrir una nueva etapa en la relación entre ...
+DETALLE3|El flamante primer ministro israelí mantendrá un encuentro con el presidente estadounidense en Mar-a-Lago y adelantó que Irán será el principal tema de la agenda, junto con la seguridad regional, la situación en Gaza y los vínculos con los países vecinos
+FUENTE3|Infobae Mundo
+NOTICIA4|Los Tipitos, de tocar en la calle a llenar teatros: una historia que siguen escribiendo
+DETALLE4|De las rondas callejeras en Villa Gesell y Mar del Plata a la calle Corrientes, la banda recorrió un extenso camino, plagó de clásicos su repertorio y sigue mirando el horizonte
 FUENTE4|La Nacion
-NOTICIA5|Milei grabó la cadena nacional de fin de año en la Casa Rosada: los detalles y los ausentes
-DETALLE5|El Presidente anticipó que su mensaje, de 16 minutos, será “un informe de 2026”, un año que calificó como “muy duro”; lo acompaña el Gabinete completo
+NOTICIA5|Hubo varios momentos de descontrol en Diputados, con Milei y su hermana en uno de los palcos
+DETALLE5|Los legisladores de UP pidieron que dos hombres se retiraran del recinto tras burlarse de una exposición de Jimena López que hablaba de “violación” de peronistas
 FUENTE5|La Nacion
-NOTICIA6|Formalizaron la acusación contra Manuel Adorni por evasión
-DETALLE6|La fiscal Gabriela Ruiz Morales imputó también a su esposa, Bettina Angeletti, y pidió que ARCA determine la deuda tributaria de ambos
+NOTICIA6|Cadena nacional de Javier Milei hoy, EN VIVO: habla el Presidente, en un día clave de sesión...
+DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|Cadena nacional de Javier Milei hoy, EN VIVO: habla el Presidente, en un día clave de sesión...
-DETALLE7|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA7|Operativo León: Ponzio pasó de entrenador interino a firmar un contrato por dos temporadas e...
+DETALLE7|Los dos títulos y la conexión con el plantel y la gente definieron la continuidad del joven conductor; el nuevo cuerpo técnico y otros anuncios
 FUENTE7|La Nacion
-NOTICIA8|El permiso de trabajo EAD ya no es automático para los inmigrantes y el Uscis aplica una reg...
-DETALLE8|Las renovaciones presentadas desde el 30 de octubre de 2025 ya no prolongan la validez del permiso mientras se tramitan; la regla final rige desde octubre de 2026.
-FUENTE8|La Nacion
-NOTICIA9|El Congreso prorrogó por cinco años los beneficios fiscales para la industria automotriz
-DETALLE9|El Presupuesto 2027 contempla la extensión de los regímenes de promoción de inversiones y de integración de autopartes nacionales, dos herramientas destinadas a fortalecer la producción local
+NOTICIA8|Estados Unidos inutilizó un carguero en el golfo de Omán tras un nuevo intento de evadir el ...
+DETALLE8|El M/V Ken G, registrado en Panamá, perdió su capacidad de navegación tras recibir un impacto de precisión en la popa. El CENTCOM confirmó que sus tripulantes resultaron ilesos
+FUENTE8|Infobae Mundo
+NOTICIA9|Escapó de la guerra en Ucrania, vive en Lisboa y cruzó el Atlántico para fotografiar a Tevez...
+DETALLE9|Alina Kvitka estuvo acreditada en el partido de despedida del Apache; “Ver a personas de todas las edades unidas por el mismo amor por el fútbol me resultó conmovedor”, sostuvo a LA NACION
 FUENTE9|La Nacion
-NOTICIA10|El insólito “sorteo” del fútbol argentino: micrófonos abiertos, dirigentes confundidos y una...
-DETALLE10|Con Claudio Tapia a la cabeza, se presentó el fixture de la Liga Profesional 2027, en una reunión que por momentos rozó lo bizarro
+NOTICIA10|Créditos hipotecarios UVA: el fallo de la Corte preocupa pese a la baja morosidad
+DETALLE10|El fallo de la Corte Suprema de este martes encendió las alertas en el sector financiero; cómo podría afectar al mercado actual
 FUENTE10|La Nacion
-NOTICIA11|El temporal con granizo ya dejó hasta 24.000 hectáreas afectadas en la principal zona agrícola
-DETALLE11|Hay productores que deberán volver a sembrar y preocupa el impacto sobre el trigo pendiente de cosechar
+NOTICIA11|Milei grabó la cadena nacional de fin de año en la Casa Rosada: los detalles y los ausentes
+DETALLE11|El Presidente anticipó que su mensaje, de 16 minutos, será “un informe de 2026”, un año que calificó como “muy duro”; lo acompaña el Gabinete completo
 FUENTE11|La Nacion
-NOTICIA12|La Justicia condenó a los seis acusados de la muerte de Diego Armando Maradona
-DETALLE12|El Tribunal Oral en lo Criminal (TOC) N° 7 de San Isidro dio a conocer el veredicto del juicio por el fallecimiento del astro mundial del fútbol
+NOTICIA12|Formalizaron la acusación contra Manuel Adorni por evasión
+DETALLE12|La fiscal Gabriela Ruiz Morales imputó también a su esposa, Bettina Angeletti, y pidió que ARCA determine la deuda tributaria de ambos
 FUENTE12|La Nacion
-NOTICIA13|Impactante alud en Perú: hay al menos 23 muertos y 120 heridos
-DETALLE13|El deslizamiento de lodo y piedras sepultó y arrastró vehículos que se encontraban en la vía Interoceánica a un río
+NOTICIA13|El permiso de trabajo EAD ya no es automático para los inmigrantes y el Uscis aplica una reg...
+DETALLE13|Las renovaciones presentadas desde el 30 de octubre de 2025 ya no prolongan la validez del permiso mientras se tramitan; la regla final rige desde octubre de 2026.
 FUENTE13|La Nacion
-NOTICIA14|Las fotos subidas de tono de Zaira Nara desde Río de Janeiro: “48 horas nunca son suficientes”
-DETALLE14|Tras la ausencia en el cumpleaños número de 40 de Wanda, la modelo compartió una serie de imágenes y los detalles de un evento que terminó junto a Katy Perry
+NOTICIA14|El Congreso prorrogó por cinco años los beneficios fiscales para la industria automotriz
+DETALLE14|El Presupuesto 2027 contempla la extensión de los regímenes de promoción de inversiones y de integración de autopartes nacionales, dos herramientas destinadas a fortalecer la producción local
 FUENTE14|La Nacion
-NOTICIA15|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
-DETALLE15|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
+NOTICIA15|El insólito “sorteo” del fútbol argentino: micrófonos abiertos, dirigentes confundidos y una...
+DETALLE15|Con Claudio Tapia a la cabeza, se presentó el fixture de la Liga Profesional 2027, en una reunión que por momentos rozó lo bizarro
 FUENTE15|La Nacion
-NOTICIA16|Crédito de 529 dólares en Ohio: qué propietarios pueden recibir la reducción en su factura d...
-DETALLE16|Abarca a algunos dueños de una vivienda que utilizan como residencia principal.El beneficio se verá reflejado a partir del primer trimestre de 2027.
-FUENTE16|Clarin
-NOTICIA17|El biólogo que se enamoró de los “animales raros” y emprendió una cruzada para defender el m...
-DETALLE17|Gregorio Bigatti cumplió el sueño de crear un proyecto para proteger la biodiversidad marina
+NOTICIA16|El temporal con granizo ya dejó hasta 24.000 hectáreas afectadas en la principal zona agrícola
+DETALLE16|Hay productores que deberán volver a sembrar y preocupa el impacto sobre el trigo pendiente de cosechar
+FUENTE16|La Nacion
+NOTICIA17|La Justicia condenó a los seis acusados de la muerte de Diego Armando Maradona
+DETALLE17|El Tribunal Oral en lo Criminal (TOC) N° 7 de San Isidro dio a conocer el veredicto del juicio por el fallecimiento del astro mundial del fútbol
 FUENTE17|La Nacion
-NOTICIA18|Quiniela de Córdoba: resultado del sorteo de la Vespertina de hoy, martes 22 de diciembre
-DETALLE18|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE18|Clarin
-NOTICIA19|Quiniela Nacional: resultado del sorteo de la Vespertina de hoy, martes 22 de diciembre
-DETALLE19|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE19|Clarin
-NOTICIA20|Quiniela de la Provincia: resultado del sorteo de la Vespertina de hoy, martes 22 de diciembre
-DETALLE20|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
-FUENTE20|Clarin
+NOTICIA18|Impactante alud en Perú: hay al menos 23 muertos y 120 heridos
+DETALLE18|El deslizamiento de lodo y piedras sepultó y arrastró vehículos que se encontraban en la vía Interoceánica a un río
+FUENTE18|La Nacion
+NOTICIA19|Las fotos subidas de tono de Zaira Nara desde Río de Janeiro: “48 horas nunca son suficientes”
+DETALLE19|Tras la ausencia en el cumpleaños número de 40 de Wanda, la modelo compartió una serie de imágenes y los detalles de un evento que terminó junto a Katy Perry
+FUENTE19|La Nacion
+NOTICIA20|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
+DETALLE20|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
