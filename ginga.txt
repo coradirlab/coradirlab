@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|14.1 C - Parcialmente nublado - Viento 2.6 km/h SO
-ACTUALIZADO|2026-12-21 23:34:18
+CLIMA|13.6 C - Parcialmente nublado - Viento 2.6 km/h SO
+ACTUALIZADO|2026-12-22 00:01:19
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Leandro Paredes, Olimpia de Oro: uno por uno, los ganadores de todos los años
-DETALLE1|La ceremonia se realizó este lunes en Tango Porteño, donde el volante de Boca recibió la distinción en fútbol y fue elegido el mejor deportista del año
+NOTICIA1|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
+DETALLE1|Minutos antes de las 22.30, eltrece dio comienzo al especial con el que la diva marca su retiro de la pantalla
 FUENTE1|La Nacion
-NOTICIA2|Javier Milei y sus medidas, en vivo: el Presidente recibe a sus legisladores y prepara la ca...
-DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|Sofía Cairó, la Leona que salió de un humilde club de Moreno para conquistar el mundo
+DETALLE2|Del ascenso del hockey bonaerense al premio que la consagró como la mejor jugadora del planeta: la historia de una Leona que nunca abandonó sus raíces
 FUENTE2|La Nacion
-NOTICIA3|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
-DETALLE3|Minutos antes de las 22.30, eltrece dio comienzo al especial con el que la diva marca su retiro de la pantalla
+NOTICIA3|Javier Milei y sus medidas, en vivo: el Presidente recibe a sus legisladores y prepara la ca...
+DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Todos los ganadores de los premios Olimpia, terna por terna
-DETALLE4|La gala se desarrolló este lunes en Tango Porteño; Leandro Paredes recibió la distinción de Oro y Lionel de Messi, la de Brillantes; ambos ganaron también la terna en fútbol
+NOTICIA4|El DHS, sobre los nuevos operativos del ICE en el norte de Virginia: “Hacemos cumplir las le...
+DETALLE4|Redadas del ICE en Virginia: reportan 40 detenidos en el primer día de operativos. Conoce qué dijo el DHS sobre las acciones de sus agentes migratorios
 FUENTE4|La Nacion
-NOTICIA5|Mirtha Legrand contó en su último programa los detalles desconocidos de su internación
-DETALLE5|Reveló que tuvo una bronquitis “muy fuerte” y que lo que más extrañaba era a su familia; “Estoy espléndida”, señaló
+NOTICIA5|Alerta invernal por la tormenta con ola de frío polar que se acerca a EE.UU. en plena semana...
+DETALLE5|Antes del frío, el Atlántico medio y el Noreste podrían registrar máximas récord el miércoles y el jueves, con pocas posibilidades de Navidad blanca con nieve en EE.UU.
 FUENTE5|La Nacion
-NOTICIA6|Así fue el mega repaso por la carrera de Mirtha Legrand en su último programa
-DETALLE6|La emblemática conductora cerró su histórica trayectoria con un especial cargado de recuerdos, música en vivo y una reflexión sobre el origen de las mesazas que marcaron la televisión argentina
+NOTICIA6|Leandro Paredes ganó el Olimpia de Oro en la gran fiesta del deporte argentino
+DETALLE6|El capitán de Boca fue el gran triunfador de una emotiva noche; Riquelme y Chiqui Tapia, con premios especiales
 FUENTE6|La Nacion
-NOTICIA7|Asumió Berizzo: “Quiero devolver un poco de lo mucho que Newell’s le dio a mi vida”
-DETALLE7|Se formó en el club rojinegro y como futbolista obtuvo tres títulos; reemplaza a Kudelka y promete un equipo ofensivo
+NOTICIA7|Leandro Paredes, Olimpia de Oro: uno por uno, los ganadores de todos los años
+DETALLE7|La ceremonia se realizó este lunes en Tango Porteño, donde el volante de Boca recibió la distinción en fútbol y fue elegido el mejor deportista del año
 FUENTE7|La Nacion
-NOTICIA8|El último programa de Mirtha Legrand: las redes reaccionaron con emotivos mensajes
-DETALLE8|La Chiqui emocionó a más de uno con su última aparición al frente de su histórico ciclo; los usuarios pidieron que continúe
+NOTICIA8|Todos los ganadores de los premios Olimpia, terna por terna
+DETALLE8|La gala se desarrolló este lunes en Tango Porteño; Leandro Paredes recibió la distinción de Oro y Lionel de Messi, la de Brillantes; ambos ganaron también la terna en fútbol
 FUENTE8|La Nacion
-NOTICIA9|Quería ser abogado, pero su primer jefe le cambió la vida: así construyó Costco, un gigante ...
-DETALLE9|Jim Sinegal comenzó a trabajar mientras estudiaba y pensaba convertirse en abogado. Un empresario cambió su vocación y marcó su manera de dirigir la compañía.
-FUENTE9|Clarin
-NOTICIA10|Hay alerta naranja y amarilla por tormentas fuertes y calor extremo para este martes 22 de d...
-DETALLE10|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires la máxima será de 31°C
+NOTICIA9|Mirtha Legrand contó en su último programa los detalles desconocidos de su internación
+DETALLE9|Reveló que tuvo una bronquitis “muy fuerte” y que lo que más extrañaba era a su familia; “Estoy espléndida”, señaló
+FUENTE9|La Nacion
+NOTICIA10|Así fue el mega repaso por la carrera de Mirtha Legrand en su último programa
+DETALLE10|La emblemática conductora cerró su histórica trayectoria con un especial cargado de recuerdos, música en vivo y una reflexión sobre el origen de las mesazas que marcaron la televisión argentina
 FUENTE10|La Nacion
-NOTICIA11|Insólito. El jurado popular debía decidir si condenaba a un productor cordobés por femicidio...
-DETALLE11|Las altas temperaturas provocaron la caída del servicio de energía en los tribunales de Villa Dolores, en Córdoba; el acusado, Mario Alejandro Abreu, fue llevado a su casa, con custodia; la sentencia será este martes
+NOTICIA11|Asumió Berizzo: “Quiero devolver un poco de lo mucho que Newell’s le dio a mi vida”
+DETALLE11|Se formó en el club rojinegro y como futbolista obtuvo tres títulos; reemplaza a Kudelka y promete un equipo ofensivo
 FUENTE11|La Nacion
-NOTICIA12|Tiramisú navideño, la versión del clásico postre italiano ideal para la mesa dulce de Navidad
-DETALLE12|La preparación se puede realizar con anticipación y conservar en la heladera hasta el momento de servir; los secretos para conseguir un resultado perfecto; los detalles en la nota
+NOTICIA12|El último programa de Mirtha Legrand: las redes reaccionaron con emotivos mensajes
+DETALLE12|La Chiqui emocionó a más de uno con su última aparición al frente de su histórico ciclo; los usuarios pidieron que continúe
 FUENTE12|La Nacion
-NOTICIA13|Huevos rellenos: así es la receta de la abuela para hacer en Navidad
-DETALLE13|Prestá atención a la siguiente guía para replicar en tu casa uno de los platos más tradicionales de la mesa navideña argentina; descubrí los detalles
-FUENTE13|La Nacion
-NOTICIA14|El enigmático mensaje de Martín Migueles a Wanda Nara que alimentó rumores de casamiento
-DETALLE14|El empresario dedicó palabras afectuosas a la conductora tras su festejo en el Palacio Sans Souci; el evento disparó versiones sobre un posible compromiso matrimonial; descubrí los detalles
+NOTICIA13|Quería ser abogado, pero su primer jefe le cambió la vida: así construyó Costco, un gigante ...
+DETALLE13|Jim Sinegal comenzó a trabajar mientras estudiaba y pensaba convertirse en abogado. Un empresario cambió su vocación y marcó su manera de dirigir la compañía.
+FUENTE13|Clarin
+NOTICIA14|Hay alerta naranja y amarilla por tormentas fuertes y calor extremo para este martes 22 de d...
+DETALLE14|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires la máxima será de 31°C
 FUENTE14|La Nacion
-NOTICIA15|Paulo Londra se casó con Martina Quetglas en Córdoba: las fotos y los detalles de una boda s...
-DETALLE15|El cantante compartió en sus redes sociales diferentes videos e imágenes de la celebración con la que selló su relación de cuatro años; descubrí los detalles
+NOTICIA15|Insólito. El jurado popular debía decidir si condenaba a un productor cordobés por femicidio...
+DETALLE15|Las altas temperaturas provocaron la caída del servicio de energía en los tribunales de Villa Dolores, en Córdoba; el acusado, Mario Alejandro Abreu, fue llevado a su casa, con custodia; la sentencia será este martes
 FUENTE15|La Nacion
-NOTICIA16|El impactante vestido que lució la mamá de Rodrigo De Paul para el casamiento de su hijo con...
-DETALLE16|La mujer lució un diseño de Claudio Cosano, quien más tarde compartió el boceto de la pieza; según trascendió, el vínculo entre ambos habría sido propiciado por Celia Cuccittini, madre de Lionel Messi; descubrí los detalles
+NOTICIA16|Tiramisú navideño, la versión del clásico postre italiano ideal para la mesa dulce de Navidad
+DETALLE16|La preparación se puede realizar con anticipación y conservar en la heladera hasta el momento de servir; los secretos para conseguir un resultado perfecto; los detalles en la nota
 FUENTE16|La Nacion
-NOTICIA17|Así llegaron Lionel Messi y Antonela Roccuzzo al casamiento de Tini Stoessel y Rodrigo De Paul
-DETALLE17|El excapitán del seleccionado argentino arribó al complejo El Dok Haras en una camioneta gris escoltado por un operativo de seguridad; la pareja mantuvo un perfil bajo durante su ingreso al predio de Exaltación de la Cruz; descubrí los detalles
+NOTICIA17|Huevos rellenos: así es la receta de la abuela para hacer en Navidad
+DETALLE17|Prestá atención a la siguiente guía para replicar en tu casa uno de los platos más tradicionales de la mesa navideña argentina; descubrí los detalles
 FUENTE17|La Nacion
-NOTICIA18|El impactante outfit de Pampita para el casamiento de Tini Stoessel y Rodrigo De Paul
-DETALLE18|La modelo apostó por un vestido negro audaz y revolucionó no solo a los presentes, sino a su comunidad en Instagram, donde compartió la previa del evento del año; descubrí los detalles
+NOTICIA18|El enigmático mensaje de Martín Migueles a Wanda Nara que alimentó rumores de casamiento
+DETALLE18|El empresario dedicó palabras afectuosas a la conductora tras su festejo en el Palacio Sans Souci; el evento disparó versiones sobre un posible compromiso matrimonial; descubrí los detalles
 FUENTE18|La Nacion
-NOTICIA19|La mamá de Tini Stoessel rompió el silencio en medio del casamiento de su hija con Rodrigo D...
-DETALLE19|Mientras se desarrollaba la boda en Exaltación de la Cruz sin su presencia ni la de Alejandro Stoessel, Mariana Muzlera intercambió mensajes con Cora Debarbieri en Secretos Verdaderos; descubrí los detalles
+NOTICIA19|Paulo Londra se casó con Martina Quetglas en Córdoba: las fotos y los detalles de una boda s...
+DETALLE19|El cantante compartió en sus redes sociales diferentes videos e imágenes de la celebración con la que selló su relación de cuatro años; descubrí los detalles
 FUENTE19|La Nacion
-NOTICIA20|El insólito accidente que sufrió el auto con el que ingresaron Tini Stoessel y Rodrigo De Pa...
-DETALLE20|Una periodista capturó el momento en que una grúa tuvo que socorrer al vehículo una vez que los novios ingresaron al salón; descubrí los detalles
+NOTICIA20|El impactante vestido que lució la mamá de Rodrigo De Paul para el casamiento de su hijo con...
+DETALLE20|La mujer lució un diseño de Claudio Cosano, quien más tarde compartió el boceto de la pieza; según trascendió, el vínculo entre ambos habría sido propiciado por Celia Cuccittini, madre de Lionel Messi; descubrí los detalles
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
