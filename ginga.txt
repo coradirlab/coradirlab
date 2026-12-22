@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.3 C - Nublado - Viento 5.1 km/h E
-ACTUALIZADO|2026-12-21 20:54:27
+CLIMA|16.1 C - Nublado - Viento 3.4 km/h E
+ACTUALIZADO|2026-12-21 21:01:18
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Las impactantes imágenes del fuerte temporal que azota a las provincias de Buenos Aires, Cór...
-DETALLE1|Las tormentas afectan a distintas localidades del centro del país; el Servicio Meteorológico Nacional emitió alertas por fenómenos severos, con ráfagas que pueden superar los 90 kilómetros por hora y abundantes precipitaciones
+NOTICIA1|Javier Milei y sus medidas, en vivo: el presidente recibe a sus legisladores y prepara la ca...
+DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Golpe en la campaña: una inusual tormenta con fuertes lluvias y granizo sorprendió a la prin...
+NOTICIA2|El Niño: una inusual tormenta con fuertes lluvias y granizo golpeó a la principal zona agríc...
 DETALLE2|En la región núcleo, en las últimas horas se registraron importantes acumulados en un momento donde venía con demora la siembra de soja y de maíz y falta terminar la recolección del trigo
 FUENTE2|La Nacion
-NOTICIA3|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
-DETALLE3|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22.30; todos los detalles de la última “mesaza”
+NOTICIA3|Glifosato: la Justicia europea rechazó una demanda contra el glifosato y se mantiene su apro...
+DETALLE3|El Tribunal General de la Unión Europea desestimó un recurso de tres organizaciones francesas que cuestionaban las evaluaciones científicas, el cumplimiento del principio de precaución y el plazo de diez años por el cual se renovó la aprobación de la sustancia activa
 FUENTE3|La Nacion
-NOTICIA4|Javier Milei y sus medidas, en vivo: el presidente recibe a sus legisladores y prepara la ca...
-DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA4|Las impactantes imágenes del fuerte temporal que azota a las provincias de Buenos Aires, Cór...
+DETALLE4|Las tormentas afectan a distintas localidades del centro del país; el Servicio Meteorológico Nacional emitió alertas por fenómenos severos, con ráfagas que pueden superar los 90 kilómetros por hora y abundantes precipitaciones
 FUENTE4|La Nacion
-NOTICIA5|El “zar de la frontera” reaparece y advierte que las deportaciones del ICE continuarán por a...
-DETALLE5|Tom Homan advirtió que los operativos masivos del ICE en ciudades santuario seguirán dos años más.
+NOTICIA5|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
+DETALLE5|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22.30; todos los detalles de la última “mesaza”
 FUENTE5|La Nacion
-NOTICIA6|Milei reúne a sus legisladores en una cena en la quinta de Olivos y mañana brindará con el G...
-DETALLE6|Esta noche recibe a diputados y senadores junto a su hermana Karina Milei; el martes, tras la grabación de la cadena nacional, brindará con sus ministros y principales colaboradores
+NOTICIA6|El “zar de la frontera” reaparece y advierte que las deportaciones del ICE continuarán por a...
+DETALLE6|Tom Homan advirtió que los operativos masivos del ICE en ciudades santuario seguirán dos años más.
 FUENTE6|La Nacion
-NOTICIA7|La campaña de lobby de Nvidia para flexibilizar los controles de exportaciones de microchips...
-DETALLE7|Una investigación de The New York Times reconstruyó cómo la fabricante de chips multiplicó su lobby, presionó a sus críticos e intentó desplazar a funcionarios que consideraba obstáculos para sus exportaciones
+NOTICIA7|Milei reúne a sus legisladores en una cena en la quinta de Olivos y mañana hablará por caden...
+DETALLE7|Esta noche recibe a diputados y senadores junto a su hermana Karina Milei; el martes, tras la grabación de su mensaje a los argentinos, brindará con sus ministros y principales colaboradores en la Casa Rosada
 FUENTE7|La Nacion
-NOTICIA8|Qué aporta la filosofía a las decisiones y preguntas de todos los días, en la mirada de Darí...
-DETALLE8|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA8|La campaña de lobby de Nvidia para flexibilizar los controles de exportaciones de microchips...
+DETALLE8|Una investigación de The New York Times reconstruyó cómo la fabricante de chips multiplicó su lobby, presionó a sus críticos e intentó desplazar a funcionarios que consideraba obstáculos para sus exportaciones
 FUENTE8|La Nacion
-NOTICIA9|A Dibu Martínez le salió todo mal: recibió dos goles en tres llegadas y fue abucheado por hi...
-DETALLE9|Chelsea perdió 2-0 y el arquero de la selección fue repudiado a causa de sus declaraciones sobre la ciudad de Birmingham
+NOTICIA9|Qué aporta la filosofía a las decisiones y preguntas de todos los días, en la mirada de Darí...
+DETALLE9|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE9|La Nacion
-NOTICIA10|La Justicia confirmó la prisión preventiva y la incomunicación de Lázaro Báez porque puede e...
-DETALLE10|Así lo sostuvieron dos jueces de revisión que rechazaron la impugnación de la defensa del empresario kirchnerista; afirmaron que aún desde la cárcel puede impartir órdenes a sus allegados
+NOTICIA10|A Dibu Martínez le salió todo mal: recibió dos goles en tres llegadas y fue abucheado por hi...
+DETALLE10|Chelsea perdió 2-0 y el arquero de la selección fue repudiado a causa de sus declaraciones sobre la ciudad de Birmingham
 FUENTE10|La Nacion
-NOTICIA11|“Son fruto del trabajo diario”: el gobierno porteño compartió los resultados de sus últimas ...
-DETALLE11|Los alumnos de primaria mejoraron en ambas asignaturas, de acuerdo a los resultados compartidos por el Ministerio de Educación de la Ciudad
+NOTICIA11|La Justicia confirmó la prisión preventiva y la incomunicación de Lázaro Báez porque puede e...
+DETALLE11|Así lo sostuvieron dos jueces de revisión que rechazaron la impugnación de la defensa del empresario kirchnerista; afirmaron que aún desde la cárcel puede impartir órdenes a sus allegados
 FUENTE11|La Nacion
-NOTICIA12|Frávega colocó un fideicomiso por más de $10.000 millones respaldado por ventas con tarjeta
-DETALLE12|La cadena de electrodomésticos recibió ofertas por $20.652 millones, el doble del monto que buscaba captar; utilizará los fondos para capital de trabajo, reposición de stock y financiamiento de nuevas ventas en cuotas
+NOTICIA12|“Son fruto del trabajo diario”: el gobierno porteño compartió los resultados de sus últimas ...
+DETALLE12|Los alumnos de primaria mejoraron en ambas asignaturas, de acuerdo a los resultados compartidos por el Ministerio de Educación de la Ciudad
 FUENTE12|La Nacion
-NOTICIA13|Un ataque con dron contra un vehículo en Irak abatió a cuatro personas, entre ellas tres ira...
-DETALLE13|Fuentes cercanas a Kataeb Hezbollah dicen que también murió un comandante de la milicia, a la que Bagdad ordenó la semana pasada disolver tres brigadas. El Gobierno iraquí condenó la operación y abrió una investigación
-FUENTE13|Infobae Mundo
-NOTICIA14|Metro y Splendid se apagan en enero para renovar su propuesta
-DETALLE14|Las dos emisoras entrarán en una etapa de rediseño de sus perfiles con alianzas con el streaming; mientras tanto transmitirán solo música
-FUENTE14|La Nacion
-NOTICIA15|SpaceX logró lanzar Starship 16 y ya recapturó el propulsor: qué falta para que se convierta...
-DETALLE15|La compañía de Elon Musk había tenido que abortar la misión el domingo, pero un día después tuvo éxito.Cómo fue el regreso de Super Heavy a la plataforma y el desafío de recapturar la nave.
-FUENTE15|Clarin
-NOTICIA16|Un crucero quedó varado en el Amazonas y advierten sobre los riesgos de El Niño para las exp...
-DETALLE16|Anticipan que la caída del nivel de los ríos podría limitar la cantidad de granos que transportan los barcos de carga.
+NOTICIA13|Frávega colocó un fideicomiso por más de $10.000 millones respaldado por ventas con tarjeta
+DETALLE13|La cadena de electrodomésticos recibió ofertas por $20.652 millones, el doble del monto que buscaba captar; utilizará los fondos para capital de trabajo, reposición de stock y financiamiento de nuevas ventas en cuotas
+FUENTE13|La Nacion
+NOTICIA14|Un ataque con dron contra un vehículo en Irak abatió a cuatro personas, entre ellas tres ira...
+DETALLE14|Fuentes cercanas a Kataeb Hezbollah dicen que también murió un comandante de la milicia, a la que Bagdad ordenó la semana pasada disolver tres brigadas. El Gobierno iraquí condenó la operación y abrió una investigación
+FUENTE14|Infobae Mundo
+NOTICIA15|Metro y Splendid se apagan en enero para renovar su propuesta
+DETALLE15|Las dos emisoras entrarán en una etapa de rediseño de sus perfiles con alianzas con el streaming; mientras tanto transmitirán solo música
+FUENTE15|La Nacion
+NOTICIA16|SpaceX logró lanzar Starship 16 y ya recapturó el propulsor: qué falta para que se convierta...
+DETALLE16|La compañía de Elon Musk había tenido que abortar la misión el domingo, pero un día después tuvo éxito.Cómo fue el regreso de Super Heavy a la plataforma y el desafío de recapturar la nave.
 FUENTE16|Clarin
-NOTICIA17|La mamá de Tini Stoessel rompió el silencio en medio del casamiento de su hija con Rodrigo D...
-DETALLE17|Mientras se desarrollaba la boda en Exaltación de la Cruz sin su presencia ni la de Alejandro Stoessel, Mariana Muzlera intercambió mensajes con Cora Debarbieri en Secretos Verdaderos; los detalles en la nota
-FUENTE17|La Nacion
-NOTICIA18|Mirtha Legrand hoy: a qué hora ver su despedida y qué hábitos diarios la acercan a los 100 años
-DETALLE18|Tras varios meses alejada de la televisión por problemas de salud, la diva se despide esta noche de su público; cuáles son los hábitos que la sostuvieron todo este tiempo
+NOTICIA17|Un crucero quedó varado en el Amazonas y advierten sobre los riesgos de El Niño para las exp...
+DETALLE17|Anticipan que la caída del nivel de los ríos podría limitar la cantidad de granos que transportan los barcos de carga.
+FUENTE17|Clarin
+NOTICIA18|La mamá de Tini Stoessel rompió el silencio en medio del casamiento de su hija con Rodrigo D...
+DETALLE18|Mientras se desarrollaba la boda en Exaltación de la Cruz sin su presencia ni la de Alejandro Stoessel, Mariana Muzlera intercambió mensajes con Cora Debarbieri en Secretos Verdaderos; los detalles en la nota
 FUENTE18|La Nacion
-NOTICIA19|Las autoridades francesas frustraron un plan terrorista de dos adolescentes contra dirigente...
-DETALLE19|Los dos detenidos, de 17 y 18 años, habrían apuntado a referentes de Francia Insumisa y de Agrupación Nacional
-FUENTE19|Infobae Mundo
-NOTICIA20|Las empresas de defensa europeas refuerzan la seguridad ante amenazas rusas
-DETALLE20|Directivos del sector adoptan escoltas permanentes, teléfonos desechables, rutas variables y perfiles discretos después de que varios gobiernos advirtieran sobre espionaje, sabotajes y operaciones clandestinas vinculadas al conflicto ucraniano
+NOTICIA19|Mirtha Legrand hoy: a qué hora ver su despedida y qué hábitos diarios la acercan a los 100 años
+DETALLE19|Tras varios meses alejada de la televisión por problemas de salud, la diva se despide esta noche de su público; cuáles son los hábitos que la sostuvieron todo este tiempo
+FUENTE19|La Nacion
+NOTICIA20|Las autoridades francesas frustraron un plan terrorista de dos adolescentes contra dirigente...
+DETALLE20|Los dos detenidos, de 17 y 18 años, habrían apuntado a referentes de Francia Insumisa y de Agrupación Nacional
 FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
