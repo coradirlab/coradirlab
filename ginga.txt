@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.6 C - Chubascos - Viento 0.6 km/h E
-ACTUALIZADO|2026-12-21 21:37:23
+CLIMA|15.2 C - Chubascos - Viento 2.3 km/h SO
+ACTUALIZADO|2026-12-21 22:01:16
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Reclutaban a jóvenes en situación de calle que dormían en paradores porteños para ir a comba...
-DETALLE1|La justicia federal imputó a cinco sospechosos por el delito de trata de personas; se documentaron al menos siete víctimas, cinco de las cuales llegaron al frente
+NOTICIA1|El tiempo detenido en la montaña: cómo vive una familia a 3500 metros de altura con las regl...
+DETALLE1|En la remota localidad peruana de Linda Linda una familia preserva técnicas agrícolas milenarias en una vivienda bicentenaria; la autosuficiencia marca el ritmo diario de sus habitantes
 FUENTE1|La Nacion
-NOTICIA2|Quién es Catherine Pollard, la funcionaria guyanesa que asumirá temporalmente el liderazgo d...
-DETALLE2|Con más de 35 años de trayectoria en la organización, la actual responsable de Estrategias, Políticas y Conformidad de la Gestión estará al frente de la ONU durante los primeros dos meses de 2027. Su experiencia abarca las finanzas, recursos humanos, las operaciones de paz y la modernización institucional
-FUENTE2|Infobae Mundo
+NOTICIA2|A qué hora es el programa despedida de Mirtha Legrand de la TV y qué canal lo transmite en vivo
+DETALLE2|La diva anticipó que sería su última emisión televisiva; quiénes son los invitados y cómo seguir la última Mesaza
+FUENTE2|La Nacion
 NOTICIA3|Javier Milei y sus medidas, en vivo: el Presidente recibe a sus legisladores y prepara la ca...
 DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
-DETALLE4|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22.30; todos los detalles de la última “mesaza”
-FUENTE4|La Nacion
-NOTICIA5|Jefe del DHS: “Si Texas dejara de cooperar con el ICE y se convirtiera en un estado santuari...
-DETALLE5|La cooperación con ICE en Texas depende de leyes estatales vigentes. Qué dijo el DHS, qué cambió en Houston y qué puede variar cuando Hinojosa asuma.
-FUENTE5|La Nacion
-NOTICIA6|La Junta de Paz ofrece una vía diplomática para desarmar a Hamas en Gaza
-DETALLE6|El primer ministro israelí se comprometió a cumplir los acuerdos heredados de Netanyahu. El organismo dará a la diplomacia un plazo limitado, cuya duración no precisó, para lograr que Hamas entregue las armas
+NOTICIA4|Un ataque con dron contra un vehículo en Irak abatió a cuatro personas, entre ellas tres ira...
+DETALLE4|Fuentes cercanas a Kataeb Hezbollah dicen que también murió un comandante de la milicia, a la que Bagdad ordenó la semana pasada disolver tres brigadas. El Gobierno iraquí condenó la operación y abrió una investigación
+FUENTE4|Infobae Mundo
+NOTICIA5|Alerta en Europa: Rusia aumentó los vuelos militares hacia Kaliningrado, su enclave estratég...
+DETALLE5|Los registros detectaron al menos 24 operaciones durante diciembre, frente a un promedio mensual de entre seis y nueve desde enero. La actividad incluye aviones de transporte capaces de trasladar equipamiento militar pesado
+FUENTE5|Infobae Mundo
+NOTICIA6|Zelensky alertó que se multiplicaron los ataques rusos contra Zaporizhzhia y ordenó reforzar...
+DETALLE6|Los bombardeos alcanzaron infraestructuras de transporte y zonas habitadas. Además, 142 personas, entre ellas 13 menores, permencen hospitalizados por heridas provocadas por la ofensiva del Kremlin
 FUENTE6|Infobae Mundo
-NOTICIA7|A Dibu Martínez le salió todo mal: recibió dos goles en tres llegadas y fue abucheado por hi...
-DETALLE7|Chelsea perdió 2-0 y el arquero de la selección fue repudiado a causa de sus declaraciones sobre la ciudad de Birmingham
+NOTICIA7|Paradores y albergues porteños: los centros donde reclutaban a jóvenes en situación de calle...
+DETALLE7|La justicia federal imputó a cinco sospechosos por el delito de trata de personas; se documentaron al menos siete víctimas, cinco de las cuales llegaron al frente
 FUENTE7|La Nacion
-NOTICIA8|Glifosato: la Justicia europea rechazó una demanda y se mantiene su aprobación hasta 2033
-DETALLE8|El Tribunal General de la Unión Europea desestimó un recurso de tres organizaciones francesas que cuestionaban las evaluaciones científicas, el cumplimiento del principio de precaución y el plazo de diez años por el cual se renovó la aprobación de la sustancia activa
-FUENTE8|La Nacion
-NOTICIA9|La reflexión de Daniel López Rosetti para fin de año: “La vida es la administración del saldo”
-DETALLE9|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+NOTICIA8|Quién es Catherine Pollard, la funcionaria guyanesa que asumirá temporalmente el liderazgo d...
+DETALLE8|Con más de 35 años de trayectoria en la organización, la actual responsable de Estrategias, Políticas y Conformidad de la Gestión estará al frente de la ONU durante los primeros dos meses de 2027. Su experiencia abarca las finanzas, recursos humanos, las operaciones de paz y la modernización institucional
+FUENTE8|Infobae Mundo
+NOTICIA9|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
+DETALLE9|La diva grabó su último programa en los estudios televisivos y saldrá al aire a las 22.30; todos los detalles de la última “mesaza”
 FUENTE9|La Nacion
-NOTICIA10|Agenda de TV y streaming del martes: fútbol de Europa y toda la acción del basquetbol
-DETALLE10|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
+NOTICIA10|Jefe del DHS: “Si Texas dejara de cooperar con el ICE y se convirtiera en un estado santuari...
+DETALLE10|La cooperación con ICE en Texas depende de leyes estatales vigentes. Qué dijo el DHS, qué cambió en Houston y qué puede variar cuando Hinojosa asuma.
 FUENTE10|La Nacion
-NOTICIA11|Después de los 50: por qué la carrera profesional todavía puede tener mucho camino por delante
-DETALLE11|El especialista sostuvo que la experiencia, la resiliencia y la red de contactos representan activos valiosos para iniciar una nueva etapa profesional; cuáles son los tres pasos que recomienda para transformar una trayectoria laboral
-FUENTE11|La Nacion
-NOTICIA12|El Niño: una inusual tormenta con fuertes lluvias y granizo golpeó a la principal zona agríc...
-DETALLE12|En la región núcleo, en las últimas horas se registraron importantes acumulados en un momento donde venía con demora la siembra de soja y de maíz y falta terminar la recolección del trigo
+NOTICIA11|La Junta de Paz ofrece una vía diplomática para desarmar a Hamas en Gaza
+DETALLE11|El primer ministro israelí se comprometió a cumplir los acuerdos heredados de Netanyahu. El organismo dará a la diplomacia un plazo limitado, cuya duración no precisó, para lograr que Hamas entregue las armas
+FUENTE11|Infobae Mundo
+NOTICIA12|A Dibu Martínez le salió todo mal: recibió dos goles en tres llegadas y fue abucheado por hi...
+DETALLE12|Chelsea perdió 2-0 y el arquero de la selección fue repudiado a causa de sus declaraciones sobre la ciudad de Birmingham
 FUENTE12|La Nacion
-NOTICIA13|Las impactantes imágenes del fuerte temporal que azota a las provincias de Buenos Aires, Cór...
-DETALLE13|Las tormentas afectan a distintas localidades del centro del país; el Servicio Meteorológico Nacional emitió alertas por fenómenos severos, con ráfagas que pueden superar los 90 kilómetros por hora y abundantes precipitaciones
+NOTICIA13|Glifosato: la Justicia europea rechazó una demanda y se mantiene su aprobación hasta 2033
+DETALLE13|El Tribunal General de la Unión Europea desestimó un recurso de tres organizaciones francesas que cuestionaban las evaluaciones científicas, el cumplimiento del principio de precaución y el plazo de diez años por el cual se renovó la aprobación de la sustancia activa
 FUENTE13|La Nacion
-NOTICIA14|Un cartero le salvó la vida a un hombre de 75 años y ahora celebran juntos Acción de Gracias...
-DETALLE14|Jaylen Lockhart auxilió a Guy Miller tras una caída en Illinois. Desde entonces, ambas familias mantienen un vínculo que nació de la gratitud y se convirtió en una tradición.
-FUENTE14|Clarin
-NOTICIA15|El “zar de la frontera” reaparece y advierte que las deportaciones del ICE continuarán por a...
-DETALLE15|Tom Homan advirtió que los operativos masivos del ICE en ciudades santuario seguirán dos años más.
+NOTICIA14|La reflexión de Daniel López Rosetti para fin de año: “La vida es la administración del saldo”
+DETALLE14|El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo
+FUENTE14|La Nacion
+NOTICIA15|Agenda de TV y streaming del martes: fútbol de Europa y toda la acción del basquetbol
+DETALLE15|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
 FUENTE15|La Nacion
-NOTICIA16|Milei reúne a sus legisladores en una cena en la quinta de Olivos y mañana hablará por caden...
-DETALLE16|Esta noche recibe a diputados y senadores junto a su hermana Karina Milei; el martes, tras la grabación de su mensaje a los argentinos, brindará con sus ministros y principales colaboradores en la Casa Rosada
+NOTICIA16|Después de los 50: por qué la carrera profesional todavía puede tener mucho camino por delante
+DETALLE16|El especialista sostuvo que la experiencia, la resiliencia y la red de contactos representan activos valiosos para iniciar una nueva etapa profesional; cuáles son los tres pasos que recomienda para transformar una trayectoria laboral
 FUENTE16|La Nacion
-NOTICIA17|Granizo como pelotas de ping pong, autos dañados y un club destrozado: impresionante torment...
-DETALLE17|El temporal afectó a distintos sectores de la provincia de Buenos Aires, La Pampa, Sante Fe y Córdoba.El fenómeno ocurre en medio de una serie de alertas por lluvias y tormentas emitido por el Servicio Meteorológico Nacional.
-FUENTE17|Clarin
-NOTICIA18|Un diputado peruano fue suspendido durante 120 días del cargo por conducir borracho
-DETALLE18|La decisión la tomaron sus pares durante una sesión especial en el Congreso.No cobrará sueldo mientras dure la sanción.Heber López, del centrista Partido Cívico Obras, manejaba con un porcentaje de 1,4 gramos de alcohol por litro en la sangre.
-FUENTE18|Clarin
-NOTICIA19|La campaña de lobby de Nvidia para flexibilizar los controles de exportaciones de microchips...
-DETALLE19|Una investigación de The New York Times reconstruyó cómo la fabricante de chips multiplicó su lobby, presionó a sus críticos e intentó desplazar a funcionarios que consideraba obstáculos para sus exportaciones
-FUENTE19|La Nacion
-NOTICIA20|Qué aporta la filosofía a las decisiones y preguntas de todos los días, en la mirada de Darí...
-DETALLE20|En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA17|El Niño: una inusual tormenta con fuertes lluvias y granizo golpeó a la principal zona agríc...
+DETALLE17|En la región núcleo, en las últimas horas se registraron importantes acumulados en un momento donde venía con demora la siembra de soja y de maíz y falta terminar la recolección del trigo
+FUENTE17|La Nacion
+NOTICIA18|Las impactantes imágenes del fuerte temporal que azota a las provincias de Buenos Aires, Cór...
+DETALLE18|Las tormentas afectan a distintas localidades del centro del país; el Servicio Meteorológico Nacional emitió alertas por fenómenos severos, con ráfagas que pueden superar los 90 kilómetros por hora y abundantes precipitaciones
+FUENTE18|La Nacion
+NOTICIA19|Un cartero le salvó la vida a un hombre de 75 años y ahora celebran juntos Acción de Gracias...
+DETALLE19|Jaylen Lockhart auxilió a Guy Miller tras una caída en Illinois. Desde entonces, ambas familias mantienen un vínculo que nació de la gratitud y se convirtió en una tradición.
+FUENTE19|Clarin
+NOTICIA20|El “zar de la frontera” reaparece y advierte que las deportaciones del ICE continuarán por a...
+DETALLE20|Tom Homan advirtió que los operativos masivos del ICE en ciudades santuario seguirán dos años más.
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
