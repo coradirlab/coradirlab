@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|25.1 C - Parcialmente nublado - Viento 26.8 km/h NO
-ACTUALIZADO|2026-12-22 17:01:20
+ACTUALIZADO|2026-12-22 17:14:52
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Del control de precios al RIGI: el Gobierno rediseña el Ministerio de Economía y elimina 127...
-DETALLE1|La reorganización anunciada por Federico Sturzenegger alcanza a seis secretarías; qué estructuras se suprimen y cuáles se crean
+NOTICIA1|Carlos Sadir anunció que va por la reelección en Jujuy y agravó la pelea con Gerardo Morales
+DETALLE1|El gobernador lanzó su candidatura y amaga con activar una purga en el Gabinete frente a la presión de su antiguo jefe; el exmandatario reclama cambios y apuesta a condicionar a su sucesor de cara a 2027
 FUENTE1|La Nacion
-NOTICIA2|Cadena nacional de Javier Milei hoy, EN VIVO: habla el Presidente, en un día clave de sesión...
-DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|Navidad 2026 EN VIVO: ¿llueve en Nochebuena? y todo lo que hay que saber para el 24 de dicie...
+DETALLE2|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
 FUENTE2|La Nacion
-NOTICIA3|Se demora la tasación de una tercera quinta que la Justicia vincula con la AFA
-DETALLE3|Es porque la Cámara Federal ordenó medidas de prueba previas; los investigadores creen que Pantano y Conte simularon su venta, porque se registraron ingresos y pagos posteriores a la operación
+NOTICIA3|Qué enseña El Principito sobre el manejo de las emociones
+DETALLE3|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE3|La Nacion
-NOTICIA4|Diputados: el Gobierno convirtió en ley el presupuesto 2027 y el Súper RIGI en una sesión co...
-DETALLE4|Ante la incertidumbre sobre la posibilidad de volver a sesionar la semana próxima, el oficialismo amplió el temario; también se debatirán cinco tratados internacionales y una serie de iniciativas económicas impulsadas por aliados
+NOTICIA4|“La gracia del amor es abrazar también la imperfección del otro”, según el psicoanalista Gab...
+DETALLE4|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
 FUENTE4|La Nacion
-NOTICIA5|Tras varias concesiones, el Gobierno logró sancionar el presupuesto 2027
-DETALLE5|En la sesión de hoy, Diputados convalidó los cambios que introdujo el Senado; las negociaciones elevaron las partidas en más de $2,6 billones respecto del proyecto original; se estima un crecimiento de 4%, un dólar a $1847 y una inflación del 18% anual
+NOTICIA5|Estanislao Bachrach, biólogo molecular y divulgador de neurociencia, sobre la frustración: “...
+DETALLE5|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
 FUENTE5|La Nacion
-NOTICIA6|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE6|La divisa oficial cotiza a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1710 para la misma operación
+NOTICIA6|“En un segundo puede pasarte algo que modifique tu historia”: Pilar Sordo, psicóloga, y la d...
+DETALLE6|En una entrevista con LA NACION, Pilar Sordo analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE6|La Nacion
-NOTICIA7|“Se puso muy violento”: la anécdota de Susana y Carlos Monzón que Mirtha no pudo contar comp...
-DETALLE7|La conductora de La noche de Mirtha relató un momento que vivió junto a la diva de los teléfonos y el campeón de box en la década de 1970, pero le faltó un dato clave
+NOTICIA7|Cómo lograr que el cerebro descanse de verdad (y deje de pensar en todo)
+DETALLE7|La mente no se ‘apaga’ en estado de reposo, pero aprender algo nuevo o superar un reto puede ayudar a disminuir el agotamiento acumulado
 FUENTE7|La Nacion
-NOTICIA8|Precios en suba en el Mercado Agroganadero de Cañuelas
-DETALLE8|Con una entrada de 7731 cabezas, se pagó $4450 por novillos; el Índice Novillo del Mercado Agroganadero quedó en $3963,319
+NOTICIA8|Ante senadores y diputados: la agroindustria destacó los avances legislativos de 2026
+DETALLE8|La Bolsa de Cereales de Buenos Aires y el Consejo Agroindustrial Argentino valoraron la actividad en el Congreso y plantearon la necesidad de sostener una agenda común en 2027
 FUENTE8|La Nacion
-NOTICIA9|El Congreso sancionó la ley del Súper RIGI, que amplía los beneficios para las grandes inver...
-DETALLE9|Diputados convalidó los cambios introducidos por el Senado, que extendió el alcance del régimen a sectores productivos ya existentes en el país; contempla ventajas fiscales, aduaneras y cambiarias por 30 años para “nuevas actividades económicas”
+NOTICIA9|Juicio por la muerte de Maradona EN VIVO: se conocieron las condenas a Leopoldo Luque, Agust...
+DETALLE9|Los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani dieron a conocer al mediodía su decisión; la Justicia falló que el neurocirujano fue responsable de la muerte del futbolista, ocurrida el 25 de noviembre de 2020 en una casa de un barrio privado de Tigre; en detalle, el resto de las penas
 FUENTE9|La Nacion
-NOTICIA10|Margaritas para Maradona: el gesto de amor de Dalma que volvió a florecer en el día del fall...
-DETALLE10|Integrantes de una agrupación repartieron 200 flores artesanales en los alrededores de los tribunales de San Isidro, donde se conoció la sentencia por la muerte del astro; el homenaje recuperó una tierna imagen familiar de 1989 en Nápoles
+NOTICIA10|Del control de precios al RIGI: el Gobierno rediseña el Ministerio de Economía y elimina 127...
+DETALLE10|La reorganización anunciada por Federico Sturzenegger alcanza a seis secretarías; qué estructuras se suprimen y cuáles se crean
 FUENTE10|La Nacion
-NOTICIA11|Se sorteó la Liga Profesional 2027: cuándo comienza, los superclásicos, las “parejas” y las ...
-DETALLE11|Se definió que el fútbol de primera división comience el fin de semana del 24 de enero; la competencia finalizará en diciembre
+NOTICIA11|Cadena nacional de Javier Milei hoy, EN VIVO: habla el Presidente, en un día clave de sesión...
+DETALLE11|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE11|La Nacion
-NOTICIA12|La Justicia condenó a los seis acusados de la muerte de Diego Armando Maradona
-DETALLE12|El Tribunal Oral en lo Criminal (TOC) N° 7 de San Isidro dio a conocer el veredicto del juicio por el fallecimiento del astro mundial del fútbol
+NOTICIA12|Se demora la tasación de una tercera quinta que la Justicia vincula con la AFA
+DETALLE12|Es porque la Cámara Federal ordenó medidas de prueba previas; los investigadores creen que Pantano y Conte simularon su venta, porque se registraron ingresos y pagos posteriores a la operación
 FUENTE12|La Nacion
-NOTICIA13|Cecilia Ponce, nutricionista: “No se trata de prohibir el placer de comer, sino de evitar qu...
-DETALLE13|La especialista en sensibilidades alimentarias y envejecimiento celular asegura que los hábitos y lo que se consume pueden frenar el deterioro
+NOTICIA13|Diputados: el Gobierno convirtió en ley el presupuesto 2027 y el Súper RIGI en una sesión co...
+DETALLE13|Ante la incertidumbre sobre la posibilidad de volver a sesionar la semana próxima, el oficialismo amplió el temario; también se debatirán cinco tratados internacionales y una serie de iniciativas económicas impulsadas por aliados
 FUENTE13|La Nacion
-NOTICIA14|El gobierno de EE.UU. demanda a la plataforma de videojuegos infantiles Roblox
-DETALLE14|Junto a los fiscales de Utah, Pensilvania y otros estados afirma que la plataforma online no protege a los menores y los deja a merced de depredadores sexuales
+NOTICIA14|Tras varias concesiones, el Gobierno logró sancionar el presupuesto 2027
+DETALLE14|En la sesión de hoy, Diputados convalidó los cambios que introdujo el Senado; las negociaciones elevaron las partidas en más de $2,6 billones respecto del proyecto original; se estima un crecimiento de 4%, un dólar a $1847 y una inflación del 18% anual
 FUENTE14|La Nacion
-NOTICIA15|El Ministerio de Cultura de España compró el archivo personal de la escritora Ana María Matu...
-DETALLE15|El material incluye más de 5.000 cartas y la biblioteca con unos 1.100 volúmenes de la autora española, que recibió el premio Cervantes en 2010
+NOTICIA15|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE15|La divisa oficial cotiza a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1710 para la misma operación
 FUENTE15|La Nacion
-NOTICIA16|El look de Rodrigo De Paul para su casamiento con Tini y el detalle que dio que hablar
-DETALLE16|El futbolista eligió un traje blanco para la ceremonia en El Dok Haras, pero una elección de vestuario informal tras la fiesta captó la atención total en redes sociales
+NOTICIA16|“Se puso muy violento”: la anécdota de Susana y Carlos Monzón que Mirtha no pudo contar comp...
+DETALLE16|La conductora de La noche de Mirtha relató un momento que vivió junto a la diva de los teléfonos y el campeón de box en la década de 1970, pero le faltó un dato clave
 FUENTE16|La Nacion
-NOTICIA17|La Justicia condenó al neurocirujano Leopoldo Luque por la muerte de Diego Maradona
-DETALLE17|La decisión fue tomada por el Tribunal Oral en lo Criminal (TOC) N° 7 de San Isidro, integrado por los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani
+NOTICIA17|Precios en suba en el Mercado Agroganadero de Cañuelas
+DETALLE17|Con una entrada de 7731 cabezas, se pagó $4450 por novillos; el Índice Novillo del Mercado Agroganadero quedó en $3963,319
 FUENTE17|La Nacion
-NOTICIA18|Navidad 2026 EN VIVO: ¿llueve en Nochebuena? y todo lo que hay que saber para el 24 de dicie...
-DETALLE18|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
+NOTICIA18|El Congreso sancionó la ley del Súper RIGI, que amplía los beneficios para las grandes inver...
+DETALLE18|Diputados convalidó los cambios introducidos por el Senado, que extendió el alcance del régimen a sectores productivos ya existentes en el país; contempla ventajas fiscales, aduaneras y cambiarias por 30 años para “nuevas actividades económicas”
 FUENTE18|La Nacion
-NOTICIA19|Juicio por la muerte de Maradona EN VIVO: se conocieron las condenas a Leopoldo Luque, Agust...
-DETALLE19|Los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani dieron a conocer al mediodía su decisión; la Justicia falló que el neurocirujano fue responsable de la muerte del futbolista, ocurrida el 25 de noviembre de 2020 en una casa de un barrio privado de Tigre; en detalle, el resto de las penas
+NOTICIA19|Margaritas para Maradona: el gesto de amor de Dalma que volvió a florecer en el día del fall...
+DETALLE19|Integrantes de una agrupación repartieron 200 flores artesanales en los alrededores de los tribunales de San Isidro, donde se conoció la sentencia por la muerte del astro; el homenaje recuperó una tierna imagen familiar de 1989 en Nápoles
 FUENTE19|La Nacion
-NOTICIA20|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
-DETALLE20|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
+NOTICIA20|Se sorteó la Liga Profesional 2027: cuándo comienza, los superclásicos, las “parejas” y las ...
+DETALLE20|Se definió que el fútbol de primera división comience el fin de semana del 24 de enero; la competencia finalizará en diciembre
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
