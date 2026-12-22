@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|22.1 C - Mayormente despejado - Viento 28.5 km/h NO
-ACTUALIZADO|2026-12-22 12:23:39
+CLIMA|22.9 C - Mayormente despejado - Viento 29.2 km/h NO
+ACTUALIZADO|2026-12-22 13:01:22
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Juicio por la muerte de Maradona EN VIVO: se conoce la sentencia en el Tribunal de San Isidr...
-DETALLE1|Los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani darán a conocer al mediodía su decisión; las defensas de los principales acusados confían en la absolución
-FUENTE1|La Nacion
-NOTICIA2|Navidad 2026 EN VIVO: ¿llueve en Nochebuena? y todo lo que hay que saber para el 24 de dicie...
-DETALLE2|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
+NOTICIA1|Zelensky habló con Trump a dos días de las pausas de combate previstas para Navidad y Año Nuevo
+DETALLE1|El mandatario ucraniano señaló que Kiev espera un nuevo canje de cautivos y destacó el apoyo de Washington, a menos de 48 horas del comienzo de las interrupciones previstas en diciembre
+FUENTE1|Infobae Mundo
+NOTICIA2|Quién es Agustina Cosachov, la psiquiatra de Diego Maradona condenada a nueve años de prisión
+DETALLE2|La justicia determinó la responsabilidad de la profesional en el fallecimiento del ídolo del fútbol; el veredicto del Tribunal Oral en lo Criminal N.º 7 de San Isidro cierra un proceso judicial marcado por fuertes controversias técnicas y testimoniales
 FUENTE2|La Nacion
-NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE3|La divisa oficial cotiza a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
+NOTICIA3|Juicio por la muerte de Maradona: el llanto de sus hijos durante la lectura del veredicto
+DETALLE3|Dalma, Gianinna, Diego Junior y Diego Fernando estaban en primera fila en la sala de audiencias mientras se leían las condenas
 FUENTE3|La Nacion
-NOTICIA4|Sesión en el Senado y Diputados, EN VIVO: presupuesto 2027, súper RIGI y acuerdo con EE.UU. ...
-DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA4|Juicio por la muerte de Maradona EN VIVO: se conocieron las condenas a Leopoldo Luque, Agust...
+DETALLE4|Los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani dieron a conocer al mediodía su decisión; la Justicia falló que el neurocirujano fue responsable de la muerte del futbolista, ocurrida el 25 de noviembre de 2020 en una casa de un barrio privado de Tigre; en detalle, el resto de las penas
 FUENTE4|La Nacion
-NOTICIA5|Toto Kirzner será Olaf en Frozen: quiénes más se suman al elenco del musical
-DETALLE5|El actor interpretará al icónico muñeco de nieve en la primera producción en español del musical de Disney en el mundo
+NOTICIA5|Navidad 2026 EN VIVO: ¿llueve en Nochebuena? y todo lo que hay que saber para el 24 de dicie...
+DETALLE5|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
 FUENTE5|La Nacion
-NOTICIA6|Es mexicano y pagó una fianza de US$15.000 tras ser detenido por el ICE en un aeropuerto, pe...
-DETALLE6|Una jueza federal ordenó liberar a Sofía Larrondo, arrestada por el ICE en un aeropuerto de Seattle, cinco días después de que su padre obtuvo fianza.
+NOTICIA6|Las acciones y los bonos argentinos resisten a las bajas en las bolsas globales
+DETALLE6|Los activos locales tienden al alza en un contexto internacional poco favorable a partir de las nuevas restricciones a la exportación de chips en Estados Unidos
 FUENTE6|La Nacion
-NOTICIA7|Investigan una repentina desaparición de 199 ovejas
-DETALLE7|En la zona rural de Comallo, Río Negro, un productor denunció el faltante de su hacienda; hay un imputado por presunto abigeato
+NOTICIA7|En fotos: los famosos que dijeron presente en la despedida de Carlos Tévez
+DETALLE7|Bajo el lema “Adiós Apache”, el exfutbolista tuvo su partido homenaje en La Bombonera; las figuras que alentaron desde la tribuna
 FUENTE7|La Nacion
-NOTICIA8|Descubren fragmentos de Shakespeare copiados a mano en un cuaderno del siglo XVI
-DETALLE8|Un manuscrito de la Biblioteca Británica reveló siete extractos de "Much Ado About Nothing" registrados sin atribución por un lector anónimo vinculado a los Inns of Court de Londres
-FUENTE8|Infobae Mundo
-NOTICIA9|Expectativa por el veredicto del juicio por la muerte de Diego Maradona, que ya tiene un acu...
-DETALLE9|Este martes al mediodía los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani darán a conocer su decisión; las defensas de los principales acusados confían en la absolución
+NOTICIA8|Los puntos principales del acuerdo comercial con Estados Unidos que se iban a debatir en el ...
+DETALLE8|Contempla la aplicación y elimnación de aranceles, el ingreso de la Argentina al Consejo de Paz creado por Trump y una claúsula anti-China
+FUENTE8|La Nacion
+NOTICIA9|Quién es Leopoldo Luque, el neurocirujano y médico personal de Diego Maradona condenado a 10...
+DETALLE9|El neurocirujano fue condenado acusado de homicidio simple con dolo eventual bajo la causa por la muerte de Diego Armando Maradona
 FUENTE9|La Nacion
-NOTICIA10|Tras comprar 328.400 hectáreas: el empresario Martín Varsavsky reveló cinco consejos para tr...
-DETALLE10|Luego de adquirir, junto con la familia Barbera, la estancia El Sosneado, en Mendoza, analizó la crisis que atraviesan los productores locales y propuso alternativas
+NOTICIA10|Inestabilidad ejecutiva latinoamericana: de la protesta callejera a la salida anticipada
+DETALLE10|Un análisis de la caída de Fernando de la Rúa, a 25 años de su renuncia, y de las diferencias y similitudes con otras interrupciones presidenciales en América Latina: el peso de las protestas callejeras, los escándalos de corrupción y la debilidad política
 FUENTE10|La Nacion
-NOTICIA11|Video: la reacción de una luchadora argentina al darse cuenta de la lesión que sufrió su rival
-DETALLE11|Luego de la caída de la colombiana Alejandra Lara, Ailín Pérez notó de manera inmediata lo que le había ocurrido a su contrincante, se tomó de la cabeza y se alejó de su rival como pidiéndole disculpas
+NOTICIA11|Mamdani a Donald Trump por la “Operation Safe Passage” en Nueva York: “No necesitaríamos a l...
+DETALLE11|Zohran Mamdani rechazó el envío de la Guardia Nacional a Nueva York propuesto por Trump y destacó el despliegue de 100 policías adicionales en el metro
 FUENTE11|La Nacion
-NOTICIA12|Wall Street abrió a la baja por los chips: Nvidia cede tras la ley que endurece la venta de ...
-DETALLE12|Las acciones de fabricantes de semiconductores y de equipos para producirlos retrocedieron de forma generalizada, en un mercado que ya dudaba de la rentabilidad de la inteligencia artificial
-FUENTE12|Infobae Mundo
-NOTICIA13|Ernesto Tenembaum deja Radio con vos: “Imaginaba que iba a terminar de esta manera”
-DETALLE13|Después de 12 años al frente del programa “¿Y ahora quién podrá ayudarnos?“, el periodista anunció que cerrará su ciclo el 28 de febrero; también anticipó su salida de la radio Reynaldo Sietecase
+NOTICIA12|Superclásicos 2027: cuando juegan River y Boca, tras el sorteo de la Liga Profesional
+DETALLE12|El sorteo de los torneos Apertura y el Clausura definió que los dos clubes más importantes de la Argentina se cruzarán en la décima fecha
+FUENTE12|La Nacion
+NOTICIA13|La Justicia condenó al neurocirujano Leopoldo Luque por la muerte de Diego Maradona
+DETALLE13|La decisión fue tomada por el Tribunal Oral en lo Criminal (TOC) N° 7 de San Isidro, integrado por los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani
 FUENTE13|La Nacion
-NOTICIA14|Fin del misterio: ¿este 2027 es un año bisiesto?
-DETALLE14|Cada cuatro año los calendarios sufren una modificación y se les debe agregar un día; ¿de dónde surge el término “bisiesto”?
+NOTICIA14|Quién es Nancy Forlini, la coordinadora de la prepaga en la muerte de Diego Maradona condena...
+DETALLE14|Estaba a cargo de la coordinación de los cuidados domiciliarios del exfutbolista a través de Swiss Medical
 FUENTE14|La Nacion
-NOTICIA15|Javier Quintero, psiquiatra: “Todos tenemos pensamientos negativos alguna vez; el problema n...
-DETALLE15|El especialista español explicó cómo el hábito de anticipar lo peor moldea la respuesta del cerebro; la pregunta que se hace cuando le pasa y qué dicen los estudios
+NOTICIA15|Expectativa por el veredicto del juicio por la muerte de Diego Maradona, que ya tiene un acu...
+DETALLE15|Este martes al mediodía los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani dieron a conocer su decisión; las defensas de los principales acusados confían en la absolución
 FUENTE15|La Nacion
-NOTICIA16|Moria Casán le respondió a Susana Giménez y Marcela Tinayre puso en duda el retiro de Mirtha...
-DETALLE16|La conductora de eltrece negó haber criticado a Giménez durante 20 años y recordó cómo la ayudó tras una operación; la hija de la diva , por su parte, dijo que su madre va a extrañar la televisión
+NOTICIA16|Sesión en el Senado y Diputados, EN VIVO: presupuesto 2027, súper RIGI y acuerdo con EE.UU. ...
+DETALLE16|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE16|La Nacion
-NOTICIA17|Evangelina Anderson negó haber filtrado intimidades de Wanda Nara y reveló el vínculo que ti...
-DETALLE17|La modelo fue consultada por su ausencia en el gran festejo de 40 de la conductora; además, habló de las charlas que mantiene con el futbolista
+NOTICIA17|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE17|La divisa oficial cotiza a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1710 para la misma operación
 FUENTE17|La Nacion
-NOTICIA18|“Hasta ahora pude zafar”: construyó un muro de 500 metros y teme perder la casa si cede por ...
-DETALLE18|Daniel Brinatti es productor y contratista rural en General Deheza, Córdoba, donde el avance del agua amenaza las viviendas de tres familias y su maquinaria agrícola; reclama una intervención del gobierno provincial antes de que vuelvan las lluvias intensas
-FUENTE18|La Nacion
-NOTICIA19|Noticias del Uscis hoy: un informe revela el estancamiento en el procesamiento de los pedido...
-DETALLE19|Noticias del Uscis hoy: un informe revela demoras en el procesamiento de solicitudes de asilo en EE.UU., con 140.097 casos pendientes y más de 2000 aprobaciones
+NOTICIA18|Wall Street cotiza a la baja por los chips: Nvidia cede tras la ley que endurece la venta de...
+DETALLE18|Las acciones de fabricantes de semiconductores y de equipos para producirlos retrocedieron de forma generalizada, en un mercado que ya dudaba de la rentabilidad de la inteligencia artificial
+FUENTE18|Infobae Mundo
+NOTICIA19|“Mirtha no se va”: el canto de los invitados que emocionó a la conductora en su despedida de...
+DETALLE19|Tras el dúo de Elena Roger y Abel Pintos, decenas de figuras del mundo del espectáculo, el periodismo y la política sorprendieron a la diva desde una tribuna; conmovida, les agradeció el homenaje
 FUENTE19|La Nacion
-NOTICIA20|Subastarán dos pinturas del siglo XIV atribuidas a Andrea Vanni que habían sido robadas por ...
-DETALLE20|Ambas se ofrecían por un total de 200 euros en una casa de subastas alemana; Christie’s las ofrecerá en febrero con un valor estimado entre 800.000 y 1,2 millón de dólares
+NOTICIA20|El acuerdo comercial con Estados Unidos: expertos advierten que es “asimétrico”, que dañará ...
+DETALLE20|Crecen las dudas sobre el tratado que impulsan la gestión de Milei con la de Donald Trump; polémica por la claúsula anti-China; no prosperó el debate en el Senado
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
