@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24.9 C - Parcialmente nublado - Viento 27.9 km/h NO
-ACTUALIZADO|2026-12-22 17:58:43
+CLIMA|24.8 C - Mayormente despejado - Viento 28 km/h NO
+ACTUALIZADO|2026-12-22 18:01:15
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Navidad 2026: ¿llueve en Nochebuena? y todo lo que hay que saber para el 24 de diciembre
-DETALLE1|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
+NOTICIA1|El “milagro” que no ocurrió: la sangre de San Genaro permaneció sólida y la Iglesia pidió ev...
+DETALLE1|La reliquia del santo patrón de Nápoles no presentó su licuefacción habitual en la Catedral; el clero instó a los fieles a rechazar el fetichismo religioso
 FUENTE1|La Nacion
-NOTICIA2|Juicio por la muerte de Maradona: se conocieron las condenas a Leopoldo Luque, Agustina Cosa...
-DETALLE2|Los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani dieron a conocer al mediodía su decisión; la Justicia falló que el neurocirujano fue responsable de la muerte del futbolista, ocurrida el 25 de noviembre de 2020 en una casa de un barrio privado de Tigre; en detalle, el resto de las penas
+NOTICIA2|Qué enseña El Principito sobre el manejo de las emociones
+DETALLE2|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE2|La Nacion
-NOTICIA3|Cadena nacional de Javier Milei hoy, EN VIVO: habla el Presidente, en un día clave de sesión...
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|“La gracia del amor es abrazar también la imperfección del otro”, según el psicoanalista Gab...
+DETALLE3|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
 FUENTE3|La Nacion
-NOTICIA4|El Congreso sancionó la ley del Súper RIGI, que amplía los beneficios para las grandes inver...
-DETALLE4|Diputados convalidó los cambios introducidos por el Senado, que extendió el alcance del régimen a sectores productivos ya existentes en el país; contempla ventajas fiscales, aduaneras y cambiarias por 30 años para “nuevas actividades económicas”
+NOTICIA4|Estanislao Bachrach, biólogo molecular y divulgador de neurociencia, sobre la frustración: “...
+DETALLE4|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
 FUENTE4|La Nacion
-NOTICIA5|Dónde comer el 25 de diciembre y el 1 de enero: diez restaurantes abiertos en Buenos Aires l...
-DETALLE5|Desde cocina de mar y bodegones porteños hasta especialidades vietnamitas, pizzas napolitanas y coctelería en terrazas; qué ofrecen, sus horarios y direcciones
+NOTICIA5|“En un segundo puede pasarte algo que modifique tu historia”: Pilar Sordo, psicóloga, y la d...
+DETALLE5|En una entrevista con LA NACION, Pilar Sordo analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE5|La Nacion
-NOTICIA6|Sigue creciendo la cantidad de dólares que los argentinos guardan “debajo del colchón”
-DETALLE6|El stock atesorado fuera del sistema llegó a los US$287.699 millones al fin del tercer trimestre, según el Indec; la cuenta corriente fue superavitaria y la posición internacional neta de la Argentina siguió acreedora
+NOTICIA6|Cómo lograr que el cerebro descanse de verdad (y deje de pensar en todo)
+DETALLE6|La mente no se ‘apaga’ en estado de reposo, pero aprender algo nuevo o superar un reto puede ayudar a disminuir el agotamiento acumulado
 FUENTE6|La Nacion
-NOTICIA7|Chatearon por una app de citas, él quería conocerla, ella tenía miedo de que él supiera de s...
-DETALLE7|Kiki y Benja se conocieron por Happn, él quería conocerla y ella no se animaba a contarle la verdad sobre su discapacidad, ¿podría aceptarla como es?
+NOTICIA7|Navidad 2026: ¿llueve en Nochebuena? y todo lo que hay que saber para el 24 de diciembre
+DETALLE7|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
 FUENTE7|La Nacion
-NOTICIA8|“Asado de cancha”. Toda la intimidad del almuerzo con el que Tevez agasajó a sus amigos: piz...
-DETALLE8|Estancia Vigil, en Cardales, fue el lugar elegido por el “Apache” para la previa de su partido despedida en La Bombonera
+NOTICIA8|Juicio por la muerte de Maradona: se conocieron las condenas a Leopoldo Luque, Agustina Cosa...
+DETALLE8|Los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani dieron a conocer al mediodía su decisión; la Justicia falló que el neurocirujano fue responsable de la muerte del futbolista, ocurrida el 25 de noviembre de 2020 en una casa de un barrio privado de Tigre; en detalle, el resto de las penas
 FUENTE8|La Nacion
-NOTICIA9|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE9|La divisa oficial cotizó a $1655 en el Banco Nación, mientras que el dólar blue se ubicó en los $1705 para la misma operación; qué pasó con las reservas del BCRA
+NOTICIA9|Cadena nacional de Javier Milei hoy, EN VIVO: habla el Presidente, en un día clave de sesión...
+DETALLE9|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE9|La Nacion
-NOTICIA10|Cómo destacó la prensa internacional las condenas por la muerte de Diego Maradona
-DETALLE10|Los medios británicos y estadounidenses aclararon a sus lectores qué es el dolo eventual, mientras los italianos pusieron el foco en la familia y en el entorno del ex futbolista
-FUENTE10|Infobae Mundo
-NOTICIA11|Señalan a Irán por los reiterados ataques contra petroleros frente a la costa de Irak
-DETALLE11|Siete buques han sido alcanzados en una semana cerca de Basora, por donde sale la mayor parte del crudo que financia a Bagdad. La ofensiva coincide con el intento del Gobierno iraquí de desarmar a las milicias proiraníes
-FUENTE11|Infobae Mundo
-NOTICIA12|Condenaron a 22 años de cárcel a un importante productor agropecuario por “empujar” al suici...
-DETALLE12|Un jurado popular encontró culpable a Mario Alejandro Abreu, de 50 años, por la muerte de su pareja, Nadia Abigail Rivero Balmaceda, que tenía 23
+NOTICIA10|El Congreso sancionó la ley del Súper RIGI, que amplía los beneficios para las grandes inver...
+DETALLE10|Diputados convalidó los cambios introducidos por el Senado, que extendió el alcance del régimen a sectores productivos ya existentes en el país; contempla ventajas fiscales, aduaneras y cambiarias por 30 años para “nuevas actividades económicas”
+FUENTE10|La Nacion
+NOTICIA11|Dónde comer el 25 de diciembre y el 1 de enero: diez restaurantes abiertos en Buenos Aires l...
+DETALLE11|Desde cocina de mar y bodegones porteños hasta especialidades vietnamitas, pizzas napolitanas y coctelería en terrazas; qué ofrecen, sus horarios y direcciones
+FUENTE11|La Nacion
+NOTICIA12|Sigue creciendo la cantidad de dólares que los argentinos guardan “debajo del colchón”
+DETALLE12|El stock atesorado fuera del sistema llegó a los US$287.699 millones al fin del tercer trimestre, según el Indec; la cuenta corriente fue superavitaria y la posición internacional neta de la Argentina siguió acreedora
 FUENTE12|La Nacion
-NOTICIA13|El ramal Tigre del tren Mitre estará cerrado por más de un mes: cuándo deja de funcionar y q...
-DETALLE13|Por obras de renovación integral de vías y puentes ferroviarios, la línea no prestará servicio entre el 4 de enero y el 9 de febrero inclusive; los ramales José León Suárez y Bartolomé Mitre operarán con su recorrido completo
+NOTICIA13|Chatearon por una app de citas, él quería conocerla, ella tenía miedo de que él supiera de s...
+DETALLE13|Kiki y Benja se conocieron por Happn, él quería conocerla y ella no se animaba a contarle la verdad sobre su discapacidad, ¿podría aceptarla como es?
 FUENTE13|La Nacion
-NOTICIA14|Video: El Starship de SpaceX aterrizó en Texas y completó la primera recuperación total de u...
-DETALLE14|La nave de Elon Musk regresó a la Tierra después de un viaje de más de 22 horas y fue atrapada por los brazos robóticos de la torre de lanzamiento
+NOTICIA14|“Asado de cancha”. Toda la intimidad del almuerzo con el que Tevez agasajó a sus amigos: piz...
+DETALLE14|Estancia Vigil, en Cardales, fue el lugar elegido por el “Apache” para la previa de su partido despedida en La Bombonera
 FUENTE14|La Nacion
-NOTICIA15|Carlos Sadir anunció que va por la reelección en Jujuy y agravó la pelea con Gerardo Morales
-DETALLE15|El gobernador lanzó su candidatura y amaga con activar una purga en el Gabinete frente a la presión de su antiguo jefe; el exmandatario reclama cambios y apuesta a condicionar a su sucesor de cara a 2027
+NOTICIA15|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE15|La divisa oficial cotizó a $1655 en el Banco Nación, mientras que el dólar blue se ubicó en los $1705 para la misma operación; qué pasó con las reservas del BCRA
 FUENTE15|La Nacion
-NOTICIA16|Qué enseña El Principito sobre el manejo de las emociones
-DETALLE16|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
-FUENTE16|La Nacion
-NOTICIA17|“La gracia del amor es abrazar también la imperfección del otro”, según el psicoanalista Gab...
-DETALLE17|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
-FUENTE17|La Nacion
-NOTICIA18|Estanislao Bachrach, biólogo molecular y divulgador de neurociencia, sobre la frustración: “...
-DETALLE18|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
+NOTICIA16|Cómo destacó la prensa internacional las condenas por la muerte de Diego Maradona
+DETALLE16|Los medios británicos y estadounidenses aclararon a sus lectores qué es el dolo eventual, mientras los italianos pusieron el foco en la familia y en el entorno del ex futbolista
+FUENTE16|Infobae Mundo
+NOTICIA17|Señalan a Irán por los reiterados ataques contra petroleros frente a la costa de Irak
+DETALLE17|Siete buques han sido alcanzados en una semana cerca de Basora, por donde sale la mayor parte del crudo que financia a Bagdad. La ofensiva coincide con el intento del Gobierno iraquí de desarmar a las milicias proiraníes
+FUENTE17|Infobae Mundo
+NOTICIA18|Condenaron a 22 años de cárcel a un importante productor agropecuario por “empujar” al suici...
+DETALLE18|Un jurado popular encontró culpable a Mario Alejandro Abreu, de 50 años, por la muerte de su pareja, Nadia Abigail Rivero Balmaceda, que tenía 23
 FUENTE18|La Nacion
-NOTICIA19|“En un segundo puede pasarte algo que modifique tu historia”: Pilar Sordo, psicóloga, y la d...
-DETALLE19|En una entrevista con LA NACION, Pilar Sordo analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA19|El ramal Tigre del tren Mitre estará cerrado por más de un mes: cuándo deja de funcionar y q...
+DETALLE19|Por obras de renovación integral de vías y puentes ferroviarios, la línea no prestará servicio entre el 4 de enero y el 9 de febrero inclusive; los ramales José León Suárez y Bartolomé Mitre operarán con su recorrido completo
 FUENTE19|La Nacion
-NOTICIA20|Cómo lograr que el cerebro descanse de verdad (y deje de pensar en todo)
-DETALLE20|La mente no se ‘apaga’ en estado de reposo, pero aprender algo nuevo o superar un reto puede ayudar a disminuir el agotamiento acumulado
+NOTICIA20|Video: El Starship de SpaceX aterrizó en Texas y completó la primera recuperación total de u...
+DETALLE20|La nave de Elon Musk regresó a la Tierra después de un viaje de más de 22 horas y fue atrapada por los brazos robóticos de la torre de lanzamiento
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
