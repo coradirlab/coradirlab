@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24.1 C - Mayormente despejado - Viento 25 km/h NO
-ACTUALIZADO|2026-12-22 19:53:06
+CLIMA|23.8 C - Mayormente despejado - Viento 24.9 km/h NO
+ACTUALIZADO|2026-12-22 20:01:16
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Operativo León: Ponzio pasó de entrenador interino a firmar un contrato por dos temporadas e...
-DETALLE1|Los dos títulos y la conexión con el plantel y la gente definieron la continuidad del joven conductor; el nuevo cuerpo técnico y otros anuncios
-FUENTE1|La Nacion
-NOTICIA2|El temporal con granizo ya dejó hasta 24.000 hectáreas afectadas en la principal zona agrícola
-DETALLE2|Hay productores que deberán volver a sembrar y preocupa el impacto sobre el trigo pendiente de cosechar
+NOTICIA1|Trump recibe a Eisenkot en su residencia de Mar-a-Lago para abrir una nueva etapa en la rela...
+DETALLE1|La cita a puerta cerrada en la residencia de Florida es la primera conversación directa inédita desde la salida de Benjamín Netanyahu
+FUENTE1|Infobae Mundo
+NOTICIA2|Qué enseña El Principito sobre el manejo de las emociones
+DETALLE2|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE2|La Nacion
-NOTICIA3|Cadena nacional de Javier Milei hoy, EN VIVO: habla el Presidente, en un día clave de sesión...
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Cómo lograr que el cerebro descanse de verdad (y deje de pensar en todo)
+DETALLE3|La mente no se ‘apaga’ en estado de reposo, pero aprender algo nuevo o superar un reto puede ayudar a disminuir el agotamiento acumulado
 FUENTE3|La Nacion
-NOTICIA4|YPF, Shell, Pluspetrol y la petrolera de Neuquen presentaron un RIGI por US$23.068 millones ...
-DETALLE4|El proyecto comprende las áreas La Escalonada y Rincón de la Ceniza y prevé exportaciones por más de US$52.000 millones; es la tercera iniciativa de un plan de inversiones por US$44.000 millones
+NOTICIA4|Investigan una repentina desaparición de 199 ovejas
+DETALLE4|En la zona rural de Comallo, Río Negro, un productor denunció el faltante de su hacienda; hay un imputado por presunto abigeato
 FUENTE4|La Nacion
-NOTICIA5|Los ataques rusos paralizan los puentes de Zaporizhzhia y dividen a la ciudad
-DETALLE5|Los residentes relatan jornadas marcadas por sirenas constantes y desplazamientos que pueden extenderse hasta cinco horas por la destrucción de los cruces sobre el río Dniéper
-FUENTE5|Infobae Mundo
-NOTICIA6|Incautaron un avión proveniente de Bolivia con 450 kilos de cocaína: hay cinco detenidos
-DETALLE6|El operativo se realizó en la localidad de Piquillín, 40 kilómetros al este de la ciudad de Córdoba
+NOTICIA5|Tras comprar 328.400 hectáreas: el empresario Martín Varsavsky reveló cinco consejos para tr...
+DETALLE5|Luego de adquirir, junto con la familia Barbera, la estancia El Sosneado, en Mendoza, analizó la crisis que atraviesan los productores locales y propuso alternativas
+FUENTE5|La Nacion
+NOTICIA6|Lautaro Martínez se quedó sin su cuarta Supercopa de Italia: Lazio venció a Inter y se consa...
+DETALLE6|El conjunto dirigido por Gennaro Gattuso se impuso por 2-1 en San Siro gracias a un doblete del danés Gustav Isaksen y una extraordinaria actuación del arquero Christos Mandas
 FUENTE6|La Nacion
-NOTICIA7|Neymar renovó con Santos: de evitar el descenso a soñar con volver a conquistar la Copa Libe...
-DETALLE7|El brasileño extendió su vínculo hasta diciembre de 2027; el impacto de su regreso al club que lo formó y el desafío que afrontará a los 35 años
+NOTICIA7|Operativo León: Ponzio pasó de entrenador interino a firmar un contrato por dos temporadas e...
+DETALLE7|Los dos títulos y la conexión con el plantel y la gente definieron la continuidad del joven conductor; el nuevo cuerpo técnico y otros anuncios
 FUENTE7|La Nacion
-NOTICIA8|Allanan el estudio de Flavio Bolsonaro en Brasilia por la causa de lavado que precipitó su f...
-DETALLE8|El operativo, bautizado Aposta Fugaz (“Apuesta fugaz”), fue autorizado por el juez Alexandre de Moraes y afectó también a un abogado cercano al senador
+NOTICIA8|El temporal con granizo ya dejó hasta 24.000 hectáreas afectadas en la principal zona agrícola
+DETALLE8|Hay productores que deberán volver a sembrar y preocupa el impacto sobre el trigo pendiente de cosechar
 FUENTE8|La Nacion
-NOTICIA9|Revés: la Justicia declaró inconstitucionales cinco resoluciones del Senasa sobre la importa...
-DETALLE9|La Cámara Federal de La Plata hizo lugar al amparo de un laboratorio argentino y cuestionó la falta de respaldo técnico del régimen de autorización por equivalencia, que incluye a las vacunas contra la fiebre aftosa; la empresa pedirá una cautelar para impedir que continúe su aplicación
+NOTICIA9|Cadena nacional de Javier Milei hoy, EN VIVO: habla el Presidente, en un día clave de sesión...
+DETALLE9|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE9|La Nacion
-NOTICIA10|Para los jueces, “una atención oportuna y coordinada” podría haber evitado la muerte de Mara...
-DETALLE10|En los fundamentos de su fallo afirmaron que la esperable intervención de cada profesional ante los signos de deterioro de la salud del paciente marcó la línea divisoria entre la actuación dolosa y la culposa
+NOTICIA10|YPF, Shell, Pluspetrol y la petrolera de Neuquen presentaron un RIGI por US$23.068 millones ...
+DETALLE10|El proyecto comprende las áreas La Escalonada y Rincón de la Ceniza y prevé exportaciones por más de US$52.000 millones; es la tercera iniciativa de un plan de inversiones por US$44.000 millones
 FUENTE10|La Nacion
-NOTICIA11|Murió Alberto Poletti: un arquero fantástico, un guapo que jamás tembló en ningún estadio
-DETALLE11|Histórico de Estudiantes de la Plata, brilló durante el ciclo de Osvaldo Zubeldía en los años sesenta
-FUENTE11|La Nacion
-NOTICIA12|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
-DETALLE12|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
+NOTICIA11|Los ataques rusos paralizan los puentes de Zaporizhzhia y dividen a la ciudad
+DETALLE11|Los residentes relatan jornadas marcadas por sirenas constantes y desplazamientos que pueden extenderse hasta cinco horas por la destrucción de los cruces sobre el río Dniéper
+FUENTE11|Infobae Mundo
+NOTICIA12|Incautaron un avión proveniente de Bolivia con 450 kilos de cocaína: hay cinco detenidos
+DETALLE12|El operativo se realizó en la localidad de Piquillín, 40 kilómetros al este de la ciudad de Córdoba
 FUENTE12|La Nacion
-NOTICIA13|Alerta amarilla por tormentas en el AMBA para la noche del martes 22 de diciembre: los horar...
-DETALLE13|El SMN prevé tormentas fuertes en la Ciudad y el conurbano desde las 21 h. hasta las 3 h.; Zárate y Campana quedaron en naranja en la misma franja
+NOTICIA13|Neymar renovó con Santos: de evitar el descenso a soñar con volver a conquistar la Copa Libe...
+DETALLE13|El brasileño extendió su vínculo hasta diciembre de 2027; el impacto de su regreso al club que lo formó y el desafío que afrontará a los 35 años
 FUENTE13|La Nacion
-NOTICIA14|Ángel de Brito reveló la condición que Javier Milei le habría puesto a Pedro Rosemblat para ...
-DETALLE14|El Presidente exige un debate exclusivo sobre política y economía durante el encuentro en la Casa Rosada; el periodista Ángel de Brito confirmó el acuerdo tras consultar a fuentes oficiales
+NOTICIA14|Allanan el estudio de Flavio Bolsonaro en Brasilia por la causa de lavado que precipitó su f...
+DETALLE14|El operativo, bautizado Aposta Fugaz (“Apuesta fugaz”), fue autorizado por el juez Alexandre de Moraes y afectó también a un abogado cercano al senador
 FUENTE14|La Nacion
-NOTICIA15|La confianza del consumidor subió en diciembre un 4,8%, potenciada por los hogares de ingres...
-DETALLE15|El índice que elabora la Universidad Torcuato Di Tella aumentó en relación a noviembre, pero retrocedió un 5,70% a nivel interanual
+NOTICIA15|Revés: la Justicia declaró inconstitucionales cinco resoluciones del Senasa sobre la importa...
+DETALLE15|La Cámara Federal de La Plata hizo lugar al amparo de un laboratorio argentino y cuestionó la falta de respaldo técnico del régimen de autorización por equivalencia, que incluye a las vacunas contra la fiebre aftosa; la empresa pedirá una cautelar para impedir que continúe su aplicación
 FUENTE15|La Nacion
-NOTICIA16|La Corte dejó firme el sobreseimiento de Domingo Cavallo por la venta del predio a la Socied...
-DETALLE16|El máximo tribunal rechazó una queja del fiscal Raúl Pleé contra el fallo que había anulado las condenas por el paso del tiempo; no se pronunció sobre Carlos Menem porque la acción se extinguió con su muerte
+NOTICIA16|Para los jueces, “una atención oportuna y coordinada” podría haber evitado la muerte de Mara...
+DETALLE16|En los fundamentos de su fallo afirmaron que la esperable intervención de cada profesional ante los signos de deterioro de la salud del paciente marcó la línea divisoria entre la actuación dolosa y la culposa
 FUENTE16|La Nacion
-NOTICIA17|Eisenkot se reúne por primera vez con Trump para abrir una nueva etapa en la relación entre ...
-DETALLE17|El flamante primer ministro israelí mantendrá un encuentro con el presidente estadounidense en Mar-a-Lago y adelantó que Irán será el principal tema de la agenda, junto con la seguridad regional, la situación en Gaza y los vínculos con los países vecinos
-FUENTE17|Infobae Mundo
-NOTICIA18|Los Tipitos, de tocar en la calle a llenar teatros: una historia que siguen escribiendo
-DETALLE18|De las rondas callejeras en Villa Gesell y Mar del Plata a la calle Corrientes, la banda recorrió un extenso camino, plagó de clásicos su repertorio y sigue mirando el horizonte
+NOTICIA17|Murió Alberto Poletti: un arquero fantástico, un guapo que jamás tembló en ningún estadio
+DETALLE17|Histórico de Estudiantes de la Plata, brilló durante el ciclo de Osvaldo Zubeldía en los años sesenta
+FUENTE17|La Nacion
+NOTICIA18|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
+DETALLE18|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
 FUENTE18|La Nacion
-NOTICIA19|Momentos de descontrol en Diputados, con Milei y su hermana en uno de los palcos
-DETALLE19|Hubo escenas de tensión, gritos y el desalojo de un militante de Martín Menem del recinto
+NOTICIA19|Alerta amarilla por tormentas en el AMBA para la noche del martes 22 de diciembre: los horar...
+DETALLE19|El SMN prevé tormentas fuertes en la Ciudad y el conurbano desde las 21 h. hasta las 3 h.; Zárate y Campana quedaron en naranja en la misma franja
 FUENTE19|La Nacion
-NOTICIA20|Estados Unidos inutilizó un carguero en el golfo de Omán tras un nuevo intento de evadir el ...
-DETALLE20|El M/V Ken G, registrado en Panamá, perdió su capacidad de navegación tras recibir un impacto de precisión en la popa. El CENTCOM confirmó que sus tripulantes resultaron ilesos
-FUENTE20|Infobae Mundo
+NOTICIA20|Ángel de Brito reveló la condición que Javier Milei le habría puesto a Pedro Rosemblat para ...
+DETALLE20|El Presidente exige un debate exclusivo sobre política y economía durante el encuentro en la Casa Rosada; el periodista Ángel de Brito confirmó el acuerdo tras consultar a fuentes oficiales
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
