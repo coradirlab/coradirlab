@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|12.1 C - Nublado - Viento 1.7 km/h NO
-ACTUALIZADO|2026-12-22 04:01:24
+CLIMA|11.7 C - Parcialmente nublado - Viento 2.6 km/h N
+ACTUALIZADO|2026-12-22 05:00:12
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Más de 30 mil usuarios quedaron sin luz en el AMBA durante la madrugada
-DETALLE1|Los cortes de suministro eléctrico se registraron en distintos barrios de la ciudad de Buenos Aires y localidades del conurbano bonaerense; Edesur concentra la mayor cantidad de interrupciones
+NOTICIA1|“Todos queremos que venga el boom hipotecario”: Qué falta para que más argentinos compren su...
+DETALLE1|La responsable de préstamos hipotecarios de uno de los bancos privados con la tasa más baja, analiza qué frena la demanda, el impacto de los fondos de la Anses y las perspectivas para 2027
 FUENTE1|La Nacion
-NOTICIA2|“En un segundo puede pasarte algo que modifique tu historia”: Pilar Sordo, psicóloga, y la d...
-DETALLE2|En una entrevista con LA NACION, Pilar Sordo analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA2|Una tortuga de 10 kilos fue atropellada en Maryland y nadó de regreso a su casa tras 55 días...
+DETALLE2|Una serpentina con daños en el caparazón fue liberado el 18 de diciembre en el lugar donde vivía, tras recibir atención veterinaria en Clarksburg.
 FUENTE2|La Nacion
-NOTICIA3|Fisuras en el sistema Milei
-DETALLE3|Problemas de aceptación social del programa; crisis en el Mercosur y Lula da señales de inflexibilidad; China, al rescate de Caputo; los planteos del FMI; cambios de autoridades en la DGI; el vínculo entre Auguadra y Lázaro Báez; el control de la SIDE
+NOTICIA3|Javier Milei y sus medidas, en vivo: “Nunca negamos que hay un sector que no la está pasando...
+DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Javier Milei y sus medidas, en vivo: “Nunca negamos que hay un sector que no la está pasando...
-DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA4|Más de 30 mil usuarios quedaron sin luz en el AMBA durante la madrugada
+DETALLE4|Los cortes de suministro eléctrico se registraron en distintos barrios de la ciudad de Buenos Aires y localidades del conurbano bonaerense; Edesur concentra la mayor cantidad de interrupciones
 FUENTE4|La Nacion
-NOTICIA5|Por qué Zohran Mamdani no puede ser candidato presidencial en Estados Unidos
-DETALLE5|Zohran Mamdani no puede ser candidato presidencial por haber nacido en Uganda. Qué exige la Constitución y qué cargos pueden ocupar los naturalizados.
+NOTICIA5|“En un segundo puede pasarte algo que modifique tu historia”: Pilar Sordo, psicóloga, y la d...
+DETALLE5|En una entrevista con LA NACION, Pilar Sordo analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE5|La Nacion
-NOTICIA6|Revelan que EE.UU. prepara redadas del ICE cerca de Navidad en Texas para detener inmigrante...
-DETALLE6|Revelan planes de redadas del ICE en Houston durante las fiestas navideñas, en medio de una disputa legal entre Texas y la ciudad. Esto es lo que se sabe
-FUENTE6|La Nacion
-NOTICIA7|Susana Giménez sorprendió a Mirtha Legrand al revelar que ya no tiene contrato con Telefe: “...
-DETALLE7|Durante su paso por la mesa con la que la diva se despidió de la televisión, la conductora contó por qué se encuentra alejada de la pantalla
+NOTICIA6|Eisenkot se reúne por primera vez con Trump para abrir una nueva etapa en la relación entre ...
+DETALLE6|El flamante primer ministro israelí mantendrá un encuentro con el presidente estadounidense en Mar-a-Lago y adelantó que Irán será el principal tema de la agenda, junto con la seguridad regional, la situación en Gaza y los vínculos con los países vecinos
+FUENTE6|Infobae Mundo
+NOTICIA7|Fisuras en el sistema Milei
+DETALLE7|Problemas de aceptación social del programa; crisis en el Mercosur y Lula da señales de inflexibilidad; China, al rescate de Caputo; los planteos del FMI; cambios de autoridades en la DGI; el vínculo entre Auguadra y Lázaro Báez; el control de la SIDE
 FUENTE7|La Nacion
-NOTICIA8|Recorrió el mundo con sus tres hijos y transformó la paternidad en una aventura sin filtros:...
-DETALLE8|Con un itinerario distinto para cada uno, emprendió tres travesías separadas, sin comodidades ni planes rígidos, dejó que ellos eligieran el rumbo en cada destino
-FUENTE8|La Nacion
-NOTICIA9|Cómo lograr que el cerebro descanse de verdad (y deje de pensar en todo)
-DETALLE9|La mente no se ‘apaga’ en estado de reposo, pero aprender algo nuevo o superar un reto puede ayudar a disminuir el agotamiento acumulado
-FUENTE9|La Nacion
-NOTICIA10|La escritora modelo: nació en Pinamar, su primera campaña se “colgó” en Times Square, public...
-DETALLE10|En un gran momento personal, nos habla de su historia de amor, los prejuicios que enfrentó y los sueños que la impulsan a seguir adelante
-FUENTE10|La Nacion
-NOTICIA11|Edición Especial. Aves de Argentina.
-DETALLE11|
+NOTICIA8|Seguros de autos: fijaron nuevas reglas para la destrucción total y la reparación de vehículos
+DETALLE8|La medida quedó establecida a través de la Resolución Sintetizada 542/2026 de la Superintendencia de Seguros de la Nación, publicada en el Boletín Oficial. Qué indica la normativa para determinar la pérdida total y cuáles son las condiciones a partir de ahora para los arreglos e indemnizaciones.
+FUENTE8|Clarin
+NOTICIA9|Harrison Ford, actor de Hollywood, sobre su futuro y la jubilación: "Cuando ya no esté, me h...
+DETALLE9|Harrison Ford, actor de Hollywood, sobre su futuro y la jubilación: "Cuando ya no esté, me habré retirado"
+FUENTE9|Clarin
+NOTICIA10|Catalina Vallejos, 37 años, revela la insólita propuesta que recibió: "Me ofrecieron 150 mil...
+DETALLE10|La influencer chilena contó que un desconocido le transfirió dinero por la imagen y que aceptó el trato.Lo reveló en el programa Reinas en off, donde otras dos figuras recordaron propuestas aún más insólitas.
+FUENTE10|Clarin
+NOTICIA11|Por qué Zohran Mamdani no puede ser candidato presidencial en Estados Unidos
+DETALLE11|Zohran Mamdani no puede ser candidato presidencial por haber nacido en Uganda. Qué exige la Constitución y qué cargos pueden ocupar los naturalizados.
 FUENTE11|La Nacion
-NOTICIA12|Resultado de la LVBP y tabla de posiciones con el número mágico del Round Robin 2027 en Vene...
-DETALLE12|El Round Robin 2027 de la LVBP comienza el 2 de enero, con cinco equipos y 16 juegos por club, y la Serie Final arranca el 23 de enero, al mejor de siete juegos
+NOTICIA12|Revelan que EE.UU. prepara redadas del ICE cerca de Navidad en Texas para detener inmigrante...
+DETALLE12|Revelan planes de redadas del ICE en Houston durante las fiestas navideñas, en medio de una disputa legal entre Texas y la ciudad. Esto es lo que se sabe
 FUENTE12|La Nacion
-NOTICIA13|Ampliación del Monumental: el Gobierno le otorgó a River un beneficio impositivo para aument...
-DETALLE13|La medida fue establecida mediante el Decreto 1518/2026, publicado en el Boletín Oficial de este martes. El proyecto contempla una cubierta de 35.000 metros cuadrados, una nueva fachada y un aumento de aproximadamente 17.000 espectadores en la capacidad.
-FUENTE13|Clarin
-NOTICIA14|Milei reunió a sus legisladores en una cena en la quinta de Olivos y este martes hablará por...
-DETALLE14|Recibió a diputados y senadores junto a Karina Milei y ambos dieron mensajes; tras la grabación del discurso, brindará con sus ministros y principales colaboradores en la Casa Rosada
-FUENTE14|La Nacion
-NOTICIA15|El Gobierno eximió a River del pago de derechos de importación para las obras de ampliación ...
-DETALLE15|La medida fue oficializada mediante un decreto publicado en el Boletín Oficial; el proyecto contempla el techado de las tribunas, la incorporación de 17.000 localidades y la modernización del estadio de cara al Mundial 2030
-FUENTE15|La Nacion
-NOTICIA16|El dictador Kim Jong-Un anunció “nuevas medidas adicionales” para fortalecer las fuerzas nuc...
-DETALLE16|“Nuestro Partido y nuestro gobierno preservarán y aplicarán rigurosamente la línea incondicional de desarrollo orientada al fortalecimiento de las fuerzas nucleares”, declaró el líder norcoreano durante la Tercera Reunión Plenaria Ampliada del Noveno Comité Central del partido gobernante
-FUENTE16|Infobae Mundo
-NOTICIA17|Kuwait activó sus defensas aéreas ante amenazas de misiles y drones tras un ataque de Irán c...
-DETALLE17|La Guardia Revolucionaria del régimen iraní aseguró que el ataque contra un sistema Patriot estadounidense en la base aérea de Alí al Salem fue una respuesta a una incursión militar de Estados Unidos en territorio iraní. No se informaron daños
-FUENTE17|Infobae Mundo
-NOTICIA18|Así fue la despedida de Mirtha Legrand de la televisión: “Han hecho de mí una mujer muy feliz”
-DETALLE18|Una charla de mujeres, la presencia de Susana Giménez, con blooper incluido, un emotivo número musical y decenas de famosos formaron parte del último programa de la diva
+NOTICIA13|Susana Giménez sorprendió a Mirtha Legrand al revelar que ya no tiene contrato con Telefe: “...
+DETALLE13|Durante su paso por la mesa con la que la diva se despidió de la televisión, la conductora contó por qué se encuentra alejada de la pantalla
+FUENTE13|La Nacion
+NOTICIA14|Thich Nhat Hanh, monje budista vietnamita, dejó una lección para Navidad: "El regalo más pre...
+DETALLE14|El valor de brindar nuestro tiempo y la escucha activa. La importancia de los encuentros genuinos y con sentido.
+FUENTE14|Clarin
+NOTICIA15|Isabel Cuesta, experta en crianza, advierte sobre el error que limita la autonomía de los ni...
+DETALLE15|Criar hijos independientes implica mucho más que enseñarles a obedecer.Darles espacio para decidir, equivocarse y afrontar frustraciones también es una forma de cuidarlos.
+FUENTE15|Clarin
+NOTICIA16|Sara, de 23 años, dejó la ciudad para vivir sola en una casa en Laponia y ahora recorre 110 ...
+DETALLE16|La joven finlandesa abandonó Oulu en busca de un lugar con más espacio.En su nuevo hogar vive más relajada, a pesar de todos los desafíos que significa ser independiente y de la distancia que la separa de su trabajo.
+FUENTE16|Clarin
+NOTICIA17|Recorrió el mundo con sus tres hijos y transformó la paternidad en una aventura sin filtros:...
+DETALLE17|Con un itinerario distinto para cada uno, emprendió tres travesías separadas, sin comodidades ni planes rígidos, dejó que ellos eligieran el rumbo en cada destino
+FUENTE17|La Nacion
+NOTICIA18|Cómo lograr que el cerebro descanse de verdad (y deje de pensar en todo)
+DETALLE18|La mente no se ‘apaga’ en estado de reposo, pero aprender algo nuevo o superar un reto puede ayudar a disminuir el agotamiento acumulado
 FUENTE18|La Nacion
-NOTICIA19|Khadija Amin salió de Afganistán tras vivir un matrimonio forzado y perder a sus hijos: “Mi ...
-DETALLE19|Fue obligada a casarse a los 19 años, sufrió violencia durante seis años y perdió la custodia de sus tres hijos.Periodista de la televisión nacional, huyó de los talibanes en 2021 y hoy vive como refugiada en España.
-FUENTE19|Clarin
-NOTICIA20|Rosatti habló del intento de robo de su auto oficial y respaldó el proyecto de reforma para ...
-DETALLE20|El presidente de la Corte Suprema dijo que la iniciativa es “innovadora” y explicó cómo funciona el máximo tribunal con tres integrantes
+NOTICIA19|La escritora modelo: nació en Pinamar, su primera campaña se “colgó” en Times Square, public...
+DETALLE19|En un gran momento personal, nos habla de su historia de amor, los prejuicios que enfrentó y los sueños que la impulsan a seguir adelante
+FUENTE19|La Nacion
+NOTICIA20|Edición Especial. Aves de Argentina.
+DETALLE20|
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
