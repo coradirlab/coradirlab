@@ -1,22 +1,22 @@
 CANAL|CoradirLab TV
-CLIMA|14.8 C - Llovizna - Viento 3.3 km/h SO
-ACTUALIZADO|2026-12-21 22:45:16
+CLIMA|14.6 C - Llovizna - Viento 3.2 km/h SO
+ACTUALIZADO|2026-12-21 23:01:15
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, en vivo: el Presidente recibe a sus legisladores y prepara la ca...
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
+DETALLE1|Minutos antes de las 22.30, eltrece dio comienzo al especial con el que la diva marca su retiro de la pantalla
 FUENTE1|La Nacion
-NOTICIA2|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
-DETALLE2|Puntualmente, a las 22.30, eltrece dio comienzo al especial con el que la diva marca su retiro de la pantalla
+NOTICIA2|Javier Milei y sus medidas, en vivo: el Presidente recibe a sus legisladores y prepara la ca...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Hay alerta naranja y amarilla por tormentas fuertes y calor extremo para este martes 22 de d...
-DETALLE3|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires la máxima será de 31°C
+NOTICIA3|El último programa de Mirtha Legrand: las redes reaccionaron con emotivos mensajes
+DETALLE3|La Chiqui emocionó a más de uno con su última aparición al frente de su histórico ciclo; los usuarios pidieron que continúe
 FUENTE3|La Nacion
-NOTICIA4|Insólito. El jurado popular debía decidir si condenaba a un productor cordobés por femicidio...
-DETALLE4|Las altas temperaturas provocaron la caída del servicio de energía en los tribunales de Villa Dolores, en Córdoba; el acusado, Mario Alejandro Abreu, fue llevado a su casa, con custodia; la sentencia será este martes
+NOTICIA4|Hay alerta naranja y amarilla por tormentas fuertes y calor extremo para este martes 22 de d...
+DETALLE4|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires la máxima será de 31°C
 FUENTE4|La Nacion
-NOTICIA5|El último programa de Mirtha Legrand: las redes reaccionaron con emotivos mensajes
-DETALLE5|La Chiqui emocionó a más de uno con su última aparición al frente de su histórico ciclo; los usuarios pidieron que continúe
+NOTICIA5|Insólito. El jurado popular debía decidir si condenaba a un productor cordobés por femicidio...
+DETALLE5|Las altas temperaturas provocaron la caída del servicio de energía en los tribunales de Villa Dolores, en Córdoba; el acusado, Mario Alejandro Abreu, fue llevado a su casa, con custodia; la sentencia será este martes
 FUENTE5|La Nacion
 NOTICIA6|Tiramisú navideño, la versión del clásico postre italiano ideal para la mesa dulce de Navidad
 DETALLE6|La preparación se puede realizar con anticipación y conservar en la heladera hasta el momento de servir; los secretos para conseguir un resultado perfecto; los detalles en la nota
