@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24.8 C - Parcialmente nublado - Viento 26.2 km/h NO
-ACTUALIZADO|2026-12-22 16:26:50
+CLIMA|25.1 C - Parcialmente nublado - Viento 26.8 km/h NO
+ACTUALIZADO|2026-12-22 17:01:20
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Cadena nacional de Javier Milei hoy, EN VIVO: habla el Presidente, en un día clave de sesión...
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Del control de precios al RIGI: el Gobierno rediseña el Ministerio de Economía y elimina 127...
+DETALLE1|La reorganización anunciada por Federico Sturzenegger alcanza a seis secretarías; qué estructuras se suprimen y cuáles se crean
 FUENTE1|La Nacion
-NOTICIA2|Copa Argentina 2027: todos los cruces de los 32avos de final y cómo quedó el cuadro del torneo
-DETALLE2|Los 64 equipos participantes conocieron sus respectivos caminos hacia la final del certamen federal donde Boca defiende el título conseguido menos de un mes
+NOTICIA2|Cadena nacional de Javier Milei hoy, EN VIVO: habla el Presidente, en un día clave de sesión...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|El consumo masivo creció por segundo mes consecutivo en noviembre, pero acumula una caída de...
-DETALLE3|Las ventas aumentaron 1,8% interanual, impulsadas por los comercios de cercanía, farmacias y compras por Internet; los supermercados volvieron a registrar una contracción
+NOTICIA3|Se demora la tasación de una tercera quinta que la Justicia vincula con la AFA
+DETALLE3|Es porque la Cámara Federal ordenó medidas de prueba previas; los investigadores creen que Pantano y Conte simularon su venta, porque se registraron ingresos y pagos posteriores a la operación
 FUENTE3|La Nacion
-NOTICIA4|Zaira Nara habló del embarazo de la China Suárez y Mauro Icardi: “A veces creo en las coinci...
-DETALLE4|La modelo y conductora manifestó su preocupación por la situación de sus sobrinas y se refirió con ambigüedad acerca de la decisión de la pareja de hacer el anuncio muy cerca del cumpleaños de su hermana, Wanda
+NOTICIA4|Diputados: el Gobierno convirtió en ley el presupuesto 2027 y el Súper RIGI en una sesión co...
+DETALLE4|Ante la incertidumbre sobre la posibilidad de volver a sesionar la semana próxima, el oficialismo amplió el temario; también se debatirán cinco tratados internacionales y una serie de iniciativas económicas impulsadas por aliados
 FUENTE4|La Nacion
-NOTICIA5|Gianinna Maradona rompió el silencio tras conocerse la sentencia por la muerte de su padre: ...
-DETALLE5|La hija menor de Diego Maradona y Claudia Villafañe rompió el silencio al salir del Tribunal y se refirió a la condena que recibieron los acusados por el fallecimiento de su padre
+NOTICIA5|Tras varias concesiones, el Gobierno logró sancionar el presupuesto 2027
+DETALLE5|En la sesión de hoy, Diputados convalidó los cambios que introdujo el Senado; las negociaciones elevaron las partidas en más de $2,6 billones respecto del proyecto original; se estima un crecimiento de 4%, un dólar a $1847 y una inflación del 18% anual
 FUENTE5|La Nacion
-NOTICIA6|La Corte Suprema falló a favor de bajar las cuotas de los créditos hipotecarios UVA tomados ...
-DETALLE6|Rechazó las presentaciones de los bancos en unas 20 causas y dejó firme el reclamo de los clientes, que se vieron afectados por la suba de la inflación
+NOTICIA6|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE6|La divisa oficial cotiza a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1710 para la misma operación
 FUENTE6|La Nacion
-NOTICIA7|Hallaron tres sarcófagos de 3.200 años en Egipto y el descubrimiento podría resolver un mist...
-DETALLE7|El descubrimiento se produjo en Saqqara y los sarcófagos pertenecen al príncipe Khaemwaset, hijo del faraón, y a la reina Isetnofret I. El hallazgo podría aportar pistas clave sobre el lugar donde fue enterrado el príncipe, cuyo destino sigue siendo un misterio.
-FUENTE7|Clarin
-NOTICIA8|Chile denuncia penalmente a dos ejecutivos de Anglo American por la contaminación del río Ma...
-DETALLE8|Los directivos enfrentan hasta 13 años de prisión, mientras crecen las protestas y los cacerolazos en la capital tras los vertidos de aguas ácidas que obligaron a recurrir a fuentes alternativas de abastecimiento
+NOTICIA7|“Se puso muy violento”: la anécdota de Susana y Carlos Monzón que Mirtha no pudo contar comp...
+DETALLE7|La conductora de La noche de Mirtha relató un momento que vivió junto a la diva de los teléfonos y el campeón de box en la década de 1970, pero le faltó un dato clave
+FUENTE7|La Nacion
+NOTICIA8|Precios en suba en el Mercado Agroganadero de Cañuelas
+DETALLE8|Con una entrada de 7731 cabezas, se pagó $4450 por novillos; el Índice Novillo del Mercado Agroganadero quedó en $3963,319
 FUENTE8|La Nacion
-NOTICIA9|Murió Alberto Poletti, el arquero del Estudiantes campeón de la Intercontinental en 1968, a ...
-DETALLE9|El club platense despidió al “Flaco” a través de sus redes sociales; fue el guardián del arco del inolvidable equipo de Osvaldo Zubeldía, que marcó una época del fútbol argentina
+NOTICIA9|El Congreso sancionó la ley del Súper RIGI, que amplía los beneficios para las grandes inver...
+DETALLE9|Diputados convalidó los cambios introducidos por el Senado, que extendió el alcance del régimen a sectores productivos ya existentes en el país; contempla ventajas fiscales, aduaneras y cambiarias por 30 años para “nuevas actividades económicas”
 FUENTE9|La Nacion
-NOTICIA10|La Corte dejó firme el sobreseimiento de Horacio Rodríguez Larreta en la causa por el Paseo ...
-DETALLE10|El máximo tribunal rechazó un recurso de la fiscalía, que reclamaba profundizar la investigación sobre presuntas irregularidades en la licitación de la obra. También quedaron desvinculados del expediente el exministro de Transporte Guillermo Dietrich y otros exfuncionarios.
-FUENTE10|Clarin
-NOTICIA11|Imputaron a Manuel Adorni y a su esposa por presunta evasión tributaria
-DETALLE11|La fiscal Gabriela Ruiz Morales formalizó la acusación en el fuero Penal Económico luego de que Comodoro Py descartara el delito de enriquecimiento ilícito.La investigación apunta al manejo de más de 523.000 dólares en efectivo no declarados que se habrían destinado a la compra de propiedades, refacciones y viajes.
-FUENTE11|Clarin
-NOTICIA12|Cuánto cuesta el m2 de construcción en noviembre 2026
-DETALLE12|Resumen del precio por m2 de los modelos de ARQ Clarín.Los principales índices del sector.
-FUENTE12|Clarin
-NOTICIA13|Navidad 2026 EN VIVO: ¿llueve en Nochebuena? y todo lo que hay que saber para el 24 de dicie...
-DETALLE13|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
+NOTICIA10|Margaritas para Maradona: el gesto de amor de Dalma que volvió a florecer en el día del fall...
+DETALLE10|Integrantes de una agrupación repartieron 200 flores artesanales en los alrededores de los tribunales de San Isidro, donde se conoció la sentencia por la muerte del astro; el homenaje recuperó una tierna imagen familiar de 1989 en Nápoles
+FUENTE10|La Nacion
+NOTICIA11|Se sorteó la Liga Profesional 2027: cuándo comienza, los superclásicos, las “parejas” y las ...
+DETALLE11|Se definió que el fútbol de primera división comience el fin de semana del 24 de enero; la competencia finalizará en diciembre
+FUENTE11|La Nacion
+NOTICIA12|La Justicia condenó a los seis acusados de la muerte de Diego Armando Maradona
+DETALLE12|El Tribunal Oral en lo Criminal (TOC) N° 7 de San Isidro dio a conocer el veredicto del juicio por el fallecimiento del astro mundial del fútbol
+FUENTE12|La Nacion
+NOTICIA13|Cecilia Ponce, nutricionista: “No se trata de prohibir el placer de comer, sino de evitar qu...
+DETALLE13|La especialista en sensibilidades alimentarias y envejecimiento celular asegura que los hábitos y lo que se consume pueden frenar el deterioro
 FUENTE13|La Nacion
-NOTICIA14|Adiós a las hormigas en casa: el truco casero con ajo para ahuyentarlas sin usar insecticidas
-DETALLE14|Las altas temperaturas y la humedad empujan a estos insectos hacia cocinas, terrazas y zonas con restos de comida.Un ingrediente económico y muy popular gana lugar como alternativa a los productos químicos.
-FUENTE14|Clarin
-NOTICIA15|“Si un niño toma lavandina, no hay que provocarle el vómito”: la advertencia del médico Jorg...
-DETALLE15|El especialista explicó en LN+ cómo actuar ante la ingesta accidental de un producto de limpieza y desmintió una creencia popular: la leche no neutraliza el cloro
+NOTICIA14|El gobierno de EE.UU. demanda a la plataforma de videojuegos infantiles Roblox
+DETALLE14|Junto a los fiscales de Utah, Pensilvania y otros estados afirma que la plataforma online no protege a los menores y los deja a merced de depredadores sexuales
+FUENTE14|La Nacion
+NOTICIA15|El Ministerio de Cultura de España compró el archivo personal de la escritora Ana María Matu...
+DETALLE15|El material incluye más de 5.000 cartas y la biblioteca con unos 1.100 volúmenes de la autora española, que recibió el premio Cervantes en 2010
 FUENTE15|La Nacion
-NOTICIA16|Juicio por la muerte de Maradona EN VIVO: se conocieron las condenas a Leopoldo Luque, Agust...
-DETALLE16|Los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani dieron a conocer al mediodía su decisión; la Justicia falló que el neurocirujano fue responsable de la muerte del futbolista, ocurrida el 25 de noviembre de 2020 en una casa de un barrio privado de Tigre; en detalle, el resto de las penas
+NOTICIA16|El look de Rodrigo De Paul para su casamiento con Tini y el detalle que dio que hablar
+DETALLE16|El futbolista eligió un traje blanco para la ceremonia en El Dok Haras, pero una elección de vestuario informal tras la fiesta captó la atención total en redes sociales
 FUENTE16|La Nacion
-NOTICIA17|Tras comprar 328.400 hectáreas: el empresario Martín Varsavsky reveló cinco consejos para tr...
-DETALLE17|Luego de adquirir, junto con la familia Barbera, la estancia El Sosneado, en Mendoza, analizó la crisis que atraviesan los productores locales y propuso alternativas
+NOTICIA17|La Justicia condenó al neurocirujano Leopoldo Luque por la muerte de Diego Maradona
+DETALLE17|La decisión fue tomada por el Tribunal Oral en lo Criminal (TOC) N° 7 de San Isidro, integrado por los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani
 FUENTE17|La Nacion
-NOTICIA18|Nintendo presentó el primer tráiler oficial de The Legend of Zelda: de qué trata, cuál es el...
-DETALLE18|La compañía publicó un adelanto de la película, que se estrena a fines de abril de 2027
+NOTICIA18|Navidad 2026 EN VIVO: ¿llueve en Nochebuena? y todo lo que hay que saber para el 24 de dicie...
+DETALLE18|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
 FUENTE18|La Nacion
-NOTICIA19|Copa Libertadores 2027: cuándo empieza y qué equipos argentinos la jugarán
-DETALLE19|La nueva edición del torneo más importante de Sudamérica contará con la participación de siete clubes de la Argentina, entre los que destacan Boca y River
+NOTICIA19|Juicio por la muerte de Maradona EN VIVO: se conocieron las condenas a Leopoldo Luque, Agust...
+DETALLE19|Los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani dieron a conocer al mediodía su decisión; la Justicia falló que el neurocirujano fue responsable de la muerte del futbolista, ocurrida el 25 de noviembre de 2020 en una casa de un barrio privado de Tigre; en detalle, el resto de las penas
 FUENTE19|La Nacion
-NOTICIA20|El consumo masivo repuntó en noviembre por segundo mes consecutivo
-DETALLE20|El mes pasado el índice rebotó 1,8% en la comparación contra el mismo mes del 2025.Son datos de la consultora Scentia.
-FUENTE20|Clarin
+NOTICIA20|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
+DETALLE20|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
