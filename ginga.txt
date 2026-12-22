@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|12.8 C - Parcialmente nublado - Viento 0.9 km/h O
-ACTUALIZADO|2026-12-22 03:01:19
+CLIMA|12.2 C - Nublado - Viento 1.4 km/h NO
+ACTUALIZADO|2026-12-22 03:58:05
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Resultado de la LVBP y tabla de posiciones con el número mágico del Round Robin 2027 en Vene...
-DETALLE1|El Round Robin 2027 de la LVBP comienza el 2 de enero, con cinco equipos y 16 juegos por club, y la Serie Final arranca el 23 de enero, al mejor de siete juegos
+NOTICIA1|Fisuras en el sistema Milei
+DETALLE1|Problemas de aceptación social del programa; crisis en el Mercosur y Lula da señales de inflexibilidad; China, al rescate de Caputo; los planteos del FMI; cambios de autoridades en la DGI; el vínculo entre Auguadra y Lázaro Báez; el control de la SIDE
 FUENTE1|La Nacion
-NOTICIA2|Milei reunió a sus legisladores en una cena en la quinta de Olivos y este martes hablará por...
-DETALLE2|Recibió a diputados y senadores junto a Karina Milei y ambos dieron mensajes; tras la grabación del discurso, brindará con sus ministros y principales colaboradores en la Casa Rosada
+NOTICIA2|Javier Milei y sus medidas, en vivo: “Nunca negamos que hay un sector que no la está pasando...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: “Nunca negamos que hay un sector que no la está pasando...
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Por qué Zohran Mamdani no puede ser candidato presidencial en Estados Unidos
+DETALLE3|Zohran Mamdani no puede ser candidato presidencial por haber nacido en Uganda. Qué exige la Constitución y qué cargos pueden ocupar los naturalizados.
 FUENTE3|La Nacion
-NOTICIA4|El Gobierno eximió a River del pago de derechos de importación para las obras de ampliación ...
-DETALLE4|La medida fue oficializada mediante un decreto publicado en el Boletín Oficial; el proyecto contempla el techado de las tribunas, la incorporación de 17.000 localidades y la modernización del estadio de cara al Mundial 2030
+NOTICIA4|Revelan que EE.UU. prepara redadas del ICE cerca de Navidad en Texas para detener inmigrante...
+DETALLE4|Revelan planes de redadas del ICE en Houston durante las fiestas navideñas, en medio de una disputa legal entre Texas y la ciudad. Esto es lo que se sabe
 FUENTE4|La Nacion
-NOTICIA5|El dictador Kim Jong-Un anunció “nuevas medidas adicionales” para fortalecer las fuerzas nuc...
-DETALLE5|“Nuestro Partido y nuestro gobierno preservarán y aplicarán rigurosamente la línea incondicional de desarrollo orientada al fortalecimiento de las fuerzas nucleares”, declaró el líder norcoreano durante la Tercera Reunión Plenaria Ampliada del Noveno Comité Central del partido gobernante
-FUENTE5|Infobae Mundo
-NOTICIA6|Kuwait activó sus defensas aéreas ante amenazas de misiles y drones tras un ataque de Irán c...
-DETALLE6|La Guardia Revolucionaria del régimen iraní aseguró que el ataque contra un sistema Patriot estadounidense en la base aérea de Alí al Salem fue una respuesta a una incursión militar de Estados Unidos en territorio iraní. No se informaron daños
-FUENTE6|Infobae Mundo
-NOTICIA7|Así fue la despedida de Mirtha Legrand de la televisión: “Han hecho de mí una mujer muy feliz”
-DETALLE7|Una charla de mujeres, la presencia de Susana Giménez, con blooper incluido, un emotivo número musical y decenas de famosos formaron parte del último programa de la diva
+NOTICIA5|Susana Giménez sorprendió a Mirtha Legrand al revelar que ya no tiene contrato con Telefe: “...
+DETALLE5|Durante su paso por la mesa con la que la diva se despidió de la televisión, la conductora contó por qué se encuentra alejada de la pantalla
+FUENTE5|La Nacion
+NOTICIA6|Recorrió el mundo con sus tres hijos y transformó la paternidad en una aventura sin filtros:...
+DETALLE6|Con un itinerario distinto para cada uno, emprendió tres travesías separadas, sin comodidades ni planes rígidos, dejó que ellos eligieran el rumbo en cada destino
+FUENTE6|La Nacion
+NOTICIA7|Cómo lograr que el cerebro descanse de verdad (y deje de pensar en todo)
+DETALLE7|La mente no se ‘apaga’ en estado de reposo, pero aprender algo nuevo o superar un reto puede ayudar a disminuir el agotamiento acumulado
 FUENTE7|La Nacion
-NOTICIA8|Khadija Amin salió de Afganistán tras vivir un matrimonio forzado y perder a sus hijos: “Mi ...
-DETALLE8|Fue obligada a casarse a los 19 años, sufrió violencia durante seis años y perdió la custodia de sus tres hijos.Periodista de la televisión nacional, huyó de los talibanes en 2021 y hoy vive como refugiada en España.
-FUENTE8|Clarin
-NOTICIA9|Rosatti habló del intento de robo de su auto oficial y respaldó el proyecto de reforma para ...
-DETALLE9|El presidente de la Corte Suprema dijo que la iniciativa es “innovadora” y explicó cómo funciona el máximo tribunal con tres integrantes
+NOTICIA8|La escritora modelo: nació en Pinamar, su primera campaña se “colgó” en Times Square, public...
+DETALLE8|En un gran momento personal, nos habla de su historia de amor, los prejuicios que enfrentó y los sueños que la impulsan a seguir adelante
+FUENTE8|La Nacion
+NOTICIA9|Edición Especial. Aves de Argentina.
+DETALLE9|
 FUENTE9|La Nacion
-NOTICIA10|Salió a comprar una cerveza, lo golpearon, lo atropellaron y murió: hay un hombre detenido y...
-DETALLE10|La víctima estaba con sus hijos y un nieto cuando lo atacaron en El Bolsón.La Justicia dispuso prisión preventiva para uno de los sospechosos.
-FUENTE10|Clarin
-NOTICIA11|"Muletillas automáticas que delatan nuestra arquitectura mental"
-DETALLE11|
+NOTICIA10|Resultado de la LVBP y tabla de posiciones con el número mágico del Round Robin 2027 en Vene...
+DETALLE10|El Round Robin 2027 de la LVBP comienza el 2 de enero, con cinco equipos y 16 juegos por club, y la Serie Final arranca el 23 de enero, al mejor de siete juegos
+FUENTE10|La Nacion
+NOTICIA11|Ampliación del Monumental: el Gobierno le otorgó a River un beneficio impositivo para aument...
+DETALLE11|La medida fue establecida mediante el Decreto 1518/2026, publicado en el Boletín Oficial de este martes. El proyecto contempla una cubierta de 35.000 metros cuadrados, una nueva fachada y un aumento de aproximadamente 17.000 espectadores en la capacidad.
 FUENTE11|Clarin
-NOTICIA12|Mirtha Legrand y una última mesaza llena de recuerdos, un chiste familiar que “salió mal” y ...
-DETALLE12|La diva de la televisión, de 99 años, se despidió de su histórico programa acompañada de su familia y de Susana Giménez
+NOTICIA12|Milei reunió a sus legisladores en una cena en la quinta de Olivos y este martes hablará por...
+DETALLE12|Recibió a diputados y senadores junto a Karina Milei y ambos dieron mensajes; tras la grabación del discurso, brindará con sus ministros y principales colaboradores en la Casa Rosada
 FUENTE12|La Nacion
-NOTICIA13|Rating: cuánto midió la despedida de Mirtha Legrand de la TV
-DETALLE13|El programa especial de La noche de Mirtha fue seguido por más de 680.000 televidentes, sólo en AMBA, según los datos de la medidora Ibope
+NOTICIA13|El Gobierno eximió a River del pago de derechos de importación para las obras de ampliación ...
+DETALLE13|La medida fue oficializada mediante un decreto publicado en el Boletín Oficial; el proyecto contempla el techado de las tribunas, la incorporación de 17.000 localidades y la modernización del estadio de cara al Mundial 2030
 FUENTE13|La Nacion
-NOTICIA14|Horacio Rosatti habló sobre el último intento de robo de su auto: "Estos infortunios empieza...
-DETALLE14|El presidente del tribunal supremo aludió a una visita a esa ciudad santafesina y un pedido suyo sobre el problema del narcotráfico como posible detonante.También se refirió a hackeos a su computadora.
-FUENTE14|Clarin
-NOTICIA15|Casa con protección patrimonial: qué se puede reformar y qué no antes de comprarla
-DETALLE15|Verificar la catalogación, las posibilidades de intervención y los plazos de aprobación permite determinar si la propiedad realmente se adapta al uso y a la inversión que tiene previstos el comprador.
-FUENTE15|La Nacion
-NOTICIA16|Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, ...
-DETALLE16|Minutos antes de las 22.30, eltrece dio comienzo al especial con el que la diva marcó su retiro de la pantalla, con una mesa que tuvo a Susana Giménez, Marcela Tinayre y Juana Viale como grandes invitadas
+NOTICIA14|El dictador Kim Jong-Un anunció “nuevas medidas adicionales” para fortalecer las fuerzas nuc...
+DETALLE14|“Nuestro Partido y nuestro gobierno preservarán y aplicarán rigurosamente la línea incondicional de desarrollo orientada al fortalecimiento de las fuerzas nucleares”, declaró el líder norcoreano durante la Tercera Reunión Plenaria Ampliada del Noveno Comité Central del partido gobernante
+FUENTE14|Infobae Mundo
+NOTICIA15|Kuwait activó sus defensas aéreas ante amenazas de misiles y drones tras un ataque de Irán c...
+DETALLE15|La Guardia Revolucionaria del régimen iraní aseguró que el ataque contra un sistema Patriot estadounidense en la base aérea de Alí al Salem fue una respuesta a una incursión militar de Estados Unidos en territorio iraní. No se informaron daños
+FUENTE15|Infobae Mundo
+NOTICIA16|Así fue la despedida de Mirtha Legrand de la televisión: “Han hecho de mí una mujer muy feliz”
+DETALLE16|Una charla de mujeres, la presencia de Susana Giménez, con blooper incluido, un emotivo número musical y decenas de famosos formaron parte del último programa de la diva
 FUENTE16|La Nacion
-NOTICIA17|La emblemática isla de Bariloche que se renovó, recuperó su restaurante y parte de su historia
-DETALLE17|En el corazón del Nahuel Huapi, Isla Victoria recuperó parte de su patrimonio arquitectónico con su restaurante histórico y la puesta en valor de la Casa Anchorena
-FUENTE17|La Nacion
-NOTICIA18|Bajo una alerta antiaérea casi constante, los ucranianos siguen con sus rutinas pese a los a...
-DETALLE18|En los últimos tres meses, las sirenas antiaéreas sonaron en la capital ucraniana un promedio de más de seis veces al día. Los ataques rusos se intensificaron a lo largo de 2026 y ya no se limitan a las horas de la noche
-FUENTE18|Infobae Mundo
-NOTICIA19|La inquietante tesis de Rosatti
-DETALLE19|La inmoralidad de juzgar a supuestos responsables de la represión de los años 70 y no a los líderes de las organizaciones terroristas es una doble vara que interpela a la sociedad
-FUENTE19|La Nacion
-NOTICIA20|Salvajes paros con rehenes
+NOTICIA17|Khadija Amin salió de Afganistán tras vivir un matrimonio forzado y perder a sus hijos: “Mi ...
+DETALLE17|Fue obligada a casarse a los 19 años, sufrió violencia durante seis años y perdió la custodia de sus tres hijos.Periodista de la televisión nacional, huyó de los talibanes en 2021 y hoy vive como refugiada en España.
+FUENTE17|Clarin
+NOTICIA18|Rosatti habló del intento de robo de su auto oficial y respaldó el proyecto de reforma para ...
+DETALLE18|El presidente de la Corte Suprema dijo que la iniciativa es “innovadora” y explicó cómo funciona el máximo tribunal con tres integrantes
+FUENTE18|La Nacion
+NOTICIA19|Salió a comprar una cerveza, lo golpearon, lo atropellaron y murió: hay un hombre detenido y...
+DETALLE19|La víctima estaba con sus hijos y un nieto cuando lo atacaron en El Bolsón.La Justicia dispuso prisión preventiva para uno de los sospechosos.
+FUENTE19|Clarin
+NOTICIA20|"Muletillas automáticas que delatan nuestra arquitectura mental"
 DETALLE20|
-FUENTE20|La Nacion
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
