@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24.2 C - Parcialmente nublado - Viento 29.2 km/h NO
-ACTUALIZADO|2026-12-22 15:26:03
+CLIMA|24.6 C - Parcialmente nublado - Viento 26.5 km/h NO
+ACTUALIZADO|2026-12-22 16:01:22
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La Corte confirmó el cierre de la causa contra Larreta y Dietrich por el Paseo del Bajo
-DETALLE1|Dejó firme sus sobreseimientos y rechazó la apelación de la fiscalía
+NOTICIA1|Gran Bretaña evalúa vetar el ingreso de la Argentina a uno de los mayores acuerdos comercial...
+DETALLE1|Según The Guardian, Londres busca presionar a Milei para que dé marcha atrás con las sanciones contra las empresas que explotan los recursos naturales de las islas, en lo que considera una “guerra económica”
 FUENTE1|La Nacion
-NOTICIA2|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
-DETALLE2|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
+NOTICIA2|Cadena nacional de Javier Milei hoy, EN VIVO: habla el Presidente, en un día clave de sesión...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Lionel Messi compartió fotos inéditas del casamiento de Tini y De Paul: un partido de truco,...
-DETALLE3|El excapitán de la selección argentina publicó imágenes de su fin de semana en Buenos Aires, donde asistió a la boda de su compañero de Inter Miami y a la despedida de Carlos Tevez
+NOTICIA3|El Gobierno ratificó como jefe de la SIDE a Cristian Auguadra tras las revelaciones sobre su...
+DETALLE3|El vocero presidencial, Adrián Ravier, dijo que el funcionario “sigue en su función” y buscó relativizar la publicación de LA NACION
 FUENTE3|La Nacion
-NOTICIA4|El Gobierno ratificó como jefe de la SIDE a Cristian Auguadra tras las revelaciones sobre su...
-DETALLE4|El vocero Adrián Ravier dijo que el funcionario “sigue en su función” y buscó relativizar la publicación de LA NACION
+NOTICIA4|La Justicia condenó al neurocirujano Leopoldo Luque por la muerte de Diego Maradona
+DETALLE4|La decisión fue tomada por el Tribunal Oral en lo Criminal (TOC) N° 7 de San Isidro, integrado por los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani
 FUENTE4|La Nacion
-NOTICIA5|Cadena nacional de Javier Milei hoy, EN VIVO: habla el presidente, en un día clave de sesión...
-DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE5|La Nacion
-NOTICIA6|Diputados: el Gobierno convirtió en ley el presupuesto 2027 y el Súper RIGI en una sesión co...
-DETALLE6|Ante la incertidumbre sobre la posibilidad de volver a sesionar la semana próxima, el oficialismo amplió el temario; también se debatirán cinco tratados internacionales y una serie de iniciativas económicas impulsadas por aliados
+NOTICIA5|Tras una llamada con Trump, Zelensky anunció que Estados Unidos enviará más interceptores Pa...
+DETALLE5|El mandatario ucraniano afirmó que Washington autorizó apoyo para la defensa aérea, luego de una conversación con el presidente norteamericano, aunque la Casa Blanca no confirmó de inmediato el contacto
+FUENTE5|Infobae Mundo
+NOTICIA6|Murió Alberto Poletti, el arquero del Estudiantes campeón de la Intercontinental en 1968, a ...
+DETALLE6|El club platense despidió al “Flaco” a través de sus redes sociales; fue el guardián del arco del inolvidable equipo de Osvaldo Zubeldía, que marcó una época del fútbol argentina
 FUENTE6|La Nacion
-NOTICIA7|Dos toros criados en el país se consagraron campeones del mundo
-DETALLE7|Las cabañas El Amargo, de Santa Fe, y El Porvenir, de Córdoba, obtuvieron el máximo reconocimiento en un concurso internacional de genética bovina con Braford y Brangus, respectivamente
+NOTICIA7|La reacción de los diarios del mundo a la condena de los acusados por la muerte de Maradona
+DETALLE7|Medios internacionales se hicieron eco de la noticia durante este martes
 FUENTE7|La Nacion
-NOTICIA8|Un bombardeo atribuido a Arabia Saudita mató a 19 civiles en un campamento de Saná
-DETALLE8|Las autoridades sanitarias bajo control hutí reportaron 35 heridos, incluidos ocho mujeres y siete menores, tras el impacto en Ahfad Bilal, donde continuaban las labores de recuperación e identificación de las víctimas
-FUENTE8|Infobae Mundo
-NOTICIA9|Tras varias concesiones, el Gobierno logró sancionar el presupuesto 2027
-DETALLE9|En la sesión de hoy, Diputados convalidó los cambios que introdujo el Senado; las negociaciones elevaron las partidas en más de $2,6 billones respecto del proyecto original; se estima un crecimiento de 4%, un dólar a $1847 y una inflación del 18% anual
+NOTICIA8|Un mes para llenarlo y 1,2 millones de barriles: empieza la cuenta regresiva para el oleoduc...
+DETALLE8|YPF completó la conexión con el ducto que aportará el crudo; el proceso comenzaría en las próximas semanas; la primera exportación desde Río Negro se espera para marzo
+FUENTE8|La Nacion
+NOTICIA9|Copa Argentina 2027: estos son los rivales confirmados de River y Boca
+DETALLE9|Los dos clubes más importantes del país se enfrentarán en la primera ronda frente a rivales que militan en el Federal A
 FUENTE9|La Nacion
-NOTICIA10|Las vacaciones familiares de Valu Cervantes y Enzo Fernández en Finlandia: nieve, trineos y ...
-DETALLE10|La pareja aprovechó la pausa deportiva de Navidad para disfrutar de una escapada con sus hijos Olivia y Benjamín, y la influencer se ocupó de documentar todo el viaje
+NOTICIA10|Copa Argentina 2027: todos los cruces de los 32avos de final y cómo quedó el cuadro del torneo
+DETALLE10|Los 64 equipos participantes conocieron sus respectivos caminos hacia la final del certamen federal donde Boca defiende el título conseguido menos de un mes
 FUENTE10|La Nacion
-NOTICIA11|Qué enseña El Principito sobre el manejo de las emociones
-DETALLE11|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
-FUENTE11|La Nacion
-NOTICIA12|“La gracia del amor es abrazar también la imperfección del otro”, según el psicoanalista Gab...
-DETALLE12|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
+NOTICIA11|Conoció a Jacqueline Kennedy, protagonizó un litigio judicial y hoy es un símbolo turístico ...
+DETALLE11|Un marinero encontró al animal moribundo entre las olas y lo bautizó en homenaje a un capitán caído durante la Segunda Guerra Mundial. Pese a que el original murió en 1985, un zoológico alemán envió un reemplazo para mantener la tradición
+FUENTE11|Infobae Mundo
+NOTICIA12|La Corte confirmó el cierre de la causa contra Rodríguez Larreta y Dietrich por la obra Pase...
+DETALLE12|Dejó firmes sus sobreseimientos y rechazó la apelación de la fiscalía por presuntas irregularidades en la licitación durante la gestión de Pro
 FUENTE12|La Nacion
-NOTICIA13|Estanislao Bachrach, biólogo molecular y divulgador de neurociencia, sobre la frustración: “...
-DETALLE13|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
+NOTICIA13|Calendario electoral: cuándo se vota para gobernador en Tucumán 2027
+DETALLE13|La provincia definirá sus autoridades en una fecha diferente a la de los comicios nacionales; qué cargos se renuevan
 FUENTE13|La Nacion
-NOTICIA14|“En un segundo puede pasarte algo que modifique tu historia”: Pilar Sordo, psicóloga, y la d...
-DETALLE14|En una entrevista con LA NACION, Pilar Sordo analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA14|Escapó de la guerra en Ucrania, vive en Lisboa y cruzó el Atlántico para fotografiar a Tevez...
+DETALLE14|Alina Kvitka estuvo acreditada en el partido de despedida del Apache; “Ver a personas de todas las edades unidas por el mismo amor por el fútbol me resultó conmovedor”, sostuvo a LA NACION
 FUENTE14|La Nacion
-NOTICIA15|Cómo lograr que el cerebro descanse de verdad (y deje de pensar en todo)
-DETALLE15|La mente no se ‘apaga’ en estado de reposo, pero aprender algo nuevo o superar un reto puede ayudar a disminuir el agotamiento acumulado
+NOTICIA15|Juicio por la muerte de Maradona EN VIVO: se conocieron las condenas a Leopoldo Luque, Agust...
+DETALLE15|Los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani dieron a conocer al mediodía su decisión; la Justicia falló que el neurocirujano fue responsable de la muerte del futbolista, ocurrida el 25 de noviembre de 2020 en una casa de un barrio privado de Tigre; en detalle, el resto de las penas
 FUENTE15|La Nacion
-NOTICIA16|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE16|La divisa oficial cotiza a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1710 para la misma operación
+NOTICIA16|La ciencia según la IA: la máquina hace las preguntas y ofrece 100 millones para que científ...
+DETALLE16|Anthropic hace un llamamiento para validar las ‘Conjeturas de Claude’ a cambio de dinero en metálico y tiempo de computación. Varios expertos alertan del peligro de que una empresa dirija la investigación y anule la creatividad humana
 FUENTE16|La Nacion
-NOTICIA17|La Justicia condenó al neurocirujano Leopoldo Luque por la muerte de Diego Maradona
-DETALLE17|La decisión fue tomada por el Tribunal Oral en lo Criminal (TOC) N° 7 de San Isidro, integrado por los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani
+NOTICIA17|El Congreso sancionó la ley del Súper RIGI, que amplía los beneficios para las grandes inver...
+DETALLE17|Diputados convalidó los cambios introducidos por el Senado, que extendió el alcance del régimen a sectores productivos ya existentes en el país; contempla ventajas fiscales, aduaneras y cambiarias por 30 años para “nuevas actividades económicas”
 FUENTE17|La Nacion
-NOTICIA18|Allanan el estudio de Flavio Bolsonaro en Brasilia por la causa de lavado que precipitó su f...
-DETALLE18|El operativo, bautizado Aposta Fugaz (“Apuesta fugaz”), fue autorizado por el juez Alexandre de Moraes y afectó también a un abogado cercano al senador
+NOTICIA18|Copa Argentina 2027: así quedó el cuadro, con los cruces de 32vos de final confirmados tras ...
+DETALLE18|Este martes se sortearon las llaves de la próxima edición del torneo más federal del país; cuándo podría haber clásicos y contra qué equipo debuta el campeón defensor, Boca
 FUENTE18|La Nacion
-NOTICIA19|El riesgo país sube, pero se mantiene por debajo de los 800 puntos
-DETALLE19|Mientras los bonos ceden, las acciones argentinas tienden al alza en un contexto internacional poco favorable a partir de las nuevas restricciones a la exportación de chips en Estados Unidos
+NOTICIA19|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
+DETALLE19|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
 FUENTE19|La Nacion
-NOTICIA20|Qué se sabe de los ciberataques a los supermercados Coto y La Anónima en la Argentina
-DETALLE20|La Anónima confirmó un intento de ciberataque que pudo neutralizar; mientras, el sitio de Coto sigue sin funcionar; la cadena de supermercados entregará los pedidos realizados para esta semana de Navidad
+NOTICIA20|Lionel Messi compartió fotos inéditas del casamiento de Tini y De Paul: un partido de truco,...
+DETALLE20|El excapitán de la selección argentina publicó imágenes de su fin de semana en Buenos Aires, donde asistió a la boda de su compañero de Inter Miami y a la despedida de Carlos Tevez
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
