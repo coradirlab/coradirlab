@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|23.7 C - Mayormente despejado - Viento 30.9 km/h NO
-ACTUALIZADO|2026-12-22 14:07:57
+CLIMA|23.9 C - Parcialmente nublado - Viento 30.3 km/h NO
+ACTUALIZADO|2026-12-22 14:49:24
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Un corazón desmesurado: así de lastimado terminó el cuerpo de Diego Armando Maradona
-DETALLE1|
+NOTICIA1|Se sorteó la Liga Profesional 2027: cuándo comienza, los superclásicos, las “parejas” y las ...
+DETALLE1|Se definió que el fútbol de primera división comience el fin de semana del 24 de enero; la competencia finalizará en diciembre
 FUENTE1|La Nacion
-NOTICIA2|La reacción de Antonela Roccuzzo al primer posteo de Tini Stoessel y De Paul: “Siempre felic...
-DETALLE2|La mujer de Lionel Messi fue una de las primeras en comentar las fotos oficiales del casamiento; qué dijo
+NOTICIA2|La Justicia condenó al neurocirujano Leopoldo Luque por la muerte de Diego Maradona
+DETALLE2|La decisión fue tomada por el Tribunal Oral en lo Criminal (TOC) N° 7 de San Isidro, integrado por los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani
 FUENTE2|La Nacion
-NOTICIA3|Así es el vestido de novia de Tini Stoessel: todos los detalles y la inspiración en Rapunzel
-DETALLE3|Se reveló un video con la prueba final del diseño creado por Ludovic de Saint Sernin para su casamiento con Rodrigo De Paul
+NOTICIA3|Según la psicología, si una persona mira hacia abajo mientras camina no quiere decir que sea...
+DETALLE3|Este hábito puede pasar inadvertido para muchos, pero, según los especialistas en salud mental, podría estar relacionado con distintos estados emocionales y mecanismos de atención; qué significa y qué dicen los estudios
 FUENTE3|La Nacion
-NOTICIA4|Tini Stoessel y Rodrigo De Paul revelaron las primeras imágenes de su casamiento
-DETALLE4|Luego del hermetismo que mantuvieron en torno a su boda, los flamantes novios compartieron con sus fanáticos las postales de su unión
+NOTICIA4|El diputado Guillermo Michel le solicitó al Gobierno que informe sobre una iniciativa europe...
+DETALLE4|Presentó un proyecto de resolución para que detalle gestiones luego de que trascendiera la posibilidad de restricciones a las exportaciones de cultivos destinados a combustibles sostenibles de aviación
 FUENTE4|La Nacion
-NOTICIA5|Citan a indagatoria para hoy a Sergio Berni por arruinar la escena del crimen del fiscal Nisman
-DETALLE5|Lo dispuso el juez Julián Ercolini; es una causa paralela a la que se investiga como homicidio
+NOTICIA5|Las vacaciones familiares de Valu Cervantes y Enzo Fernández en Finlandia: nieve, trineos y ...
+DETALLE5|La pareja aprovechó la pausa deportiva de Navidad para disfrutar de una escapada con sus hijos Olivia y Benjamín, y la influencer se ocupó de documentar todo el viaje
 FUENTE5|La Nacion
-NOTICIA6|Juicio por la muerte de Maradona EN VIVO: se conocieron las condenas a Leopoldo Luque, Agust...
-DETALLE6|Los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani dieron a conocer al mediodía su decisión; la Justicia falló que el neurocirujano fue responsable de la muerte del futbolista, ocurrida el 25 de noviembre de 2020 en una casa de un barrio privado de Tigre; en detalle, el resto de las penas
+NOTICIA6|Sesión en el Senado y Diputados, EN VIVO: presupuesto 2027, súper RIGI y acuerdo con EE.UU. ...
+DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|Una por una, todas las condenas a los acusados por la muerte de Diego Maradona y por qué no ...
-DETALLE7|La decisión fue tomada por el Tribunal Oral en lo Criminal (TOC) N°7 de San Isidro; por unanimidad, los jueces aplicaron penas a seis profesionales de la salud; el neurocirujano Luque, quien recibió más años
+NOTICIA7|Grandes empresas que fueron malos negocios: qué se puede esperar de cuatro de las acciones f...
+DETALLE7|Nvidia, Tesla, Google y Microsoft acumulan caídas de hasta más de 20%; el mercado cuestiona cuánto tardarán en rendir las inversiones que hoy presionan sobre la caja de las compañías
 FUENTE7|La Nacion
-NOTICIA8|El pueblo australiano con 13 habitantes que construyó el matamoscas más grande del mundo par...
-DETALLE8|La estructura, instalada junto a la carretera entre Adelaida y Alice Springs, busca que los conductores se desvíen hacia esta localidad, donde el único comercio podría beneficiarse de nuevas paradas
-FUENTE8|Infobae Mundo
-NOTICIA9|Navidad 2026 EN VIVO: ¿llueve en Nochebuena? y todo lo que hay que saber para el 24 de dicie...
-DETALLE9|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
+NOTICIA8|Las acciones y los bonos argentinos resisten a las bajas en las bolsas globales
+DETALLE8|Los activos locales tienden al alza en un contexto internacional poco favorable a partir de las nuevas restricciones a la exportación de chips en Estados Unidos
+FUENTE8|La Nacion
+NOTICIA9|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE9|La divisa oficial cotiza a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1710 para la misma operación
 FUENTE9|La Nacion
-NOTICIA10|Un hacker afirma haber robado datos de miles de periodistas franceses y París abrió una inve...
-DETALLE10|Una base atribuida a la CCIJP contiene domicilios, teléfonos, fotos, correos electrónicos y seudónimos, mientras la fiscalía examina el origen del archivo y Reporteros Sin Fronteras prepara acciones legales
-FUENTE10|Infobae Mundo
-NOTICIA11|Investigadores hallan 120 líneas inéditas de la épica babilónica de Erra, el mayor hallazgo ...
-DETALLE11|Un asiriólogo de la Universidad de Múnich y un colega iraquí recuperaron el 20% de un texto que permanecía inaccesible desde la década de 1980
-FUENTE11|Infobae Mundo
-NOTICIA12|Por qué nunca antes entraron tantos dólares por el comercio exterior como en 2026
-DETALLE12|El saldo a favor entre exportaciones e importaciones de bienes será casi 60% mayor que el máximo de 2024; la suba de los precios internacionales y el salto de la energía explican buena parte de la mejora
+NOTICIA10|Jefe del DHS: “Si Texas dejara de cooperar con el ICE y se convirtiera en un estado santuari...
+DETALLE10|La cooperación con ICE en Texas depende de leyes estatales vigentes. Qué dijo el DHS, qué cambió en Houston y qué puede variar cuando Hinojosa asuma.
+FUENTE10|La Nacion
+NOTICIA11|En plena tensión, EE.UU. anuncia ejercicios militares cerca de Cuba y desplegará más marines...
+DETALLE11|El despliegue incluiría a varios centenares de marines y se realizaría en el marco de ejercicios militares en el Caribe; La Habana advirtió sobre las consecuencias de una eventual intervención
+FUENTE11|La Nacion
+NOTICIA12|Lionel Messi compartió fotos inéditas del casamiento de Tini y De Paul: un partido de truco,...
+DETALLE12|El excapitán de la selección argentina publicó imágenes de su fin de semana en Buenos Aires, donde asistió a la boda de su compañero de Inter Miami y a la despedida de Carlos Tevez
 FUENTE12|La Nacion
-NOTICIA13|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
-DETALLE13|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
+NOTICIA13|Ernesto Tenembaum deja Radio con vos: “Imaginaba que iba a terminar de esta manera”
+DETALLE13|Después de 12 años al frente del programa “¿Y ahora quién podrá ayudarnos?“, el periodista anunció que cerrará su ciclo el 28 de febrero; también anticipó su salida de la radio Reynaldo Sietecase
 FUENTE13|La Nacion
-NOTICIA14|Alerta por la llegada de tormentas para este martes 22 de diciembre en la ciudad de Buenos A...
-DETALLE14|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias
+NOTICIA14|La chicana de Claudio “Chiqui” Tapia al gobierno porteño por la organización de los partidos...
+DETALLE14|Durante el sorteo de la Liga Profesional, el presidente de la AFA se burló de los funcionarios porteños que habían resaltado el operativo por la despedida de Carlos Tevez; también hubo quejas de otros dirigentes
 FUENTE14|La Nacion
-NOTICIA15|Así se jugarán los torneos Apertura y Clausura 2027, tras el sorteo
-DETALLE15|Se definió que el fútbol de Primera División dará comienzo el fin de semana del 24 de enero; la competencia finalizará en diciembre
+NOTICIA15|Quién es Leopoldo Luque, el neurocirujano y médico personal de Diego Maradona condenado a 10...
+DETALLE15|La decisión fue tomada por el Tribunal Oral en lo Criminal (TOC) N° 7 de San Isidro, integrado por los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani
 FUENTE15|La Nacion
-NOTICIA16|¿Leopoldo Luque queda detenido ante la pena de diez años por la muerte de Maradona?
-DETALLE16|El Tribunal Oral en lo Criminal N° 7 de San Isidro dictó sentencias para los seis acusados por la muerte de Diego Armando Maradona; sin embargo, los condenados permanecerán en libertad hasta que el fallo adquiera firmeza
+NOTICIA16|Quién es Agustina Cosachov, la psiquiatra de Diego Maradona condenada a nueve años de prisión
+DETALLE16|La justicia determinó la responsabilidad de la profesional en el fallecimiento del ídolo del fútbol; el veredicto del Tribunal Oral en lo Criminal N.º 7 de San Isidro cierra un proceso judicial marcado por fuertes controversias técnicas y testimoniales
 FUENTE16|La Nacion
-NOTICIA17|Tini publicó las imágenes de su boda con Rodrigo De Paul pero una desprolijidad detrás se ll...
-DETALLE17|Tras el hermetismo de la celebración, la cantante compartió fotos del casamiento en las que se ve en detalle los atuendos de los recién casados... y algo más
+NOTICIA17|Evangelina Anderson negó haber filtrado intimidades de Wanda Nara y reveló el vínculo que ti...
+DETALLE17|La modelo fue consultada por su ausencia en el gran festejo de 40 de la conductora; además, habló de las charlas que mantiene con el futbolista
 FUENTE17|La Nacion
-NOTICIA18|Se sorteó la Liga Profesional 2027: cuándo comienza, los superclásicos, las “parejas” y las ...
-DETALLE18|Se definió que el fútbol de primera división comience el fin de semana del 24 de enero; la competencia finalizará en diciembre
+NOTICIA18|Felisa, la española de 102 años que reveló el secreto de su longevidad: “En la ciudad tenés ...
+DETALLE18|La mujer cultiva sus propios alimentos y mantiene una rutina de trabajo físico constante; asegura que el secreto de su longevidad radica en alejarse de los procesados urbanos y mantenerse activa
 FUENTE18|La Nacion
-NOTICIA19|La chicana de Claudio “Chiqui” Tapia al gobierno porteño por la organización de los partidos...
-DETALLE19|Durante el sorteo de la Liga Profesional, el presidente de la AFA se burló de los funcionarios porteños que habían resaltado el operativo por la despedida de Carlos Tevez; también hubo quejas de otros dirigentes
+NOTICIA19|El ingrediente secreto para preparar una ensalada rusa más fresca y sabrosa en Navidad
+DETALLE19|Una fruta que aporta frescura y una textura crocante permite renovar esta clásica guarnición; los ingredientes y el paso a paso para prepararla
 FUENTE19|La Nacion
-NOTICIA20|Sesión en el Senado y Diputados, EN VIVO: presupuesto 2027, súper RIGI y acuerdo con EE.UU. ...
-DETALLE20|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA20|Franco Colapinto salió a andar en bicicleta por San Andrés de Giles y tuvo un gran gesto con...
+DETALLE20|El piloto de Alpine aprovechó su estadía en el país para realizar una de sus actividades favoritas y le regaló a una vecina una foto única
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
