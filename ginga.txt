@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|11.7 C - Parcialmente nublado - Viento 2.6 km/h N
-ACTUALIZADO|2026-12-22 05:01:15
+CLIMA|11.6 C - Mayormente despejado - Viento 2.9 km/h N
+ACTUALIZADO|2026-12-22 05:53:00
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|“Todos queremos que venga el boom hipotecario”: Qué falta para que más argentinos compren su...
-DETALLE1|La responsable de préstamos hipotecarios de uno de los bancos privados con la tasa más baja, analiza qué frena la demanda, el impacto de los fondos de la Anses y las perspectivas para 2027
+NOTICIA1|Un agente en California es señalado de fraude por usar cámaras Flock y verificar placas de s...
+DETALLE1|Fue acusado de seis delitos graves de acceso informático y fraude por usar las cámaras Flock para buscar más de mil veces cuatro placas de vehículos que conducían su exesposa y su hija.
 FUENTE1|La Nacion
-NOTICIA2|Una tortuga de 10 kilos fue atropellada en Maryland y nadó de regreso a su casa tras 55 días...
-DETALLE2|Una serpentina con daños en el caparazón fue liberado el 18 de diciembre en el lugar donde vivía, tras recibir atención veterinaria en Clarksburg.
+NOTICIA2|Javier Milei y sus medidas, en vivo: “Nunca negamos que hay un sector que no la está pasando...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: “Nunca negamos que hay un sector que no la está pasando...
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|“Todos queremos que venga el boom hipotecario”: Qué falta para que más argentinos compren su...
+DETALLE3|La responsable de préstamos hipotecarios de uno de los bancos privados con la tasa más baja, analiza qué frena la demanda, el impacto de los fondos de la Anses y las perspectivas para 2027
 FUENTE3|La Nacion
-NOTICIA4|Más de 30 mil usuarios quedaron sin luz en el AMBA durante la madrugada
-DETALLE4|Los cortes de suministro eléctrico se registraron en distintos barrios de la ciudad de Buenos Aires y localidades del conurbano bonaerense; Edesur concentra la mayor cantidad de interrupciones
-FUENTE4|La Nacion
-NOTICIA5|“En un segundo puede pasarte algo que modifique tu historia”: Pilar Sordo, psicóloga, y la d...
-DETALLE5|En una entrevista con LA NACION, Pilar Sordo analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
-FUENTE5|La Nacion
-NOTICIA6|Eisenkot se reúne por primera vez con Trump para abrir una nueva etapa en la relación entre ...
-DETALLE6|El flamante primer ministro israelí mantendrá un encuentro con el presidente estadounidense en Mar-a-Lago y adelantó que Irán será el principal tema de la agenda, junto con la seguridad regional, la situación en Gaza y los vínculos con los países vecinos
-FUENTE6|Infobae Mundo
-NOTICIA7|Fisuras en el sistema Milei
-DETALLE7|Problemas de aceptación social del programa; crisis en el Mercosur y Lula da señales de inflexibilidad; China, al rescate de Caputo; los planteos del FMI; cambios de autoridades en la DGI; el vínculo entre Auguadra y Lázaro Báez; el control de la SIDE
+NOTICIA4|Tenía 10 años cuando lanzó su propia marca de ropa y Miley Cyrus la apoyó; se alejó de la mo...
+DETALLE4|La diseñadora Cecilia Cassini apostó por la atención personalizada y el asesoramiento disponible las 24 horas. Su marca alcanzó una facturación millonaria en apenas cuatro meses.
+FUENTE4|Clarin
+NOTICIA5|"Tener una infancia feliz es una de las mayores fortunas de la vida": la reflexión de Agatha...
+DETALLE5|La autora británica abrió su autobiografía, publicada un año después de su muerte en 1976, con una frase sobre la suerte de crecer querido.Su propia historia, con la pérdida de su padre a los 11 años, muestra que la dicha también se construye de adulto.
+FUENTE5|Clarin
+NOTICIA6|Una tortuga de 10 kilos fue atropellada en Maryland y nadó de regreso a su casa tras 55 días...
+DETALLE6|Una serpentina con daños en el caparazón fue liberado el 18 de diciembre en el lugar donde vivía, tras recibir atención veterinaria en Clarksburg.
+FUENTE6|La Nacion
+NOTICIA7|Más de 30 mil usuarios quedaron sin luz en el AMBA durante la madrugada
+DETALLE7|Los cortes de suministro eléctrico se registraron en distintos barrios de la ciudad de Buenos Aires y localidades del conurbano bonaerense; Edesur concentra la mayor cantidad de interrupciones
 FUENTE7|La Nacion
-NOTICIA8|Seguros de autos: fijaron nuevas reglas para la destrucción total y la reparación de vehículos
-DETALLE8|La medida quedó establecida a través de la Resolución Sintetizada 542/2026 de la Superintendencia de Seguros de la Nación, publicada en el Boletín Oficial. Qué indica la normativa para determinar la pérdida total y cuáles son las condiciones a partir de ahora para los arreglos e indemnizaciones.
+NOTICIA8|Dólar blue hoy: a cuánto cotiza este martes 22 de diciembre
+DETALLE8|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
 FUENTE8|Clarin
-NOTICIA9|Harrison Ford, actor de Hollywood, sobre su futuro y la jubilación: "Cuando ya no esté, me h...
-DETALLE9|Harrison Ford, actor de Hollywood, sobre su futuro y la jubilación: "Cuando ya no esté, me habré retirado"
-FUENTE9|Clarin
-NOTICIA10|Catalina Vallejos, 37 años, revela la insólita propuesta que recibió: "Me ofrecieron 150 mil...
-DETALLE10|La influencer chilena contó que un desconocido le transfirió dinero por la imagen y que aceptó el trato.Lo reveló en el programa Reinas en off, donde otras dos figuras recordaron propuestas aún más insólitas.
-FUENTE10|Clarin
-NOTICIA11|Por qué Zohran Mamdani no puede ser candidato presidencial en Estados Unidos
-DETALLE11|Zohran Mamdani no puede ser candidato presidencial por haber nacido en Uganda. Qué exige la Constitución y qué cargos pueden ocupar los naturalizados.
+NOTICIA9|“En un segundo puede pasarte algo que modifique tu historia”: Pilar Sordo, psicóloga, y la d...
+DETALLE9|En una entrevista con LA NACION, Pilar Sordo analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+FUENTE9|La Nacion
+NOTICIA10|Eisenkot se reúne por primera vez con Trump para abrir una nueva etapa en la relación entre ...
+DETALLE10|El flamante primer ministro israelí mantendrá un encuentro con el presidente estadounidense en Mar-a-Lago y adelantó que Irán será el principal tema de la agenda, junto con la seguridad regional, la situación en Gaza y los vínculos con los países vecinos
+FUENTE10|Infobae Mundo
+NOTICIA11|Fisuras en el sistema Milei
+DETALLE11|Problemas de aceptación social del programa; crisis en el Mercosur y Lula da señales de inflexibilidad; China, al rescate de Caputo; los planteos del FMI; cambios de autoridades en la DGI; el vínculo entre Auguadra y Lázaro Báez; el control de la SIDE
 FUENTE11|La Nacion
-NOTICIA12|Revelan que EE.UU. prepara redadas del ICE cerca de Navidad en Texas para detener inmigrante...
-DETALLE12|Revelan planes de redadas del ICE en Houston durante las fiestas navideñas, en medio de una disputa legal entre Texas y la ciudad. Esto es lo que se sabe
-FUENTE12|La Nacion
-NOTICIA13|Susana Giménez sorprendió a Mirtha Legrand al revelar que ya no tiene contrato con Telefe: “...
-DETALLE13|Durante su paso por la mesa con la que la diva se despidió de la televisión, la conductora contó por qué se encuentra alejada de la pantalla
-FUENTE13|La Nacion
-NOTICIA14|Thich Nhat Hanh, monje budista vietnamita, dejó una lección para Navidad: "El regalo más pre...
-DETALLE14|El valor de brindar nuestro tiempo y la escucha activa. La importancia de los encuentros genuinos y con sentido.
+NOTICIA12|Seguros de autos: fijaron nuevas reglas para la destrucción total y la reparación de vehículos
+DETALLE12|La medida quedó establecida a través de la Resolución Sintetizada 542/2026 de la Superintendencia de Seguros de la Nación, publicada en el Boletín Oficial. Qué indica la normativa para determinar la pérdida total y cuáles son las condiciones a partir de ahora para los arreglos e indemnizaciones.
+FUENTE12|Clarin
+NOTICIA13|Harrison Ford, actor de Hollywood, sobre su futuro y la jubilación: "Cuando ya no esté, me h...
+DETALLE13|Harrison Ford, actor de Hollywood, sobre su futuro y la jubilación: "Cuando ya no esté, me habré retirado"
+FUENTE13|Clarin
+NOTICIA14|Catalina Vallejos, 37 años, revela la insólita propuesta que recibió: "Me ofrecieron 150 mil...
+DETALLE14|La influencer chilena contó que un desconocido le transfirió dinero por la imagen y que aceptó el trato.Lo reveló en el programa Reinas en off, donde otras dos figuras recordaron propuestas aún más insólitas.
 FUENTE14|Clarin
-NOTICIA15|Isabel Cuesta, experta en crianza, advierte sobre el error que limita la autonomía de los ni...
-DETALLE15|Criar hijos independientes implica mucho más que enseñarles a obedecer.Darles espacio para decidir, equivocarse y afrontar frustraciones también es una forma de cuidarlos.
-FUENTE15|Clarin
-NOTICIA16|Sara, de 23 años, dejó la ciudad para vivir sola en una casa en Laponia y ahora recorre 110 ...
-DETALLE16|La joven finlandesa abandonó Oulu en busca de un lugar con más espacio.En su nuevo hogar vive más relajada, a pesar de todos los desafíos que significa ser independiente y de la distancia que la separa de su trabajo.
-FUENTE16|Clarin
-NOTICIA17|Recorrió el mundo con sus tres hijos y transformó la paternidad en una aventura sin filtros:...
-DETALLE17|Con un itinerario distinto para cada uno, emprendió tres travesías separadas, sin comodidades ni planes rígidos, dejó que ellos eligieran el rumbo en cada destino
+NOTICIA15|Por qué Zohran Mamdani no puede ser candidato presidencial en Estados Unidos
+DETALLE15|Zohran Mamdani no puede ser candidato presidencial por haber nacido en Uganda. Qué exige la Constitución y qué cargos pueden ocupar los naturalizados.
+FUENTE15|La Nacion
+NOTICIA16|Revelan que EE.UU. prepara redadas del ICE cerca de Navidad en Texas para detener inmigrante...
+DETALLE16|Revelan planes de redadas del ICE en Houston durante las fiestas navideñas, en medio de una disputa legal entre Texas y la ciudad. Esto es lo que se sabe
+FUENTE16|La Nacion
+NOTICIA17|Susana Giménez sorprendió a Mirtha Legrand al revelar que ya no tiene contrato con Telefe: “...
+DETALLE17|Durante su paso por la mesa con la que la diva se despidió de la televisión, la conductora contó por qué se encuentra alejada de la pantalla
 FUENTE17|La Nacion
-NOTICIA18|Cómo lograr que el cerebro descanse de verdad (y deje de pensar en todo)
-DETALLE18|La mente no se ‘apaga’ en estado de reposo, pero aprender algo nuevo o superar un reto puede ayudar a disminuir el agotamiento acumulado
-FUENTE18|La Nacion
-NOTICIA19|La escritora modelo: nació en Pinamar, su primera campaña se “colgó” en Times Square, public...
-DETALLE19|En un gran momento personal, nos habla de su historia de amor, los prejuicios que enfrentó y los sueños que la impulsan a seguir adelante
-FUENTE19|La Nacion
-NOTICIA20|Edición Especial. Aves de Argentina.
-DETALLE20|
-FUENTE20|La Nacion
+NOTICIA18|Thich Nhat Hanh, monje budista vietnamita, dejó una lección para Navidad: "El regalo más pre...
+DETALLE18|El valor de brindar nuestro tiempo y la escucha activa. La importancia de los encuentros genuinos y con sentido.
+FUENTE18|Clarin
+NOTICIA19|Isabel Cuesta, experta en crianza, advierte sobre el error que limita la autonomía de los ni...
+DETALLE19|Criar hijos independientes implica mucho más que enseñarles a obedecer.Darles espacio para decidir, equivocarse y afrontar frustraciones también es una forma de cuidarlos.
+FUENTE19|Clarin
+NOTICIA20|Sara, de 23 años, dejó la ciudad para vivir sola en una casa en Laponia y ahora recorre 110 ...
+DETALLE20|La joven finlandesa abandonó Oulu en busca de un lugar con más espacio.En su nuevo hogar vive más relajada, a pesar de todos los desafíos que significa ser independiente y de la distancia que la separa de su trabajo.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
