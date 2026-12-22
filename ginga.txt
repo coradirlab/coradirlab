@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|23.9 C - Parcialmente nublado - Viento 30.3 km/h NO
-ACTUALIZADO|2026-12-22 14:49:24
+CLIMA|24 C - Parcialmente nublado - Viento 29.9 km/h NO
+ACTUALIZADO|2026-12-22 15:01:30
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Se sorteó la Liga Profesional 2027: cuándo comienza, los superclásicos, las “parejas” y las ...
-DETALLE1|Se definió que el fútbol de primera división comience el fin de semana del 24 de enero; la competencia finalizará en diciembre
+NOTICIA1|La Justicia condenó al neurocirujano Leopoldo Luque por la muerte de Diego Maradona
+DETALLE1|La decisión fue tomada por el Tribunal Oral en lo Criminal (TOC) N° 7 de San Isidro, integrado por los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani
 FUENTE1|La Nacion
-NOTICIA2|La Justicia condenó al neurocirujano Leopoldo Luque por la muerte de Diego Maradona
-DETALLE2|La decisión fue tomada por el Tribunal Oral en lo Criminal (TOC) N° 7 de San Isidro, integrado por los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani
+NOTICIA2|Allanan el estudio de Flavio Bolsonaro en Brasilia por la causa de lavado que precipitó su f...
+DETALLE2|El operativo, bautizado Aposta Fugaz (“Apuesta fugaz”), fue autorizado por el juez Alexandre de Moraes y afectó también a un abogado cercano al senador
 FUENTE2|La Nacion
-NOTICIA3|Según la psicología, si una persona mira hacia abajo mientras camina no quiere decir que sea...
-DETALLE3|Este hábito puede pasar inadvertido para muchos, pero, según los especialistas en salud mental, podría estar relacionado con distintos estados emocionales y mecanismos de atención; qué significa y qué dicen los estudios
+NOTICIA3|El riesgo país sube, pero se mantiene por debajo de los 800 puntos
+DETALLE3|Mientras los bonos ceden, las acciones argentinas tienden al alza en un contexto internacional poco favorable a partir de las nuevas restricciones a la exportación de chips en Estados Unidos
 FUENTE3|La Nacion
-NOTICIA4|El diputado Guillermo Michel le solicitó al Gobierno que informe sobre una iniciativa europe...
-DETALLE4|Presentó un proyecto de resolución para que detalle gestiones luego de que trascendiera la posibilidad de restricciones a las exportaciones de cultivos destinados a combustibles sostenibles de aviación
+NOTICIA4|Qué se sabe de los ciberataques a los supermercados Coto y La Anónima en la Argentina
+DETALLE4|La Anónima confirmó un intento de ciberataque que pudo neutralizar; mientras, el sitio de Coto sigue sin funcionar; la cadena de supermercados entregará los pedidos realizados para esta semana de Navidad
 FUENTE4|La Nacion
-NOTICIA5|Las vacaciones familiares de Valu Cervantes y Enzo Fernández en Finlandia: nieve, trineos y ...
-DETALLE5|La pareja aprovechó la pausa deportiva de Navidad para disfrutar de una escapada con sus hijos Olivia y Benjamín, y la influencer se ocupó de documentar todo el viaje
+NOTICIA5|El Gobierno debió postergar en el Senado el tratamiento del acuerdo entre la Argentina y Est...
+DETALLE5|El oficialismo no pudo lograr el quorum para discutir el aval al entendimiento con la administración de Trump; las críticas opositoras, la presión del Gobierno y los aliados que no quisieron bajar al recinto
 FUENTE5|La Nacion
-NOTICIA6|Sesión en el Senado y Diputados, EN VIVO: presupuesto 2027, súper RIGI y acuerdo con EE.UU. ...
-DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA6|Cita de Diógenes de Sinope: “La educación es para los jóvenes templanza, para los ancianos c...
+DETALLE6|Figura central de la escuela cínica, el filósofo del siglo IV a. C. dejó una máxima que trasciende el aula y plantea al conocimiento como un recurso vital para la libertad y el carácter
 FUENTE6|La Nacion
-NOTICIA7|Grandes empresas que fueron malos negocios: qué se puede esperar de cuatro de las acciones f...
-DETALLE7|Nvidia, Tesla, Google y Microsoft acumulan caídas de hasta más de 20%; el mercado cuestiona cuánto tardarán en rendir las inversiones que hoy presionan sobre la caja de las compañías
+NOTICIA7|Se sorteó la Liga Profesional 2027: cuándo comienza, los superclásicos, las “parejas” y las ...
+DETALLE7|Se definió que el fútbol de primera división comience el fin de semana del 24 de enero; la competencia finalizará en diciembre
 FUENTE7|La Nacion
-NOTICIA8|Las acciones y los bonos argentinos resisten a las bajas en las bolsas globales
-DETALLE8|Los activos locales tienden al alza en un contexto internacional poco favorable a partir de las nuevas restricciones a la exportación de chips en Estados Unidos
+NOTICIA8|Según la psicología, si una persona mira hacia abajo mientras camina no quiere decir que sea...
+DETALLE8|Este hábito puede pasar inadvertido para muchos, pero, según los especialistas en salud mental, podría estar relacionado con distintos estados emocionales y mecanismos de atención; qué significa y qué dicen los estudios
 FUENTE8|La Nacion
-NOTICIA9|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE9|La divisa oficial cotiza a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1710 para la misma operación
+NOTICIA9|El diputado Guillermo Michel le solicitó al Gobierno que informe sobre una iniciativa europe...
+DETALLE9|Presentó un proyecto de resolución para que detalle gestiones luego de que trascendiera la posibilidad de restricciones a las exportaciones de cultivos destinados a combustibles sostenibles de aviación
 FUENTE9|La Nacion
-NOTICIA10|Jefe del DHS: “Si Texas dejara de cooperar con el ICE y se convirtiera en un estado santuari...
-DETALLE10|La cooperación con ICE en Texas depende de leyes estatales vigentes. Qué dijo el DHS, qué cambió en Houston y qué puede variar cuando Hinojosa asuma.
+NOTICIA10|Las vacaciones familiares de Valu Cervantes y Enzo Fernández en Finlandia: nieve, trineos y ...
+DETALLE10|La pareja aprovechó la pausa deportiva de Navidad para disfrutar de una escapada con sus hijos Olivia y Benjamín, y la influencer se ocupó de documentar todo el viaje
 FUENTE10|La Nacion
-NOTICIA11|En plena tensión, EE.UU. anuncia ejercicios militares cerca de Cuba y desplegará más marines...
-DETALLE11|El despliegue incluiría a varios centenares de marines y se realizaría en el marco de ejercicios militares en el Caribe; La Habana advirtió sobre las consecuencias de una eventual intervención
+NOTICIA11|Sesión en el Senado y Diputados, EN VIVO: presupuesto 2027, súper RIGI y acuerdo con EE.UU. ...
+DETALLE11|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE11|La Nacion
-NOTICIA12|Lionel Messi compartió fotos inéditas del casamiento de Tini y De Paul: un partido de truco,...
-DETALLE12|El excapitán de la selección argentina publicó imágenes de su fin de semana en Buenos Aires, donde asistió a la boda de su compañero de Inter Miami y a la despedida de Carlos Tevez
+NOTICIA12|Grandes empresas que fueron malos negocios: qué se puede esperar de cuatro de las acciones f...
+DETALLE12|Nvidia, Tesla, Google y Microsoft acumulan caídas de hasta más de 20%; el mercado cuestiona cuánto tardarán en rendir las inversiones que hoy presionan sobre la caja de las compañías
 FUENTE12|La Nacion
-NOTICIA13|Ernesto Tenembaum deja Radio con vos: “Imaginaba que iba a terminar de esta manera”
-DETALLE13|Después de 12 años al frente del programa “¿Y ahora quién podrá ayudarnos?“, el periodista anunció que cerrará su ciclo el 28 de febrero; también anticipó su salida de la radio Reynaldo Sietecase
+NOTICIA13|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE13|La divisa oficial cotiza a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1710 para la misma operación
 FUENTE13|La Nacion
-NOTICIA14|La chicana de Claudio “Chiqui” Tapia al gobierno porteño por la organización de los partidos...
-DETALLE14|Durante el sorteo de la Liga Profesional, el presidente de la AFA se burló de los funcionarios porteños que habían resaltado el operativo por la despedida de Carlos Tevez; también hubo quejas de otros dirigentes
+NOTICIA14|Jefe del DHS: “Si Texas dejara de cooperar con el ICE y se convirtiera en un estado santuari...
+DETALLE14|La cooperación con ICE en Texas depende de leyes estatales vigentes. Qué dijo el DHS, qué cambió en Houston y qué puede variar cuando Hinojosa asuma.
 FUENTE14|La Nacion
-NOTICIA15|Quién es Leopoldo Luque, el neurocirujano y médico personal de Diego Maradona condenado a 10...
-DETALLE15|La decisión fue tomada por el Tribunal Oral en lo Criminal (TOC) N° 7 de San Isidro, integrado por los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani
+NOTICIA15|En plena tensión, EE.UU. anuncia ejercicios militares cerca de Cuba y desplegará más marines...
+DETALLE15|El despliegue incluiría a varios centenares de marines y se realizaría en el marco de ejercicios militares en el Caribe; La Habana advirtió sobre las consecuencias de una eventual intervención
 FUENTE15|La Nacion
-NOTICIA16|Quién es Agustina Cosachov, la psiquiatra de Diego Maradona condenada a nueve años de prisión
-DETALLE16|La justicia determinó la responsabilidad de la profesional en el fallecimiento del ídolo del fútbol; el veredicto del Tribunal Oral en lo Criminal N.º 7 de San Isidro cierra un proceso judicial marcado por fuertes controversias técnicas y testimoniales
+NOTICIA16|Lionel Messi compartió fotos inéditas del casamiento de Tini y De Paul: un partido de truco,...
+DETALLE16|El excapitán de la selección argentina publicó imágenes de su fin de semana en Buenos Aires, donde asistió a la boda de su compañero de Inter Miami y a la despedida de Carlos Tevez
 FUENTE16|La Nacion
-NOTICIA17|Evangelina Anderson negó haber filtrado intimidades de Wanda Nara y reveló el vínculo que ti...
-DETALLE17|La modelo fue consultada por su ausencia en el gran festejo de 40 de la conductora; además, habló de las charlas que mantiene con el futbolista
+NOTICIA17|Ernesto Tenembaum deja Radio con vos: “Imaginaba que iba a terminar de esta manera”
+DETALLE17|Después de 12 años al frente del programa “¿Y ahora quién podrá ayudarnos?“, el periodista anunció que cerrará su ciclo el 28 de febrero; también anticipó su salida de la radio Reynaldo Sietecase
 FUENTE17|La Nacion
-NOTICIA18|Felisa, la española de 102 años que reveló el secreto de su longevidad: “En la ciudad tenés ...
-DETALLE18|La mujer cultiva sus propios alimentos y mantiene una rutina de trabajo físico constante; asegura que el secreto de su longevidad radica en alejarse de los procesados urbanos y mantenerse activa
+NOTICIA18|La chicana de Claudio “Chiqui” Tapia al gobierno porteño por la organización de los partidos...
+DETALLE18|Durante el sorteo de la Liga Profesional, el presidente de la AFA se burló de los funcionarios porteños que habían resaltado el operativo por la despedida de Carlos Tevez; también hubo quejas de otros dirigentes
 FUENTE18|La Nacion
-NOTICIA19|El ingrediente secreto para preparar una ensalada rusa más fresca y sabrosa en Navidad
-DETALLE19|Una fruta que aporta frescura y una textura crocante permite renovar esta clásica guarnición; los ingredientes y el paso a paso para prepararla
+NOTICIA19|Quién es Leopoldo Luque, el neurocirujano y médico personal de Diego Maradona condenado a 10...
+DETALLE19|La decisión fue tomada por el Tribunal Oral en lo Criminal (TOC) N° 7 de San Isidro, integrado por los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani
 FUENTE19|La Nacion
-NOTICIA20|Franco Colapinto salió a andar en bicicleta por San Andrés de Giles y tuvo un gran gesto con...
-DETALLE20|El piloto de Alpine aprovechó su estadía en el país para realizar una de sus actividades favoritas y le regaló a una vecina una foto única
+NOTICIA20|Quién es Agustina Cosachov, la psiquiatra de Diego Maradona condenada a nueve años de prisión
+DETALLE20|La justicia determinó la responsabilidad de la profesional en el fallecimiento del ídolo del fútbol; el veredicto del Tribunal Oral en lo Criminal N.º 7 de San Isidro cierra un proceso judicial marcado por fuertes controversias técnicas y testimoniales
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
