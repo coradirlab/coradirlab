@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|20.5 C - Parcialmente nublado - Viento 20.3 km/h NO
-ACTUALIZADO|2026-12-22 10:01:18
+CLIMA|21.2 C - Nublado - Viento 25.1 km/h NO
+ACTUALIZADO|2026-12-22 10:46:11
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Ernesto Tenembaum deja Radio con vos: “Me desvinculo de esta radio que quiero tanto”
 DETALLE1|Después de 12 años al frente del programa “¿Y ahora quién podrá ayudarnos?“, el periodista anunció que cerrará su ciclo el 28 de febrero
 FUENTE1|La Nacion
-NOTICIA2|El Gobierno eximió a River del pago de derechos de importación para las obras de ampliación ...
-DETALLE2|La medida fue oficializada mediante un decreto publicado este martes en el Boletín Oficial; el proyecto contempla el techado de las tribunas, la incorporación de 17.000 localidades y la modernización del estadio de cara al Mundial 2030
+NOTICIA2|La sorprendente caracterización de Paul Mescal para el rodaje de la nueva película de Los Be...
+DETALLE2|El actor, que le da vida a Paul McCartney en este ambicioso proyecto, se mostró irreconocible con el cabello más largo, barba y un tupido bigote
 FUENTE2|La Nacion
-NOTICIA3|El ingrediente secreto para preparar una ensalada rusa más fresca y sabrosa en Navidad
-DETALLE3|Una fruta que aporta frescura y una textura crocante permite renovar esta clásica guarnición; los ingredientes y el paso a paso para prepararla
+NOTICIA3|El Gobierno porteño recuperó una casa que estuvo usurpada durante 20 años
+DETALLE3|La propiedad, ubicada en una esquina del barrio de Flores, había sido alquilada en su momento pero, tras finalizar el contrato, los arrendatarios se negaron a dejarla, sumaron más intrusos y la tomaron
 FUENTE3|La Nacion
-NOTICIA4|La tormenta Diane dejó un muerto y varios heridos tras su paso por España y Portugal
-DETALLE4|Con ráfagas de más de 100 km/h, el temporal causó destrozos en la costa norte de la península ibérica, obligó a cerrar siete puertos y provocó interrupciones en el servicio ferroviario
+NOTICIA4|Juicio por la muerte de Maradona EN VIVO: se conoce la sentencia en el Tribunal de San Isidr...
+DETALLE4|Los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani darán a conocer al mediodía su decisión; las defensas de los principales acusados confían en la absolución
 FUENTE4|La Nacion
-NOTICIA5|Caputo confirmó que China desembolsó US$1800 millones del swap y que va a recomprar deuda
-DETALLE5|El Gobierno pidió US$5000 millones y el primer giro llegó el viernes; por otro lado, la recompra se haría con asistencia del Tesoro de Estados Unidos; el ministro advirtió que así harán frente a una eventual “incertidumbre”
+NOTICIA5|Qué se sabe de los supuestos ciberataques a los supermercados Coto y La Anónima en la Argentina
+DETALLE5|El sitio de Coto sigue sin funcionar; la cadena de supermercados entregará los pedidos realizados para esta semana de Navidad
 FUENTE5|La Nacion
-NOTICIA6|La política de origen argentino Cayetana Álvarez de Toledo presidirá la Cámara de Diputados ...
-DETALLE6|La dirigente del Partido Popular llegará al cargo tras un acuerdo con Vox que allana el camino de Alberto Núñez Feijóo hacia La Moncloa
+NOTICIA6|Navidad 2026 EN VIVO: ¿llueve en Nochebuena? y todo lo que hay que saber para el 24 de dicie...
+DETALLE6|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
 FUENTE6|La Nacion
-NOTICIA7|Juicio por la muerte de Maradona EN VIVO: se conoce la sentencia en el Tribunal de San Isidr...
-DETALLE7|Los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani darán a conocer al mediodía su decisión; las defensas de los principales acusados confían en la absolución
+NOTICIA7|Sesión en el Senado y Diputados, EN VIVO: presupuesto 2027, súper RIGI y acuerdo con EE.UU. ...
+DETALLE7|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE7|La Nacion
-NOTICIA8|Navidad 2026 EN VIVO: ¿llueve en Nochebuena? y todo lo que hay que saber para el 24 de dicie...
-DETALLE8|El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto
+NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE8|La divisa oficial cotiza a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
 FUENTE8|La Nacion
-NOTICIA9|Qué enseña El Principito sobre el manejo de las emociones
-DETALLE9|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA9|Así fue la despedida de Mirtha Legrand de la televisión: “Han hecho de mí una mujer muy feliz”
+DETALLE9|Una charla de mujeres, la presencia de Susana Giménez, con blooper incluido, un emotivo número musical y decenas de famosos formaron parte del último programa de la diva
 FUENTE9|La Nacion
-NOTICIA10|Rating: cuánto midió la despedida de Mirtha Legrand de la TV
-DETALLE10|El programa especial de La noche de Mirtha fue seguido por más de 680.000 televidentes, sólo en AMBA, según los datos de la medidora Ibope
-FUENTE10|La Nacion
-NOTICIA11|“Estamos a punto de convertirnos en isla”: el intendente de Paso de la Patria pidió a los ve...
-DETALLE11|El 80% de la localidad turística está bajo el agua, incluyendo gran parte de la ruta de acceso; según informó la intendencia, los centros de evacuados están completos, con 270 personas; se espera un nuevo repunte de las crecidas en esta y otras zonas del litoral
+NOTICIA10|Un sistema de IA buscará alertar sobre el cansancio de un piloto antes de que ponga en riesg...
+DETALLE10|Casi uno de cada cuatro pilotos reconoce haber estado al mando de un avión a pesar de estar cansado, sin informar de ello por “miedo a las sanciones”. El proyecto, liderado por la Universidad Tecnológica de Brno y con la participación de Lockheed Martin, analiza las comunicaciones por radio para medir el esfuerzo me...
+FUENTE10|Infobae Mundo
+NOTICIA11|Antonelli sigue de festejo: audiencias con León XIV y Meloni, baño de masas en Imola y el bo...
+DETALLE11|El campeón del mundo de Fórmula 1 visitó el Vaticano y el Palazzo Chigi, 20 mil fans se reunieron en San Marino y los televidentes italianos crecieron un 30%
 FUENTE11|La Nacion
-NOTICIA12|Cayó mientras escalaba una cascada de hielo en Italia: el rescate extremo que duró cuatro horas
-DETALLE12|La escaladora italiana fue trasladada al hospital Parini de Aosta luego del operativo terrestre en Gressoney-La-Trinité, donde el mal tiempo impidió usar helicópteros y sus dos compañeros resultaron ilesos durante la ascensión
-FUENTE12|Infobae Mundo
-NOTICIA13|Regalos para gamers en Navidad: los mejores accesorios, joysticks y tarjetas de regalo según...
-DETALLE13|Existen alternativas para distintos presupuestos que permiten ampliar las posibilidades de entretenimiento; qué tener en cuenta antes de comprar
+NOTICIA12|Mónica Ayos y Diego Olivera hablan de sus 25 años de amor, sobre su vida entre México y Miam...
+DETALLE12|La pareja de actores reflexiona además sobre el paso del tiempo, el vínculo con sus hijos, Federico Ayos y Victoria Olivera, y sus sueños por cumplir
+FUENTE12|La Nacion
+NOTICIA13|La política de origen argentino Cayetana Álvarez de Toledo presidirá la Cámara de Diputados ...
+DETALLE13|La dirigente del Partido Popular llegará al cargo tras un acuerdo con Vox que allana el camino de Alberto Núñez Feijóo hacia La Moncloa
 FUENTE13|La Nacion
-NOTICIA14|Franco Colapinto salió a andar en bicicleta por San Andrés de Giles y tuvo un gran gesto con...
-DETALLE14|El piloto de Alpine aprovechó su estadía en el país para realizar una de sus actividades favoritas y le regaló a una vecina una foto única
-FUENTE14|La Nacion
-NOTICIA15|Sesión en el Senado y Diputados, EN VIVO: presupuesto 2027, súper RIGI y acuerdo con EE.UU. ...
-DETALLE15|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA14|¿Mauro Icardi a Independiente?: el guiño en redes sociales y la chance de jugar por primera ...
+DETALLE14|El atacante rosarino quedó libre tras su paso por el Galatasaray de Turquía y analiza por primera vez disputar el certamen local.Mientras la dirigencia encabezada por Luciano Nakis busca un centrodelantero, el entorno del futbolista aguarda una propuesta deportiva adecuada.
+FUENTE14|Clarin
+NOTICIA15|Franco Colapinto salió a andar en bicicleta por San Andrés de Giles y tuvo un gran gesto con...
+DETALLE15|El piloto de Alpine aprovechó su estadía en el país para realizar una de sus actividades favoritas y le regaló a una vecina una foto única
 FUENTE15|La Nacion
-NOTICIA16|Cuándo es el sorteo de Gordo de Navidad 2026: día, horario y cómo seguir online
-DETALLE16|El concurso navideño tendrá lugar el próximo miércoles; cuánto cuesta el ticket y cómo seguirlo en vivo
-FUENTE16|La Nacion
-NOTICIA17|Condenaron a Luis Rubiales por el beso forzado a una jugadora de la selección española
-DETALLE17|Lo confirmó el Tribunal Supremo Español; el dirigente había apelado a la condena del año pasado pero fue rechazado
+NOTICIA16|¿Quién es el detenido por el choque en San José del Cabo? Investigación, víctimas y por qué ...
+DETALLE16|Cinco muertos y ocho heridos en San José del Cabo. Qué informó la PGJE, qué se sabe del detenido y qué penas prevé la ley.
+FUENTE16|Clarin
+NOTICIA17|Mirtha Legrand: lo mejor y lo peor del especial que marcó la despedida de la diva de la tele...
+DETALLE17|Con la presencia de Susana Giménez y acompañada por su hija Marcela Tinayre y su nieta Juana Viale, la estrella repasó su extensa trayectoria y los momentos salientes del formato creado a su medida
 FUENTE17|La Nacion
-NOTICIA18|Expectativa por el veredicto del juicio por la muerte de Diego Maradona, que ya tiene un acu...
-DETALLE18|Este martes, a las 12, los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani darán a conocer su decisión; las defensas de los principales acusados confían en la absolución
-FUENTE18|La Nacion
-NOTICIA19|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE19|La divisa oficial cerró a $1655 en el Banco Nación, mientras que el dólar blue se ubicó en los $1705 para la misma operación
-FUENTE19|La Nacion
-NOTICIA20|Cómo activar el “modo Navidad 2026” en WhatsApp
-DETALLE20|El logo de la aplicación puede cambiarse por una imagen alusiva a la celbración de esta semana
+NOTICIA18|El ministro de Defensa de Israel da a la Junta de Paz de Trump 90 días para desarmar a Hamás
+DETALLE18|Avigdor Liberman, el nuevo ministro de Defensa del país, de línea dura, afirmó que, si el grupo militante no era desarmado en ese plazo, Israel se encargaría de hacerlo utilizando «todos los medios a su alcance».
+FUENTE18|Clarin
+NOTICIA19|El mamífero que respira como una rana y vive décadas bajo tierra
+DETALLE19|Las crías de esta especie pueden absorber casi una cuarta parte de su oxígeno sin usar los pulmones, un registro sin precedentes entre los vertebrados terrestres
+FUENTE19|Infobae Mundo
+NOTICIA20|Elon Musk convirtió a millones de chicos estadounidenses en accionistas de SpaceX
+DETALLE20|El empresario contribuyó a las cuentas de inversión impulsadas por el presidente norteamericano para menores de 18 años; cada título cotizaba el lunes a poco más de 150 dólares
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
