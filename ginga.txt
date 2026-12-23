@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24.5 C - Mayormente despejado - Viento 16.7 km/h O
-ACTUALIZADO|2026-12-23 13:23:07
+CLIMA|25.1 C - Parcialmente nublado - Viento 14.8 km/h O
+ACTUALIZADO|2026-12-23 14:01:30
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La Justicia de Polonia busca a un hombre que tendría 161 años: recibió una notificación para...
-DETALLE1|El tribunal de Łódź notificó a Józef Sokołowski, nacido en 1865, para que se presente en tres meses; sin certificado de defunción, una herencia vinculada a su nombre continúa bloqueada
-FUENTE1|Infobae Mundo
-NOTICIA2|Daniel Scioli pidió se respete la elección de Faustino Oro tras la polémica entrega del Olim...
-DETALLE2|El secretario de Turismo, Ambiente y Deportes reclamó que el Círculo de Periodistas Deportivos aclare lo sucedido en la ceremonia del lunes, en la que el ajedrecista fue postergado pese a haber ganado la votación de la comisión directiva
+NOTICIA1|Gabriel Rolón y la monotonía en las parejas: “Nos acostumbramos y terminamos transitando en ...
+DETALLE1|En una entrevista exclusiva para LN+, el psicoanalista y escritor propuso una mirada cruda sobre el amor, la muerte y el cómo el deseo produce incomodidad
+FUENTE1|La Nacion
+NOTICIA2|Cómo prevenir el deterioro cognitivo con una técnica al alcance de la mano, según Conrado Estol
+DETALLE2|En una entrevista para LA NACION, el neurólogo advirtió que los hábitos de vida inciden en la mitad de la salud genética; remarcó la importancia de la prevención temprana para evitar enfermedades crónicas
 FUENTE2|La Nacion
-NOTICIA3|Receta simple de ensalada rusa: cómo hacerla en pocos minutos para la cena de Navidad
-DETALLE3|Esta preparación se consolida como el plato infaltable en los festejos de fin de año; aquí los pasos fundamentales para lograr una preparación económica y eficiente en tiempo récord
+NOTICIA3|Qué enseña El Principito sobre el manejo de las emociones
+DETALLE3|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE3|La Nacion
-NOTICIA4|Escapó de la guerra en Ucrania, vive en Lisboa y cruzó el Atlántico para fotografiar a Tevez...
-DETALLE4|Alina Kvitka estuvo acreditada en el partido de despedida del Apache; “Ver a personas de todas las edades unidas por el mismo amor por el fútbol me resultó conmovedor”, sostuvo a LA NACION
+NOTICIA4|“La gracia del amor es abrazar también la imperfección del otro”, según el psicoanalista Gab...
+DETALLE4|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
 FUENTE4|La Nacion
-NOTICIA5|Dos cócteles con whisky para elevar el brindis de fin de año
-DETALLE5|Hay instantes en diciembre en los que las conversaciones encuentran una pausa, las miradas coinciden en la mesa y alguien toma la palabra; más que una tradición, el brindis es una oportunidad para reconocer los vínculos, agradecer a quienes formaron parte del año y celebrar las historias compartidas
+NOTICIA5|Estanislao Bachrach, biólogo molecular y divulgador de neurociencia, sobre la frustración: “...
+DETALLE5|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
 FUENTE5|La Nacion
-NOTICIA6|Qué se sabe de la muerte de Clint Eastwood
-DETALLE6|El director de Million Dollar Baby falleció el martes 22 de diciembre en su casa de California; la noticia fue confirmada por la portavoz de la familia
+NOTICIA6|“La suerte es donde confluyen la preparación y la oportunidad”: el pensamiento de Séneca que...
+DETALLE6|La experta analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
 FUENTE6|La Nacion
-NOTICIA7|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimient...
-DETALLE7|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA7|Gabriel Rolón, psicoanalista, sobre las pérdidas: “Siempre habrá una herida, una ausencia qu...
+DETALLE7|El psicoanalista hizo hincapié en la importancia de momentos vividos en el pasado y la resignificación que la persona puede darle en búsqueda de plenitud personal
 FUENTE7|La Nacion
-NOTICIA8|Las vacaciones familiares de Valu Cervantes y Enzo Fernández en Finlandia: nieve, trineos y ...
-DETALLE8|La pareja aprovechó la pausa deportiva de Navidad para disfrutar de una escapada con sus hijos Olivia y Benjamín, y la influencer se ocupó de documentar todo el viaje
+NOTICIA8|Cuál es la dieta que mejor funciona para tratar el hígado graso y qué endulzante conviene ev...
+DETALLE8|Aceite de oliva, pescado, frutos secos, frutas, verduras y legumbres aparecen entre los alimentos más recomendados para cuidar la salud hepática; en el otro extremo se encuentran algunos productos ricos en azúcares añadidos y endulzantes industriales.
 FUENTE8|La Nacion
-NOTICIA9|La Rural celebró el fallo de la Corte Suprema por el predio de Palermo, pero aún queda una d...
-DETALLE9|La Sociedad Rural Argentina celebró la decisión de la Corte Suprema que puso fin a la causa penal por la venta del predio de Palermo; aún resta que la Justicia se pronuncie sobre la validez del decreto de 2012 que anuló la operación
+NOTICIA9|Llegan lluvias en Navidad: alerta amarilla y naranja por tormentas en todas estas provincias...
+DETALLE9|El mal tiempo regresaría al AMBA el viernes 25 desde la tarde; la cena del 24 tendría cielo algo nublado y hasta 26°C
 FUENTE9|La Nacion
-NOTICIA10|Las fotos subidas de tono de Zaira Nara desde Río de Janeiro: “48 horas nunca son suficientes”
-DETALLE10|Tras la ausencia en el cumpleaños número de 40 de Wanda, la modelo compartió una serie de imágenes y los detalles de un evento que terminó junto a Katy Perry
+NOTICIA10|Incautaron un avión proveniente de Bolivia con 450 kilos de cocaína: hay cinco detenidos
+DETALLE10|El operativo se realizó en la localidad de Piquillín, 40 kilómetros al este de la ciudad de Córdoba
 FUENTE10|La Nacion
-NOTICIA11|La planta con forma de corazón que recomienda el Feng Shui: dónde conviene ponerla para atra...
-DETALLE11|El collar de corazones (Ceropegia woodii) gana protagonismo en interiores por su simbolismo afectivo, aunque el mapa Bagua y las guías botánicas también miran a la Hoya kerrii y al anturio
+NOTICIA11|La intimidad del festejo de Carlos Tevez por su aniversario de casado con Vanesa Mansilla: e...
+DETALLE11|El “Apache” celebró los 10 años de matrimonio con una reunión familiar donde todos se vistieron de vaqueros
 FUENTE11|La Nacion
-NOTICIA12|Gianinna Maradona rompió el silencio tras conocerse la sentencia por la muerte de su padre: ...
-DETALLE12|La hija menor de Diego Maradona y Claudia Villafañe rompió el silencio al salir del Tribunal y se refirió a la condena que recibieron los acusados por el fallecimiento de su padre
+NOTICIA12|Facundo Pereyra, gastroenterólogo: “El secreto para bajar de peso es el hábito y lograr que ...
+DETALLE12|El especialista en medicina funcional digestiva y creador de un método para dejar de pelear con el cuerpo aseguró a LA NACION que adelgazar no siempre es cuestión de voluntad ni de contar calorías; cómo detectar síntomas, desinflamarnos y mejorar el vínculo con lo que comemos
 FUENTE12|La Nacion
-NOTICIA13|El nuevo álbum de fotos con el que Tini Stoessel dejó ver toda la intimidad de su casamiento...
-DETALLE13|La artista mostró más detalles del día soñado que vivió en Exaltación de la Cruz junto al futbolista; el significado de la presencia de la flor de loto
+NOTICIA13|Crónica del día en el que Wall Street se embanderó con un banco argentino
+DETALLE13|Sólo 20 empresas argentinas llegaron al NYSE y una celebró sus primeros diez años de cotización; Patricio Supervielle, presidente del grupo que lleva su apellido, y Gustavo “Paco” Manríquez, CEO del banco, anticipan lo que viene y cómo se refine el mundo de las finanzas antes una competencia cada vez más dinámica
 FUENTE13|La Nacion
-NOTICIA14|Los veterinarios coinciden: los gatos blancos de ojos azules tienen más posibilidades de ser...
-DETALLE14|La ciencia vincula la audición felina con la pigmentación del pelaje y el iris; esta condición genera riesgos específicos para el bienestar de los animales
+NOTICIA14|Sorteo del Gordo de Navidad 2026, EN VIVO: seguí los resultados de la lotería hoy
+DETALLE14|Desde las 21, la lotería provincial organiza este evento anual; cómo seguirlo y cuáles son los premios
 FUENTE14|La Nacion
-NOTICIA15|En el Gobierno creen que el nuevo video de Patricia Bullrich pasa desapercibido por el fin d...
-DETALLE15|En la Casa Rosada buscaron relativizar el mensaje de la senadora libertaria con referencias al año electoral; Mile la elogió el lunes y dijo que podría ser su eventual compañera de fórmula
+NOTICIA15|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimient...
+DETALLE15|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE15|La Nacion
-NOTICIA16|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE16|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
+NOTICIA16|Entrevista de Javier Milei y Pedro Rosemblat, EN VIVO: hora, temas y dónde verla
+DETALLE16|El Presidente se reunirá con el streamer por la tarde en la Casa Rosada; todos los detalles del encuentro
 FUENTE16|La Nacion
-NOTICIA17|Horóscopo chino 2027 para el Gallo: cómo será el año de la Cabra de Fuego
-DETALLE17|El décimo signo de la rueda zodiacal oriental tendrá importantes oportunidades para crecer y evolucionar; todas las claves para el período que arranca el 6 de febrero
+NOTICIA17|Navidad 2026 EN VIVO: a qué hora es “La noche de los shoppings” hoy y todo lo que hay que sa...
+DETALLE17|Habrá rebajas de hasta el 50% y centros comerciales abiertos hasta la madrugada; todos los detalles de las promociones y los locales adheridos; recomendaciones para los festejos, recetas, astrología y rituales
 FUENTE17|La Nacion
-NOTICIA18|Entrevista de Javier Milei y Pedro Rosemblat, EN VIVO: hora, temas y dónde verla
-DETALLE18|El Presidente se reunirá con el streamer por la tarde en la Casa Rosada; todos los detalles del encuentro
-FUENTE18|La Nacion
-NOTICIA19|La intimidad del festejo de Carlos Tevez por su aniversario de casado con Vanesa Mansilla: e...
-DETALLE19|El “Apache” celebró los 10 años de matrimonio con una reunión familiar donde todos se vistieron de vaqueros
-FUENTE19|La Nacion
-NOTICIA20|Traje blanco, emoción con sus hijos y una previa con Messi: el backstage de Rodrigo De Paul ...
-DETALLE20|El futbolista mostró el detrás de escena de su boda de cuento con la cantante, incluida la previa con sus amigos y cómo se vistió de blanco
+NOTICIA18|Compró un campo y descubrió huellas de dinosaurios prehistóricos: ahora lo puso a la venta p...
+DETALLE18|El campo de 78 hectáreas en Abbott incluye una cabaña amoblada, un rastro documentado y el archivo científico elaborado tras las excavaciones iniciadas por especialistas en las márgenes del arroyo
+FUENTE18|Infobae Mundo
+NOTICIA19|Kike Teruel cuestionó que Milo J haya puesto de moda el folklore: "Sería desconocer a Los No...
+DETALLE19|El músico reconoció el aporte del joven artista para acercar el género a nuevas generaciones, pero recordó el trabajo de quienes lo sostuvieron durante décadas.Además, se refirió a las dificultades que pasó su ex agrupación para que su música suene en los medios.
+FUENTE19|Clarin
+NOTICIA20|Huawei trae el Pura X Max y su reloj más delgado, el Watch Air, al país
+DETALLE20|La compañía también trae al país la línea de smartphones Pura 90s y más relojes
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
