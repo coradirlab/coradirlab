@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24 C - Nublado - Viento 28.8 km/h O
-ACTUALIZADO|2026-12-23 18:29:13
+CLIMA|23.3 C - Nublado - Viento 27.5 km/h O
+ACTUALIZADO|2026-12-23 19:01:12
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
-DETALLE1|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
+NOTICIA1|Entrevista de Pedro Rosemblat a Javier Milei, EN VIVO: los detalles
+DETALLE1|El Presidente dialogó con el streamer en Balcarce 50; los momentos destacados del encuentro
 FUENTE1|La Nacion
-NOTICIA2|Entrevista de Pedro Rosemblat a Javier Milei, EN VIVO: los detalles, minuto a minuto
-DETALLE2|El Presidente dialoga con el streamer en la Casa Rosada; los momentos destacados del encuentro; hay más de 700.000 espectadores
+NOTICIA2|La Navidad empieza a activar el movimiento turístico en la costa y un destino ABC1 se destac...
+DETALLE2|El calendario 2026 contribuyó a que las jornadas de Nochebuena y la última de este año estén asociadas a fines de semana largo; las expectativas, destino por destino
 FUENTE2|La Nacion
-NOTICIA3|Flor de la V terminó la secundaria y celebró su logró con un emotivo posteo: “Mi diploma tie...
-DETALLE3|La actriz y conductora finalizó sus estudios en la Escuela de Educación Secundaria N° 2 Crucero A.R.A. General Belgrano, en Llavallol, la misma a la que asistió en su adolescencia
+NOTICIA3|Javier Milei defendió su gestión en una tensa entrevista con Pedro Rosemblat
+DETALLE3|Rechazó que haya una recesión y dijo que iba a cumplir las leyes de discapacidad y financiamiento universitario; responsabilizó al comunicador por los cánticos de “alta coimera” a su hermana; duró dos horas y 20 minutos
 FUENTE3|La Nacion
-NOTICIA4|Horóscopo chino 2027 para el Tigre: cómo será el año de la Cabra de Fuego
-DETALLE4|Este signo de la rueda zodiacal oriental tendrá que bajar la velocidad; todas las claves para el período que arranca el 6 de febrero
+NOTICIA4|La entrevista de Pedro Rosemblat a Javier Milei: un especialista en lenguaje no verbal anali...
+DETALLE4|Tras el encuentro entre el streamer y el Presidente de la Nación, Daniel Zazzini reparó en lo no dicho y qué representó la postura de cada uno
 FUENTE4|La Nacion
-NOTICIA5|Elongación por biomecánica: el método que rescata a los cuerpos de la rigidez y redefine el ...
-DETALLE5|Heredera de los saberes de Alfredo Gurquel, esta disciplina propone abandonar el esfuerzo mecánico para entender cómo funciona cada articulación, prevenir lesiones y ganar autonomía corporal a cualquier edad
+NOTICIA5|En la Pequeña Habana de Miami pocos cubanos quieren hablar del pulso con EE.UU.: “Cuba está ...
+DETALLE5|Entre el temor por sus familiares y el desencanto con la retórica política, vecinos de Miami piden cautela mientras Washington aumenta la presión sobre Cuba.
 FUENTE5|La Nacion
-NOTICIA6|Comenzó el alto el fuego de dos días entre Rusia y Ucrania tras los ataques contra Kiev
-DETALLE6|La pausa, primera de tres previstas hasta el 7 de enero, comenzó a medianoche de Moscú mientras persisten las dudas sobre su cumplimiento y continúa estancada la mediación de Washington
+NOTICIA6|Sigue la tensión entre Pakistán y Afganistán: al menos una decena de muertos en bombardeos c...
+DETALLE6|La ONU confirma ocho civiles fallecidos en la provincia de Paktika e Islamabad asegura que atacó refugios insurgentes, dos días después de vincular a su vecino con el asalto a una mina en Baluchistán
 FUENTE6|Infobae Mundo
-NOTICIA7|“Ser feliz es que no duela”: la reflexión de Epicuro que funciona como mantra en la vida cot...
-DETALLE7|En una entrevista exclusiva para LA NACION, Darío Sztajnszrajber profundizó en el concepto de “sentirse realizado” y reflexionó sobre la filosofía
+NOTICIA7|Copa Davis en Neuquén: la artesanal construcción de la cancha de polvo de ladrillo sobre el ...
+DETALLE7|El equipo argentino volverá a competir en el estadio Ruca Che, en febrero próximo ante Eslovaquia, pero en otra superficie a la utilizada en septiembre
 FUENTE7|La Nacion
-NOTICIA8|“El pico va a ser en diciembre”: Inti Bonomo, experto en Ciencias Ambientales, sobre el impa...
-DETALLE8|El licenciado analizó en LN+ la relación entre la nubosidad persistente y las temperaturas frescas de octubre; anticipó que sus efectos se prolongarían durante los primeros meses de 2027
+NOTICIA8|La intimidad de un crucero y las “diferentes clases” que hay a bordo
+DETALLE8|Dentro de un mismo barco, se ofrecen propuestas exclusivas que hacen vivir una navegación diferente
 FUENTE8|La Nacion
-NOTICIA9|Benfica le prolongó el contrato a Gianluca Prestianni hasta 2031
-DETALLE9|El delantero, de 20 años, tendrá una mejora en su salario y se le aumentará su cláusula de rescisión
+NOTICIA9|La dura discusión entre Milei y Rosemblat por Lali Espósito: “No vive del Estado”
+DETALLE9|El streamer le recriminó al Presidente por las acusaciones contra la artista
 FUENTE9|La Nacion
-NOTICIA10|Gabriel Rolón y la monotonía en las parejas: “Nos acostumbramos y terminamos transitando en ...
-DETALLE10|En una entrevista exclusiva para LN+, el psicoanalista y escritor propuso una mirada cruda sobre el amor, la muerte y el cómo el deseo produce incomodidad
+NOTICIA10|La ONU confirma a la guyanesa Catherine Pollard como secretaria general interina
+DETALLE10|La funcionaria de 66 años fue designada ante la falta de resolución en el nombramiento del sucesor de Antonio Guterres; ocupará el cargo por dos meses
 FUENTE10|La Nacion
-NOTICIA11|Cómo prevenir el deterioro cognitivo con una técnica al alcance de la mano, según Conrado Estol
-DETALLE11|En una entrevista para LA NACION, el neurólogo advirtió que los hábitos de vida inciden en la mitad de la salud genética; remarcó la importancia de la prevención temprana para evitar enfermedades crónicas
-FUENTE11|La Nacion
-NOTICIA12|24 horas en El Calafate: la experiencia inolvidable de ver y escuchar crujir el hielo
-DETALLE12|Recorrer las pasarelas del Parque Nacional Los Glaciares y navegar en barco frente al Perito Moreno, dos excursiones imperdibles
+NOTICIA11|Simpatizantes de Hezbollah bloquearon Beirut durante más de seis horas en rechazo al desarme...
+DETALLE11|El primer ministro, Nawaf Salam, pidió más dureza contra los responsables de los cortes, los más extensos desde que el Gobierno envió a un tribunal especial un caso de contrabando de explosivos
+FUENTE11|Infobae Mundo
+NOTICIA12|Gonzalo Pieres quiere bajar a Ellerstina de los torneos: “Nos trataron de delincuentes y nos...
+DETALLE12|El alma mater del club de General Rodríguez hace público su enfrentamiento con la Asociación Argentina de Polo por el cambio de fixture de Palermo y, sobre todo, por el descenso a 8 goles de Gonzalito
 FUENTE12|La Nacion
-NOTICIA13|Mirtha y Landriscina: el país que todavía cultivaba el diálogo y la escucha
-DETALLE13|Dos nombres dominaron en estos días una conversación pública teñida de cierta nostalgia; fue por su talento, pero también porque representan una Argentina en retirada
+NOTICIA13|Miles de hectáreas: designaron al funcionario que manejará una de las estancias más lujosas ...
+DETALLE13|Se trata de Marcelo De la Torre, un exfuncionario provincial quien tendrá a su cargo la gestión diaria de Alquinta; también será responsable de La Entrerriana
 FUENTE13|La Nacion
-NOTICIA14|Llegan lluvias en Navidad: alerta amarilla y naranja por tormentas en todas estas provincias...
-DETALLE14|El mal tiempo regresaría al AMBA el viernes 25 desde la tarde; la cena del 24 tendría cielo algo nublado y hasta 26°C
+NOTICIA14|Sorteo del Gordo de Navidad 2026, EN VIVO: seguí los resultados de la lotería hoy
+DETALLE14|Desde las 21, la lotería provincial organiza este evento anual; cómo seguirlo y cuáles son los premios
 FUENTE14|La Nacion
-NOTICIA15|Tiene 40 años, es argentino y vive a 21 grados bajo cero en la tierra de Papá Noel"
-DETALLE15|Nahuel Ríos reside en el Ártico finlandés, donde enfrenta a diario la noche polar y temperaturas extremas; cómo es su experiencia de dormir en una casa rodante y viajar por las calles cubiertas de hielo para llegar a destino
+NOTICIA15|Colectivos sepultados en lodo, mineros atrapados, evacuados y muchas muertes: El Niño hace e...
+DETALLE15|En Perú, 54 personas murieron por una avalancha de lodo; Paraguay decretó la “catástrofe climática”; carrera contra reloj en una mina en Bolivia
 FUENTE15|La Nacion
-NOTICIA16|Cecilia Ponce, nutricionista: “No se trata de prohibir el placer de comer, sino de evitar qu...
-DETALLE16|La especialista en sensibilidades alimentarias y envejecimiento celular asegura que los hábitos y lo que se consume pueden frenar el deterioro
+NOTICIA16|Benfica le prolongó el contrato a Gianluca Prestianni hasta 2031
+DETALLE16|El delantero, de 20 años, tendrá una mejora en su salario y se le aumentará su cláusula de rescisión
 FUENTE16|La Nacion
-NOTICIA17|Navidad 2026 EN VIVO: a qué hora es “La noche de los shoppings” hoy y todo lo que hay que sa...
-DETALLE17|Habrá rebajas de hasta el 50% y centros comerciales abiertos hasta la madrugada; todos los detalles de las promociones y los locales adheridos; recomendaciones para los festejos, recetas, astrología y rituales
+NOTICIA17|Las medidas de Javier Milei, EN VIVO: “El problema de los jubilados lo generó Perón”, dijo e...
+DETALLE17|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE17|La Nacion
-NOTICIA18|Controles ginecológicos después de los 40: qué importancia tienen y por qué conviene evitar ...
-DETALLE18|Jorge Tartaglione explicó por qué este chequeo resulta fundamental para detectar lesiones que todavía no pueden advertirse mediante el tacto; qué información brindan los controles
+NOTICIA18|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
+DETALLE18|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
 FUENTE18|La Nacion
-NOTICIA19|Envejecimiento activo, según Conrado Estol: por dónde empezar a moverse y qué beneficios tie...
-DETALLE19|En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable
+NOTICIA19|Flor de la V terminó la secundaria y celebró su logró con un emotivo posteo: “Mi diploma tie...
+DETALLE19|La actriz y conductora finalizó sus estudios en la Escuela de Educación Secundaria N° 2 Crucero A.R.A. General Belgrano, en Llavallol, la misma a la que asistió en su adolescencia
 FUENTE19|La Nacion
-NOTICIA20|Estrés de fin de año: cómo afrontar las exigencias de diciembre cuando estamos colapsados
-DETALLE20|Ante la acumulación de cansancio y las presiones económicas, Jorge Tartaglione, médico cardiólogo, brindó recomendaciones prácticas afrontar esta época del calendario con mayor calma
+NOTICIA20|Horóscopo chino 2027 para el Tigre: cómo será el año de la Cabra de Fuego
+DETALLE20|Este signo de la rueda zodiacal oriental tendrá que bajar la velocidad; todas las claves para el período que arranca el 6 de febrero
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
