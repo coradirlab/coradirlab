@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|16.3 C - Nublado - Viento 30 km/h NO
-ACTUALIZADO|2026-12-23 03:01:23
+ACTUALIZADO|2026-12-23 03:06:47
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento”
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Facundo Pereyra, gastroenterólogo: “El secreto para bajar de peso es el hábito y lograr que ...
+DETALLE1|El especialista en medicina funcional digestiva y creador de un método para dejar de pelear con el cuerpo aseguró a LA NACION que adelgazar no siempre es cuestión de voluntad ni de contar calorías; cómo detectar síntomas, desinflamarnos y mejorar el vínculo con lo que comemos
 FUENTE1|La Nacion
-NOTICIA2|Rusia inauguró una estatua en honor a las tropas del régimen norcoreano que luchan contra Uc...
-DETALLE2|La ceremonia contó con oficiales del Ejército de Pyongyang en la ciudad de Kursk. La obra presentó a un militar con fusil junto a la bandera de Corea del Norte y a otro efectivo ruso uniformado
-FUENTE2|Infobae Mundo
-NOTICIA3|Un exfutbolista reveló que mantuvo un romance con Victoria Villarruel: “Linda relación”
-DETALLE3|El exjugador de Argentinos Juniors habló de su vínculo con la vicepresidenta y recordó que fueron junto a un recital de Los Piojos
+NOTICIA2|“Gracias por ser mi sueño”. El momento más emotivo que protagonizó Xuxa durante uno de sus ú...
+DETALLE2|La Reina de los Bajitos compartió escenario con su hija Sasha, que está embarazada de seis meses
+FUENTE2|La Nacion
+NOTICIA3|Gabriel Rolón y la monotonía en las parejas: “Nos acostumbramos y terminamos transitando en ...
+DETALLE3|En una entrevista exclusiva para LN+, el psicoanalista y escritor propuso una mirada cruda sobre el amor, la muerte y el cómo el deseo produce incomodidad
 FUENTE3|La Nacion
-NOTICIA4|La ciudad de California que busca prohibir operativos del ICE en propiedades municipales y a...
-DETALLE4|Nithya Raman propone ampliar la prohibición de operativos del ICE en Los Ángeles y más fondos para defensa legal. Qué rige hoy y qué falta definir.
+NOTICIA4|Tiene 27 años. Es la hija de dos grandes estrellas y deslumbró con sus looks durante la prom...
+DETALLE4|Se trata de Lily-Rose, la primogénita de Johnny Depp y de Vanessa Paradis y una de las it girls más seguidas de su generación
 FUENTE4|La Nacion
-NOTICIA5|El IRS penalizará a quienes reclamen créditos erróneos en sus taxes: “Enviaremos un aviso o ...
-DETALLE5|Se calcula sobre lo reclamado en exceso y llega en un aviso o carta; desde julio de 2025 también rige para los impuestos sobre el empleo, y no solo los de renta
+NOTICIA5|Se fue a Italia tras un sueño y al regresar impactó a todos con una noticia inesperada: “Dec...
+DETALLE5|En Ostia descubrió la hospitalidad romana, en Finale Ligure halló la mejor experiencia, pero un destino inesperado aguardaba
 FUENTE5|La Nacion
-NOTICIA6|Matthew Broschard, neurocientífico del MIT, sobre cómo funciona nuestra atención: "Necesitam...
-DETALLE6|Una investigación del Instituto de Tecnología de Massachusetts identificó el papel de unas ondas cerebrales que podrían explicar cómo pasamos de un pensamiento a otro y qué ocurre cuando cometemos un error.
-FUENTE6|Clarin
-NOTICIA7|Judson Brewer, neurocientífico de la Universidad de Brown, sobre por qué la fuerza de la vol...
-DETALLE7|Un neurocientífico de la Universidad de Brown explica por qué las personas fracasan al intentar cambiar sus hábitos.
-FUENTE7|Clarin
-NOTICIA8|Cómo prevenir el deterioro cognitivo con una técnica al alcance de la mano, según Conrado Estol
-DETALLE8|En una entrevista para LA NACION, el neurólogo advirtió que los hábitos de vida inciden en la mitad de la salud genética; remarcó la importancia de la prevención temprana para evitar enfermedades crónicas
+NOTICIA6|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento”
+DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE6|La Nacion
+NOTICIA7|Rusia inauguró una estatua en honor a las tropas del régimen norcoreano que luchan contra Uc...
+DETALLE7|La ceremonia contó con oficiales del Ejército de Pyongyang en la ciudad de Kursk. La obra presentó a un militar con fusil junto a la bandera de Corea del Norte y a otro efectivo ruso uniformado
+FUENTE7|Infobae Mundo
+NOTICIA8|Un exfutbolista reveló que mantuvo un romance con Victoria Villarruel: “Linda relación”
+DETALLE8|El exjugador de Argentinos Juniors habló de su vínculo con la vicepresidenta y recordó que fueron junto a un recital de Los Piojos
 FUENTE8|La Nacion
-NOTICIA9|Gildo Insfrán respondió al fallo de la Corte: “Condiciona el escenario electoral de 2027”
-DETALLE9|El gobernador de Formosa cuestionó la decisión judicial que le impide competir por un noveno mandato consecutivo en las elecciones de 2027
+NOTICIA9|La ciudad de California que busca prohibir operativos del ICE en propiedades municipales y a...
+DETALLE9|Nithya Raman propone ampliar la prohibición de operativos del ICE en Los Ángeles y más fondos para defensa legal. Qué rige hoy y qué falta definir.
 FUENTE9|La Nacion
-NOTICIA10|Clint Eastwood, el último gran exponente de un Hollywood que ya no existe
-DETALLE10|Actor de presencia magnética y director de una obra extraordinaria, construyó un puente entre la narración clásica y la modernidad; detrás de su imagen de hombre duro, desarrolló una mirada cada vez más humanista y se permitió la posibilidad de dudar de sus certezas
+NOTICIA10|El IRS penalizará a quienes reclamen créditos erróneos en sus taxes: “Enviaremos un aviso o ...
+DETALLE10|Se calcula sobre lo reclamado en exceso y llega en un aviso o carta; desde julio de 2025 también rige para los impuestos sobre el empleo, y no solo los de renta
 FUENTE10|La Nacion
-NOTICIA11|Antonio Abreu, peluquero y estilista español: "Si tu pelo está graso al siguiente día de lav...
-DETALLE11|El especialista explica que puede estar relacionado con el equilibrio del cuero cabelludo y no necesariamente con una falta de higiene.También advierte sobre los lavados demasiado frecuentes y recomienda adaptar la rutina a las necesidades de cada tipo de pelo.
+NOTICIA11|Matthew Broschard, neurocientífico del MIT, sobre cómo funciona nuestra atención: "Necesitam...
+DETALLE11|Una investigación del Instituto de Tecnología de Massachusetts identificó el papel de unas ondas cerebrales que podrían explicar cómo pasamos de un pensamiento a otro y qué ocurre cuando cometemos un error.
 FUENTE11|Clarin
-NOTICIA12|Crece la tensión en Israel por las protestas contra el Gobierno de Eisenkot: hubo disturbios...
-DETALLE12|Las movilizaciones de este martes se realizaron ante los domicilios de Yair Golán y Tal Ohana, mientras medios locales informaron incidentes contra ciudadanos árabes en otras localidades israelíes del país
-FUENTE12|Infobae Mundo
-NOTICIA13|Una pareja compró una casa, decidió alquilarla por Airbnb y terminó enfrentada a siete de su...
-DETALLE13|Una pareja convirtió su segunda residencia en un alojamiento turístico. La disputa con la asociación de propietarios llegó a un tribunal de apelaciones y puso en debate las restricciones a los alquileres de corta duración.
-FUENTE13|Clarin
-NOTICIA14|Un agente en California es señalado de fraude por usar cámaras Flock y verificar placas de s...
-DETALLE14|Fue acusado de seis delitos graves de acceso informático y fraude por usar las cámaras Flock para buscar más de mil veces cuatro placas de vehículos que conducían su exesposa y su hija.
+NOTICIA12|Judson Brewer, neurocientífico de la Universidad de Brown, sobre por qué la fuerza de la vol...
+DETALLE12|Un neurocientífico de la Universidad de Brown explica por qué las personas fracasan al intentar cambiar sus hábitos.
+FUENTE12|Clarin
+NOTICIA13|Cómo prevenir el deterioro cognitivo con una técnica al alcance de la mano, según Conrado Estol
+DETALLE13|En una entrevista para LA NACION, el neurólogo advirtió que los hábitos de vida inciden en la mitad de la salud genética; remarcó la importancia de la prevención temprana para evitar enfermedades crónicas
+FUENTE13|La Nacion
+NOTICIA14|Gildo Insfrán respondió al fallo de la Corte: “Condiciona el escenario electoral de 2027”
+DETALLE14|El gobernador de Formosa cuestionó la decisión judicial que le impide competir por un noveno mandato consecutivo en las elecciones de 2027
 FUENTE14|La Nacion
-NOTICIA15|Hollywood llora a Clint Eastwood: Schwarzenegger, Trump, Spielberg y distintas celebridades ...
-DETALLE15|El actor de Terminator recordó en las redes su adolescencia en Austria viendo sus westerns."Talento excepcional", "sabiduría serena", "generosidad de espíritu", los distintos elogios para recordar al ícono de la Industria del cine.
-FUENTE15|Clarin
-NOTICIA16|La familia que convirtió su fascinación por las lavandas en un emprendimiento
-DETALLE16|Dos hermanos y su madre decidieron apostar por un cultivo diferente en el campo familiar. Hoy tienen unas dos hectáreas de lavandas y elaboran productos a partir de sus flores
-FUENTE16|La Nacion
-NOTICIA17|"¿Te sientes con suerte, desgraciado?": la historia del monólogo más famoso de Clint Eastwood
-DETALLE17|Es de la película "Harry el sucio", de 1971, y se convirtió en una de las frases icónicas del cine mundial.El director preveía usarlo una sola vez. Pero Eastwood sabía que esas líneas valían oro.
-FUENTE17|Clarin
-NOTICIA18|Allanaron un local comercial en Avellaneda por los explosivos que encontraron en el edificio...
-DETALLE18|El operativo se realizó en el marco de la investigación por el paquete bomba dirigido a Horacio Marín; una persona fue detenida
-FUENTE18|La Nacion
-NOTICIA19|De Harry el Sucio a Gran Torino: las 10 mejores películas de Clint Eastwood, quien murió a l...
-DETALLE19|Con más de seis décadas de trayectoria, dejó una gran cantidad de obras que persisten en la memoria popular. Así, se convirtió en una de las grandes figuras de Hollywood.
-FUENTE19|Clarin
-NOTICIA20|Lo mejor, las sorpresas y las polémicas. Mirtha se despidió, el Indio se fue y Wanda cantó: ...
-DETALLE20|
-FUENTE20|La Nacion
+NOTICIA15|Clint Eastwood, el último gran exponente de un Hollywood que ya no existe
+DETALLE15|Actor de presencia magnética y director de una obra extraordinaria, construyó un puente entre la narración clásica y la modernidad; detrás de su imagen de hombre duro, desarrolló una mirada cada vez más humanista y se permitió la posibilidad de dudar de sus certezas
+FUENTE15|La Nacion
+NOTICIA16|Antonio Abreu, peluquero y estilista español: "Si tu pelo está graso al siguiente día de lav...
+DETALLE16|El especialista explica que puede estar relacionado con el equilibrio del cuero cabelludo y no necesariamente con una falta de higiene.También advierte sobre los lavados demasiado frecuentes y recomienda adaptar la rutina a las necesidades de cada tipo de pelo.
+FUENTE16|Clarin
+NOTICIA17|Crece la tensión en Israel por las protestas contra el Gobierno de Eisenkot: hubo disturbios...
+DETALLE17|Las movilizaciones de este martes se realizaron ante los domicilios de Yair Golán y Tal Ohana, mientras medios locales informaron incidentes contra ciudadanos árabes en otras localidades israelíes del país
+FUENTE17|Infobae Mundo
+NOTICIA18|Una pareja compró una casa, decidió alquilarla por Airbnb y terminó enfrentada a siete de su...
+DETALLE18|Una pareja convirtió su segunda residencia en un alojamiento turístico. La disputa con la asociación de propietarios llegó a un tribunal de apelaciones y puso en debate las restricciones a los alquileres de corta duración.
+FUENTE18|Clarin
+NOTICIA19|Un agente en California es señalado de fraude por usar cámaras Flock y verificar placas de s...
+DETALLE19|Fue acusado de seis delitos graves de acceso informático y fraude por usar las cámaras Flock para buscar más de mil veces cuatro placas de vehículos que conducían su exesposa y su hija.
+FUENTE19|La Nacion
+NOTICIA20|Hollywood llora a Clint Eastwood: Schwarzenegger, Trump, Spielberg y distintas celebridades ...
+DETALLE20|El actor de Terminator recordó en las redes su adolescencia en Austria viendo sus westerns."Talento excepcional", "sabiduría serena", "generosidad de espíritu", los distintos elogios para recordar al ícono de la Industria del cine.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
