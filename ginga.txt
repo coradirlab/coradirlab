@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|25.1 C - Parcialmente nublado - Viento 14.8 km/h O
-ACTUALIZADO|2026-12-23 14:01:30
+CLIMA|25.1 C - Parcialmente nublado - Viento 15.5 km/h O
+ACTUALIZADO|2026-12-23 14:15:23
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Gabriel Rolón y la monotonía en las parejas: “Nos acostumbramos y terminamos transitando en ...
-DETALLE1|En una entrevista exclusiva para LN+, el psicoanalista y escritor propuso una mirada cruda sobre el amor, la muerte y el cómo el deseo produce incomodidad
+NOTICIA1|Como le regalamos a Paraguay la tercera flota
+DETALLE1|
 FUENTE1|La Nacion
-NOTICIA2|Cómo prevenir el deterioro cognitivo con una técnica al alcance de la mano, según Conrado Estol
-DETALLE2|En una entrevista para LA NACION, el neurólogo advirtió que los hábitos de vida inciden en la mitad de la salud genética; remarcó la importancia de la prevención temprana para evitar enfermedades crónicas
+NOTICIA2|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimient...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Qué enseña El Principito sobre el manejo de las emociones
-DETALLE3|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA3|Paquete bomba en YPF: quién es el detenido y qué se sabe del prófugo que armó el explosivo
+DETALLE3|El sospechoso fue apresado en un local de Avellaneda que funciona como “reducto anarquista”
 FUENTE3|La Nacion
-NOTICIA4|“La gracia del amor es abrazar también la imperfección del otro”, según el psicoanalista Gab...
-DETALLE4|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
+NOTICIA4|Llegan lluvias en Navidad: alerta amarilla y naranja por tormentas en todas estas provincias...
+DETALLE4|El mal tiempo regresaría al AMBA el viernes 25 desde la tarde; la cena del 24 tendría cielo algo nublado y hasta 26°C
 FUENTE4|La Nacion
-NOTICIA5|Estanislao Bachrach, biólogo molecular y divulgador de neurociencia, sobre la frustración: “...
-DETALLE5|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
+NOTICIA5|Navidad 2026 EN VIVO: a qué hora es “La noche de los shoppings” hoy y todo lo que hay que sa...
+DETALLE5|Habrá rebajas de hasta el 50% y centros comerciales abiertos hasta la madrugada; todos los detalles de las promociones y los locales adheridos; recomendaciones para los festejos, recetas, astrología y rituales
 FUENTE5|La Nacion
-NOTICIA6|“La suerte es donde confluyen la preparación y la oportunidad”: el pensamiento de Séneca que...
-DETALLE6|La experta analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
+NOTICIA6|Tiene 40 años, es argentino y vive a 21 grados bajo cero en la tierra de Papá Noel"
+DETALLE6|Nahuel Ríos reside en el Ártico finlandés, donde enfrenta a diario la noche polar y temperaturas extremas; cómo es su experiencia de dormir en una casa rodante y viajar por las calles cubiertas de hielo para llegar a destino
 FUENTE6|La Nacion
-NOTICIA7|Gabriel Rolón, psicoanalista, sobre las pérdidas: “Siempre habrá una herida, una ausencia qu...
-DETALLE7|El psicoanalista hizo hincapié en la importancia de momentos vividos en el pasado y la resignificación que la persona puede darle en búsqueda de plenitud personal
+NOTICIA7|Entrevista de Javier Milei y Pedro Rosemblat, EN VIVO: hora, temas y dónde verla
+DETALLE7|El Presidente se reunirá con el streamer por la tarde en la Casa Rosada; todos los detalles del encuentro
 FUENTE7|La Nacion
-NOTICIA8|Cuál es la dieta que mejor funciona para tratar el hígado graso y qué endulzante conviene ev...
-DETALLE8|Aceite de oliva, pescado, frutos secos, frutas, verduras y legumbres aparecen entre los alimentos más recomendados para cuidar la salud hepática; en el otro extremo se encuentran algunos productos ricos en azúcares añadidos y endulzantes industriales.
+NOTICIA8|Quincy Promes, exjugador de la selección de Países Bajos, pierde apelación por condena por c...
+DETALLE8|A sus 34 años, con cincuenta partidos a nivel internacional y pasos por Sevilla, Ajax y Spartak Moscú, vio aumentada su condena inicial a ocho años
 FUENTE8|La Nacion
-NOTICIA9|Llegan lluvias en Navidad: alerta amarilla y naranja por tormentas en todas estas provincias...
-DETALLE9|El mal tiempo regresaría al AMBA el viernes 25 desde la tarde; la cena del 24 tendría cielo algo nublado y hasta 26°C
+NOTICIA9|“El pico va a ser en diciembre”: Inti Bonomo, experto en Ciencias Ambientales, sobre el impa...
+DETALLE9|El licenciado analizó en LN+ la relación entre la nubosidad persistente y las temperaturas frescas de octubre; anticipó que sus efectos se prolongarían durante los primeros meses de 2027
 FUENTE9|La Nacion
-NOTICIA10|Incautaron un avión proveniente de Bolivia con 450 kilos de cocaína: hay cinco detenidos
-DETALLE10|El operativo se realizó en la localidad de Piquillín, 40 kilómetros al este de la ciudad de Córdoba
+NOTICIA10|“Ser feliz es que no duela”: la reflexión de Epicuro que funciona como mantra en la vida cot...
+DETALLE10|En una entrevista exclusiva para LA NACION, Darío Sztajnszrajber profundizó en el concepto de “sentirse realizado” y reflexionó sobre la filosofía
 FUENTE10|La Nacion
-NOTICIA11|La intimidad del festejo de Carlos Tevez por su aniversario de casado con Vanesa Mansilla: e...
-DETALLE11|El “Apache” celebró los 10 años de matrimonio con una reunión familiar donde todos se vistieron de vaqueros
+NOTICIA11|Gabriel Rolón y la monotonía en las parejas: “Nos acostumbramos y terminamos transitando en ...
+DETALLE11|En una entrevista exclusiva para LN+, el psicoanalista y escritor propuso una mirada cruda sobre el amor, la muerte y el cómo el deseo produce incomodidad
 FUENTE11|La Nacion
-NOTICIA12|Facundo Pereyra, gastroenterólogo: “El secreto para bajar de peso es el hábito y lograr que ...
-DETALLE12|El especialista en medicina funcional digestiva y creador de un método para dejar de pelear con el cuerpo aseguró a LA NACION que adelgazar no siempre es cuestión de voluntad ni de contar calorías; cómo detectar síntomas, desinflamarnos y mejorar el vínculo con lo que comemos
+NOTICIA12|Cómo prevenir el deterioro cognitivo con una técnica al alcance de la mano, según Conrado Estol
+DETALLE12|En una entrevista para LA NACION, el neurólogo advirtió que los hábitos de vida inciden en la mitad de la salud genética; remarcó la importancia de la prevención temprana para evitar enfermedades crónicas
 FUENTE12|La Nacion
-NOTICIA13|Crónica del día en el que Wall Street se embanderó con un banco argentino
-DETALLE13|Sólo 20 empresas argentinas llegaron al NYSE y una celebró sus primeros diez años de cotización; Patricio Supervielle, presidente del grupo que lleva su apellido, y Gustavo “Paco” Manríquez, CEO del banco, anticipan lo que viene y cómo se refine el mundo de las finanzas antes una competencia cada vez más dinámica
+NOTICIA13|Qué enseña El Principito sobre el manejo de las emociones
+DETALLE13|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE13|La Nacion
-NOTICIA14|Sorteo del Gordo de Navidad 2026, EN VIVO: seguí los resultados de la lotería hoy
-DETALLE14|Desde las 21, la lotería provincial organiza este evento anual; cómo seguirlo y cuáles son los premios
+NOTICIA14|“La gracia del amor es abrazar también la imperfección del otro”, según el psicoanalista Gab...
+DETALLE14|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
 FUENTE14|La Nacion
-NOTICIA15|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimient...
-DETALLE15|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA15|Estanislao Bachrach, biólogo molecular y divulgador de neurociencia, sobre la frustración: “...
+DETALLE15|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
 FUENTE15|La Nacion
-NOTICIA16|Entrevista de Javier Milei y Pedro Rosemblat, EN VIVO: hora, temas y dónde verla
-DETALLE16|El Presidente se reunirá con el streamer por la tarde en la Casa Rosada; todos los detalles del encuentro
+NOTICIA16|“La suerte es donde confluyen la preparación y la oportunidad”: el pensamiento de Séneca que...
+DETALLE16|La experta analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
 FUENTE16|La Nacion
-NOTICIA17|Navidad 2026 EN VIVO: a qué hora es “La noche de los shoppings” hoy y todo lo que hay que sa...
-DETALLE17|Habrá rebajas de hasta el 50% y centros comerciales abiertos hasta la madrugada; todos los detalles de las promociones y los locales adheridos; recomendaciones para los festejos, recetas, astrología y rituales
+NOTICIA17|Gabriel Rolón, psicoanalista, sobre las pérdidas: “Siempre habrá una herida, una ausencia qu...
+DETALLE17|El psicoanalista hizo hincapié en la importancia de momentos vividos en el pasado y la resignificación que la persona puede darle en búsqueda de plenitud personal
 FUENTE17|La Nacion
-NOTICIA18|Compró un campo y descubrió huellas de dinosaurios prehistóricos: ahora lo puso a la venta p...
-DETALLE18|El campo de 78 hectáreas en Abbott incluye una cabaña amoblada, un rastro documentado y el archivo científico elaborado tras las excavaciones iniciadas por especialistas en las márgenes del arroyo
-FUENTE18|Infobae Mundo
-NOTICIA19|Kike Teruel cuestionó que Milo J haya puesto de moda el folklore: "Sería desconocer a Los No...
-DETALLE19|El músico reconoció el aporte del joven artista para acercar el género a nuevas generaciones, pero recordó el trabajo de quienes lo sostuvieron durante décadas.Además, se refirió a las dificultades que pasó su ex agrupación para que su música suene en los medios.
-FUENTE19|Clarin
-NOTICIA20|Huawei trae el Pura X Max y su reloj más delgado, el Watch Air, al país
-DETALLE20|La compañía también trae al país la línea de smartphones Pura 90s y más relojes
+NOTICIA18|Cuál es la dieta que mejor funciona para tratar el hígado graso y qué endulzante conviene ev...
+DETALLE18|Aceite de oliva, pescado, frutos secos, frutas, verduras y legumbres aparecen entre los alimentos más recomendados para cuidar la salud hepática; en el otro extremo se encuentran algunos productos ricos en azúcares añadidos y endulzantes industriales.
+FUENTE18|La Nacion
+NOTICIA19|Incautaron un avión proveniente de Bolivia con 450 kilos de cocaína: hay cinco detenidos
+DETALLE19|El operativo se realizó en la localidad de Piquillín, 40 kilómetros al este de la ciudad de Córdoba
+FUENTE19|La Nacion
+NOTICIA20|La intimidad del festejo de Carlos Tevez por su aniversario de casado con Vanesa Mansilla: e...
+DETALLE20|El “Apache” celebró los 10 años de matrimonio con una reunión familiar donde todos se vistieron de vaqueros
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
