@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.7 C - Nublado - Viento 29 km/h NO
-ACTUALIZADO|2026-12-23 02:18:56
+CLIMA|16.3 C - Nublado - Viento 30 km/h NO
+ACTUALIZADO|2026-12-23 03:01:23
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El IRS penalizará a quienes reclamen créditos erróneos en sus taxes: “Enviaremos un aviso o ...
-DETALLE1|Se calcula sobre lo reclamado en exceso y llega en un aviso o carta; desde julio de 2025 también rige para los impuestos sobre el empleo, y no solo los de renta
+NOTICIA1|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento”
+DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento”
-DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE2|La Nacion
-NOTICIA3|Cómo prevenir el deterioro cognitivo con una técnica al alcance de la mano, según Conrado Estol
-DETALLE3|En una entrevista para LA NACION, el neurólogo advirtió que los hábitos de vida inciden en la mitad de la salud genética; remarcó la importancia de la prevención temprana para evitar enfermedades crónicas
+NOTICIA2|Rusia inauguró una estatua en honor a las tropas del régimen norcoreano que luchan contra Uc...
+DETALLE2|La ceremonia contó con oficiales del Ejército de Pyongyang en la ciudad de Kursk. La obra presentó a un militar con fusil junto a la bandera de Corea del Norte y a otro efectivo ruso uniformado
+FUENTE2|Infobae Mundo
+NOTICIA3|Un exfutbolista reveló que mantuvo un romance con Victoria Villarruel: “Linda relación”
+DETALLE3|El exjugador de Argentinos Juniors habló de su vínculo con la vicepresidenta y recordó que fueron junto a un recital de Los Piojos
 FUENTE3|La Nacion
-NOTICIA4|Gildo Insfrán respondió al fallo de la Corte: “Condiciona el escenario electoral de 2027”
-DETALLE4|El gobernador de Formosa cuestionó la decisión judicial que le impide competir por un noveno mandato consecutivo en las elecciones de 2027
+NOTICIA4|La ciudad de California que busca prohibir operativos del ICE en propiedades municipales y a...
+DETALLE4|Nithya Raman propone ampliar la prohibición de operativos del ICE en Los Ángeles y más fondos para defensa legal. Qué rige hoy y qué falta definir.
 FUENTE4|La Nacion
-NOTICIA5|Clint Eastwood, el último gran exponente de un Hollywood que ya no existe
-DETALLE5|Actor de presencia magnética y director de una obra extraordinaria, construyó un puente entre la narración clásica y la modernidad; detrás de su imagen de hombre duro, desarrolló una mirada cada vez más humanista y se permitió la posibilidad de dudar de sus certezas
+NOTICIA5|El IRS penalizará a quienes reclamen créditos erróneos en sus taxes: “Enviaremos un aviso o ...
+DETALLE5|Se calcula sobre lo reclamado en exceso y llega en un aviso o carta; desde julio de 2025 también rige para los impuestos sobre el empleo, y no solo los de renta
 FUENTE5|La Nacion
-NOTICIA6|Crece la tensión en Israel por las protestas contra el Gobierno de Eisenkot: hubo disturbios...
-DETALLE6|Las movilizaciones de este martes se realizaron ante los domicilios de Yair Golán y Tal Ohana, mientras medios locales informaron incidentes contra ciudadanos árabes en otras localidades israelíes del país
-FUENTE6|Infobae Mundo
-NOTICIA7|Un agente en California es señalado de fraude por usar cámaras Flock y verificar placas de s...
-DETALLE7|Fue acusado de seis delitos graves de acceso informático y fraude por usar las cámaras Flock para buscar más de mil veces cuatro placas de vehículos que conducían su exesposa y su hija.
-FUENTE7|La Nacion
-NOTICIA8|Hollywood llora a Clint Eastwood: Schwarzenegger, Spielberg y distintas celebridades de la i...
-DETALLE8|El actor de Terminator recordó en las redes su adolescencia en Austria viendo sus westerns."Talento excepcional", "sabiduría serena", "generosidad de espíritu", los distintos elogios para recordar al ícono de la Industria del cine.
-FUENTE8|Clarin
-NOTICIA9|La familia que convirtió su fascinación por las lavandas en un emprendimiento
-DETALLE9|Dos hermanos y su madre decidieron apostar por un cultivo diferente en el campo familiar. Hoy tienen unas dos hectáreas de lavandas y elaboran productos a partir de sus flores
+NOTICIA6|Matthew Broschard, neurocientífico del MIT, sobre cómo funciona nuestra atención: "Necesitam...
+DETALLE6|Una investigación del Instituto de Tecnología de Massachusetts identificó el papel de unas ondas cerebrales que podrían explicar cómo pasamos de un pensamiento a otro y qué ocurre cuando cometemos un error.
+FUENTE6|Clarin
+NOTICIA7|Judson Brewer, neurocientífico de la Universidad de Brown, sobre por qué la fuerza de la vol...
+DETALLE7|Un neurocientífico de la Universidad de Brown explica por qué las personas fracasan al intentar cambiar sus hábitos.
+FUENTE7|Clarin
+NOTICIA8|Cómo prevenir el deterioro cognitivo con una técnica al alcance de la mano, según Conrado Estol
+DETALLE8|En una entrevista para LA NACION, el neurólogo advirtió que los hábitos de vida inciden en la mitad de la salud genética; remarcó la importancia de la prevención temprana para evitar enfermedades crónicas
+FUENTE8|La Nacion
+NOTICIA9|Gildo Insfrán respondió al fallo de la Corte: “Condiciona el escenario electoral de 2027”
+DETALLE9|El gobernador de Formosa cuestionó la decisión judicial que le impide competir por un noveno mandato consecutivo en las elecciones de 2027
 FUENTE9|La Nacion
-NOTICIA10|"¿Te sientes con suerte, desgraciado?": la historia del monólogo más famoso de Clint Eastwood
-DETALLE10|Es de la película "Harry el sucio", de 1971, y se convirtió en una de las frases icónicas del cine mundial.El director preveía usarlo una sola vez. Pero Eastwood sabía que esas líneas valían oro.
-FUENTE10|Clarin
-NOTICIA11|Allanaron un local comercial en Avellaneda por los explosivos que encontraron en el edificio...
-DETALLE11|El operativo se realizó en el marco de la investigación por el paquete bomba dirigido a Horacio Marín; una persona fue detenida
-FUENTE11|La Nacion
-NOTICIA12|De Harry el Sucio a Gran Torino: las 10 mejores películas de Clint Eastwood, quien murió a l...
-DETALLE12|Con más de seis décadas de trayectoria, dejó una gran cantidad de obras que persisten en la memoria popular. Así, se convirtió en una de las grandes figuras de Hollywood.
-FUENTE12|Clarin
-NOTICIA13|Lo mejor, las sorpresas y las polémicas. Mirtha se despidió, el Indio se fue y Wanda cantó: ...
-DETALLE13|
-FUENTE13|La Nacion
-NOTICIA14|María Hurtado, atleta retirada de Lugo, recuerda por qué el atletismo marcó su vida: "Lo mej...
-DETALLE14|La exdeportista española dejó las competencias en 2017 debido a molestias físicas y a un cambio de residencia.A sus 39 años, reconoce que todavía sueña con correr y no descarta retomar la actividad.
-FUENTE14|Clarin
-NOTICIA15|Clint Eastwood: los amores de un Don Juan que nunca pudo ser fiel
-DETALLE15|El actor y director estadounidense, que murió este martes a los 96 años, tuvo un extenso historial sentimental, lleno de luces y sombras
-FUENTE15|La Nacion
-NOTICIA16|Un tornado devastó su ciudad y ella descubrió cuánto consuelo daba una colcha: años después,...
-DETALLE16|La historia de las Medella Quilters, un grupo que este mes entregó 18 colchas y otras 69 piezas para los pacientes de un centro de salud de Missouri.
-FUENTE16|Clarin
-NOTICIA17|Hace dos siglos, 46 alumnas inauguraron la primera escuela pública de niñas de Buenos Aires
-DETALLE17|Mariquita Sánchez, además de ser una activa figura femenina de la gesta revolucionaria de mayo de 1810, integró la trascendente Sociedad de Beneficencia, desde donde gestó la fundación y puesta en marcha del inaugural establecimiento educativo para infantas
-FUENTE17|La Nacion
-NOTICIA18|El valor del mérito
-DETALLE18|La selección de buenos jueces es una obligación constitucional y no una concesión que la dirigencia tenga que hacerle a la sociedad
+NOTICIA10|Clint Eastwood, el último gran exponente de un Hollywood que ya no existe
+DETALLE10|Actor de presencia magnética y director de una obra extraordinaria, construyó un puente entre la narración clásica y la modernidad; detrás de su imagen de hombre duro, desarrolló una mirada cada vez más humanista y se permitió la posibilidad de dudar de sus certezas
+FUENTE10|La Nacion
+NOTICIA11|Antonio Abreu, peluquero y estilista español: "Si tu pelo está graso al siguiente día de lav...
+DETALLE11|El especialista explica que puede estar relacionado con el equilibrio del cuero cabelludo y no necesariamente con una falta de higiene.También advierte sobre los lavados demasiado frecuentes y recomienda adaptar la rutina a las necesidades de cada tipo de pelo.
+FUENTE11|Clarin
+NOTICIA12|Crece la tensión en Israel por las protestas contra el Gobierno de Eisenkot: hubo disturbios...
+DETALLE12|Las movilizaciones de este martes se realizaron ante los domicilios de Yair Golán y Tal Ohana, mientras medios locales informaron incidentes contra ciudadanos árabes en otras localidades israelíes del país
+FUENTE12|Infobae Mundo
+NOTICIA13|Una pareja compró una casa, decidió alquilarla por Airbnb y terminó enfrentada a siete de su...
+DETALLE13|Una pareja convirtió su segunda residencia en un alojamiento turístico. La disputa con la asociación de propietarios llegó a un tribunal de apelaciones y puso en debate las restricciones a los alquileres de corta duración.
+FUENTE13|Clarin
+NOTICIA14|Un agente en California es señalado de fraude por usar cámaras Flock y verificar placas de s...
+DETALLE14|Fue acusado de seis delitos graves de acceso informático y fraude por usar las cámaras Flock para buscar más de mil veces cuatro placas de vehículos que conducían su exesposa y su hija.
+FUENTE14|La Nacion
+NOTICIA15|Hollywood llora a Clint Eastwood: Schwarzenegger, Trump, Spielberg y distintas celebridades ...
+DETALLE15|El actor de Terminator recordó en las redes su adolescencia en Austria viendo sus westerns."Talento excepcional", "sabiduría serena", "generosidad de espíritu", los distintos elogios para recordar al ícono de la Industria del cine.
+FUENTE15|Clarin
+NOTICIA16|La familia que convirtió su fascinación por las lavandas en un emprendimiento
+DETALLE16|Dos hermanos y su madre decidieron apostar por un cultivo diferente en el campo familiar. Hoy tienen unas dos hectáreas de lavandas y elaboran productos a partir de sus flores
+FUENTE16|La Nacion
+NOTICIA17|"¿Te sientes con suerte, desgraciado?": la historia del monólogo más famoso de Clint Eastwood
+DETALLE17|Es de la película "Harry el sucio", de 1971, y se convirtió en una de las frases icónicas del cine mundial.El director preveía usarlo una sola vez. Pero Eastwood sabía que esas líneas valían oro.
+FUENTE17|Clarin
+NOTICIA18|Allanaron un local comercial en Avellaneda por los explosivos que encontraron en el edificio...
+DETALLE18|El operativo se realizó en el marco de la investigación por el paquete bomba dirigido a Horacio Marín; una persona fue detenida
 FUENTE18|La Nacion
-NOTICIA19|El Presidente dijo que la economía seguirá su curso “desinflacionario”
-DETALLE19|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE19|La Nacion
-NOTICIA20|Gracias don Luis
-DETALLE20|Se fue un humorista, es decir, se fue un artista
+NOTICIA19|De Harry el Sucio a Gran Torino: las 10 mejores películas de Clint Eastwood, quien murió a l...
+DETALLE19|Con más de seis décadas de trayectoria, dejó una gran cantidad de obras que persisten en la memoria popular. Así, se convirtió en una de las grandes figuras de Hollywood.
+FUENTE19|Clarin
+NOTICIA20|Lo mejor, las sorpresas y las polémicas. Mirtha se despidió, el Indio se fue y Wanda cantó: ...
+DETALLE20|
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
