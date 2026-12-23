@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.4 C - Despejado - Viento 33.1 km/h O
-ACTUALIZADO|2026-12-23 08:24:28
+CLIMA|18.3 C - Despejado - Viento 30.4 km/h O
+ACTUALIZADO|2026-12-23 09:01:23
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Ensalada Waldorf, huevos rellenos y vitel toné: las recetas más buscadas de Navidad y Año Nuevo
-DETALLE1|En época de fiestas muchos se preguntan cómo preparar los platos clásicos; conocé el paso a paso de cada uno
+NOTICIA1|Facundo Pereyra, gastroenterólogo: “El secreto para bajar de peso es el hábito y lograr que ...
+DETALLE1|El especialista en medicina funcional digestiva y creador de un método para dejar de pelear con el cuerpo aseguró a LA NACION que adelgazar no siempre es cuestión de voluntad ni de contar calorías; cómo detectar síntomas, desinflamarnos y mejorar el vínculo con lo que comemos
 FUENTE1|La Nacion
-NOTICIA2|Murió Jorge Bocacci, el locutor de “Titanes en el ring”, a los 81 años
-DETALLE2|El presentador de televisión vivía en la costa atlántica junto a su familia; la noticia fue confirmada por su entorno
+NOTICIA2|Entrevista de Javier Milei y Pedro Rosemblat, EN VIVO: hora, temas y dónde verla
+DETALLE2|El Presidente se reunirá con el streamer por la tarde en la Casa Rosada; todos los detalles del encuentro
 FUENTE2|La Nacion
-NOTICIA3|El expreso pedido que hizo la familia de Clint Eastwood tras su muerte a los 96 años
-DETALLE3|El cuatro veces ganador del Oscar falleció el 22 de diciembre a los 96 años; a través de un comunicado se reveló públicamente su deseo para su despedida
+NOTICIA3|Noticias del Uscis hoy: un informe revela el estancamiento en el procesamiento de los pedido...
+DETALLE3|Noticias del Uscis hoy: un informe revela demoras en el procesamiento de solicitudes de asilo en EE.UU., con 140.097 casos pendientes y más de 2000 aprobaciones
 FUENTE3|La Nacion
-NOTICIA4|Dos choques en la Panamericana complican el tránsito en la previa de la Nochebuena: murieron...
-DETALLE4|Hay desvíos para garantizar la circulación; uno ocurrió mano a la Ciudad y el otro mano a Provincia
-FUENTE4|La Nacion
-NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE5|Ayer la divisa oficial cerró a $1655 en el Banco Nación, mientras que el dólar blue se ubicó en los $1705 para la misma operación
+NOTICIA4|Ascendió a 14 el número de muertos del ataque ruso con misiles y drones sobre Ucrania a hora...
+DETALLE4|La capital sufrió dos oleadas de bombardeos, una de ellas contra un puente sobre el río Dniéper, mientras la ciudad del sureste sufre una ofensiva cada vez más intensa. Un avión no tripulado impactó contra un edificio de departamentos y el gobernador regional habló de un ataque “brutal e inhumano”
+FUENTE4|Infobae Mundo
+NOTICIA5|¿Cómo consultar el saldo de la Tarjeta Verde?
+DETALLE5|Los beneficiarios del programa Más Vida del gobierno bonaerense pueden conocer en detalle el monto mensual que les brinda este plan
 FUENTE5|La Nacion
-NOTICIA6|Tarjetas de Feliz Navidad y próspero Año Nuevo 2027: cómo armarlas online para mandar por Wh...
-DETALLE6|Plantillas editables y generadores de imágenes con inteligencia artificial sirven para armar el saludo; la forma de enviarlo por WhatsApp influye en la calidad con que llega
+NOTICIA6|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento”
+DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|Premio por premio: así es el reparto de los millones de pesos en el Gordo de Navidad 2026
-DETALLE7|Cuánto paga cada uno de los 20 premios, las aproximaciones y las terminaciones
+NOTICIA7|Dos choques en la Panamericana complican el tránsito en la previa de la Nochebuena: murieron...
+DETALLE7|Hay desvíos para garantizar la circulación; uno ocurrió mano a la Ciudad y el otro mano a Provincia
 FUENTE7|La Nacion
-NOTICIA8|“El pico va a ser en diciembre”: Inti Bonomo, experto en Ciencias Ambientales, sobre el impa...
-DETALLE8|El licenciado analizó en LN+ la relación entre la nubosidad persistente y las temperaturas frescas de octubre; anticipó que sus efectos se prolongarían durante los primeros meses de 2027
+NOTICIA8|Investigan una repentina desaparición de 199 ovejas
+DETALLE8|En la zona rural de Comallo, Río Negro, un productor denunció el faltante de su hacienda; hay un imputado por presunto abigeato
 FUENTE8|La Nacion
-NOTICIA9|“Ser feliz es que no duela”: la reflexión de Epicuro que funciona como mantra en la vida cot...
-DETALLE9|En una entrevista exclusiva para LA NACION, Darío Sztajnszrajber profundizó en el concepto de “sentirse realizado” y reflexionó sobre la filosofía
+NOTICIA9|De Schwarzenegger a Hilary Swank: los emotivos mensajes de despedida a Clint Eastwood tras s...
+DETALLE9|El actor y director falleció a los 96 años en California; sus colegas compartieron anécdotas personales y destacaron su calidad humana
 FUENTE9|La Nacion
-NOTICIA10|Gabriel Rolón y la monotonía en las parejas: “Nos acostumbramos y terminamos transitando en ...
-DETALLE10|En una entrevista exclusiva para LN+, el psicoanalista y escritor propuso una mirada cruda sobre el amor, la muerte y el cómo el deseo produce incomodidad
+NOTICIA10|Tras comprar 328.400 hectáreas: el empresario Martín Varsavsky reveló cinco consejos para tr...
+DETALLE10|Luego de adquirir, junto con la familia Barbera, la estancia El Sosneado, en Mendoza, analizó la crisis que atraviesan los productores locales y propuso alternativas
 FUENTE10|La Nacion
-NOTICIA11|Cómo prevenir el deterioro cognitivo con una técnica al alcance de la mano, según Conrado Estol
-DETALLE11|En una entrevista para LA NACION, el neurólogo advirtió que los hábitos de vida inciden en la mitad de la salud genética; remarcó la importancia de la prevención temprana para evitar enfermedades crónicas
+NOTICIA11|Mamdani a Donald Trump por la “Operation Safe Passage” en Nueva York: “No necesitaríamos a l...
+DETALLE11|Zohran Mamdani rechazó el envío de la Guardia Nacional a Nueva York propuesto por Trump y destacó el despliegue de 100 policías adicionales en el metro
 FUENTE11|La Nacion
-NOTICIA12|Qué enseña El Principito sobre el manejo de las emociones
-DETALLE12|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA12|El temporal con granizo ya dejó hasta 24.000 hectáreas afectadas en la principal zona agrícola
+DETALLE12|Hay productores que deberán volver a sembrar y preocupa el impacto sobre el trigo pendiente de cosechar
 FUENTE12|La Nacion
-NOTICIA13|“La gracia del amor es abrazar también la imperfección del otro”, según el psicoanalista Gab...
-DETALLE13|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
+NOTICIA13|Qué se sabe de la muerte de Jorge Bocacci, el histórico presentador de “Titanes en el Ring”
+DETALLE13|El locutor y periodista tenía 81 años y vivía en la Costa Atlántica; la noticia fue confirmada por la periodista María Isabel Sánchez
 FUENTE13|La Nacion
-NOTICIA14|Estanislao Bachrach, biólogo molecular y divulgador de neurociencia, sobre la frustración: “...
-DETALLE14|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
+NOTICIA14|Murió Jorge Bocacci, el locutor de Titanes en el ring, a los 81 años
+DETALLE14|El presentador de televisión vivía en la costa atlántica junto a su familia; la noticia fue confirmada por su entorno
 FUENTE14|La Nacion
-NOTICIA15|“La suerte es donde confluyen la preparación y la oportunidad”: el pensamiento de Séneca que...
-DETALLE15|La experta analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
+NOTICIA15|PNC de Anses: cuál es el monto de las Pensiones No Contributivas en enero de 2027
+DETALLE15|Las pensiones aumentan un 1,52%; cuáles son las cifras con el bono para el primer mes del año
 FUENTE15|La Nacion
-NOTICIA16|Gabriel Rolón, psicoanalista, sobre las pérdidas: “Siempre habrá una herida, una ausencia qu...
-DETALLE16|El psicoanalista hizo hincapié en la importancia de momentos vividos en el pasado y la resignificación que la persona puede darle en búsqueda de plenitud personal
+NOTICIA16|Aumenta la AUH: de cuánto es la la Asignación Universal por Hijo en enero 2027
+DETALLE16|En el primer mes del año la ayuda económica se incrementa en un 1,52%, cuáles son los nuevos valores, según el caso
 FUENTE16|La Nacion
-NOTICIA17|Cuál es la dieta que mejor funciona para tratar el hígado graso y qué endulzante conviene ev...
-DETALLE17|Aceite de oliva, pescado, frutos secos, frutas, verduras y legumbres aparecen entre los alimentos más recomendados para cuidar la salud hepática; en el otro extremo se encuentran algunos productos ricos en azúcares añadidos y endulzantes industriales.
+NOTICIA17|Jubilaciones de Anses: cuánto cobro en enero 2027 con el aumento y el bono
+DETALLE17|Los haberes previsionales aumentan un 1,52%, de acuerdo al último índice de inflación que publicó el Indec; cuáles son las cifras para el primer mes del año
 FUENTE17|La Nacion
-NOTICIA18|Este es el ritual que tenés que seguir esta Navidad para el amor, según tu signo del Zodíaco
-DETALLE18|Las costumbres simbólicas forman parte del cierre de año para todos los signos del Zodíaco
+NOTICIA18|Monto de la Asignación Universal por Hijo: de cuánto es la AUH en enero 2027, con el aumento...
+DETALLE18|En el primer mes del año la prestación aumenta un 1,52%, cuáles son los nuevos valores, según el caso
 FUENTE18|La Nacion
-NOTICIA19|Cuál es el pozo del Quini 6 para el sorteo de este miércoles 23 de diciembre
-DETALLE19|Esta noche, la Lotería de Santa Fe sortea un pozo estimado de $10.650 millones; ¿a qué hora es el sorteo y cómo seguirlo en vivo?
+NOTICIA19|Cuándo es el Año Nuevo Chino 2027: el animal y su significado
+DETALLE19|El próximo 6 de febrero comenzará un nuevo ciclo en el calendario lunisolar; las características del animal que protagonizará el ciclo
 FUENTE19|La Nacion
-NOTICIA20|Navidad 2026 EN VIVO: a qué hora es “La noche de los shoppings” hoy y los locales abiertos e...
-DETALLE20|Con rebajas de hasta el 50% y centros comerciales abiertos hasta la madrugada; todos los detalles de laas promociones en la previa de Navidad
+NOTICIA20|¿Es feriado? Cuándo cae Reyes en la Argentina 2027
+DETALLE20|La celebración religiosa e infantil tiene su fecha en los primeros días de enero; qué dice el calendario oficial de feriados al respecto
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
