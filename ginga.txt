@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|21.3 C - Despejado - Viento 21.2 km/h O
-ACTUALIZADO|2026-12-23 11:01:31
+CLIMA|22.1 C - Despejado - Viento 19.6 km/h O
+ACTUALIZADO|2026-12-23 11:44:28
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Navidad 2026 EN VIVO: a qué hora es “La noche de los shoppings” hoy y todo lo que hay que sa...
-DETALLE1|Habrá rebajas de hasta el 50% y centros comerciales abiertos hasta la madrugada; todos los detalles de las promociones y los locales adheridos; recomendaciones para los festejos, recetas, astrología y rituales
+NOTICIA1|Encontraron muerto a un rabino israelí en un hotel porteño: supervisaba la producción de car...
+DETALLE1|Shilo Cohen, de 61 años, se encargaba de la supervisión de la producción de carne kosher; en un principio, el caso se trató como “tentativa de suicidio”, pero todavía se investigan las circunstancias
 FUENTE1|La Nacion
-NOTICIA2|Entrevista de Javier Milei y Pedro Rosemblat, EN VIVO: hora, temas y dónde verla
-DETALLE2|El Presidente se reunirá con el streamer por la tarde en la Casa Rosada; todos los detalles del encuentro
+NOTICIA2|Habrá que esperar diez meses para saber si queda firme la sentencia contra los condenados po...
+DETALLE2|Los fiscales y los abogados tienen hasta mediados de febrero para presentar los recursos contra el veredicto condenatorio
 FUENTE2|La Nacion
-NOTICIA3|Manu Ginóbili y Martín Jaite desembarcan en el mundo del pádel: organizarán un torneo en Bue...
-DETALLE3|El exbasquetbolista y el extenista, junto con el empresario Gastón Remy, impulsarán la etapa del Premier Pádel en nuestro país
+NOTICIA3|De Schwarzenegger a Hilary Swank: los emotivos mensajes de despedida a Clint Eastwood tras s...
+DETALLE3|El actor y director falleció a los 96 años en California; sus colegas compartieron anécdotas personales y destacaron su calidad humana
 FUENTE3|La Nacion
-NOTICIA4|Rally Dakar 2027: cuándo empieza, dónde se corre y qué argentinos participarán
-DETALLE4|La 49ª edición se realizará en Portugal y Marruecos entre el 9 y el 23 de enero; serán 12 etapas más el prólogo y 7.684 kilómetros de recorrido
+NOTICIA4|Justicia para Diego: del ídolo eterno al chivo expiatorio
+DETALLE4|Fueron décadas de excesos propios y descontroles ajenos. Nombres que ya nadie recuerda, pero que podrían haber sido caso judicial. Hasta que llegó la muerte en Tigre. Algunos de los responsables, condenados ayer en San Isidro, habían conocido a Maradona unos días antes
 FUENTE4|La Nacion
-NOTICIA5|Ascendió a 14 el número de muertos por el ataque ruso con misiles y drones sobre Ucrania a h...
-DETALLE5|Kiev sufrió dos oleadas de bombardeos, una de ellas contra un puente sobre el río Dniéper, mientras Zaporizhzhia sufre una ofensiva cada vez más intensa. Un avión no tripulado impactó contra un edificio de departamentos y el gobernador regional habló de un ataque “brutal e inhumano”
-FUENTE5|Infobae Mundo
-NOTICIA6|Las fuerzas israelíes incautan armas y explosivos en una base subterránea hallada al sur del...
-DETALLE6|El registro de las unidades Yahalom, Oketz y del Batallón Shimshon permitió recuperar cohetes RPG, fusiles Kalashnikov, una ametralladora PK, municiones y mecanismos para activar artefactos improvisados que habían sido instalados en el recinto
-FUENTE6|Infobae Mundo
-NOTICIA7|Tras los masivos ataques de las últimas horas, Francia acusó a Rusia de no tener voluntad de...
-DETALLE7|Misiles balísticos y aviones no tripulados golpearon Kiev y Zaporizhzhia en la madrugada. Al menos 14 personas murieron y decenas resultaron heridas a pocas horas del alto el fuego impulsado por Estados Unidos
-FUENTE7|Infobae Mundo
-NOTICIA8|Quién es Lionel Riviere, el ganador de Es mi sueño junto a Ailén Peralta
-DETALLE8|Lionel Riviere se consagró ganador de la segunda temporada de Es mi sueño junto a Ailén Peralta. Conocé la historia del joven que pasó de cantar en el colectivo a triunfar en la pantalla de eltrece, donde además de llevarse el premio de 100 millones de pesos, inició una relación sentimental con su compañera de equip...
+NOTICIA5|Fixture de Boca para el Torneo Apertura 2027
+DETALLE5|El xeneize disputará 15 partidos con el objetivo de quedar entre los 16 mejores de la tabla de posiciones para acceder a los playoffs
+FUENTE5|La Nacion
+NOTICIA6|El Olimpia de Oro que le quitaron de las manos a Faustino, una paradoja que también es un es...
+DETALLE6|La entrega de los tradicionales premios del deporte argentino quedó manchada por el modo grotesco en que se decidió dar la estatuilla principal a Leandro Paredes y despojar al prodigio del ajedrez
+FUENTE6|La Nacion
+NOTICIA7|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE7|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
+FUENTE7|La Nacion
+NOTICIA8|“Asado de cancha”. Toda la intimidad del almuerzo con el que Tevez agasajó a sus amigos: piz...
+DETALLE8|Estancia Vigil, en Cardales, fue el lugar elegido por el “Apache” para la previa de su partido despedida en La Bombonera
 FUENTE8|La Nacion
-NOTICIA9|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento”
-DETALLE9|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA9|Andrés Calamaro anunció un nuevo recital en Buenos Aires tras agotar diez Movistar Arena
+DETALLE9|El autor de “Flaca” y “Sin documentos” dará inicio a su gira Bien Servido 2027 en la Capital; cuándo comienza la preventa, qué beneficios bancarios habrá y desde qué día será la venta general
 FUENTE9|La Nacion
-NOTICIA10|De Schwarzenegger a Hilary Swank: los emotivos mensajes de despedida a Clint Eastwood tras s...
-DETALLE10|El actor y director falleció a los 96 años en California; sus colegas compartieron anécdotas personales y destacaron su calidad humana
+NOTICIA10|Dónde comer el 25 de diciembre y el 1 de enero: diez restaurantes abiertos en Buenos Aires l...
+DETALLE10|Desde cocina de mar y bodegones porteños hasta especialidades vietnamitas, pizzas napolitanas y coctelería en terrazas; qué ofrecen, sus horarios y direcciones
 FUENTE10|La Nacion
-NOTICIA11|Giro en el juicio a Aníbal Lotocki: el tribunal ordenó un nuevo peritaje a la UBA por la mue...
-DETALLE11|Los jueces dispusieron la realización de otro estudio médico-legal, que delegaron en la Facultad de Medicina; la fiscalía se opuso y cuestionó la elección de la casa de estudios
+NOTICIA11|Fiestas en Punta del Este 2027: agenda, precios de las entradas, DJs internacionales y dónde...
+DETALLE11|Más de 50 eventos están previstos para esta temporada en el balneario uruguayo; las restricciones de ingreso según la edad, los artistas internacionales más convocantes y la agenda de fiestas entre el 27 de diciembre y el 6 de enero
 FUENTE11|La Nacion
-NOTICIA12|Ailén Peralta y Leonel Riviere se consagraron ganadores de Es mi sueño: cuánto rating midió ...
-DETALLE12|El último programa del ciclo de Guido Kaczka fue seguido por más de 430.000 televidentes, sólo en AMBA, según la medidora Ibope
+NOTICIA12|Real hoy: a cuánto cotiza la moneda brasilera oficial y el precio del blue este miércoles 23...
+DETALLE12|Los movimientos de la divisa brasilera sirven para el cálculo de alojamiento, traslados y gastos diarios para los argentinos que vacacionan en Brasil
 FUENTE12|La Nacion
-NOTICIA13|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE13|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
-FUENTE13|La Nacion
-NOTICIA14|Finlandia derribó un presunto dron en el corazón de su territorio y contactó a Rusia
-DETALLE14|El ministro finlandés de Defensa autorizó abrir fuego tras un prolongado seguimiento del aparato, cuyo origen aún se desconoce; las autoridades acordonaron la zona e iniciaron una investigación
+NOTICIA13|¿Cuáles son los primeros y últimos países del mundo en recibir la Navidad?
+DETALLE13|Desde el Pacífico central hasta islas deshabitadas bajo administración estadounidense, el cambio de fecha sigue una secuencia marcada por el reloj global
+FUENTE13|Infobae Mundo
+NOTICIA14|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
+DETALLE14|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
 FUENTE14|La Nacion
-NOTICIA15|Navidad con toda la familia conectada: cómo crear una red de invitados en el router para que...
-DETALLE15|Cuando muchas personas se reúnen en una casa, los celulares, televisores y otros dispositivos ralentizan la conexión inalámbrica
+NOTICIA15|La conmovedora foto que compartió la hija de Clint Eastwood tras la muerte del actor
+DETALLE15|Alison, fruto de su primer matrimonio con Maggie Johnson, publicó una emotiva postal en sus historias de Instagram luego del fallecimiento de su padre
 FUENTE15|La Nacion
-NOTICIA16|Andrés Calamaro anunció un nuevo recital en Buenos Aires tras agotar diez Movistar Arena
-DETALLE16|El autor de “Flaca” y “Sin documentos” dará inicio a su gira Bien Servido 2027 en la Capital; cuándo comienza la preventa, qué beneficios bancarios habrá y desde qué día será la venta general
+NOTICIA16|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimient...
+DETALLE16|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE16|La Nacion
-NOTICIA17|Súper Rugby Américas 2027: nuevos nombres y diez Pumas para el año mundialista
-DETALLE17|Las franquicias argentinas confirmaron sus planteles para la séptima realización del torneo
+NOTICIA17|Desafiante video de Bullrich ante el año electoral, con una sugestiva alusión al 10 de dicie...
+DETALLE17|La senadora se muestra jugando al truco y llegando a Casa Rosada en auto mientras suena una canción de Lali y Miranda!
 FUENTE17|La Nacion
-NOTICIA18|Clint Eastwood, murió a los 96 años: así es la casa que compró por US$4 millones y 23 años d...
-DETALLE18|La histórica residencia de Clint Eastwood en Pebble Beach fue diseñada en 1928, tiene estilo hacienda y terminó vendida por menos de lo esperado
+NOTICIA18|Navidad 2026 EN VIVO: a qué hora es “La noche de los shoppings” hoy y todo lo que hay que sa...
+DETALLE18|Habrá rebajas de hasta el 50% y centros comerciales abiertos hasta la madrugada; todos los detalles de las promociones y los locales adheridos; recomendaciones para los festejos, recetas, astrología y rituales
 FUENTE18|La Nacion
-NOTICIA19|Tragedia en Santa Fe: dos primos de tres y cuatro años murieron ahogados en la pileta de un ...
-DETALLE19|Ocurrió ayer en Landeta, una localidad de 1500 habitantes, mientras la madre de uno de los niños radicaba la denuncia en la comisaría 9ª y la fiscalía investiga cómo ingresaron
+NOTICIA19|Entrevista de Javier Milei y Pedro Rosemblat, EN VIVO: hora, temas y dónde verla
+DETALLE19|El Presidente se reunirá con el streamer por la tarde en la Casa Rosada; todos los detalles del encuentro
 FUENTE19|La Nacion
-NOTICIA20|La natación femenina argentina está en su mejor momento: las razones de un fenómeno procurado
-DETALLE20|Los podios y los récords de Agostina Hein, Cecilia Dielke y Laila Chain son producto de una labor a largo plazo, que amenaza con más éxitos
+NOTICIA20|Santiago Caputo impone nuevas bajas en la SIDE pese a la incomodidad de Auguadra
+DETALLE20|Se formalizaron las salidas de dos hombres de Jaime Stiuso y el titular de la Agencia Nacional de Contrainteligencia presentó su renuncia; tras las revelaciones sobre su pasado profesional, el jefe del organismo enfrenta un delicado equilibrio interno
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
