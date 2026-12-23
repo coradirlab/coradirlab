@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|19.4 C - Despejado - Viento 27.9 km/h O
-ACTUALIZADO|2026-12-23 09:58:24
+CLIMA|19.8 C - Despejado - Viento 26.7 km/h O
+ACTUALIZADO|2026-12-23 10:01:15
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Murió Jorge Bocacci, el locutor de Titanes en el ring, a los 81 años
-DETALLE1|El presentador de televisión vivía en la costa atlántica junto a su familia; la noticia fue confirmada por su entorno
+NOTICIA1|Entrevista de Javier Milei y Pedro Rosemblat, EN VIVO: hora, temas y dónde verla
+DETALLE1|El Presidente se reunirá con el streamer por la tarde en la Casa Rosada; todos los detalles del encuentro
 FUENTE1|La Nacion
-NOTICIA2|De Schwarzenegger a Hilary Swank: los emotivos mensajes de despedida a Clint Eastwood tras s...
-DETALLE2|El actor y director falleció a los 96 años en California; sus colegas compartieron anécdotas personales y destacaron su calidad humana
+NOTICIA2|Incendian un gigantesco árbol de Navidad en el corazón de Beirut en plena escalada de las pr...
+DETALLE2|El episodio desató indignación en Líbano, donde un tercio de la población es cristiana; simpatizantes de Hezbollah bloquearon los accesos al aeropuerto en rechazo al plan del gobierno para desarmar al grupo chiita
 FUENTE2|La Nacion
-NOTICIA3|Impactante alud en Perú: hay al menos 34 muertos y 120 heridos
-DETALLE3|El deslizamiento de lodo y piedras sepultó y arrastró vehículos que se encontraban en la vía Interoceánica a un río
+NOTICIA3|Murió Jorge Bocacci, el locutor de Titanes en el ring, a los 81 años
+DETALLE3|El presentador de televisión vivía en la costa atlántica junto a su familia; la noticia fue confirmada por su entorno
 FUENTE3|La Nacion
-NOTICIA4|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento”
-DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA4|De Schwarzenegger a Hilary Swank: los emotivos mensajes de despedida a Clint Eastwood tras s...
+DETALLE4|El actor y director falleció a los 96 años en California; sus colegas compartieron anécdotas personales y destacaron su calidad humana
 FUENTE4|La Nacion
-NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE5|Ayer la divisa oficial cerró a $1655 en el Banco Nación, mientras que el dólar blue se ubicó en los $1705 para la misma operación
+NOTICIA5|Impactante alud en Perú: hay al menos 34 muertos y 120 heridos
+DETALLE5|El deslizamiento de lodo y piedras sepultó y arrastró vehículos que se encontraban en la vía Interoceánica a un río
 FUENTE5|La Nacion
-NOTICIA6|Llegan lluvias en Navidad: alerta amarilla y naranja por tormentas en todas estas provincias...
-DETALLE6|El mal tiempo regresaría al AMBA el viernes 25 desde la tarde; la cena del 24 tendría cielo algo nublado y hasta 26°C
+NOTICIA6|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento”
+DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|Facundo Pereyra, gastroenterólogo: “El secreto para bajar de peso es el hábito y lograr que ...
-DETALLE7|El especialista en medicina funcional digestiva y creador de un método para dejar de pelear con el cuerpo aseguró a LA NACION que adelgazar no siempre es cuestión de voluntad ni de contar calorías; cómo detectar síntomas, desinflamarnos y mejorar el vínculo con lo que comemos
+NOTICIA7|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE7|Ayer la divisa oficial cerró a $1655 en el Banco Nación, mientras que el dólar blue se ubicó en los $1705 para la misma operación
 FUENTE7|La Nacion
-NOTICIA8|Navidad 2026: el doodle de Google celebra las fiestas de fin de año
-DETALLE8|El logotipo del buscador cambió su estética por una imagen alusiva a la festividad
+NOTICIA8|Llegan lluvias en Navidad: alerta amarilla y naranja por tormentas en todas estas provincias...
+DETALLE8|El mal tiempo regresaría al AMBA el viernes 25 desde la tarde; la cena del 24 tendría cielo algo nublado y hasta 26°C
 FUENTE8|La Nacion
-NOTICIA9|Cómo es la tradición japonesa de bienestar que combina baños termales, vapor geotérmico y es...
-DETALLE9|La práctica reúne alojamientos, cocina con energía volcánica y distintas modalidades de inmersión. Su historia se remonta a siglos atrás y hoy encuentra nuevas formas de adaptación en la ciudad de Beppu
-FUENTE9|Infobae Mundo
-NOTICIA10|Qué se sabe de la muerte de Jorge Bocacci, el histórico presentador de “Titanes en el Ring”
-DETALLE10|El locutor y periodista tenía 81 años y vivía en la Costa Atlántica; la noticia fue confirmada por la periodista María Isabel Sánchez
+NOTICIA9|Facundo Pereyra, gastroenterólogo: “El secreto para bajar de peso es el hábito y lograr que ...
+DETALLE9|El especialista en medicina funcional digestiva y creador de un método para dejar de pelear con el cuerpo aseguró a LA NACION que adelgazar no siempre es cuestión de voluntad ni de contar calorías; cómo detectar síntomas, desinflamarnos y mejorar el vínculo con lo que comemos
+FUENTE9|La Nacion
+NOTICIA10|Navidad 2026: el doodle de Google celebra las fiestas de fin de año
+DETALLE10|El logotipo del buscador cambió su estética por una imagen alusiva a la festividad
 FUENTE10|La Nacion
-NOTICIA11|Escalan los cortocircuitos entre la Casa Rosada y el Senado tras la postergación del acuerdo...
-DETALLE11|La caída de la sesión reavivó los cuestionamientos entre el Poder Ejecutivo y la jefa del bloque libertario; el Gobierno responsabiliza a la exministra por la falta de gestiones para reunir los votos
-FUENTE11|La Nacion
-NOTICIA12|Navidad 2026 EN VIVO: a qué hora es “La noche de los shoppings” hoy y todo lo que hay que sa...
-DETALLE12|Habrá rebajas de hasta el 50% y centros comerciales abiertos hasta la madrugada; todos los detalles de las promociones y los locales adheridos; recomendaciones para los festejos, recetas, astrología y rituales
+NOTICIA11|Cómo es la tradición japonesa de bienestar que combina baños termales, vapor geotérmico y es...
+DETALLE11|La práctica reúne alojamientos, cocina con energía volcánica y distintas modalidades de inmersión. Su historia se remonta a siglos atrás y hoy encuentra nuevas formas de adaptación en la ciudad de Beppu
+FUENTE11|Infobae Mundo
+NOTICIA12|Qué se sabe de la muerte de Jorge Bocacci, el histórico presentador de “Titanes en el Ring”
+DETALLE12|El locutor y periodista tenía 81 años y vivía en la Costa Atlántica; la noticia fue confirmada por la periodista María Isabel Sánchez
 FUENTE12|La Nacion
-NOTICIA13|Entrevista de Javier Milei y Pedro Rosemblat, EN VIVO: hora, temas y dónde verla
-DETALLE13|El Presidente se reunirá con el streamer por la tarde en la Casa Rosada; todos los detalles del encuentro
+NOTICIA13|Escalan los cortocircuitos entre la Casa Rosada y el Senado tras la postergación del acuerdo...
+DETALLE13|La caída de la sesión reavivó los cuestionamientos entre el Poder Ejecutivo y la jefa del bloque libertario; el Gobierno responsabiliza a la exministra por la falta de gestiones para reunir los votos
 FUENTE13|La Nacion
-NOTICIA14|La Justicia rusa condenó a trece años de prisión a un ex periodista de Radio Free Europe
-DETALLE14|Alexandr Andréyev que colaboraba presuntamente con el Servicio de Seguridad de Ucrania (SBU) desde el inicio de la guerra, facilitó información que posteriormente habría sido utilizada en ciberataques contra páginas estatales rusas
-FUENTE14|Infobae Mundo
-NOTICIA15|Dos choques en la Panamericana complicaron el tránsito en la previa de la Nochebuena: murier...
-DETALLE15|Hubo desvíos para garantizar la circulación; uno ocurrió mano a la Ciudad y el otro mano a Provincia
-FUENTE15|La Nacion
-NOTICIA16|Incautaron un avión proveniente de Bolivia con 450 kilos de cocaína: hay cinco detenidos
-DETALLE16|El operativo se realizó en la localidad de Piquillín, 40 kilómetros al este de la ciudad de Córdoba
+NOTICIA14|Navidad 2026 EN VIVO: a qué hora es “La noche de los shoppings” hoy y todo lo que hay que sa...
+DETALLE14|Habrá rebajas de hasta el 50% y centros comerciales abiertos hasta la madrugada; todos los detalles de las promociones y los locales adheridos; recomendaciones para los festejos, recetas, astrología y rituales
+FUENTE14|La Nacion
+NOTICIA15|La Justicia rusa condenó a trece años de prisión a un ex periodista de Radio Free Europe
+DETALLE15|Alexandr Andréyev que colaboraba presuntamente con el Servicio de Seguridad de Ucrania (SBU) desde el inicio de la guerra, facilitó información que posteriormente habría sido utilizada en ciberataques contra páginas estatales rusas
+FUENTE15|Infobae Mundo
+NOTICIA16|Dos choques en la Panamericana complicaron el tránsito en la previa de la Nochebuena: murier...
+DETALLE16|Hubo desvíos para garantizar la circulación; uno ocurrió mano a la Ciudad y el otro mano a Provincia
 FUENTE16|La Nacion
-NOTICIA17|Murió el emblemático actor y director Clint Eastwood, a los 96 años
-DETALLE17|El protagonista de Los imperdonables y Million Dollar Baby falleció este martes; estaba alejado de los sets desde hace un tiempo
+NOTICIA17|Incautaron un avión proveniente de Bolivia con 450 kilos de cocaína: hay cinco detenidos
+DETALLE17|El operativo se realizó en la localidad de Piquillín, 40 kilómetros al este de la ciudad de Córdoba
 FUENTE17|La Nacion
-NOTICIA18|Quiénes son los ocho hijos de Clint Eastwood y a qué se dedican
-DETALLE18|El actor, que murió el martes a los 96 años, tuvo a sus hijos con seis mujeres diferentes; algunos de ellos siguieron sus pasos en el mundo del espectáculo
+NOTICIA18|Murió el emblemático actor y director Clint Eastwood, a los 96 años
+DETALLE18|El protagonista de Los imperdonables y Million Dollar Baby falleció este martes; estaba alejado de los sets desde hace un tiempo
 FUENTE18|La Nacion
-NOTICIA19|Rating: cuánto midió la última cadena nacional del año del presidente Javier Milei
-DETALLE19|El mensaje del primer mandatario fue seguido por más de 1.300.000 televidentes, sólo en AMBA, según la medidora Ibope
+NOTICIA19|Quiénes son los ocho hijos de Clint Eastwood y a qué se dedican
+DETALLE19|El actor, que murió el martes a los 96 años, tuvo a sus hijos con seis mujeres diferentes; algunos de ellos siguieron sus pasos en el mundo del espectáculo
 FUENTE19|La Nacion
-NOTICIA20|Ailén Peralta y Leonel Riviere se consagraron ganadores de Es mi sueño: cuánto rating midió ...
-DETALLE20|El último programa del ciclo de Guido Kaczka fue seguido por más de 430.000 televidentes, sólo en AMBA, según la medidora Ibope
+NOTICIA20|Rating: cuánto midió la última cadena nacional del año del presidente Javier Milei
+DETALLE20|El mensaje del primer mandatario fue seguido por más de 1.300.000 televidentes, sólo en AMBA, según la medidora Ibope
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
