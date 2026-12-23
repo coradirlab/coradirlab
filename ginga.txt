@@ -1,34 +1,34 @@
 CANAL|CoradirLab TV
-CLIMA|20.4 C - Parcialmente nublado - Viento 19.5 km/h NO
-ACTUALIZADO|2026-12-22 21:56:28
+CLIMA|20 C - Parcialmente nublado - Viento 18.8 km/h NO
+ACTUALIZADO|2026-12-22 22:01:17
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Cadena nacional de Javier Milei hoy, EN VIVO: el Presidente hizo un balance de su gestión y ...
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Siete años de suspensión: una de las sanciones más duras en la historia para un tenista japonés
+DETALLE1|
 FUENTE1|La Nacion
-NOTICIA2|El régimen de Kim Jong-un amenazó con atacar todo Japón si continúa ampliando sus capacidade...
-DETALLE2|Pyongyang calificó de “imprudentes” las decisiones de Tokio, que aprobó un aumento del presupuesto de Defensa, el despliegue de misiles de largo alcance y la posible incorporación de submarinos de propulsión nuclear
-FUENTE2|Infobae Mundo
-NOTICIA3|Siete años de suspensión: una de las sanciones más duras en la historia para un tenista japonés
-DETALLE3|
+NOTICIA2|Diputados: el oficialismo sancionó un paquete de proyectos económicos y cinco tratados inter...
+DETALLE2|El Gobierno logró convertir en ley cambios en materia de cabotaje, un nuevo mercado de carbono y una iniciativa para combatir el juego ilegal; la sesión se levantó sin discutir un proyecto impulsado por la UCR
+FUENTE2|La Nacion
+NOTICIA3|Cadena nacional de Javier Milei hoy, EN VIVO: el Presidente hizo un balance de su gestión y ...
+DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
 NOTICIA4|Milei agradeció a los argentinos por 18 meses “difíciles”, prometió crecimiento y un blindaj...
 DETALLE4|El Presidente habló 16 minutos flanqueado por su Gabinete desde el Salón Blanco; dijo que 2026 se vio afectado por dos “shocks”, que les achacó a la oposición y a la guerra en Medio Oriente
 FUENTE4|La Nacion
-NOTICIA5|El discurso completo de Javier Milei en cadena nacional por el cierre de 2026
-DETALLE5|A dos días de Navidad, el Presidente realizó un balance de su gestión, defendió su programa económico y expuso sus expectativas sobre la inflación, el crecimiento y las reformas de cara a 2027
-FUENTE5|La Nacion
-NOTICIA6|Ucrania anunció su primer ataque exitoso con un misil balístico de fabricación propia contra...
-DETALLE6|El proyectil FP-7 fue desarrollado por la empresa Fire Point y forma parte del programa de Kiev para ampliar su capacidad de producción de armamento y reducir la dependencia de proveedores extranjeros
-FUENTE6|Infobae Mundo
-NOTICIA7|Rating: cuánto midió la última cadena nacional del año del presidente Javier Milei
-DETALLE7|El mensaje del primer mandatario fue seguido por más de 1.300.000 televidentes, sólo en AMBA, según la medidora Ibope
-FUENTE7|La Nacion
-NOTICIA8|El Uscis aprobó menos de 4000 pedidos de green card de 74.397 en el año fiscal 2026 y la cif...
-DETALLE8|El Uscis aprobó menos de 4000 solicitudes de green card de un total de 74.397 en 2026. Conoce las cifras de asilo y los trámites migratorios pendientes
+NOTICIA5|El régimen de Kim Jong-un amenazó con atacar todo Japón si continúa ampliando sus capacidade...
+DETALLE5|Pyongyang calificó de “imprudentes” las decisiones de Tokio, que aprobó un aumento del presupuesto de Defensa, el despliegue de misiles de largo alcance y la posible incorporación de submarinos de propulsión nuclear
+FUENTE5|Infobae Mundo
+NOTICIA6|El discurso completo de Javier Milei en cadena nacional por el cierre de 2026
+DETALLE6|A dos días de Navidad, el Presidente realizó un balance de su gestión, defendió su programa económico y expuso sus expectativas sobre la inflación, el crecimiento y las reformas de cara a 2027
+FUENTE6|La Nacion
+NOTICIA7|Ucrania anunció su primer ataque exitoso con un misil balístico de fabricación propia contra...
+DETALLE7|El proyectil FP-7 fue desarrollado por la empresa Fire Point y forma parte del programa de Kiev para ampliar su capacidad de producción de armamento y reducir la dependencia de proveedores extranjeros
+FUENTE7|Infobae Mundo
+NOTICIA8|Rating: cuánto midió la última cadena nacional del año del presidente Javier Milei
+DETALLE8|El mensaje del primer mandatario fue seguido por más de 1.300.000 televidentes, sólo en AMBA, según la medidora Ibope
 FUENTE8|La Nacion
-NOTICIA9|Diputados: el oficialismo sancionó un paquete de proyectos económicos y debate cinco tratado...
-DETALLE9|El Gobierno logró convertir en ley cambios en materia de cabotaje, un nuevo mercado de carbono y una iniciativa para combatir el juego ilegal; continúa la sesión
+NOTICIA9|El Uscis aprobó menos de 4000 pedidos de green card de 74.397 en el año fiscal 2026 y la cif...
+DETALLE9|El Uscis aprobó menos de 4000 solicitudes de green card de un total de 74.397 en 2026. Conoce las cifras de asilo y los trámites migratorios pendientes
 FUENTE9|La Nacion
 NOTICIA10|La Provincia retomará el lunes el debate para definir la reforma del sistema de aprobación e...
 DETALLE10|El proyecto de la gobernación empezó a tratarse hoy en el Consejo General de Cultura y Educación; la votación sería el 29
