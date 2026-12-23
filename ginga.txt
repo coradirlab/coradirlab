@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.3 C - Despejado - Viento 32.9 km/h O
-ACTUALIZADO|2026-12-23 07:40:10
+CLIMA|17.1 C - Despejado - Viento 33.6 km/h O
+ACTUALIZADO|2026-12-23 08:01:21
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Choque fatal en Panamericana en la previa de la Nochebuena: murió una mujer
-DETALLE1|Hay otros cuatro heridos; se hizo un desvío por la colectora
+NOTICIA1|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento”
+DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|“Generación inquilina”: en los últimos 10 años ni siquiera quienes más ganan pueden comprars...
-DETALLE2|La falta de ahorro, la escasez de crédito hipotecario y las exigencias para acceder al financiamiento dificultan la compra
+NOTICIA2|Dos choques en la Panamericana complican el tránsito en la previa de la Nochebuena: murieron...
+DETALLE2|Hay desvíos para garantizar la circulación; uno ocurrió mano a la Ciudad y el otro mano a Provincia
 FUENTE2|La Nacion
-NOTICIA3|Revés para el ICE: la dueña de la ardilla más famosa de EE.UU. que hizo temblar a J.D. Vance...
-DETALLE3|Es una modelo de nacionalidad alemana y su esposo, ciudadano estadounidense.El gobierno asegura que permaneció en el país más tiempo del permitido por su visa.
-FUENTE3|Clarin
-NOTICIA4|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE4|Ayer la divisa oficial cerró a $1655 en el Banco Nación, mientras que el dólar blue se ubicó en los $1705 para la misma operación
+NOTICIA3|Regalos para gamers en Navidad: los mejores accesorios, joysticks y tarjetas de regalo según...
+DETALLE3|Existen alternativas para distintos presupuestos que permiten ampliar las posibilidades de entretenimiento; qué tener en cuenta antes de comprar
+FUENTE3|La Nacion
+NOTICIA4|Navidad 2026: el doodle de Google celebra las fiestas de fin de año
+DETALLE4|El logotipo del buscador cambió su estética por una imagen alusiva a la festividad
 FUENTE4|La Nacion
-NOTICIA5|Dólar tarjeta hoy: a cuánto cotiza este miércoles 23 de diciembre
-DETALLE5|Mirá la cotización para la compra y venta del dólar tarjeta hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
-FUENTE5|Clarin
-NOTICIA6|Dólar CCL hoy: a cuánto cotiza este miércoles 23 de diciembre
-DETALLE6|Mirá la cotización para la compra y venta del dólar CCL hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
-FUENTE6|Clarin
-NOTICIA7|Efemérides del 23 de diciembre: ¿qué pasó un día como hoy?
-DETALLE7|La jornada incluye un nuevo aniversario del rescate de los sobrevivientes de la Tragedia de los Andes, entre otros eventos asociados a la fecha
+NOTICIA5|Zelensky acusó a Putin de mostrar su maldad con el ataque a Ucrania antes de la tregua de Na...
+DETALLE5|Una ola destructiva de proyectiles balísticos y drones causó al menos nueve víctimas mortales en diversas urbes justo cuando estaba pactado un receso de combates mediado directamente por las autoridades de Washington
+FUENTE5|Infobae Mundo
+NOTICIA6|Penas de casi 9 años de prisión para los narcos que escondían más de 1500 kilos de cocaína e...
+DETALLE6|El secuestro de los estupefacientes fue conocido como Operativo Atlantis; cuatro sospechosos están sentados en el banquillo de los acusados
+FUENTE6|La Nacion
+NOTICIA7|El expreso pedido que hizo la familia de Clint Eastwood tras su muerte a los 96 años
+DETALLE7|El cuatro veces ganador del Oscar falleció el 22 de diciembre a los 96 años; a través de un comunicado se reveló públicamente su deseo para su despedida
 FUENTE7|La Nacion
-NOTICIA8|Dólar MEP hoy: a cuánto cotiza este miércoles 23 de diciembre
-DETALLE8|Mirá la cotización para la compra y venta del dólar MEP hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
-FUENTE8|Clarin
-NOTICIA9|Dólar cripto hoy: a cuánto cotiza este miércoles 23 de diciembre
-DETALLE9|Mirá la cotización para la compra y venta del dólar cripto hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
-FUENTE9|Clarin
-NOTICIA10|Fue el padre más querido de la TV, recibió amenazas y sufrió hasta sus últimos días por no h...
-DETALLE10|Conrad Bain, o el inolvidable Mr. Drummond para los nostálgicos, tuvo una extensa carrera en Broadway y en el cine, pero nunca vivió tanto éxito como en la serie Diff’rent Strokes (Blanco y negro); los detalles en la nota
-FUENTE10|La Nacion
-NOTICIA11|Qué se sabe de la muerte de Clint Eastwood
-DETALLE11|El director de Million Dollar Baby falleció el martes 22 de diciembre en su casa de California; la noticia fue confirmada por la portavoz de la familia
-FUENTE11|La Nacion
-NOTICIA12|Premio por premio: así es el reparto de los millones de pesos en el Gordo de Navidad 2026
-DETALLE12|Cuánto paga cada uno de los 20 premios, las aproximaciones y las terminaciones
-FUENTE12|La Nacion
-NOTICIA13|IRSA apuesta al desarrollo de un complejo de usos mixtos en la ciudad de La Plata
-DETALLE13|Realizará una inversión de US$ 220 millones para el proyecto Distrito Diagonal.La idea es crear un nuevo polo de encuentro y entretenimiento para cubrir las necesidades de la zona.
-FUENTE13|Clarin
-NOTICIA14|El libro con todo lo necesario para sobrevivir a un apocalipsis: este y otros tesoros oculto...
-DETALLE14|Se llama The Book y es un manual ilustrado con los principales descubrimientos de la humanidad.Seis habitáculos u objetos destinados a preservar la memoria esparcidos a lo largo y ancho del globo.
+NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE8|Ayer la divisa oficial cerró a $1655 en el Banco Nación, mientras que el dólar blue se ubicó en los $1705 para la misma operación
+FUENTE8|La Nacion
+NOTICIA9|“Generación inquilina”: en los últimos 10 años ni siquiera quienes más ganan pueden comprars...
+DETALLE9|La falta de ahorro, la escasez de crédito hipotecario y las exigencias para acceder al financiamiento dificultan la compra
+FUENTE9|La Nacion
+NOTICIA10|Revés para el ICE: la dueña de la ardilla más famosa de EE.UU. que hizo temblar a J.D. Vance...
+DETALLE10|Es una modelo de nacionalidad alemana y su esposo, ciudadano estadounidense.El gobierno asegura que permaneció en el país más tiempo del permitido por su visa.
+FUENTE10|Clarin
+NOTICIA11|Dólar tarjeta hoy: a cuánto cotiza este miércoles 23 de diciembre
+DETALLE11|Mirá la cotización para la compra y venta del dólar tarjeta hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
+FUENTE11|Clarin
+NOTICIA12|Dólar CCL hoy: a cuánto cotiza este miércoles 23 de diciembre
+DETALLE12|Mirá la cotización para la compra y venta del dólar CCL hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
+FUENTE12|Clarin
+NOTICIA13|Efemérides del 23 de diciembre: ¿qué pasó un día como hoy?
+DETALLE13|La jornada incluye un nuevo aniversario del rescate de los sobrevivientes de la Tragedia de los Andes, entre otros eventos asociados a la fecha
+FUENTE13|La Nacion
+NOTICIA14|Dólar MEP hoy: a cuánto cotiza este miércoles 23 de diciembre
+DETALLE14|Mirá la cotización para la compra y venta del dólar MEP hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
 FUENTE14|Clarin
-NOTICIA15|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento”
-DETALLE15|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE15|La Nacion
-NOTICIA16|Escapó de la guerra en Ucrania, vive en Lisboa y cruzó el Atlántico para fotografiar a Tevez...
-DETALLE16|Alina Kvitka estuvo acreditada en el partido de despedida del Apache; “Ver a personas de todas las edades unidas por el mismo amor por el fútbol me resultó conmovedor”, sostuvo a LA NACION
+NOTICIA15|Dólar cripto hoy: a cuánto cotiza este miércoles 23 de diciembre
+DETALLE15|Mirá la cotización para la compra y venta del dólar cripto hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
+FUENTE15|Clarin
+NOTICIA16|Fue el padre más querido de la TV, recibió amenazas y sufrió hasta sus últimos días por no h...
+DETALLE16|Conrad Bain, o el inolvidable Mr. Drummond para los nostálgicos, tuvo una extensa carrera en Broadway y en el cine, pero nunca vivió tanto éxito como en la serie Diff’rent Strokes (Blanco y negro); los detalles en la nota
 FUENTE16|La Nacion
-NOTICIA17|Oficial: Estados Unidos eleva a 855.400 dólares el límite de las hipotecas conformes en 2027...
-DETALLE17|Las empresas patrocinadas por el gobierno federal tienen como principal objetivo facilitar el acceso a este tipo de créditos.Estas hipotecas ofrecen más ventajas a quienes están por comprar una vivienda.
-FUENTE17|Clarin
-NOTICIA18|Andreu Martín, escritor español, y una reflexión sobre el vínculo entre autores y lectores: ...
-DETALLE18|El autor ganó un importante premio de novela negra.A sus 77 años, no piensa en retirarse de la escritura, aunque lamenta el sistema editorial actual.
-FUENTE18|Clarin
-NOTICIA19|El nuevo álbum de fotos con el que Tini Stoessel dejó ver toda la intimidad de su casamiento...
-DETALLE19|La artista mostró más detalles del día soñado que vivió en Exaltación de la Cruz junto al futbolista; el significado de la presencia de la flor de loto
-FUENTE19|La Nacion
-NOTICIA20|Dos cócteles con whisky para elevar el brindis de fin de año
-DETALLE20|Hay instantes en diciembre en los que las conversaciones encuentran una pausa, las miradas coinciden en la mesa y alguien toma la palabra; más que una tradición, el brindis es una oportunidad para reconocer los vínculos, agradecer a quienes formaron parte del año y celebrar las historias compartidas
-FUENTE20|La Nacion
+NOTICIA17|Qué se sabe de la muerte de Clint Eastwood
+DETALLE17|El director de Million Dollar Baby falleció el martes 22 de diciembre en su casa de California; la noticia fue confirmada por la portavoz de la familia
+FUENTE17|La Nacion
+NOTICIA18|Premio por premio: así es el reparto de los millones de pesos en el Gordo de Navidad 2026
+DETALLE18|Cuánto paga cada uno de los 20 premios, las aproximaciones y las terminaciones
+FUENTE18|La Nacion
+NOTICIA19|IRSA apuesta al desarrollo de un complejo de usos mixtos en la ciudad de La Plata
+DETALLE19|Realizará una inversión de US$ 220 millones para el proyecto Distrito Diagonal.La idea es crear un nuevo polo de encuentro y entretenimiento para cubrir las necesidades de la zona.
+FUENTE19|Clarin
+NOTICIA20|El libro con todo lo necesario para sobrevivir a un apocalipsis: este y otros tesoros oculto...
+DETALLE20|Se llama The Book y es un manual ilustrado con los principales descubrimientos de la humanidad.Seis habitáculos u objetos destinados a preservar la memoria esparcidos a lo largo y ancho del globo.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
