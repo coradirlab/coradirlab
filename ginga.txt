@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|25.2 C - Nublado - Viento 25.2 km/h O
-ACTUALIZADO|2026-12-23 17:01:13
+ACTUALIZADO|2026-12-23 17:13:05
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Brindis: qué le pasa al cuerpo con el alcohol y cuáles son los principales riesgos de excederse
-DETALLE1|En LN+, Jorge Tartaglione advirtió sobre los peligros de los atracones durante las fiestas; explicó cómo procesa el organismo el consumo de bebidas; recomendaciones para evitar intoxicaciones graves
+NOTICIA1|Entrevista de Pedro Rosemblat a Javier Milei, EN VIVO: los detalles, minuto a minuto
+DETALLE1|El Presidente dialoga con el streamer en la Casa Rosada; los momentos destacados del encuentro; hay más de 700.000 espectadores
 FUENTE1|La Nacion
-NOTICIA2|Las medidas de Javier Milei, EN VIVO: “El problema de los jubilados lo generó Perón”, dijo e...
-DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|A qué hora sale la última temporada de Emily in Paris en Netflix
+DETALLE2|La sexta y última entrega de la serie ya tiene fecha confirmada; cómo se conforma el elenco y cuál será el escenario principal
 FUENTE2|La Nacion
-NOTICIA3|Entrevista de Pedro Rosemblat a Javier Milei, EN VIVO: los detalles, minuto a minuto
-DETALLE3|El Presidente dialoga con el streamer en la Casa Rosada; los momentos destacados del encuentro; hay más de 400.000 espectadores
+NOTICIA3|“Calidad literaria”: cuatro de los diez autores seleccionados para el Premio Finestres de Na...
+DETALLE3|Iosi Havilio, Fernando Garriga, Julia Kornberg y Martín Kohan fueron elegidos en la séptima edición del certamen literario dotado de 30 mil euros
 FUENTE3|La Nacion
-NOTICIA4|Sorteo del Gordo de Navidad 2026, EN VIVO: seguí los resultados de la lotería hoy
-DETALLE4|Desde las 21, la lotería provincial organiza este evento anual; cómo seguirlo y cuáles son los premios
+NOTICIA4|Brindis: qué le pasa al cuerpo con el alcohol y cuáles son los principales riesgos de excederse
+DETALLE4|En LN+, Jorge Tartaglione advirtió sobre los peligros de los atracones durante las fiestas; explicó cómo procesa el organismo el consumo de bebidas; recomendaciones para evitar intoxicaciones graves
 FUENTE4|La Nacion
-NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE5|La divisa oficial operó a $1655 en el Banco Nación, mientras que el dólar blue se ubicó en los $1700 para la misma operación
+NOTICIA5|Las medidas de Javier Milei, EN VIVO: “El problema de los jubilados lo generó Perón”, dijo e...
+DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE5|La Nacion
-NOTICIA6|Cuál fue la primera pregunta que le hizo Rosemblat a Milei sobre los jubilados
-DETALLE6|El conductor consultó al mandatario por la represión en las protestas del sector pasivo; el Presidente calificó el reclamo como un relato y cuestionó el origen del sistema previsional
+NOTICIA6|Sorteo del Gordo de Navidad 2026, EN VIVO: seguí los resultados de la lotería hoy
+DETALLE6|Desde las 21, la lotería provincial organiza este evento anual; cómo seguirlo y cuáles son los premios
 FUENTE6|La Nacion
-NOTICIA7|Facundo Pereyra, gastroenterólogo: “El secreto para bajar de peso es el hábito y lograr que ...
-DETALLE7|El especialista en medicina funcional digestiva y creador de un método para dejar de pelear con el cuerpo aseguró a LA NACION que adelgazar no siempre es cuestión de voluntad ni de contar calorías; cómo detectar síntomas, desinflamarnos y mejorar el vínculo con lo que comemos
+NOTICIA7|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE7|La divisa oficial operó a $1655 en el Banco Nación, mientras que el dólar blue se ubicó en los $1700 para la misma operación
 FUENTE7|La Nacion
-NOTICIA8|Un cóctel de fenómenos extremos golpea a EE.UU. en plena ola de viajes por las fiestas
-DETALLE8|Un tornado dejó al menos un muerto y más de 100 viviendas dañadas en Texas; las nevadas obligaron a cerrar autopistas en Iowa y Nueva York se prepara para posibles inundaciones
+NOTICIA8|Cuál fue la primera pregunta que le hizo Rosemblat a Milei sobre los jubilados
+DETALLE8|El conductor consultó al mandatario por la represión en las protestas del sector pasivo; el Presidente calificó el reclamo como un relato y cuestionó el origen del sistema previsional
 FUENTE8|La Nacion
-NOTICIA9|Rusia lanza una mortal andanada de misiles contra Kiev horas antes del comienzo de una breve...
-DETALLE9|Los misiles impactaron entre otros edificios la Cruz Roja en Ucrania; Zelensky habló con el papa León XIV sobre la ofensiva de Moscú y recibió sus condolencias
+NOTICIA9|Facundo Pereyra, gastroenterólogo: “El secreto para bajar de peso es el hábito y lograr que ...
+DETALLE9|El especialista en medicina funcional digestiva y creador de un método para dejar de pelear con el cuerpo aseguró a LA NACION que adelgazar no siempre es cuestión de voluntad ni de contar calorías; cómo detectar síntomas, desinflamarnos y mejorar el vínculo con lo que comemos
 FUENTE9|La Nacion
-NOTICIA10|Evangelina Anderson enfrentó los rumores de que sería “la informante” de Mauro Icardi
-DETALLE10|La rubia se defendió de las acusaciones y negó haber filtrado información sobre lo que ocurría dentro de la casa de Wanda Nara; a su vez contó cuál es su verdadero vínculo con el futbolista
+NOTICIA10|Un cóctel de fenómenos extremos golpea a EE.UU. en plena ola de viajes por las fiestas
+DETALLE10|Un tornado dejó al menos un muerto y más de 100 viviendas dañadas en Texas; las nevadas obligaron a cerrar autopistas en Iowa y Nueva York se prepara para posibles inundaciones
 FUENTE10|La Nacion
-NOTICIA11|Cayetana Álvarez de Toledo asume al frente del Congreso y Abascal da una señal clave sobre s...
-DETALLE11|La dirigente criada en la Argentina le exigió a una diputada vasca que aclarara en castellano si había jurado respetar la Constitución; el líder de Vox anticipó que acompañará a su partido si se suma al gabinete de Feijóo
+NOTICIA11|Rusia lanza una mortal andanada de misiles contra Kiev horas antes del comienzo de una breve...
+DETALLE11|Los misiles impactaron entre otros edificios la Cruz Roja en Ucrania; Zelensky habló con el papa León XIV sobre la ofensiva de Moscú y recibió sus condolencias
 FUENTE11|La Nacion
-NOTICIA12|La Unión Europea advirtió que el mundo observa si Rusia respeta la tregua navideña: "Su brut...
-DETALLE12|Al menos 14 personas murieron en bombardeos con misiles y drones sobre Kiev y Zaporizhzhia, horas antes de que entre en vigor el primero de los tres altos al fuego pactados para las fiestas
-FUENTE12|Infobae Mundo
-NOTICIA13|Tras el escándalo, el Círculo de Periodistas Deportivos emitió un comunicado: Faustino Oro r...
-DETALLE13|La entidad habla de un “lamentable e involuntario error”
+NOTICIA12|Evangelina Anderson enfrentó los rumores de que sería “la informante” de Mauro Icardi
+DETALLE12|La rubia se defendió de las acusaciones y negó haber filtrado información sobre lo que ocurría dentro de la casa de Wanda Nara; a su vez contó cuál es su verdadero vínculo con el futbolista
+FUENTE12|La Nacion
+NOTICIA13|Cayetana Álvarez de Toledo asume al frente del Congreso y Abascal da una señal clave sobre s...
+DETALLE13|La dirigente criada en la Argentina le exigió a una diputada vasca que aclarara en castellano si había jurado respetar la Constitución; el líder de Vox anticipó que acompañará a su partido si se suma al gabinete de Feijóo
 FUENTE13|La Nacion
-NOTICIA14|Quién es la ex Gran Hermano que relacionan con Luck Ra
-DETALLE14|El artista cordobés fue visto en compañía de Catalina Tcherkaski durante el cumpleaños de Wanda Nara; este suceso ocurre cinco meses después de su polémica separación
-FUENTE14|La Nacion
-NOTICIA15|Tiros en el peaje. Detuvieron a cinco narcos en una camioneta con 800 kilos de cocaína
-DETALLE15|Ocurrió esta mañana en la autopista Pilar-Pergamino, entre San Antonio de Areco y la localidad de Solís; gendarmes dispararon a las ruedas del vehículo para evitar que huyera
+NOTICIA14|La Unión Europea advirtió que el mundo observa si Rusia respeta la tregua navideña: "Su brut...
+DETALLE14|Al menos 14 personas murieron en bombardeos con misiles y drones sobre Kiev y Zaporizhzhia, horas antes de que entre en vigor el primero de los tres altos al fuego pactados para las fiestas
+FUENTE14|Infobae Mundo
+NOTICIA15|Tras el escándalo, el Círculo de Periodistas Deportivos emitió un comunicado: Faustino Oro r...
+DETALLE15|La entidad habla de un “lamentable e involuntario error”
 FUENTE15|La Nacion
-NOTICIA16|Tras la polémica, estiman que la pobreza habría vuelto a aumentar en la Argentina
-DETALLE16|Proyecciones privadas en base a datos oficiales del Indec que se conocieron hoy muestran un aumento frente al primer trimestre y contra el mismo período del año pasado; el próximo número del organismo se publicará en marzo
+NOTICIA16|Quién es la ex Gran Hermano que relacionan con Luck Ra
+DETALLE16|El artista cordobés fue visto en compañía de Catalina Tcherkaski durante el cumpleaños de Wanda Nara; este suceso ocurre cinco meses después de su polémica separación
 FUENTE16|La Nacion
-NOTICIA17|Copa Davis en Neuquén: la artesanal construcción de la cancha de polvo de ladrillo sobre el ...
-DETALLE17|El equipo argentino volverá a competir en el estadio Ruca Che, en febrero próximo ante Eslovaquia, pero en otra superficie a la utilizada en septiembre
+NOTICIA17|Tiros en el peaje. Detuvieron a cinco narcos en una camioneta con 800 kilos de cocaína
+DETALLE17|Ocurrió esta mañana en la autopista Pilar-Pergamino, entre San Antonio de Areco y la localidad de Solís; gendarmes dispararon a las ruedas del vehículo para evitar que huyera
 FUENTE17|La Nacion
-NOTICIA18|Qué hacer en Buenos Aires y en los centros turísticos este fin de semana navideño: más de 50...
-DETALLE18|Desde teatros y estadios hasta el sillón de casa: planes para todos este finde en la ciudad.Este viernes, sábado, domingo, lunes y martes hay una gran oferta de espectáculos. Para salir o ver desde el sillón.
-FUENTE18|Clarin
-NOTICIA19|La realidad virtual volvió, ahora en forma de parques de entretenimiento
-DETALLE19|Tres décadas después de sus primeras experiencias, la realidad virtual encontró en los juegos grupales una nueva forma de llegar al público, aunque sus posibilidades de entretenimiento van mucho más allá de los videojuegos.
+NOTICIA18|Tras la polémica, estiman que la pobreza habría vuelto a aumentar en la Argentina
+DETALLE18|Proyecciones privadas en base a datos del Indec que se conocieron hoy muestran un alza en el tercer trimestre frente al primero y contra el mismo período de 2025; el próximo número oficial se publicará en marzo
+FUENTE18|La Nacion
+NOTICIA19|Copa Davis en Neuquén: la artesanal construcción de la cancha de polvo de ladrillo sobre el ...
+DETALLE19|El equipo argentino volverá a competir en el estadio Ruca Che, en febrero próximo ante Eslovaquia, pero en otra superficie a la utilizada en septiembre
 FUENTE19|La Nacion
-NOTICIA20|Condenaron a 19 años de cárcel al preso que cambió de género y violó a siete compañeras: le ...
-DETALLE20|El fallo fue dictado por la Justicia de Córdoba, que dejó sin efecto la identidad que había adoptado legalmente en 2018
-FUENTE20|La Nacion
+NOTICIA20|Qué hacer en Buenos Aires y en los centros turísticos este fin de semana navideño: más de 50...
+DETALLE20|Desde teatros y estadios hasta el sillón de casa: planes para todos este finde en la ciudad.Este viernes, sábado, domingo, lunes y martes hay una gran oferta de espectáculos. Para salir o ver desde el sillón.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
