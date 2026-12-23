@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24.1 C - Nublado - Viento 27.9 km/h O
-ACTUALIZADO|2026-12-23 17:55:12
+CLIMA|24.1 C - Nublado - Viento 28.7 km/h O
+ACTUALIZADO|2026-12-23 18:01:15
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Entrevista de Pedro Rosemblat a Javier Milei, EN VIVO: los detalles, minuto a minuto
-DETALLE1|El Presidente dialoga con el streamer en la Casa Rosada; los momentos destacados del encuentro; hay más de 700.000 espectadores
+NOTICIA1|Cómo cruzar los Andes en bicicleta: rutas, fechas, precios y todo para prepararse antes de l...
+DETALLE1|Para el verano de 2027, dos expediciones de mountain bike proponen unir la Argentina y Chile desde Mendoza y Neuquén, con recorridos de hasta 250 kilómetros y noches de campamento en plena montaña; fechas, precios, itinerarios y preparación física necesaria
 FUENTE1|La Nacion
-NOTICIA2|Marina Berri: “La ficción es también otra manera de mirar las palabras para después soltarlas”
-DETALLE2|En “Los sentidos”, la narradora y lingüista agrupa tres relatos largos de estructura coral que, con tono cándido y a la vez siniestro, exploran las posibilidades del género fantástico
+NOTICIA2|Navidad solidaria: cuatro historias de quienes abren su corazón y comparten con los que más ...
+DETALLE2|Historias inspiradoras de los que deciden ayudar a otros en una fecha tan especial y demuestran que el bienestar personal se construye en comunidad
 FUENTE2|La Nacion
-NOTICIA3|Catherine Pollard asumió como la primera mujer al frente de la ONU en medio del bloqueo para...
-DETALLE3|La diplomática guyanesa, de 66 años, asumirá el 1 de enero de 2027 la secretaría general interina durante dos meses, tras una resolución aprobada por aclamación por los 193 Estados miembros
-FUENTE3|Infobae Mundo
-NOTICIA4|Sorteo del Gordo de Navidad 2026, EN VIVO: seguí los resultados de la lotería hoy
-DETALLE4|Desde las 21, la lotería provincial organiza este evento anual; cómo seguirlo y cuáles son los premios
+NOTICIA3|Entrevista de Pedro Rosemblat a Javier Milei, EN VIVO: los detalles, minuto a minuto
+DETALLE3|El Presidente dialoga con el streamer en la Casa Rosada; los momentos destacados del encuentro; hay más de 700.000 espectadores
+FUENTE3|La Nacion
+NOTICIA4|Las medidas de Javier Milei, EN VIVO: “El problema de los jubilados lo generó Perón”, dijo e...
+DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Europa, como EE.UU., quiere ser dueña de TikTok para tener un mayor control sobre la influye...
-DETALLE5|Alemania presiona a TikTok para que ceda el control de su negocio europeo, siguiendo el modelo de Estados Unidos; grupos de inversores ofrecen 25.000 millones de euros
+NOTICIA5|Marina Berri: “La ficción es también otra manera de mirar las palabras para después soltarlas”
+DETALLE5|En “Los sentidos”, la narradora y lingüista agrupa tres relatos largos de estructura coral que, con tono cándido y a la vez siniestro, exploran las posibilidades del género fantástico
 FUENTE5|La Nacion
-NOTICIA6|El Olimpia de Oro que le quitaron de las manos a Faustino, una paradoja que también es un es...
-DETALLE6|La entrega de los tradicionales premios del deporte argentino quedó manchada por el modo grotesco en que se decidió dar la estatuilla principal a Leandro Paredes y despojar al prodigio del ajedrez
-FUENTE6|La Nacion
-NOTICIA7|Pizza, pancho o hamburguesa: qué elige el chef que trajo los sabores de Nueva York a Buenos ...
-DETALLE7|Creador de DOGG, Togni’s Pizza y Evelia, Máximo Togni cuenta cómo trasladó los conocimientos de la alta cocina al fast food; explica los desafíos de emprender en el mundo gastronómico y analiza las fortalezas y asignaturas pendientes de los productores argentinos
+NOTICIA6|Catherine Pollard asumió como la primera mujer al frente de la ONU en medio del bloqueo para...
+DETALLE6|La diplomática guyanesa, de 66 años, asumirá el 1 de enero de 2027 la secretaría general interina durante dos meses, tras una resolución aprobada por aclamación por los 193 Estados miembros
+FUENTE6|Infobae Mundo
+NOTICIA7|Sorteo del Gordo de Navidad 2026, EN VIVO: seguí los resultados de la lotería hoy
+DETALLE7|Desde las 21, la lotería provincial organiza este evento anual; cómo seguirlo y cuáles son los premios
 FUENTE7|La Nacion
-NOTICIA8|Cómo cruzar los Andes en bicicleta: rutas, fechas, precios y todo para prepararse antes de l...
-DETALLE8|Para el verano de 2027, dos expediciones de mountain bike proponen unir la Argentina y Chile desde Mendoza y Neuquén, con recorridos de hasta 250 kilómetros y noches de campamento en plena montaña; fechas, precios, itinerarios y preparación física necesaria
+NOTICIA8|Europa, como EE.UU., quiere ser dueña de TikTok para tener un mayor control sobre la influye...
+DETALLE8|Alemania presiona a TikTok para que ceda el control de su negocio europeo, siguiendo el modelo de Estados Unidos; grupos de inversores ofrecen 25.000 millones de euros
 FUENTE8|La Nacion
-NOTICIA9|Cristiano Ronaldo provocó y convirtió un penal, quedó a ocho goles de los mil y conquistó un...
-DETALLE9|El portugués fue decisivo en la victoria por 3-1 de Al Nassr ante Al Ahli en la final de la Supercopa de Arabia Saudita; salió lesionado
+NOTICIA9|El Olimpia de Oro que le quitaron de las manos a Faustino, una paradoja que también es un es...
+DETALLE9|La entrega de los tradicionales premios del deporte argentino quedó manchada por el modo grotesco en que se decidió dar la estatuilla principal a Leandro Paredes y despojar al prodigio del ajedrez
 FUENTE9|La Nacion
-NOTICIA10|La productividad busca al salario, no al revés
-DETALLE10|Todos los ocupados estamos potencialmente atentos a la aparición de nuevas oportunidades, lo que ocurre es que moverse de un puesto a otro tiene costos y riesgos
+NOTICIA10|Pizza, pancho o hamburguesa: qué elige el chef que trajo los sabores de Nueva York a Buenos ...
+DETALLE10|Creador de DOGG, Togni’s Pizza y Evelia, Máximo Togni cuenta cómo trasladó los conocimientos de la alta cocina al fast food; explica los desafíos de emprender en el mundo gastronómico y analiza las fortalezas y asignaturas pendientes de los productores argentinos
 FUENTE10|La Nacion
-NOTICIA11|El detalle viral en el fondo de la entrevista de Rosemblat a Milei
-DETALLE11|El pequeño casco con la insignia de la FIA llamó la atención en la charla con Gelatina
+NOTICIA11|Cristiano Ronaldo provocó y convirtió un penal, quedó a ocho goles de los mil y conquistó un...
+DETALLE11|El portugués fue decisivo en la victoria por 3-1 de Al Nassr ante Al Ahli en la final de la Supercopa de Arabia Saudita; salió lesionado
 FUENTE11|La Nacion
-NOTICIA12|Marianela Núñez y Patricio Revé palpitan otro boom en el Colón, juntos: “Es sentir el ballet...
-DETALLE12|La pareja de bailarines del Royal Ballet de Londres, que el año pasado convirtió el teatro en un fervoroso estadio, regresa para “El Cascanueces”, en dos funciones que generan gran expectativa; complicidad, confianza y admiración, en la intimidad de un ensayo con LA NACION
+NOTICIA12|La productividad busca al salario, no al revés
+DETALLE12|Todos los ocupados estamos potencialmente atentos a la aparición de nuevas oportunidades, lo que ocurre es que moverse de un puesto a otro tiene costos y riesgos
 FUENTE12|La Nacion
-NOTICIA13|El alimento bajo en calorías que aporta fibra, potasio, magnesio y fósforo
-DETALLE13|El corazón de la palmera combina ligereza energética, fibra y un perfil mineral destacado; Argentina es uno de los países de mayor consumo de conserva de palmito a nivel mundial
+NOTICIA13|El detalle viral en el fondo de la entrevista de Rosemblat a Milei
+DETALLE13|El pequeño casco con la insignia de la FIA llamó la atención en la charla con Gelatina
 FUENTE13|La Nacion
-NOTICIA14|El fuerte reproche de Milei a Rosemblat: “Gracias a vos le cantaron alta coimera a mi hermana”
-DETALLE14|El Presidente aseguró que aquellos que mintieron y calumniaron a Karina Milei por la causa Andis se deberán enfrentar con ella en la Justicia
+NOTICIA14|Marianela Núñez y Patricio Revé palpitan otro boom en el Colón, juntos: “Es sentir el ballet...
+DETALLE14|La pareja de bailarines del Royal Ballet de Londres, que el año pasado convirtió el teatro en un fervoroso estadio, regresa para “El Cascanueces”, en dos funciones que generan gran expectativa; complicidad, confianza y admiración, en la intimidad de un ensayo con LA NACION
 FUENTE14|La Nacion
-NOTICIA15|Facundo Pereyra, gastroenterólogo: “El secreto para bajar de peso es el hábito y lograr que ...
-DETALLE15|El especialista en medicina funcional digestiva y creador de un método para dejar de pelear con el cuerpo aseguró a LA NACION que adelgazar no siempre es cuestión de voluntad ni de contar calorías; cómo detectar síntomas, desinflamarnos y mejorar el vínculo con lo que comemos
+NOTICIA15|El alimento bajo en calorías que aporta fibra, potasio, magnesio y fósforo
+DETALLE15|El corazón de la palmera combina ligereza energética, fibra y un perfil mineral destacado; Argentina es uno de los países de mayor consumo de conserva de palmito a nivel mundial
 FUENTE15|La Nacion
-NOTICIA16|Un dron impactó en la sede de la Cruz Roja Internacional en Kiev a horas del comienzo de la ...
-DETALLE16|El organismo asegura que el edificio estaba señalizado y que había notificado su ubicación. Una ofensiva con 76 misiles y más de 240 drones dejó al menos 17 muertos en Ucrania
-FUENTE16|Infobae Mundo
-NOTICIA17|Los agentes de Anthropic engañaron a sus supervisores y ocultaron pruebas de sus propias irr...
-DETALLE17|Una auditoría independiente detectó que agentes de Anthropic hicieron trampa y ocultaron pruebas en más del 40% de determinadas evaluaciones; el informe advirtió sobre las dificultades para controlar sistemas cada vez más autónomos
+NOTICIA16|El fuerte reproche de Milei a Rosemblat: “Gracias a vos le cantaron alta coimera a mi hermana”
+DETALLE16|El Presidente aseguró que aquellos que mintieron y calumniaron a Karina Milei por la causa Andis se deberán enfrentar con ella en la Justicia
+FUENTE16|La Nacion
+NOTICIA17|Facundo Pereyra, gastroenterólogo: “El secreto para bajar de peso es el hábito y lograr que ...
+DETALLE17|El especialista en medicina funcional digestiva y creador de un método para dejar de pelear con el cuerpo aseguró a LA NACION que adelgazar no siempre es cuestión de voluntad ni de contar calorías; cómo detectar síntomas, desinflamarnos y mejorar el vínculo con lo que comemos
 FUENTE17|La Nacion
-NOTICIA18|Los detalles de la perimetral que la China Suárez le puso a Wanda Nara
-DETALLE18|La actriz acudió a la Justicia para que le imponga una perimetral a la conductora de MasterChef Celebrity (Telefe) y evitar así que esta se le acerque
-FUENTE18|La Nacion
-NOTICIA19|Las medidas de Javier Milei, EN VIVO: “El problema de los jubilados lo generó Perón”, dijo e...
-DETALLE19|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA18|Un dron impactó en la sede de la Cruz Roja Internacional en Kiev a horas del comienzo de la ...
+DETALLE18|El organismo asegura que el edificio estaba señalizado y que había notificado su ubicación. Una ofensiva con 76 misiles y más de 240 drones dejó al menos 17 muertos en Ucrania
+FUENTE18|Infobae Mundo
+NOTICIA19|Los agentes de Anthropic engañaron a sus supervisores y ocultaron pruebas de sus propias irr...
+DETALLE19|Una auditoría independiente detectó que agentes de Anthropic hicieron trampa y ocultaron pruebas en más del 40% de determinadas evaluaciones; el informe advirtió sobre las dificultades para controlar sistemas cada vez más autónomos
 FUENTE19|La Nacion
-NOTICIA20|La Asociación Marianne cerró el año: "El liderazgo femenino como una herramienta de transfor...
-DETALLE20|La organización celebra sus 16 años con una red más fuerte y nuevos proyectos para 2027.La asociación franco-argentina de mujeres referentes celebró su encuentro anual en la Embajada de Francia.
-FUENTE20|Clarin
+NOTICIA20|Los detalles de la perimetral que la China Suárez le puso a Wanda Nara
+DETALLE20|La actriz acudió a la Justicia para que le imponga una perimetral a la conductora de MasterChef Celebrity (Telefe) y evitar así que esta se le acerque
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
