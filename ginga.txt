@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|15.8 C - Mayormente despejado - Viento 29.2 km/h O
-ACTUALIZADO|2026-12-23 04:01:19
+ACTUALIZADO|2026-12-23 04:07:54
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento”
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|“Ser feliz es que no duela”: la reflexión de Epicuro que funciona como mantra en la vida cot...
+DETALLE1|En una entrevista exclusiva para LA NACION, Darío Sztajnszrajber profundizó en el concepto de “sentirse realizado” y reflexionó sobre la filosofía
 FUENTE1|La Nacion
-NOTICIA2|El ICE envió una lista al IRS y obtuvo las direcciones de casi 47.000 personas, según revela...
-DETALLE2|El IRS entregó al ICE las direcciones de unas 47.000 personas en 2025. El GAO halló fallas en su resguardo y la Justicia bloqueó el sistema de cotejo.
-FUENTE2|La Nacion
-NOTICIA3|Martín Quiroz, abogado de inmigración, sobre el nuevo requisito del Uscis: “Hay que manejar ...
-DETALLE3|Nuevo requisito del Uscis: el abogado Martín Quiroz explica qué deben saber los inmigrantes sobre sus redes sociales y los contenidos vinculados con ideologías políticas
+NOTICIA2|La ONU prepara la designación de Catherine Pollard como secretaria general interina ante la ...
+DETALLE2|La funcionaria guyanesa, propuesta por el Consejo de Seguridad tras 11 rondas de consultas sin consenso, se convertirá en la primera mujer al frente de Naciones Unidas. Su mandato interino se extenderá durante dos meses y la resolución la excluye de la elección para el cargo definitivo
+FUENTE2|Infobae Mundo
+NOTICIA3|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento”
+DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|La Guardia Revolucionaria iraní amenazó con dar una respuesta “contundente” por el ataque mo...
-DETALLE4|El régimen iraní culpó a Estados Unidos por la ofensiva con drones del lunes que abatió a un comandante de la facción iraquí Kataeb Hezbollah, afín al cuerpo militar de la república islámica
-FUENTE4|Infobae Mundo
-NOTICIA5|La advertencia de la CBP para mexicanos que cruzan desde EE.UU. en diciembre 2026: “Exención...
-DETALLE5|La CBP emitió un comunicado con recomendaciones para las fiestas y pidió a los viajeros declarar todos los artículos adquiridos en el exterior, incluidos regalos y compras.
+NOTICIA4|El ICE envió una lista al IRS y obtuvo las direcciones de casi 47.000 personas, según revela...
+DETALLE4|El IRS entregó al ICE las direcciones de unas 47.000 personas en 2025. El GAO halló fallas en su resguardo y la Justicia bloqueó el sistema de cotejo.
+FUENTE4|La Nacion
+NOTICIA5|Martín Quiroz, abogado de inmigración, sobre el nuevo requisito del Uscis: “Hay que manejar ...
+DETALLE5|Nuevo requisito del Uscis: el abogado Martín Quiroz explica qué deben saber los inmigrantes sobre sus redes sociales y los contenidos vinculados con ideologías políticas
 FUENTE5|La Nacion
-NOTICIA6|María Ferrer, de Ibiza, cumplió 100 años y reveló el desayuno al que atribuye su longevidad:...
-DETALLE6|La anciana y su familia estiman que los productos que ha ingerido a lo largo de su vida la ayudaron a llegar hasta tan elevada edad.Un repaso por su historia.
-FUENTE6|Clarin
-NOTICIA7|Iris Mauss, psicóloga de la Universidad de Berkeley, sobre la obsesión por ser feliz: "Cuant...
-DETALLE7|La investigadora de la Universidad de California estudia cómo la búsqueda constante de la felicidad puede aumentar la soledad y por qué aceptar las emociones negativas favorece el bienestar.
-FUENTE7|Clarin
-NOTICIA8|“Gracias por ser mi sueño”. El momento más emotivo que protagonizó Xuxa durante uno de sus ú...
-DETALLE8|La Reina de los Bajitos compartió escenario con su hija Sasha, que está embarazada de seis meses
-FUENTE8|La Nacion
-NOTICIA9|Facundo Pereyra, gastroenterólogo: “El secreto para bajar de peso es el hábito y lograr que ...
-DETALLE9|El especialista en medicina funcional digestiva y creador de un método para dejar de pelear con el cuerpo aseguró a LA NACION que adelgazar no siempre es cuestión de voluntad ni de contar calorías; cómo detectar síntomas, desinflamarnos y mejorar el vínculo con lo que comemos
-FUENTE9|La Nacion
-NOTICIA10|Gabriel Rolón y la monotonía en las parejas: “Nos acostumbramos y terminamos transitando en ...
-DETALLE10|En una entrevista exclusiva para LN+, el psicoanalista y escritor propuso una mirada cruda sobre el amor, la muerte y el cómo el deseo produce incomodidad
+NOTICIA6|La Guardia Revolucionaria iraní amenazó con dar una respuesta “contundente” por el ataque mo...
+DETALLE6|El régimen iraní culpó a Estados Unidos por la ofensiva con drones del lunes que abatió a un comandante de la facción iraquí Kataeb Hezbollah, afín al cuerpo militar de la república islámica
+FUENTE6|Infobae Mundo
+NOTICIA7|La advertencia de la CBP para mexicanos que cruzan desde EE.UU. en diciembre 2026: “Exención...
+DETALLE7|La CBP emitió un comunicado con recomendaciones para las fiestas y pidió a los viajeros declarar todos los artículos adquiridos en el exterior, incluidos regalos y compras.
+FUENTE7|La Nacion
+NOTICIA8|María Ferrer, de Ibiza, cumplió 100 años y reveló el desayuno al que atribuye su longevidad:...
+DETALLE8|La anciana y su familia estiman que los productos que ha ingerido a lo largo de su vida la ayudaron a llegar hasta tan elevada edad.Un repaso por su historia.
+FUENTE8|Clarin
+NOTICIA9|Iris Mauss, psicóloga de la Universidad de Berkeley, sobre la obsesión por ser feliz: "Cuant...
+DETALLE9|La investigadora de la Universidad de California estudia cómo la búsqueda constante de la felicidad puede aumentar la soledad y por qué aceptar las emociones negativas favorece el bienestar.
+FUENTE9|Clarin
+NOTICIA10|Facundo Pereyra, gastroenterólogo: “El secreto para bajar de peso es el hábito y lograr que ...
+DETALLE10|El especialista en medicina funcional digestiva y creador de un método para dejar de pelear con el cuerpo aseguró a LA NACION que adelgazar no siempre es cuestión de voluntad ni de contar calorías; cómo detectar síntomas, desinflamarnos y mejorar el vínculo con lo que comemos
 FUENTE10|La Nacion
-NOTICIA11|Tiene 27 años. Es la hija de dos grandes estrellas y deslumbró con sus looks durante la prom...
-DETALLE11|Se trata de Lily-Rose, la primogénita de Johnny Depp y de Vanessa Paradis y una de las it girls más seguidas de su generación
+NOTICIA11|“Gracias por ser mi sueño”. El momento más emotivo que protagonizó Xuxa durante uno de sus ú...
+DETALLE11|La Reina de los Bajitos compartió escenario con su hija Sasha, que está embarazada de seis meses
 FUENTE11|La Nacion
-NOTICIA12|Se fue a Italia tras un sueño y al regresar impactó a todos con una noticia inesperada: “Dec...
-DETALLE12|En Ostia descubrió la hospitalidad romana, en Finale Ligure halló la mejor experiencia, pero un destino inesperado aguardaba
+NOTICIA12|Gabriel Rolón y la monotonía en las parejas: “Nos acostumbramos y terminamos transitando en ...
+DETALLE12|En una entrevista exclusiva para LN+, el psicoanalista y escritor propuso una mirada cruda sobre el amor, la muerte y el cómo el deseo produce incomodidad
 FUENTE12|La Nacion
-NOTICIA13|Es carpintero, compró un terreno por 27.000 dólares y construyó un negocio millonario para d...
-DETALLE13|El hombre convirtió su experiencia en un emprendimiento turístico. El proyecto le permitió abandonar su trabajo como contratista.
-FUENTE13|Clarin
-NOTICIA14|Palmira, de 89 años, nació en un hórreo asturiano y emigró a Argentina con 20: décadas despu...
-DETALLE14|La mujer creció en medio de las dificultades económicas que dejó la Guerra Civil española y cruzó el Atlántico en busca de nuevas oportunidades.Un creador de contenido la ayudó a recuperar parte de su historia familiar y a reencontrarse con sus raíces.
-FUENTE14|Clarin
-NOTICIA15|Ana, 26 años, prefiere viajar seis horas al día antes que alquilar una habitación en Madrid:...
-DETALLE15|Sale de casa a las cinco y media de la mañana y combina autobús y metro para llegar a su trabajo en Nuevos Ministerios.Compartir una vivienda con su pareja le resulta más rentable que pagar 420 euros por un cuarto.
+NOTICIA13|Se fue a Italia tras un sueño y al regresar impactó a todos con una noticia inesperada: “Dec...
+DETALLE13|En Ostia descubrió la hospitalidad romana, en Finale Ligure halló la mejor experiencia, pero un destino inesperado aguardaba
+FUENTE13|La Nacion
+NOTICIA14|Tiene 27 años. Es la hija de dos grandes estrellas y deslumbró con sus looks durante la prom...
+DETALLE14|Se trata de Lily-Rose, la primogénita de Johnny Depp y de Vanessa Paradis y una de las it girls más seguidas de su generación
+FUENTE14|La Nacion
+NOTICIA15|Es carpintero, compró un terreno por 27.000 dólares y construyó un negocio millonario para d...
+DETALLE15|El hombre convirtió su experiencia en un emprendimiento turístico. El proyecto le permitió abandonar su trabajo como contratista.
 FUENTE15|Clarin
-NOTICIA16|Rusia inauguró una estatua en honor a las tropas del régimen norcoreano que luchan contra Uc...
-DETALLE16|La ceremonia contó con oficiales del Ejército de Pyongyang en la ciudad de Kursk. La obra presentó a un militar con fusil junto a la bandera de Corea del Norte y a otro efectivo ruso uniformado
-FUENTE16|Infobae Mundo
-NOTICIA17|Un exfutbolista reveló que mantuvo un romance con Victoria Villarruel: “Linda relación”
-DETALLE17|El exjugador de Argentinos Juniors habló de su vínculo con la vicepresidenta y recordó que fueron junto a un recital de Los Piojos
-FUENTE17|La Nacion
-NOTICIA18|La ciudad de California que busca prohibir operativos del ICE en propiedades municipales y a...
-DETALLE18|Nithya Raman propone ampliar la prohibición de operativos del ICE en Los Ángeles y más fondos para defensa legal. Qué rige hoy y qué falta definir.
-FUENTE18|La Nacion
-NOTICIA19|La aventura de Clint Eastwood como alcalde, el presidente que le robó una frase y el desopil...
-DETALLE19|El actor y director de cine era un reconocido republicano, aunque con particularidades. Se desmarcó de Trump y hasta apoyó a un demócrata en 2020.Las elecciones que ganó en su pueblo, la relación con Reagan y el costado político del astro, que murió este martes a los 96 años.
-FUENTE19|Clarin
-NOTICIA20|El IRS penalizará a quienes reclamen créditos erróneos en sus taxes: “Enviaremos un aviso o ...
-DETALLE20|Se calcula sobre lo reclamado en exceso y llega en un aviso o carta; desde julio de 2025 también rige para los impuestos sobre el empleo, y no solo los de renta
+NOTICIA16|Palmira, de 89 años, nació en un hórreo asturiano y emigró a Argentina con 20: décadas despu...
+DETALLE16|La mujer creció en medio de las dificultades económicas que dejó la Guerra Civil española y cruzó el Atlántico en busca de nuevas oportunidades.Un creador de contenido la ayudó a recuperar parte de su historia familiar y a reencontrarse con sus raíces.
+FUENTE16|Clarin
+NOTICIA17|Ana, 26 años, prefiere viajar seis horas al día antes que alquilar una habitación en Madrid:...
+DETALLE17|Sale de casa a las cinco y media de la mañana y combina autobús y metro para llegar a su trabajo en Nuevos Ministerios.Compartir una vivienda con su pareja le resulta más rentable que pagar 420 euros por un cuarto.
+FUENTE17|Clarin
+NOTICIA18|Rusia inauguró una estatua en honor a las tropas del régimen norcoreano que luchan contra Uc...
+DETALLE18|La ceremonia contó con oficiales del Ejército de Pyongyang en la ciudad de Kursk. La obra presentó a un militar con fusil junto a la bandera de Corea del Norte y a otro efectivo ruso uniformado
+FUENTE18|Infobae Mundo
+NOTICIA19|Un exfutbolista reveló que mantuvo un romance con Victoria Villarruel: “Linda relación”
+DETALLE19|El exjugador de Argentinos Juniors habló de su vínculo con la vicepresidenta y recordó que fueron junto a un recital de Los Piojos
+FUENTE19|La Nacion
+NOTICIA20|La ciudad de California que busca prohibir operativos del ICE en propiedades municipales y a...
+DETALLE20|Nithya Raman propone ampliar la prohibición de operativos del ICE en Los Ángeles y más fondos para defensa legal. Qué rige hoy y qué falta definir.
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
