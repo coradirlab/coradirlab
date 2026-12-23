@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.9 C - Nublado - Viento 28.2 km/h NO
-ACTUALIZADO|2026-12-23 02:01:14
+CLIMA|16.7 C - Nublado - Viento 29 km/h NO
+ACTUALIZADO|2026-12-23 02:18:56
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Gildo Insfrán respondió al fallo de la Corte: “Condiciona el escenario electoral de 2027”
-DETALLE1|El gobernador de Formosa cuestionó la decisión judicial que le impide competir por un noveno mandato consecutivo en las elecciones de 2027
+NOTICIA1|El IRS penalizará a quienes reclamen créditos erróneos en sus taxes: “Enviaremos un aviso o ...
+DETALLE1|Se calcula sobre lo reclamado en exceso y llega en un aviso o carta; desde julio de 2025 también rige para los impuestos sobre el empleo, y no solo los de renta
 FUENTE1|La Nacion
-NOTICIA2|Clint Eastwood, el último gran exponente de un Hollywood que ya no existe
-DETALLE2|Actor de presencia magnética y director de una obra extraordinaria, construyó un puente entre la narración clásica y la modernidad; detrás de su imagen de hombre duro, desarrolló una mirada cada vez más humanista y se permitió la posibilidad de dudar de sus certezas
+NOTICIA2|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento”
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Crece la tensión en Israel por las protestas contra el Gobierno de Eisenkot: hubo disturbios...
-DETALLE3|Las movilizaciones de este martes se realizaron ante los domicilios de Yair Golán y Tal Ohana, mientras medios locales informaron incidentes contra ciudadanos árabes en otras localidades israelíes del país
-FUENTE3|Infobae Mundo
-NOTICIA4|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento”
-DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Cómo prevenir el deterioro cognitivo con una técnica al alcance de la mano, según Conrado Estol
+DETALLE3|En una entrevista para LA NACION, el neurólogo advirtió que los hábitos de vida inciden en la mitad de la salud genética; remarcó la importancia de la prevención temprana para evitar enfermedades crónicas
+FUENTE3|La Nacion
+NOTICIA4|Gildo Insfrán respondió al fallo de la Corte: “Condiciona el escenario electoral de 2027”
+DETALLE4|El gobernador de Formosa cuestionó la decisión judicial que le impide competir por un noveno mandato consecutivo en las elecciones de 2027
 FUENTE4|La Nacion
-NOTICIA5|Un agente en California es señalado de fraude por usar cámaras Flock y verificar placas de s...
-DETALLE5|Fue acusado de seis delitos graves de acceso informático y fraude por usar las cámaras Flock para buscar más de mil veces cuatro placas de vehículos que conducían su exesposa y su hija.
+NOTICIA5|Clint Eastwood, el último gran exponente de un Hollywood que ya no existe
+DETALLE5|Actor de presencia magnética y director de una obra extraordinaria, construyó un puente entre la narración clásica y la modernidad; detrás de su imagen de hombre duro, desarrolló una mirada cada vez más humanista y se permitió la posibilidad de dudar de sus certezas
 FUENTE5|La Nacion
-NOTICIA6|Hollywood llora a Clint Eastwood: Schwarzenegger, Spielberg y distintas celebridades de la i...
-DETALLE6|El actor de Terminator recordó en las redes su adolescencia en Austria viendo sus westerns."Talento excepcional", "sabiduría serena", "generosidad de espíritu", los distintos elogios para recordar al ícono de la Industria del cine.
-FUENTE6|Clarin
-NOTICIA7|La familia que convirtió su fascinación por las lavandas en un emprendimiento
-DETALLE7|Dos hermanos y su madre decidieron apostar por un cultivo diferente en el campo familiar. Hoy tienen unas dos hectáreas de lavandas y elaboran productos a partir de sus flores
+NOTICIA6|Crece la tensión en Israel por las protestas contra el Gobierno de Eisenkot: hubo disturbios...
+DETALLE6|Las movilizaciones de este martes se realizaron ante los domicilios de Yair Golán y Tal Ohana, mientras medios locales informaron incidentes contra ciudadanos árabes en otras localidades israelíes del país
+FUENTE6|Infobae Mundo
+NOTICIA7|Un agente en California es señalado de fraude por usar cámaras Flock y verificar placas de s...
+DETALLE7|Fue acusado de seis delitos graves de acceso informático y fraude por usar las cámaras Flock para buscar más de mil veces cuatro placas de vehículos que conducían su exesposa y su hija.
 FUENTE7|La Nacion
-NOTICIA8|"¿Te sientes con suerte, desgraciado?": la historia del monólogo más famoso de Clint Eastwood
-DETALLE8|Es de la película "Harry el sucio", de 1971, y se convirtió en una de las frases icónicas del cine mundial.El director preveía usarlo una sola vez. Pero Eastwood sabía que esas líneas valían oro.
+NOTICIA8|Hollywood llora a Clint Eastwood: Schwarzenegger, Spielberg y distintas celebridades de la i...
+DETALLE8|El actor de Terminator recordó en las redes su adolescencia en Austria viendo sus westerns."Talento excepcional", "sabiduría serena", "generosidad de espíritu", los distintos elogios para recordar al ícono de la Industria del cine.
 FUENTE8|Clarin
-NOTICIA9|Allanaron un local comercial en Avellaneda por los explosivos que encontraron en el edificio...
-DETALLE9|El operativo se realizó en el marco de la investigación por el paquete bomba dirigido a Horacio Marín; una persona fue detenida
+NOTICIA9|La familia que convirtió su fascinación por las lavandas en un emprendimiento
+DETALLE9|Dos hermanos y su madre decidieron apostar por un cultivo diferente en el campo familiar. Hoy tienen unas dos hectáreas de lavandas y elaboran productos a partir de sus flores
 FUENTE9|La Nacion
-NOTICIA10|De Harry el Sucio a Gran Torino: las 10 mejores películas de Clint Eastwood, quien murió a l...
-DETALLE10|Con más de seis décadas de trayectoria, dejó una gran cantidad de obras que persisten en la memoria popular. Así, se convirtió en una de las grandes figuras de Hollywood.
+NOTICIA10|"¿Te sientes con suerte, desgraciado?": la historia del monólogo más famoso de Clint Eastwood
+DETALLE10|Es de la película "Harry el sucio", de 1971, y se convirtió en una de las frases icónicas del cine mundial.El director preveía usarlo una sola vez. Pero Eastwood sabía que esas líneas valían oro.
 FUENTE10|Clarin
-NOTICIA11|Lo mejor, las sorpresas y las polémicas. Mirtha se despidió, el Indio se fue y Wanda cantó: ...
-DETALLE11|
+NOTICIA11|Allanaron un local comercial en Avellaneda por los explosivos que encontraron en el edificio...
+DETALLE11|El operativo se realizó en el marco de la investigación por el paquete bomba dirigido a Horacio Marín; una persona fue detenida
 FUENTE11|La Nacion
-NOTICIA12|María Hurtado, atleta retirada de Lugo, recuerda por qué el atletismo marcó su vida: "Lo mej...
-DETALLE12|La exdeportista española dejó las competencias en 2017 debido a molestias físicas y a un cambio de residencia.A sus 39 años, reconoce que todavía sueña con correr y no descarta retomar la actividad.
+NOTICIA12|De Harry el Sucio a Gran Torino: las 10 mejores películas de Clint Eastwood, quien murió a l...
+DETALLE12|Con más de seis décadas de trayectoria, dejó una gran cantidad de obras que persisten en la memoria popular. Así, se convirtió en una de las grandes figuras de Hollywood.
 FUENTE12|Clarin
-NOTICIA13|Clint Eastwood: los amores de un Don Juan que nunca pudo ser fiel
-DETALLE13|El actor y director estadounidense, que murió este martes a los 96 años, tuvo un extenso historial sentimental, lleno de luces y sombras
+NOTICIA13|Lo mejor, las sorpresas y las polémicas. Mirtha se despidió, el Indio se fue y Wanda cantó: ...
+DETALLE13|
 FUENTE13|La Nacion
-NOTICIA14|Un tornado devastó su ciudad y ella descubrió cuánto consuelo daba una colcha: años después,...
-DETALLE14|La historia de las Medella Quilters, un grupo que este mes entregó 18 colchas y otras 69 piezas para los pacientes de un centro de salud de Missouri.
+NOTICIA14|María Hurtado, atleta retirada de Lugo, recuerda por qué el atletismo marcó su vida: "Lo mej...
+DETALLE14|La exdeportista española dejó las competencias en 2017 debido a molestias físicas y a un cambio de residencia.A sus 39 años, reconoce que todavía sueña con correr y no descarta retomar la actividad.
 FUENTE14|Clarin
-NOTICIA15|Hace dos siglos, 46 alumnas inauguraron la primera escuela pública de niñas de Buenos Aires
-DETALLE15|Mariquita Sánchez, además de ser una activa figura femenina de la gesta revolucionaria de mayo de 1810, integró la trascendente Sociedad de Beneficencia, desde donde gestó la fundación y puesta en marcha del inaugural establecimiento educativo para infantas
+NOTICIA15|Clint Eastwood: los amores de un Don Juan que nunca pudo ser fiel
+DETALLE15|El actor y director estadounidense, que murió este martes a los 96 años, tuvo un extenso historial sentimental, lleno de luces y sombras
 FUENTE15|La Nacion
-NOTICIA16|El valor del mérito
-DETALLE16|La selección de buenos jueces es una obligación constitucional y no una concesión que la dirigencia tenga que hacerle a la sociedad
-FUENTE16|La Nacion
-NOTICIA17|El Presidente dijo que la economía seguirá su curso “desinflacionario”
-DETALLE17|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA16|Un tornado devastó su ciudad y ella descubrió cuánto consuelo daba una colcha: años después,...
+DETALLE16|La historia de las Medella Quilters, un grupo que este mes entregó 18 colchas y otras 69 piezas para los pacientes de un centro de salud de Missouri.
+FUENTE16|Clarin
+NOTICIA17|Hace dos siglos, 46 alumnas inauguraron la primera escuela pública de niñas de Buenos Aires
+DETALLE17|Mariquita Sánchez, además de ser una activa figura femenina de la gesta revolucionaria de mayo de 1810, integró la trascendente Sociedad de Beneficencia, desde donde gestó la fundación y puesta en marcha del inaugural establecimiento educativo para infantas
 FUENTE17|La Nacion
-NOTICIA18|Gracias don Luis
-DETALLE18|Se fue un humorista, es decir, se fue un artista
+NOTICIA18|El valor del mérito
+DETALLE18|La selección de buenos jueces es una obligación constitucional y no una concesión que la dirigencia tenga que hacerle a la sociedad
 FUENTE18|La Nacion
-NOTICIA19|Borges y España
-DETALLE19|A 40 años de su muerte, cabe recordar los lazos que unían al genial escritor con ese país, al que dedicó un poema
+NOTICIA19|El Presidente dijo que la economía seguirá su curso “desinflacionario”
+DETALLE19|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE19|La Nacion
-NOTICIA20|Colombia, frente a una nueva escalada terrorista
-DETALLE20|
+NOTICIA20|Gracias don Luis
+DETALLE20|Se fue un humorista, es decir, se fue un artista
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
