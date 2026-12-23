@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24.9 C - Parcialmente nublado - Viento 20.7 km/h O
-ACTUALIZADO|2026-12-23 16:01:18
+CLIMA|25.1 C - Parcialmente nublado - Viento 22.8 km/h O
+ACTUALIZADO|2026-12-23 16:32:17
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Navidad 2026 EN VIVO: a qué hora es “La noche de los shoppings” hoy y todo lo que hay que sa...
-DETALLE1|Habrá rebajas de hasta el 50% y centros comerciales abiertos hasta la madrugada; todos los detalles de las promociones y los locales adheridos; recomendaciones para los festejos, recetas, astrología y rituales
+NOTICIA1|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimient...
+DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Cómo será el centro de datos flotante que Noruega pondrá a prueba desde 2027 ante la demanda...
-DETALLE2|Una startup de Estados Unidos instalará cerca de Stavanger un prototipo que genera su propia electricidad con un aerogenerador y se refrigera con agua marina, como paso previo a una versión comercial del tamaño de un campo de fútbol
-FUENTE2|Infobae Mundo
-NOTICIA3|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimient...
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|Entrevista de Pedro Rosemblat a Javier Milei, EN VIVO: los detalles, minuto a minuto
+DETALLE2|El Presidente dialoga con el streamer en la Casa Rosada; los momentos destacados del encuentro; hay más de 400.000 espectadores
+FUENTE2|La Nacion
+NOTICIA3|Tras el escándalo, el Círculo de Periodistas Deportivos emitió un comunicado: Faustino Oro r...
+DETALLE3|La entidad habla de un “lamentable e involuntario error”
 FUENTE3|La Nacion
-NOTICIA4|Entrevista de Pedro Rosemblat a Javier Milei, EN VIVO: hora, temas y dónde verla
-DETALLE4|El Presidente dialoga con el streamer en la Casa Rosada; los momentos destacados del encuentro
+NOTICIA4|Quién es la ex Gran Hermano que relacionan con Luck Ra
+DETALLE4|El artista cordobés fue visto en compañía de Catalina Tcherkaski durante el cumpleaños de Wanda Nara; este suceso ocurre cinco meses después de su polémica separación
 FUENTE4|La Nacion
-NOTICIA5|Hotesur-Los Sauces: leyeron la acusación de la UIF contra Cristina y Máximo Kirchner y el em...
-DETALLE5|El organismo antilavado, que es querellante, sostiene que diseñaron y ejecutaron una maniobra de lavado con dinero de la obra pública a través de los hoteles de la familia; el juicio continuará durante la feria judicial
+NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE5|La divisa oficial operó a $1655 en el Banco Nación, mientras que el dólar blue se ubicó en los $1700 para la misma operación
 FUENTE5|La Nacion
-NOTICIA6|Quién es Pedro Rosemblat, el streamer que entrevistará a Milei
-DETALLE6|El Presidente convocó al dueño de Gelatina a una entrevista en vivo, en la Casa Rosada; se transmitirá en vivo este miércoles por la tarde
+NOTICIA6|Tiros en el peaje. Detuvieron a cinco narcos en una camioneta con 800 kilos de cocaína
+DETALLE6|Ocurrió esta mañana en la autopista Pilar-Pergamino, entre San Antonio de Areco y la localidad de Solís; gendarmes dispararon a las ruedas del vehículo para evitar que huyera
 FUENTE6|La Nacion
-NOTICIA7|Murió Clint Eastwood: por qué el primer hit de Gorillaz lleva su nombre
-DETALLE7|El fallecimiento del legendario actor a los 96 años invita a recordar la conexión artística con la banda virtual; la canción homónima nació de la admiración de Damon Albarn por el cineasta
+NOTICIA7|Tras la polémica, estiman que la pobreza habría vuelto a aumentar en la Argentina
+DETALLE7|Proyecciones privadas en base a datos oficiales del Indec que se conocieron hoy muestran un aumento frente al primer trimestre y contra el mismo período del año pasado; el próximo número del organismo se publicará en marzo
 FUENTE7|La Nacion
-NOTICIA8|Daniel Scioli pidió se respete la elección de Faustino Oro tras la polémica entrega del Olim...
-DETALLE8|El secretario de Turismo, Ambiente y Deportes reclamó que el Círculo de Periodistas Deportivos aclare lo sucedido en la ceremonia del lunes, en la que el ajedrecista fue postergado pese a haber ganado la votación de la comisión directiva
+NOTICIA8|Copa Davis en Neuquén: la artesanal construcción de la cancha de polvo de ladrillo sobre el ...
+DETALLE8|El equipo argentino volverá a competir en el estadio Ruca Che, en febrero próximo ante Eslovaquia, pero en otra superficie a la utilizada en septiembre
 FUENTE8|La Nacion
-NOTICIA9|“El pico va a ser en diciembre”: Inti Bonomo, experto en Ciencias Ambientales, sobre el impa...
-DETALLE9|El licenciado analizó en LN+ la relación entre la nubosidad persistente y las temperaturas frescas de octubre; anticipó que sus efectos se prolongarían durante los primeros meses de 2027
-FUENTE9|La Nacion
-NOTICIA10|“Ser feliz es que no duela”: la reflexión de Epicuro que funciona como mantra en la vida cot...
-DETALLE10|En una entrevista exclusiva para LA NACION, Darío Sztajnszrajber profundizó en el concepto de “sentirse realizado” y reflexionó sobre la filosofía
+NOTICIA9|Qué hacer en Buenos Aires y en los centros turísticos este fin de semana navideño: más de 50...
+DETALLE9|Desde teatros y estadios hasta el sillón de casa: planes para todos este finde en la ciudad.Este viernes, sábado, domingo, lunes y martes hay una gran oferta de espectáculos. Para salir o ver desde el sillón.
+FUENTE9|Clarin
+NOTICIA10|La realidad virtual volvió, ahora en forma de parques de entretenimiento
+DETALLE10|Tres décadas después de sus primeras experiencias, la realidad virtual encontró en los juegos grupales una nueva forma de llegar al público, aunque sus posibilidades de entretenimiento van mucho más allá de los videojuegos.
 FUENTE10|La Nacion
-NOTICIA11|Gabriel Rolón y la monotonía en las parejas: “Nos acostumbramos y terminamos transitando en ...
-DETALLE11|En una entrevista exclusiva para LN+, el psicoanalista y escritor propuso una mirada cruda sobre el amor, la muerte y el cómo el deseo produce incomodidad
+NOTICIA11|Cayetana Álvarez de Toledo asume al frente del Congreso y Abascal da una señal clave sobre s...
+DETALLE11|La dirigente criada en la Argentina le exigió a una diputada vasca que aclarara en castellano si había jurado respetar la Constitución; el líder de Vox anticipó que acompañará a su partido si se suma al gabinete de Feijóo
 FUENTE11|La Nacion
-NOTICIA12|Cómo prevenir el deterioro cognitivo con una técnica al alcance de la mano, según Conrado Estol
-DETALLE12|En una entrevista para LA NACION, el neurólogo advirtió que los hábitos de vida inciden en la mitad de la salud genética; remarcó la importancia de la prevención temprana para evitar enfermedades crónicas
+NOTICIA12|Condenaron a 19 años de cárcel al preso que cambió de género y violó a siete compañeras: le ...
+DETALLE12|El fallo fue dictado por la Justicia de Córdoba, que dejó sin efecto la identidad que había adoptado legalmente en 2018
 FUENTE12|La Nacion
-NOTICIA13|Qué enseña El Principito sobre el manejo de las emociones
-DETALLE13|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA13|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
+DETALLE13|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
 FUENTE13|La Nacion
-NOTICIA14|“La gracia del amor es abrazar también la imperfección del otro”, según el psicoanalista Gab...
-DETALLE14|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
+NOTICIA14|Las novias famosas de Aldo Osorio, el futbolista que tuvo un romance con la vicepresidente V...
+DETALLE14|El exdelantero de Argentinos Juniors mantuvo relaciones sentimentales con varias figuras mediáticas
 FUENTE14|La Nacion
-NOTICIA15|Estanislao Bachrach, biólogo molecular y divulgador de neurociencia, sobre la frustración: “...
-DETALLE15|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
+NOTICIA15|Horóscopo chino 2027 para la Rata: cómo será el año de la Cabra de Fuego
+DETALLE15|Este signo de la rueda zodiacal oriental deberá encontrar un equilibrio entre pensar, escuchar y actuar; todas las claves para el período que arranca el 6 de febrero
 FUENTE15|La Nacion
-NOTICIA16|“La suerte es donde confluyen la preparación y la oportunidad”: el pensamiento de Séneca que...
-DETALLE16|La experta analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
+NOTICIA16|Facundo Pereyra, gastroenterólogo: “El secreto para bajar de peso es el hábito y lograr que ...
+DETALLE16|El especialista en medicina funcional digestiva y creador de un método para dejar de pelear con el cuerpo aseguró a LA NACION que adelgazar no siempre es cuestión de voluntad ni de contar calorías; cómo detectar síntomas, desinflamarnos y mejorar el vínculo con lo que comemos
 FUENTE16|La Nacion
-NOTICIA17|Gabriel Rolón, psicoanalista, sobre las pérdidas: “Siempre habrá una herida, una ausencia qu...
-DETALLE17|El psicoanalista hizo hincapié en la importancia de momentos vividos en el pasado y la resignificación que la persona puede darle en búsqueda de plenitud personal
-FUENTE17|La Nacion
-NOTICIA18|Cuál es la dieta que mejor funciona para tratar el hígado graso y qué endulzante conviene ev...
-DETALLE18|Aceite de oliva, pescado, frutos secos, frutas, verduras y legumbres aparecen entre los alimentos más recomendados para cuidar la salud hepática; en el otro extremo se encuentran algunos productos ricos en azúcares añadidos y endulzantes industriales.
+NOTICIA17|Tras activar US$ 1.800 millones del swap con China, el Gobierno dice que no usará esa plata ...
+DETALLE17|El secretario de Finanzas Federico Furiase aclaró que usarán otras alternativas.El Ministerio de Economía le comprará US$ 1.800 millones de reservas al BCRA para afrontar los pagos.
+FUENTE17|Clarin
+NOTICIA18|El Congreso cerró 2026 con el mejor desempeño legislativo para el agro de los últimos cinco ...
+DETALLE18|Según un informe de la Fundación Barbechando, se sancionaron seis leyes vinculadas con el sector y una iniciativa obtuvo media sanción; entre los principales avances se destacaron biocombustibles, vandalismo rural y el acuerdo entre el Mercosur y la Unión Europea
 FUENTE18|La Nacion
-NOTICIA19|Llegan lluvias en Navidad: alerta amarilla y naranja por tormentas en todas estas provincias...
-DETALLE19|El mal tiempo regresaría al AMBA el viernes 25 desde la tarde; la cena del 24 tendría cielo algo nublado y hasta 26°C
+NOTICIA19|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
+DETALLE19|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
 FUENTE19|La Nacion
-NOTICIA20|Cómo Clint Eastwood llegó a darle nombre a un clásico de Gorillaz
-DETALLE20|La muerte del actor volvió a poner en foco el sencillo de 2001 y la historia que une a Damon Albarn, el dancehall y el western de Sergio Leone
-FUENTE20|Infobae Mundo
+NOTICIA20|Rodrigo De Paul y Tini Stoessel tienen una casa de casi US$4 millones en Miami: ¿está cerca ...
+DETALLE20|La propiedad está ubicada en un exclusivo barrio residencial de Florida
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
