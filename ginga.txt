@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.7 C - Parcialmente nublado - Viento 21 km/h NO
-ACTUALIZADO|2026-12-23 01:01:14
+CLIMA|17.5 C - Parcialmente nublado - Viento 22.6 km/h NO
+ACTUALIZADO|2026-12-23 01:25:46
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Allanaron un local comercial en Avellaneda por los explosivos que encontraron en el edificio...
-DETALLE1|El operativo se realizó en el marco de la investigación por el paquete bomba dirigido a Horacio Marín; una persona fue detenida
+NOTICIA1|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento”
+DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Lo mejor, las sorpresas y las polémicas. Mirtha se despidió, el Indio se fue y Wanda cantó: ...
-DETALLE2|
+NOTICIA2|Un agente en California es señalado de fraude por usar cámaras Flock y verificar placas de s...
+DETALLE2|Fue acusado de seis delitos graves de acceso informático y fraude por usar las cámaras Flock para buscar más de mil veces cuatro placas de vehículos que conducían su exesposa y su hija.
 FUENTE2|La Nacion
-NOTICIA3|Clint Eastwood: los amores de un Don Juan que nunca pudo ser fiel
-DETALLE3|El actor y director estadounidense, que murió este martes a los 96 años, tuvo un extenso historial sentimental, lleno de luces y sombras
-FUENTE3|La Nacion
-NOTICIA4|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento”
-DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Hollywood llora a Clint Eastwood: Schwarzenegger, Spielberg y distintas celebridades de la i...
+DETALLE3|El actor de Terminator recordó en las redes su adolescencia en Austria viendo sus westerns."Talento excepcional", "sabiduría serena", "generosidad de espíritu", los distintos elogios para recordar al ícono de la Industria del cine.
+FUENTE3|Clarin
+NOTICIA4|La familia que convirtió su fascinación por las lavandas en un emprendimiento
+DETALLE4|Dos hermanos y su madre decidieron apostar por un cultivo diferente en el campo familiar. Hoy tienen unas dos hectáreas de lavandas y elaboran productos a partir de sus flores
 FUENTE4|La Nacion
-NOTICIA5|Un tornado devastó su ciudad y ella descubrió cuánto consuelo daba una colcha: años después,...
-DETALLE5|La historia de las Medella Quilters, un grupo que este mes entregó 18 colchas y otras 69 piezas para los pacientes de un centro de salud de Missouri.
+NOTICIA5|"¿Te sientes con suerte, desgraciado?": la historia del monólogo más famoso de Clint Eastwood
+DETALLE5|Es de la película "Harry el sucio", de 1971, y se convirtió en una de las frases icónicas del cine mundial.El director preveía usarlo una sola vez. Pero Eastwood sabía que esas líneas valían oro.
 FUENTE5|Clarin
-NOTICIA6|Hace dos siglos, 46 alumnas inauguraron la primera escuela pública de niñas de Buenos Aires
-DETALLE6|Mariquita Sánchez, además de ser una activa figura femenina de la gesta revolucionaria de mayo de 1810, integró la trascendente Sociedad de Beneficencia, desde donde gestó la fundación y puesta en marcha del inaugural establecimiento educativo para infantas
+NOTICIA6|Allanaron un local comercial en Avellaneda por los explosivos que encontraron en el edificio...
+DETALLE6|El operativo se realizó en el marco de la investigación por el paquete bomba dirigido a Horacio Marín; una persona fue detenida
 FUENTE6|La Nacion
-NOTICIA7|El valor del mérito
-DETALLE7|La selección de buenos jueces es una obligación constitucional y no una concesión que la dirigencia tenga que hacerle a la sociedad
-FUENTE7|La Nacion
-NOTICIA8|El Presidente dijo que la economía seguirá su curso “desinflacionario”
-DETALLE8|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA7|De Harry el Sucio a Gran Torino: las 10 mejores películas de Clint Eastwood, quien murió a l...
+DETALLE7|Con más de seis décadas de trayectoria, dejó una gran cantidad de obras que persisten en la memoria popular. Así, se convirtió en una de las grandes figuras de Hollywood.
+FUENTE7|Clarin
+NOTICIA8|Lo mejor, las sorpresas y las polémicas. Mirtha se despidió, el Indio se fue y Wanda cantó: ...
+DETALLE8|
 FUENTE8|La Nacion
-NOTICIA9|Gracias don Luis
-DETALLE9|Se fue un humorista, es decir, se fue un artista
-FUENTE9|La Nacion
-NOTICIA10|Borges y España
-DETALLE10|A 40 años de su muerte, cabe recordar los lazos que unían al genial escritor con ese país, al que dedicó un poema
+NOTICIA9|María Hurtado, atleta retirada de Lugo, recuerda por qué el atletismo marcó su vida: "Lo mej...
+DETALLE9|La exdeportista española dejó las competencias en 2017 debido a molestias físicas y a un cambio de residencia.A sus 39 años, reconoce que todavía sueña con correr y no descarta retomar la actividad.
+FUENTE9|Clarin
+NOTICIA10|Clint Eastwood: los amores de un Don Juan que nunca pudo ser fiel
+DETALLE10|El actor y director estadounidense, que murió este martes a los 96 años, tuvo un extenso historial sentimental, lleno de luces y sombras
 FUENTE10|La Nacion
-NOTICIA11|Colombia, frente a una nueva escalada terrorista
-DETALLE11|
-FUENTE11|La Nacion
-NOTICIA12|Cartas de lectores: Prontitud y lentitud, calidad educativa, Migraciones
-DETALLE12|
+NOTICIA11|Un tornado devastó su ciudad y ella descubrió cuánto consuelo daba una colcha: años después,...
+DETALLE11|La historia de las Medella Quilters, un grupo que este mes entregó 18 colchas y otras 69 piezas para los pacientes de un centro de salud de Missouri.
+FUENTE11|Clarin
+NOTICIA12|Hace dos siglos, 46 alumnas inauguraron la primera escuela pública de niñas de Buenos Aires
+DETALLE12|Mariquita Sánchez, además de ser una activa figura femenina de la gesta revolucionaria de mayo de 1810, integró la trascendente Sociedad de Beneficencia, desde donde gestó la fundación y puesta en marcha del inaugural establecimiento educativo para infantas
 FUENTE12|La Nacion
-NOTICIA13|La “ley hojarasca” y la protección del teatro
-DETALLE13|Al derogarse la ley 14.800, vigente desde 1959, no se ha tenido en cuenta que con ella se resguarda una actividad cultural que constituye uno de los fenómenos más asombrosos de la Argentina
+NOTICIA13|El valor del mérito
+DETALLE13|La selección de buenos jueces es una obligación constitucional y no una concesión que la dirigencia tenga que hacerle a la sociedad
 FUENTE13|La Nacion
-NOTICIA14|Ailén Peralta y Leonel Riviere se consagraron ganadores de Es mi sueño: cuánto rating midió ...
-DETALLE14|El último programa del ciclo de Guido Kaczka fue seguido por más de 430.000 televidentes, sólo en AMBA, según la medidora Ibope
+NOTICIA14|El Presidente dijo que la economía seguirá su curso “desinflacionario”
+DETALLE14|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE14|La Nacion
-NOTICIA15|Verano en Brasil: advierten sobre un aumento de puntos no aptos para bañarse en el mar
-DETALLE15|El agua en mal estado puede generar brotes de enfermedades en temporada; expertos piden no generar alarma y brindan pautas de cuidado; los destinos más afectados
+NOTICIA15|Gracias don Luis
+DETALLE15|Se fue un humorista, es decir, se fue un artista
 FUENTE15|La Nacion
-NOTICIA16|¿A qué hora es la superluna del 23 de diciembre de 2026? Horarios por región y consejos para...
-DETALLE16|La superluna fría alcanza su pico el 23 de diciembre a las 20:28 ET (17:28 PT). Horarios por región y consejos para verla.
-FUENTE16|Clarin
-NOTICIA17|“El pensamiento mágico de las Fiestas”
-DETALLE17|
-FUENTE17|Clarin
-NOTICIA18|La agenda de la TV del miércoles: los partidos más destacados del Mundial 2026 y un recuerdo...
-DETALLE18|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
+NOTICIA16|Colombia, frente a una nueva escalada terrorista
+DETALLE16|
+FUENTE16|La Nacion
+NOTICIA17|Borges y España
+DETALLE17|A 40 años de su muerte, cabe recordar los lazos que unían al genial escritor con ese país, al que dedicó un poema
+FUENTE17|La Nacion
+NOTICIA18|Cartas de lectores: Prontitud y lentitud, calidad educativa, Migraciones
+DETALLE18|
 FUENTE18|La Nacion
-NOTICIA19|Artistas y medios vs. IA
-DETALLE19|Los sistemas de inteligencia artificial se desarrollan mediante la absorción masiva de contenidos creados por otros o la vulneración de sus derechos personalísimos; eso nos obliga a pensar si el progreso justifica el uso de bienes ajenos sin consentimiento
+NOTICIA19|La “ley hojarasca” y la protección del teatro
+DETALLE19|Al derogarse la ley 14.800, vigente desde 1959, no se ha tenido en cuenta que con ella se resguarda una actividad cultural que constituye uno de los fenómenos más asombrosos de la Argentina
 FUENTE19|La Nacion
-NOTICIA20|Uno por uno, los 4 premios Oscar que ganó Clint Eastwood: el guión que maduró una década y e...
-DETALLE20|El actor y director de cine consiguió su primera estatuilla en 1993, con más de 60 años y un western que atesoraba en sus manos.Repitió doce años más tarde. La familiar coincidencia.
-FUENTE20|Clarin
+NOTICIA20|Ailén Peralta y Leonel Riviere se consagraron ganadores de Es mi sueño: cuánto rating midió ...
+DETALLE20|El último programa del ciclo de Guido Kaczka fue seguido por más de 430.000 televidentes, sólo en AMBA, según la medidora Ibope
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
