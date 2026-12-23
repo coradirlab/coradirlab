@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|19.1 C - Parcialmente nublado - Viento 16.4 km/h NO
-ACTUALIZADO|2026-12-22 22:54:46
+CLIMA|18.9 C - Parcialmente nublado - Viento 16.3 km/h NO
+ACTUALIZADO|2026-12-22 23:01:29
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Murió el emblemático actor Clint Eastwood a los 96 años
-DETALLE1|El emblemático actor de Unforgiven y Million Dollar Baby falleció este martes; en junio había anunciado su retiro del cine
+NOTICIA1|“La gracia del amor es abrazar también la imperfección del otro”, según el psicoanalista Gab...
+DETALLE1|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
 FUENTE1|La Nacion
-NOTICIA2|Allanan un local comercial en Avellaneda por el presunto intento de atentado contra YPF
-DETALLE2|El operativo se realiza en el marco de la investigación por el paquete bomba presuntamente dirigido a Horacio Marín; el establecimiento estaría vinculado con grupos anarquistas
+NOTICIA2|Estanislao Bachrach, biólogo molecular y divulgador de neurociencia, sobre la frustración: “...
+DETALLE2|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
 FUENTE2|La Nacion
-NOTICIA3|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que la economía seguirá su curso “d...
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|“Me picó el bicho”: Walter Samuel confirmó que quiere ser entrenador, luego de la salida de ...
+DETALLE3|El exayudante de Lionel Scaloni disfrutó del triunfo de Lazio sobre Inter en la definición de la Supercopa de Italia
 FUENTE3|La Nacion
-NOTICIA4|Diputados: el oficialismo sancionó un paquete de proyectos económicos y cinco tratados inter...
-DETALLE4|El Gobierno logró convertir en ley cambios en materia de cabotaje, un nuevo mercado de carbono y una iniciativa para combatir el juego ilegal; la sesión se levantó sin discutir un proyecto impulsado por la UCR
+NOTICIA4|Allanan un local comercial en Avellaneda por el presunto intento de atentado contra YPF
+DETALLE4|El operativo se realiza en el marco de la investigación por el paquete bomba presuntamente dirigido a Horacio Marín; el establecimiento estaría vinculado con grupos anarquistas
 FUENTE4|La Nacion
-NOTICIA5|Proescritores: poco antes de fin de año, se anunciaron a los beneficiaros de la convocatoria...
-DETALLE5|Fueron seleccionados Rodolfo Edwards, Gilberto Ramírez Santacruz, Adrián Darío Arévalo y Marcela Aguilar; reciben el subsidio autores mayores de 60 años que no cobran jubilación ni pensión, o cobran jubilación o pensión mínima
+NOTICIA5|Murió el emblemático actor Clint Eastwood a los 96 años
+DETALLE5|El emblemático actor de Unforgiven y Million Dollar Baby falleció este martes; en junio había anunciado su retiro del cine
 FUENTE5|La Nacion
-NOTICIA6|Horóscopo Piscis de hoy, 23 de diciembre de 2026: las predicciones para la salud, el amor y ...
-DETALLE6|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
-FUENTE6|Clarin
-NOTICIA7|Horóscopo Capricornio de hoy, 23 de diciembre de 2026: las predicciones para la salud, el am...
-DETALLE7|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
-FUENTE7|Clarin
-NOTICIA8|Horóscopo Acuario de hoy, 23 de diciembre de 2026: las predicciones para la salud, el amor y...
-DETALLE8|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
-FUENTE8|Clarin
-NOTICIA9|Horóscopo Escorpio de hoy, 23 de diciembre de 2026: las predicciones para la salud, el amor ...
-DETALLE9|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
+NOTICIA6|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que la economía seguirá su curso “d...
+DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE6|La Nacion
+NOTICIA7|Diputados: el oficialismo sancionó un paquete de proyectos económicos y cinco tratados inter...
+DETALLE7|El Gobierno logró convertir en ley cambios en materia de cabotaje, un nuevo mercado de carbono y una iniciativa para combatir el juego ilegal; la sesión se levantó sin discutir un proyecto impulsado por la UCR
+FUENTE7|La Nacion
+NOTICIA8|Proescritores: poco antes de fin de año, se anunciaron a los beneficiaros de la convocatoria...
+DETALLE8|Fueron seleccionados Rodolfo Edwards, Gilberto Ramírez Santacruz, Adrián Darío Arévalo y Marcela Aguilar; reciben el subsidio autores mayores de 60 años que no cobran jubilación ni pensión, o cobran jubilación o pensión mínima
+FUENTE8|La Nacion
+NOTICIA9|Horóscopo Piscis de hoy, 23 de diciembre de 2026: las predicciones para la salud, el amor y ...
+DETALLE9|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
 FUENTE9|Clarin
-NOTICIA10|Horóscopo Sagitario de hoy, 23 de diciembre de 2026: las predicciones para la salud, el amor...
-DETALLE10|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
+NOTICIA10|Horóscopo Capricornio de hoy, 23 de diciembre de 2026: las predicciones para la salud, el am...
+DETALLE10|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
 FUENTE10|Clarin
-NOTICIA11|Horóscopo Libra de hoy, 23 de diciembre de 2026: las predicciones para la salud, el amor y e...
-DETALLE11|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de septiembre y el 23 de octubre en este día de la semana.
+NOTICIA11|Horóscopo Acuario de hoy, 23 de diciembre de 2026: las predicciones para la salud, el amor y...
+DETALLE11|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
 FUENTE11|Clarin
-NOTICIA12|Horóscopo Virgo de hoy, 23 de diciembre de 2026: las predicciones para la salud, el amor y e...
-DETALLE12|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de agosto y el 23 de septiembre en este día de la semana.
+NOTICIA12|Horóscopo Escorpio de hoy, 23 de diciembre de 2026: las predicciones para la salud, el amor ...
+DETALLE12|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
 FUENTE12|Clarin
-NOTICIA13|Horóscopo Leo de hoy, 23 de diciembre de 2026: las predicciones para la salud, el amor y el ...
-DETALLE13|Enterate qué dice el horóscopo de hoy para los nacidos entre el 22 de julio y el 21 de agosto en este día de la semana.
+NOTICIA13|Horóscopo Sagitario de hoy, 23 de diciembre de 2026: las predicciones para la salud, el amor...
+DETALLE13|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
 FUENTE13|Clarin
-NOTICIA14|Horóscopo Géminis de hoy, 23 de diciembre de 2026: las predicciones para la salud, el amor y...
-DETALLE14|Enterate qué dice el horóscopo de hoy para los nacidos entre el 22 de mayo y el 21 de junio en este día de la semana.
+NOTICIA14|Horóscopo Libra de hoy, 23 de diciembre de 2026: las predicciones para la salud, el amor y e...
+DETALLE14|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de septiembre y el 23 de octubre en este día de la semana.
 FUENTE14|Clarin
-NOTICIA15|Horóscopo Cáncer de hoy, 23 de diciembre de 2026: las predicciones para la salud, el amor y ...
-DETALLE15|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de junio y el 23 de julio en este día de la semana.
+NOTICIA15|Horóscopo Virgo de hoy, 23 de diciembre de 2026: las predicciones para la salud, el amor y e...
+DETALLE15|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de agosto y el 23 de septiembre en este día de la semana.
 FUENTE15|Clarin
-NOTICIA16|“La suerte es donde confluyen la preparación y la oportunidad”: el pensamiento de Séneca que...
-DETALLE16|La experta analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
-FUENTE16|La Nacion
-NOTICIA17|Cadena nacional: el discurso completo de Javier Milei y el sentido de sus principales afirma...
-DETALLE17|El Presidente dio un discurso de tono electoral, en el que atribuyó a shocks externos y a los enemigos internos los resultados de un 2026 “difícil”
-FUENTE17|La Nacion
-NOTICIA18|Siete años de suspensión: una de las sanciones más duras en la historia para un tenista japonés
-DETALLE18|
-FUENTE18|La Nacion
-NOTICIA19|Milei agradeció a los argentinos por 18 meses “difíciles”, prometió crecimiento y un blindaj...
-DETALLE19|El Presidente habló 16 minutos flanqueado por su Gabinete desde el Salón Blanco; dijo que 2026 se vio afectado por dos “shocks”, que les achacó a la oposición y a la guerra en Medio Oriente
+NOTICIA16|Horóscopo Leo de hoy, 23 de diciembre de 2026: las predicciones para la salud, el amor y el ...
+DETALLE16|Enterate qué dice el horóscopo de hoy para los nacidos entre el 22 de julio y el 21 de agosto en este día de la semana.
+FUENTE16|Clarin
+NOTICIA17|Horóscopo Géminis de hoy, 23 de diciembre de 2026: las predicciones para la salud, el amor y...
+DETALLE17|Enterate qué dice el horóscopo de hoy para los nacidos entre el 22 de mayo y el 21 de junio en este día de la semana.
+FUENTE17|Clarin
+NOTICIA18|Horóscopo Cáncer de hoy, 23 de diciembre de 2026: las predicciones para la salud, el amor y ...
+DETALLE18|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de junio y el 23 de julio en este día de la semana.
+FUENTE18|Clarin
+NOTICIA19|“La suerte es donde confluyen la preparación y la oportunidad”: el pensamiento de Séneca que...
+DETALLE19|La experta analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
 FUENTE19|La Nacion
-NOTICIA20|El régimen de Kim Jong-un amenazó con atacar todo Japón si continúa ampliando sus capacidade...
-DETALLE20|Pyongyang calificó de “imprudentes” las decisiones de Tokio, que aprobó un aumento del presupuesto de Defensa, el despliegue de misiles de largo alcance y la posible incorporación de submarinos de propulsión nuclear
-FUENTE20|Infobae Mundo
+NOTICIA20|Cadena nacional: el discurso completo de Javier Milei y el sentido de sus principales afirma...
+DETALLE20|El Presidente dio un discurso de tono electoral, en el que atribuyó a shocks externos y a los enemigos internos los resultados de un 2026 “difícil”
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
