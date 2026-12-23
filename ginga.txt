@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24.9 C - Parcialmente nublado - Viento 17.8 km/h O
-ACTUALIZADO|2026-12-23 14:57:54
+CLIMA|24.9 C - Parcialmente nublado - Viento 18.9 km/h O
+ACTUALIZADO|2026-12-23 15:01:17
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La casa de casi US$4 millones que Tini Stoessel y Rodrigo De Paul tienen en Miami: ¿está cer...
-DETALLE1|La propiedad está ubicada en un exclusivo barrio residencial de Florida
+NOTICIA1|Guillermo Barros Schelotto fue presentado como nuevo entrenador de Racing
+DETALLE1|El Mellizo, que dirigió a Vélez la última temporada, brindó una conferencia de prensa acompañado por el presidente de la Academia, Diego Milito:
 FUENTE1|La Nacion
-NOTICIA2|El Gobierno francés adelantó las elecciones presidenciales de 2027
-DETALLE2|La primera ronda se celebrará el día 11 y el balotaje el 25, tras las objeciones partidarias al cronograma que situaba la definición un día después del 1 de Mayo
-FUENTE2|Infobae Mundo
-NOTICIA3|Guillermo Barros Schelotto fue presentado como nuevo entrenador de Racing
-DETALLE3|El Mellizo, que dirigió a Vélez la última temporada, brindó una conferencia de prensa acompañado por el presidente de la Academia, Diego Milito:
+NOTICIA2|Paquete bomba en YPF: quién es el detenido y qué se sabe del prófugo que armó el explosivo
+DETALLE2|El sospechoso fue apresado en un local de Avellaneda que funciona como “reducto anarquista”
+FUENTE2|La Nacion
+NOTICIA3|La casa de casi US$4 millones que Tini Stoessel y Rodrigo De Paul tienen en Miami: ¿está cer...
+DETALLE3|La propiedad está ubicada en un exclusivo barrio residencial de Florida
 FUENTE3|La Nacion
-NOTICIA4|“El enemigo de mi enemigo”: buscan virus en aguas servidas para frenar superbacterias y evit...
-DETALLE4|En Pittsburgh prueban terapia fágica experimental en prótesis articulares infectadas cuando ya fallan los antibióticos, en un país con casi 51.000 muertes anuales
-FUENTE4|La Nacion
-NOTICIA5|A qué hora es la superluna de este miércoles y desde dónde se verá
-DETALLE5|Conocé cuándo sucederá este último evento astronómico de 2026, en qué lugares del mundo será visible y cómo observarlo desde casa sin necesidad de utilizar un telescopio
+NOTICIA4|El Gobierno francés adelantó las elecciones presidenciales de 2027
+DETALLE4|La primera ronda se celebrará el día 11 y el balotaje el 25, tras las objeciones partidarias al cronograma que situaba la definición un día después del 1 de Mayo
+FUENTE4|Infobae Mundo
+NOTICIA5|“El enemigo de mi enemigo”: buscan virus en aguas servidas para frenar superbacterias y evit...
+DETALLE5|En Pittsburgh prueban terapia fágica experimental en prótesis articulares infectadas cuando ya fallan los antibióticos, en un país con casi 51.000 muertes anuales
 FUENTE5|La Nacion
-NOTICIA6|Google, en medio de una polémica tras admitir que el uso de IA en las búsquedas perjudica el...
-DETALLE6|En una publicación de su blog oficial, la firma indicó que hoy “muchísimas menos personas hacen clic para consultar la fuente” en una respuesta generada por IA; a las pocas horas, eliminó el posteo
+NOTICIA6|A qué hora es la superluna de este miércoles y desde dónde se verá
+DETALLE6|Conocé cuándo sucederá este último evento astronómico de 2026, en qué lugares del mundo será visible y cómo observarlo desde casa sin necesidad de utilizar un telescopio
 FUENTE6|La Nacion
-NOTICIA7|Qué significa tener un sueño agradable y cómo se manifiesta
-DETALLE7|En el ciclo del sueño, las personas suelen recrear escenas ficticias o verosímiles; qué significa cada escenario
+NOTICIA7|Google, en medio de una polémica tras admitir que el uso de IA en las búsquedas perjudica el...
+DETALLE7|En una publicación de su blog oficial, la firma indicó que hoy “muchísimas menos personas hacen clic para consultar la fuente” en una respuesta generada por IA; a las pocas horas, eliminó el posteo
 FUENTE7|La Nacion
-NOTICIA8|A qué hora es la entrevista de Javier Milei con Pedro Rosemblat hoy
-DETALLE8|El encuentro está pautado para la tarde; cómo se gestó la entrevista y cuál es la estrategia oficial por la que se concretará la charla
+NOTICIA8|Qué significa tener un sueño agradable y cómo se manifiesta
+DETALLE8|En el ciclo del sueño, las personas suelen recrear escenas ficticias o verosímiles; qué significa cada escenario
 FUENTE8|La Nacion
-NOTICIA9|Cómo saber si un celular es nuevo, reacondicionado o falsificado antes de comprarlo
-DETALLE9|Existen herramientas y verificaciones que permiten conocer el estado de un dispositivo y evitar posibles engaños; cuáles son los detalles que no hay que pasar por alto
+NOTICIA9|A qué hora es la entrevista de Javier Milei con Pedro Rosemblat hoy
+DETALLE9|El encuentro está pautado para la tarde; cómo se gestó la entrevista y cuál es la estrategia oficial por la que se concretará la charla
 FUENTE9|La Nacion
-NOTICIA10|Así es el “muro” de 120.000 millones de dólares para evitar corridas cambiarias en 2027
-DETALLE10|El mandatario ofreció un cálculo de fondos que contará el Gobierno el año que viene para un muro a prueba de desestabilizaciones cambiarias
+NOTICIA10|Cómo saber si un celular es nuevo, reacondicionado o falsificado antes de comprarlo
+DETALLE10|Existen herramientas y verificaciones que permiten conocer el estado de un dispositivo y evitar posibles engaños; cuáles son los detalles que no hay que pasar por alto
 FUENTE10|La Nacion
-NOTICIA11|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
-DETALLE11|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
+NOTICIA11|Así es el “muro” de 120.000 millones de dólares para evitar corridas cambiarias en 2027
+DETALLE11|El mandatario ofreció un cálculo de fondos que contará el Gobierno el año que viene para un muro a prueba de desestabilizaciones cambiarias
 FUENTE11|La Nacion
-NOTICIA12|Investigan una repentina desaparición de 199 ovejas
-DETALLE12|En la zona rural de Comallo, Río Negro, un productor denunció el faltante de su hacienda; hay un imputado por presunto abigeato
+NOTICIA12|Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mos...
+DETALLE12|La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial
 FUENTE12|La Nacion
-NOTICIA13|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE13|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1700 para la misma operación
+NOTICIA13|Investigan una repentina desaparición de 199 ovejas
+DETALLE13|En la zona rural de Comallo, Río Negro, un productor denunció el faltante de su hacienda; hay un imputado por presunto abigeato
 FUENTE13|La Nacion
-NOTICIA14|Roma: vandalizan estatuas romanas por más de 11 millones de euros
-DETALLE14|Un atacante de 24 años escaló el perímetro de la Villa Albani Torlonia y golpeó decenas de bustos imperiales, en un acto que ya desencadenó una evaluación psiquiátrica para el imputado
-FUENTE14|Infobae Mundo
-NOTICIA15|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimient...
-DETALLE15|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE15|La Nacion
-NOTICIA16|Bitcoin se disparó a US$48.000 después de que Anthropic evaluara su criptografía
-DETALLE16|La investigación parece haber aliviado la preocupación de los inversores por la posibilidad de que los avances tecnológicos comprometan la seguridad de bitcoin
+NOTICIA14|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE14|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1700 para la misma operación
+FUENTE14|La Nacion
+NOTICIA15|Roma: vandalizan estatuas romanas por más de 11 millones de euros
+DETALLE15|Un atacante de 24 años escaló el perímetro de la Villa Albani Torlonia y golpeó decenas de bustos imperiales, en un acto que ya desencadenó una evaluación psiquiátrica para el imputado
+FUENTE15|Infobae Mundo
+NOTICIA16|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimient...
+DETALLE16|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE16|La Nacion
-NOTICIA17|Sorteo del Gordo de Navidad 2026, EN VIVO: seguí los resultados de la lotería hoy
-DETALLE17|Desde las 21, la lotería provincial organiza este evento anual; cómo seguirlo y cuáles son los premios
+NOTICIA17|Bitcoin se disparó a US$48.000 después de que Anthropic evaluara su criptografía
+DETALLE17|La investigación parece haber aliviado la preocupación de los inversores por la posibilidad de que los avances tecnológicos comprometan la seguridad de bitcoin
 FUENTE17|La Nacion
-NOTICIA18|Las ventas de propiedades resisten: noviembre fue el cuarto mejor de los últimos 29 años
-DETALLE18|Las escrituras de compraventa de la ciudad de Buenos Aires mostraron un mercado dividido en dos: las hipotecas caen, pero la serie general se mantiene en buenos niveles
+NOTICIA18|Sorteo del Gordo de Navidad 2026, EN VIVO: seguí los resultados de la lotería hoy
+DETALLE18|Desde las 21, la lotería provincial organiza este evento anual; cómo seguirlo y cuáles son los premios
 FUENTE18|La Nacion
-NOTICIA19|Entrevista de Javier Milei y Pedro Rosemblat, EN VIVO: hora, temas y dónde verla
-DETALLE19|El Presidente se reunirá con el streamer por la tarde en la Casa Rosada; todos los detalles del encuentro
+NOTICIA19|Las ventas de propiedades resisten: noviembre fue el cuarto mejor de los últimos 29 años
+DETALLE19|Las escrituras de compraventa de la ciudad de Buenos Aires mostraron un mercado dividido en dos: las hipotecas caen, pero la serie general se mantiene en buenos niveles
 FUENTE19|La Nacion
-NOTICIA20|Navidad 2026 EN VIVO: a qué hora es “La noche de los shoppings” hoy y todo lo que hay que sa...
-DETALLE20|Habrá rebajas de hasta el 50% y centros comerciales abiertos hasta la madrugada; todos los detalles de las promociones y los locales adheridos; recomendaciones para los festejos, recetas, astrología y rituales
+NOTICIA20|Entrevista de Javier Milei y Pedro Rosemblat, EN VIVO: hora, temas y dónde verla
+DETALLE20|El Presidente se reunirá con el streamer por la tarde en la Casa Rosada; todos los detalles del encuentro
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
