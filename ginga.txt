@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|18.6 C - Parcialmente nublado - Viento 18.1 km/h NO
-ACTUALIZADO|2026-12-23 00:01:17
+CLIMA|18.4 C - Parcialmente nublado - Viento 18.8 km/h NO
+ACTUALIZADO|2026-12-23 00:29:59
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Gustavo Salinas: el hombre detrás de la mayor inversión automotriz argentina
-DETALLE1|
+NOTICIA1|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento”
+DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Allanan un local comercial en Avellaneda por los explosivos que encontraron en el edificio d...
-DETALLE2|El operativo se realiza en el marco de la investigación por el paquete bomba presuntamente dirigido a Horacio Marín; el establecimiento estaría vinculado con grupos anarquistas
-FUENTE2|La Nacion
-NOTICIA3|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que la economía seguirá su curso “d...
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|Un tornado devastó su ciudad y ella descubrió cuánto consuelo daba una colcha: años después,...
+DETALLE2|La historia de las Medella Quilters, un grupo que este mes entregó 18 colchas y otras 69 piezas para los pacientes de un centro de salud de Missouri.
+FUENTE2|Clarin
+NOTICIA3|Hace dos siglos, 46 alumnas inauguraron la primera escuela pública de niñas de Buenos Aires
+DETALLE3|Mariquita Sánchez, además de ser una activa figura femenina de la gesta revolucionaria de mayo de 1810, integró la trascendente Sociedad de Beneficencia, desde donde gestó la fundación y puesta en marcha del inaugural establecimiento educativo para infantas
 FUENTE3|La Nacion
-NOTICIA4|Murió el emblemático actor y director Clint Eastwood, a los 96 años
-DETALLE4|El protagonista de Los imperdonables y Million Dollar Baby falleció este martes; en junio había anunciado su retiro del cine
+NOTICIA4|El valor del mérito
+DETALLE4|La selección de buenos jueces es una obligación constitucional y no una concesión que la dirigencia tenga que hacerle a la sociedad
 FUENTE4|La Nacion
-NOTICIA5|Música, arte callejero y el desahogo como grito de gol tras el fallo en el juicio por la mue...
-DETALLE5|Más de 100 fanáticos palpitaron el veredicto a metros de la puerta principal de los tribunales de San Isidro
+NOTICIA5|El Presidente dijo que la economía seguirá su curso “desinflacionario”
+DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE5|La Nacion
-NOTICIA6|La gran final de Es mi sueño 2: quiénes son los ganadores de la segunda temporada
-DETALLE6|La última emisión de la competencia reunió a un total de ocho duplas participantes.La definición del certamen conducido por Guido Kaczka tuvo como escenario el Teatro Ópera.
-FUENTE6|Clarin
-NOTICIA7|El inicio de la campaña reeleccionista
-DETALLE7|Es la primera vez que el jefe del Estado acepta tan diáfanamente que el año que concluye no fue bueno para la economía ni para los argentinos
+NOTICIA6|Gracias don Luis
+DETALLE6|Se fue un humorista, es decir, se fue un artista
+FUENTE6|La Nacion
+NOTICIA7|Colombia, frente a una nueva escalada terrorista
+DETALLE7|
 FUENTE7|La Nacion
-NOTICIA8|Siete años de suspensión: una de las sanciones más duras en la historia para un tenista japonés
-DETALLE8|La ITIA anunció el castigo para un jugador por consumo de una sustancia prohibida y manipulación del control antidopaje
+NOTICIA8|Borges y España
+DETALLE8|A 40 años de su muerte, cabe recordar los lazos que unían al genial escritor con ese país, al que dedicó un poema
 FUENTE8|La Nacion
-NOTICIA9|“La gracia del amor es abrazar también la imperfección del otro”, según el psicoanalista Gab...
-DETALLE9|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
+NOTICIA9|Cartas de lectores: Prontitud y lentitud, calidad educativa, Migraciones
+DETALLE9|
 FUENTE9|La Nacion
-NOTICIA10|Estanislao Bachrach, biólogo molecular y divulgador de neurociencia, sobre la frustración: “...
-DETALLE10|En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
+NOTICIA10|La “ley hojarasca” y la protección del teatro
+DETALLE10|Al derogarse la ley 14.800, vigente desde 1959, no se ha tenido en cuenta que con ella se resguarda una actividad cultural que constituye uno de los fenómenos más asombrosos de la Argentina
 FUENTE10|La Nacion
-NOTICIA11|“Me picó el bicho”: Walter Samuel confirmó que quiere ser entrenador, luego de la salida de ...
-DETALLE11|El exayudante de Lionel Scaloni presenció el triunfo de Lazio sobre Inter en la definición de la Supercopa de Italia
+NOTICIA11|Ailén Peralta y Leonel Riviere se consagraron ganadores de Es mi sueño: cuánto rating midió ...
+DETALLE11|El último programa del ciclo de Guido Kaczka fue seguido por más de 430.000 televidentes, sólo en AMBA, según la medidora Ibope
 FUENTE11|La Nacion
-NOTICIA12|Murió Clint Eastwood, una leyenda de Hollywood: tenía 96 años
-DETALLE12|Lo confirmó un allegado de la familia este martes a la noche.Era ganador de cuatro premios Oscar y una gloria del cine mundial.
-FUENTE12|Clarin
-NOTICIA13|Intento de atentado en YPF: allanan en Avellaneda la casa de un sospechoso de haber plantado...
-DETALLE13|Agentes de la Policía de la Ciudad desplegaron un procedimiento en la sede de una organización anarquista en Hipólito Yrigoyen al 900.La medida judicial se dispuso tras el hallazgo del explosivo dirigido al presidente de la petrolera estatal y de otros dos paquetes similares.
+NOTICIA12|Verano en Brasil: advierten sobre un aumento de puntos no aptos para bañarse en el mar
+DETALLE12|El agua en mal estado puede generar brotes de enfermedades en temporada; expertos piden no generar alarma y brindan pautas de cuidado; los destinos más afectados
+FUENTE12|La Nacion
+NOTICIA13|¿A qué hora es la superluna del 23 de diciembre de 2026? Horarios por región y consejos para...
+DETALLE13|La superluna fría alcanza su pico el 23 de diciembre a las 20:28 ET (17:28 PT). Horarios por región y consejos para verla.
 FUENTE13|Clarin
-NOTICIA14|Horóscopo de hoy, miércoles 23 de diciembre: las predicciones para la salud, el amor y el di...
-DETALLE14|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
+NOTICIA14|“El pensamiento mágico de las Fiestas”
+DETALLE14|
 FUENTE14|Clarin
-NOTICIA15|Diputados: el oficialismo sancionó un paquete de proyectos económicos y cinco tratados inter...
-DETALLE15|El Gobierno logró convertir en ley cambios en materia de cabotaje, un nuevo mercado de carbono y una iniciativa para combatir el juego ilegal; la sesión se levantó sin discutir un proyecto impulsado por la UCR
+NOTICIA15|La agenda de la TV del miércoles: los partidos más destacados del Mundial 2026 y un recuerdo...
+DETALLE15|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
 FUENTE15|La Nacion
-NOTICIA16|Proescritores: poco antes de fin de año, se anunciaron a los beneficiaros de la convocatoria...
-DETALLE16|Fueron seleccionados Rodolfo Edwards, Gilberto Ramírez Santacruz, Adrián Darío Arévalo y Marcela Aguilar; reciben el subsidio autores mayores de 60 años que no cobran jubilación ni pensión, o cobran jubilación o pensión mínima
+NOTICIA16|Artistas y medios vs. IA
+DETALLE16|Los sistemas de inteligencia artificial se desarrollan mediante la absorción masiva de contenidos creados por otros o la vulneración de sus derechos personalísimos; eso nos obliga a pensar si el progreso justifica el uso de bienes ajenos sin consentimiento
 FUENTE16|La Nacion
-NOTICIA17|Horóscopo Piscis de hoy, 23 de diciembre de 2026: las predicciones para la salud, el amor y ...
-DETALLE17|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
+NOTICIA17|Uno por uno, los 4 premios Oscar que ganó Clint Eastwood: el guión que maduró una década y e...
+DETALLE17|El actor y director de cine consiguió su primera estatuilla en 1993, con más de 60 años y un western que atesoraba en sus manos.Repitió doce años más tarde. La familiar coincidencia.
 FUENTE17|Clarin
-NOTICIA18|Horóscopo Capricornio de hoy, 23 de diciembre de 2026: las predicciones para la salud, el am...
-DETALLE18|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
-FUENTE18|Clarin
-NOTICIA19|Horóscopo Acuario de hoy, 23 de diciembre de 2026: las predicciones para la salud, el amor y...
-DETALLE19|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
-FUENTE19|Clarin
-NOTICIA20|Horóscopo Escorpio de hoy, 23 de diciembre de 2026: las predicciones para la salud, el amor ...
-DETALLE20|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
-FUENTE20|Clarin
+NOTICIA18|Llegó a la Argentina un nuevo scooter de 398cc pensado para viajes de media distancia
+DETALLE18|Se trata del SR450X, un scooter adventure de 398 cc con motor bicilíndrico y transmisión automática; cuáles son sus características y cuánto cuesta
+FUENTE18|La Nacion
+NOTICIA19|Hay alerta roja, naranja y amarilla por tormentas y calor extremo para este miércoles 23 de ...
+DETALLE19|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires la máxima será de 30°C
+FUENTE19|La Nacion
+NOTICIA20|El híbrido enchufable más vendido de la Argentina obtuvo cinco estrellas en una prueba de se...
+DETALLE20|El BYD Atto 2 DM-i alcanzó la máxima calificación en las pruebas de Euro NCAP; también fue evaluado por su impacto ambiental
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
