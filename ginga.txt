@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.3 C - Nublado - Viento 30 km/h NO
-ACTUALIZADO|2026-12-23 03:06:47
+CLIMA|15.8 C - Mayormente despejado - Viento 29.2 km/h O
+ACTUALIZADO|2026-12-23 04:01:19
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Facundo Pereyra, gastroenterólogo: “El secreto para bajar de peso es el hábito y lograr que ...
-DETALLE1|El especialista en medicina funcional digestiva y creador de un método para dejar de pelear con el cuerpo aseguró a LA NACION que adelgazar no siempre es cuestión de voluntad ni de contar calorías; cómo detectar síntomas, desinflamarnos y mejorar el vínculo con lo que comemos
+NOTICIA1|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento”
+DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|“Gracias por ser mi sueño”. El momento más emotivo que protagonizó Xuxa durante uno de sus ú...
-DETALLE2|La Reina de los Bajitos compartió escenario con su hija Sasha, que está embarazada de seis meses
+NOTICIA2|El ICE envió una lista al IRS y obtuvo las direcciones de casi 47.000 personas, según revela...
+DETALLE2|El IRS entregó al ICE las direcciones de unas 47.000 personas en 2025. El GAO halló fallas en su resguardo y la Justicia bloqueó el sistema de cotejo.
 FUENTE2|La Nacion
-NOTICIA3|Gabriel Rolón y la monotonía en las parejas: “Nos acostumbramos y terminamos transitando en ...
-DETALLE3|En una entrevista exclusiva para LN+, el psicoanalista y escritor propuso una mirada cruda sobre el amor, la muerte y el cómo el deseo produce incomodidad
+NOTICIA3|Martín Quiroz, abogado de inmigración, sobre el nuevo requisito del Uscis: “Hay que manejar ...
+DETALLE3|Nuevo requisito del Uscis: el abogado Martín Quiroz explica qué deben saber los inmigrantes sobre sus redes sociales y los contenidos vinculados con ideologías políticas
 FUENTE3|La Nacion
-NOTICIA4|Tiene 27 años. Es la hija de dos grandes estrellas y deslumbró con sus looks durante la prom...
-DETALLE4|Se trata de Lily-Rose, la primogénita de Johnny Depp y de Vanessa Paradis y una de las it girls más seguidas de su generación
-FUENTE4|La Nacion
-NOTICIA5|Se fue a Italia tras un sueño y al regresar impactó a todos con una noticia inesperada: “Dec...
-DETALLE5|En Ostia descubrió la hospitalidad romana, en Finale Ligure halló la mejor experiencia, pero un destino inesperado aguardaba
+NOTICIA4|La Guardia Revolucionaria iraní amenazó con dar una respuesta “contundente” por el ataque mo...
+DETALLE4|El régimen iraní culpó a Estados Unidos por la ofensiva con drones del lunes que abatió a un comandante de la facción iraquí Kataeb Hezbollah, afín al cuerpo militar de la república islámica
+FUENTE4|Infobae Mundo
+NOTICIA5|La advertencia de la CBP para mexicanos que cruzan desde EE.UU. en diciembre 2026: “Exención...
+DETALLE5|La CBP emitió un comunicado con recomendaciones para las fiestas y pidió a los viajeros declarar todos los artículos adquiridos en el exterior, incluidos regalos y compras.
 FUENTE5|La Nacion
-NOTICIA6|Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento”
-DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE6|La Nacion
-NOTICIA7|Rusia inauguró una estatua en honor a las tropas del régimen norcoreano que luchan contra Uc...
-DETALLE7|La ceremonia contó con oficiales del Ejército de Pyongyang en la ciudad de Kursk. La obra presentó a un militar con fusil junto a la bandera de Corea del Norte y a otro efectivo ruso uniformado
-FUENTE7|Infobae Mundo
-NOTICIA8|Un exfutbolista reveló que mantuvo un romance con Victoria Villarruel: “Linda relación”
-DETALLE8|El exjugador de Argentinos Juniors habló de su vínculo con la vicepresidenta y recordó que fueron junto a un recital de Los Piojos
+NOTICIA6|María Ferrer, de Ibiza, cumplió 100 años y reveló el desayuno al que atribuye su longevidad:...
+DETALLE6|La anciana y su familia estiman que los productos que ha ingerido a lo largo de su vida la ayudaron a llegar hasta tan elevada edad.Un repaso por su historia.
+FUENTE6|Clarin
+NOTICIA7|Iris Mauss, psicóloga de la Universidad de Berkeley, sobre la obsesión por ser feliz: "Cuant...
+DETALLE7|La investigadora de la Universidad de California estudia cómo la búsqueda constante de la felicidad puede aumentar la soledad y por qué aceptar las emociones negativas favorece el bienestar.
+FUENTE7|Clarin
+NOTICIA8|“Gracias por ser mi sueño”. El momento más emotivo que protagonizó Xuxa durante uno de sus ú...
+DETALLE8|La Reina de los Bajitos compartió escenario con su hija Sasha, que está embarazada de seis meses
 FUENTE8|La Nacion
-NOTICIA9|La ciudad de California que busca prohibir operativos del ICE en propiedades municipales y a...
-DETALLE9|Nithya Raman propone ampliar la prohibición de operativos del ICE en Los Ángeles y más fondos para defensa legal. Qué rige hoy y qué falta definir.
+NOTICIA9|Facundo Pereyra, gastroenterólogo: “El secreto para bajar de peso es el hábito y lograr que ...
+DETALLE9|El especialista en medicina funcional digestiva y creador de un método para dejar de pelear con el cuerpo aseguró a LA NACION que adelgazar no siempre es cuestión de voluntad ni de contar calorías; cómo detectar síntomas, desinflamarnos y mejorar el vínculo con lo que comemos
 FUENTE9|La Nacion
-NOTICIA10|El IRS penalizará a quienes reclamen créditos erróneos en sus taxes: “Enviaremos un aviso o ...
-DETALLE10|Se calcula sobre lo reclamado en exceso y llega en un aviso o carta; desde julio de 2025 también rige para los impuestos sobre el empleo, y no solo los de renta
+NOTICIA10|Gabriel Rolón y la monotonía en las parejas: “Nos acostumbramos y terminamos transitando en ...
+DETALLE10|En una entrevista exclusiva para LN+, el psicoanalista y escritor propuso una mirada cruda sobre el amor, la muerte y el cómo el deseo produce incomodidad
 FUENTE10|La Nacion
-NOTICIA11|Matthew Broschard, neurocientífico del MIT, sobre cómo funciona nuestra atención: "Necesitam...
-DETALLE11|Una investigación del Instituto de Tecnología de Massachusetts identificó el papel de unas ondas cerebrales que podrían explicar cómo pasamos de un pensamiento a otro y qué ocurre cuando cometemos un error.
-FUENTE11|Clarin
-NOTICIA12|Judson Brewer, neurocientífico de la Universidad de Brown, sobre por qué la fuerza de la vol...
-DETALLE12|Un neurocientífico de la Universidad de Brown explica por qué las personas fracasan al intentar cambiar sus hábitos.
-FUENTE12|Clarin
-NOTICIA13|Cómo prevenir el deterioro cognitivo con una técnica al alcance de la mano, según Conrado Estol
-DETALLE13|En una entrevista para LA NACION, el neurólogo advirtió que los hábitos de vida inciden en la mitad de la salud genética; remarcó la importancia de la prevención temprana para evitar enfermedades crónicas
-FUENTE13|La Nacion
-NOTICIA14|Gildo Insfrán respondió al fallo de la Corte: “Condiciona el escenario electoral de 2027”
-DETALLE14|El gobernador de Formosa cuestionó la decisión judicial que le impide competir por un noveno mandato consecutivo en las elecciones de 2027
-FUENTE14|La Nacion
-NOTICIA15|Clint Eastwood, el último gran exponente de un Hollywood que ya no existe
-DETALLE15|Actor de presencia magnética y director de una obra extraordinaria, construyó un puente entre la narración clásica y la modernidad; detrás de su imagen de hombre duro, desarrolló una mirada cada vez más humanista y se permitió la posibilidad de dudar de sus certezas
-FUENTE15|La Nacion
-NOTICIA16|Antonio Abreu, peluquero y estilista español: "Si tu pelo está graso al siguiente día de lav...
-DETALLE16|El especialista explica que puede estar relacionado con el equilibrio del cuero cabelludo y no necesariamente con una falta de higiene.También advierte sobre los lavados demasiado frecuentes y recomienda adaptar la rutina a las necesidades de cada tipo de pelo.
-FUENTE16|Clarin
-NOTICIA17|Crece la tensión en Israel por las protestas contra el Gobierno de Eisenkot: hubo disturbios...
-DETALLE17|Las movilizaciones de este martes se realizaron ante los domicilios de Yair Golán y Tal Ohana, mientras medios locales informaron incidentes contra ciudadanos árabes en otras localidades israelíes del país
-FUENTE17|Infobae Mundo
-NOTICIA18|Una pareja compró una casa, decidió alquilarla por Airbnb y terminó enfrentada a siete de su...
-DETALLE18|Una pareja convirtió su segunda residencia en un alojamiento turístico. La disputa con la asociación de propietarios llegó a un tribunal de apelaciones y puso en debate las restricciones a los alquileres de corta duración.
-FUENTE18|Clarin
-NOTICIA19|Un agente en California es señalado de fraude por usar cámaras Flock y verificar placas de s...
-DETALLE19|Fue acusado de seis delitos graves de acceso informático y fraude por usar las cámaras Flock para buscar más de mil veces cuatro placas de vehículos que conducían su exesposa y su hija.
-FUENTE19|La Nacion
-NOTICIA20|Hollywood llora a Clint Eastwood: Schwarzenegger, Trump, Spielberg y distintas celebridades ...
-DETALLE20|El actor de Terminator recordó en las redes su adolescencia en Austria viendo sus westerns."Talento excepcional", "sabiduría serena", "generosidad de espíritu", los distintos elogios para recordar al ícono de la Industria del cine.
-FUENTE20|Clarin
+NOTICIA11|Tiene 27 años. Es la hija de dos grandes estrellas y deslumbró con sus looks durante la prom...
+DETALLE11|Se trata de Lily-Rose, la primogénita de Johnny Depp y de Vanessa Paradis y una de las it girls más seguidas de su generación
+FUENTE11|La Nacion
+NOTICIA12|Se fue a Italia tras un sueño y al regresar impactó a todos con una noticia inesperada: “Dec...
+DETALLE12|En Ostia descubrió la hospitalidad romana, en Finale Ligure halló la mejor experiencia, pero un destino inesperado aguardaba
+FUENTE12|La Nacion
+NOTICIA13|Es carpintero, compró un terreno por 27.000 dólares y construyó un negocio millonario para d...
+DETALLE13|El hombre convirtió su experiencia en un emprendimiento turístico. El proyecto le permitió abandonar su trabajo como contratista.
+FUENTE13|Clarin
+NOTICIA14|Palmira, de 89 años, nació en un hórreo asturiano y emigró a Argentina con 20: décadas despu...
+DETALLE14|La mujer creció en medio de las dificultades económicas que dejó la Guerra Civil española y cruzó el Atlántico en busca de nuevas oportunidades.Un creador de contenido la ayudó a recuperar parte de su historia familiar y a reencontrarse con sus raíces.
+FUENTE14|Clarin
+NOTICIA15|Ana, 26 años, prefiere viajar seis horas al día antes que alquilar una habitación en Madrid:...
+DETALLE15|Sale de casa a las cinco y media de la mañana y combina autobús y metro para llegar a su trabajo en Nuevos Ministerios.Compartir una vivienda con su pareja le resulta más rentable que pagar 420 euros por un cuarto.
+FUENTE15|Clarin
+NOTICIA16|Rusia inauguró una estatua en honor a las tropas del régimen norcoreano que luchan contra Uc...
+DETALLE16|La ceremonia contó con oficiales del Ejército de Pyongyang en la ciudad de Kursk. La obra presentó a un militar con fusil junto a la bandera de Corea del Norte y a otro efectivo ruso uniformado
+FUENTE16|Infobae Mundo
+NOTICIA17|Un exfutbolista reveló que mantuvo un romance con Victoria Villarruel: “Linda relación”
+DETALLE17|El exjugador de Argentinos Juniors habló de su vínculo con la vicepresidenta y recordó que fueron junto a un recital de Los Piojos
+FUENTE17|La Nacion
+NOTICIA18|La ciudad de California que busca prohibir operativos del ICE en propiedades municipales y a...
+DETALLE18|Nithya Raman propone ampliar la prohibición de operativos del ICE en Los Ángeles y más fondos para defensa legal. Qué rige hoy y qué falta definir.
+FUENTE18|La Nacion
+NOTICIA19|La aventura de Clint Eastwood como alcalde, el presidente que le robó una frase y el desopil...
+DETALLE19|El actor y director de cine era un reconocido republicano, aunque con particularidades. Se desmarcó de Trump y hasta apoyó a un demócrata en 2020.Las elecciones que ganó en su pueblo, la relación con Reagan y el costado político del astro, que murió este martes a los 96 años.
+FUENTE19|Clarin
+NOTICIA20|El IRS penalizará a quienes reclamen créditos erróneos en sus taxes: “Enviaremos un aviso o ...
+DETALLE20|Se calcula sobre lo reclamado en exceso y llega en un aviso o carta; desde julio de 2025 también rige para los impuestos sobre el empleo, y no solo los de renta
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
