@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.5 C - Parcialmente nublado - Viento 26.9 km/h O
-ACTUALIZADO|2026-12-24 02:25:18
+CLIMA|15 C - Parcialmente nublado - Viento 29.3 km/h O
+ACTUALIZADO|2026-12-24 03:01:20
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Cuba, en la mira de Trump. El régimen comunista se derrumba, pero Washington duda sobre la v...
+DETALLE1|Hay apagones , escasez de alimentos y un éxodo masivo, pero la vieja guardia resiste
 FUENTE1|La Nacion
-NOTICIA2|Alerta de inundaciones de Nueva York a Florida: avanza una ráfaga de aire frío y se espera n...
-DETALLE2|Alerta de inundaciones por la tormenta de Navidad: hasta 15 cm de lluvia del Sureste a Nueva Inglaterra, ventiscas en el Medio Oeste y tornado en Texas.
+NOTICIA2|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Roberto Burle Marx: el paisajista brasileño que revolucionó el diseño de jardines
-DETALLE3|Con curvas, colores vibrantes y especies tropicales, el paisajista trasladó la libertad de la pintura moderna a jardines, plazas y parques que hoy forman parte de su extraordinario legado
+NOTICIA3|Las leyes firmadas por Greg Abbott en Texas que entrarán en vigor durante la gestión de Gina...
+DETALLE3|Qué leyes de Texas firmadas por Abbott entran en vigor desde 2027 con Hinojosa: fondo de agua, el Álamo, seguro costero, pozos y moneda de oro y plata.
 FUENTE3|La Nacion
-NOTICIA4|Taiwán advirtió sobre el “hostigamiento” del Ejército chino por los reiterados ejercicios mi...
-DETALLE4|El Ministerio de Defensa taiwanés reportó que China realizó más de 30 salidas aéreas durante dos operaciones y detectó cazas, aviones de reconocimiento electrónico y alerta temprana, además de vehículos aéreos no tripulados
-FUENTE4|Infobae Mundo
-NOTICIA5|La familia de Areco que hace el mejor alfajor del mundo y les dijo que no a inversores y fra...
-DETALLE5|Es una de las marcas más reconocibles del turismo bonaerense y en 2025 una guía internacional la puso primera en el mundo. Le ofrecieron inversiones y franquicias. Pero la familia Gabba hizo otra cuenta.
+NOTICIA4|Alerta de inundaciones de Nueva York a Florida: avanza una ráfaga de aire frío y se espera n...
+DETALLE4|Alerta de inundaciones por la tormenta de Navidad: hasta 15 cm de lluvia del Sureste a Nueva Inglaterra, ventiscas en el Medio Oeste y tornado en Texas.
+FUENTE4|La Nacion
+NOTICIA5|Roberto Burle Marx: el paisajista brasileño que revolucionó el diseño de jardines
+DETALLE5|Con curvas, colores vibrantes y especies tropicales, el paisajista trasladó la libertad de la pintura moderna a jardines, plazas y parques que hoy forman parte de su extraordinario legado
 FUENTE5|La Nacion
-NOTICIA6|La agenda de la TV del jueves: el programa de Lavecchia y los especiales de los Mundiales
-DETALLE6|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
-FUENTE6|La Nacion
-NOTICIA7|Crédito fiscal para becas: quién puede aprovechar el beneficio federal de hasta 1.700 dólare...
-DETALLE7|El dinero será utilizado para cubrir gastos relacionados con la educación.El monto puede duplicarse en el caso de las declaraciones conjuntas.
-FUENTE7|Clarin
-NOTICIA8|Fin al poder feudal de Insfrán
-DETALLE8|Por unanimidad, la Corte frenó la nueva intentona del gobernador formoseño de quedar habilitado para perpetuarse en el cargo
+NOTICIA6|Taiwán advirtió sobre el “hostigamiento” del Ejército chino por los reiterados ejercicios mi...
+DETALLE6|El Ministerio de Defensa taiwanés reportó que China realizó más de 30 salidas aéreas durante dos operaciones y detectó cazas, aviones de reconocimiento electrónico y alerta temprana, además de vehículos aéreos no tripulados
+FUENTE6|Infobae Mundo
+NOTICIA7|La familia de Areco que hace el mejor alfajor del mundo y les dijo que no a inversores y fra...
+DETALLE7|Es una de las marcas más reconocibles del turismo bonaerense y en 2025 una guía internacional la puso primera en el mundo. Le ofrecieron inversiones y franquicias. Pero la familia Gabba hizo otra cuenta.
+FUENTE7|La Nacion
+NOTICIA8|La agenda de la TV del jueves: el programa de Lavecchia y los especiales de los Mundiales
+DETALLE8|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
 FUENTE8|La Nacion
-NOTICIA9|Milei, ¿corre una carrera de corta distancia o una maratón por la reelección?
-DETALLE9|El Presidente ya apunta a un segundo mandato y sin saber aún a quién enfrentará, pero con el temor de una economía que se demora en dar buenas noticias para todos. La mejor noticia para él es poder evitar una competencia larga y desgastante
-FUENTE9|La Nacion
-NOTICIA10|Cartas de lectores: ¡Se dieron cuenta!, Chernobyl tecnológico, generosidad
-DETALLE10|
+NOTICIA9|Crédito fiscal para becas: quién puede aprovechar el beneficio federal de hasta 1.700 dólare...
+DETALLE9|El dinero será utilizado para cubrir gastos relacionados con la educación.El monto puede duplicarse en el caso de las declaraciones conjuntas.
+FUENTE9|Clarin
+NOTICIA10|Fin al poder feudal de Insfrán
+DETALLE10|Por unanimidad, la Corte frenó la nueva intentona del gobernador formoseño de quedar habilitado para perpetuarse en el cargo
 FUENTE10|La Nacion
-NOTICIA11|Navidad es compartir
-DETALLE11|
+NOTICIA11|Milei, ¿corre una carrera de corta distancia o una maratón por la reelección?
+DETALLE11|El Presidente ya apunta a un segundo mandato y sin saber aún a quién enfrentará, pero con el temor de una economía que se demora en dar buenas noticias para todos. La mejor noticia para él es poder evitar una competencia larga y desgastante
 FUENTE11|La Nacion
-NOTICIA12|Diciembre, fiestas y excesos: cuándo una noche de festejo puede terminar en una causa penal
+NOTICIA12|Cartas de lectores: ¡Se dieron cuenta!, Chernobyl tecnológico, generosidad
 DETALLE12|
 FUENTE12|La Nacion
-NOTICIA13|La izquierda contra el muro
-DETALLE13|Sería mejor para todos que, en vez de gobernar con Vox, el PP gobernara con la abstención del PSOE en el Congreso
+NOTICIA13|Navidad es compartir
+DETALLE13|
 FUENTE13|La Nacion
-NOTICIA14|Regalos con sorpresa
+NOTICIA14|Diciembre, fiestas y excesos: cuándo una noche de festejo puede terminar en una causa penal
 DETALLE14|
 FUENTE14|La Nacion
-NOTICIA15|Pizzas, medialunas y sándwiches: las 1001 caras del vitel toné
-DETALLE15|Cortes y modos de preparación innovadores para esta receta tradicional
+NOTICIA15|La izquierda contra el muro
+DETALLE15|Sería mejor para todos que, en vez de gobernar con Vox, el PP gobernara con la abstención del PSOE en el Congreso
 FUENTE15|La Nacion
-NOTICIA16|“Prefiero el pesebre, me recuerda a mi familia y renace la esperanza”
+NOTICIA16|Regalos con sorpresa
 DETALLE16|
-FUENTE16|Clarin
-NOTICIA17|Hay alerta roja y naranja por tormentas y calor extremo para este jueves 24 de diciembre: la...
-DETALLE17|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires la máxima será de 30 grados
+FUENTE16|La Nacion
+NOTICIA17|Pizzas, medialunas y sándwiches: las 1001 caras del vitel toné
+DETALLE17|Cortes y modos de preparación innovadores para esta receta tradicional
 FUENTE17|La Nacion
-NOTICIA18|El Big Bang y todo lo demás
-DETALLE18|La posibilidad de que existan otras formas de vida inteligente en el universo y cómo su existencia podría relacionarse con la fe cristiana
-FUENTE18|La Nacion
-NOTICIA19|Los secretos de la leña. Consejos de grandes parrilleros para darle más y mejor sabor al asado
-DETALLE19|Del quebracho al cerezo, pasando por el espinillo y el ñandubay, cada madera aporta aromas y sabores diferentes a la carne
+NOTICIA18|“Prefiero el pesebre, me recuerda a mi familia y renace la esperanza”
+DETALLE18|
+FUENTE18|Clarin
+NOTICIA19|El Big Bang y todo lo demás
+DETALLE19|La posibilidad de que existan otras formas de vida inteligente en el universo y cómo su existencia podría relacionarse con la fe cristiana
 FUENTE19|La Nacion
-NOTICIA20|“Ahora puedo ser feliz”: tiene 13 años y esta será su primera Navidad en familia
-DETALLE20|Camila vivió tres años en un hogar de niños a la espera de encontrar un papá y una mamá; hoy, sus padres adoptivos, Lucía y Agustín, cuentan cómo sus historias se encontraron
+NOTICIA20|Hay alerta roja y naranja por tormentas y calor extremo para este jueves 24 de diciembre: la...
+DETALLE20|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires la máxima será de 30 grados
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
