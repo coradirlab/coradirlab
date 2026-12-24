@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|20.2 C - Mayormente despejado - Viento 32 km/h O
-ACTUALIZADO|2026-12-24 11:01:20
+CLIMA|20.5 C - Mayormente despejado - Viento 32.2 km/h O
+ACTUALIZADO|2026-12-24 11:26:12
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Qué enseña El Principito sobre el manejo de las emociones
-DETALLE1|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA1|Santa Claus tracker, en vivo: recorrido y llegada de Papá Noel a EE.UU. esta Navidad 2026
+DETALLE1|La tradición de monitorear la ruta de San Nicolás suma más de seis décadas y conecta a millones de personas en Nochebuena.
 FUENTE1|La Nacion
-NOTICIA2|Pilar Sordo describe el diálogo interno como una vía para fortalecer la estabilidad emociona...
-DETALLE2|La especialista analizó en una entrevista con LA NACION la transformación de la conducta humana frente a las experiencias de vida y el poder del lenguaje
+NOTICIA2|Por dónde está Papá Noel EN VIVO: horarios, cuándo llega y el camino en Nochebuena según San...
+DETALLE2|La iniciativa comenzó en 2004 y acaparó la atención de grandes y chicos; seguí en directo su recorrido
 FUENTE2|La Nacion
-NOTICIA3|EE.UU. y China extienden su tregua comercial hasta julio pese a las tensiones por los chips ...
-DETALLE3|La prórroga busca evitar una nueva escalada arancelaria entre las dos mayores economías del mundo, pero la legislación impulsada en Washington para restringir el acceso de Pekín a semiconductores avanzados amenaza con reavivar el conflicto
+NOTICIA3|Contratos de hasta cinco años para menores de 18: cómo impactará la reforma de la FIFA en el...
+DETALLE3|Desde 2027, los clubes tendrán una nueva herramienta para blindar a sus promesas; las ventajas y los riesgos de la nueva normativa
 FUENTE3|La Nacion
-NOTICIA4|“El pico va a ser en diciembre”: Inti Bonomo, experto en Ciencias Ambientales, sobre el impa...
-DETALLE4|El licenciado analizó en LN+ el avance del fenómeno en el último trimestre del año; anticipó que sus efectos se prolongarían durante los primeros meses de 2027
+NOTICIA4|Murió Georgina Melatini, atleta paraolímpica de surf adaptado: tenía 27 años
+DETALLE4|La joven había nacido con mielomeningocele, una forma de espina bífida que afecta la columna vertebral; representó a la Argentina en diversas competencias con las que logró títulos sudamericanos y latinoamericanos
 FUENTE4|La Nacion
-NOTICIA5|Tiene 40 años, es argentino y vive a 21 grados bajo cero en la tierra de Papá Noel"
-DETALLE5|Nahuel Ríos reside en el Ártico finlandés, donde enfrenta a diario la noche polar y temperaturas extremas; cómo es su experiencia de dormir en una casa rodante y viajar por las calles cubiertas de hielo para llegar a destino
-FUENTE5|La Nacion
-NOTICIA6|Síndrome del Grinch: estos son los síntomas más comunes de quienes rechazan la Navidad
-DETALLE6|La psicóloga Beatriz Goldberg analizó en LN+ las causas detrás del malestar emocional y el rechazo a los festejos de fin de año; propuso herramientas para enfrentar esa melancolía
+NOTICIA5|Incendió el auto con su esposa con Alzheimer y su perro adentro, pero se arrepintió y los re...
+DETALLE5|El acusado, de 67 años, declaró que ya no podía sobrellevar la situación. Permanece detenido en Lieja y será juzgado por tentativa de homicidio. Qué revelan los datos sobre quienes asisten a enfermos de demencia
+FUENTE5|Infobae Mundo
+NOTICIA6|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
+DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|¿A qué hora se estrena la serie de Harry Potter?
-DETALLE7|La producción de HBO Max tendrá ocho capítulos; cuándo se podrá ver en la Argentina y a partir de qué horario
+NOTICIA7|Envejecimiento activo, según Conrado Estol: por dónde empezar a moverse y qué beneficios tie...
+DETALLE7|En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable
 FUENTE7|La Nacion
-NOTICIA8|Fue un fracaso absoluto y 30 años después se convirtió en un éxito arrasador por un olvido: ...
-DETALLE8|En 1946, “Qué bello es vivir” se estrenó en los cines para levantar el ánimo de posguerra pero casi destruyó la incipiente carrera de Frank Capra; cómo resurgió de sus cenizas
+NOTICIA8|Tras el cortocircuito por el índice de pobreza de la UCA, la Iglesia le envió un saludo de N...
+DETALLE8|A través de una carta, la Comisión Episcopal Argentina recordó el llamado a la concertación que hizo el papa León XIV durante su visita al país; finalmente, no hubo audiencia con el Presidente
 FUENTE8|La Nacion
-NOTICIA9|Darío Sztajnszrajber explicó en detalle para qué sirve la filosofía hoy
-DETALLE9|En diálogo con LA NACION, el especialista analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
+NOTICIA9|“Una vista majestuosa”: la emoción de Reid Wiseman al observar la Tierra desde el espacio
+DETALLE9|Se trató de un mensaje mientras realizaban la misión, antes de que la tripulación pierda la conexión con el planeta durante 40 minutos
 FUENTE9|La Nacion
-NOTICIA10|Por dónde está Papá Noel EN VIVO: horarios, cuándo llega y el camino en Nochebuena según San...
-DETALLE10|La iniciativa comenzó en 2004 y acaparó la atención de grandes y chicos; seguí en directo su recorrido
+NOTICIA10|Ángel de Brito no se queda en LAM: qué pasará con el futuro del programa y cuáles son los pl...
+DETALLE10|
 FUENTE10|La Nacion
-NOTICIA11|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE11|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
+NOTICIA11|A qué hora llegan las lluvias fuertes a Buenos Aires, según el SMN
+DETALLE11|La primera mitad de la jornada del jueves tendría precipitaciones aisladas; la Nochebuena se presenta con cielo parcialmente nublado y hasta 26 °C
 FUENTE11|La Nacion
-NOTICIA12|Estanislao Bachrach, experto en neurociencia: “El camino del descubrimiento no llega solo”
-DETALLE12|En diálogo con LA NACION, reflexionó sobre los desafíos actuales que plantea el autoconocimiento en la búsqueda del bienestar y la plenitud
+NOTICIA12|Gabriel Rolón: por qué muchas veces creemos decidir, pero seguimos mandatos ajenos
+DETALLE12|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
 FUENTE12|La Nacion
-NOTICIA13|Las mejores 200 frases para desear Feliz Navidad por WhatsApp e Instagram
-DETALLE13|Stories, publicaciones, memes o mensajes por aplicación son algunos de los formatos disponibles para saludar a los seres queridos durante las Fiestas
+NOTICIA13|La frase de Platón sobre la búsqueda de la verdad y los límites del conocimiento
+DETALLE13|En una entrevista exlusiva para LA NACION, el filósofo argentino Darío Sztajnszrajber profundizó en la definición de la filosofía y en el concepto de “sentirse realizado”
 FUENTE13|La Nacion
-NOTICIA14|Horóscopo: ¿qué dice tu ascendente para hoy y el fin de semana del 25 de diciembre?
-DETALLE14|Los signos transitan una temporada que trae energía de determinación y concreción, por lo que es buena oportunidad para cerrar escenas
+NOTICIA14|Cómo prevenir el deterioro cognitivo con una técnica al alcance de la mano, según Conrado Estol
+DETALLE14|En una entrevista para LA NACION, el neurólogo advirtió que los hábitos de vida inciden en la mitad de la salud genética; remarcó la importancia de la prevención temprana para evitar enfermedades crónicas
 FUENTE14|La Nacion
-NOTICIA15|Sarakiniko, la playa de Grecia donde la erosión volcánica dibujó un paisaje lunar
-DETALLE15|En la isla de Milos, formaciones blancas de piedra pómez y el mar Egeo conforman uno de los relieves más singulares del Mediterráneo
-FUENTE15|Infobae Mundo
-NOTICIA16|MasterChef Celebrity: de la “trampa” de Martita Fort al error de Germán Martitegui que perju...
-DETALLE16|En la noche de última chance, los participantes debieron preparar una carrot cake, pero pocos lograron convencer a los miembros del jurado
+NOTICIA15|Gabriel Rolón y la monotonía en las parejas: “Nos acostumbramos y terminamos transitando en ...
+DETALLE15|En una entrevista exclusiva para LN+, el psicoanalista y escritor propuso una mirada cruda sobre el amor, la muerte y el cómo el deseo produce incomodidad
+FUENTE15|La Nacion
+NOTICIA16|Cinco lugares del mundo donde la gente vive más y por qué, según un cardiólogo
+DETALLE16|Jorge Tartaglione, médico, explicó en LN+ cómo llegar a una vejez saludable; profundizó en la importancia de mantener la mente positiva y acerca de cómo impacta el entorno
 FUENTE16|La Nacion
-NOTICIA17|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
-DETALLE17|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA17|Pichetto presentó un proyecto para prohibir los autos chinos en la Argentina y se cruzó con ...
+DETALLE17|El diputado pretende prohibir el ingreso de vehículos de ese origen por los próximos diez años, una medida similar a la aprobada por el Congreso de Estados Unidos hace poco; la respuesta del sector
 FUENTE17|La Nacion
-NOTICIA18|La entrevista completa de Milei con Pedro Rosemblat: más de dos horas de cruces, definicione...
-DETALLE18|El Presidente dialogó con el streamer en Balcarce 50; los momentos destacados del encuentro y qué dijo el comunicador luego del reportaje
+NOTICIA18|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE18|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
 FUENTE18|La Nacion
-NOTICIA19|Alerta invernal en Navidad: a cuánto llegarán las temperaturas y dónde caerá nieve en EE.UU....
-DETALLE19|Alerta invernal en EE.UU. para Navidad: el NWS anticipa nieve, bajas temperaturas y riesgo de tormentas severas. Conoce las zonas afectadas y el pronóstico
+NOTICIA19|La cultura bajo la mira: lo que Ucrania defiende junto con su territorio
+DETALLE19|Desde la invasión en febrero de 2022 Rusia se ha empeñado en destruir la memoria y la experiencia cultural ucranianas, desde edificios y monumentos hasta millones de libros literarios y escolares; la resiliencia y la cooperación como respuesta
 FUENTE19|La Nacion
-NOTICIA20|El primer dicinodonte de Japón desafía lo que se sabe sobre la fauna terrestre de Asia Orien...
-DETALLE20|Su presencia en territorio japonés implica que existió una conexión terrestre con el continente asiático hace millones de años, algo que hasta ahora carecía de respaldo en el registro fósil de la región
-FUENTE20|Infobae Mundo
+NOTICIA20|Asado o vitel toné: cuánto cuesta por persona la comida de Navidad
+DETALLE20|Un relevamiento de Equilibra estimó el costo de los platos típicos y de las bebidas; en términos reales, todos los rubros están entre 5% y 6% más baratos que en 2025
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
