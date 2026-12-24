@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|16 C - Parcialmente nublado - Viento 26.7 km/h O
-ACTUALIZADO|2026-12-24 08:01:17
+ACTUALIZADO|2026-12-24 08:04:40
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Los rebeldes hutíes reivindicaron cuatro ataques contra instalaciones energéticas en Arabia ...
-DETALLE1|Los insurgentes yemeníes dijeron actuar en represalia por las "brutales masacres" del reino saudí contra su pueblo. La coalición liderada por Riad aseguró haber interceptado un misil balístico y cuatro drones
-FUENTE1|Infobae Mundo
-NOTICIA2|Rusia y Ucrania realizaron un canje de cuerpos de militares caídos en combate en medio de la...
-DETALLE2|El intercambio, supervisado en la frontera bielorrusa, se concretó durante la primera jornada del alto el fuego promovido por Donald Trump, quien lo celebró como “un paso adelante hacia la paz”
-FUENTE2|Infobae Mundo
+NOTICIA1|Viajes a la Costa: las multas en la ruta superan los $2 millones
+DETALLE1|Los montos se actualizarán nuevamente en enero, de cara a las vacaciones, cuando el valor de referencia varíe
+FUENTE1|La Nacion
+NOTICIA2|Las cuatro tradiciones navideñas más insólitas del mundo
+DETALLE2|Desde el pollo frito en Japón hasta el temido Krampus en Austria
+FUENTE2|La Nacion
 NOTICIA3|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
 DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Investigadores prueban por primera vez que los neandertales usaban ocre rojo para trabajar p...
-DETALLE4|Tres piezas fabricadas con costillas de caballo, recuperadas en 1952 en Alemania, resuelven un debate que duró décadas sobre el rol práctico de este pigmento mineral en la prehistoria
-FUENTE4|Infobae Mundo
-NOTICIA5|Hay alerta roja y naranja por tormentas y calor extremo para este jueves 24 de diciembre: la...
-DETALLE5|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires la máxima será de 30 grados
-FUENTE5|La Nacion
-NOTICIA6|Ucrania y los líderes de Europa pidieron a Rusia que prorrogue la tregua, mientras se mantie...
-DETALLE6|La pausa comenzó después de un bombardeo ruso que se prolongó durante casi 24 horas y dejó más de una docena de muertos, además de daños en edificios residenciales e incendios en la sede de la Cruz Roja Internacional en Kiev
+NOTICIA4|Automovilismo: murió Ricardo Degoumois, expiloto de TC Pista, a los 27 años
+DETALLE4|El joven fue encontrado sin vida en su domicilio de la provincia de Santa Fe; había comenzado su carrera automovilística cuando era un niño y ahora se dedicaba a la abogacía
+FUENTE4|La Nacion
+NOTICIA5|Los rebeldes hutíes reivindicaron cuatro ataques contra instalaciones energéticas en Arabia ...
+DETALLE5|Los insurgentes yemeníes dijeron actuar en represalia por las "brutales masacres" del reino saudí contra su pueblo. La coalición liderada por Riad aseguró haber interceptado un misil balístico y cuatro drones
+FUENTE5|Infobae Mundo
+NOTICIA6|Rusia y Ucrania realizaron un canje de cuerpos de militares caídos en combate en medio de la...
+DETALLE6|El intercambio, supervisado en la frontera bielorrusa, se concretó durante la primera jornada del alto el fuego promovido por Donald Trump, quien lo celebró como “un paso adelante hacia la paz”
 FUENTE6|Infobae Mundo
-NOTICIA7|Un austriaco recibió una multa de 150 euros porque su despertador sonaba demasiado fuerte: “...
-DETALLE7|Christoph Bacher vive en Saalfelden, cerca de Salzburgo, y debe levantarse a las 5 de la mañana para trabajar. La alarma se escuchaba en toda la escalera del edificio y los vecinos llamaron a la policía
+NOTICIA7|Investigadores prueban por primera vez que los neandertales usaban ocre rojo para trabajar p...
+DETALLE7|Tres piezas fabricadas con costillas de caballo, recuperadas en 1952 en Alemania, resuelven un debate que duró décadas sobre el rol práctico de este pigmento mineral en la prehistoria
 FUENTE7|Infobae Mundo
-NOTICIA8|La ley que ya se aplica en Texas y cambia los taxes para los dueños de casas en la frontera ...
-DETALLE8|La HB 247 exime del impuesto a la propiedad el valor que suma un muro, una cerca u otra infraestructura fronteriza a terrenos en condados limítrofes con México.
+NOTICIA8|Hay alerta roja y naranja por tormentas y calor extremo para este jueves 24 de diciembre: la...
+DETALLE8|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires la máxima será de 30 grados
 FUENTE8|La Nacion
-NOTICIA9|Navidad 2026: cuánto se cobra por trabajar el 25 de diciembre
-DETALLE9|Cómo se calcula el monto a cobrar quienes trabajen en Navidad, de acuerdo con la Ley de Contrato de Trabajo. Los empleados mensualizados y quienes cobran por hora tienen distintas formas de liquidación.
-FUENTE9|Clarin
-NOTICIA10|Pronóstico: el 2027 llegará con lluvias superiores a los 100 milímetros en algunas regiones ...
-DETALLE10|La Bolsa de Cereales de Buenos Aires dio a conocer un pronóstico hasta el 6 de enero próximo
-FUENTE10|La Nacion
-NOTICIA11|Tarjeta de “Feliz Navidad” para enviar hoy, jueves 24 de diciembre
-DETALLE11|Con la Nochebuena, surge la pregunta de dónde conseguir una imagen que represente los deseos de amor, paz y familia
+NOTICIA9|Ucrania y los líderes de Europa pidieron a Rusia que prorrogue la tregua, mientras se mantie...
+DETALLE9|La pausa comenzó después de un bombardeo ruso que se prolongó durante casi 24 horas y dejó más de una docena de muertos, además de daños en edificios residenciales e incendios en la sede de la Cruz Roja Internacional en Kiev
+FUENTE9|Infobae Mundo
+NOTICIA10|Un austriaco recibió una multa de 150 euros porque su despertador sonaba demasiado fuerte: “...
+DETALLE10|Christoph Bacher vive en Saalfelden, cerca de Salzburgo, y debe levantarse a las 5 de la mañana para trabajar. La alarma se escuchaba en toda la escalera del edificio y los vecinos llamaron a la policía
+FUENTE10|Infobae Mundo
+NOTICIA11|La ley que ya se aplica en Texas y cambia los taxes para los dueños de casas en la frontera ...
+DETALLE11|La HB 247 exime del impuesto a la propiedad el valor que suma un muro, una cerca u otra infraestructura fronteriza a terrenos en condados limítrofes con México.
 FUENTE11|La Nacion
-NOTICIA12|Navidad: cómo funcionan los servicios de transporte, bancos y supermercados el 24 y 25 de di...
-DETALLE12|Las actividades comerciales y los diferentes servicios públicos tienen algunas modificaciones o restricciones, según el día
-FUENTE12|La Nacion
-NOTICIA13|Cambian los beneficios para los trabajadores de Amazon a partir del 1° de enero de 2027
-DETALLE13|Conoce cómo Amazon ampliará la cobertura médica desde enero de 2027, cuánto pagará por hora y qué beneficios ofrecerá a sus empleados de temporada.
+NOTICIA12|Navidad 2026: cuánto se cobra por trabajar el 25 de diciembre
+DETALLE12|Cómo se calcula el monto a cobrar quienes trabajen en Navidad, de acuerdo con la Ley de Contrato de Trabajo. Los empleados mensualizados y quienes cobran por hora tienen distintas formas de liquidación.
+FUENTE12|Clarin
+NOTICIA13|Pronóstico: el 2027 llegará con lluvias superiores a los 100 milímetros en algunas regiones ...
+DETALLE13|La Bolsa de Cereales de Buenos Aires dio a conocer un pronóstico hasta el 6 de enero próximo
 FUENTE13|La Nacion
-NOTICIA14|Grieta, batalla cultural y lenguaje violento: cómo Juan Manuel de Rosas construyó su poder, ...
-DETALLE14|Personaje de enorme riqueza, Juan Manuel de Rosas es el protagonista de esta retrato del siglo XIX magistralmente abordado por la historiadora Marcela Ternavasio.
-FUENTE14|Clarin
-NOTICIA15|Lao-Tsé, filósofo chino, sobre la fortaleza interior: "Quien conoce a los demás es sabio; qu...
-DETALLE15|El capítulo 33 del Dao De Jing plantea que comprender a los demás es una forma de sabiduría, pero que el verdadero conocimiento comienza al mirar hacia el interior. También propone una reflexión sobre el poder, la satisfacción personal y la perseverancia.
-FUENTE15|Clarin
-NOTICIA16|El escándalo de Madeleine Smith: un romance prohibido, cartas de amor comprometedoras y un j...
-DETALLE16|Madeleine Smith fue chantajeada por su amante tras comprometerse con otro hombre. La muerte de él por envenenamiento desató un escandaloso juicio en la Escocia victoriana.
-FUENTE16|Clarin
-NOTICIA17|Comenzaron a criar gallinas ante el aumento del precio de los huevos y encontraron una nueva...
-DETALLE17|Lo que nació como un gesto familiar se convirtió en Las Tres Flores, un pequeño negocio en el condado de Santa Bárbara que produce hasta 85 huevos diarios.
+NOTICIA14|Tarjeta de “Feliz Navidad” para enviar hoy, jueves 24 de diciembre
+DETALLE14|Con la Nochebuena, surge la pregunta de dónde conseguir una imagen que represente los deseos de amor, paz y familia
+FUENTE14|La Nacion
+NOTICIA15|Navidad: cómo funcionan los servicios de transporte, bancos y supermercados el 24 y 25 de di...
+DETALLE15|Las actividades comerciales y los diferentes servicios públicos tienen algunas modificaciones o restricciones, según el día
+FUENTE15|La Nacion
+NOTICIA16|Cambian los beneficios para los trabajadores de Amazon a partir del 1° de enero de 2027
+DETALLE16|Conoce cómo Amazon ampliará la cobertura médica desde enero de 2027, cuánto pagará por hora y qué beneficios ofrecerá a sus empleados de temporada.
+FUENTE16|La Nacion
+NOTICIA17|Grieta, batalla cultural y lenguaje violento: cómo Juan Manuel de Rosas construyó su poder, ...
+DETALLE17|Personaje de enorme riqueza, Juan Manuel de Rosas es el protagonista de esta retrato del siglo XIX magistralmente abordado por la historiadora Marcela Ternavasio.
 FUENTE17|Clarin
-NOTICIA18|Clarín recorrió la magnífica Colección Gelman en España: 18 obras de Frida Kahlo y otros gra...
-DETALLE18|Frida Kahlo, Diego Rivera y María Izquierdo son algunas de las figuras centrales de la Colección Gelman. Las 160 obras que reunieron Natasha y Jacques Gelman se exhiben en el Faro Santander. El préstamo generó polémica en ese país y obligó a intervenir a la presidenta Claudia Sheinbaum.
+NOTICIA18|Lao-Tsé, filósofo chino, sobre la fortaleza interior: "Quien conoce a los demás es sabio; qu...
+DETALLE18|El capítulo 33 del Dao De Jing plantea que comprender a los demás es una forma de sabiduría, pero que el verdadero conocimiento comienza al mirar hacia el interior. También propone una reflexión sobre el poder, la satisfacción personal y la perseverancia.
 FUENTE18|Clarin
-NOTICIA19|Charles Dickens, el escritor que convirtió la Navidad en una celebración de la solidaridad
-DETALLE19|La historia de Ebenezer Scrooge es apenas una parte del universo navideño de Charles Dickens, uno de los escritores fundamentales de la literatura inglesa. Entre 1843 y 1848 publicó cinco libros que cuestionan la avaricia, la indiferencia social y la pobreza, y reivindican la empatía y los vínculos humanos. Con edic...
+NOTICIA19|El escándalo de Madeleine Smith: un romance prohibido, cartas de amor comprometedoras y un j...
+DETALLE19|Madeleine Smith fue chantajeada por su amante tras comprometerse con otro hombre. La muerte de él por envenenamiento desató un escandaloso juicio en la Escocia victoriana.
 FUENTE19|Clarin
-NOTICIA20|Nicolás Campodónico, arquitecto: “Cuando pienso un proyecto, la intuición juega un rol impor...
-DETALLE20|La Capilla San Bernardo fue construida con recursos mínimos por el arquitecto Nicolás Campodónico
-FUENTE20|La Nacion
+NOTICIA20|Comenzaron a criar gallinas ante el aumento del precio de los huevos y encontraron una nueva...
+DETALLE20|Lo que nació como un gesto familiar se convirtió en Las Tres Flores, un pequeño negocio en el condado de Santa Bárbara que produce hasta 85 huevos diarios.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
