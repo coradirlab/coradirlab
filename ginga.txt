@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|24.5 C - Mayormente despejado - Viento 30.7 km/h O
-ACTUALIZADO|2026-12-24 15:01:17
+ACTUALIZADO|2026-12-24 15:10:01
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Qué enseña El Principito sobre el manejo de las emociones
-DETALLE1|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA1|Festejos de egresados universitarios: una reflexión
+DETALLE1|Cada fin de año se observa a jóvenes que finalizan sus estudios y a quienes familiares y amigos les arrojan alimentos y otros materiales, una celebración tradicional pero que no está exenta de violencia, y cuya naturalización deberíamos contribuir a desterrar
 FUENTE1|La Nacion
-NOTICIA2|“El pico va a ser en diciembre”: Inti Bonomo, experto en Ciencias Ambientales, sobre el impa...
-DETALLE2|El licenciado analizó en LN+ el avance del fenómeno en el último trimestre del año; anticipó que sus efectos se prolongarían durante los primeros meses de 2027
-FUENTE2|La Nacion
-NOTICIA3|Tiene 40 años, es argentino y vive a 21 grados bajo cero en la tierra de Papá Noel"
-DETALLE3|Nahuel Ríos reside en el Ártico finlandés, donde enfrenta a diario la noche polar y temperaturas extremas; cómo es su experiencia de dormir en una casa rodante y viajar por las calles cubiertas de hielo para llegar a destino
+NOTICIA2|La primera tregua navideña entre Ucrania y Rusia comienza en Zaporizhzhia tras semanas de bo...
+DETALLE2|El alto el fuego de 48 horas permitió a familias descansar y reencontrarse, pero vecinos de la ciudad sureña temen una reanudación de los ataques al concluir el plazo pactado
+FUENTE2|Infobae Mundo
+NOTICIA3|Un médico explicó en detalle por qué aumentan las consultas en las guardias los 24 de diciem...
+DETALLE3|En diálogo con LN+, Jorge Tartaglione advirtió sobre el incremento del 40% en las internaciones durante la Nochebuena; señaló que una alimentación inadecuada y el olvido de medicación son los principales factores de riesgo
 FUENTE3|La Nacion
-NOTICIA4|El impacto en las redes sociales: la entrevista con Pedro Rosemblat generó el pico más alto ...
-DETALLE4|Si bien el balance de la jornada fue positivo para el Presidente, los comentarios negativos se impusieron durante el reportaje; de “jubilados” a “Lali”, las palabras que marcaron el duelo
+NOTICIA4|Cinco lugares del mundo donde la gente vive más y por qué, según un cardiólogo
+DETALLE4|Jorge Tartaglione, médico, explicó en LN+ cómo llegar a una vejez saludable; profundizó en la importancia de mantener la mente positiva y acerca de cómo impacta el entorno
 FUENTE4|La Nacion
-NOTICIA5|Facundo Pereyra, gastroenterólogo: “El secreto para bajar de peso es el hábito y lograr que ...
-DETALLE5|El especialista en medicina funcional digestiva y creador de un método para dejar de pelear con el cuerpo aseguró a LA NACION que adelgazar no siempre es cuestión de voluntad ni de contar calorías; cómo detectar síntomas, desinflamarnos y mejorar el vínculo con lo que comemos
+NOTICIA5|“Una vista majestuosa”: la emoción de Reid Wiseman al observar la Tierra desde el espacio
+DETALLE5|Se trató de un mensaje mientras realizaban la misión, antes de que la tripulación pierda la conexión con el planeta durante 40 minutos
 FUENTE5|La Nacion
-NOTICIA6|Por dónde está Papá Noel EN VIVO: horarios, cuándo llega y el camino en Nochebuena según San...
-DETALLE6|La iniciativa comenzó en 2004 y acaparó la atención de grandes y chicos; seguí en directo su recorrido
+NOTICIA6|Gabriel Rolón: por qué muchas veces creemos decidir, pero seguimos mandatos ajenos
+DETALLE6|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
 FUENTE6|La Nacion
-NOTICIA7|Revés judicial para Juan Grabois en la Cámara de Casación Penal por la toma del Instituto Perón
-DETALLE7|El tribunal dejó en pie su procesamiento y avaló los peritajes sobre su teléfono celular
+NOTICIA7|La frase de Platón sobre la búsqueda de la verdad y los límites del conocimiento
+DETALLE7|En una entrevista exlusiva para LA NACION, el filósofo argentino Darío Sztajnszrajber profundizó en la definición de la filosofía y en el concepto de “sentirse realizado”
 FUENTE7|La Nacion
-NOTICIA8|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
-DETALLE8|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA8|Cómo prevenir el deterioro cognitivo con una técnica al alcance de la mano, según Conrado Estol
+DETALLE8|En una entrevista para LA NACION, el neurólogo advirtió que los hábitos de vida inciden en la mitad de la salud genética; remarcó la importancia de la prevención temprana para evitar enfermedades crónicas
 FUENTE8|La Nacion
-NOTICIA9|El mensaje de Meloni a los italianos para esta Navidad: “Valorar lo que realmente importa”
-DETALLE9|La primera ministra italiana envió un mensaje a la nación a través de sus redes sociales para estas fiestas
+NOTICIA9|Gabriel Rolón, psicoanalista, sobre las pérdidas: “Siempre habrá una herida, una ausencia qu...
+DETALLE9|El psicoanalista hizo hincapié en la importancia de momentos vividos en el pasado y la resignificación que la persona puede darle en búsqueda de plenitud personal
 FUENTE9|La Nacion
-NOTICIA10|Elsa Pataky, referente fitness: “A los 50 ganás en madurez, pero perdés en vitalidad”
-DETALLE10|Nacida en España, la actriz y referencia del mundo de la bienestar expresó cómo es vivir en Australia y de qué manera encara la longevidad
+NOTICIA10|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
+DETALLE10|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE10|La Nacion
-NOTICIA11|Dueña de un food truck desde hace 12 años, sobre las redadas del ICE en California: “Trabaja...
-DETALLE11|Las redadas del ICE en Modesto coinciden con ventas hasta 90% menores en Crows Landing Road, según comerciantes. La ciudad y el condado aprobaron límites.
+NOTICIA11|“Ser feliz es que no duela”: la reflexión de Epicuro que funciona como mantra en la vida cot...
+DETALLE11|En una entrevista exclusiva para LA NACION, Darío Sztajnszrajber profundizó en el concepto de “sentirse realizado” y reflexionó sobre la filosofía
 FUENTE11|La Nacion
-NOTICIA12|Las mejores 200 frases para desear Feliz Navidad por WhatsApp e Instagram
-DETALLE12|Stories, publicaciones, memes o mensajes por aplicación son algunos de los formatos disponibles para saludar a los seres queridos durante las Fiestas
+NOTICIA12|Pilar Sordo describe el diálogo interno como una vía para fortalecer la estabilidad emociona...
+DETALLE12|La especialista analizó en una entrevista con LA NACION la transformación de la conducta humana frente a las experiencias de vida y el poder del lenguaje
 FUENTE12|La Nacion
-NOTICIA13|Santa Claus tracker, en vivo: recorrido y llegada de Papá Noel a EE.UU. esta Navidad 2026
-DETALLE13|La tradición de monitorear la ruta de San Nicolás suma más de seis décadas y conecta a millones de personas en Nochebuena.
+NOTICIA13|Síndrome del Grinch: estos son los síntomas más comunes de quienes rechazan la Navidad
+DETALLE13|La psicóloga Beatriz Goldberg analizó en LN+ las causas detrás del malestar emocional y el rechazo a los festejos de fin de año; propuso herramientas para enfrentar esa melancolía
 FUENTE13|La Nacion
-NOTICIA14|Cuánto gana el personal de la Gendarmería Nacional Argentina en enero de 2027
-DETALLE14|Los gendarmes mantienen los mismos montos del mes pasado, hasta que se emita una nueva actualización salarial
+NOTICIA14|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE14|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
 FUENTE14|La Nacion
-NOTICIA15|Los depósitos en dólares subieron en más de US$2200 millones en poco más de un mes
-DETALLE15|Superaron la barrera de los US$45.000 millones y están en niveles similares a los de finales del 2001
+NOTICIA15|Darío Sztajnszrajber explicó en detalle para qué sirve la filosofía hoy
+DETALLE15|En diálogo con LA NACION, el especialista analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE15|La Nacion
-NOTICIA16|Un vuelo de United quedó demorado 21 horas en Tel Aviv porque un pasajero se negó a poner el...
-DETALLE16|El Boeing 787-9, que estaba completo y ya había comenzado a carretear hacia la pista, tuvo que regresar a la puerta de embarque para retirar al pasajero
+NOTICIA16|Estanislao Bachrach, experto en neurociencia: “El camino del descubrimiento no llega solo”
+DETALLE16|En diálogo con LA NACION, reflexionó sobre los desafíos actuales que plantea el autoconocimiento en la búsqueda del bienestar y la plenitud
 FUENTE16|La Nacion
-NOTICIA17|Franco Colapinto mostró todo su talento sobre un auto de Turismo Carretera en San Nicolás
-DETALLE17|El piloto argentino dio varios giros sobre un Ford Mustang del equipo Moriatis Competición
+NOTICIA17|Reid Wiseman, comandante de Artemis II, y una reflexión sobre el futuro de la misión: “El ma...
+DETALLE17|Tras su regreso a la Tierra, Donald Trump le entregó a cada tripulante una medalla Medalla de Honor Espacial del Congreso, durante una ceremonia en el Centro Espacial Jonhson de Houston
 FUENTE17|La Nacion
-NOTICIA18|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE18|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
+NOTICIA18|Santa Claus tracker, en vivo: recorrido y llegada de Papá Noel a EE.UU. esta Navidad 2026
+DETALLE18|La tradición de monitorear la ruta de San Nicolás suma más de seis décadas y conecta a millones de personas en Nochebuena.
 FUENTE18|La Nacion
-NOTICIA19|Pichetto presentó un proyecto para prohibir los autos chinos en la Argentina y se cruzó con ...
-DETALLE19|El diputado pretende prohibir el ingreso de vehículos de ese origen por los próximos diez años, una medida similar a la aprobada por el Congreso de Estados Unidos hace poco; la respuesta del sector
+NOTICIA19|Qué enseña El Principito sobre el manejo de las emociones
+DETALLE19|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE19|La Nacion
-NOTICIA20|Un médico explicó en detalle por qué aumentan las consultas en las guardias los 24 de diciem...
-DETALLE20|En diálogo con LN+, Jorge Tartaglione advirtió sobre el incremento del 40% en las internaciones durante la Nochebuena; señaló que una alimentación inadecuada y el olvido de medicación son los principales factores de riesgo
+NOTICIA20|“El pico va a ser en diciembre”: Inti Bonomo, experto en Ciencias Ambientales, sobre el impa...
+DETALLE20|El licenciado analizó en LN+ el avance del fenómeno en el último trimestre del año; anticipó que sus efectos se prolongarían durante los primeros meses de 2027
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
