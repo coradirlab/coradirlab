@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.5 C - Parcialmente nublado - Viento 22.6 km/h O
-ACTUALIZADO|2026-12-24 01:01:13
+CLIMA|16 C - Parcialmente nublado - Viento 24.2 km/h O
+ACTUALIZADO|2026-12-24 01:30:11
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Alerta de inundaciones de Nueva York a Florida: avanza una ráfaga de aire frío y se espera n...
+DETALLE1|Alerta de inundaciones por la tormenta de Navidad: hasta 15 cm de lluvia del Sureste a Nueva Inglaterra, ventiscas en el Medio Oeste y tornado en Texas.
 FUENTE1|La Nacion
-NOTICIA2|Taiwán advirtió sobre el “hostigamiento” del Ejército chino por los reiterados ejercicios mi...
-DETALLE2|El Ministerio de Defensa taiwanés reportó que China realizó más de 30 salidas aéreas durante dos operaciones y detectó cazas, aviones de reconocimiento electrónico y alerta temprana, además de vehículos aéreos no tripulados
-FUENTE2|Infobae Mundo
-NOTICIA3|La familia de Areco que hace el mejor alfajor del mundo y les dijo que no a inversores y fra...
-DETALLE3|Es una de las marcas más reconocibles del turismo bonaerense y en 2025 una guía internacional la puso primera en el mundo. Le ofrecieron inversiones y franquicias. Pero la familia Gabba hizo otra cuenta.
+NOTICIA2|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE2|La Nacion
+NOTICIA3|Roberto Burle Marx: el paisajista brasileño que revolucionó el diseño de jardines
+DETALLE3|Con curvas, colores vibrantes y especies tropicales, el paisajista trasladó la libertad de la pintura moderna a jardines, plazas y parques que hoy forman parte de su extraordinario legado
 FUENTE3|La Nacion
-NOTICIA4|La agenda de la TV del jueves: el programa de Lavecchia y los especiales de los Mundiales
-DETALLE4|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
-FUENTE4|La Nacion
-NOTICIA5|Fin al poder feudal de Insfrán
-DETALLE5|Por unanimidad, la Corte frenó la nueva intentona del gobernador formoseño de quedar habilitado para perpetuarse en el cargo
-FUENTE5|La Nacion
-NOTICIA6|Milei, ¿corre una carrera de corta distancia o una maratón por la reelección?
-DETALLE6|El Presidente ya apunta a un segundo mandato y sin saber aún a quién enfrentará, pero con el temor de una economía que se demora en dar buenas noticias para todos. La mejor noticia para él es poder evitar una competencia larga y desgastante
-FUENTE6|La Nacion
-NOTICIA7|Cartas de lectores: ¡Se dieron cuenta!, Chernobyl tecnológico, generosidad
-DETALLE7|
+NOTICIA4|Taiwán advirtió sobre el “hostigamiento” del Ejército chino por los reiterados ejercicios mi...
+DETALLE4|El Ministerio de Defensa taiwanés reportó que China realizó más de 30 salidas aéreas durante dos operaciones y detectó cazas, aviones de reconocimiento electrónico y alerta temprana, además de vehículos aéreos no tripulados
+FUENTE4|Infobae Mundo
+NOTICIA5|"Háganse cargo", la indignación y el reclamo de Gustavo Sáenz tras un nuevo apagón en el NOA
+DETALLE5|El gobernador de Salta apuntó contra la empresa Transener luego del segundo corte generalizado de energía de la semana que sufrieron varias provincias del norte argentino."Me encantaría que los dueños vengan a vivir a los lugares en donde se registraron las temperaturas más altas en el mundo", desafió el mandatario ...
+FUENTE5|Clarin
+NOTICIA6|35 migrantes ganan El Gordo de la Lotería de Navidad y viven una emoción inesperada: no sabí...
+DETALLE6|Treinta y cinco migrantes compraron boletos con el mismo número en una agencia de la costa de Almería.Uno de ellos lloró frente a las cámaras al mostrar el suyo.
+FUENTE6|Clarin
+NOTICIA7|La agenda de la TV del jueves: el programa de Lavecchia y los especiales de los Mundiales
+DETALLE7|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
 FUENTE7|La Nacion
-NOTICIA8|Navidad es compartir
-DETALLE8|
+NOTICIA8|La familia de Areco que hace el mejor alfajor del mundo y les dijo que no a inversores y fra...
+DETALLE8|Es una de las marcas más reconocibles del turismo bonaerense y en 2025 una guía internacional la puso primera en el mundo. Le ofrecieron inversiones y franquicias. Pero la familia Gabba hizo otra cuenta.
 FUENTE8|La Nacion
-NOTICIA9|Diciembre, fiestas y excesos: cuándo una noche de festejo puede terminar en una causa penal
-DETALLE9|
-FUENTE9|La Nacion
-NOTICIA10|La izquierda contra el muro
-DETALLE10|Sería mejor para todos que, en vez de gobernar con Vox, el PP gobernara con la abstención del PSOE en el Congreso
+NOTICIA9|Crédito fiscal para becas: quién puede aprovechar el beneficio federal de hasta 1.700 dólare...
+DETALLE9|El dinero será utilizado para cubrir gastos relacionados con la educación.El monto puede duplicarse en el caso de las declaraciones conjuntas.
+FUENTE9|Clarin
+NOTICIA10|Fin al poder feudal de Insfrán
+DETALLE10|Por unanimidad, la Corte frenó la nueva intentona del gobernador formoseño de quedar habilitado para perpetuarse en el cargo
 FUENTE10|La Nacion
-NOTICIA11|Regalos con sorpresa
-DETALLE11|
+NOTICIA11|Milei, ¿corre una carrera de corta distancia o una maratón por la reelección?
+DETALLE11|El Presidente ya apunta a un segundo mandato y sin saber aún a quién enfrentará, pero con el temor de una economía que se demora en dar buenas noticias para todos. La mejor noticia para él es poder evitar una competencia larga y desgastante
 FUENTE11|La Nacion
-NOTICIA12|Pizzas, medialunas y sándwiches: las 1001 caras del vitel toné
-DETALLE12|Cortes y modos de preparación innovadores para esta receta tradicional
+NOTICIA12|Cartas de lectores: ¡Se dieron cuenta!, Chernobyl tecnológico, generosidad
+DETALLE12|
 FUENTE12|La Nacion
-NOTICIA13|Hay alerta roja y naranja por tormentas y calor extremo para este jueves 24 de diciembre: la...
-DETALLE13|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires la máxima será de 30 grados
+NOTICIA13|Navidad es compartir
+DETALLE13|
 FUENTE13|La Nacion
-NOTICIA14|El Big Bang y todo lo demás
-DETALLE14|La posibilidad de que existan otras formas de vida inteligente en el universo y cómo su existencia podría relacionarse con la fe cristiana
+NOTICIA14|Diciembre, fiestas y excesos: cuándo una noche de festejo puede terminar en una causa penal
+DETALLE14|
 FUENTE14|La Nacion
-NOTICIA15|Los secretos de la leña. Consejos de grandes parrilleros para darle más y mejor sabor al asado
-DETALLE15|Del quebracho al cerezo, pasando por el espinillo y el ñandubay, cada madera aporta aromas y sabores diferentes a la carne
+NOTICIA15|La izquierda contra el muro
+DETALLE15|Sería mejor para todos que, en vez de gobernar con Vox, el PP gobernara con la abstención del PSOE en el Congreso
 FUENTE15|La Nacion
-NOTICIA16|“Ahora puedo ser feliz”: tiene 13 años y esta será su primera Navidad en familia
-DETALLE16|Camila vivió tres años en un hogar de niños a la espera de encontrar un papá y una mamá; hoy, sus padres adoptivos, Lucía y Agustín, cuentan cómo sus historias se encontraron
+NOTICIA16|Regalos con sorpresa
+DETALLE16|
 FUENTE16|La Nacion
-NOTICIA17|Carta conjunta a Papá Noel
-DETALLE17|
+NOTICIA17|Pizzas, medialunas y sándwiches: las 1001 caras del vitel toné
+DETALLE17|Cortes y modos de preparación innovadores para esta receta tradicional
 FUENTE17|La Nacion
-NOTICIA18|Un SUV que se vende en la Argentina alcanzó la máxima calificación en una prueba de seguridad
-DETALLE18|Se trata del Renault Boreal, el nuevo SUV del segmento C que llegó al mercado local en abril de este año; fue evaluado por Latin NCAP y consiguió buenos resultados
-FUENTE18|La Nacion
-NOTICIA19|Toyota suspenderá durante cuatro años la producción en una de sus plantas más importantes de...
-DETALLE19|La automotriz japonesa modernizará su complejo de Motomachi con inteligencia artificial y robótica para desarrollar un nuevo modelo de fabricación que luego extenderá al resto de sus fábricas
+NOTICIA18|“Prefiero el pesebre, me recuerda a mi familia y renace la esperanza”
+DETALLE18|
+FUENTE18|Clarin
+NOTICIA19|Hay alerta roja y naranja por tormentas y calor extremo para este jueves 24 de diciembre: la...
+DETALLE19|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires la máxima será de 30 grados
 FUENTE19|La Nacion
-NOTICIA20|Recorré las 10 casas y departamentos al tope del ranking de Living en 2026
-DETALLE20|Si te las perdiste, esta es la oportunidad de verlas; y si no, seguro querés volver a leerlas e inspirarte con sus ideas
+NOTICIA20|El Big Bang y todo lo demás
+DETALLE20|La posibilidad de que existan otras formas de vida inteligente en el universo y cómo su existencia podría relacionarse con la fe cristiana
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
