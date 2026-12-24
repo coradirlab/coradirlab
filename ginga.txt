@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16 C - Parcialmente nublado - Viento 26.7 km/h O
-ACTUALIZADO|2026-12-24 08:04:40
+CLIMA|17.2 C - Despejado - Viento 30.2 km/h O
+ACTUALIZADO|2026-12-24 08:48:54
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Viajes a la Costa: las multas en la ruta superan los $2 millones
-DETALLE1|Los montos se actualizarán nuevamente en enero, de cara a las vacaciones, cuando el valor de referencia varíe
-FUENTE1|La Nacion
-NOTICIA2|Las cuatro tradiciones navideñas más insólitas del mundo
-DETALLE2|Desde el pollo frito en Japón hasta el temido Krampus en Austria
-FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE3|La Nacion
-NOTICIA4|Automovilismo: murió Ricardo Degoumois, expiloto de TC Pista, a los 27 años
-DETALLE4|El joven fue encontrado sin vida en su domicilio de la provincia de Santa Fe; había comenzado su carrera automovilística cuando era un niño y ahora se dedicaba a la abogacía
+NOTICIA1|Ucrania denunció que Rusia violó la tregua navideña: “Atacaron infraestructura esencial y ah...
+DETALLE1|Explosiones sacudieron Zaporizhzhia y bombardeos cortaron los suministros básicos en el Donbás, en una jornada de acusaciones cruzadas entre Kiev y Moscú
+FUENTE1|Infobae Mundo
+NOTICIA2|La economía china agrava sus desequilibrios internos y aumenta las tensiones comerciales con...
+DETALLE2|El debilitamiento del gasto familiar, el deterioro del mercado residencial y la sobrecapacidad fabril impulsan las ventas externas, mientras Pekín descarta un rescate amplio y programas de estímulo de gran escala
+FUENTE2|Infobae Mundo
+NOTICIA3|SpaceX reconoció haber limitado en octubre el uso de Starlink por parte de Ucrania
+DETALLE3|Las fuerzas de EEUU llegaron a replantearse su relación contractual con SpaceX a raíz de la controversia
+FUENTE3|Infobae Mundo
+NOTICIA4|Receta exprés: cómo preparar en 15 minutos un plato fresco, rico y abundante para Navidad
+DETALLE4|Evitá encender el horno con esta alternativa rápida y sencilla, ideal para compartir en familia como entrada antes del plato principal
 FUENTE4|La Nacion
-NOTICIA5|Los rebeldes hutíes reivindicaron cuatro ataques contra instalaciones energéticas en Arabia ...
-DETALLE5|Los insurgentes yemeníes dijeron actuar en represalia por las "brutales masacres" del reino saudí contra su pueblo. La coalición liderada por Riad aseguró haber interceptado un misil balístico y cuatro drones
-FUENTE5|Infobae Mundo
-NOTICIA6|Rusia y Ucrania realizaron un canje de cuerpos de militares caídos en combate en medio de la...
-DETALLE6|El intercambio, supervisado en la frontera bielorrusa, se concretó durante la primera jornada del alto el fuego promovido por Donald Trump, quien lo celebró como “un paso adelante hacia la paz”
-FUENTE6|Infobae Mundo
-NOTICIA7|Investigadores prueban por primera vez que los neandertales usaban ocre rojo para trabajar p...
-DETALLE7|Tres piezas fabricadas con costillas de caballo, recuperadas en 1952 en Alemania, resuelven un debate que duró décadas sobre el rol práctico de este pigmento mineral en la prehistoria
-FUENTE7|Infobae Mundo
-NOTICIA8|Hay alerta roja y naranja por tormentas y calor extremo para este jueves 24 de diciembre: la...
-DETALLE8|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires la máxima será de 30 grados
+NOTICIA5|Javier Milei y sus medidas, EN VIVO: todas la novedades del Gobierno, minuto a minuto
+DETALLE5|Tras la entrevista en Gelatina, el Presidente volvió a compartir en sus redes fotos y videos de compras navideñas, en busca de mostrar situaciones de consumo mientras los indicadores reflejan un estancamiento de la economía.
+FUENTE5|Clarin
+NOTICIA6|Atención jubilados: PAMI cambia la forma de retirar medicamentos en las farmacias en 2027
+DETALLE6|Esta nueva modalidad contempla las autorizaciones a familiares y personas cercanas. Las entregas de medicamentos quedarán registradas en el sistema de la farmacia.
+FUENTE6|Clarin
+NOTICIA7|Viajes a la Costa: las multas en la ruta superan los $2 millones
+DETALLE7|Los montos se actualizarán nuevamente en enero, de cara a las vacaciones, cuando el valor de referencia varíe
+FUENTE7|La Nacion
+NOTICIA8|Las cuatro tradiciones navideñas más insólitas del mundo
+DETALLE8|Desde el pollo frito en Japón hasta el temido Krampus en Austria
 FUENTE8|La Nacion
-NOTICIA9|Ucrania y los líderes de Europa pidieron a Rusia que prorrogue la tregua, mientras se mantie...
-DETALLE9|La pausa comenzó después de un bombardeo ruso que se prolongó durante casi 24 horas y dejó más de una docena de muertos, además de daños en edificios residenciales e incendios en la sede de la Cruz Roja Internacional en Kiev
-FUENTE9|Infobae Mundo
-NOTICIA10|Un austriaco recibió una multa de 150 euros porque su despertador sonaba demasiado fuerte: “...
-DETALLE10|Christoph Bacher vive en Saalfelden, cerca de Salzburgo, y debe levantarse a las 5 de la mañana para trabajar. La alarma se escuchaba en toda la escalera del edificio y los vecinos llamaron a la policía
-FUENTE10|Infobae Mundo
-NOTICIA11|La ley que ya se aplica en Texas y cambia los taxes para los dueños de casas en la frontera ...
-DETALLE11|La HB 247 exime del impuesto a la propiedad el valor que suma un muro, una cerca u otra infraestructura fronteriza a terrenos en condados limítrofes con México.
-FUENTE11|La Nacion
-NOTICIA12|Navidad 2026: cuánto se cobra por trabajar el 25 de diciembre
-DETALLE12|Cómo se calcula el monto a cobrar quienes trabajen en Navidad, de acuerdo con la Ley de Contrato de Trabajo. Los empleados mensualizados y quienes cobran por hora tienen distintas formas de liquidación.
+NOTICIA9|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
+DETALLE9|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE9|La Nacion
+NOTICIA10|Automovilismo: murió Ricardo Degoumois, expiloto de TC Pista, a los 27 años
+DETALLE10|El joven fue encontrado sin vida en su domicilio de la provincia de Santa Fe; había comenzado su carrera automovilística cuando era un niño y ahora se dedicaba a la abogacía
+FUENTE10|La Nacion
+NOTICIA11|Los rebeldes hutíes reivindicaron cuatro ataques contra instalaciones energéticas en Arabia ...
+DETALLE11|Los insurgentes yemeníes dijeron actuar en represalia por las "brutales masacres" del reino saudí contra su pueblo. La coalición liderada por Riad aseguró haber interceptado un misil balístico y cuatro drones
+FUENTE11|Infobae Mundo
+NOTICIA12|Dólar hoy y dólar blue, EN VIVO: cotización, riesgo país y las últimas noticias este jueves ...
+DETALLE12|El precio del dólar oficial se ubica en $ 1.655 para la venta en las pizarras del Banco Nación, mientras que el dólar blue está en $ 1.705 en el mercado informal. Seguí todas las cotizaciones, minuto a minuto.
 FUENTE12|Clarin
-NOTICIA13|Pronóstico: el 2027 llegará con lluvias superiores a los 100 milímetros en algunas regiones ...
-DETALLE13|La Bolsa de Cereales de Buenos Aires dio a conocer un pronóstico hasta el 6 de enero próximo
-FUENTE13|La Nacion
-NOTICIA14|Tarjeta de “Feliz Navidad” para enviar hoy, jueves 24 de diciembre
-DETALLE14|Con la Nochebuena, surge la pregunta de dónde conseguir una imagen que represente los deseos de amor, paz y familia
-FUENTE14|La Nacion
-NOTICIA15|Navidad: cómo funcionan los servicios de transporte, bancos y supermercados el 24 y 25 de di...
-DETALLE15|Las actividades comerciales y los diferentes servicios públicos tienen algunas modificaciones o restricciones, según el día
-FUENTE15|La Nacion
-NOTICIA16|Cambian los beneficios para los trabajadores de Amazon a partir del 1° de enero de 2027
-DETALLE16|Conoce cómo Amazon ampliará la cobertura médica desde enero de 2027, cuánto pagará por hora y qué beneficios ofrecerá a sus empleados de temporada.
-FUENTE16|La Nacion
-NOTICIA17|Grieta, batalla cultural y lenguaje violento: cómo Juan Manuel de Rosas construyó su poder, ...
-DETALLE17|Personaje de enorme riqueza, Juan Manuel de Rosas es el protagonista de esta retrato del siglo XIX magistralmente abordado por la historiadora Marcela Ternavasio.
-FUENTE17|Clarin
-NOTICIA18|Lao-Tsé, filósofo chino, sobre la fortaleza interior: "Quien conoce a los demás es sabio; qu...
-DETALLE18|El capítulo 33 del Dao De Jing plantea que comprender a los demás es una forma de sabiduría, pero que el verdadero conocimiento comienza al mirar hacia el interior. También propone una reflexión sobre el poder, la satisfacción personal y la perseverancia.
-FUENTE18|Clarin
-NOTICIA19|El escándalo de Madeleine Smith: un romance prohibido, cartas de amor comprometedoras y un j...
-DETALLE19|Madeleine Smith fue chantajeada por su amante tras comprometerse con otro hombre. La muerte de él por envenenamiento desató un escandaloso juicio en la Escocia victoriana.
+NOTICIA13|Rusia y Ucrania realizaron un canje de cuerpos de militares caídos en combate en medio de la...
+DETALLE13|El intercambio, supervisado en la frontera bielorrusa, se concretó durante la primera jornada del alto el fuego promovido por Donald Trump, quien lo celebró como “un paso adelante hacia la paz”
+FUENTE13|Infobae Mundo
+NOTICIA14|Se registró una leve mejora en las economías regionales, aunque la mayoría sigue en crisis
+DETALLE14|La producción hortícola mejoró su situación y pasó a integrar las actividades en condición de prosperidad.No obstante, el informe de Coninagro todavía registra 8 producciones en rojo, de las 19 relevadas.
+FUENTE14|Clarin
+NOTICIA15|Navidad 2026: tres oraciones para bendecir la mesa en Nochebuena y dar gracias en familia ho...
+DETALLE15|Antes de comenzar la cena del 24 de diciembre, muchas familias hacen una pausa para agradecer por los alimentos, recordar el nacimiento de Jesús y pedir por quienes atraviesan momentos difíciles. Estas son algunas plegarias para compartir alrededor de la mesa, con una versión breve y otras más extensas.
+FUENTE15|Clarin
+NOTICIA16|Investigadores prueban por primera vez que los neandertales usaban ocre rojo para trabajar p...
+DETALLE16|Tres piezas fabricadas con costillas de caballo, recuperadas en 1952 en Alemania, resuelven un debate que duró décadas sobre el rol práctico de este pigmento mineral en la prehistoria
+FUENTE16|Infobae Mundo
+NOTICIA17|Hay alerta roja y naranja por tormentas y calor extremo para este jueves 24 de diciembre: la...
+DETALLE17|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires la máxima será de 30 grados
+FUENTE17|La Nacion
+NOTICIA18|Ucrania y los líderes de Europa pidieron a Rusia que prorrogue la tregua, mientras se mantie...
+DETALLE18|La pausa comenzó después de un bombardeo ruso que se prolongó durante casi 24 horas y dejó más de una docena de muertos, además de daños en edificios residenciales e incendios en la sede de la Cruz Roja Internacional en Kiev
+FUENTE18|Infobae Mundo
+NOTICIA19|Dólar tarjeta hoy: a cuánto cotiza este jueves 24 de diciembre
+DETALLE19|Mirá la cotización para la compra y venta del dólar tarjeta hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
 FUENTE19|Clarin
-NOTICIA20|Comenzaron a criar gallinas ante el aumento del precio de los huevos y encontraron una nueva...
-DETALLE20|Lo que nació como un gesto familiar se convirtió en Las Tres Flores, un pequeño negocio en el condado de Santa Bárbara que produce hasta 85 huevos diarios.
+NOTICIA20|Dólar CCL hoy: a cuánto cotiza este jueves 24 de diciembre
+DETALLE20|Mirá la cotización para la compra y venta del dólar CCL hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
