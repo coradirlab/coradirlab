@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|23.7 C - Nublado - Viento 33.3 km/h NO
-ACTUALIZADO|2026-12-24 19:16:47
+CLIMA|22.4 C - Nublado - Viento 33.1 km/h O
+ACTUALIZADO|2026-12-24 19:59:36
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Faustino Oro rompió el silencio tras la rectificación de los premios Olimpia: qué hará con s...
-DETALLE1|El ajedrecista de 13 años publicó un comunicado; su reflexión sobre lo sucedido y el mensaje al deporte argentino
-FUENTE1|La Nacion
-NOTICIA2|Las condiciones de la ley federal que impulsa María Elvira Salazar para regularizar a inmigr...
-DETALLE2|La Ley Dignidad (H.R. 4393) de María Elvira Salazar daría estatus legal a indocumentados de larga data: quién podría acceder, qué ofrece y su estado.
+NOTICIA1|León XIV pidió en la misa de Nochebuena que la paz de la Navidad llegue a todo el mundo
+DETALLE1|El Papa citó un mensaje de Pablo VI de 1964 y evitó nombrar guerras concretas. Belén recuperó parte de sus visitantes, tres semanas después de los ataques de colonos israelíes contra templos cristianos en Cisjordania
+FUENTE1|Infobae Mundo
+NOTICIA2|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Las inundaciones en Kinsasa ya dejaron al menos 115 muertos en la República Democrática del ...
-DETALLE3|Autoridades locales reportaron miles de hogares dañados y alertaron sobre el riesgo de un brote de cólera
-FUENTE3|Infobae Mundo
-NOTICIA4|El curioso juego del jefe de bloque de la UCR en la frustrada sesión por el acuerdo con EE.UU.
-DETALLE4|El episodio volvió a exponer la interna de la bancada radical; varios senadores cuestionaron a Eduardo Vischi por haber anunciado la convocatoria sin asegurarse los votos
-FUENTE4|La Nacion
-NOTICIA5|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
-DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Faustino Oro rompió el silencio tras la rectificación de los premios Olimpia: qué hará con s...
+DETALLE3|El ajedrecista de 13 años publicó un comunicado; su reflexión sobre lo sucedido y el mensaje al deporte argentino
+FUENTE3|La Nacion
+NOTICIA4|La Casa Blanca abre un canal de comunicación informal con los demócratas ante la nueva reali...
+DETALLE4|La administración republicana busca adaptarse a un Congreso dividido y evalúa acuerdos puntuales con la oposición sobre medidas que impactan en el costo de vida
+FUENTE4|Infobae Mundo
+NOTICIA5|Frank Darío Kudelka volvió a Talleres tras ocho años, en medio de la polémica por la salida ...
+DETALLE5|El entrenador de 65 años, que llevó al conjunto cordobés del Federal A a Primera División, fue oficializado este jueves
 FUENTE5|La Nacion
-NOTICIA6|Es inmigrante legal, madre de tres hijos y debe presentarse ante un juez de inmigración en N...
-DETALLE6|Una madre viuda de Victorville debe presentarse a una audiencia migratoria el 24 de diciembre; qué ocurre sin abogado y si las cortes abren ese día.
+NOTICIA6|Las condiciones de la ley federal que impulsa María Elvira Salazar para regularizar a inmigr...
+DETALLE6|La Ley Dignidad (H.R. 4393) de María Elvira Salazar daría estatus legal a indocumentados de larga data: quién podría acceder, qué ofrece y su estado.
 FUENTE6|La Nacion
-NOTICIA7|El primer ministro británico envió un mensaje a los kelpers: dijo que los ayudará para desar...
-DETALLE7|Andy Burnham aseguró que el territorio continuará bajo el dominio inglés mientras que así lo deseen sus habitantes
-FUENTE7|La Nacion
-NOTICIA8|Quiniela de Santa Fe: resultado del sorteo de la Nocturna de hoy, jueves 24 de diciembre
-DETALLE8|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE8|Clarin
-NOTICIA9|Quiniela de Córdoba: resultado del sorteo de la Nocturna de hoy, jueves 24 de diciembre
-DETALLE9|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE9|Clarin
-NOTICIA10|Cerró una empresa textil que abastecía a reconocidas marcas y despidió a todos sus empleados
-DETALLE10|La mayoría de los operarios que se quedaron sin trabajo cuentan con más de 20 años de antigüedad en la fábrica.﻿Desde la Asociación Obrera Textil señalaron que la firma venía en caída libre y atribuyeron el cierre a la crisis del sector y a la apertura de importaciones.
-FUENTE10|Clarin
-NOTICIA11|Un cisne rehabilitado que había sufrido problemas de salud a causa de un anzuelo regresó a l...
-DETALLE11|El ave silvestre volvió a su hábitat natural tras recuperarse en un hospital veterinario. Ocurrió en Australia.
+NOTICIA7|Las inundaciones en Kinsasa ya dejaron al menos 115 muertos en la República Democrática del ...
+DETALLE7|Autoridades locales reportaron miles de hogares dañados y alertaron sobre el riesgo de un brote de cólera
+FUENTE7|Infobae Mundo
+NOTICIA8|El curioso juego del jefe de bloque de la UCR en la frustrada sesión por el acuerdo con EE.UU.
+DETALLE8|El episodio volvió a exponer la interna de la bancada radical; varios senadores cuestionaron a Eduardo Vischi por haber anunciado la convocatoria sin asegurarse los votos
+FUENTE8|La Nacion
+NOTICIA9|Es inmigrante legal, madre de tres hijos y debe presentarse ante un juez de inmigración en N...
+DETALLE9|Una madre viuda de Victorville debe presentarse a una audiencia migratoria el 24 de diciembre; qué ocurre sin abogado y si las cortes abren ese día.
+FUENTE9|La Nacion
+NOTICIA10|El primer ministro británico envió un mensaje a los kelpers: dijo que los ayudará para desar...
+DETALLE10|Andy Burnham aseguró que el territorio continuará bajo el dominio inglés mientras que así lo deseen sus habitantes
+FUENTE10|La Nacion
+NOTICIA11|Quiniela de Santa Fe: resultado del sorteo de la Nocturna de hoy, jueves 24 de diciembre
+DETALLE11|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
 FUENTE11|Clarin
-NOTICIA12|De Lionel Messi a Nico Paz: los diez argentinos que The Guardian eligió entre los mejores fu...
-DETALLE12|Otros ocho futbolistas de la selección integran la lista; Paredes es el único representante de la Liga Profesional
-FUENTE12|La Nacion
-NOTICIA13|Faustino Oro no se quedará con el Olimpia de Oro y lo donará después del destrato recibido: ...
-DETALLE13|El gran maestro de ajedrez le dará el premio a Torre Blanca, donde comenzó su formación.No lo premiaron el lunes en la ceremonia y recién anunciaron el miércoles que también había sido elegido.El papelón revolucionó el clima en el deporte argentino.
+NOTICIA12|Quiniela de Córdoba: resultado del sorteo de la Nocturna de hoy, jueves 24 de diciembre
+DETALLE12|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE12|Clarin
+NOTICIA13|Cerró una empresa textil que abastecía a reconocidas marcas y despidió a todos sus empleados
+DETALLE13|La mayoría de los operarios que se quedaron sin trabajo cuentan con más de 20 años de antigüedad en la fábrica.﻿Desde la Asociación Obrera Textil señalaron que la firma venía en caída libre y atribuyeron el cierre a la crisis del sector y a la apertura de importaciones.
 FUENTE13|Clarin
-NOTICIA14|Quiniela de la Provincia: resultado del sorteo de la Nocturna de hoy, jueves 24 de diciembre
-DETALLE14|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
+NOTICIA14|Un cisne rehabilitado que había sufrido problemas de salud a causa de un anzuelo regresó a l...
+DETALLE14|El ave silvestre volvió a su hábitat natural tras recuperarse en un hospital veterinario. Ocurrió en Australia.
 FUENTE14|Clarin
-NOTICIA15|Quiniela Nacional: resultado del sorteo de la Nocturna de hoy, jueves 24 de diciembre
-DETALLE15|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE15|Clarin
-NOTICIA16|Santa Claus tracker, en vivo: recorrido y llegada de Papá Noel a EE.UU. esta Navidad 2026
-DETALLE16|La tradición de monitorear la ruta de San Nicolás suma más de seis décadas y conecta a millones de personas en Nochebuena.
-FUENTE16|La Nacion
-NOTICIA17|"Como un departamento chico en Miami", revelaron cuánto pagaron por la megaestancia en Mendo...
-DETALLE17|Martín Varsavsky, empresario argentino radicado en España, subió este jueves un video desde la estancia El Sosneado, de 328 mil hectáreas.Además de él, participaron de la operación los hermanos Barbera (del grupo Broda) y dos abogados que instrumentaron la compra de la mansión de Thiel en la Ciudad.
+NOTICIA15|De Lionel Messi a Nico Paz: los diez argentinos que The Guardian eligió entre los mejores fu...
+DETALLE15|Otros ocho futbolistas de la selección integran la lista; Paredes es el único representante de la Liga Profesional
+FUENTE15|La Nacion
+NOTICIA16|Faustino Oro no se quedará con el Olimpia de Oro y lo donará después del destrato recibido: ...
+DETALLE16|El gran maestro de ajedrez le dará el premio a Torre Blanca, donde comenzó su formación.No lo premiaron el lunes en la ceremonia y recién anunciaron el miércoles que también había sido elegido.El papelón revolucionó el clima en el deporte argentino.
+FUENTE16|Clarin
+NOTICIA17|Quiniela de la Provincia: resultado del sorteo de la Nocturna de hoy, jueves 24 de diciembre
+DETALLE17|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
 FUENTE17|Clarin
-NOTICIA18|Los depósitos privados en dólares superaron los US$ 45.000 millones, el pico más alto desde ...
-DETALLE18|Así surge del último informe divulgado por el Banco Central que se dio a conocer hoy.Solo en el último mes se sumaron US$ 2.236 millones.
+NOTICIA18|Quiniela Nacional: resultado del sorteo de la Nocturna de hoy, jueves 24 de diciembre
+DETALLE18|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
 FUENTE18|Clarin
-NOTICIA19|¿Qué vas a leer con tu hijo esta noche? La domadora de fantasmas y un hotel navideño con his...
-DETALLE19|Del clásico de Dickens a un libro para adolescentes que ofrece 17 “puertas” para descubrir tramas y personajes, una selección de diez recomendados para las Fiestas y las vacaciones; lo nuevo de Isol, Liniers y Bernasconi
+NOTICIA19|Santa Claus tracker, en vivo: recorrido y llegada de Papá Noel a EE.UU. esta Navidad 2026
+DETALLE19|La tradición de monitorear la ruta de San Nicolás suma más de seis décadas y conecta a millones de personas en Nochebuena.
 FUENTE19|La Nacion
-NOTICIA20|Macron exigió a Irán el fin de las “acciones hostiles” tras los ciberataques a supermercados...
-DETALLE20|Durante una conversación telefónica con Masud Pezeshkian, el mandatario francés condenó las acciones atribuidas a Teherán y pidió que respeten las normas básicas entre Estados, según publicó en X este jueves
-FUENTE20|Infobae Mundo
+NOTICIA20|"Como un departamento chico en Miami", revelaron cuánto pagaron por la megaestancia en Mendo...
+DETALLE20|Martín Varsavsky, empresario argentino radicado en España, subió este jueves un video desde la estancia El Sosneado, de 328 mil hectáreas.Además de él, participaron de la operación los hermanos Barbera (del grupo Broda) y dos abogados que instrumentaron la compra de la mansión de Thiel en la Ciudad.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
