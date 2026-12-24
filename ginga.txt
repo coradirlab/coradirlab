@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|22.5 C - Parcialmente nublado - Viento 29.2 km/h O
-ACTUALIZADO|2026-12-24 13:06:17
+CLIMA|23.5 C - Despejado - Viento 29.1 km/h O
+ACTUALIZADO|2026-12-24 13:52:37
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Santa Claus tracker, en vivo: recorrido y llegada de Papá Noel a EE.UU. esta Navidad 2026
-DETALLE1|La tradición de monitorear la ruta de San Nicolás suma más de seis décadas y conecta a millones de personas en Nochebuena.
+NOTICIA1|Insólito: cayó una pileta de fibra de vidrio de un edificio de Palermo y un peatón terminó e...
+DETALLE1|Ocurrió en Costa Rica al 6000, casi Dorrego; la víctima sufrió una conmoción cerebral
 FUENTE1|La Nacion
-NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE2|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
+NOTICIA2|De Naomi Campbell a Valeria Mazza: Punta del Este empieza a recibir a sus famosos y crece el...
+DETALLE2|La supermodelo británica regresará al balneario uruguayo en una faceta poco conocida, la de DJ; mientras las celebridades argentinas empiezan a instalarse para pasar las fiestas, dos nombres de Hollywood alimentan las expectativas de la temporada
 FUENTE2|La Nacion
-NOTICIA3|Los bancos se suman al asueto del 31 de diciembre tras el reclamo del gremio
-DETALLE3|Las sucursales permanecerán cerradas en la última jornada del año; La Bancaria había cuestionado directamente a Javier Milei
+NOTICIA3|Caos en los aeropuertos y apagones: las tormentas y las inundaciones complican la Navidad en...
+DETALLE3|Más de 10.000 vuelos sufrieron retrasos en todo el país en la noche del miércoles y más de 700 fueron cancelados en las últimas horas
 FUENTE3|La Nacion
-NOTICIA4|Por dónde está Papá Noel EN VIVO: horarios, cuándo llega y el camino en Nochebuena según San...
-DETALLE4|La iniciativa comenzó en 2004 y acaparó la atención de grandes y chicos; seguí en directo su recorrido
+NOTICIA4|Gustavo Álvarez fue presentado en Independiente: su idea de juego y el desafío de devolverle...
+DETALLE4|“Siento el protagonismo”, dijo el entrenador de 54 años; se refirió a la salida de Rodrigo Rey y trazó sus primeros objetivos
 FUENTE4|La Nacion
-NOTICIA5|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
-DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA5|Accesibilidad e impacto ambiental: una obra en una plaza emblemática divide opiniones entre ...
+DETALLE5|La Comuna 14 avanza con el reemplazo de los tradicionales caminos del espacio verde con el objetivo de mejorar la circulación y facilitar el mantenimiento; surgen reclamos
 FUENTE5|La Nacion
-NOTICIA6|En su mensaje de fin de año, Macri dijo que Pro debe ser el “garante” del cambio, pero evitó...
-DETALLE6|El expresidente mantuvo la postura ambigua y evitó hablar sobre la candidatura de Lacunza o un eventual acuerdo con Milei; crece la tensión interna por el futuro de su partido
+NOTICIA6|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE6|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
 FUENTE6|La Nacion
-NOTICIA7|Zelensky denunció muertos y heridos en Ucrania tras las violaciones a la tregua navideña por...
-DETALLE7|El Estado Mayor de Kiev registró más de cien vulneraciones del cese de hostilidades, principalmente en Donetsk, con empleo de artillería, morteros, aeronaves no tripuladas y armas ligeras, según el informe de las fuerzas armadas
+NOTICIA7|Hamas acusó a Milei de “decadencia moral” luego de que el presidente argentino dijera que “t...
+DETALLE7|El portavoz del grupo terrorista, Hazem Qasem, calificó de “retórica racista abominable” los dichos del mandatario, quien afirmó que los palestinos son “cómplices” de los atentados contra la embajada israelí y la AMIA en Buenos Aires
 FUENTE7|Infobae Mundo
-NOTICIA8|Emily in Paris regresa hoy con nuevos personajes: quiénes se suman a la historia
-DETALLE8|La sexta y última entrega de la serie protagonizada por Lily Collins ya está disponible en Netflix
+NOTICIA8|Santa Claus tracker, en vivo: recorrido y llegada de Papá Noel a EE.UU. esta Navidad 2026
+DETALLE8|La tradición de monitorear la ruta de San Nicolás suma más de seis décadas y conecta a millones de personas en Nochebuena.
 FUENTE8|La Nacion
-NOTICIA9|Rusia prohibió la entrada a cerca de 150 representantes europeos en respuesta a las últimas ...
-DETALLE9|
+NOTICIA9|Zelensky denunció muertos y heridos en Ucrania tras las violaciones a la tregua navideña por...
+DETALLE9|El Estado Mayor de Kiev registró más de cien vulneraciones del cese de hostilidades, principalmente en Donetsk, con empleo de artillería, morteros, aeronaves no tripuladas y armas ligeras, según el informe de las fuerzas armadas
 FUENTE9|Infobae Mundo
-NOTICIA10|La medida de la CBP en vigor hasta el 17 de enero sobre un paso fronterizo en Texas
-DETALLE10|La CBP adelanta a las 7 hs la apertura de los carriles hacia México del puente Colombia-Solidaridad, en Laredo, hasta el 17 de enero de 2027.
+NOTICIA10|Richarlison deja Tottenham y se va a jugar al Trabzonspor de Turquía, luego de un largo conf...
+DETALLE10|El delantero brasileño, que estaba en conflicto con el club inglés, fue traspasado por 8 millones de euros
 FUENTE10|La Nacion
-NOTICIA11|Facundo Pereyra, gastroenterólogo: “El secreto para bajar de peso es el hábito y lograr que ...
-DETALLE11|El especialista en medicina funcional digestiva y creador de un método para dejar de pelear con el cuerpo aseguró a LA NACION que adelgazar no siempre es cuestión de voluntad ni de contar calorías; cómo detectar síntomas, desinflamarnos y mejorar el vínculo con lo que comemos
+NOTICIA11|El cobre gana peso en el RIGI: ya son seis los proyectos que pidieron ingresar
+DETALLE11|First Quantum presentó la solicitud para desarrollar Taca Taca, a 3500 metros de altura; Vicuña, Los Azules, Agua Rica y PSJ Cobre Mendocino ya tienen el aval oficial, mientras que El Pachón sigue en evaluación
 FUENTE11|La Nacion
-NOTICIA12|Cinco lugares del mundo donde la gente vive más y por qué, según un cardiólogo
-DETALLE12|Jorge Tartaglione, médico, explicó en LN+ cómo llegar a una vejez saludable; profundizó en la importancia de mantener la mente positiva y acerca de cómo impacta el entorno
+NOTICIA12|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
+DETALLE12|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE12|La Nacion
-NOTICIA13|Vuelo IC814: el secuestro aéreo con 178 pasajeros que comenzó el 24 de diciembre y terminó e...
-DETALLE13|Cinco pakistaníes tomaron a los pasajeros como rehenes duranto ocho días, en 1999, para exigir la liberación de 35 terroristas encarcelados en la India
+NOTICIA13|Baby Etchecopar anunció el final de su programa y se comparó con Clint Eastwood: “Hoy se ret...
+DETALLE13|El conductor le puso punto final al ciclo diario en A24; volverá en marzo con un programa que irá los domingos
 FUENTE13|La Nacion
-NOTICIA14|“Una vista majestuosa”: la emoción de Reid Wiseman al observar la Tierra desde el espacio
-DETALLE14|Se trató de un mensaje mientras realizaban la misión, antes de que la tripulación pierda la conexión con el planeta durante 40 minutos
-FUENTE14|La Nacion
-NOTICIA15|Gabriel Rolón: por qué muchas veces creemos decidir, pero seguimos mandatos ajenos
-DETALLE15|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
-FUENTE15|La Nacion
-NOTICIA16|George Michael: los misterios alrededor de su muerte y el llamado al 911 de su ex pareja
-DETALLE16|El cantante británico falleció hace exactamente 10 años, el 24 de diciembre de 2016; el informe oficial aseguró que fue por causas naturales, pero muchos sostuvieron que había sido un suicidio
+NOTICIA14|Estados Unidos: ¿Cuánto se ha enriquecido Donald Trump en la Casa Blanca?
+DETALLE14|El patrimonio del mandatario estadounidense alcanzó los 7.000 millones de dólares tras su regreso al poder, impulsado en gran parte por el negocio de las criptomonedas.Diversos acuerdos financieros con monarquías del Golfo y emprendimientos inmobiliarios internacionales reavivaron los cuestionamientos sobre sus acti...
+FUENTE14|Clarin
+NOTICIA15|Impactante derrumbe en Brasil: una piscina colapsó y el agua arrasó dos pisos de un edificio
+DETALLE15|El derrumbe ocurrió en un edificio en construcción de Mongaguá, en el litoral de San Pablo. La obra tenía el permiso vencido y no hubo heridos.
+FUENTE15|Clarin
+NOTICIA16|Los bancos se suman al asueto del 31 de diciembre tras el reclamo del gremio
+DETALLE16|Las sucursales permanecerán cerradas en la última jornada del año; La Bancaria había cuestionado directamente a Javier Milei
 FUENTE16|La Nacion
-NOTICIA17|La frase de Platón sobre la búsqueda de la verdad y los límites del conocimiento
-DETALLE17|En una entrevista exlusiva para LA NACION, el filósofo argentino Darío Sztajnszrajber profundizó en la definición de la filosofía y en el concepto de “sentirse realizado”
+NOTICIA17|Por dónde está Papá Noel EN VIVO: horarios, cuándo llega y el camino en Nochebuena según San...
+DETALLE17|La iniciativa comenzó en 2004 y acaparó la atención de grandes y chicos; seguí en directo su recorrido
 FUENTE17|La Nacion
-NOTICIA18|Cómo prevenir el deterioro cognitivo con una técnica al alcance de la mano, según Conrado Estol
-DETALLE18|En una entrevista para LA NACION, el neurólogo advirtió que los hábitos de vida inciden en la mitad de la salud genética; remarcó la importancia de la prevención temprana para evitar enfermedades crónicas
+NOTICIA18|En su mensaje de fin de año, Macri dijo que Pro debe ser el “garante” del cambio, pero evitó...
+DETALLE18|El expresidente mantuvo la postura ambigua y evitó hablar sobre la candidatura de Lacunza o un eventual acuerdo con Milei; crece la tensión interna por el futuro de su partido
 FUENTE18|La Nacion
-NOTICIA19|Violenta pelea entre un chofer de colectivo y un pasajero que quiso subir sin pagar en Moreno
-DETALLE19|El episodio ocurrió este miércoles en una unidad de la línea 501, en la localidad bonaerense de Cuartel V; otras personas que iban a bordo tuvieron que intervenir para separarlos
-FUENTE19|La Nacion
-NOTICIA20|Gabriel Rolón y la monotonía en las parejas: “Nos acostumbramos y terminamos transitando en ...
-DETALLE20|En una entrevista exclusiva para LN+, el psicoanalista y escritor propuso una mirada cruda sobre el amor, la muerte y el cómo el deseo produce incomodidad
+NOTICIA19|Los bancos cerrarán durante tres días por Navidad: cuándo vuelven a abrir y qué operaciones ...
+DETALLE19|Las sucursales permanecerán cerradas durante tres días consecutivos.Qué operaciones se podrán realizar en el feriado y el fin de semana.
+FUENTE19|Clarin
+NOTICIA20|Emily in Paris regresa hoy con nuevos personajes: quiénes se suman a la historia
+DETALLE20|La sexta y última entrega de la serie protagonizada por Lily Collins ya está disponible en Netflix
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
