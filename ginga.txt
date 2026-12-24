@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|18.9 C - Despejado - Viento 31.7 km/h O
-ACTUALIZADO|2026-12-24 10:01:15
+CLIMA|19.6 C - Despejado - Viento 31.9 km/h O
+ACTUALIZADO|2026-12-24 10:35:51
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Pilar Sordo describe el diálogo interno como una vía para fortalecer la estabilidad emociona...
-DETALLE1|La especialista analizó en una entrevista con LA NACION la transformación de la conducta humana frente a las experiencias de vida y el poder del lenguaje
-FUENTE1|La Nacion
-NOTICIA2|El giro de Milei sobre $LIBRA que contradice su primera versión de los hechos
-DETALLE2|En la entrevista con Rosemblat, admitió lo que el fiscal del caso nunca le preguntó sobre el contrato de la criptomoneda y dio una explicación distinta a lo que había dicho cuando estalló el escándalo; aportó detalles hasta ahora desconocidos sobre la operatoria
-FUENTE2|La Nacion
-NOTICIA3|Jessica Watkins, comandante de la NASA: “Es increíble y un poco irónico pensar que es un via...
-DETALLE3|Jessica Watkins, comandante de la misión Crew-13 de NASA y SpaceX, agradeció a los equipos en tierra y reflexionó sobre su experiencia en el espacio
+NOTICIA1|Sarakiniko, la playa de Grecia donde la erosión volcánica dibujó un paisaje lunar
+DETALLE1|En la isla de Milos, formaciones blancas de piedra pómez y el mar Egeo conforman uno de los relieves más singulares del Mediterráneo
+FUENTE1|Infobae Mundo
+NOTICIA2|El primer dicinodonte de Japón desafía lo que se sabe sobre la fauna terrestre de Asia Orien...
+DETALLE2|Su presencia en territorio japonés implica que existió una conexión terrestre con el continente asiático hace millones de años, algo que hasta ahora carecía de respaldo en el registro fósil de la región
+FUENTE2|Infobae Mundo
+NOTICIA3|Receta exprés: cómo preparar en 15 minutos un plato fresco, rico y abundante para Navidad
+DETALLE3|Evitá encender el horno con esta alternativa rápida y sencilla, ideal para compartir en familia como entrada antes del plato principal
 FUENTE3|La Nacion
 NOTICIA4|Por dónde está Papá Noel EN VIVO: horarios, cuándo llega y el camino en Nochebuena según San...
 DETALLE4|La iniciativa comenzó en 2004 y acaparó la atención de grandes y chicos; seguí en directo su recorrido
 FUENTE4|La Nacion
-NOTICIA5|Síndrome del Grinch: estos son los síntomas más comunes de quienes rechazan la Navidad
-DETALLE5|La psicóloga Beatriz Goldberg analizó en LN+ las causas detrás del malestar emocional y el rechazo a los festejos de fin de año; propuso herramientas para enfrentar esa melancolía
+NOTICIA5|Por qué Papá Noel viste de rojo: el origen de la historia y su relación con la popular gaseosa
+DETALLE5|Aunque el mito popular suele atribuirle la creación del icónico traje a una campaña publicitaria de los años 30, la historia de su vestimenta es mucho más antigua y combina religión, literatura e ilustraciones del siglo XIX
 FUENTE5|La Nacion
-NOTICIA6|Calendario mensual 2027 para imprimir en la Argentina
-DETALLE6|La alternativa de contar con todos los meses en papel permite anotar fechas y eventos importantes y visualizarlos rápidamente; descubrí los detalles
+NOTICIA6|Receta de vitel toné: así se prepara el plato tradicional de la Navidad
+DETALLE6|El clásico de la mesa argentina es el protagonista indiscutido de las Fiestas; esta preparación fría resulta ideal para mitigar las altas temperaturas y evitar el uso del horno
 FUENTE6|La Nacion
-NOTICIA7|Horóscopo chino 2027: qué le depara a cada signo en el año de la Cabra de Fuego
-DETALLE7|Un nuevo ciclo comienza en la astrología del país asiático, marcado por la energía transformadora de este signo; todas las claves para el período que arranca el 6 de febrero y las predicciones para cada animal del Zodíaco oriental
+NOTICIA7|Cómo hacer el clásico vitel toné para Navidad en tres simples pasos
+DETALLE7|Seguí el paso a paso para realizar esta receta típica de la Nochebuena sin cometer errores y con ingredientes que siempre tenés en tu cocina
 FUENTE7|La Nacion
-NOTICIA8|Horóscopo chino 2027 para la Cabra: cómo será el año de la Cabra de Fuego
-DETALLE8|El octavo signo de la rueda zodiacal oriental sabrá potenciar todos sus talentos para obtener aquello que más desea; todas las claves para el período que arranca el 6 de febrero
+NOTICIA8|Máxima busca mayordomo: requisitos, beneficios y salario para trabajar con los reyes de País...
+DETALLE8|La página oficial de la Casa Real neerlandesa publicó un aviso en el que se pide un Gerente de Servicio para cubrir un empleo en los palacios de la realeza en La Haya
 FUENTE8|La Nacion
-NOTICIA9|Horóscopo chino 2027 para el Mono: cómo será el año de la Cabra de Fuego
-DETALLE9|El noveno signo de la rueda zodiacal oriental tendrá algunos desafíos que deberás afrontar con habilidad y sin apresuramiento; todas las claves para el período que arranca el 6 de febrero
+NOTICIA9|Qué pasó con Faustino Oro en los premios Olimpia
+DETALLE9|El Círculo de Periodistas Deportivos reconoció un error en la entrega de sus galardones; la entidad busca reparar el daño tras la polémica; qué dijeron
 FUENTE9|La Nacion
-NOTICIA10|Horóscopo chino 2027 para el Gallo: cómo será el año de la Cabra de Fuego
-DETALLE10|El décimo signo de la rueda zodiacal oriental tendrá importantes oportunidades para crecer y evolucionar; todas las claves para el período que arranca el 6 de febrero
+NOTICIA10|Un estadio de fútbol en Berlín se transforma en un coro gigante de Navidad
+DETALLE10|Una tradición que se extiende y se hace cada vez más grande volvió a poner al estadio del FC Unión Berlín como epicentro de un festejo especial
 FUENTE10|La Nacion
-NOTICIA11|Horóscopo chino 2027 para el Perro: cómo será el año de la Cabra de Fuego
-DETALLE11|Este signo de la rueda zodiacal oriental tendrá oportunidad de labrarse un buen futuro profesional; todas las claves para el período que arranca el 6 de febrero
+NOTICIA11|Cobraron de más y el Estado las descubrió: 24 empresas de colectivos deberán devolver $6096 ...
+DETALLE11|Transporte cerró las rendiciones de 2022 y 2023 y ordenó recuperar lo que se pagó en exceso; si se actualizan los montos podrían llegar a cerca de $28.000 millones
 FUENTE11|La Nacion
-NOTICIA12|Horóscopo chino 2027 para el Chancho: cómo será el año de la Cabra de Fuego
-DETALLE12|Este signo de la rueda zodiacal oriental tendrá grandes posibilidades de crecimiento personal; todas las claves para el período que arranca el 6 de febrero
+NOTICIA12|Qué enseña El Principito sobre el manejo de las emociones
+DETALLE12|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE12|La Nacion
-NOTICIA13|Horóscopo chino 2027 para la Rata: cómo será el año de la Cabra de Fuego
-DETALLE13|Este signo de la rueda zodiacal oriental deberá encontrar un equilibrio entre pensar, escuchar y actuar; todas las claves para el período que arranca el 6 de febrero
+NOTICIA13|“Ser feliz es que no duela”: la reflexión de Epicuro que funciona como mantra en la vida cot...
+DETALLE13|En una entrevista exclusiva para LA NACION, Darío Sztajnszrajber profundizó en el concepto de “sentirse realizado” y reflexionó sobre la filosofía
 FUENTE13|La Nacion
-NOTICIA14|Horóscopo chino 2027 para el Tigre: cómo será el año de la Cabra de Fuego
-DETALLE14|Este signo de la rueda zodiacal oriental tendrá que bajar la velocidad; todas las claves para el período que arranca el 6 de febrero
+NOTICIA14|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE14|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
 FUENTE14|La Nacion
-NOTICIA15|Horóscopo chino 2027 para el Gato: cómo será el año de la Cabra de Fuego
-DETALLE15|Este signo de la rueda zodiacal oriental logrará crecer, desarrollarse y sentirse más seguro; todas las claves para el período que arranca el 6 de febrero
+NOTICIA15|Por qué Jesús tuvo éxito, mientras que otros mesías de su época se quedaron en el camino
+DETALLE15|La Judea bajo dominio romano resultó un escenario fértil para diversos líderes espirituales; sin embargo, solo el mensaje de Cristo logró trascender las fronteras regionales para transformarse en una religión global
 FUENTE15|La Nacion
-NOTICIA16|Horóscopo chino 2027 para el Dragón: cómo será el año de la Cabra de Fuego
-DETALLE16|Este signo de la rueda zodiacal oriental podrá consolidar grandes metas laborales; todas las claves para el período que arranca el 6 de febrero
+NOTICIA16|Cinco chicos le robaron el auto a una mujer en Lanús: algunos tendrían menos de 12 años
+DETALLE16|El violento hecho de inseguridad ocurrió durante la tarde del miércoles en una zona céntrica de la ciudad; los sospechosos todavía no fueron identificados
 FUENTE16|La Nacion
-NOTICIA17|Horóscopo chino 2027 para la Serpiente: cómo será el año de la Cabra de Fuego
-DETALLE17|Este signo de la rueda zodiacal oriental tendrá que que estar alerta a los cambios imprevistos; todas las claves para el período que arranca el 6 de febrero
-FUENTE17|La Nacion
-NOTICIA18|Horóscopo chino 2027 para el Caballo: cómo será el año de la Cabra de Fuego
-DETALLE18|Este signo de la rueda zodiacal oriental podrá construir estabilidad; todas las claves para el período que arranca el 6 de febrero
+NOTICIA17|Un pasajero se negó a activar el modo avión y dejó varados a más de 200 viajeros durante cas...
+DETALLE17|El incidente ocurrió mientras el avión ya salía hacia la pista; la restricción nocturna en Ben Gurión y el descanso obligatorio de la tripulación convirtieron minutos de conflicto en casi un día de espera
+FUENTE17|Infobae Mundo
+NOTICIA18|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
+DETALLE18|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE18|La Nacion
-NOTICIA19|Tarjetas de Feliz Navidad y próspero Año Nuevo 2027: cómo armarlas online para mandar por Wh...
-DETALLE19|Plantillas editables y generadores de imágenes con inteligencia artificial sirven para armar el saludo; la forma de enviarlo por WhatsApp influye en la calidad con que llega
+NOTICIA19|El surinamés de los mil nombres fue condenado por enviar mulas con cocaína a Europa y hacerl...
+DETALLE19|Recibió una pena de 11 años de prisión; ya había sido sentenciado dos veces y cumplió las penas en su país; tenía prohibido regresar a la Argentina y lo hizo con otra identidad
 FUENTE19|La Nacion
-NOTICIA20|Regalos de última hora para Navidad: qué comprar hoy que llegue a tiempo para el 24 de dicie...
-DETALLE20|Desde opciones digitales al instante hasta soluciones con retiro en el día, una guía práctica para resolver el arbolito sin resignar ingenio.
+NOTICIA20|Temporada 2027 de la Fórmula 1: fechas, horarios y pilotos confirmados
+DETALLE20|El próximo Campeonato Mundial ya tiene días cronograma para cada uno de los Grandes Premios; Franco Colapinto seguirá en Alpine
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
