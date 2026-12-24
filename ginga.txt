@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24.9 C - Mayormente despejado - Viento 30.9 km/h O
-ACTUALIZADO|2026-12-24 15:57:08
+CLIMA|24.9 C - Mayormente despejado - Viento 31.1 km/h O
+ACTUALIZADO|2026-12-24 16:01:17
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El dato que explica por qué el bitcoin podría llegar a repuntar el año que viene
-DETALLE1|Luego de una baja de casi el 45% en 2026, los especialistas mantienen su confianza en el “oro digital” y explican qué tendencias podrían marcar el rumbo del 2027
+NOTICIA1|Quién es Paapa Essiedu, el actor elegido para interpretar a Snape en la serie de Harry Potter
+DETALLE1|Fue convocado por el director Mark Mylod; recibió comentarios discriminatorios y hasta denunció amenazas
 FUENTE1|La Nacion
-NOTICIA2|Se anunciaron invitados de la delegación de España en la Feria del Libro porteña
-DETALLE2|Aunque no se descartan cambios tras el triunfo de la derecha en las últimas elecciones, el país invitado de honor en 2027 traerá a Rosa Montero, Manuel Rivas y Alana S. Portero, entre otros autores
+NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE2|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
 FUENTE2|La Nacion
-NOTICIA3|Femicidio en Dock Sud: asesinó a su pareja, enterró el cuerpo en un pozo ciego y fue detenid...
-DETALLE3|El acusado fue arrestado en el puente transbordador Avellaneda, que une ese partido con el barrio de La Boca sobre el Riachuelo
+NOTICIA3|Santa Claus tracker, en vivo: recorrido y llegada de Papá Noel a EE.UU. esta Navidad 2026
+DETALLE3|La tradición de monitorear la ruta de San Nicolás suma más de seis décadas y conecta a millones de personas en Nochebuena.
 FUENTE3|La Nacion
-NOTICIA4|Qué se sabe sobre el asueto bancario del 31 de diciembre
-DETALLE4|El BCRA emitió una comunicación específica para la jornada previa al Año Nuevo; a quiénes afecta y qué servicios se pueden usar
+NOTICIA4|El dato que explica por qué el bitcoin podría llegar a repuntar el año que viene
+DETALLE4|Luego de una baja de casi el 45% en 2026, los especialistas mantienen su confianza en el “oro digital” y explican qué tendencias podrían marcar el rumbo del 2027
 FUENTE4|La Nacion
-NOTICIA5|El impacto en las redes sociales: la entrevista con Pedro Rosemblat generó el pico más alto ...
-DETALLE5|Si bien el balance de la jornada fue positivo para el Presidente, los comentarios negativos se impusieron durante el reportaje; de “jubilados” a “Lali”, las palabras que marcaron el duelo
+NOTICIA5|Se anunciaron invitados de la delegación de España en la Feria del Libro porteña
+DETALLE5|Aunque no se descartan cambios tras el triunfo de la derecha en las últimas elecciones, el país invitado de honor en 2027 traerá a Rosa Montero, Manuel Rivas y Alana S. Portero, entre otros autores
 FUENTE5|La Nacion
-NOTICIA6|Apagones en el NOA: los gobernadores de Salta y Jujuy hicieron reclamos técnicos a la Secret...
-DETALLE6|Reclamaron un informe sobre las condiciones de despacho de energía y las reservas operativas; el último colapso dejó sin suministro al 98% de los usuarios salteños, al 90% de los jujeños, al 73% de los tucumanos y al 42% de los catamarqueños
+NOTICIA6|Femicidio en Dock Sud: asesinó a su pareja, enterró el cuerpo en un pozo ciego y fue detenid...
+DETALLE6|El acusado fue arrestado en el puente transbordador Avellaneda, que une ese partido con el barrio de La Boca sobre el Riachuelo
 FUENTE6|La Nacion
-NOTICIA7|Vendía esteroides anabólicos y hormonas sin receta ni control a través de redes sociales
-DETALLE7|El acusado ofrecía los productos a través del Marketplace de Facebook; fue imputado por el Ministerio Público de la Ciudad
+NOTICIA7|Qué se sabe sobre el asueto bancario del 31 de diciembre
+DETALLE7|El BCRA emitió una comunicación específica para la jornada previa al Año Nuevo; a quiénes afecta y qué servicios se pueden usar
 FUENTE7|La Nacion
-NOTICIA8|“¿Eres un hombre rico?“. Pampita en Iguazú: vacaciones de lujo con sus hijos y un sorprenden...
-DETALLE8|La modelo disfrutó de unos días de descanso y diversión rodeada de su familia
+NOTICIA8|El impacto en las redes sociales: la entrevista con Pedro Rosemblat generó el pico más alto ...
+DETALLE8|Si bien el balance de la jornada fue positivo para el Presidente, los comentarios negativos se impusieron durante el reportaje; de “jubilados” a “Lali”, las palabras que marcaron el duelo
 FUENTE8|La Nacion
-NOTICIA9|Horóscopo: ¿qué dice tu ascendente para hoy y el fin de semana del 25 de diciembre?
-DETALLE9|Los signos transitan una temporada que trae energía de determinación y concreción, por lo que es buena oportunidad para cerrar escenas
+NOTICIA9|Apagones en el NOA: los gobernadores de Salta y Jujuy hicieron reclamos técnicos a la Secret...
+DETALLE9|Reclamaron un informe sobre las condiciones de despacho de energía y las reservas operativas; el último colapso dejó sin suministro al 98% de los usuarios salteños, al 90% de los jujeños, al 73% de los tucumanos y al 42% de los catamarqueños
 FUENTE9|La Nacion
-NOTICIA10|Receta de vitel toné: así se prepara el plato tradicional de la Navidad
-DETALLE10|El clásico de la mesa argentina es el protagonista indiscutido de las Fiestas; esta preparación fría resulta ideal para mitigar las altas temperaturas y evitar el uso del horno
+NOTICIA10|Vendía esteroides anabólicos y hormonas sin receta ni control a través de redes sociales
+DETALLE10|El acusado ofrecía los productos a través del Marketplace de Facebook; fue imputado por el Ministerio Público de la Ciudad
 FUENTE10|La Nacion
-NOTICIA11|El Cóndor, la playa donde el río Negro se encuentra con el mar y el balneario no tiene ni mi...
-DETALLE11|A 30 kilómetros de Viedma florecen los acantilados, un viento constante, la colonia de loros barranqueros más grande del mundo y el inicio del Camino de la Costa
+NOTICIA11|“¿Eres un hombre rico?“. Pampita en Iguazú: vacaciones de lujo con sus hijos y un sorprenden...
+DETALLE11|La modelo disfrutó de unos días de descanso y diversión rodeada de su familia
 FUENTE11|La Nacion
-NOTICIA12|Tiene 40 años, es argentino y vive a 21 grados bajo cero en la tierra de Papá Noel"
-DETALLE12|Nahuel Ríos reside en el Ártico finlandés, donde enfrenta a diario la noche polar y temperaturas extremas; cómo es su experiencia de dormir en una casa rodante y viajar por las calles cubiertas de hielo para llegar a destino
+NOTICIA12|Horóscopo: ¿qué dice tu ascendente para hoy y el fin de semana del 25 de diciembre?
+DETALLE12|Los signos transitan una temporada que trae energía de determinación y concreción, por lo que es buena oportunidad para cerrar escenas
 FUENTE12|La Nacion
-NOTICIA13|¿A qué hora se estrena la serie de Harry Potter?
-DETALLE13|La producción de HBO Max tendrá ocho capítulos; cuándo se podrá ver en la Argentina y a partir de qué horario
+NOTICIA13|Receta de vitel toné: así se prepara el plato tradicional de la Navidad
+DETALLE13|El clásico de la mesa argentina es el protagonista indiscutido de las Fiestas; esta preparación fría resulta ideal para mitigar las altas temperaturas y evitar el uso del horno
 FUENTE13|La Nacion
-NOTICIA14|La llamativa publicación de la madre de Tini Stoessel para Navidad: ¿esconde un mensaje?
-DETALLE14|Mariana Muzlera recurrió a sus redes sociales para desear felices fiestas a sus seguidores pero eligió una canción muy particular; ¿un pedido para su hija?
+NOTICIA14|El Cóndor, la playa donde el río Negro se encuentra con el mar y el balneario no tiene ni mi...
+DETALLE14|A 30 kilómetros de Viedma florecen los acantilados, un viento constante, la colonia de loros barranqueros más grande del mundo y el inicio del Camino de la Costa
 FUENTE14|La Nacion
-NOTICIA15|Por dónde está Papá Noel EN VIVO: horarios, cuándo llega y el camino en Nochebuena según San...
-DETALLE15|La iniciativa comenzó en 2004 y acaparó la atención de grandes y chicos; seguí en directo su recorrido
+NOTICIA15|Tiene 40 años, es argentino y vive a 21 grados bajo cero en la tierra de Papá Noel"
+DETALLE15|Nahuel Ríos reside en el Ártico finlandés, donde enfrenta a diario la noche polar y temperaturas extremas; cómo es su experiencia de dormir en una casa rodante y viajar por las calles cubiertas de hielo para llegar a destino
 FUENTE15|La Nacion
-NOTICIA16|Elsa Pataky, referente fitness: “A los 50 ganás en madurez, pero perdés en vitalidad”
-DETALLE16|Nacida en España, la actriz y referencia del mundo de la bienestar expresó cómo es vivir en Australia y de qué manera encara la longevidad
+NOTICIA16|¿A qué hora se estrena la serie de Harry Potter?
+DETALLE16|La producción de HBO Max tendrá ocho capítulos; cuándo se podrá ver en la Argentina y a partir de qué horario
 FUENTE16|La Nacion
-NOTICIA17|Accesibilidad e impacto ambiental: una obra en una plaza emblemática divide opiniones entre ...
-DETALLE17|La Comuna 14 avanza con el reemplazo de los tradicionales caminos con el objetivo de mejorar la circulación y facilitar el mantenimiento; reclamos por la pérdida del paisaje histórico
+NOTICIA17|La llamativa publicación de la madre de Tini Stoessel para Navidad: ¿esconde un mensaje?
+DETALLE17|Mariana Muzlera recurrió a sus redes sociales para desear felices fiestas a sus seguidores pero eligió una canción muy particular; ¿un pedido para su hija?
 FUENTE17|La Nacion
-NOTICIA18|US$4000 millones: fuerte expectativa en el agro por una nueva ley que abre un negocio de alc...
-DETALLE18|Referentes del sector aseguran que la legislación sobre mercados de carbono permitirá dar previsibilidad a proyectos de largo plazo, atraer capitales y desarrollar una actividad con potencial exportador
+NOTICIA18|Por dónde está Papá Noel EN VIVO: horarios, cuándo llega y el camino en Nochebuena según San...
+DETALLE18|La iniciativa comenzó en 2004 y acaparó la atención de grandes y chicos; seguí en directo su recorrido
 FUENTE18|La Nacion
-NOTICIA19|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
-DETALLE19|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA19|Elsa Pataky, referente fitness: “A los 50 ganás en madurez, pero perdés en vitalidad”
+DETALLE19|Nacida en España, la actriz y referencia del mundo de la bienestar expresó cómo es vivir en Australia y de qué manera encara la longevidad
 FUENTE19|La Nacion
-NOTICIA20|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE20|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
+NOTICIA20|Accesibilidad e impacto ambiental: una obra en una plaza emblemática divide opiniones entre ...
+DETALLE20|La Comuna 14 avanza con el reemplazo de los tradicionales caminos con el objetivo de mejorar la circulación y facilitar el mantenimiento; reclamos por la pérdida del paisaje histórico
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
