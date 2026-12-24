@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.2 C - Despejado - Viento 30.2 km/h O
-ACTUALIZADO|2026-12-24 08:48:54
+CLIMA|17.6 C - Despejado - Viento 31.2 km/h O
+ACTUALIZADO|2026-12-24 09:02:33
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Ucrania denunció que Rusia violó la tregua navideña: “Atacaron infraestructura esencial y ah...
-DETALLE1|Explosiones sacudieron Zaporizhzhia y bombardeos cortaron los suministros básicos en el Donbás, en una jornada de acusaciones cruzadas entre Kiev y Moscú
+NOTICIA1|“No nos queda otra opción”: el plan de un pueblo francés para frenar la despoblación y evita...
+DETALLE1|Dieuze, en Mosela, perdió más de mil habitantes en 15 años y vio caer sus nacimientos a la mitad; el alcalde Jérôme Lang lanzará en enero de 2027 un programa económico escalonados para atraer familias jóvenes
 FUENTE1|Infobae Mundo
-NOTICIA2|La economía china agrava sus desequilibrios internos y aumenta las tensiones comerciales con...
-DETALLE2|El debilitamiento del gasto familiar, el deterioro del mercado residencial y la sobrecapacidad fabril impulsan las ventas externas, mientras Pekín descarta un rescate amplio y programas de estímulo de gran escala
-FUENTE2|Infobae Mundo
-NOTICIA3|SpaceX reconoció haber limitado en octubre el uso de Starlink por parte de Ucrania
-DETALLE3|Las fuerzas de EEUU llegaron a replantearse su relación contractual con SpaceX a raíz de la controversia
-FUENTE3|Infobae Mundo
-NOTICIA4|Receta exprés: cómo preparar en 15 minutos un plato fresco, rico y abundante para Navidad
-DETALLE4|Evitá encender el horno con esta alternativa rápida y sencilla, ideal para compartir en familia como entrada antes del plato principal
-FUENTE4|La Nacion
-NOTICIA5|Javier Milei y sus medidas, EN VIVO: todas la novedades del Gobierno, minuto a minuto
-DETALLE5|Tras la entrevista en Gelatina, el Presidente volvió a compartir en sus redes fotos y videos de compras navideñas, en busca de mostrar situaciones de consumo mientras los indicadores reflejan un estancamiento de la economía.
-FUENTE5|Clarin
-NOTICIA6|Atención jubilados: PAMI cambia la forma de retirar medicamentos en las farmacias en 2027
-DETALLE6|Esta nueva modalidad contempla las autorizaciones a familiares y personas cercanas. Las entregas de medicamentos quedarán registradas en el sistema de la farmacia.
-FUENTE6|Clarin
-NOTICIA7|Viajes a la Costa: las multas en la ruta superan los $2 millones
-DETALLE7|Los montos se actualizarán nuevamente en enero, de cara a las vacaciones, cuando el valor de referencia varíe
+NOTICIA2|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE2|La Nacion
+NOTICIA3|Córdoba: el gobernador Llaryora logró una reforma electoral y tendrá más margen para definir...
+DETALLE3|El plazo de la convocatoria a las urnas se redujo de 90 a 60 días; la oposición se retiró del recinto
+FUENTE3|La Nacion
+NOTICIA4|Ucrania denunció que Rusia violó la tregua navideña: “Atacaron infraestructura esencial y ah...
+DETALLE4|Explosiones sacudieron Zaporizhzhia y bombardeos cortaron los suministros básicos en el Donbás, en una jornada de acusaciones cruzadas entre Kiev y Moscú
+FUENTE4|Infobae Mundo
+NOTICIA5|La economía china agrava sus desequilibrios internos y aumenta las tensiones comerciales con...
+DETALLE5|El debilitamiento del gasto familiar, el deterioro del mercado residencial y la sobrecapacidad fabril impulsan las ventas externas, mientras Pekín descarta un rescate amplio y programas de estímulo de gran escala
+FUENTE5|Infobae Mundo
+NOTICIA6|SpaceX reconoció haber limitado en octubre el uso de Starlink por parte de Ucrania
+DETALLE6|Las fuerzas de EEUU llegaron a replantearse su relación contractual con SpaceX a raíz de la controversia
+FUENTE6|Infobae Mundo
+NOTICIA7|Receta exprés: cómo preparar en 15 minutos un plato fresco, rico y abundante para Navidad
+DETALLE7|Evitá encender el horno con esta alternativa rápida y sencilla, ideal para compartir en familia como entrada antes del plato principal
 FUENTE7|La Nacion
-NOTICIA8|Las cuatro tradiciones navideñas más insólitas del mundo
-DETALLE8|Desde el pollo frito en Japón hasta el temido Krampus en Austria
-FUENTE8|La Nacion
-NOTICIA9|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
-DETALLE9|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE9|La Nacion
-NOTICIA10|Automovilismo: murió Ricardo Degoumois, expiloto de TC Pista, a los 27 años
-DETALLE10|El joven fue encontrado sin vida en su domicilio de la provincia de Santa Fe; había comenzado su carrera automovilística cuando era un niño y ahora se dedicaba a la abogacía
+NOTICIA8|Javier Milei y sus medidas, EN VIVO: todas la novedades del Gobierno, minuto a minuto
+DETALLE8|Tras la entrevista en Gelatina, el Presidente volvió a compartir en sus redes fotos y videos de compras navideñas, en busca de mostrar situaciones de consumo mientras los indicadores reflejan un estancamiento de la economía.
+FUENTE8|Clarin
+NOTICIA9|Atención jubilados: PAMI cambia la forma de retirar medicamentos en las farmacias en 2027
+DETALLE9|Esta nueva modalidad contempla las autorizaciones a familiares y personas cercanas. Las entregas de medicamentos quedarán registradas en el sistema de la farmacia.
+FUENTE9|Clarin
+NOTICIA10|Viajes a la Costa: las multas en la ruta superan los $2 millones
+DETALLE10|Los montos se actualizarán nuevamente en enero, de cara a las vacaciones, cuando el valor de referencia varíe
 FUENTE10|La Nacion
-NOTICIA11|Los rebeldes hutíes reivindicaron cuatro ataques contra instalaciones energéticas en Arabia ...
-DETALLE11|Los insurgentes yemeníes dijeron actuar en represalia por las "brutales masacres" del reino saudí contra su pueblo. La coalición liderada por Riad aseguró haber interceptado un misil balístico y cuatro drones
-FUENTE11|Infobae Mundo
-NOTICIA12|Dólar hoy y dólar blue, EN VIVO: cotización, riesgo país y las últimas noticias este jueves ...
-DETALLE12|El precio del dólar oficial se ubica en $ 1.655 para la venta en las pizarras del Banco Nación, mientras que el dólar blue está en $ 1.705 en el mercado informal. Seguí todas las cotizaciones, minuto a minuto.
-FUENTE12|Clarin
-NOTICIA13|Rusia y Ucrania realizaron un canje de cuerpos de militares caídos en combate en medio de la...
-DETALLE13|El intercambio, supervisado en la frontera bielorrusa, se concretó durante la primera jornada del alto el fuego promovido por Donald Trump, quien lo celebró como “un paso adelante hacia la paz”
+NOTICIA11|Las cuatro tradiciones navideñas más insólitas del mundo
+DETALLE11|Desde el pollo frito en Japón hasta el temido Krampus en Austria
+FUENTE11|La Nacion
+NOTICIA12|Automovilismo: murió Ricardo Degoumois, expiloto de TC Pista, a los 27 años
+DETALLE12|El joven fue encontrado sin vida en su domicilio de la provincia de Santa Fe; había comenzado su carrera automovilística cuando era un niño y ahora se dedicaba a la abogacía
+FUENTE12|La Nacion
+NOTICIA13|Los rebeldes hutíes reivindicaron cuatro ataques contra instalaciones energéticas en Arabia ...
+DETALLE13|Los insurgentes yemeníes dijeron actuar en represalia por las "brutales masacres" del reino saudí contra su pueblo. La coalición liderada por Riad aseguró haber interceptado un misil balístico y cuatro drones
 FUENTE13|Infobae Mundo
-NOTICIA14|Se registró una leve mejora en las economías regionales, aunque la mayoría sigue en crisis
-DETALLE14|La producción hortícola mejoró su situación y pasó a integrar las actividades en condición de prosperidad.No obstante, el informe de Coninagro todavía registra 8 producciones en rojo, de las 19 relevadas.
+NOTICIA14|Dólar hoy y dólar blue, EN VIVO: cotización, riesgo país y las últimas noticias este jueves ...
+DETALLE14|El precio del dólar oficial se ubica en $ 1.655 para la venta en las pizarras del Banco Nación, mientras que el dólar blue está en $ 1.705 en el mercado informal. Seguí todas las cotizaciones, minuto a minuto.
 FUENTE14|Clarin
-NOTICIA15|Navidad 2026: tres oraciones para bendecir la mesa en Nochebuena y dar gracias en familia ho...
-DETALLE15|Antes de comenzar la cena del 24 de diciembre, muchas familias hacen una pausa para agradecer por los alimentos, recordar el nacimiento de Jesús y pedir por quienes atraviesan momentos difíciles. Estas son algunas plegarias para compartir alrededor de la mesa, con una versión breve y otras más extensas.
-FUENTE15|Clarin
-NOTICIA16|Investigadores prueban por primera vez que los neandertales usaban ocre rojo para trabajar p...
-DETALLE16|Tres piezas fabricadas con costillas de caballo, recuperadas en 1952 en Alemania, resuelven un debate que duró décadas sobre el rol práctico de este pigmento mineral en la prehistoria
-FUENTE16|Infobae Mundo
-NOTICIA17|Hay alerta roja y naranja por tormentas y calor extremo para este jueves 24 de diciembre: la...
-DETALLE17|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires la máxima será de 30 grados
-FUENTE17|La Nacion
-NOTICIA18|Ucrania y los líderes de Europa pidieron a Rusia que prorrogue la tregua, mientras se mantie...
-DETALLE18|La pausa comenzó después de un bombardeo ruso que se prolongó durante casi 24 horas y dejó más de una docena de muertos, además de daños en edificios residenciales e incendios en la sede de la Cruz Roja Internacional en Kiev
+NOTICIA15|Rusia y Ucrania realizaron un canje de cuerpos de militares caídos en combate en medio de la...
+DETALLE15|El intercambio, supervisado en la frontera bielorrusa, se concretó durante la primera jornada del alto el fuego promovido por Donald Trump, quien lo celebró como “un paso adelante hacia la paz”
+FUENTE15|Infobae Mundo
+NOTICIA16|Se registró una leve mejora en las economías regionales, aunque la mayoría sigue en crisis
+DETALLE16|La producción hortícola mejoró su situación y pasó a integrar las actividades en condición de prosperidad.No obstante, el informe de Coninagro todavía registra 8 producciones en rojo, de las 19 relevadas.
+FUENTE16|Clarin
+NOTICIA17|Navidad 2026: tres oraciones para bendecir la mesa en Nochebuena y dar gracias en familia ho...
+DETALLE17|Antes de comenzar la cena del 24 de diciembre, muchas familias hacen una pausa para agradecer por los alimentos, recordar el nacimiento de Jesús y pedir por quienes atraviesan momentos difíciles. Estas son algunas plegarias para compartir alrededor de la mesa, con una versión breve y otras más extensas.
+FUENTE17|Clarin
+NOTICIA18|Investigadores prueban por primera vez que los neandertales usaban ocre rojo para trabajar p...
+DETALLE18|Tres piezas fabricadas con costillas de caballo, recuperadas en 1952 en Alemania, resuelven un debate que duró décadas sobre el rol práctico de este pigmento mineral en la prehistoria
 FUENTE18|Infobae Mundo
-NOTICIA19|Dólar tarjeta hoy: a cuánto cotiza este jueves 24 de diciembre
-DETALLE19|Mirá la cotización para la compra y venta del dólar tarjeta hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
-FUENTE19|Clarin
-NOTICIA20|Dólar CCL hoy: a cuánto cotiza este jueves 24 de diciembre
-DETALLE20|Mirá la cotización para la compra y venta del dólar CCL hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
-FUENTE20|Clarin
+NOTICIA19|Hay alerta roja y naranja por tormentas y calor extremo para este jueves 24 de diciembre: la...
+DETALLE19|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires la máxima será de 30 grados
+FUENTE19|La Nacion
+NOTICIA20|Ucrania y los líderes de Europa pidieron a Rusia que prorrogue la tregua, mientras se mantie...
+DETALLE20|La pausa comenzó después de un bombardeo ruso que se prolongó durante casi 24 horas y dejó más de una docena de muertos, además de daños en edificios residenciales e incendios en la sede de la Cruz Roja Internacional en Kiev
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
