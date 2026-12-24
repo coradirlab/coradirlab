@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24.8 C - Parcialmente nublado - Viento 30.7 km/h NO
-ACTUALIZADO|2026-12-24 17:20:25
+CLIMA|24.6 C - Parcialmente nublado - Viento 30.7 km/h NO
+ACTUALIZADO|2026-12-24 18:00:01
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|De custodiar a los Milei a ser desalojado de Diputados: la historia del militante libertario...
-DETALLE1|Participó del armado partidario en la ciudad de Buenos Aires y fue dos veces candidato a legislador porteño; reivindicado por los Menem y resistido por Las Fuerzas del Cielo, integra la militancia de la primera hora
+NOTICIA1|Harry Potter vuelve en Navidad: los nuevos protagonistas y el guiño de Messi
+DETALLE1|A 25 años del estreno de la primera película, HBO Max presenta una nueva adaptación de la saga literaria de J. K. Rowling con un elenco renovado
 FUENTE1|La Nacion
-NOTICIA2|Las tasas en pesos le volvieron a ganar al dólar por tercer año consecutivo
-DETALLE2|La estrategia permitió obtener un retorno de 11,7% en moneda dura durante 2026; acumula una ganancia de 96% desde el inicio del gobierno de Javier Milei
+NOTICIA2|Vuelve al circuito femenino después de ser madre y casi tres años después de anunciar su retiro
+DETALLE2|La italiana Camila Giorgi regresa al WTA Tour en las próximas semanas
 FUENTE2|La Nacion
 NOTICIA3|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
 DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Facundo Pereyra, gastroenterólogo: “El secreto para bajar de peso es el hábito y lograr que ...
-DETALLE4|El especialista en medicina funcional digestiva y creador de un método para dejar de pelear con el cuerpo aseguró a LA NACION que adelgazar no siempre es cuestión de voluntad ni de contar calorías; cómo detectar síntomas, desinflamarnos y mejorar el vínculo con lo que comemos
+NOTICIA4|Las acciones argentinas extendieron el rebote y las reservas brutas del BCRA cerraron en el ...
+DETALLE4|Fue al cabo de una rueda reducida por Nochebuena; las tenencias de la entidad alcanzaron los US$52.978 millones; el Merval subió y acumuló cuatro semanas consecutivas de mejoras en dólares; el riesgo país se mantuvo en 792 puntos básicos y el dólar operó sin cambios
 FUENTE4|La Nacion
-NOTICIA5|La rutina de Marta Beatriz Echaúl, empresaria de 101 años: “No me gusta ir al médico, y tomo...
-DETALLE5|La mujer es propietaria de Santa Marta, una empresa de transporte ubicada en Pompeya, al sur de la Ciudad; “Además de la salud, el trabajo es lo más importante”, manifestó en los estudios de LN+
-FUENTE5|La Nacion
-NOTICIA6|El plan de la nueva alcaldesa de Los Ángeles para ayudar a vendedores ambulantes inmigrantes...
-DETALLE6|Qué propone Nithya Raman para los vendedores ambulantes de Los Ángeles: permisos más ágiles, créditos y servicios, y qué límites tiene frente al ICE.
+NOTICIA5|Los hutíes capturaron una montaña estratégica sobre una ciudad sitiada de Yemen: hay un mill...
+DETALLE5|El gobierno respaldado por Arabia Saudita teme que los combates lleguen al centro de Taiz, donde la comida y el combustible escasean desde que los rebeldes cerraron los accesos en octubre
+FUENTE5|Infobae Mundo
+NOTICIA6|La leyenda continúa: se viene una serie sobre la vida de Martín Karadagián, el creador de Ti...
+DETALLE6|El proyecto se complementa con una película animada en Titanes en el ring; del tema habla la hija del hombre del catch
 FUENTE6|La Nacion
-NOTICIA7|Otro apagón en el NOA: los gobernadores de Salta y Jujuy reclamaron al Gobierno frente a dos...
-DETALLE7|Exigieron un informe sobre las condiciones de despacho de energía y las reservas operativas; el último colapso dejó sin suministro al 98% de los usuarios salteños, al 90% de los jujeños, al 73% de los tucumanos y al 42% de los catamarqueños
+NOTICIA7|De custodiar a los Milei a ser desalojado de Diputados: la historia del militante libertario...
+DETALLE7|Participó del armado partidario en la ciudad de Buenos Aires y fue dos veces candidato a legislador porteño; reivindicado por los Menem y resistido por Las Fuerzas del Cielo, integra la militancia de la primera hora
 FUENTE7|La Nacion
-NOTICIA8|Hospitales públicos: la Ciudad reconoció a los médicos que hicieron las primeras cirugías de...
-DETALLE8|Pertenecen a siete hospitales; su sistema interdisciplinario integra tecnologías avanzadas y resuelve problemas quirúrgicos complejos con mayor precisión
+NOTICIA8|Las tasas en pesos le volvieron a ganar al dólar por tercer año consecutivo
+DETALLE8|La estrategia permitió obtener un retorno de 11,7% en moneda dura durante 2026; acumula una ganancia de 96% desde el inicio del gobierno de Javier Milei
 FUENTE8|La Nacion
-NOTICIA9|La Fiscalía de Jalisco recula y pide el sobreseimiento del escritor Sergio-Jesús Rodríguez
-DETALLE9|El Ministerio Público mexicano rectifica tras la indignación que provocó la vinculación a proceso del novelista, acusado de apología del delito por escribir una novela en la que se inspiró un feminicida
+NOTICIA9|Facundo Pereyra, gastroenterólogo: “El secreto para bajar de peso es el hábito y lograr que ...
+DETALLE9|El especialista en medicina funcional digestiva y creador de un método para dejar de pelear con el cuerpo aseguró a LA NACION que adelgazar no siempre es cuestión de voluntad ni de contar calorías; cómo detectar síntomas, desinflamarnos y mejorar el vínculo con lo que comemos
 FUENTE9|La Nacion
-NOTICIA10|Dos provincias denunciaron a Nación por los reiterados cortes de luz: "Pedimos una auditoría"
-DETALLE10|El gobernador de Jujuy posteó en sus redes sociales un mensaje en el que anunció el reclamo en conjunto con el mandatario de Salta, tras un nuevo apagón en el NOA.Además de esas provincias, los ciudadanos de Tucumán, Catamarca y Santiago del Estero también sufrieron cortes. Sin embargo, sus gobernadores aún no se pr...
-FUENTE10|Clarin
-NOTICIA11|El petróleo cerró a la baja luego de que Trump descartara una acción militar inmediata contr...
-DETALLE11|Los futuros del Brent cedieron 0,1% hasta 90,53 dólares por barril, mientras el WTI bajó 0,5% a 80,88 dólares tras el anuncio de Washington sobre el conflicto en la región
-FUENTE11|Infobae Mundo
-NOTICIA12|La entrevista Milei-Rosemblat: los referentes del peronismo guardaron silencio, pero en la o...
-DETALLE12|A diferencia de los festejos en el Gabinete, no hubo menciones de Cristina Kirchner, Axel Kicillof o Sergio Massa; pero la contradicción presidencial por la criptomoneda se viralizó
+NOTICIA10|La rutina de Marta Beatriz Echaúl, empresaria de 101 años: “No me gusta ir al médico, y tomo...
+DETALLE10|La mujer es propietaria de Santa Marta, una empresa de transporte ubicada en Pompeya, al sur de la Ciudad; “Además de la salud, el trabajo es lo más importante”, manifestó en los estudios de LN+
+FUENTE10|La Nacion
+NOTICIA11|El plan de la nueva alcaldesa de Los Ángeles para ayudar a vendedores ambulantes inmigrantes...
+DETALLE11|Qué propone Nithya Raman para los vendedores ambulantes de Los Ángeles: permisos más ágiles, créditos y servicios, y qué límites tiene frente al ICE.
+FUENTE11|La Nacion
+NOTICIA12|Otro apagón en el NOA: los gobernadores de Salta y Jujuy reclamaron al Gobierno frente a dos...
+DETALLE12|Exigieron un informe sobre las condiciones de despacho de energía y las reservas operativas; el último colapso dejó sin suministro al 98% de los usuarios salteños, al 90% de los jujeños, al 73% de los tucumanos y al 42% de los catamarqueños
 FUENTE12|La Nacion
-NOTICIA13|Gustavo Álvarez fue presentado en Independiente: firmó hasta diciembre de 2027 y anticipó có...
-DETALLE13|Acompañado por el presidente Luciano Nakis, el director técnico fue presentado formalmente en el estadio Libertadores de América-Ricardo Enrique Bochini.Durante el acto, remarcó que su prioridad consistirá en enfocarse partido a partido y promover juveniles de las divisiones inferiores.
-FUENTE13|Clarin
-NOTICIA14|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE14|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
+NOTICIA13|Hospitales públicos: la Ciudad reconoció a los médicos que hicieron las primeras cirugías de...
+DETALLE13|Pertenecen a siete hospitales; su sistema interdisciplinario integra tecnologías avanzadas y resuelve problemas quirúrgicos complejos con mayor precisión
+FUENTE13|La Nacion
+NOTICIA14|La Fiscalía de Jalisco recula y pide el sobreseimiento del escritor Sergio-Jesús Rodríguez
+DETALLE14|El Ministerio Público mexicano rectifica tras la indignación que provocó la vinculación a proceso del novelista, acusado de apología del delito por escribir una novela en la que se inspiró un feminicida
 FUENTE14|La Nacion
-NOTICIA15|La Navidad gaucha: los pesebres criollos y una Nochebuena con guitarreros, fogones y pasteles
-DETALLE15|Las tradiciones criollas adaptaron a las pampas la celebración introducida en la conquista y propagada por jesuitas y franciscanos
-FUENTE15|La Nacion
-NOTICIA16|Tiros en el peaje: diez detenidos y 910 kilos de cocaína en el “procedimiento más importante...
-DETALLE16|Entre los arrestados hay un oficial de la Policía de Santa Fe en disponibilidad que llegó a ocupar cargos jerárquicos en el área antidrogas y el intendente de la comuna de Villa Saralegui, donde aterrizaban las avionetas procedentes de Bolivia
-FUENTE16|La Nacion
-NOTICIA17|Tiene 40 años, es argentino y vive a 21 grados bajo cero en la tierra de Papá Noel"
-DETALLE17|Nahuel Ríos reside en el Ártico finlandés, donde enfrenta a diario la noche polar y temperaturas extremas; cómo es su experiencia de dormir en una casa rodante y viajar por las calles cubiertas de hielo para llegar a destino
+NOTICIA15|Dos provincias denunciaron a Nación por los reiterados cortes de luz: "Pedimos una auditoría"
+DETALLE15|El gobernador de Jujuy posteó en sus redes sociales un mensaje en el que anunció el reclamo en conjunto con el mandatario de Salta, tras un nuevo apagón en el NOA.Además de esas provincias, los ciudadanos de Tucumán, Catamarca y Santiago del Estero también sufrieron cortes. Sin embargo, sus gobernadores aún no se pr...
+FUENTE15|Clarin
+NOTICIA16|El petróleo cerró a la baja luego de que Trump descartara una acción militar inmediata contr...
+DETALLE16|Los futuros del Brent cedieron 0,1% hasta 90,53 dólares por barril, mientras el WTI bajó 0,5% a 80,88 dólares tras el anuncio de Washington sobre el conflicto en la región
+FUENTE16|Infobae Mundo
+NOTICIA17|La entrevista Milei-Rosemblat: los referentes del peronismo guardaron silencio, pero en la o...
+DETALLE17|A diferencia de los festejos en el Gabinete, no hubo menciones de Cristina Kirchner, Axel Kicillof o Sergio Massa; pero la contradicción presidencial por la criptomoneda se viralizó
 FUENTE17|La Nacion
-NOTICIA18|Cuánto le rindió Miguel Merentiel a Boca y por qué la oferta de Tigres cambia el escenario
-DETALLE18|El club desestimó una propuesta de 4.000.0000 de dólares; el delantero busca una mejora salarial y su contrato vence dentro de un año
-FUENTE18|La Nacion
-NOTICIA19|El diputado Paulón insistirá con el juicio político a Milei por sus dichos sobre $LIBRA
-DETALLE19|El Presidente aseguró en la entrevista con Pedro Rosemblat que se comprometió a realizar un posteo para difundir el lanzamiento de la criptomoneda y mencionó a Davis y a Novelli
+NOTICIA18|Gustavo Álvarez fue presentado en Independiente: firmó hasta diciembre de 2027 y anticipó có...
+DETALLE18|Acompañado por el presidente Luciano Nakis, el director técnico fue presentado formalmente en el estadio Libertadores de América-Ricardo Enrique Bochini.Durante el acto, remarcó que su prioridad consistirá en enfocarse partido a partido y promover juveniles de las divisiones inferiores.
+FUENTE18|Clarin
+NOTICIA19|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE19|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
 FUENTE19|La Nacion
-NOTICIA20|Un estudio estimó el estremecedor número de muertos que dejó el doble terremoto de junio en ...
-DETALLE20|La cifra es cinco veces más alta que la reportada por el gobierno de Delcy Rodríguez.Los sismos consecutivos de magnitud 7,2 y 7,5 azotaron el norte del país.
-FUENTE20|Clarin
+NOTICIA20|La Navidad gaucha: los pesebres criollos y una Nochebuena con guitarreros, fogones y pasteles
+DETALLE20|Las tradiciones criollas adaptaron a las pampas la celebración introducida en la conquista y propagada por jesuitas y franciscanos
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
