@@ -1,37 +1,37 @@
 CANAL|CoradirLab TV
 CLIMA|22.5 C - Parcialmente nublado - Viento 29.2 km/h O
-ACTUALIZADO|2026-12-24 13:01:18
+ACTUALIZADO|2026-12-24 13:06:17
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Los bancos se suman al asueto del 31 de diciembre tras el reclamo del gremio
-DETALLE1|Las sucursales permanecerán cerradas en la última jornada del año; La Bancaria había cuestionado directamente a Javier Milei
+NOTICIA1|Santa Claus tracker, en vivo: recorrido y llegada de Papá Noel a EE.UU. esta Navidad 2026
+DETALLE1|La tradición de monitorear la ruta de San Nicolás suma más de seis décadas y conecta a millones de personas en Nochebuena.
 FUENTE1|La Nacion
-NOTICIA2|Por dónde está Papá Noel EN VIVO: horarios, cuándo llega y el camino en Nochebuena según San...
-DETALLE2|La iniciativa comenzó en 2004 y acaparó la atención de grandes y chicos; seguí en directo su recorrido
+NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE2|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Los bancos se suman al asueto del 31 de diciembre tras el reclamo del gremio
+DETALLE3|Las sucursales permanecerán cerradas en la última jornada del año; La Bancaria había cuestionado directamente a Javier Milei
 FUENTE3|La Nacion
-NOTICIA4|En su mensaje de fin de año, Macri dijo que Pro debe ser el “garante” del cambio, pero evitó...
-DETALLE4|El expresidente mantuvo la postura ambigua y evitó hablar sobre la candidatura de Lacunza o un eventual acuerdo con Milei; crece la tensión interna por el futuro de su partido
+NOTICIA4|Por dónde está Papá Noel EN VIVO: horarios, cuándo llega y el camino en Nochebuena según San...
+DETALLE4|La iniciativa comenzó en 2004 y acaparó la atención de grandes y chicos; seguí en directo su recorrido
 FUENTE4|La Nacion
-NOTICIA5|Zelensky denunció muertos y heridos en Ucrania tras las violaciones a la tregua navideña por...
-DETALLE5|El Estado Mayor de Kiev registró más de cien vulneraciones del cese de hostilidades, principalmente en Donetsk, con empleo de artillería, morteros, aeronaves no tripuladas y armas ligeras, según el informe de las fuerzas armadas
-FUENTE5|Infobae Mundo
-NOTICIA6|Emily in Paris regresa hoy con nuevos personajes: quiénes se suman a la historia
-DETALLE6|La sexta y última entrega de la serie protagonizada por Lily Collins ya está disponible en Netflix
+NOTICIA5|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
+DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE5|La Nacion
+NOTICIA6|En su mensaje de fin de año, Macri dijo que Pro debe ser el “garante” del cambio, pero evitó...
+DETALLE6|El expresidente mantuvo la postura ambigua y evitó hablar sobre la candidatura de Lacunza o un eventual acuerdo con Milei; crece la tensión interna por el futuro de su partido
 FUENTE6|La Nacion
-NOTICIA7|Rusia prohibió la entrada a cerca de 150 representantes europeos en respuesta a las últimas ...
-DETALLE7|
+NOTICIA7|Zelensky denunció muertos y heridos en Ucrania tras las violaciones a la tregua navideña por...
+DETALLE7|El Estado Mayor de Kiev registró más de cien vulneraciones del cese de hostilidades, principalmente en Donetsk, con empleo de artillería, morteros, aeronaves no tripuladas y armas ligeras, según el informe de las fuerzas armadas
 FUENTE7|Infobae Mundo
-NOTICIA8|Santa Claus tracker, en vivo: recorrido y llegada de Papá Noel a EE.UU. esta Navidad 2026
-DETALLE8|La tradición de monitorear la ruta de San Nicolás suma más de seis décadas y conecta a millones de personas en Nochebuena.
+NOTICIA8|Emily in Paris regresa hoy con nuevos personajes: quiénes se suman a la historia
+DETALLE8|La sexta y última entrega de la serie protagonizada por Lily Collins ya está disponible en Netflix
 FUENTE8|La Nacion
-NOTICIA9|La medida de la CBP en vigor hasta el 17 de enero sobre un paso fronterizo en Texas
-DETALLE9|La CBP adelanta a las 7 hs la apertura de los carriles hacia México del puente Colombia-Solidaridad, en Laredo, hasta el 17 de enero de 2027.
-FUENTE9|La Nacion
-NOTICIA10|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE10|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
+NOTICIA9|Rusia prohibió la entrada a cerca de 150 representantes europeos en respuesta a las últimas ...
+DETALLE9|
+FUENTE9|Infobae Mundo
+NOTICIA10|La medida de la CBP en vigor hasta el 17 de enero sobre un paso fronterizo en Texas
+DETALLE10|La CBP adelanta a las 7 hs la apertura de los carriles hacia México del puente Colombia-Solidaridad, en Laredo, hasta el 17 de enero de 2027.
 FUENTE10|La Nacion
 NOTICIA11|Facundo Pereyra, gastroenterólogo: “El secreto para bajar de peso es el hábito y lograr que ...
 DETALLE11|El especialista en medicina funcional digestiva y creador de un método para dejar de pelear con el cuerpo aseguró a LA NACION que adelgazar no siempre es cuestión de voluntad ni de contar calorías; cómo detectar síntomas, desinflamarnos y mejorar el vínculo con lo que comemos
