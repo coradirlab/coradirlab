@@ -1,13 +1,13 @@
 CANAL|CoradirLab TV
-CLIMA|16 C - Parcialmente nublado - Viento 24.2 km/h O
-ACTUALIZADO|2026-12-24 01:30:11
+CLIMA|15.6 C - Parcialmente nublado - Viento 26 km/h O
+ACTUALIZADO|2026-12-24 02:01:17
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Alerta de inundaciones de Nueva York a Florida: avanza una ráfaga de aire frío y se espera n...
-DETALLE1|Alerta de inundaciones por la tormenta de Navidad: hasta 15 cm de lluvia del Sureste a Nueva Inglaterra, ventiscas en el Medio Oeste y tornado en Texas.
+NOTICIA1|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
+DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
-DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|Alerta de inundaciones de Nueva York a Florida: avanza una ráfaga de aire frío y se espera n...
+DETALLE2|Alerta de inundaciones por la tormenta de Navidad: hasta 15 cm de lluvia del Sureste a Nueva Inglaterra, ventiscas en el Medio Oeste y tornado en Texas.
 FUENTE2|La Nacion
 NOTICIA3|Roberto Burle Marx: el paisajista brasileño que revolucionó el diseño de jardines
 DETALLE3|Con curvas, colores vibrantes y especies tropicales, el paisajista trasladó la libertad de la pintura moderna a jardines, plazas y parques que hoy forman parte de su extraordinario legado
@@ -21,11 +21,11 @@ FUENTE5|Clarin
 NOTICIA6|35 migrantes ganan El Gordo de la Lotería de Navidad y viven una emoción inesperada: no sabí...
 DETALLE6|Treinta y cinco migrantes compraron boletos con el mismo número en una agencia de la costa de Almería.Uno de ellos lloró frente a las cámaras al mostrar el suyo.
 FUENTE6|Clarin
-NOTICIA7|La agenda de la TV del jueves: el programa de Lavecchia y los especiales de los Mundiales
-DETALLE7|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
+NOTICIA7|La familia de Areco que hace el mejor alfajor del mundo y les dijo que no a inversores y fra...
+DETALLE7|Es una de las marcas más reconocibles del turismo bonaerense y en 2025 una guía internacional la puso primera en el mundo. Le ofrecieron inversiones y franquicias. Pero la familia Gabba hizo otra cuenta.
 FUENTE7|La Nacion
-NOTICIA8|La familia de Areco que hace el mejor alfajor del mundo y les dijo que no a inversores y fra...
-DETALLE8|Es una de las marcas más reconocibles del turismo bonaerense y en 2025 una guía internacional la puso primera en el mundo. Le ofrecieron inversiones y franquicias. Pero la familia Gabba hizo otra cuenta.
+NOTICIA8|La agenda de la TV del jueves: el programa de Lavecchia y los especiales de los Mundiales
+DETALLE8|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
 FUENTE8|La Nacion
 NOTICIA9|Crédito fiscal para becas: quién puede aprovechar el beneficio federal de hasta 1.700 dólare...
 DETALLE9|El dinero será utilizado para cubrir gastos relacionados con la educación.El monto puede duplicarse en el caso de las declaraciones conjuntas.
