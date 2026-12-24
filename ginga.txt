@@ -1,62 +1,62 @@
 CANAL|CoradirLab TV
-CLIMA|18.6 C - Mayormente despejado - Viento 19.2 km/h O
-ACTUALIZADO|2026-12-23 22:56:55
+CLIMA|18.4 C - Mayormente despejado - Viento 18.9 km/h O
+ACTUALIZADO|2026-12-23 23:01:16
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La pelea del siglo, un ladrillazo infumable
-DETALLE1|
+NOTICIA1|La entrevista completa de Milei con Pedro Rosemblat: más de dos horas de cruces, definicione...
+DETALLE1|El Presidente dialogó con el streamer en Balcarce 50; los momentos destacados del encuentro y qué dijo el comunicador luego del reportaje
 FUENTE1|La Nacion
-NOTICIA2|Pedro Rosemblat, sobre la entrevista con Javier Milei: “Estar ahí es más difícil de lo que p...
-DETALLE2|El streamer compartió sus sensaciones y el detrás de escena tras el intercambio con el Presidente; “Salimos de la Casa Rosada con la frente en alto”, manifestó
+NOTICIA2|La pelea del siglo, un ladrillazo infumable
+DETALLE2|
 FUENTE2|La Nacion
-NOTICIA3|Horóscopo chino 2027 para el Caballo: cómo será el año de la Cabra de Fuego
-DETALLE3|Este signo de la rueda zodiacal oriental podrá construir estabilidad; todas las claves para el período que arranca el 6 de febrero
+NOTICIA3|Pedro Rosemblat, sobre la entrevista con Javier Milei: “Estar ahí es más difícil de lo que p...
+DETALLE3|El streamer compartió sus sensaciones y el detrás de escena tras el intercambio con el Presidente; “Salimos de la Casa Rosada con la frente en alto”, manifestó
 FUENTE3|La Nacion
-NOTICIA4|Cómo prevenir el deterioro cognitivo con una técnica al alcance de la mano, según Conrado Estol
-DETALLE4|En una entrevista para LA NACION, el neurólogo advirtió que los hábitos de vida inciden en la mitad de la salud genética; remarcó la importancia de la prevención temprana para evitar enfermedades crónicas
+NOTICIA4|Horóscopo chino 2027 para el Caballo: cómo será el año de la Cabra de Fuego
+DETALLE4|Este signo de la rueda zodiacal oriental podrá construir estabilidad; todas las claves para el período que arranca el 6 de febrero
 FUENTE4|La Nacion
-NOTICIA5|Ángel de Brito se despidió de LAM y advirtió que no sabe dónde seguirá en 2027: “No tengo co...
-DETALLE5|El conductor cerró su ciclo en América e hizo un racconto de lo que fueron sus últimos meses; le agradeció a Mariano Chihade y a Mariana Fabbiani
+NOTICIA5|Cómo prevenir el deterioro cognitivo con una técnica al alcance de la mano, según Conrado Estol
+DETALLE5|En una entrevista para LA NACION, el neurólogo advirtió que los hábitos de vida inciden en la mitad de la salud genética; remarcó la importancia de la prevención temprana para evitar enfermedades crónicas
 FUENTE5|La Nacion
-NOTICIA6|Horóscopo de hoy, jueves 24 de diciembre: las predicciones para la salud, el amor y el dinero
-DETALLE6|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
-FUENTE6|Clarin
-NOTICIA7|Navidad 2026: qué ritual hacer según tu signo del zodiaco para cerrar el año y atraer nuevas...
-DETALLE7|Doce rituales sencillos para hacer durante la Nochebuena.Cómo despedir el 2026 y prepararse para el año que comienza.
+NOTICIA6|Ángel de Brito se despidió de LAM y advirtió que no sabe dónde seguirá en 2027: “No tengo co...
+DETALLE6|El conductor cerró su ciclo en América e hizo un racconto de lo que fueron sus últimos meses; le agradeció a Mariano Chihade y a Mariana Fabbiani
+FUENTE6|La Nacion
+NOTICIA7|Horóscopo de hoy, jueves 24 de diciembre: las predicciones para la salud, el amor y el dinero
+DETALLE7|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
 FUENTE7|Clarin
-NOTICIA8|Horóscopo Piscis de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y ...
-DETALLE8|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
+NOTICIA8|Navidad 2026: qué ritual hacer según tu signo del zodiaco para cerrar el año y atraer nuevas...
+DETALLE8|Doce rituales sencillos para hacer durante la Nochebuena.Cómo despedir el 2026 y prepararse para el año que comienza.
 FUENTE8|Clarin
-NOTICIA9|Horóscopo Capricornio de hoy, 24 de diciembre de 2026: las predicciones para la salud, el am...
-DETALLE9|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
+NOTICIA9|Horóscopo Piscis de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y ...
+DETALLE9|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
 FUENTE9|Clarin
-NOTICIA10|Horóscopo Acuario de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y...
-DETALLE10|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
+NOTICIA10|Horóscopo Capricornio de hoy, 24 de diciembre de 2026: las predicciones para la salud, el am...
+DETALLE10|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
 FUENTE10|Clarin
-NOTICIA11|Horóscopo Escorpio de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor ...
-DETALLE11|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
+NOTICIA11|Horóscopo Acuario de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y...
+DETALLE11|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
 FUENTE11|Clarin
-NOTICIA12|Horóscopo Sagitario de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor...
-DETALLE12|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
+NOTICIA12|Horóscopo Escorpio de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor ...
+DETALLE12|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
 FUENTE12|Clarin
-NOTICIA13|Horóscopo Libra de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y e...
-DETALLE13|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de septiembre y el 23 de octubre en este día de la semana.
+NOTICIA13|Horóscopo Sagitario de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor...
+DETALLE13|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
 FUENTE13|Clarin
-NOTICIA14|Horóscopo Leo de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y el ...
-DETALLE14|Enterate qué dice el horóscopo de hoy para los nacidos entre el 22 de julio y el 21 de agosto en este día de la semana.
+NOTICIA14|Horóscopo Libra de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y e...
+DETALLE14|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de septiembre y el 23 de octubre en este día de la semana.
 FUENTE14|Clarin
-NOTICIA15|Horóscopo Virgo de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y e...
-DETALLE15|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de agosto y el 23 de septiembre en este día de la semana.
+NOTICIA15|Horóscopo Leo de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y el ...
+DETALLE15|Enterate qué dice el horóscopo de hoy para los nacidos entre el 22 de julio y el 21 de agosto en este día de la semana.
 FUENTE15|Clarin
-NOTICIA16|La frase de Platón sobre la búsqueda de la verdad y los límites del conocimiento
-DETALLE16|En una entrevista exlusiva para LA NACION, el filósofo argentino Darío Sztajnszrajber profundizó en la definición de la filosofía y en el concepto de “sentirse realizado”
-FUENTE16|La Nacion
-NOTICIA17|Donald Trump evalúa vetar la ley que restringe las ventas tecnológicas a China, mientras Xi ...
-DETALLE17|La iniciativa, aprobada por unanimidad en un Congreso de mayoría republicana, limita las operaciones de Nvidia y ASML en Pekín por el desvío de componentes avanzados hacia ese país asiático, según el proyecto
-FUENTE17|Infobae Mundo
-NOTICIA18|Entrevista de Pedro Rosemblat a Javier Milei, EN VIVO: los cruces, las definiciones y las po...
-DETALLE18|El Presidente dialogó con el streamer en Balcarce 50; los momentos destacados del encuentro y qué dijo el comunicador luego del reportaje
-FUENTE18|La Nacion
+NOTICIA16|Horóscopo Virgo de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y e...
+DETALLE16|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de agosto y el 23 de septiembre en este día de la semana.
+FUENTE16|Clarin
+NOTICIA17|La frase de Platón sobre la búsqueda de la verdad y los límites del conocimiento
+DETALLE17|En una entrevista exlusiva para LA NACION, el filósofo argentino Darío Sztajnszrajber profundizó en la definición de la filosofía y en el concepto de “sentirse realizado”
+FUENTE17|La Nacion
+NOTICIA18|Donald Trump evalúa vetar la ley que restringe las ventas tecnológicas a China, mientras Xi ...
+DETALLE18|La iniciativa, aprobada por unanimidad en un Congreso de mayoría republicana, limita las operaciones de Nvidia y ASML en Pekín por el desvío de componentes avanzados hacia ese país asiático, según el proyecto
+FUENTE18|Infobae Mundo
 NOTICIA19|Sorteo del Gordo de Navidad 2026, EN VIVO: seguí los resultados de la lotería hoy
 DETALLE19|Desde las 21, la lotería provincial sorteó este evento anual; cuáles son los números ganadores
 FUENTE19|La Nacion
