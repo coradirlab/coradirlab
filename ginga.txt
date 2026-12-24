@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|19.6 C - Despejado - Viento 31.9 km/h O
-ACTUALIZADO|2026-12-24 10:35:51
+CLIMA|20.2 C - Mayormente despejado - Viento 32 km/h O
+ACTUALIZADO|2026-12-24 11:01:20
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Sarakiniko, la playa de Grecia donde la erosión volcánica dibujó un paisaje lunar
-DETALLE1|En la isla de Milos, formaciones blancas de piedra pómez y el mar Egeo conforman uno de los relieves más singulares del Mediterráneo
-FUENTE1|Infobae Mundo
-NOTICIA2|El primer dicinodonte de Japón desafía lo que se sabe sobre la fauna terrestre de Asia Orien...
-DETALLE2|Su presencia en territorio japonés implica que existió una conexión terrestre con el continente asiático hace millones de años, algo que hasta ahora carecía de respaldo en el registro fósil de la región
-FUENTE2|Infobae Mundo
-NOTICIA3|Receta exprés: cómo preparar en 15 minutos un plato fresco, rico y abundante para Navidad
-DETALLE3|Evitá encender el horno con esta alternativa rápida y sencilla, ideal para compartir en familia como entrada antes del plato principal
+NOTICIA1|Qué enseña El Principito sobre el manejo de las emociones
+DETALLE1|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+FUENTE1|La Nacion
+NOTICIA2|Pilar Sordo describe el diálogo interno como una vía para fortalecer la estabilidad emociona...
+DETALLE2|La especialista analizó en una entrevista con LA NACION la transformación de la conducta humana frente a las experiencias de vida y el poder del lenguaje
+FUENTE2|La Nacion
+NOTICIA3|EE.UU. y China extienden su tregua comercial hasta julio pese a las tensiones por los chips ...
+DETALLE3|La prórroga busca evitar una nueva escalada arancelaria entre las dos mayores economías del mundo, pero la legislación impulsada en Washington para restringir el acceso de Pekín a semiconductores avanzados amenaza con reavivar el conflicto
 FUENTE3|La Nacion
-NOTICIA4|Por dónde está Papá Noel EN VIVO: horarios, cuándo llega y el camino en Nochebuena según San...
-DETALLE4|La iniciativa comenzó en 2004 y acaparó la atención de grandes y chicos; seguí en directo su recorrido
+NOTICIA4|“El pico va a ser en diciembre”: Inti Bonomo, experto en Ciencias Ambientales, sobre el impa...
+DETALLE4|El licenciado analizó en LN+ el avance del fenómeno en el último trimestre del año; anticipó que sus efectos se prolongarían durante los primeros meses de 2027
 FUENTE4|La Nacion
-NOTICIA5|Por qué Papá Noel viste de rojo: el origen de la historia y su relación con la popular gaseosa
-DETALLE5|Aunque el mito popular suele atribuirle la creación del icónico traje a una campaña publicitaria de los años 30, la historia de su vestimenta es mucho más antigua y combina religión, literatura e ilustraciones del siglo XIX
+NOTICIA5|Tiene 40 años, es argentino y vive a 21 grados bajo cero en la tierra de Papá Noel"
+DETALLE5|Nahuel Ríos reside en el Ártico finlandés, donde enfrenta a diario la noche polar y temperaturas extremas; cómo es su experiencia de dormir en una casa rodante y viajar por las calles cubiertas de hielo para llegar a destino
 FUENTE5|La Nacion
-NOTICIA6|Receta de vitel toné: así se prepara el plato tradicional de la Navidad
-DETALLE6|El clásico de la mesa argentina es el protagonista indiscutido de las Fiestas; esta preparación fría resulta ideal para mitigar las altas temperaturas y evitar el uso del horno
+NOTICIA6|Síndrome del Grinch: estos son los síntomas más comunes de quienes rechazan la Navidad
+DETALLE6|La psicóloga Beatriz Goldberg analizó en LN+ las causas detrás del malestar emocional y el rechazo a los festejos de fin de año; propuso herramientas para enfrentar esa melancolía
 FUENTE6|La Nacion
-NOTICIA7|Cómo hacer el clásico vitel toné para Navidad en tres simples pasos
-DETALLE7|Seguí el paso a paso para realizar esta receta típica de la Nochebuena sin cometer errores y con ingredientes que siempre tenés en tu cocina
+NOTICIA7|¿A qué hora se estrena la serie de Harry Potter?
+DETALLE7|La producción de HBO Max tendrá ocho capítulos; cuándo se podrá ver en la Argentina y a partir de qué horario
 FUENTE7|La Nacion
-NOTICIA8|Máxima busca mayordomo: requisitos, beneficios y salario para trabajar con los reyes de País...
-DETALLE8|La página oficial de la Casa Real neerlandesa publicó un aviso en el que se pide un Gerente de Servicio para cubrir un empleo en los palacios de la realeza en La Haya
+NOTICIA8|Fue un fracaso absoluto y 30 años después se convirtió en un éxito arrasador por un olvido: ...
+DETALLE8|En 1946, “Qué bello es vivir” se estrenó en los cines para levantar el ánimo de posguerra pero casi destruyó la incipiente carrera de Frank Capra; cómo resurgió de sus cenizas
 FUENTE8|La Nacion
-NOTICIA9|Qué pasó con Faustino Oro en los premios Olimpia
-DETALLE9|El Círculo de Periodistas Deportivos reconoció un error en la entrega de sus galardones; la entidad busca reparar el daño tras la polémica; qué dijeron
+NOTICIA9|Darío Sztajnszrajber explicó en detalle para qué sirve la filosofía hoy
+DETALLE9|En diálogo con LA NACION, el especialista analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante
 FUENTE9|La Nacion
-NOTICIA10|Un estadio de fútbol en Berlín se transforma en un coro gigante de Navidad
-DETALLE10|Una tradición que se extiende y se hace cada vez más grande volvió a poner al estadio del FC Unión Berlín como epicentro de un festejo especial
+NOTICIA10|Por dónde está Papá Noel EN VIVO: horarios, cuándo llega y el camino en Nochebuena según San...
+DETALLE10|La iniciativa comenzó en 2004 y acaparó la atención de grandes y chicos; seguí en directo su recorrido
 FUENTE10|La Nacion
-NOTICIA11|Cobraron de más y el Estado las descubrió: 24 empresas de colectivos deberán devolver $6096 ...
-DETALLE11|Transporte cerró las rendiciones de 2022 y 2023 y ordenó recuperar lo que se pagó en exceso; si se actualizan los montos podrían llegar a cerca de $28.000 millones
+NOTICIA11|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE11|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
 FUENTE11|La Nacion
-NOTICIA12|Qué enseña El Principito sobre el manejo de las emociones
-DETALLE12|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA12|Estanislao Bachrach, experto en neurociencia: “El camino del descubrimiento no llega solo”
+DETALLE12|En diálogo con LA NACION, reflexionó sobre los desafíos actuales que plantea el autoconocimiento en la búsqueda del bienestar y la plenitud
 FUENTE12|La Nacion
-NOTICIA13|“Ser feliz es que no duela”: la reflexión de Epicuro que funciona como mantra en la vida cot...
-DETALLE13|En una entrevista exclusiva para LA NACION, Darío Sztajnszrajber profundizó en el concepto de “sentirse realizado” y reflexionó sobre la filosofía
+NOTICIA13|Las mejores 200 frases para desear Feliz Navidad por WhatsApp e Instagram
+DETALLE13|Stories, publicaciones, memes o mensajes por aplicación son algunos de los formatos disponibles para saludar a los seres queridos durante las Fiestas
 FUENTE13|La Nacion
-NOTICIA14|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE14|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
+NOTICIA14|Horóscopo: ¿qué dice tu ascendente para hoy y el fin de semana del 25 de diciembre?
+DETALLE14|Los signos transitan una temporada que trae energía de determinación y concreción, por lo que es buena oportunidad para cerrar escenas
 FUENTE14|La Nacion
-NOTICIA15|Por qué Jesús tuvo éxito, mientras que otros mesías de su época se quedaron en el camino
-DETALLE15|La Judea bajo dominio romano resultó un escenario fértil para diversos líderes espirituales; sin embargo, solo el mensaje de Cristo logró trascender las fronteras regionales para transformarse en una religión global
-FUENTE15|La Nacion
-NOTICIA16|Cinco chicos le robaron el auto a una mujer en Lanús: algunos tendrían menos de 12 años
-DETALLE16|El violento hecho de inseguridad ocurrió durante la tarde del miércoles en una zona céntrica de la ciudad; los sospechosos todavía no fueron identificados
+NOTICIA15|Sarakiniko, la playa de Grecia donde la erosión volcánica dibujó un paisaje lunar
+DETALLE15|En la isla de Milos, formaciones blancas de piedra pómez y el mar Egeo conforman uno de los relieves más singulares del Mediterráneo
+FUENTE15|Infobae Mundo
+NOTICIA16|MasterChef Celebrity: de la “trampa” de Martita Fort al error de Germán Martitegui que perju...
+DETALLE16|En la noche de última chance, los participantes debieron preparar una carrot cake, pero pocos lograron convencer a los miembros del jurado
 FUENTE16|La Nacion
-NOTICIA17|Un pasajero se negó a activar el modo avión y dejó varados a más de 200 viajeros durante cas...
-DETALLE17|El incidente ocurrió mientras el avión ya salía hacia la pista; la restricción nocturna en Ben Gurión y el descanso obligatorio de la tripulación convirtieron minutos de conflicto en casi un día de espera
-FUENTE17|Infobae Mundo
-NOTICIA18|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
-DETALLE18|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA17|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
+DETALLE17|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE17|La Nacion
+NOTICIA18|La entrevista completa de Milei con Pedro Rosemblat: más de dos horas de cruces, definicione...
+DETALLE18|El Presidente dialogó con el streamer en Balcarce 50; los momentos destacados del encuentro y qué dijo el comunicador luego del reportaje
 FUENTE18|La Nacion
-NOTICIA19|El surinamés de los mil nombres fue condenado por enviar mulas con cocaína a Europa y hacerl...
-DETALLE19|Recibió una pena de 11 años de prisión; ya había sido sentenciado dos veces y cumplió las penas en su país; tenía prohibido regresar a la Argentina y lo hizo con otra identidad
+NOTICIA19|Alerta invernal en Navidad: a cuánto llegarán las temperaturas y dónde caerá nieve en EE.UU....
+DETALLE19|Alerta invernal en EE.UU. para Navidad: el NWS anticipa nieve, bajas temperaturas y riesgo de tormentas severas. Conoce las zonas afectadas y el pronóstico
 FUENTE19|La Nacion
-NOTICIA20|Temporada 2027 de la Fórmula 1: fechas, horarios y pilotos confirmados
-DETALLE20|El próximo Campeonato Mundial ya tiene días cronograma para cada uno de los Grandes Premios; Franco Colapinto seguirá en Alpine
-FUENTE20|La Nacion
+NOTICIA20|El primer dicinodonte de Japón desafía lo que se sabe sobre la fauna terrestre de Asia Orien...
+DETALLE20|Su presencia en territorio japonés implica que existió una conexión terrestre con el continente asiático hace millones de años, algo que hasta ahora carecía de respaldo en el registro fósil de la región
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
