@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|19.5 C - Parcialmente nublado - Viento 21.3 km/h O
-ACTUALIZADO|2026-12-23 22:01:13
+CLIMA|18.6 C - Mayormente despejado - Viento 19.2 km/h O
+ACTUALIZADO|2026-12-23 22:56:55
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Donald Trump evalúa vetar la ley que restringe las ventas tecnológicas a China, mientras Xi ...
-DETALLE1|La iniciativa, aprobada por unanimidad en un Congreso de mayoría republicana, limita las operaciones de Nvidia y ASML en Pekín por el desvío de componentes avanzados hacia ese país asiático, según el proyecto
-FUENTE1|Infobae Mundo
-NOTICIA2|Entrevista de Pedro Rosemblat a Javier Milei, EN VIVO: los cruces, las definiciones y las po...
-DETALLE2|El Presidente dialogó con el streamer en Balcarce 50; los momentos destacados del encuentro y qué dijo el comunicador luego del reportaje
+NOTICIA1|La pelea del siglo, un ladrillazo infumable
+DETALLE1|
+FUENTE1|La Nacion
+NOTICIA2|Pedro Rosemblat, sobre la entrevista con Javier Milei: “Estar ahí es más difícil de lo que p...
+DETALLE2|El streamer compartió sus sensaciones y el detrás de escena tras el intercambio con el Presidente; “Salimos de la Casa Rosada con la frente en alto”, manifestó
 FUENTE2|La Nacion
-NOTICIA3|Sorteo del Gordo de Navidad 2026, EN VIVO: seguí los resultados de la lotería hoy
-DETALLE3|Desde las 21, la lotería provincial sorteó este evento anual; cuáles son los números ganadores
+NOTICIA3|Horóscopo chino 2027 para el Caballo: cómo será el año de la Cabra de Fuego
+DETALLE3|Este signo de la rueda zodiacal oriental podrá construir estabilidad; todas las claves para el período que arranca el 6 de febrero
 FUENTE3|La Nacion
-NOTICIA4|Milei logró lo que buscaba; Rosemblat, no tanto
-DETALLE4|Si hay que elegir entre sendos contendientes, no cabe duda de que el Presidente llevó las de ganar políticamente
+NOTICIA4|Cómo prevenir el deterioro cognitivo con una técnica al alcance de la mano, según Conrado Estol
+DETALLE4|En una entrevista para LA NACION, el neurólogo advirtió que los hábitos de vida inciden en la mitad de la salud genética; remarcó la importancia de la prevención temprana para evitar enfermedades crónicas
 FUENTE4|La Nacion
-NOTICIA5|Donald Trump celebró el comienzo de la tregua entre Rusia y Ucrania y dijo que podría ser el...
-DETALLE5|El estadounidense pidió a Moscú y Kiev respetar sus compromisos y planteó nuevas interrupciones de las hostilidades durante Año Nuevo y la Navidad ortodoxa, con miras al final del conflicto
-FUENTE5|Infobae Mundo
-NOTICIA6|Gordo de Navidad 2026: qué número salió en primer lugar y todos los resultados y premios del...
-DETALLE6|La Lotería de la Provincia de Buenos Aires realizó el tradicional sorteo navideño y ya se conocieron todos los resultados
-FUENTE6|La Nacion
-NOTICIA7|Así quedaron los números ganadores y los premios del sorteo del Gordo de Navidad 2026
-DETALLE7|La Lotería de la Provincia de Buenos Aires realizó el tradicional sorteo navideño y ya se conocieron todos los resultados
-FUENTE7|La Nacion
-NOTICIA8|Qué número salió en El Gordo de Navidad de 2026
-DETALLE8|El tradicional sorteo de la Lotería de la Provincia de Buenos Aires repartió más de $2900 millones en premios; conocé cuáles fueron los números ganadores
-FUENTE8|La Nacion
-NOTICIA9|Guillermo Barros Schelotto, el DT que soñaba Milito y que intentará sacar a Racing de una pe...
-DETALLE9|Cómo influyó su hermano Gustavo para que llegaran a la dirección técnica de la Academia
-FUENTE9|La Nacion
-NOTICIA10|Una relación asimétrica ante la necesidad económica
-DETALLE10|Pese a su retórica antiestatal, el Gobierno debió recurrir otra vez a la ayuda de EE.UU. y China; los problemas de Santiago Caputo en la reformulación de la SIDE
-FUENTE10|La Nacion
-NOTICIA11|Horóscopo chino 2027 para la Serpiente: cómo será el año de la Cabra de Fuego
-DETALLE11|Este signo de la rueda zodiacal oriental tendrá que que estar alerta a los cambios imprevistos; todas las claves para el período que arranca el 6 de febrero
-FUENTE11|La Nacion
-NOTICIA12|Es inmigrante legal, madre de tres hijos y debe presentarse ante un juez de inmigración en N...
-DETALLE12|Una madre viuda de Victorville debe presentarse a una audiencia migratoria el 24 de diciembre; qué ocurre sin abogado y si las cortes abren ese día.
-FUENTE12|La Nacion
-NOTICIA13|La entrevista de Pedro Rosemblat a Javier Milei: un especialista en lenguaje no verbal anali...
-DETALLE13|Tras el encuentro entre el streamer y el Presidente de la Nación, Daniel Zazzini reparó en lo no dicho y qué representó la postura de cada uno
-FUENTE13|La Nacion
-NOTICIA14|Lali Espósito respaldó a Pedro Rosemblat con un romántico mensaje tras la entrevista a Milei...
-DETALLE14|La cantante recurrió a X para apoyar a su marido; en Instagram, subió un fragmento del videoclip de “FANÁTICO”
-FUENTE14|La Nacion
-NOTICIA15|Los momentos más calientes del duelo Milei-Rosemblat y la irrupción del “elefante” en la sala
-DETALLE15|El reproche por “Alta coimera”, las confesiones de $LIBRA, Perón, Israel y el resto de los momentos de la entrevista
-FUENTE15|La Nacion
-NOTICIA16|SpaceX admitió que limitó Starlink en Ucrania para frenar su uso en drones de combate
-DETALLE16|La empresa de Elon Musk asegura que el contrato con la Fuerza Aérea estadounidense excluye las aeronaves. Kiev responde que sus aparatos estaban contemplados y que nadie le advirtió de un uso indebido
-FUENTE16|Infobae Mundo
-NOTICIA17|Gabriel Rolón: por qué muchas veces creemos decidir, pero seguimos mandatos ajenos
-DETALLE17|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
-FUENTE17|La Nacion
-NOTICIA18|A qué hora llegan las lluvias fuertes a Buenos Aires, según el SMN
-DETALLE18|La primera mitad de la jornada del jueves tendría precipitaciones aisladas; la Nochebuena se presenta con cielo parcialmente nublado y hasta 26 °C
+NOTICIA5|Ángel de Brito se despidió de LAM y advirtió que no sabe dónde seguirá en 2027: “No tengo co...
+DETALLE5|El conductor cerró su ciclo en América e hizo un racconto de lo que fueron sus últimos meses; le agradeció a Mariano Chihade y a Mariana Fabbiani
+FUENTE5|La Nacion
+NOTICIA6|Horóscopo de hoy, jueves 24 de diciembre: las predicciones para la salud, el amor y el dinero
+DETALLE6|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
+FUENTE6|Clarin
+NOTICIA7|Navidad 2026: qué ritual hacer según tu signo del zodiaco para cerrar el año y atraer nuevas...
+DETALLE7|Doce rituales sencillos para hacer durante la Nochebuena.Cómo despedir el 2026 y prepararse para el año que comienza.
+FUENTE7|Clarin
+NOTICIA8|Horóscopo Piscis de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y ...
+DETALLE8|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
+FUENTE8|Clarin
+NOTICIA9|Horóscopo Capricornio de hoy, 24 de diciembre de 2026: las predicciones para la salud, el am...
+DETALLE9|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
+FUENTE9|Clarin
+NOTICIA10|Horóscopo Acuario de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y...
+DETALLE10|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
+FUENTE10|Clarin
+NOTICIA11|Horóscopo Escorpio de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor ...
+DETALLE11|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
+FUENTE11|Clarin
+NOTICIA12|Horóscopo Sagitario de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor...
+DETALLE12|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
+FUENTE12|Clarin
+NOTICIA13|Horóscopo Libra de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y e...
+DETALLE13|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de septiembre y el 23 de octubre en este día de la semana.
+FUENTE13|Clarin
+NOTICIA14|Horóscopo Leo de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y el ...
+DETALLE14|Enterate qué dice el horóscopo de hoy para los nacidos entre el 22 de julio y el 21 de agosto en este día de la semana.
+FUENTE14|Clarin
+NOTICIA15|Horóscopo Virgo de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y e...
+DETALLE15|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de agosto y el 23 de septiembre en este día de la semana.
+FUENTE15|Clarin
+NOTICIA16|La frase de Platón sobre la búsqueda de la verdad y los límites del conocimiento
+DETALLE16|En una entrevista exlusiva para LA NACION, el filósofo argentino Darío Sztajnszrajber profundizó en la definición de la filosofía y en el concepto de “sentirse realizado”
+FUENTE16|La Nacion
+NOTICIA17|Donald Trump evalúa vetar la ley que restringe las ventas tecnológicas a China, mientras Xi ...
+DETALLE17|La iniciativa, aprobada por unanimidad en un Congreso de mayoría republicana, limita las operaciones de Nvidia y ASML en Pekín por el desvío de componentes avanzados hacia ese país asiático, según el proyecto
+FUENTE17|Infobae Mundo
+NOTICIA18|Entrevista de Pedro Rosemblat a Javier Milei, EN VIVO: los cruces, las definiciones y las po...
+DETALLE18|El Presidente dialogó con el streamer en Balcarce 50; los momentos destacados del encuentro y qué dijo el comunicador luego del reportaje
 FUENTE18|La Nacion
-NOTICIA19|“Una vista majestuosa”: la emoción de Reid Wiseman al observar la Tierra desde el espacio
-DETALLE19|Se trató de un mensaje mientras realizaban la misión, antes de que la tripulación pierda la conexión con el planeta durante 40 minutos
+NOTICIA19|Sorteo del Gordo de Navidad 2026, EN VIVO: seguí los resultados de la lotería hoy
+DETALLE19|Desde las 21, la lotería provincial sorteó este evento anual; cuáles son los números ganadores
 FUENTE19|La Nacion
-NOTICIA20|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
-DETALLE20|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
+NOTICIA20|Milei logró lo que buscaba; Rosemblat, no tanto
+DETALLE20|Si hay que elegir entre sendos contendientes, no cabe duda de que el Presidente llevó las de ganar políticamente
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
