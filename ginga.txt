@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.4 C - Parcialmente nublado - Viento 20.8 km/h O
-ACTUALIZADO|2026-12-24 00:01:18
+CLIMA|16.9 C - Parcialmente nublado - Viento 21.6 km/h O
+ACTUALIZADO|2026-12-24 00:34:50
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Faustino Oro: el geniecillo que le gana la carrera al tiempo
-DETALLE1|
+NOTICIA1|La familia de Areco que hace el mejor alfajor del mundo y les dijo que no a inversores y fra...
+DETALLE1|Es una de las marcas más reconocibles del turismo bonaerense y en 2025 una guía internacional la puso primera en el mundo. Le ofrecieron inversiones y franquicias. Pero la familia Gabba hizo otra cuenta.
 FUENTE1|La Nacion
-NOTICIA2|Gabriel Rolón y la monotonía en las parejas: “Nos acostumbramos y terminamos transitando en ...
-DETALLE2|En una entrevista exclusiva para LN+, el psicoanalista y escritor propuso una mirada cruda sobre el amor, la muerte y el cómo el deseo produce incomodidad
+NOTICIA2|La agenda de la TV del jueves: el programa de Lavecchia y los especiales de los Mundiales
+DETALLE2|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
 FUENTE2|La Nacion
-NOTICIA3|Los salvadoreños con TPS mantienen su protección y autorización de empleo, pero el DHS no pu...
-DETALLE3|La designación del TPS salvadoreño venció el 9 de septiembre de 2026 sin aviso en el Registro Federal; la ley prevé una extensión automática de seis meses
+NOTICIA3|Fin al poder feudal de Insfrán
+DETALLE3|Por unanimidad, la Corte frenó la nueva intentona del gobernador formoseño de quedar habilitado para perpetuarse en el cargo
 FUENTE3|La Nacion
-NOTICIA4|Ángel de Brito se despidió de LAM y advirtió que no sabe dónde seguirá en 2027: “No tengo co...
-DETALLE4|El conductor cerró su ciclo en América e hizo un racconto de lo que fueron sus últimos meses; le agradeció a Mariano Chihade y a Mariana Fabbiani
+NOTICIA4|Milei, ¿corre una carrera de corta distancia o una maratón por la reelección?
+DETALLE4|El Presidente ya apunta a un segundo mandato y sin saber aún a quién enfrentará, pero con el temor de una economía que se demora en dar buenas noticias para todos. La mejor noticia para él es poder evitar una competencia larga y desgastante
 FUENTE4|La Nacion
-NOTICIA5|La Navidad empieza a activar el movimiento turístico en la costa y un destino ABC1 se destac...
-DETALLE5|El calendario 2026 contribuyó a que las jornadas de Nochebuena y la última de este año estén asociadas a fines de semana largo; las expectativas, destino por destino
+NOTICIA5|Navidad es compartir
+DETALLE5|
 FUENTE5|La Nacion
-NOTICIA6|La entrevista completa de Milei con Pedro Rosemblat: más de dos horas de cruces, definicione...
-DETALLE6|El Presidente dialogó con el streamer en Balcarce 50; los momentos destacados del encuentro y qué dijo el comunicador luego del reportaje
+NOTICIA6|Cartas de lectores: ¡Se dieron cuenta!, Chernobyl tecnológico, generosidad
+DETALLE6|
 FUENTE6|La Nacion
-NOTICIA7|La pelea del siglo, un ladrillazo infumable
+NOTICIA7|Diciembre, fiestas y excesos: cuándo una noche de festejo puede terminar en una causa penal
 DETALLE7|
 FUENTE7|La Nacion
-NOTICIA8|Pedro Rosemblat, sobre la entrevista con Javier Milei: “Estar ahí es más difícil de lo que p...
-DETALLE8|El streamer compartió sus sensaciones y el detrás de escena tras el intercambio con el Presidente; “Salimos de la Casa Rosada con la frente en alto”, manifestó
+NOTICIA8|La izquierda contra el muro
+DETALLE8|Sería mejor para todos que, en vez de gobernar con Vox, el PP gobernara con la abstención del PSOE en el Congreso
 FUENTE8|La Nacion
-NOTICIA9|Horóscopo chino 2027 para el Caballo: cómo será el año de la Cabra de Fuego
-DETALLE9|Este signo de la rueda zodiacal oriental podrá construir estabilidad; todas las claves para el período que arranca el 6 de febrero
+NOTICIA9|Regalos con sorpresa
+DETALLE9|
 FUENTE9|La Nacion
-NOTICIA10|El romántico mensaje de Lali Espósito a Pedro Rosemblat luego de que la defendiera ante Javi...
-DETALLE10|El periodista visitó la Casa Rosada y cuestionó al Presidente por sus reiterados cruces con la cantante.En redes, la artista le manifestó su amor y le agradeció por el gesto que tuvo ante el mandatario.
-FUENTE10|Clarin
-NOTICIA11|Cómo prevenir el deterioro cognitivo con una técnica al alcance de la mano, según Conrado Estol
-DETALLE11|En una entrevista para LA NACION, el neurólogo advirtió que los hábitos de vida inciden en la mitad de la salud genética; remarcó la importancia de la prevención temprana para evitar enfermedades crónicas
+NOTICIA10|Pizzas, medialunas y sándwiches: las 1001 caras del vitel toné
+DETALLE10|Cortes y modos de preparación innovadores para esta receta tradicional
+FUENTE10|La Nacion
+NOTICIA11|El Big Bang y todo lo demás
+DETALLE11|La posibilidad de que existan otras formas de vida inteligente en el universo y cómo su existencia podría relacionarse con la fe cristiana
 FUENTE11|La Nacion
-NOTICIA12|El "operativo empatía" de Milei y el incómodo final que no supo manejar Rosemblat
-DETALLE12|Cuáles fueron las estrategias del Presidente y del dueño de Gelatina bajo la lente electoral.Por qué el libertario se mostró complaciente como nunca, en la primera entrevista concedida a alguien opositor.
-FUENTE12|Clarin
-NOTICIA13|Horóscopo de hoy, jueves 24 de diciembre: las predicciones para la salud, el amor y el dinero
-DETALLE13|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
-FUENTE13|Clarin
-NOTICIA14|Navidad 2026: qué ritual hacer según tu signo del zodiaco para cerrar el año y atraer nuevas...
-DETALLE14|Doce rituales sencillos para hacer durante la Nochebuena.Cómo despedir el 2026 y prepararse para el año que comienza.
-FUENTE14|Clarin
-NOTICIA15|Horóscopo Piscis de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y ...
-DETALLE15|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
-FUENTE15|Clarin
-NOTICIA16|Horóscopo Capricornio de hoy, 24 de diciembre de 2026: las predicciones para la salud, el am...
-DETALLE16|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
-FUENTE16|Clarin
-NOTICIA17|Horóscopo Acuario de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y...
-DETALLE17|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
-FUENTE17|Clarin
-NOTICIA18|Horóscopo Escorpio de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor ...
-DETALLE18|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
-FUENTE18|Clarin
-NOTICIA19|Horóscopo Sagitario de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor...
-DETALLE19|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
-FUENTE19|Clarin
-NOTICIA20|Horóscopo Libra de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y e...
-DETALLE20|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de septiembre y el 23 de octubre en este día de la semana.
+NOTICIA12|Hay alerta roja y naranja por tormentas y calor extremo para este jueves 24 de diciembre: la...
+DETALLE12|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires la máxima será de 30 grados
+FUENTE12|La Nacion
+NOTICIA13|Los secretos de la leña. Consejos de grandes parrilleros para darle más y mejor sabor al asado
+DETALLE13|Del quebracho al cerezo, pasando por el espinillo y el ñandubay, cada madera aporta aromas y sabores diferentes a la carne
+FUENTE13|La Nacion
+NOTICIA14|Carta conjunta a Papá Noel
+DETALLE14|
+FUENTE14|La Nacion
+NOTICIA15|“Ahora puedo ser feliz”: tiene 13 años y esta será su primera Navidad en familia
+DETALLE15|Camila vivió tres años en un hogar de niños a la espera de encontrar un papá y una mamá; hoy, sus padres adoptivos, Lucía y Agustín, cuentan cómo sus historias se encontraron
+FUENTE15|La Nacion
+NOTICIA16|Un SUV que se vende en la Argentina alcanzó la máxima calificación en una prueba de seguridad
+DETALLE16|Se trata del Renault Boreal, el nuevo SUV del segmento C que llegó al mercado local en abril de este año; fue evaluado por Latin NCAP y consiguió buenos resultados
+FUENTE16|La Nacion
+NOTICIA17|Recorré las 10 casas y departamentos al tope del ranking de Living en 2026
+DETALLE17|Si te las perdiste, esta es la oportunidad de verlas; y si no, seguro querés volver a leerlas e inspirarte con sus ideas
+FUENTE17|La Nacion
+NOTICIA18|Toyota suspenderá durante cuatro años la producción en una de sus plantas más importantes de...
+DETALLE18|La automotriz japonesa modernizará su complejo de Motomachi con inteligencia artificial y robótica para desarrollar un nuevo modelo de fabricación que luego extenderá al resto de sus fábricas
+FUENTE18|La Nacion
+NOTICIA19|Faustino Oro: el geniecillo que le gana la carrera al tiempo
+DETALLE19|
+FUENTE19|La Nacion
+NOTICIA20|Denunciaron el robo de más de 6.000 juguetes destinados a niños de bajos recursos en Pittsbu...
+DETALLE20|Mientras se intenta determinar qué ocurrió, la organización anunció medidas para sostener la distribución y evitar que los chicos se queden sin regalos.La situación afectó a iglesias, centros de asistencia y programas que ya habían informado a las familias que recibirían regalos.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
