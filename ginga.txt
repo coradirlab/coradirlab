@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|21.1 C - Parcialmente nublado - Viento 32.1 km/h O
-ACTUALIZADO|2026-12-24 12:01:18
+CLIMA|21.4 C - Parcialmente nublado - Viento 31.4 km/h O
+ACTUALIZADO|2026-12-24 12:17:31
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Tiene 40 años, es argentino y vive a 21 grados bajo cero en la tierra de Papá Noel"
+DETALLE1|Nahuel Ríos reside en el Ártico finlandés, donde enfrenta a diario la noche polar y temperaturas extremas; cómo es su experiencia de dormir en una casa rodante y viajar por las calles cubiertas de hielo para llegar a destino
 FUENTE1|La Nacion
-NOTICIA2|Video: El rescate con vida de 26 operarios atrapados durante dos días en una mina inundada e...
-DETALLE2|El gobierno boliviano informó que uno de los mineros falleció; los equipos de rescate continúan trabajando en la zona
+NOTICIA2|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Hezbollah suspendió por dos días sus manifestaciones en Líbano con motivo de las celebracion...
-DETALLE3|El grupo afirmó que las movilizaciones se reanudarán el 26 de diciembre. Pidió al Gobierno "rectificar sus decisiones injustas"
-FUENTE3|Infobae Mundo
-NOTICIA4|Pirotecnia: cómo afecta a las personas con sensibilidad sensorial y a las mascotas y cómo pr...
-DETALLE4|Expertos de la UBA advierten sobre las consecuencias de los estruendos, explican cómo acompañar a las personas con sensibilidad sensorial y brindan recomendaciones para reducir el estrés en perros y gatos
+NOTICIA3|Tormenta de Navidad en Nueva York: alerta por inundaciones y lluvia intensa sin nieve en Noc...
+DETALLE3|Tormenta de Navidad en Nueva York: alertas vigentes, lluvia esperada, impacto en vuelos y cómo recibir alertas en español ante inundaciones y vientos.
+FUENTE3|La Nacion
+NOTICIA4|Brasil vive una Navidad con fenómenos climáticos extremos y una ola de calor sofocante en Rí...
+DETALLE4|Las autoridades de la ciudad suspendieron todas las actividades al aire libre que supongan un riesgo para la salud
 FUENTE4|La Nacion
-NOTICIA5|Quién es Mariano Rico, el boxeador argentino detenido en Brasil por atropellar y matar a un ...
-DETALLE5|Tiene 29 años; el pasado lunes protagonizó un accidente de tránsito; no tenía registro y estaba alcoholizado
+NOTICIA5|Santa Claus tracker, en vivo: recorrido y llegada de Papá Noel a EE.UU. esta Navidad 2026
+DETALLE5|La tradición de monitorear la ruta de San Nicolás suma más de seis décadas y conecta a millones de personas en Nochebuena.
 FUENTE5|La Nacion
-NOTICIA6|Rechazan excarcelar a los acusados de intentar robar el auto oficial de Horacio Rosatti y de...
-DETALLE6|Lo dispuso la Cámara del Crimen; los dos jóvenes manejaban un auto de un narco santafesino y se alojaron en el mismo hotel que un atacante anterior
+NOTICIA6|El mensaje de Leandro Bolmaro tras su impactante accidente en pleno partido de Olimpia Milano
+DETALLE6|El argentino realizó un posteo en su cuenta de Instagram, tras el golpe que sufrió jugando para su equipo
 FUENTE6|La Nacion
-NOTICIA7|De Vaca Muerta a Tamaulipas, la nueva obra energética que Techint hará en México
-DETALLE7|La compañía que participó en los ductos en la Argentina hará una planta de 549 MW para la eléctrica CFE; la obra demandará 790 kilómetros de cables y más de 42.000 metros cúbicos de hormigón
+NOTICIA7|Agua, frío y gas de Vaca Muerta: la carta argentina para entrar en el negocio millonario que...
+DETALLE7|El Súper RIGI y una nueva regulación de la Secretaría de Energía acercan los data centers al país, algo que parecía remoto; la Patagonia ofrece energía y baja densidad de población, pero pesan la inseguridad jurídica y la falta de confianza
 FUENTE7|La Nacion
-NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE8|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
-FUENTE8|La Nacion
-NOTICIA9|Santa Claus tracker, en vivo: recorrido y llegada de Papá Noel a EE.UU. esta Navidad 2026
-DETALLE9|La tradición de monitorear la ruta de San Nicolás suma más de seis décadas y conecta a millones de personas en Nochebuena.
+NOTICIA8|Hawái: se declaró culpable el turista acusado de arrojar una piedra a la cabeza de una foca ...
+DETALLE8|Igor Mykhaylovych Lytvynchuk, turista de 39 años residente en Washington, admitió dos cargos federales por el hecho ocurrido el 5 de mayo de 2026 en Lahaina, Maui, que fue filmado por testigos
+FUENTE8|Infobae Mundo
+NOTICIA9|El Cóndor, la playa donde el río Negro se encuentra con el mar y el balneario no tiene ni mi...
+DETALLE9|A 30 kilómetros de Viedma florecen los acantilados, un viento constante, la colonia de loros barranqueros más grande del mundo y el inicio del Camino de la Costa
 FUENTE9|La Nacion
-NOTICIA10|Salida voluntaria y deportaciones: madre mexicana detenida por el ICE en Tucson pasará la Na...
-DETALLE10|La salida voluntaria de Erika Flores, madre mexicana detenida por el ICE en Tucson, deja a su familia sin ella en Navidad. Qué implica para volver a EE.UU.
+NOTICIA10|Las mejores 200 frases para desear Feliz Navidad por WhatsApp e Instagram
+DETALLE10|Stories, publicaciones, memes o mensajes por aplicación son algunos de los formatos disponibles para saludar a los seres queridos durante las Fiestas
 FUENTE10|La Nacion
 NOTICIA11|Por dónde está Papá Noel EN VIVO: horarios, cuándo llega y el camino en Nochebuena según San...
 DETALLE11|La iniciativa comenzó en 2004 y acaparó la atención de grandes y chicos; seguí en directo su recorrido
 FUENTE11|La Nacion
-NOTICIA12|Del beso a un estudiante a los pedidos de renuncia: el escándalo que sacude a la Universidad...
-DETALLE12|Un informe de investigación concluyó que Chris Smith, el jefe honorario de la institución, besó sin consentimiento a un exalumno en 2018. Podría ser el primer titular del cargo destituido desde 1682
-FUENTE12|Infobae Mundo
-NOTICIA13|Las mejores 200 frases para desear Feliz Navidad por WhatsApp e Instagram
-DETALLE13|Stories, publicaciones, memes o mensajes por aplicación son algunos de los formatos disponibles para saludar a los seres queridos durante las Fiestas
+NOTICIA12|Marcel Proust, escritor francés: "Seamos agradecidos con las personas que nos hacen felices;...
+DETALLE12|El parisino abordó el valor de los vínculos en su primer libro, publicado en 1896.También reflexionó sobre lo que podemos aprender de las relaciones que no salen como esperábamos.
+FUENTE12|Clarin
+NOTICIA13|Calendario del tenis 2027: fechas de los cuatro Grand Slam de la temporada
+DETALLE13|Los campeonatos más importantes del circuito ATP ya tienen cronograma confirmado; el orden no se modificará y seguirá siendo Australian Open, Roland Garros, Wimbledon y US Open
 FUENTE13|La Nacion
-NOTICIA14|Gabriel Rolón, psicoanalista, sobre las pérdidas: “Siempre habrá una herida, una ausencia qu...
-DETALLE14|El psicoanalista hizo hincapié en la importancia de momentos vividos en el pasado y la resignificación que la persona puede darle en búsqueda de plenitud personal
+NOTICIA14|Cuando la siesta se alarga, qué puede pasar con el sueño nocturno y el estado de ánimo
+DETALLE14|El cardiólogo explicó en LN+ que la caída en el estado de alerta a mitad del día responde a un patrón biológico ancestral; advirtió sobre los riesgos de extender el descanso más de media hora
 FUENTE14|La Nacion
-NOTICIA15|Resultados del Quini 6 del miércoles 23 de diciembre: cuáles fueron los números de la suerte...
-DETALLE15|El primer premio de la modalidad tradicional quedó vacante; hubo un ganador en la modalidad “Revancha”; a continuación, los números sorteados
-FUENTE15|La Nacion
-NOTICIA16|La llamativa publicación de la madre de Tini Stoessel para Navidad: ¿esconde un mensaje?
-DETALLE16|Mariana Muzlera recurrió a sus redes sociales para desear felices fiestas a sus seguidores pero eligió una canción muy particular; ¿un pedido para su hija?
+NOTICIA15|El grupo terrorista Hamas acusó al presidente Milei de "decadencia moral" por llamar "neonaz...
+DETALLE15|El movimiento islamista repudió los dichos del mandatario argentino, a quien acusó de una decadencia moral tras calificar a la población palestina de neonazi.El portavoz Hazem Qasem consideró que tales expresiones configuran una retórica racista orientada a justificar crímenes atroces y persecución.
+FUENTE15|Clarin
+NOTICIA16|Video: El rescate con vida de 26 operarios atrapados durante dos días en una mina inundada e...
+DETALLE16|El gobierno boliviano informó que uno de los mineros falleció; los equipos de rescate continúan trabajando en la zona
 FUENTE16|La Nacion
-NOTICIA17|El consumo cayó por cuarto mes consecutivo en noviembre y volvió a niveles similares a los d...
-DETALLE17|El indicador de la Cámara Argentina de Comercio y Servicios retrocedió 1,9% interanual en noviembre y 0,3% frente a octubre
-FUENTE17|La Nacion
-NOTICIA18|Contratos de hasta cinco años para menores de 18: cómo impactará la reforma de la FIFA en el...
-DETALLE18|Desde 2027, los clubes tendrán una nueva herramienta para blindar a sus promesas; las ventajas y los riesgos de la nueva normativa
-FUENTE18|La Nacion
-NOTICIA19|Murió Georgina Melatini, atleta paraolímpica de surf adaptado: tenía 27 años
-DETALLE19|La joven había nacido con mielomeningocele, una forma de espina bífida que afecta la columna vertebral; representó a la Argentina en diversas competencias con las que logró títulos sudamericanos y latinoamericanos
-FUENTE19|La Nacion
-NOTICIA20|Incendió el auto con su esposa con Alzheimer y su perro adentro, pero se arrepintió y los re...
-DETALLE20|El acusado, de 67 años, declaró que ya no podía sobrellevar la situación. Permanece detenido en Lieja y será juzgado por tentativa de homicidio. Qué revelan los datos sobre quienes asisten a enfermos de demencia
-FUENTE20|Infobae Mundo
+NOTICIA17|Adiós a Clint Eastwood: la mano en la puerta que hizo inolvidable a Los puentes de Madison
+DETALLE17|Murió a los 96 años. Del pistolero sin nombre a Gran Torino, filmó durante décadas la dureza, pero también el amor y la vejez.
+FUENTE17|Clarin
+NOTICIA18|La decisión que tomó la familia de Clint Eastwood sobre su funeral y el pedido que hizo a su...
+DETALLE18|El actor y director murió el martes a los 96 años por causas naturales.
+FUENTE18|Clarin
+NOTICIA19|Hezbollah suspendió por dos días sus manifestaciones en Líbano con motivo de las celebracion...
+DETALLE19|El grupo afirmó que las movilizaciones se reanudarán el 26 de diciembre. Pidió al Gobierno "rectificar sus decisiones injustas"
+FUENTE19|Infobae Mundo
+NOTICIA20|Pirotecnia: cómo afecta a las personas con sensibilidad sensorial y a las mascotas y cómo pr...
+DETALLE20|Expertos de la UBA advierten sobre las consecuencias de los estruendos, explican cómo acompañar a las personas con sensibilidad sensorial y brindan recomendaciones para reducir el estrés en perros y gatos
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
