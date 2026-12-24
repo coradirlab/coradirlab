@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|14.4 C - Mayormente despejado - Viento 24.6 km/h O
-ACTUALIZADO|2026-12-24 07:13:23
+CLIMA|16 C - Parcialmente nublado - Viento 26.7 km/h O
+ACTUALIZADO|2026-12-24 08:01:17
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Un austriaco recibió una multa de 150 euros porque su despertador sonaba demasiado fuerte: “...
-DETALLE1|Christoph Bacher vive en Saalfelden, cerca de Salzburgo, y debe levantarse a las 5 de la mañana para trabajar. La alarma se escuchaba en toda la escalera del edificio y los vecinos llamaron a la policía
+NOTICIA1|Los rebeldes hutíes reivindicaron cuatro ataques contra instalaciones energéticas en Arabia ...
+DETALLE1|Los insurgentes yemeníes dijeron actuar en represalia por las "brutales masacres" del reino saudí contra su pueblo. La coalición liderada por Riad aseguró haber interceptado un misil balístico y cuatro drones
 FUENTE1|Infobae Mundo
-NOTICIA2|La ley que ya se aplica en Texas y cambia los taxes para los dueños de casas en la frontera ...
-DETALLE2|La HB 247 exime del impuesto a la propiedad el valor que suma un muro, una cerca u otra infraestructura fronteriza a terrenos en condados limítrofes con México.
-FUENTE2|La Nacion
-NOTICIA3|Pronóstico: el 2027 llegará con lluvias superiores a los 100 milímetros en algunas regiones ...
-DETALLE3|La Bolsa de Cereales de Buenos Aires dio a conocer un pronóstico hasta el 6 de enero próximo
+NOTICIA2|Rusia y Ucrania realizaron un canje de cuerpos de militares caídos en combate en medio de la...
+DETALLE2|El intercambio, supervisado en la frontera bielorrusa, se concretó durante la primera jornada del alto el fuego promovido por Donald Trump, quien lo celebró como “un paso adelante hacia la paz”
+FUENTE2|Infobae Mundo
+NOTICIA3|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
+DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Tarjeta de “Feliz Navidad” para enviar hoy, jueves 24 de diciembre
-DETALLE4|Con la Nochebuena, surge la pregunta de dónde conseguir una imagen que represente los deseos de amor, paz y familia
-FUENTE4|La Nacion
-NOTICIA5|Navidad: cómo funcionan los servicios de transporte, bancos y supermercados el 24 y 25 de di...
-DETALLE5|Las actividades comerciales y los diferentes servicios públicos tienen algunas modificaciones o restricciones, según el día
+NOTICIA4|Investigadores prueban por primera vez que los neandertales usaban ocre rojo para trabajar p...
+DETALLE4|Tres piezas fabricadas con costillas de caballo, recuperadas en 1952 en Alemania, resuelven un debate que duró décadas sobre el rol práctico de este pigmento mineral en la prehistoria
+FUENTE4|Infobae Mundo
+NOTICIA5|Hay alerta roja y naranja por tormentas y calor extremo para este jueves 24 de diciembre: la...
+DETALLE5|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires la máxima será de 30 grados
 FUENTE5|La Nacion
-NOTICIA6|Cambian los beneficios para los trabajadores de Amazon a partir del 1° de enero de 2027
-DETALLE6|Conoce cómo Amazon ampliará la cobertura médica desde enero de 2027, cuánto pagará por hora y qué beneficios ofrecerá a sus empleados de temporada.
-FUENTE6|La Nacion
-NOTICIA7|Nicolás Campodónico, arquitecto: “Cuando pienso un proyecto, la intuición juega un rol impor...
-DETALLE7|La Capilla San Bernardo fue construida con recursos mínimos por el arquitecto Nicolás Campodónico
-FUENTE7|La Nacion
-NOTICIA8|El lugar para poner la lengua de suegra en Navidad y atraer buenas energías y prosperidad
-DETALLE8|La elección del sitio estratégico para esta planta permite renovar la decoración del hogar, al mismo tiempo que fomenta el equilibrio energético durante las fiestas
+NOTICIA6|Ucrania y los líderes de Europa pidieron a Rusia que prorrogue la tregua, mientras se mantie...
+DETALLE6|La pausa comenzó después de un bombardeo ruso que se prolongó durante casi 24 horas y dejó más de una docena de muertos, además de daños en edificios residenciales e incendios en la sede de la Cruz Roja Internacional en Kiev
+FUENTE6|Infobae Mundo
+NOTICIA7|Un austriaco recibió una multa de 150 euros porque su despertador sonaba demasiado fuerte: “...
+DETALLE7|Christoph Bacher vive en Saalfelden, cerca de Salzburgo, y debe levantarse a las 5 de la mañana para trabajar. La alarma se escuchaba en toda la escalera del edificio y los vecinos llamaron a la policía
+FUENTE7|Infobae Mundo
+NOTICIA8|La ley que ya se aplica en Texas y cambia los taxes para los dueños de casas en la frontera ...
+DETALLE8|La HB 247 exime del impuesto a la propiedad el valor que suma un muro, una cerca u otra infraestructura fronteriza a terrenos en condados limítrofes con México.
 FUENTE8|La Nacion
-NOTICIA9|Cómo viajaron los argentinos en 2026: destinos favoritos, formas de pago y los que viajan solos
-DETALLE9|Buenos Aires y Río de Janeiro encabezaron las preferencias de 2026, según la agencia Almundo y Booking.com. Creció el uso de pesos y tarjetas de crédito, y se acortaron los plazos para sacar pasajes
+NOTICIA9|Navidad 2026: cuánto se cobra por trabajar el 25 de diciembre
+DETALLE9|Cómo se calcula el monto a cobrar quienes trabajen en Navidad, de acuerdo con la Ley de Contrato de Trabajo. Los empleados mensualizados y quienes cobran por hora tienen distintas formas de liquidación.
 FUENTE9|Clarin
-NOTICIA10|Cena navideña: producto por producto, cuánto cuesta y cuánto aumentó en el último año
-DETALLE10|Para una cena de ocho personas hacen falta unos 180 mil pesos, según los últimos precios del Indec.Para quien cobra el salario mínimo, el gasto equivale a casi 110 horas de trabajo; para un asalariado registrado promedio, a poco más de 20.
-FUENTE10|Clarin
-NOTICIA11|Los argentinos comen 11 kilos de galletitas al año y se recalienta la pelea entre gigantes a...
-DETALLE11|El país es el principal consumidor del mundo, por encima de Uruguay y Paraguay.Este año las ventas cayeron un 5% respecto de 2025.Qué variedades prefieren los argentinos, y cómo compiten las marcas líderes y segundas líneas.
-FUENTE11|Clarin
-NOTICIA12|Cómo sigue el conflicto de límites entre Catamarca y Salta por el litio y la plata
-DETALLE12|Las provincias pactaron cómo distribuir regalías y coordinar controles para los proyectos Sal de Oro, de POSCO, y Diablillos-Plata, de AbraSilver.Los acuerdos mantienen los reclamos territoriales de ambas provincias mientras sigue pendiente la definición del límite.
-FUENTE12|Clarin
-NOTICIA13|El peor año de Julián Alvarez: los números que encienden las alarmas en Atlético de Madrid y...
-DETALLE13|El delantero cordobés cerró su temporada con el registro goleador más bajo en Europa, tras sumar apenas 13 tantos en 44 partidos.El "Cholo" necesita su mejor versión para liderar al equipo hacia la final de la Champions League en el estadio Metropolitano.
-FUENTE13|Clarin
-NOTICIA14|El Anillo de Fuego iluminará la Patagonia: cómo será la experiencia de ver el eclipse de 202...
-DETALLE14|El próximo 6 de febrero de 2027, el Área Natural Protegida Piedra Parada, en Chubut, será escenarios para observar el eclipse solar anular. Acompañamiento científico y propuestas con tickets para observar el fenómeno en un campo privado o paquetes de hasta cinco días.
+NOTICIA10|Pronóstico: el 2027 llegará con lluvias superiores a los 100 milímetros en algunas regiones ...
+DETALLE10|La Bolsa de Cereales de Buenos Aires dio a conocer un pronóstico hasta el 6 de enero próximo
+FUENTE10|La Nacion
+NOTICIA11|Tarjeta de “Feliz Navidad” para enviar hoy, jueves 24 de diciembre
+DETALLE11|Con la Nochebuena, surge la pregunta de dónde conseguir una imagen que represente los deseos de amor, paz y familia
+FUENTE11|La Nacion
+NOTICIA12|Navidad: cómo funcionan los servicios de transporte, bancos y supermercados el 24 y 25 de di...
+DETALLE12|Las actividades comerciales y los diferentes servicios públicos tienen algunas modificaciones o restricciones, según el día
+FUENTE12|La Nacion
+NOTICIA13|Cambian los beneficios para los trabajadores de Amazon a partir del 1° de enero de 2027
+DETALLE13|Conoce cómo Amazon ampliará la cobertura médica desde enero de 2027, cuánto pagará por hora y qué beneficios ofrecerá a sus empleados de temporada.
+FUENTE13|La Nacion
+NOTICIA14|Grieta, batalla cultural y lenguaje violento: cómo Juan Manuel de Rosas construyó su poder, ...
+DETALLE14|Personaje de enorme riqueza, Juan Manuel de Rosas es el protagonista de esta retrato del siglo XIX magistralmente abordado por la historiadora Marcela Ternavasio.
 FUENTE14|Clarin
-NOTICIA15|Para sostener el superávit, el Gobierno atrasó el pago de US$ 500 millones en subsidios a la...
-DETALLE15|El Ministerio de Economía volvió a atrasarse con los pagos de subsidios por el consumo de gas.Luis Caputo debe más de 2 meses de invierno y complica los flujos de caja de las empresas, que se usan para las inversiones en Vaca Muerta.
+NOTICIA15|Lao-Tsé, filósofo chino, sobre la fortaleza interior: "Quien conoce a los demás es sabio; qu...
+DETALLE15|El capítulo 33 del Dao De Jing plantea que comprender a los demás es una forma de sabiduría, pero que el verdadero conocimiento comienza al mirar hacia el interior. También propone una reflexión sobre el poder, la satisfacción personal y la perseverancia.
 FUENTE15|Clarin
-NOTICIA16|La muerte de un rabino y las dudas sobre un cargamento de carne: cómo es el proceso para que...
-DETALLE16|Shilo Cohen, fue encontrado sin vida en un hotel de Once. Había venido a hacer el control de un cargamento valuado en 6 millones de dólares. En la habitación habrían encontrado un escrito con un mensaje: “Todo debe considerarse no kosher. Fui engañado”.De qué se trata el estricto protocolo para que los productos ani...
+NOTICIA16|El escándalo de Madeleine Smith: un romance prohibido, cartas de amor comprometedoras y un j...
+DETALLE16|Madeleine Smith fue chantajeada por su amante tras comprometerse con otro hombre. La muerte de él por envenenamiento desató un escandaloso juicio en la Escocia victoriana.
 FUENTE16|Clarin
-NOTICIA17|Navidad bajo el agua: miles de familias pasarán Nochebuena fuera de sus casas por el drama d...
-DETALLE17|El avance de los ríos Paraná y Paraguay obligó a vecinos de Corrientes, Chaco y Formosa a abandonar sus hogares en vísperas de las fiestas.Según las previsiones oficiales, los ríos todavía no alcanzaron su pico máximo. En las últimas horas se sumó una nueva ola de calor.
+NOTICIA17|Comenzaron a criar gallinas ante el aumento del precio de los huevos y encontraron una nueva...
+DETALLE17|Lo que nació como un gesto familiar se convirtió en Las Tres Flores, un pequeño negocio en el condado de Santa Bárbara que produce hasta 85 huevos diarios.
 FUENTE17|Clarin
-NOTICIA18|Crece la demanda global de cobre y aún no está claro quién la cubrirá
-DETALLE18|La demanda mundial de cobre crecerá 50% entre 2025 y 2040, de 28 a 42 millones de toneladas anuales.Aun si se concretan todos los proyectos para producir que se conocen hasta hoy, quedaría demanda por cubrir en 2035.
+NOTICIA18|Clarín recorrió la magnífica Colección Gelman en España: 18 obras de Frida Kahlo y otros gra...
+DETALLE18|Frida Kahlo, Diego Rivera y María Izquierdo son algunas de las figuras centrales de la Colección Gelman. Las 160 obras que reunieron Natasha y Jacques Gelman se exhiben en el Faro Santander. El préstamo generó polémica en ese país y obligó a intervenir a la presidenta Claudia Sheinbaum.
 FUENTE18|Clarin
-NOTICIA19|Tras las condenas a los integrantes del equipo médico, impulsarán causas contra el entorno d...
-DETALLE19|Sigue abierto un expediente en San Isidro y podrían sumarse en esa causa otras denuncias de los abogados que representan a los hijos del Diez; se activa el caso por el desapoderamiento de las marcas
-FUENTE19|La Nacion
-NOTICIA20|7 recomendados de arte y cultura para esta semana
-DETALLE20|La agenda del 24 al 30 de diciembre en Buenos Aires
+NOTICIA19|Charles Dickens, el escritor que convirtió la Navidad en una celebración de la solidaridad
+DETALLE19|La historia de Ebenezer Scrooge es apenas una parte del universo navideño de Charles Dickens, uno de los escritores fundamentales de la literatura inglesa. Entre 1843 y 1848 publicó cinco libros que cuestionan la avaricia, la indiferencia social y la pobreza, y reivindican la empatía y los vínculos humanos. Con edic...
+FUENTE19|Clarin
+NOTICIA20|Nicolás Campodónico, arquitecto: “Cuando pienso un proyecto, la intuición juega un rol impor...
+DETALLE20|La Capilla San Bernardo fue construida con recursos mínimos por el arquitecto Nicolás Campodónico
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
