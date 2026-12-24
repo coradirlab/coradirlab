@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24.6 C - Parcialmente nublado - Viento 30.7 km/h NO
-ACTUALIZADO|2026-12-24 18:01:15
+CLIMA|24.5 C - Parcialmente nublado - Viento 32 km/h NO
+ACTUALIZADO|2026-12-24 18:36:51
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Harry Potter vuelve en Navidad: los nuevos protagonistas y el guiño de Messi
-DETALLE1|A 25 años del estreno de la primera película, HBO Max presenta una nueva adaptación de la saga literaria de J. K. Rowling con un elenco renovado
+NOTICIA1|De Lionel Messi a Nico Paz: los diez argentinos que The Guardian eligió entre los mejores fu...
+DETALLE1|Otros ocho futbolistas de la selección integran la lista; Paredes es el único representante de la Liga Profesional
 FUENTE1|La Nacion
-NOTICIA2|Vuelve al circuito femenino después de ser madre y casi tres años después de anunciar su retiro
-DETALLE2|La italiana Camila Giorgi regresa al WTA Tour en las próximas semanas
+NOTICIA2|Santa Claus tracker, en vivo: recorrido y llegada de Papá Noel a EE.UU. esta Navidad 2026
+DETALLE2|La tradición de monitorear la ruta de San Nicolás suma más de seis décadas y conecta a millones de personas en Nochebuena.
 FUENTE2|La Nacion
 NOTICIA3|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
 DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Las acciones argentinas extendieron el rebote y las reservas brutas del BCRA cerraron en el ...
-DETALLE4|Fue al cabo de una rueda reducida por Nochebuena; las tenencias de la entidad alcanzaron los US$52.978 millones; el Merval subió y acumuló cuatro semanas consecutivas de mejoras en dólares; el riesgo país se mantuvo en 792 puntos básicos y el dólar operó sin cambios
+NOTICIA4|¿Qué vas a leer con tu hijo esta noche? La domadora de fantasmas y un hotel navideño con his...
+DETALLE4|Del clásico de Dickens a un libro para adolescentes que ofrece 17 “puertas” para descubrir tramas y personajes, una selección de diez recomendados para las Fiestas y las vacaciones; lo nuevo de Isol, Liniers y Bernasconi
 FUENTE4|La Nacion
-NOTICIA5|Los hutíes capturaron una montaña estratégica sobre una ciudad sitiada de Yemen: hay un mill...
-DETALLE5|El gobierno respaldado por Arabia Saudita teme que los combates lleguen al centro de Taiz, donde la comida y el combustible escasean desde que los rebeldes cerraron los accesos en octubre
+NOTICIA5|Macron exigió a Irán el fin de las “acciones hostiles” tras los ciberataques a supermercados...
+DETALLE5|Durante una conversación telefónica con Masud Pezeshkian, el mandatario francés condenó las acciones atribuidas a Teherán y pidió que respeten las normas básicas entre Estados, según publicó en X este jueves
 FUENTE5|Infobae Mundo
-NOTICIA6|La leyenda continúa: se viene una serie sobre la vida de Martín Karadagián, el creador de Ti...
-DETALLE6|El proyecto se complementa con una película animada en Titanes en el ring; del tema habla la hija del hombre del catch
+NOTICIA6|Un médico explicó en detalle por qué aumentan las consultas en las guardias los 24 de diciem...
+DETALLE6|En diálogo con LN+, Jorge Tartaglione advirtió sobre el incremento del 40% en las internaciones durante la Nochebuena; señaló que una alimentación inadecuada y el olvido de medicación son los principales factores de riesgo
 FUENTE6|La Nacion
-NOTICIA7|De custodiar a los Milei a ser desalojado de Diputados: la historia del militante libertario...
-DETALLE7|Participó del armado partidario en la ciudad de Buenos Aires y fue dos veces candidato a legislador porteño; reivindicado por los Menem y resistido por Las Fuerzas del Cielo, integra la militancia de la primera hora
+NOTICIA7|Harry Potter vuelve en Navidad: los nuevos protagonistas y el guiño de Messi
+DETALLE7|A 25 años del estreno de la primera película, HBO Max presenta una nueva adaptación de la saga literaria de J. K. Rowling con un elenco renovado
 FUENTE7|La Nacion
-NOTICIA8|Las tasas en pesos le volvieron a ganar al dólar por tercer año consecutivo
-DETALLE8|La estrategia permitió obtener un retorno de 11,7% en moneda dura durante 2026; acumula una ganancia de 96% desde el inicio del gobierno de Javier Milei
+NOTICIA8|Vuelve al circuito femenino después de ser madre y casi tres años después de anunciar su retiro
+DETALLE8|La italiana Camila Giorgi regresa al WTA Tour en las próximas semanas
 FUENTE8|La Nacion
-NOTICIA9|Facundo Pereyra, gastroenterólogo: “El secreto para bajar de peso es el hábito y lograr que ...
-DETALLE9|El especialista en medicina funcional digestiva y creador de un método para dejar de pelear con el cuerpo aseguró a LA NACION que adelgazar no siempre es cuestión de voluntad ni de contar calorías; cómo detectar síntomas, desinflamarnos y mejorar el vínculo con lo que comemos
+NOTICIA9|Las acciones argentinas extendieron el rebote y las reservas brutas del BCRA cerraron en el ...
+DETALLE9|Fue al cabo de una rueda reducida por Nochebuena; las tenencias de la entidad alcanzaron los US$52.978 millones; el Merval subió y acumuló cuatro semanas consecutivas de mejoras en dólares; el riesgo país se mantuvo en 792 puntos básicos y el dólar operó sin cambios
 FUENTE9|La Nacion
-NOTICIA10|La rutina de Marta Beatriz Echaúl, empresaria de 101 años: “No me gusta ir al médico, y tomo...
-DETALLE10|La mujer es propietaria de Santa Marta, una empresa de transporte ubicada en Pompeya, al sur de la Ciudad; “Además de la salud, el trabajo es lo más importante”, manifestó en los estudios de LN+
-FUENTE10|La Nacion
-NOTICIA11|El plan de la nueva alcaldesa de Los Ángeles para ayudar a vendedores ambulantes inmigrantes...
-DETALLE11|Qué propone Nithya Raman para los vendedores ambulantes de Los Ángeles: permisos más ágiles, créditos y servicios, y qué límites tiene frente al ICE.
+NOTICIA10|Los hutíes capturaron una montaña estratégica sobre una ciudad sitiada de Yemen: hay un mill...
+DETALLE10|El gobierno respaldado por Arabia Saudita teme que los combates lleguen al centro de Taiz, donde la comida y el combustible escasean desde que los rebeldes cerraron los accesos en octubre
+FUENTE10|Infobae Mundo
+NOTICIA11|La leyenda continúa: se viene una serie sobre la vida de Martín Karadagián, el creador de Ti...
+DETALLE11|El proyecto se complementa con una película animada en Titanes en el ring; del tema habla la hija del hombre del catch
 FUENTE11|La Nacion
-NOTICIA12|Otro apagón en el NOA: los gobernadores de Salta y Jujuy reclamaron al Gobierno frente a dos...
-DETALLE12|Exigieron un informe sobre las condiciones de despacho de energía y las reservas operativas; el último colapso dejó sin suministro al 98% de los usuarios salteños, al 90% de los jujeños, al 73% de los tucumanos y al 42% de los catamarqueños
+NOTICIA12|De custodiar a los Milei a ser desalojado de Diputados: la historia del militante libertario...
+DETALLE12|Participó del armado partidario en la ciudad de Buenos Aires y fue dos veces candidato a legislador porteño; reivindicado por los Menem y resistido por Las Fuerzas del Cielo, integra la militancia de la primera hora
 FUENTE12|La Nacion
-NOTICIA13|Hospitales públicos: la Ciudad reconoció a los médicos que hicieron las primeras cirugías de...
-DETALLE13|Pertenecen a siete hospitales; su sistema interdisciplinario integra tecnologías avanzadas y resuelve problemas quirúrgicos complejos con mayor precisión
+NOTICIA13|Las tasas en pesos le volvieron a ganar al dólar por tercer año consecutivo
+DETALLE13|La estrategia permitió obtener un retorno de 11,7% en moneda dura durante 2026; acumula una ganancia de 96% desde el inicio del gobierno de Javier Milei
 FUENTE13|La Nacion
-NOTICIA14|La Fiscalía de Jalisco recula y pide el sobreseimiento del escritor Sergio-Jesús Rodríguez
-DETALLE14|El Ministerio Público mexicano rectifica tras la indignación que provocó la vinculación a proceso del novelista, acusado de apología del delito por escribir una novela en la que se inspiró un feminicida
-FUENTE14|La Nacion
-NOTICIA15|Dos provincias denunciaron a Nación por los reiterados cortes de luz: "Pedimos una auditoría"
-DETALLE15|El gobernador de Jujuy posteó en sus redes sociales un mensaje en el que anunció el reclamo en conjunto con el mandatario de Salta, tras un nuevo apagón en el NOA.Además de esas provincias, los ciudadanos de Tucumán, Catamarca y Santiago del Estero también sufrieron cortes. Sin embargo, sus gobernadores aún no se pr...
-FUENTE15|Clarin
-NOTICIA16|El petróleo cerró a la baja luego de que Trump descartara una acción militar inmediata contr...
-DETALLE16|Los futuros del Brent cedieron 0,1% hasta 90,53 dólares por barril, mientras el WTI bajó 0,5% a 80,88 dólares tras el anuncio de Washington sobre el conflicto en la región
-FUENTE16|Infobae Mundo
-NOTICIA17|La entrevista Milei-Rosemblat: los referentes del peronismo guardaron silencio, pero en la o...
-DETALLE17|A diferencia de los festejos en el Gabinete, no hubo menciones de Cristina Kirchner, Axel Kicillof o Sergio Massa; pero la contradicción presidencial por la criptomoneda se viralizó
+NOTICIA14|La crisis por el costo de vida se agrava en Irán, un año después de las protestas y en medio...
+DETALLE14|La profunda depreciación del rial y una inflación cercana al 80% pulverizaron el poder adquisitivo de millones de ciudadanos en la República Islámica.Con alimentos esenciales que duplicaron o triplicaron sus valores, los ingresos básicos cayeron al equivalente de 70 dólares mensuales pese a los ajustes oficiales.
+FUENTE14|Clarin
+NOTICIA15|Facundo Pereyra, gastroenterólogo: “El secreto para bajar de peso es el hábito y lograr que ...
+DETALLE15|El especialista en medicina funcional digestiva y creador de un método para dejar de pelear con el cuerpo aseguró a LA NACION que adelgazar no siempre es cuestión de voluntad ni de contar calorías; cómo detectar síntomas, desinflamarnos y mejorar el vínculo con lo que comemos
+FUENTE15|La Nacion
+NOTICIA16|La rutina de Marta Beatriz Echaúl, empresaria de 101 años: “No me gusta ir al médico, y tomo...
+DETALLE16|La mujer es propietaria de Santa Marta, una empresa de transporte ubicada en Pompeya, al sur de la Ciudad; “Además de la salud, el trabajo es lo más importante”, manifestó en los estudios de LN+
+FUENTE16|La Nacion
+NOTICIA17|El plan de la nueva alcaldesa de Los Ángeles para ayudar a vendedores ambulantes inmigrantes...
+DETALLE17|Qué propone Nithya Raman para los vendedores ambulantes de Los Ángeles: permisos más ágiles, créditos y servicios, y qué límites tiene frente al ICE.
 FUENTE17|La Nacion
-NOTICIA18|Gustavo Álvarez fue presentado en Independiente: firmó hasta diciembre de 2027 y anticipó có...
-DETALLE18|Acompañado por el presidente Luciano Nakis, el director técnico fue presentado formalmente en el estadio Libertadores de América-Ricardo Enrique Bochini.Durante el acto, remarcó que su prioridad consistirá en enfocarse partido a partido y promover juveniles de las divisiones inferiores.
-FUENTE18|Clarin
-NOTICIA19|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE19|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
-FUENTE19|La Nacion
-NOTICIA20|La Navidad gaucha: los pesebres criollos y una Nochebuena con guitarreros, fogones y pasteles
-DETALLE20|Las tradiciones criollas adaptaron a las pampas la celebración introducida en la conquista y propagada por jesuitas y franciscanos
+NOTICIA18|Otro apagón en el NOA: los gobernadores de Salta y Jujuy reclamaron al Gobierno frente a dos...
+DETALLE18|Exigieron un informe sobre las condiciones de despacho de energía y las reservas operativas; el último colapso dejó sin suministro al 98% de los usuarios salteños, al 90% de los jujeños, al 73% de los tucumanos y al 42% de los catamarqueños
+FUENTE18|La Nacion
+NOTICIA19|Un pasajero no quiso poner el celular en modo avión y demoró 21 horas un vuelo en Israel
+DETALLE19|El episodio ocurrió mientras la aeronave se dirigía a la pista; la tripulación decidió volver a la zona de embarque.El vuelo iba desde Tel Aviv a Newark y llevaba mas de 200 personas.
+FUENTE19|Clarin
+NOTICIA20|Hospitales públicos: la Ciudad reconoció a los médicos que hicieron las primeras cirugías de...
+DETALLE20|Pertenecen a siete hospitales; su sistema interdisciplinario integra tecnologías avanzadas y resuelve problemas quirúrgicos complejos con mayor precisión
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
