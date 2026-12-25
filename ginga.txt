@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.8 C - Mayormente despejado - Viento 33.6 km/h NO
-ACTUALIZADO|2026-12-25 01:01:12
+CLIMA|16.4 C - Parcialmente nublado - Viento 36.3 km/h NO
+ACTUALIZADO|2026-12-25 01:53:39
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
 DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Hay alerta roja y naranja por calor extremo y tormentas para este viernes 25 de diciembre: l...
-DETALLE2|El Servicio Meteorológico Nacional advirtió por condiciones adversas en distintas regiones; en la Ciudad, la máxima será de 28°C
+NOTICIA2|La sorprendente historia del árbol de Navidad y cómo nació la tradición
+DETALLE2|Antes de convertirse en protagonista de las fiestas, los árboles de hojas perennes representaban la esperanza y la renovación. Un recorrido por la historia de una tradición que atravesó culturas y siglos
 FUENTE2|La Nacion
-NOTICIA3|Más luces, menos ruido
-DETALLE3|Es necesario tomar conciencia de los daños que puede producir la pirotecnia sonora en muchas personas y animales
+NOTICIA3|La conoció en San Juan, se enamoró por carta y le quedó una lección de vida: “La suerte de v...
+DETALLE3|Él era de Banfield, ella de Pacheco y se conocieron en San Juan...
 FUENTE3|La Nacion
-NOTICIA4|Las otras apuestas en el fútbol: los artistas del potrero que se ganan la vida en torneos ba...
-DETALLE4|Son una raza especial dentro del universo del fútbol por plata que se juega en los barrios; con jornadas de más de 14 horas y leyendas de duelos por millones de pesos
-FUENTE4|La Nacion
-NOTICIA5|¿Cruzar territorio comanche?
-DETALLE5|Entrevistar al adversario político no significa atravesar una zona peligrosa, sino simplemente abrir un espacio para preguntar, cuestionar, coincidir y criticar.
-FUENTE5|La Nacion
-NOTICIA6|El balotaje desvela a Milei, pero más a Kicillof
-DETALLE6|La incertidumbre por el resultado en la segunda vuelta promueve movimientos subterráneos y no tanto en el oficialismo y la oposición. El peronismo bonaerense opone resistencia a la candidatura presidencial del gobernador
+NOTICIA4|Diógenes Laercio, historiador de la filosofía y escritor del siglo III: "Sócrates ensalzaba ...
+DETALLE4|Fue importante su labor de historiador para conservar textos de otros autores. La antigua sentencia sobre el pensador ateniense invita a repensar qué significa ser verdaderamente libre.
+FUENTE4|Clarin
+NOTICIA5|Jubilarse en Estados Unidos: los estados donde no pagarás impuestos estatales por tus ingres...
+DETALLE5|La carga impositiva depende del estado y del origen de los ingresos.La gran mayoría exime de impuestos al Seguro Social y a las pensiones.
+FUENTE5|Clarin
+NOTICIA6|Más luces, menos ruido
+DETALLE6|Es necesario tomar conciencia de los daños que puede producir la pirotecnia sonora en muchas personas y animales
 FUENTE6|La Nacion
-NOTICIA7|“Que la paz de la Navidad crezca y se extienda por todo el mundo”: el mensaje de León XIV en...
-DETALLE7|Unos 6000 feligreses y religiosos colmaron la Basílica de San Pedro, en el Vaticano.Previo a la celebración de la misa, el Papa salió a saludar a la plaza: “El camino de la vida se encuentra en la caridad, la humildad y la entrega”, dijo.
-FUENTE7|Clarin
-NOTICIA8|La agenda de la TV del viernes: la maratón “extra large” de Lavecchia y toda la acción de la...
-DETALLE8|La actividad deportiva en el día de la Navidad, disponible a través de las pantallas
+NOTICIA7|Hay alerta roja y naranja por calor extremo y tormentas para este viernes 25 de diciembre: l...
+DETALLE7|El Servicio Meteorológico Nacional advirtió por condiciones adversas en distintas regiones; en la Ciudad, la máxima será de 28°C
+FUENTE7|La Nacion
+NOTICIA8|Las otras apuestas en el fútbol: los artistas del potrero que se ganan la vida en torneos ba...
+DETALLE8|Son una raza especial dentro del universo del fútbol por plata que se juega en los barrios; con jornadas de más de 14 horas y leyendas de duelos por millones de pesos
 FUENTE8|La Nacion
-NOTICIA9|El café centenario donde nació uno de los tangos más populares
-DETALLE9|Refugio de la bohemia de principios del siglo XX, aún se debate si abrió en 1914 o 1927; a través de las décadas cambió de manos hasta convertirse en un ícono porteño
+NOTICIA9|¿Cruzar territorio comanche?
+DETALLE9|Entrevistar al adversario político no significa atravesar una zona peligrosa, sino simplemente abrir un espacio para preguntar, cuestionar, coincidir y criticar.
 FUENTE9|La Nacion
-NOTICIA10|Una colección de muebles de autor marcó el rumbo de la reforma de un departamento en Brasil
-DETALLE10|El estudio Stemmer Rodrigues transformó este departamento en Porto Alegre en un hogar pensado alrededor del diseño.
+NOTICIA10|El balotaje desvela a Milei, pero más a Kicillof
+DETALLE10|La incertidumbre por el resultado en la segunda vuelta promueve movimientos subterráneos y no tanto en el oficialismo y la oposición. El peronismo bonaerense opone resistencia a la candidatura presidencial del gobernador
 FUENTE10|La Nacion
-NOTICIA11|Leandro Paredes: el viaje circular de aquel adolescente que volvió a su casa para ser feliz
-DETALLE11|
-FUENTE11|La Nacion
-NOTICIA12|La PFA detuvo a un policía bonaerense que vendía armas ilegalmente e integraba una banda que...
-DETALLE12|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA11|“Que la paz de la Navidad crezca y se extienda por todo el mundo”: el mensaje de León XIV en...
+DETALLE11|Unos 6000 feligreses y religiosos colmaron la Basílica de San Pedro, en el Vaticano.Previo a la celebración de la misa, el Papa salió a saludar a la plaza: “El camino de la vida se encuentra en la caridad, la humildad y la entrega”, dijo.
+FUENTE11|Clarin
+NOTICIA12|La agenda de la TV del viernes: la maratón “extra large” de Lavecchia y toda la acción de la...
+DETALLE12|La actividad deportiva en el día de la Navidad, disponible a través de las pantallas
 FUENTE12|La Nacion
-NOTICIA13|Las leyes firmadas por Greg Abbott en Texas que entrarán en vigor durante la gestión de Gina...
-DETALLE13|Qué leyes de Texas firmadas por Abbott entran en vigor desde 2027 con Hinojosa: fondo de agua, el Álamo, seguro costero, pozos y moneda de oro y plata.
+NOTICIA13|El café centenario donde nació uno de los tangos más populares
+DETALLE13|Refugio de la bohemia de principios del siglo XX, aún se debate si abrió en 1914 o 1927; a través de las décadas cambió de manos hasta convertirse en un ícono porteño
 FUENTE13|La Nacion
-NOTICIA14|Adiós a ICE: Yeshua, el niño de siete años que pidió al Congreso cerrar el centro Dilley en ...
-DETALLE14|Estuvo detenido durante más de 70 días junto con su hermano de 15 años.Su madre y otra hermana, de 10 años, también permanecieron en esas instalaciones.
-FUENTE14|Clarin
-NOTICIA15|Impactante show de drones en Hong Kong y Emiratos Árabes: así celebra la Navidad en el mundo
-DETALLE15|Los festejos comenzaron en Oceanía, se extendieron a Europa y seguirán en Sudamérica
+NOTICIA14|Una colección de muebles de autor marcó el rumbo de la reforma de un departamento en Brasil
+DETALLE14|El estudio Stemmer Rodrigues transformó este departamento en Porto Alegre en un hogar pensado alrededor del diseño.
+FUENTE14|La Nacion
+NOTICIA15|Leandro Paredes: el viaje circular de aquel adolescente que volvió a su casa para ser feliz
+DETALLE15|
 FUENTE15|La Nacion
-NOTICIA16|Violenta pelea entre un chofer de colectivo y un pasajero que quiso subir sin pagar en Moreno
-DETALLE16|El episodio ocurrió este miércoles en una unidad de la línea 501, en la localidad bonaerense de Cuartel V; otras personas que iban a bordo tuvieron que intervenir para separarlos
+NOTICIA16|La PFA detuvo a un policía bonaerense que vendía armas ilegalmente e integraba una banda que...
+DETALLE16|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE16|La Nacion
-NOTICIA17|Estados Unidos con problemas por las tormentas: Nochebuena con retrasos, cancelaciones y car...
-DETALLE17|En las últimas 48 horas, se retrasaron más de 16.000 vuelos y se cancelaron más de 1.100 en todo el país.La nieve y las lluvias anegaron varias carreteras principales lo que retrasó al viajante por ruta.
-FUENTE17|Clarin
-NOTICIA18|Un arroyo dividía su propiedad y encontró una solución ingeniosa: construyó un puente con se...
-DETALLE18|El proyecto utilizó seis durmientes ferroviarios y tablas de madera para atravesar un curso de agua. Qué riesgos deben evaluarse antes de replicar la obra y qué advierte la Agencia de Protección Ambiental de Estados Unidos sobre estos materiales.
+NOTICIA17|Las leyes firmadas por Greg Abbott en Texas que entrarán en vigor durante la gestión de Gina...
+DETALLE17|Qué leyes de Texas firmadas por Abbott entran en vigor desde 2027 con Hinojosa: fondo de agua, el Álamo, seguro costero, pozos y moneda de oro y plata.
+FUENTE17|La Nacion
+NOTICIA18|Adiós a ICE: Yeshua, el niño de siete años que pidió al Congreso cerrar el centro Dilley en ...
+DETALLE18|Estuvo detenido durante más de 70 días junto con su hermano de 15 años.Su madre y otra hermana, de 10 años, también permanecieron en esas instalaciones.
 FUENTE18|Clarin
-NOTICIA19|Horóscopo de hoy, viernes 25 de diciembre: las predicciones para la salud, el amor y el dinero
-DETALLE19|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
-FUENTE19|Clarin
-NOTICIA20|Mercurio entra en Capricornio: por qué será un buen momento para tomar decisiones y qué le e...
-DETALLE20|El planeta de la comunicación ingresa en Capricornio el 25 de diciembre y permanecerá allí hasta el 13 de enero de 2027.Qué propone este tránsito para cada signo del zodiaco, según la astróloga Lourdes Ferro.
-FUENTE20|Clarin
+NOTICIA19|Impactante show de drones en Hong Kong y Emiratos Árabes: así celebra la Navidad en el mundo
+DETALLE19|Los festejos comenzaron en Oceanía, se extendieron a Europa y seguirán en Sudamérica
+FUENTE19|La Nacion
+NOTICIA20|Violenta pelea entre un chofer de colectivo y un pasajero que quiso subir sin pagar en Moreno
+DETALLE20|El episodio ocurrió este miércoles en una unidad de la línea 501, en la localidad bonaerense de Cuartel V; otras personas que iban a bordo tuvieron que intervenir para separarlos
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
