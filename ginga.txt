@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.7 C - Parcialmente nublado - Viento 34.7 km/h NO
-ACTUALIZADO|2026-12-25 03:01:14
+CLIMA|15.4 C - Mayormente despejado - Viento 33.7 km/h NO
+ACTUALIZADO|2026-12-25 03:37:39
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Por primera vez en California: decenas de serpientes coloridas criadas en cautiverio vuelven...
-DETALLE1|El programa liberó 62 ejemplares jóvenes en el condado de San Mateo y prepara otra tanda de más de 130 para 2027 como parte de un plan para recuperar la especie.
-FUENTE1|La Nacion
-NOTICIA2|Impactante show de drones en Hong Kong y Emiratos Árabes: así se celebró la Navidad en el mundo
-DETALLE2|Los festejos comenzaron en Oceanía, se extendieron a Europa y seguirán en Sudamérica
+NOTICIA1|Ucrania y Rusia afirman que la tregua navideña se mantiene a pesar de las violaciones al alt...
+DETALLE1|El presidente de Ucrania, Volodimir Zelensky, afirmó el jueves que “la situación se mantiene tranquila en la mayoría de los sectores del frente”, aunque advirtió sobre la continuidad de los ataques rusos
+FUENTE1|Infobae Mundo
+NOTICIA2|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|En la Pequeña Habana de Miami pocos cubanos quieren hablar del pulso con EE.UU.: “Cuba está ...
+DETALLE3|Entre el temor por sus familiares y el desencanto con la retórica política, vecinos de Miami piden cautela mientras Washington aumenta la presión sobre Cuba.
 FUENTE3|La Nacion
-NOTICIA4|Gabriel Rolón pone el foco en los mandatos inconscientes que pueden orientar nuestras decisi...
-DETALLE4|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
+NOTICIA4|Enamoró a varias generaciones. Su ombligo generó discusiones, atravesó la muerte de su hijo ...
+DETALLE4|Barbara Eden, la actriz de “Mi bella genio”, es una estrella que sigue brillando
 FUENTE4|La Nacion
-NOTICIA5|Los espectaculares shows de drones para celebrar la llegada de la Navidad en el mundo: Dubai...
-DETALLE5|Unos 2.000 drones iluminaron el puerto de Victoria en la isla china. Se dibujaron varias imágenes alegóricas al festejo navideño. En Emiratos Árabes Unidos, Papá Noel le puso su gorro a la torre más alta del mundo, la Burj Khalifa con 828 metros de altitud.
-FUENTE5|Clarin
-NOTICIA6|Emigró de Cuba, estudió enfermería veterinaria y convirtió un terreno en un santuario para c...
-DETALLE6|La iniciativa se sostiene con los ingresos de su trabajo, los aportes de sus seguidores y los conocimientos que adquirió en enfermería veterinaria.
-FUENTE6|Clarin
-NOTICIA7|ICE bajo la lupa: un informe revela fallas en el registro de denuncias por uso excesivo de l...
-DETALLE7|Un informe revela falencias en el sistema implementado por el propio ICE.Recibió más de 30.000 mensajes de correo electrónico en los últimos meses.
+NOTICIA5|Mel Robbins reflexiona sobre la resistencia de los adultos a buscar ayuda: “Tus padres no ha...
+DETALLE5|La especialista advirtió sobre la intención de muchos hijos de modificar a los progenitores; sugiere que la aceptación es el camino hacia vínculos más sanos
+FUENTE5|La Nacion
+NOTICIA6|Por primera vez en California: decenas de serpientes coloridas criadas en cautiverio vuelven...
+DETALLE6|El programa liberó 62 ejemplares jóvenes en el condado de San Mateo y prepara otra tanda de más de 130 para 2027 como parte de un plan para recuperar la especie.
+FUENTE6|La Nacion
+NOTICIA7|La psicología dice que los adultos que no tienen amigos cercanos no son introvertidos ni ant...
+DETALLE7|La psicología dice que los adultos que no tienen amigos cercanos no son antisociales, sino que aprendieron desde niños a proteger sus emociones.
 FUENTE7|Clarin
-NOTICIA8|La sorprendente historia del árbol de Navidad y cómo nació la tradición
-DETALLE8|Antes de convertirse en protagonista de las fiestas, los árboles de hojas perennes representaban la esperanza y la renovación. Un recorrido por la historia de una tradición que atravesó culturas y siglos
-FUENTE8|La Nacion
-NOTICIA9|La conoció en San Juan, se enamoró por carta y le quedó una lección de vida: “La suerte de v...
-DETALLE9|Él era de Banfield, ella de Pacheco y se conocieron en San Juan...
+NOTICIA8|Más de 130 años atrás, decenas de australianos dejaron su país para fundar una comunidad ide...
+DETALLE8|Dejaron atrás huelgas, sequías y desempleo con la promesa de una sociedad sin patrones ni banqueros.Para cumplirla cruzaron el Cabo de Hornos y siguieron en tren y en carreta.
+FUENTE8|Clarin
+NOTICIA9|Impactante show de drones en Hong Kong y Emiratos Árabes: así se celebró la Navidad en el mundo
+DETALLE9|Los festejos comenzaron en Oceanía, se extendieron a Europa y seguirán en Sudamérica
 FUENTE9|La Nacion
-NOTICIA10|Diógenes Laercio, historiador de la filosofía y escritor del siglo III: "Sócrates ensalzaba ...
-DETALLE10|Fue importante su labor de historiador para conservar textos de otros autores. La antigua sentencia sobre el pensador ateniense invita a repensar qué significa ser verdaderamente libre.
+NOTICIA10|Palantir pagó 85.000 dólares por una fiesta privada en Brooklyn: las protestas llevaron al f...
+DETALLE10|Una fiesta privada de Palantir en un centro artístico de Brooklyn provocó protestas.Dustin Yellin anunció que el dinero del alquiler se destinaría a dos organizaciones comunitarias.
 FUENTE10|Clarin
-NOTICIA11|Jubilarse en Estados Unidos: los estados donde no pagarás impuestos estatales por tus ingres...
-DETALLE11|La carga impositiva depende del estado y del origen de los ingresos.La gran mayoría exime de impuestos al Seguro Social y a las pensiones.
-FUENTE11|Clarin
-NOTICIA12|Hay alerta roja y naranja por calor extremo y tormentas para este viernes 25 de diciembre: l...
-DETALLE12|El Servicio Meteorológico Nacional advirtió por condiciones adversas en distintas regiones; en la Ciudad, la máxima será de 28°C
-FUENTE12|La Nacion
-NOTICIA13|Más luces, menos ruido
-DETALLE13|Es necesario tomar conciencia de los daños que puede producir la pirotecnia sonora en muchas personas y animales
-FUENTE13|La Nacion
-NOTICIA14|Las otras apuestas en el fútbol: los artistas del potrero que se ganan la vida en torneos ba...
-DETALLE14|Son una raza especial dentro del universo del fútbol por plata que se juega en los barrios; con jornadas de más de 14 horas y leyendas de duelos por millones de pesos
-FUENTE14|La Nacion
-NOTICIA15|¿Cruzar territorio comanche?
-DETALLE15|Entrevistar al adversario político no significa atravesar una zona peligrosa, sino simplemente abrir un espacio para preguntar, cuestionar, coincidir y criticar.
+NOTICIA11|Gabriel Rolón pone el foco en los mandatos inconscientes que pueden orientar nuestras decisi...
+DETALLE11|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
+FUENTE11|La Nacion
+NOTICIA12|Los espectaculares shows de drones para celebrar la llegada de la Navidad en el mundo: Dubai...
+DETALLE12|Unos 2.000 drones iluminaron el puerto de Victoria en la isla china. Se dibujaron varias imágenes alegóricas al festejo navideño. En Emiratos Árabes Unidos, Papá Noel le puso su gorro a la torre más alta del mundo, la Burj Khalifa con 828 metros de altitud.
+FUENTE12|Clarin
+NOTICIA13|Emigró de Cuba, estudió enfermería veterinaria y convirtió un terreno en un santuario para c...
+DETALLE13|La iniciativa se sostiene con los ingresos de su trabajo, los aportes de sus seguidores y los conocimientos que adquirió en enfermería veterinaria.
+FUENTE13|Clarin
+NOTICIA14|ICE bajo la lupa: un informe revela fallas en el registro de denuncias por uso excesivo de l...
+DETALLE14|Un informe revela falencias en el sistema implementado por el propio ICE.Recibió más de 30.000 mensajes de correo electrónico en los últimos meses.
+FUENTE14|Clarin
+NOTICIA15|La sorprendente historia del árbol de Navidad y cómo nació la tradición
+DETALLE15|Antes de convertirse en protagonista de las fiestas, los árboles de hojas perennes representaban la esperanza y la renovación. Un recorrido por la historia de una tradición que atravesó culturas y siglos
 FUENTE15|La Nacion
-NOTICIA16|“Que la paz de la Navidad crezca y se extienda por todo el mundo”: el mensaje de León XIV en...
-DETALLE16|Unos 6000 feligreses y religiosos colmaron la Basílica de San Pedro, en el Vaticano.Previo a la celebración de la misa, el Papa salió a saludar a la plaza: “El camino de la vida se encuentra en la caridad, la humildad y la entrega”, dijo.
-FUENTE16|Clarin
-NOTICIA17|La agenda de la TV del viernes: la maratón “extra large” de Lavecchia y toda la acción de la...
-DETALLE17|La actividad deportiva en el día de la Navidad, disponible a través de las pantallas
-FUENTE17|La Nacion
-NOTICIA18|El café centenario donde nació uno de los tangos más populares
-DETALLE18|Refugio de la bohemia de principios del siglo XX, aún se debate si abrió en 1914 o 1927; a través de las décadas cambió de manos hasta convertirse en un ícono porteño
-FUENTE18|La Nacion
-NOTICIA19|Una colección de muebles de autor marcó el rumbo de la reforma de un departamento en Brasil
-DETALLE19|El estudio Stemmer Rodrigues transformó este departamento en Porto Alegre en un hogar pensado alrededor del diseño.
+NOTICIA16|La conoció en San Juan, se enamoró por carta y le quedó una lección de vida: “La suerte de v...
+DETALLE16|Él era de Banfield, ella de Pacheco y se conocieron en San Juan...
+FUENTE16|La Nacion
+NOTICIA17|Diógenes Laercio, historiador de la filosofía y escritor del siglo III: "Sócrates ensalzaba ...
+DETALLE17|Fue importante su labor de historiador para conservar textos de otros autores. La antigua sentencia sobre el pensador ateniense invita a repensar qué significa ser verdaderamente libre.
+FUENTE17|Clarin
+NOTICIA18|Jubilarse en Estados Unidos: los estados donde no pagarás impuestos estatales por tus ingres...
+DETALLE18|La carga impositiva depende del estado y del origen de los ingresos.La gran mayoría exime de impuestos al Seguro Social y a las pensiones.
+FUENTE18|Clarin
+NOTICIA19|Más luces, menos ruido
+DETALLE19|Es necesario tomar conciencia de los daños que puede producir la pirotecnia sonora en muchas personas y animales
 FUENTE19|La Nacion
-NOTICIA20|Leandro Paredes: el viaje circular de aquel adolescente que volvió a su casa para ser feliz
-DETALLE20|
+NOTICIA20|Hay alerta roja y naranja por calor extremo y tormentas para este viernes 25 de diciembre: l...
+DETALLE20|El Servicio Meteorológico Nacional advirtió por condiciones adversas en distintas regiones; en la Ciudad, la máxima será de 28°C
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
