@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|23.9 C - Mayormente despejado - Viento 42.2 km/h O
-ACTUALIZADO|2026-12-25 16:31:01
+CLIMA|23.3 C - Mayormente despejado - Viento 41.8 km/h O
+ACTUALIZADO|2026-12-25 17:01:13
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Dante, el hijo de Sebastián Ortega y Guillermina Valdes, mostró su flamante título: “Oficial...
-DETALLE1|El joven de 25 años, que siguió el camino artístico de su familia como actor y cantante, concluyó su formación en astrología, otra de sus pasiones
+NOTICIA1|IA en las empresas: los cinco desafíos que marcarán el rumbo de 2027
+DETALLE1|Un informe de SAP y Oxford Economics señala que el 83% de las organizaciones reconoce el potencial transformador de la inteligencia artificial agéntica, pero apenas el 3% cree estar completamente preparado para implementarla y escalarla
 FUENTE1|La Nacion
-NOTICIA2|Gabriel Rolón: por qué muchas veces creemos decidir, pero seguimos mandatos ajenos
-DETALLE2|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
-FUENTE2|La Nacion
-NOTICIA3|Estos son los efectos en el cuerpo si tuviste una Nochebuena con excesos en el brindis
-DETALLE3|En LN+, Jorge Tartaglione, cardiólogo, advirtió cómo procesa el organismo el consumo de bebidas; recomendaciones para evitar intoxicaciones graves
+NOTICIA2|Reino Unido y Francia expresan su solidaridad con Finlandia tras el derribo de un misil ruso
+DETALLE2|Las autoridades de Londres y París condenaron el incidente y advirtieron que las acciones de Moscú comprometen la seguridad regional, mientras Helsinki mantiene abierta una pesquisa sobre el proyectil interceptado el miércoles
+FUENTE2|Infobae Mundo
+NOTICIA3|Horror en Punta del Este: una balacera en la rambla dejó un muerto y dos heridos en pleno in...
+DETALLE3|El ataque ocurrió a la salida de los boliches del puerto durante los festejos de Navidad; la víctima tenía 24 años y recibió dos disparos en la espalda; hay dos detenidos
 FUENTE3|La Nacion
-NOTICIA4|El postre frío de frutillas y crema que se prepara en 20 minutos, sin horno y es ideal para ...
-DETALLE4|Con pocos ingredientes y una preparación sencilla, esta receta es ideal para los días de calor; el paso a paso y las alternativas para personalizarla
+NOTICIA4|Valentín “el Colo” Barco y Yazmín Jaureguy anunciaron que serán nuevamente padres: “Nuestro ...
+DETALLE4|El futbolista de 22 años y su pareja, Yazmín Jaureguy, con quien ya tienen a Gemma de un año, eligieron la Navidad para compartir en las redes sociales que están en la dulce espera
 FUENTE4|La Nacion
 NOTICIA5|El álbum de Navidad de los Messi en Rosario: decoración personalizada y un detalle que emoci...
 DETALLE5|Antonela Roccuzzo compartió en sus redes sociales las postales de la celebración familiar en su casa y dejó entrever sus looks de fiesta
 FUENTE5|La Nacion
-NOTICIA6|Horror en Punta del Este: una balacera en la rambla dejó un muerto y dos heridos en pleno in...
-DETALLE6|El ataque ocurrió a la salida de los boliches del puerto durante los festejos de Navidad; la víctima tenía 24 años y recibió dos disparos en la espalda; hay dos detenidos
+NOTICIA6|Daniel López Rosetti, médico clínico y cardiólogo, sobre el trabajo: “Trabajamos mucho más y...
+DETALLE6|El especialista visitó los estudios de LN+, donde explicó las causas del cansancio de fin de año y cómo impacta en la vida cotidiana; “Vivimos a una velocidad digital a la que nuestro cerebro no está acostumbrado”, enfatizó
 FUENTE6|La Nacion
-NOTICIA7|Bridgerton ya tiene fecha de estreno para su quinta temporada: las primeras imágenes de la n...
-DETALLE7|La ficción de Netflix regresará el 13 de mayo de 2027 con ocho episodios protagonizados por Hannah Dodd y Masali Baduza; por primera vez, la serie tendrá a dos mujeres como pareja central
+NOTICIA7|Dante, el hijo de Sebastián Ortega y Guillermina Valdes, mostró su flamante título: “Oficial...
+DETALLE7|El joven de 25 años, que siguió el camino artístico de su familia como actor y cantante, concluyó su formación en astrología, otra de sus pasiones
 FUENTE7|La Nacion
-NOTICIA8|El drama íntimo de Flavio Mendoza antes de debutar en Mar del Plata: “A veces me digo: no hi...
-DETALLE8|El destacado artista regresó a Mar del Plata para estrenar 7 Auras, el flamante show a gran escala que lo desafía en escena y en el que interactúa con un dispositivo impulsado por la inteligencia artificial
+NOTICIA8|Gabriel Rolón: por qué muchas veces creemos decidir, pero seguimos mandatos ajenos
+DETALLE8|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
 FUENTE8|La Nacion
-NOTICIA9|Un hombre alcoholizado perdió el control de su camioneta, se incrustó en una plaza en Recole...
-DETALLE9|El conductor de 41 años impactó contra una de las rejas de acceso al parque que se encuentra en Larrea y Peña; testigos afirmaron que intentó huir
+NOTICIA9|Estos son los efectos en el cuerpo si tuviste una Nochebuena con excesos en el brindis
+DETALLE9|En LN+, Jorge Tartaglione, cardiólogo, advirtió cómo procesa el organismo el consumo de bebidas; recomendaciones para evitar intoxicaciones graves
 FUENTE9|La Nacion
-NOTICIA10|Un juez federal declaró inconstitucional una decisión del Gobierno que impide cobrar tasas e...
-DETALLE10|Lo hizo en el caso de una cooperativa de Morteros, en Córdoba; la razón es que el servicio lo controla la provincia y no la Nación; hay fallos contrapuestos
+NOTICIA10|El postre frío de frutillas y crema que se prepara en 20 minutos, sin horno y es ideal para ...
+DETALLE10|Con pocos ingredientes y una preparación sencilla, esta receta es ideal para los días de calor; el paso a paso y las alternativas para personalizarla
 FUENTE10|La Nacion
-NOTICIA11|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE11|En pleno feriado por Navidad, las divisas mantienen los valores de la última jornada hábil; cuándo se reanudan las operaciones
+NOTICIA11|Bridgerton ya tiene fecha de estreno para su quinta temporada: las primeras imágenes de la n...
+DETALLE11|La ficción de Netflix regresará el 13 de mayo de 2027 con ocho episodios protagonizados por Hannah Dodd y Masali Baduza; por primera vez, la serie tendrá a dos mujeres como pareja central
 FUENTE11|La Nacion
-NOTICIA12|La planta con forma de corazón que recomienda el Feng Shui: dónde conviene ponerla para atra...
-DETALLE12|El collar de corazones (Ceropegia woodii) gana protagonismo en interiores por su simbolismo afectivo, aunque el mapa Bagua y las guías botánicas también miran a la Hoya kerrii y al anturio; los detalles en la nota
+NOTICIA12|El drama íntimo de Flavio Mendoza antes de debutar en Mar del Plata: “A veces me digo: no hi...
+DETALLE12|El destacado artista regresó a la ciudad balnearia para estrenar 7 Auras, el flamante show a gran escala que lo desafía en escena y en el que interactúa con un dispositivo impulsado por la inteligencia artificial
 FUENTE12|La Nacion
-NOTICIA13|Miguel Ángel Revilla, de 83 años, recordó su etapa universitaria: “Matrículas de honor”
-DETALLE13|El expresidente de Cantabria recordó su infancia en una localidad rural; cuáles fueron sus declaraciones
+NOTICIA13|Un hombre alcoholizado perdió el control de su camioneta, se incrustó en una plaza en Recole...
+DETALLE13|El conductor de 41 años impactó contra una de las rejas de acceso al parque que se encuentra en Larrea y Peña; testigos afirmaron que intentó huir
 FUENTE13|La Nacion
-NOTICIA14|La esposa de Bruce Willis reveló que el actor ya no puede decir su recordada frase de Duro d...
-DETALLE14|Emma Heming Willis contó cómo la demencia frontotemporal que padece el actor comprometió su habla al punto tal que ya no puede pronunciar la inolvidable línea de su personaje John McClane
+NOTICIA14|Un juez federal declaró inconstitucional una decisión del Gobierno que impide cobrar tasas e...
+DETALLE14|Lo hizo en el caso de una cooperativa de Morteros, en Córdoba; la razón es que el servicio lo controla la provincia y no la Nación; hay fallos contrapuestos
 FUENTE14|La Nacion
-NOTICIA15|Shoppings y supermercados hoy, 25 de diciembre: cuáles están cerrados y cuándo vuelven a abrir
-DETALLE15|Los principales centros comerciales del AMBA permanecen cerrados por Navidad.Cuándo se retomará la actividad comercial después del feriado.
-FUENTE15|Clarin
-NOTICIA16|Wanda Nara sorprendió a los niños del Hospital Garrahan e hizo un pedido especial: “Que no n...
-DETALLE16|La conductora tuvo un gran gesto solidario y para estas fiestas fue al centro de salud de Parque Patricios y entregó juguetes, abrazos y mucho cariño
+NOTICIA15|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE15|En pleno feriado por Navidad, las divisas mantienen los valores de la última jornada hábil; cuándo se reanudan las operaciones
+FUENTE15|La Nacion
+NOTICIA16|La planta con forma de corazón que recomienda el Feng Shui: dónde conviene ponerla para atra...
+DETALLE16|El collar de corazones (Ceropegia woodii) gana protagonismo en interiores por su simbolismo afectivo, aunque el mapa Bagua y las guías botánicas también miran a la Hoya kerrii y al anturio; los detalles en la nota
 FUENTE16|La Nacion
-NOTICIA17|¿Mañana, sábado 26 de diciembre, es feriado?
-DETALLE17|El día posterior a la Navidad genera inquietud en muchos ciudadanos; qué dice el calendario oficial de feriados
+NOTICIA17|Miguel Ángel Revilla, de 83 años, recordó su etapa universitaria: “Matrículas de honor”
+DETALLE17|El expresidente de Cantabria recordó su infancia en una localidad rural; cuáles fueron sus declaraciones
 FUENTE17|La Nacion
-NOTICIA18|Valentín “el Colo” Barco y Yazmín Jaureguy anunciaron que serán nuevamente padres: “Nuestro ...
-DETALLE18|El futbolista de 22 años y su pareja, Yazmín Jaureguy, con quien ya tienen a Gemma de un año, eligieron la Navidad para compartir en las redes sociales que están en la dulce espera
+NOTICIA18|La esposa de Bruce Willis reveló que el actor ya no puede decir su recordada frase de Duro d...
+DETALLE18|Emma Heming Willis contó cómo la demencia frontotemporal que padece el actor comprometió su habla al punto tal que ya no puede pronunciar la inolvidable línea de su personaje John McClane
 FUENTE18|La Nacion
-NOTICIA19|Fue el padre más querido de la TV, recibió amenazas y sufrió hasta sus últimos días por no h...
-DETALLE19|Conrad Bain, o el inolvidable Mr. Drummond para los nostálgicos, tuvo una extensa carrera en Broadway y en el cine, pero nunca vivió tanto éxito como en la serie Diff’rent Strokes (Blanco y negro); los detalles en la nota
-FUENTE19|La Nacion
-NOTICIA20|Por qué se celebra la Navidad cada 25 de diciembre: la explicación histórica
-DETALLE20|A lo largo de los años, esta celebración conservó su sentido religioso y adquirió expresiones culturales y familiares diversas
+NOTICIA19|Shoppings y supermercados hoy, 25 de diciembre: cuáles están cerrados y cuándo vuelven a abrir
+DETALLE19|Los principales centros comerciales del AMBA permanecen cerrados por Navidad.Cuándo se retomará la actividad comercial después del feriado.
+FUENTE19|Clarin
+NOTICIA20|Wanda Nara sorprendió a los niños del Hospital Garrahan e hizo un pedido especial: “Que no n...
+DETALLE20|La conductora tuvo un gran gesto solidario y para estas fiestas fue al centro de salud de Parque Patricios y entregó juguetes, abrazos y mucho cariño
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
