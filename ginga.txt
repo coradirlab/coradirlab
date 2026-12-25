@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|22.8 C - Mayormente despejado - Viento 42.2 km/h O
-ACTUALIZADO|2026-12-25 18:20:35
+CLIMA|22.4 C - Despejado - Viento 41.8 km/h O
+ACTUALIZADO|2026-12-25 18:55:22
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería
-DETALLE1|En Caleta Olivia, Santa Cruz, una familia logró adaptar el cultivo de azafrán a las condiciones climáticas de la región; en tres años pasó de 40 a 900 flores
+NOTICIA1|Diluvió en Buenos Aires: hay alerta naranja por tormentas en el AMBA y amarilla en otras och...
+DETALLE1|Se esperan abundantes precipitaciones, granizos y ráfagas intensas de hasta 100 k/h con actividad eléctrica
 FUENTE1|La Nacion
-NOTICIA2|Jake Paul, en la lona: el youtuber más famoso del boxeo terminó nocaut y hay dudas sobre su ...
-DETALLE2|Luego de sufrir la fractura de mandíbula ante Joshua hace un año, volvió y sufrió otra debacle en plena Nochebuena.
+NOTICIA2|Los secretos de la leña. Consejos de grandes parrilleros para darle más y mejor sabor al asado
+DETALLE2|Del quebracho al cerezo, pasando por el espinillo y el ñandubay, cada madera aporta aromas y sabores diferentes a la carne
 FUENTE2|La Nacion
-NOTICIA3|Salomón Rondón desafía el DNI: hizo 23 goles en Pachuca, fue el goleador del año y quiere se...
-DETALLE3|Con 20 temporadas como profesional, el 9 venezolano tuvo los mejores registros de su carrera
+NOTICIA3|Parricidio en La Plata: un hombre fue asesinado de varias cuchilladas por su hijo, que padec...
+DETALLE3|Ocurrió en el barrio San Carlos; la víctima tenía 64 años y el homicida, 25
 FUENTE3|La Nacion
-NOTICIA4|La tregua navideña entre Rusia y Ucrania termina con muertos y heridos civiles en ambos bandos
-DETALLE4|El cese de hostilidades de 48 horas concluyó este viernes tras denuncias cruzadas de incumplimientos, mientras las autoridades de Donetsk reportaron dos fallecidos y varios lesionados por ataques durante la pausa
-FUENTE4|Infobae Mundo
-NOTICIA5|Ana Belén, 75 años, sobre su patrimonio y el de Víctor Manuel, de 79: "Tenemos cuentas separ...
-DETALLE5|La pareja de artistas contó que mantiene sus cuentas separadas y explicó por qué el compositor tiene una fuente de ingresos que su mujer no comparte: los derechos de autor de más de 600 canciones. También atravesaron una grave crisis económica por el fracaso de una productora cinematográfica, cuyas deudas tardaron a...
-FUENTE5|Clarin
-NOTICIA6|Hantavirus: preocupa la circulación viral en la Patagonia, tras la confirmación de un infect...
-DETALLE6|Un joven de San Martín de los Andes fue trasladado en un operativo de emergencia a la capital de Neuquén; 3 conocidos suyos aislados y 15 profesionales de la salud en observación
+NOTICIA4|Emiliano Grillo: “El profesionalismo te demanda un 100% y hoy no estoy dispuesto a darlo”
+DETALLE4|A los 34 años, el chaqueño enfrenta una etapa inestable en el PGA Tour; admite que la familia cambió sus prioridades, pero quiere recuperar terreno y volver a los majors
+FUENTE4|La Nacion
+NOTICIA5|Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería
+DETALLE5|En Caleta Olivia, Santa Cruz, una familia logró adaptar el cultivo de azafrán a las condiciones climáticas de la región; en tres años pasó de 40 a 900 flores
+FUENTE5|La Nacion
+NOTICIA6|Jake Paul, en la lona: el youtuber más famoso del boxeo terminó nocaut y hay dudas sobre su ...
+DETALLE6|Luego de sufrir la fractura de mandíbula ante Joshua hace un año, volvió y sufrió otra debacle en plena Nochebuena.
 FUENTE6|La Nacion
-NOTICIA7|Mis regalos a Javi, a Cris, al Colo... ¿Y a Kari?
-DETALLE7|
+NOTICIA7|Salomón Rondón desafía el DNI: hizo 23 goles en Pachuca, fue el goleador del año y quiere se...
+DETALLE7|Con 20 temporadas como profesional, el 9 venezolano tuvo los mejores registros de su carrera
 FUENTE7|La Nacion
-NOTICIA8|Hacía un asado en la vereda y lo mataron en la víspera de la Nochebuena: se sospecha que le ...
-DETALLE8|La víctima, de 42 años, tenía antecedentes por hechos menores; aún no fue identificado el autor del crimen
-FUENTE8|La Nacion
-NOTICIA9|La reacción de Moria Casán y los famosos a la entrevista de Pedro Rosemblat a Javier Milei: ...
-DETALLE9|La conductora apeló a su lengua karateca para opinar del encuentro que se emitió en vivo desde la Casa Rosada; periodistas, políticos y la propia Lali Espósito también dejaron sus mensajes en redes sociales
-FUENTE9|La Nacion
-NOTICIA10|Susana Giménez celebró la Navidad en Punta del Este: el brindis familiar y las fotos de la i...
-DETALLE10|La diva recibió la Nochebuena junto a su hija Mecha Sarrabayrouse y sus hermanos. Patricio Giménez compartió un video con la cuenta regresiva y el momento en que levantaron las copas.
-FUENTE10|Clarin
-NOTICIA11|El esqueleto más completo de un Triceratops gigante confirma que eran una amenaza real para ...
-DETALLE11|Un equipo internacional liderado desde Milán y Baviera recurrió a escaneo 3D y análisis microscópico de tejido óseo para reconstruir al espécimen con mayor precisión que cualquier otro estudio previo sobre la especie
-FUENTE11|Infobae Mundo
-NOTICIA12|Qué enseña El Principito sobre el manejo de las emociones
-DETALLE12|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA8|La tregua navideña entre Rusia y Ucrania termina con muertos y heridos civiles en ambos bandos
+DETALLE8|El cese de hostilidades de 48 horas concluyó este viernes tras denuncias cruzadas de incumplimientos, mientras las autoridades de Donetsk reportaron dos fallecidos y varios lesionados por ataques durante la pausa
+FUENTE8|Infobae Mundo
+NOTICIA9|Ana Belén, 75 años, sobre su patrimonio y el de Víctor Manuel, de 79: "Tenemos cuentas separ...
+DETALLE9|La pareja de artistas contó que mantiene sus cuentas separadas y explicó por qué el compositor tiene una fuente de ingresos que su mujer no comparte: los derechos de autor de más de 600 canciones. También atravesaron una grave crisis económica por el fracaso de una productora cinematográfica, cuyas deudas tardaron a...
+FUENTE9|Clarin
+NOTICIA10|Hantavirus: preocupa la circulación viral en la Patagonia, tras la confirmación de un infect...
+DETALLE10|Un joven de San Martín de los Andes fue trasladado en un operativo de emergencia a la capital de Neuquén; 3 conocidos suyos aislados y 15 profesionales de la salud en observación
+FUENTE10|La Nacion
+NOTICIA11|Mis regalos a Javi, a Cris, al Colo... ¿Y a Kari?
+DETALLE11|
+FUENTE11|La Nacion
+NOTICIA12|Hacía un asado en la vereda y lo mataron en la víspera de la Nochebuena: se sospecha que le ...
+DETALLE12|La víctima, de 42 años, tenía antecedentes por hechos menores; aún no fue identificado el autor del crimen
 FUENTE12|La Nacion
-NOTICIA13|“El pico va a ser en diciembre”: Inti Bonomo, experto en Ciencias Ambientales, sobre el impa...
-DETALLE13|El licenciado analizó en LN+ el avance del fenómeno en el último trimestre del año; anticipó que sus efectos se prolongarían durante los primeros meses de 2027
+NOTICIA13|La reacción de Moria Casán y los famosos a la entrevista de Pedro Rosemblat a Javier Milei: ...
+DETALLE13|La conductora apeló a su lengua karateca para opinar del encuentro que se emitió en vivo desde la Casa Rosada; periodistas, políticos y la propia Lali Espósito también dejaron sus mensajes en redes sociales
 FUENTE13|La Nacion
-NOTICIA14|Qué comer después de Navidad: los consejos de una nutricionista para retomar los hábitos sal...
-DETALLE14|Carolina Caligiuri destacó en LN+ la importancia de sostener una alimentación variada sin prohibiciones ni excesos; qué lugar darles a los vegetales, las frutas y las comidas habituales después de las celebraciones
-FUENTE14|La Nacion
-NOTICIA15|Los apagones masivos en el Norte ya afectaron a al menos 10 provincias y crece el reclamo de...
-DETALLE15|Salta, Jujuy, Tucumán y Catamarca sufrieron dos cortes masivos en menos de una semana. El Gobierno identificó cinco obras urgentes para la región en 2025, pero ninguna figura entre las primeras licitaciones previstas.
-FUENTE15|Clarin
-NOTICIA16|Un exdeportista olímpico argentino fue detenido en una causa por narcotráfico de una avionet...
-DETALLE16|Carlos Espeleta representó al país en los juegos de Beijing 2008; fue arrestado tras el hallazgo de la aeronave en un campo de Piquillín
+NOTICIA14|Susana Giménez celebró la Navidad en Punta del Este: el brindis familiar y las fotos de la i...
+DETALLE14|La diva recibió la Nochebuena junto a su hija Mecha Sarrabayrouse y sus hermanos. Patricio Giménez compartió un video con la cuenta regresiva y el momento en que levantaron las copas.
+FUENTE14|Clarin
+NOTICIA15|El esqueleto más completo de un Triceratops gigante confirma que eran una amenaza real para ...
+DETALLE15|Un equipo internacional liderado desde Milán y Baviera recurrió a escaneo 3D y análisis microscópico de tejido óseo para reconstruir al espécimen con mayor precisión que cualquier otro estudio previo sobre la especie
+FUENTE15|Infobae Mundo
+NOTICIA16|Qué enseña El Principito sobre el manejo de las emociones
+DETALLE16|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE16|La Nacion
-NOTICIA17|Finlandia revela que el supuesto dron que derribó sería un misil y convoca al embajador ruso
-DETALLE17|Helsinki convocó al embajador ruso, en un nuevo episodio de tensión entre Rusia y los países de la OTAN por la guerra en Ucrania
+NOTICIA17|“El pico va a ser en diciembre”: Inti Bonomo, experto en Ciencias Ambientales, sobre el impa...
+DETALLE17|El licenciado analizó en LN+ el avance del fenómeno en el último trimestre del año; anticipó que sus efectos se prolongarían durante los primeros meses de 2027
 FUENTE17|La Nacion
-NOTICIA18|Kataeb Hezbollah reivindicó un ataque con drones contra una base estadounidense en Kuwait
-DETALLE18|El Ministerio de Exteriores atribuyó la incursión nocturna a facciones armadas y alertó que los hechos amenazan la seguridad regional, tras la respuesta de las defensas aéreas a objetivos hostiles
-FUENTE18|Infobae Mundo
-NOTICIA19|No veas "Tiempos modernos": Chaplin la pifió mal con la profecía robótica
-DETALLE19|La película estrenada en 1936 planteaba un escenario de automatización física, sin dejarle espacio a la avanzada implacable de la llamada "inteligencia artificial".El filme fue escrito, dirigido y protagonizado por él.
+NOTICIA18|Qué comer después de Navidad: los consejos de una nutricionista para retomar los hábitos sal...
+DETALLE18|Carolina Caligiuri destacó en LN+ la importancia de sostener una alimentación variada sin prohibiciones ni excesos; qué lugar darles a los vegetales, las frutas y las comidas habituales después de las celebraciones
+FUENTE18|La Nacion
+NOTICIA19|Los apagones masivos en el Norte ya afectaron a al menos 10 provincias y crece el reclamo de...
+DETALLE19|Salta, Jujuy, Tucumán y Catamarca sufrieron dos cortes masivos en menos de una semana. El Gobierno identificó cinco obras urgentes para la región en 2025, pero ninguna figura entre las primeras licitaciones previstas.
 FUENTE19|Clarin
-NOTICIA20|Rescataron a un grupo de perros que necesitaban un hogar y lo que ocurrió antes de Navidad s...
-DETALLE20|Los animales llegaron a un refugio después de un operativo de rescate que involucró a casi 200 perros. Tras recibir atención veterinaria, algunos quedaron disponibles para encontrar una nueva familia.
-FUENTE20|Clarin
+NOTICIA20|Un exdeportista olímpico argentino fue detenido en una causa por narcotráfico de una avionet...
+DETALLE20|Carlos Espeleta representó al país en los juegos de Beijing 2008; fue arrestado tras el hallazgo de la aeronave en un campo de Piquillín
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
