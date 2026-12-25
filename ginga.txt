@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|20.9 C - Nublado - Viento 27.1 km/h O
-ACTUALIZADO|2026-12-24 20:37:29
+CLIMA|20.2 C - Nublado - Viento 23 km/h O
+ACTUALIZADO|2026-12-24 21:01:20
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|León XIV dio la misa de Nochebuena: “servir a la humanidad donde está herida y humillada”
-DETALLE1|El Pontífice destacó el significado del nacimiento de Jesús ante una humanidad “impotente para sanar las heridas de errores, injusticias y engaños causados por ella misma”
-FUENTE1|La Nacion
-NOTICIA2|Donald Trump criticó la ley que restringe las exportaciones de semiconductores a China pero ...
-DETALLE2|El paquete legislativo extiende las limitaciones de exportación de Estados Unidos a los equipos de fabricación de chips construidos por países aliados
-FUENTE2|Infobae Mundo
+NOTICIA1|Eisenkot dijo que Israel no cumplió los objetivos en Gaza y anunció una reunión con Netanyah...
+DETALLE1|La cita del viernes busca conocer los compromisos asumidos por el ex primer ministro sobre un respaldo de 3.800 millones de dólares previsto para 2027, ante la incertidumbre expresada por Donald Trump
+FUENTE1|Infobae Mundo
+NOTICIA2|Gina Hinojosa sobre inmigración en Texas: “Voy a pararlo cuando sea gobernadora”
+DETALLE2|La demócrata podrá anular órdenes de Greg Abbott desde enero; para eliminar la colaboración obligatoria de los sheriffs con agentes federales requiere más votos
+FUENTE2|La Nacion
 NOTICIA3|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
 DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|León XIV pidió en la misa de Nochebuena que la paz de la Navidad llegue a todo el mundo
-DETALLE4|El Papa citó un mensaje de Pablo VI de 1964 y evitó nombrar guerras concretas. Belén recuperó parte de sus visitantes, tres semanas después de los ataques de colonos israelíes contra templos cristianos en Cisjordania
+NOTICIA4|La nueva ley agrícola de Estados Unidos desafía las denominaciones de orígen de la Unión Eur...
+DETALLE4|La norma ratificada por Donald Trump ordena al Gobierno defender en negociaciones comerciales términos como feta, parmesano y gorgonzola, que Washington considera genéricos frente a las protecciones de origen de Bruselas
 FUENTE4|Infobae Mundo
-NOTICIA5|Faustino Oro rompió el silencio tras la rectificación de los premios Olimpia: qué hará con s...
-DETALLE5|El ajedrecista de 13 años publicó un comunicado; su reflexión sobre lo sucedido y el mensaje al deporte argentino
+NOTICIA5|Impactante show de drones en Hong Kong y Emiratos Árabes: así celebra la Navidad en el mundo
+DETALLE5|Los festejos comenzaron en Oceanía, se extendieron a Europa y seguirán en Sudamérica
 FUENTE5|La Nacion
-NOTICIA6|La Casa Blanca abre un canal de comunicación informal con los demócratas ante la nueva reali...
-DETALLE6|La administración republicana busca adaptarse a un Congreso dividido y evalúa acuerdos puntuales con la oposición sobre medidas que impactan en el costo de vida
-FUENTE6|Infobae Mundo
-NOTICIA7|El dolor de Lalo Maradona al recordar los últimos días de Diego y su reacción tras el fallo ...
-DETALLE7|El exfutbolista contó cómo vivió el deterioro de la salud del Diez y la desesperación que sentía la familia por no poder estar cerca de él.También consideró insuficientes las condenas a los seis profesionales de la salud y reclamó que se investigue a otras personas.
-FUENTE7|Clarin
-NOTICIA8|El goleador argentino de 38 años que quedó a tres tantos de Messi y tendrá un premio con su ...
-DETALLE8|Fernando Zampedri convirtió 40 goles en 2026 con la camiseta de Universidad Católica y se ubicó noveno en el ranking mundial de artillerosFue el máximo anotador de la liga chilena por séptima temporada consecutiva, un récord sin precedentes en la historia del certamen.
-FUENTE8|Clarin
-NOTICIA9|Frank Darío Kudelka volvió a Talleres tras ocho años, en medio de la polémica por la salida ...
-DETALLE9|El entrenador de 65 años, que llevó al conjunto cordobés del Federal A a Primera División, fue oficializado este jueves
+NOTICIA6|León XIV dio la misa de Nochebuena: “Servir a la humanidad donde está herida y humillada”
+DETALLE6|El Pontífice destacó el significado del nacimiento de Jesús ante una humanidad “impotente para sanar las heridas de errores, injusticias y engaños causados por ella misma”
+FUENTE6|La Nacion
+NOTICIA7|Donald Trump criticó la ley que restringe las exportaciones de semiconductores a China pero ...
+DETALLE7|El paquete legislativo extiende las limitaciones de exportación de Estados Unidos a los equipos de fabricación de chips construidos por países aliados
+FUENTE7|Infobae Mundo
+NOTICIA8|León XIV pidió en la misa de Nochebuena que la paz de la Navidad llegue a todo el mundo
+DETALLE8|El Papa citó un mensaje de Pablo VI de 1964 y evitó nombrar guerras concretas. Belén recuperó parte de sus visitantes, tres semanas después de los ataques de colonos israelíes contra templos cristianos en Cisjordania
+FUENTE8|Infobae Mundo
+NOTICIA9|Faustino Oro rompió el silencio tras la rectificación de los premios Olimpia: qué hará con s...
+DETALLE9|El ajedrecista de 13 años publicó un comunicado; su reflexión sobre lo sucedido y el mensaje al deporte argentino
 FUENTE9|La Nacion
-NOTICIA10|Las condiciones de la ley federal que impulsa María Elvira Salazar para regularizar a inmigr...
-DETALLE10|La Ley Dignidad (H.R. 4393) de María Elvira Salazar daría estatus legal a indocumentados de larga data: quién podría acceder, qué ofrece y su estado.
-FUENTE10|La Nacion
-NOTICIA11|Cuando el muro se convierte en mural y la pared, en lienzo
-DETALLE11|Tres nuevas obras de Jorge Pomar, Tatu Daels y Mart Aire se suman al circuito de arte en el espacio público de Barracas.Los artistas, convocados por Umbral Cultura, apelaron a la abstracción cromática, la memoria barrial y el pulso lúdico para intervenir las fachadas.
+NOTICIA10|La Casa Blanca abre un canal de comunicación informal con los demócratas ante la nueva reali...
+DETALLE10|La administración republicana busca adaptarse a un Congreso dividido y evalúa acuerdos puntuales con la oposición sobre medidas que impactan en el costo de vida
+FUENTE10|Infobae Mundo
+NOTICIA11|El dolor de Lalo Maradona al recordar los últimos días de Diego y su reacción tras el fallo ...
+DETALLE11|El exfutbolista contó cómo vivió el deterioro de la salud del Diez y la desesperación que sentía la familia por no poder estar cerca de él.También consideró insuficientes las condenas a los seis profesionales de la salud y reclamó que se investigue a otras personas.
 FUENTE11|Clarin
-NOTICIA12|Las inundaciones en Kinsasa ya dejaron al menos 115 muertos en la República Democrática del ...
-DETALLE12|Autoridades locales reportaron miles de hogares dañados y alertaron sobre el riesgo de un brote de cólera
-FUENTE12|Infobae Mundo
-NOTICIA13|El curioso juego del jefe de bloque de la UCR en la frustrada sesión por el acuerdo con EE.UU.
-DETALLE13|El episodio volvió a exponer la interna de la bancada radical; varios senadores cuestionaron a Eduardo Vischi por haber anunciado la convocatoria sin asegurarse los votos
+NOTICIA12|El goleador argentino de 38 años que quedó a tres tantos de Messi y tendrá un premio con su ...
+DETALLE12|Fernando Zampedri convirtió 40 goles en 2026 con la camiseta de Universidad Católica y se ubicó noveno en el ranking mundial de artillerosFue el máximo anotador de la liga chilena por séptima temporada consecutiva, un récord sin precedentes en la historia del certamen.
+FUENTE12|Clarin
+NOTICIA13|Frank Darío Kudelka volvió a Talleres tras ocho años, en medio de la polémica por la salida ...
+DETALLE13|El entrenador de 65 años, que llevó al conjunto cordobés del Federal A a Primera División, fue oficializado este jueves
 FUENTE13|La Nacion
-NOTICIA14|Es inmigrante legal, madre de tres hijos y debe presentarse ante un juez de inmigración en N...
-DETALLE14|Una madre viuda de Victorville debe presentarse a una audiencia migratoria el 24 de diciembre; qué ocurre sin abogado y si las cortes abren ese día.
+NOTICIA14|Las condiciones de la ley federal que impulsa María Elvira Salazar para regularizar a inmigr...
+DETALLE14|La Ley Dignidad (H.R. 4393) de María Elvira Salazar daría estatus legal a indocumentados de larga data: quién podría acceder, qué ofrece y su estado.
 FUENTE14|La Nacion
-NOTICIA15|El primer ministro británico envió un mensaje a los kelpers: dijo que los ayudará para desar...
-DETALLE15|Andy Burnham aseguró que el territorio continuará bajo el dominio inglés mientras que así lo deseen sus habitantes
-FUENTE15|La Nacion
-NOTICIA16|Quiniela de Santa Fe: resultado del sorteo de la Nocturna de hoy, jueves 24 de diciembre
-DETALLE16|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE16|Clarin
-NOTICIA17|Quiniela de Córdoba: resultado del sorteo de la Nocturna de hoy, jueves 24 de diciembre
-DETALLE17|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE17|Clarin
-NOTICIA18|Cerró una empresa textil que abastecía a reconocidas marcas y despidió a todos sus empleados
-DETALLE18|La mayoría de los operarios que se quedaron sin trabajo cuentan con más de 20 años de antigüedad en la fábrica.﻿Desde la Asociación Obrera Textil señalaron que la firma venía en caída libre y atribuyeron el cierre a la crisis del sector y a la apertura de importaciones.
-FUENTE18|Clarin
-NOTICIA19|Un cisne rehabilitado que había sufrido problemas de salud a causa de un anzuelo regresó a l...
-DETALLE19|El ave silvestre volvió a su hábitat natural tras recuperarse en un hospital veterinario. Ocurrió en Australia.
-FUENTE19|Clarin
-NOTICIA20|De Lionel Messi a Nico Paz: los diez argentinos que The Guardian eligió entre los mejores fu...
-DETALLE20|Otros ocho futbolistas de la selección integran la lista; Paredes es el único representante de la Liga Profesional
-FUENTE20|La Nacion
+NOTICIA15|Cuando el muro se convierte en mural y la pared, en lienzo
+DETALLE15|Tres nuevas obras de Jorge Pomar, Tatu Daels y Mart Aire se suman al circuito de arte en el espacio público de Barracas.Los artistas, convocados por Umbral Cultura, apelaron a la abstracción cromática, la memoria barrial y el pulso lúdico para intervenir las fachadas.
+FUENTE15|Clarin
+NOTICIA16|Las inundaciones en Kinsasa ya dejaron al menos 115 muertos en la República Democrática del ...
+DETALLE16|Autoridades locales reportaron miles de hogares dañados y alertaron sobre el riesgo de un brote de cólera
+FUENTE16|Infobae Mundo
+NOTICIA17|El curioso juego del jefe de bloque de la UCR en la frustrada sesión por el acuerdo con EE.UU.
+DETALLE17|El episodio volvió a exponer la interna de la bancada radical; varios senadores cuestionaron a Eduardo Vischi por haber anunciado la convocatoria sin asegurarse los votos
+FUENTE17|La Nacion
+NOTICIA18|Es inmigrante legal, madre de tres hijos y debe presentarse ante un juez de inmigración en N...
+DETALLE18|Una madre viuda de Victorville debe presentarse a una audiencia migratoria el 24 de diciembre; qué ocurre sin abogado y si las cortes abren ese día.
+FUENTE18|La Nacion
+NOTICIA19|El primer ministro británico envió un mensaje a los kelpers: dijo que los ayudará para desar...
+DETALLE19|Andy Burnham aseguró que el territorio continuará bajo el dominio inglés mientras que así lo deseen sus habitantes
+FUENTE19|La Nacion
+NOTICIA20|Quiniela de Santa Fe: resultado del sorteo de la Nocturna de hoy, jueves 24 de diciembre
+DETALLE20|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
