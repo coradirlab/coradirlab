@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|18.7 C - Nublado - Viento 37.2 km/h O
-ACTUALIZADO|2026-12-25 11:07:45
+CLIMA|18.7 C - Nublado - Viento 36.5 km/h O
+ACTUALIZADO|2026-12-25 11:50:05
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Lo persiguieron por una avenida de Avellaneda para robarle la moto y lo mataron
-DETALLE1|Los delincuentes huyeron con la moto y dejaron a la víctima tendida sobre la avenida Hipólito Yrigoyen
+NOTICIA1|Faustino Oro rompió el silencio tras la rectificación de los premios Olimpia: qué hará con s...
+DETALLE1|El ajedrecista de 13 años publicó un comunicado; su reflexión sobre lo sucedido y el mensaje al deporte argentino
 FUENTE1|La Nacion
-NOTICIA2|Calendario de la temporada 2027 del TC
-DETALLE2|La edición del próximo año tendrá 15 carreras que se desarrollarán entre el 14 de febrero y el 12 de diciembre
+NOTICIA2|Quién era Georgina Melatini, la atleta paraolímpica de surf adaptado que murió a los 27 años
+DETALLE2|La atleta nacional, que fue un pilar fundamental en la inclusión deportiva, falleció el jueves 24 e diciembre; la noticia generó un profundo pesar en toda la comunidad del surf argentino
 FUENTE2|La Nacion
-NOTICIA3|De los pueblos del Amazonas a las ciudades en guerra: así se vivió la Navidad en el mundo
-DETALLE3|
+NOTICIA3|Misiones: el intendente de Posadas se anota en la pelea por la gobernación y complica a Pass...
+DETALLE3|Leonardo “Lalo” Stelatto arma un frente para competir en 2027 que podría incluir al exsuboficial Ramón Amarilla y a peronistas; la sombra de Rovira en el reordenamiento del tablero de la provincia
 FUENTE3|La Nacion
-NOTICIA4|La vida después del oro: Paula Pareto se luce en su cafetería, no olvida su pasión por la me...
-DETALLE4|La exatleta olímpica, medalla dorada en Río de Janeiro 2016, habla de su día a día y sus objetivos en una charla con LA NACION; por qué decidió tener un bar 100% gluten free
+NOTICIA4|Murió Georgina Melatini, atleta paraolímpica de surf adaptado: tenía 27 años
+DETALLE4|La joven había nacido con mielomeningocele, una forma de espina bífida que afecta la columna vertebral; representó a la Argentina en diversas competencias con las que logró títulos sudamericanos y latinoamericanos
 FUENTE4|La Nacion
-NOTICIA5|La UE y la OTAN condenaron la incursión del misil ruso en Finlandia y lo calificaron como un...
-DETALLE5|Costa elogió además la respuesta “rápida y decisiva” de las autoridades finlandesas y advirtió de que este “peligroso incidente” recuerda que siguen siendo esenciales la vigilancia, la preparación y la cooperación entre los socios europeos
-FUENTE5|Infobae Mundo
-NOTICIA6|De Lali Espósito y Pedro Rosemblat a Pampita y Wanda Nara: así celebraron la Navidad los fam...
-DETALLE6|Ya sea en familia, en pareja o con amigos, los famosos compartieron las postales de sus celebraciones navideñas
+NOTICIA5|Cuánto le rindió Miguel Merentiel a Boca y por qué la oferta de Tigres cambia el escenario
+DETALLE5|El club desestimó una propuesta de 4.000.0000 de dólares; el delantero busca una mejora salarial y su contrato vence dentro de un año
+FUENTE5|La Nacion
+NOTICIA6|Franco Colapinto y el emotivo mensaje a su mentor: “Llegué a ser uno de los pilotos de la Fó...
+DETALLE6|En medio de sus vacaciones en la Argentina, el pilarense participó de los festejos por los diez años de la empresa de su coach
 FUENTE6|La Nacion
-NOTICIA7|Fue el padre más querido de la TV, recibió amenazas y sufrió hasta sus últimos días por no h...
-DETALLE7|Conrad Bain, o el inolvidable Mr. Drummond para los nostálgicos, tuvo una extensa carrera en Broadway y en el cine, pero nunca vivió tanto éxito como en la serie Diff’rent Strokes (Blanco y negro); los detalles en la nota
+NOTICIA7|De Lali Espósito y Pedro Rosemblat a Pampita y Wanda Nara: así celebraron la Navidad los fam...
+DETALLE7|Ya sea en familia, en pareja o con amigos, los famosos compartieron las postales de sus celebraciones navideñas
 FUENTE7|La Nacion
-NOTICIA8|MasterChef se prepara para el repechaje: quiénes intentan volver y qué famosos se suman
-DETALLE8|El exitoso programa de Telefe tendrá las próximas semanas unas ediciones especiales, en donde algunos participantes eliminados buscarán regresar, pero además también habrá caras nuevas
+NOTICIA8|Horror en Punta del Este: una balacera en la rambla dejó un muerto y dos heridos en pleno in...
+DETALLE8|El ataque ocurrió a la salida de los boliches del puerto durante los festejos de Navidad; la víctima tenía 24 años y recibió dos disparos en la espalda; hay dos detenidos
 FUENTE8|La Nacion
-NOTICIA9|¿Cueste lo que cueste? Por qué el deporte de los pobres resulta el más caro para ver
-DETALLE9|El espectáculo de Mike Tyson vs. Jake Paul, en 2025, originó un registro de 108 millones de visualizaciones en todo el mundo; ahora las señales buscan nuevas atracciones
+NOTICIA9|En el día de su cumpleaños número 30, Emiliano Buendia renovó con Aston Villa hasta 2029
+DETALLE9|El mediocampista marplatense fue en su momento el fichaje más caro en la historia del club de la Premier League
 FUENTE9|La Nacion
-NOTICIA10|Bridgerton ya tiene fecha de estreno para su quinta temporada: las primeras imágenes de la n...
-DETALLE10|La ficción de Netflix regresará el 13 de mayo de 2027 con ocho episodios protagonizados por Hannah Dodd y Masali Baduza; por primera vez, la serie tendrá a dos mujeres como pareja central
+NOTICIA10|Lo persiguieron por una avenida de Avellaneda para robarle la moto y lo mataron
+DETALLE10|Los delincuentes huyeron con la moto y dejaron a la víctima tendida sobre la avenida Hipólito Yrigoyen
 FUENTE10|La Nacion
-NOTICIA11|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE11|En medio del feriado por Navidad, las divisas mantienen los valores de la última jornada hábil; cuándo se reanudan las operaciones
+NOTICIA11|Altura de los ríos en la Argentina, según Prefectura: esta es la situación y los niveles de ...
+DETALLE11|El reporte registra alturas por encima de los umbrales de evacuación en distintos puertos del Paraná, el Paraguay y el Iguazú; cómo se encuentran el Uruguay, el Delta y el Río de la Plata
 FUENTE11|La Nacion
-NOTICIA12|La injerencia de la política y del poder económico, las razones detrás del fuerte retroceso ...
-DETALLE12|El índice de confianza que elaboran la Universidad Torcuato Di Tella y FORES muestra el impacto de las causas de corrupción; se diluyó la mejora que se había registrado desde 2023
+NOTICIA12|Qué se sabe sobre el joven que fue diagnosticado con hantavirus en San Martín de los Andes y...
+DETALLE12|El paciente fue trasladado a un hospital de la capital neuquina tras el agravamiento de su cuadro; tres contactos directos permanecen aislados y 15 médicos están bajo evaluación
 FUENTE12|La Nacion
-NOTICIA13|Por qué se celebra la Navidad cada 25 de diciembre: la explicación histórica
-DETALLE13|A lo largo de los años, esta celebración conservó su sentido religioso y adquirió expresiones culturales y familiares diversas
+NOTICIA13|Qué enseña El Principito sobre el manejo de las emociones
+DETALLE13|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE13|La Nacion
-NOTICIA14|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
-DETALLE14|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA14|Gabriel Rolón: por qué muchas veces creemos decidir, pero seguimos mandatos ajenos
+DETALLE14|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
 FUENTE14|La Nacion
-NOTICIA15|Finlandia identificó que el objeto derribado en su territorio como un posible misil de cruce...
-DETALLE15|El presidente finlandés no percibe un acto deliberado pero lamenta otro peligro más derivado de “la guerra ilegal” de Rusia en Ucrania
-FUENTE15|Infobae Mundo
-NOTICIA16|Inseguridad al volante en la ciudad: 23 automovilistas se quedaron sin licencia por conducir...
-DETALLE16|De los positivos, 14 conductores tuvieron dosajes de entre 0.5 g/l y 0.99 g/l; las alcoholemias más elevadas que registró la ANSV se registraron en la autopista Panamericana, donde un conductor superó el límite de medición del alcoholímetro, en Santo Tomé, Corrientes (2,71 g/L) y en Gaiman, Chubut (2,01 g/L)
+NOTICIA15|“Ser feliz es que no duela”: la reflexión de Epicuro que funciona como mantra en la vida cot...
+DETALLE15|En una entrevista exclusiva para LA NACION, Darío Sztajnszrajber profundizó en el concepto de “sentirse realizado” y reflexionó sobre la filosofía
+FUENTE15|La Nacion
+NOTICIA16|Gabriel Rolón, psicoanalista, sobre las pérdidas: “Siempre habrá una herida, una ausencia qu...
+DETALLE16|El psicoanalista hizo hincapié en la importancia de momentos vividos en el pasado y la resignificación que la persona puede darle en búsqueda de plenitud personal
 FUENTE16|La Nacion
-NOTICIA17|Dueña de un food truck desde hace 12 años, sobre las redadas del ICE en California: “Trabaja...
-DETALLE17|Las redadas del ICE en Modesto coinciden con ventas hasta 90% menores en Crows Landing Road, según comerciantes. La ciudad y el condado aprobaron límites.
+NOTICIA17|Pilar Sordo describe el diálogo interno como una vía para fortalecer la estabilidad emociona...
+DETALLE17|La especialista analizó en una entrevista con LA NACION la transformación de la conducta humana frente a las experiencias de vida y el poder del lenguaje
 FUENTE17|La Nacion
-NOTICIA18|Putin firmó el decreto de servicio militar obligatorio para 280.000 ciudadanos rusos en 2027
-DETALLE18|El decreto también establece la baja del servicio militar de los soldados, marineros, sargentos y suboficiales cuyo período de conscripción haya expirado
-FUENTE18|Infobae Mundo
-NOTICIA19|Movilidad de cadera: qué es el groundwork y cómo ayuda a recuperar el movimiento
-DETALLE19|Es recomendable entrenar en el suelo para aliviar tensiones que se producen de pie en esta articulación
+NOTICIA18|La rutina de Marta Beatriz Echaúl, empresaria de 101 años: “No me gusta ir al médico, y tomo...
+DETALLE18|La mujer es propietaria de Santa Marta, una empresa de transporte ubicada en Pompeya, al sur de la Ciudad; “Además de la salud, el trabajo es lo más importante”, manifestó en los estudios de LN+
+FUENTE18|La Nacion
+NOTICIA19|“El pico va a ser en diciembre”: Inti Bonomo, experto en Ciencias Ambientales, sobre el impa...
+DETALLE19|El licenciado analizó en LN+ el avance del fenómeno en el último trimestre del año; anticipó que sus efectos se prolongarían durante los primeros meses de 2027
 FUENTE19|La Nacion
-NOTICIA20|Qué se sabe sobre el joven que fue diagnosticado con hantavirus en San Martín de los Andes y...
-DETALLE20|El paciente fue trasladado a un hospital de la capital neuquina tras el agravamiento de su cuadro; tres contactos directos permanecen aislados y 15 médicos están bajo evaluación
+NOTICIA20|Estos son los efectos en el cuerpo si tuviste una Nochebuena con excesos en el brindis
+DETALLE20|En LN+, Jorge Tartaglione, cardiólogo, advirtió cómo procesa el organismo el consumo de bebidas; recomendaciones para evitar intoxicaciones graves
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
