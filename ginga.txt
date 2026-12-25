@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.9 C - Parcialmente nublado - Viento 27 km/h NO
-ACTUALIZADO|2026-12-24 23:17:54
+CLIMA|17.4 C - Parcialmente nublado - Viento 27 km/h NO
+ACTUALIZADO|2026-12-25 00:01:15
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuper...
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Leandro Paredes: el viaje circular de aquel adolescente que volvió a su casa para ser feliz
+DETALLE1|
 FUENTE1|La Nacion
-NOTICIA2|Impactante show de drones en Hong Kong y Emiratos Árabes: así celebra la Navidad en el mundo
-DETALLE2|Los festejos comenzaron en Oceanía, se extendieron a Europa y seguirán en Sudamérica
+NOTICIA2|La PFA detuvo a un policía bonaerense que vendía armas ilegalmente e integraba una banda que...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Violenta pelea entre un chofer de colectivo y un pasajero que quiso subir sin pagar en Moreno
-DETALLE3|El episodio ocurrió este miércoles en una unidad de la línea 501, en la localidad bonaerense de Cuartel V; otras personas que iban a bordo tuvieron que intervenir para separarlos
+NOTICIA3|Las leyes firmadas por Greg Abbott en Texas que entrarán en vigor durante la gestión de Gina...
+DETALLE3|Qué leyes de Texas firmadas por Abbott entran en vigor desde 2027 con Hinojosa: fondo de agua, el Álamo, seguro costero, pozos y moneda de oro y plata.
 FUENTE3|La Nacion
-NOTICIA4|Un arroyo dividía su propiedad y encontró una solución ingeniosa: construyó un puente con se...
-DETALLE4|El proyecto utilizó seis durmientes ferroviarios y tablas de madera para atravesar un curso de agua. Qué riesgos deben evaluarse antes de replicar la obra y qué advierte la Agencia de Protección Ambiental de Estados Unidos sobre estos materiales.
-FUENTE4|Clarin
-NOTICIA5|Horóscopo de hoy, viernes 25 de diciembre: las predicciones para la salud, el amor y el dinero
-DETALLE5|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
-FUENTE5|Clarin
-NOTICIA6|Mercurio entra en Capricornio: por qué será un buen momento para tomar decisiones y qué le e...
-DETALLE6|El planeta de la comunicación ingresa en Capricornio el 25 de diciembre y permanecerá allí hasta el 13 de enero de 2027.Qué propone este tránsito para cada signo del zodiaco, según la astróloga Lourdes Ferro.
+NOTICIA4|Impactante show de drones en Hong Kong y Emiratos Árabes: así celebra la Navidad en el mundo
+DETALLE4|Los festejos comenzaron en Oceanía, se extendieron a Europa y seguirán en Sudamérica
+FUENTE4|La Nacion
+NOTICIA5|Violenta pelea entre un chofer de colectivo y un pasajero que quiso subir sin pagar en Moreno
+DETALLE5|El episodio ocurrió este miércoles en una unidad de la línea 501, en la localidad bonaerense de Cuartel V; otras personas que iban a bordo tuvieron que intervenir para separarlos
+FUENTE5|La Nacion
+NOTICIA6|Un arroyo dividía su propiedad y encontró una solución ingeniosa: construyó un puente con se...
+DETALLE6|El proyecto utilizó seis durmientes ferroviarios y tablas de madera para atravesar un curso de agua. Qué riesgos deben evaluarse antes de replicar la obra y qué advierte la Agencia de Protección Ambiental de Estados Unidos sobre estos materiales.
 FUENTE6|Clarin
-NOTICIA7|Horóscopo Piscis de hoy, 25 de diciembre de 2026: las predicciones para la salud, el amor y ...
-DETALLE7|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
+NOTICIA7|Horóscopo de hoy, viernes 25 de diciembre: las predicciones para la salud, el amor y el dinero
+DETALLE7|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
 FUENTE7|Clarin
-NOTICIA8|Horóscopo Capricornio de hoy, 25 de diciembre de 2026: las predicciones para la salud, el am...
-DETALLE8|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
+NOTICIA8|Mercurio entra en Capricornio: por qué será un buen momento para tomar decisiones y qué le e...
+DETALLE8|El planeta de la comunicación ingresa en Capricornio el 25 de diciembre y permanecerá allí hasta el 13 de enero de 2027.Qué propone este tránsito para cada signo del zodiaco, según la astróloga Lourdes Ferro.
 FUENTE8|Clarin
-NOTICIA9|Horóscopo Acuario de hoy, 25 de diciembre de 2026: las predicciones para la salud, el amor y...
-DETALLE9|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
+NOTICIA9|Horóscopo Piscis de hoy, 25 de diciembre de 2026: las predicciones para la salud, el amor y ...
+DETALLE9|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
 FUENTE9|Clarin
-NOTICIA10|Horóscopo Escorpio de hoy, 25 de diciembre de 2026: las predicciones para la salud, el amor ...
-DETALLE10|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
+NOTICIA10|Horóscopo Capricornio de hoy, 25 de diciembre de 2026: las predicciones para la salud, el am...
+DETALLE10|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
 FUENTE10|Clarin
-NOTICIA11|Horóscopo Sagitario de hoy, 25 de diciembre de 2026: las predicciones para la salud, el amor...
-DETALLE11|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
+NOTICIA11|Horóscopo Acuario de hoy, 25 de diciembre de 2026: las predicciones para la salud, el amor y...
+DETALLE11|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
 FUENTE11|Clarin
-NOTICIA12|Horóscopo Libra de hoy, 25 de diciembre de 2026: las predicciones para la salud, el amor y e...
-DETALLE12|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de septiembre y el 23 de octubre en este día de la semana.
+NOTICIA12|Horóscopo Escorpio de hoy, 25 de diciembre de 2026: las predicciones para la salud, el amor ...
+DETALLE12|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
 FUENTE12|Clarin
-NOTICIA13|Horóscopo Leo de hoy, 25 de diciembre de 2026: las predicciones para la salud, el amor y el ...
-DETALLE13|Enterate qué dice el horóscopo de hoy para los nacidos entre el 22 de julio y el 21 de agosto en este día de la semana.
+NOTICIA13|Horóscopo Sagitario de hoy, 25 de diciembre de 2026: las predicciones para la salud, el amor...
+DETALLE13|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
 FUENTE13|Clarin
-NOTICIA14|La agenda de la TV del viernes: la maratón “extra large” de Lavecchia y toda la acción de la...
-DETALLE14|La actividad deportiva en el día de la Navidad, disponible a través de las pantallas
-FUENTE14|La Nacion
-NOTICIA15|El impacto en las redes sociales: la entrevista con Pedro Rosemblat generó el pico más alto ...
-DETALLE15|Si bien el balance de la jornada fue positivo para el Presidente, los comentarios negativos se impusieron durante el reportaje; de “jubilados” a “Lali”, las palabras que marcaron el duelo
-FUENTE15|La Nacion
-NOTICIA16|Qué dijo Mauricio Pochettino en medio de la grave crisis de Manchester United y el crack que...
-DETALLE16|El entrenador argentino reafirmó su confianza en revertir la situación del equipo, que pasará la Navidad último en la Premier League; Paul Scholes propuso la incorporación de un goleador de jerarquía
+NOTICIA14|Horóscopo Libra de hoy, 25 de diciembre de 2026: las predicciones para la salud, el amor y e...
+DETALLE14|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de septiembre y el 23 de octubre en este día de la semana.
+FUENTE14|Clarin
+NOTICIA15|Horóscopo Leo de hoy, 25 de diciembre de 2026: las predicciones para la salud, el amor y el ...
+DETALLE15|Enterate qué dice el horóscopo de hoy para los nacidos entre el 22 de julio y el 21 de agosto en este día de la semana.
+FUENTE15|Clarin
+NOTICIA16|La agenda de la TV del viernes: la maratón “extra large” de Lavecchia y toda la acción de la...
+DETALLE16|La actividad deportiva en el día de la Navidad, disponible a través de las pantallas
 FUENTE16|La Nacion
-NOTICIA17|La AFA volvió a aumentar las entradas: ir a la cancha en 2027 le ganó a la inflación
-DETALLE17|La suba supera ampliamente la marca registrada por el Indec desde el último ajuste, en marzo
+NOTICIA17|El impacto en las redes sociales: la entrevista con Pedro Rosemblat generó el pico más alto ...
+DETALLE17|Si bien el balance de la jornada fue positivo para el Presidente, los comentarios negativos se impusieron durante el reportaje; de “jubilados” a “Lali”, las palabras que marcaron el duelo
 FUENTE17|La Nacion
-NOTICIA18|La ley firmada por Trump que otorga fondos clave para el control migratorio y las operacione...
-DETALLE18|Secure America Act: casi US$70.000 millones para el ICE, la CBP y el DHS hasta septiembre de 2029
+NOTICIA18|Qué dijo Mauricio Pochettino en medio de la grave crisis de Manchester United y el crack que...
+DETALLE18|El entrenador argentino reafirmó su confianza en revertir la situación del equipo, que pasará la Navidad último en la Premier League; Paul Scholes propuso la incorporación de un goleador de jerarquía
 FUENTE18|La Nacion
-NOTICIA19|Franco Colapinto y el emotivo mensaje a su mentor: “Llegué a ser uno de los pilotos de la Fó...
-DETALLE19|En medio de sus vacaciones en la Argentina, el pilarense participó de los festejos por los diez años de la empresa de su coach
+NOTICIA19|La AFA volvió a aumentar las entradas: ir a la cancha en 2027 le ganó a la inflación
+DETALLE19|La suba supera ampliamente la marca registrada por el Indec desde el último ajuste, en marzo
 FUENTE19|La Nacion
-NOTICIA20|Marian Rojas Estapé pone el foco en los matices que perdemos de vista con frecuencia en los ...
-DETALLE20|La especialista advirtió sobre las consecuencias de vivir acelerados y consumir contenidos sin detenerse a reflexionar; además, señaló que el desarrollo exterior de la sociedad no estuvo acompañado por una mayor atención a las emociones
+NOTICIA20|La ley firmada por Trump que otorga fondos clave para el control migratorio y las operacione...
+DETALLE20|Secure America Act: casi US$70.000 millones para el ICE, la CBP y el DHS hasta septiembre de 2029
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
