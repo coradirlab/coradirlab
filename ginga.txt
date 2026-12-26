@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|16 C - Mayormente despejado - Viento 24 km/h SO
-ACTUALIZADO|2026-12-26 07:01:12
+ACTUALIZADO|2026-12-26 07:08:36
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Son estudiantes cordobeses y crearon la app furor para que dividir la cuenta entre amigos o ...
-DETALLE1|Cinco alumnos de la UTN desarrollaron una herramienta para gestionar deudas grupales; en diálogo con LA NACION, revelaron que el sistema automatiza cobros mediante WhatsApp y evita fricciones en los vínculos personales
+NOTICIA1|Dólar hoy y dólar blue hoy: a cuánto cotiza este sábado 26 de diciembre
+DETALLE1|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
 FUENTE1|La Nacion
-NOTICIA2|El régimen de Irán afirmó que seis petroleros chocaron contra minas en el estrecho de Ormuz
-DETALLE2|Las explosiones e incendios a bordo de los buques se produjeron en medio de una escalada de incidentes en el golfo Pérsico, donde Teherán y Washington libran un pulso por el control de esta estratégica vía marítima
-FUENTE2|Infobae Mundo
-NOTICIA3|Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería
-DETALLE3|En Caleta Olivia, Santa Cruz, una familia logró adaptar el cultivo de azafrán a las condiciones climáticas de la región; en tres años pasó de 40 a 900 flores
+NOTICIA2|Caribe patagónico: la guía para conocer una ruta con playas solitarias, aguas cálidas, maris...
+DETALLE2|La escénica Ruta Provincial 1 de Río Negro es la única en el país que cruza una constelación de pueblos y parajes costeros mínimos y aislados; a lo largo de su recorrido, las playas, los acantilados y el color del mar evocan una postal tropical
+FUENTE2|La Nacion
+NOTICIA3|Son estudiantes cordobeses y crearon la app furor para que dividir la cuenta entre amigos o ...
+DETALLE3|Cinco alumnos de la UTN desarrollaron una herramienta para gestionar deudas grupales; en diálogo con LA NACION, revelaron que el sistema automatiza cobros mediante WhatsApp y evita fricciones en los vínculos personales
 FUENTE3|La Nacion
-NOTICIA4|El negocio que crece mientras cae la industria del juguete
-DETALLE4|En un mercado que se achicó un 22% en diez años, los juegos de mesa ya concentran el 12% de las ventas y atraen a nuevos jugadores locales e internacionales
-FUENTE4|La Nacion
-NOTICIA5|Cómo se gestó la mayor inversión de la historia de la minería en la Argentina
-DETALLE5|En una entrevista exclusiva con LA NACION, Ron Hochstein, CEO global de Vicuña, describe el momento exacto en el que liberaron los US$ 8700 millones para su operación local; su admiración por Milei, las reuniones con los funcionarios y el peso del RIGI; lo que viene para un desembolso que es leading case en el mundo
+NOTICIA4|El régimen de Irán afirmó que seis petroleros chocaron contra minas en el estrecho de Ormuz
+DETALLE4|Las explosiones e incendios a bordo de los buques se produjeron en medio de una escalada de incidentes en el golfo Pérsico, donde Teherán y Washington libran un pulso por el control de esta estratégica vía marítima
+FUENTE4|Infobae Mundo
+NOTICIA5|Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería
+DETALLE5|En Caleta Olivia, Santa Cruz, una familia logró adaptar el cultivo de azafrán a las condiciones climáticas de la región; en tres años pasó de 40 a 900 flores
 FUENTE5|La Nacion
-NOTICIA6|Manuel Cuesta Morúa: “Hay segmentos de la población que aplauden una intervención norteameri...
-DETALLE6|Ante la escalada de Washington, el activista opositor sostiene que se enmarca en la fuerza que se venía ejerciendo y que ya produjo efectos en el corazón mismo del régimen; divisiones en la disidencia sobre una intervención
+NOTICIA6|El negocio que crece mientras cae la industria del juguete
+DETALLE6|En un mercado que se achicó un 22% en diez años, los juegos de mesa ya concentran el 12% de las ventas y atraen a nuevos jugadores locales e internacionales
 FUENTE6|La Nacion
-NOTICIA7|El hombre que pintaba en el aire
-DETALLE7|
+NOTICIA7|Cómo se gestó la mayor inversión de la historia de la minería en la Argentina
+DETALLE7|En una entrevista exclusiva con LA NACION, Ron Hochstein, CEO global de Vicuña, describe el momento exacto en el que liberaron los US$ 8700 millones para su operación local; su admiración por Milei, las reuniones con los funcionarios y el peso del RIGI; lo que viene para un desembolso que es leading case en el mundo
 FUENTE7|La Nacion
-NOTICIA8|Sin amarras: la ocupación plena del puerto de Punta del Este anticipa un buen movimiento tur...
-DETALLE8|Ya hay lista de espera hasta febrero; el selecto balneario uruguayo se prepara para fiestas exclusivas con artistas y DJ internacionales
+NOTICIA8|Manuel Cuesta Morúa: “Hay segmentos de la población que aplauden una intervención norteameri...
+DETALLE8|Ante la escalada de Washington, el activista opositor sostiene que se enmarca en la fuerza que se venía ejerciendo y que ya produjo efectos en el corazón mismo del régimen; divisiones en la disidencia sobre una intervención
 FUENTE8|La Nacion
-NOTICIA9|Tiempo de contrastes en el agro: Más producción, rentabilidad ajustada y actividades que no ...
-DETALLE9|La agroindustria no está en crisis, pero los récords de producción y de exportación no llega a todos los segmentos
+NOTICIA9|Sin amarras: la ocupación plena del puerto de Punta del Este anticipa un buen movimiento tur...
+DETALLE9|Ya hay lista de espera hasta febrero; el selecto balneario uruguayo se prepara para fiestas exclusivas con artistas y DJ internacionales
 FUENTE9|La Nacion
-NOTICIA10|Opinión. La genética vegetal impulsa la productividad agrícola
-DETALLE10|Su aporte a la mejora de los rendimientos de los cultivos ha sido clave en las últimas décadas y contribuyó a una respuesta más eficiente en el uso de los insumos
+NOTICIA10|El hombre que pintaba en el aire
+DETALLE10|
 FUENTE10|La Nacion
-NOTICIA11|“La plata está camuflada en cajas de hamburguesas”: el mensaje de un ladrón que sirvió para ...
-DETALLE11|La policía apresó a tres delincuentes que tenían antecedentes habían formado parte de un grupo de secuestradores y piratas del asfalto
+NOTICIA11|Tiempo de contrastes en el agro: Más producción, rentabilidad ajustada y actividades que no ...
+DETALLE11|La agroindustria no está en crisis, pero los récords de producción y de exportación no llega a todos los segmentos
 FUENTE11|La Nacion
-NOTICIA12|Diez lecturas para desintoxicarse del management
-DETALLE12|De la psicología y el liderazgo a la historia y el humor, una selección de títulos para aprovechar las vacaciones, reflexionar sobre el trabajo y redescubrir el placer de leer sin buscar resultados
+NOTICIA12|Opinión. La genética vegetal impulsa la productividad agrícola
+DETALLE12|Su aporte a la mejora de los rendimientos de los cultivos ha sido clave en las últimas décadas y contribuyó a una respuesta más eficiente en el uso de los insumos
 FUENTE12|La Nacion
-NOTICIA13|Un año intenso, con la perspectiva de resolver en 2027 los problemas pendientes
-DETALLE13|En el balance de la actividad agroindustrial, se destacó la aprobación de leyes en favor de la actividad; la baja de la presión impositiva y las mejoras de la infraestructura están en los primeros lugares de la agenda del año próximo
+NOTICIA13|“La plata está camuflada en cajas de hamburguesas”: el mensaje de un ladrón que sirvió para ...
+DETALLE13|La policía apresó a tres delincuentes que tenían antecedentes habían formado parte de un grupo de secuestradores y piratas del asfalto
 FUENTE13|La Nacion
-NOTICIA14|La bioingeniería redescubre el valor de las células sintéticas
-DETALLE14|El mundo necesita aumentar más de 70 por ciento la producción de alimentos en los próximos 20 años. El recurso esencial, ineludible, es la tecnología, que es el conocimiento aplicado.
-FUENTE14|Clarin
-NOTICIA15|Rusia atacó Ucrania con misiles balísticos tras el fin de la tregua navideña: al menos dos m...
-DETALLE15|El alcalde de Kiev, Vitali Klitschko, alertó sobre una ofensiva con misiles balísticos y pidió a los habitantes buscar refugio, tras dos detonaciones constatadas por periodistas de AFP en la capital ucraniana
-FUENTE15|Infobae Mundo
-NOTICIA16|ICE bajo la lupa: los reveladores datos sobre los mexicanos detenidos y sus antecedentes pen...
-DETALLE16|El gobierno de Estados Unidos detuvo a más de 50.000 ciudadanos mexicanos en un año y medio.La mayoría de ellos carece de una condena penal previa.
+NOTICIA14|Diez lecturas para desintoxicarse del management
+DETALLE14|De la psicología y el liderazgo a la historia y el humor, una selección de títulos para aprovechar las vacaciones, reflexionar sobre el trabajo y redescubrir el placer de leer sin buscar resultados
+FUENTE14|La Nacion
+NOTICIA15|Un año intenso, con la perspectiva de resolver en 2027 los problemas pendientes
+DETALLE15|En el balance de la actividad agroindustrial, se destacó la aprobación de leyes en favor de la actividad; la baja de la presión impositiva y las mejoras de la infraestructura están en los primeros lugares de la agenda del año próximo
+FUENTE15|La Nacion
+NOTICIA16|La bioingeniería redescubre el valor de las células sintéticas
+DETALLE16|El mundo necesita aumentar más de 70 por ciento la producción de alimentos en los próximos 20 años. El recurso esencial, ineludible, es la tecnología, que es el conocimiento aplicado.
 FUENTE16|Clarin
-NOTICIA17|Buen cierre del año; tareas pendientes
-DETALLE17|Cerramos el año con buenas noticias: hay una mayor comprensión de la sociedad sobre potencial de la Vaca Viva.
-FUENTE17|Clarin
-NOTICIA18|William James, padre de la psicología estadounidense: "No hay ser humano más desdichado que ...
-DETALLE18|El estadounidense sintetiza una de las ideas centrales de su pensamiento: la necesidad de actuar para evitar que las dudas se conviertan en un obstáculo permanente.
+NOTICIA17|Rusia atacó Ucrania con misiles balísticos tras el fin de la tregua navideña: al menos dos m...
+DETALLE17|El alcalde de Kiev, Vitali Klitschko, alertó sobre una ofensiva con misiles balísticos y pidió a los habitantes buscar refugio, tras dos detonaciones constatadas por periodistas de AFP en la capital ucraniana
+FUENTE17|Infobae Mundo
+NOTICIA18|ICE bajo la lupa: los reveladores datos sobre los mexicanos detenidos y sus antecedentes pen...
+DETALLE18|El gobierno de Estados Unidos detuvo a más de 50.000 ciudadanos mexicanos en un año y medio.La mayoría de ellos carece de una condena penal previa.
 FUENTE18|Clarin
-NOTICIA19|El atraso de la cosecha del trigo retrasa la implantación de soja de segunda
-DETALLE19|Las temperaturas promedio de la primavera fueron las más bajas de los últimos 50 años
-FUENTE19|La Nacion
-NOTICIA20|Las oportunidades que generan las nuevas leyes de Cabotaje y de Mercados de Carbono
-DETALLE20|Entidades del agro las consideraron un punto de inflexión logístico y abren expectativas sobre las posibilidades para la Argentina y en particular para la agroindustria.´
+NOTICIA19|Buen cierre del año; tareas pendientes
+DETALLE19|Cerramos el año con buenas noticias: hay una mayor comprensión de la sociedad sobre potencial de la Vaca Viva.
+FUENTE19|Clarin
+NOTICIA20|William James, padre de la psicología estadounidense: "No hay ser humano más desdichado que ...
+DETALLE20|El estadounidense sintetiza una de las ideas centrales de su pensamiento: la necesidad de actuar para evitar que las dudas se conviertan en un obstáculo permanente.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
