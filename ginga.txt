@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|22.9 C - Nublado - Viento 12.9 km/h S
-ACTUALIZADO|2026-12-26 14:43:39
+CLIMA|22.7 C - Nublado - Viento 7.7 km/h SE
+ACTUALIZADO|2026-12-26 15:01:12
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La curiosa foto hecha con inteligencia artificial que Mauro Icardi les dedicó a sus hijas: “...
-DETALLE1|El futbolista reflexionó en las redes sociales sobre la ausencia de Francesca e Isabella en la noche de Navidad; las menores pasaron la fiesta con su madre, Wanda Nara
+NOTICIA1|Zaldy Tan, experto en Alzheimer: “Perder la memoria no es lo mismo que perder la mente”
+DETALLE1|El médico e investigador especializado en envejecimiento cerebral explica qué capacidades pueden conservarse a pesar del avance de la enfermedad, cómo acompañar a un ser querido que deja de reconocernos y por qué un diagnóstico de demencia también puede ser una invitación a vivir
 FUENTE1|La Nacion
-NOTICIA2|“¡Sos una leona!“. Las reacciones de los famosos al difícil momento de salud de Jimena Barón
-DETALLE2|La actriz informó que recibió un trasplante de riñón el 21 pasado; está internada en la Fundación Favaloro
+NOTICIA2|“Ella camina libremente”: sin protocolos ni seguridad ostentosa, Villa La Angostura fraterni...
+DETALLE2|Como casi todos los años, eligieron pasar las Fiestas y descansar en la cordillera neuquina; los habitantes del pueblo afirman que pasan desapercibidos y que la reina “es una más”
 FUENTE2|La Nacion
-NOTICIA3|Cronograma de la Fórmula 1 para 2026, con Franco Colapinto
-DETALLE3|El Gran Circo conoce su calendario, que llegará con algunas modificaciones; el piloto argentino de 23 años volverá a competir para Alpine
+NOTICIA3|Jimena Barón contó que recibió un trasplante de riñón y le agradeció a su donante
+DETALLE3|En medio de los rumores sobre su salud, la actriz utilizó sus redes sociales para contar cómo se encuentra, hizo una profunda reflexión y le dedicó un mensaje a una persona muy especial
 FUENTE3|La Nacion
-NOTICIA4|Manuel Cuesta Morúa: “Hay segmentos de la población de Cuba que aplauden una intervención no...
-DETALLE4|Ante la escalada de Washington, el activista opositor sostiene que se enmarca en la fuerza que se venía ejerciendo y que ya produjo efectos en el corazón mismo del régimen; divisiones en la disidencia sobre una intervención
+NOTICIA4|La curiosa foto hecha con inteligencia artificial que Mauro Icardi les dedicó a sus hijas: “...
+DETALLE4|El futbolista reflexionó en las redes sociales sobre la ausencia de Francesca e Isabella en la noche de Navidad; las menores pasaron la fiesta con su madre, Wanda Nara
 FUENTE4|La Nacion
-NOTICIA5|Cazas polacos interceptaron un avión militar ruso en aguas internacionales del Báltico
-DETALLE5|Varsovia calificó el incidente como una nueva provocación de Moscú en un momento de creciente tensión con la OTAN
-FUENTE5|Infobae Mundo
-NOTICIA6|Punta del Este: un dato clave en el puerto anticipa el ritmo del movimiento turístico para l...
-DETALLE6|Ya no hay amarras disponibles y la lista de espera llega hasta febrero; el selecto balneario uruguayo se prepara para fiestas exclusivas con artistas y DJ internacionales
+NOTICIA5|“¡Sos una leona!“. Las reacciones de los famosos al difícil momento de salud de Jimena Barón
+DETALLE5|La actriz informó que recibió un trasplante de riñón el 21 pasado; está internada en la Fundación Favaloro
+FUENTE5|La Nacion
+NOTICIA6|Cronograma de la Fórmula 1 para 2026, con Franco Colapinto
+DETALLE6|El Gran Circo conoce su calendario, que llegará con algunas modificaciones; el piloto argentino de 23 años volverá a competir para Alpine
 FUENTE6|La Nacion
-NOTICIA7|Jimena Barón contó que recibió un trasplante de riñón y le agradeció a su donante
-DETALLE7|En medio de los rumores sobre su salud, la actriz utilizó sus redes sociales para contar cómo se encuentra, hizo una profunda reflexión y le dedicó un mensaje a una persona muy especial
+NOTICIA7|Manuel Cuesta Morúa: “Hay segmentos de la población de Cuba que aplauden una intervención no...
+DETALLE7|Ante la escalada de Washington, el activista opositor sostiene que se enmarca en la fuerza que se venía ejerciendo y que ya produjo efectos en el corazón mismo del régimen; divisiones en la disidencia sobre una intervención
 FUENTE7|La Nacion
-NOTICIA8|Hito mundial: por primera vez, cosecharon y cocinaron arroz editado genéticamente
-DETALLE8|Se trata de una experiencia interna que realizó una empresa nacida en Rosario; la variedad intervenida es una de las más usadas en Sudamérica
-FUENTE8|La Nacion
-NOTICIA9|Al menos dos muertos y 24 heridos por la caída de fragmentos de un misil lanzado por los hut...
-DETALLE9|Las dos víctimas mortales son de nacionalidad egipcia y siria, entre los heridos figuran ocho ciudadanos saudíes y 16 extranjeros de nacionalidades yemení, siria, egipcia, bangladesí, filipina, india y etíope
-FUENTE9|Infobae Mundo
-NOTICIA10|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
-DETALLE10|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
+NOTICIA8|Cazas polacos interceptaron un avión militar ruso en aguas internacionales del Báltico
+DETALLE8|Varsovia calificó el incidente como una nueva provocación de Moscú en un momento de creciente tensión con la OTAN
+FUENTE8|Infobae Mundo
+NOTICIA9|Punta del Este: un dato clave en el puerto anticipa el ritmo del movimiento turístico para l...
+DETALLE9|Ya no hay amarras disponibles y la lista de espera llega hasta febrero; el selecto balneario uruguayo se prepara para fiestas exclusivas con artistas y DJ internacionales
+FUENTE9|La Nacion
+NOTICIA10|Hito mundial: por primera vez, cosecharon y cocinaron arroz editado genéticamente
+DETALLE10|Se trata de una experiencia interna que realizó una empresa nacida en Rosario; la variedad intervenida es una de las más usadas en Sudamérica
 FUENTE10|La Nacion
-NOTICIA11|Movilidad de cadera: qué es el groundwork y cómo ayuda a recuperar el movimiento
-DETALLE11|Es recomendable entrenar en el suelo para aliviar tensiones que se producen de pie en esta articulación
-FUENTE11|La Nacion
-NOTICIA12|Hallan un esqueleto de 294 millones de años que revela cómo vivían los vertebrados antes de ...
-DETALLE12|El descubrimiento, publicado en Communications Biology, surgió de cinco años de excavaciones en Turingia y plantea nuevas preguntas sobre quién construyó la cavidad: al menos dos especies del sitio, Martensius y Orobates, son candidatas
-FUENTE12|Infobae Mundo
-NOTICIA13|El brote de ébola en la República Democrática del Congo superó los 7.000 muertos desde mayo
-DETALLE13|El INSP notificó 13.946 infecciones, incluidos 71 diagnósticos y 43 decesos en la última jornada, mientras la letalidad alcanzó el 50,3 % y 874 personas permanecen hospitalizadas o aisladas en el país
-FUENTE13|Infobae Mundo
-NOTICIA14|Café y enfermedades cardíacas: qué encontró un estudio sobre los riesgos asociados con su co...
-DETALLE14|Jorge Tartaglione explicó en LN+ cómo se relaciona el consumo de esta bebida con las arritmias y las enfermedades cardíacas; qué cantidad aconsejó y por qué destacó la importancia del filtrado
-FUENTE14|La Nacion
-NOTICIA15|Frase del día de Séneca, filósofo estoico, sobre la suerte: “Es donde confluyen la preparaci...
-DETALLE15|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
-FUENTE15|La Nacion
-NOTICIA16|Caribe patagónico: la guía para conocer una ruta con playas solitarias, aguas cálidas, maris...
-DETALLE16|La escénica Ruta Provincial 1 de Río Negro es la única en el país que cruza una constelación de pueblos y parajes costeros mínimos y aislados; a lo largo de su recorrido, las playas, los acantilados y el color del mar evocan una postal tropical
+NOTICIA11|Al menos dos muertos y 24 heridos por la caída de fragmentos de un misil lanzado por los hut...
+DETALLE11|Las dos víctimas mortales son de nacionalidad egipcia y siria, entre los heridos figuran ocho ciudadanos saudíes y 16 extranjeros de nacionalidades yemení, siria, egipcia, bangladesí, filipina, india y etíope
+FUENTE11|Infobae Mundo
+NOTICIA12|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
+DETALLE12|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
+FUENTE12|La Nacion
+NOTICIA13|Movilidad de cadera: qué es el groundwork y cómo ayuda a recuperar el movimiento
+DETALLE13|Es recomendable entrenar en el suelo para aliviar tensiones que se producen de pie en esta articulación
+FUENTE13|La Nacion
+NOTICIA14|Hallan un esqueleto de 294 millones de años que revela cómo vivían los vertebrados antes de ...
+DETALLE14|El descubrimiento, publicado en Communications Biology, surgió de cinco años de excavaciones en Turingia y plantea nuevas preguntas sobre quién construyó la cavidad: al menos dos especies del sitio, Martensius y Orobates, son candidatas
+FUENTE14|Infobae Mundo
+NOTICIA15|El brote de ébola en la República Democrática del Congo superó los 7.000 muertos desde mayo
+DETALLE15|El INSP notificó 13.946 infecciones, incluidos 71 diagnósticos y 43 decesos en la última jornada, mientras la letalidad alcanzó el 50,3 % y 874 personas permanecen hospitalizadas o aisladas en el país
+FUENTE15|Infobae Mundo
+NOTICIA16|Café y enfermedades cardíacas: qué encontró un estudio sobre los riesgos asociados con su co...
+DETALLE16|Jorge Tartaglione explicó en LN+ cómo se relaciona el consumo de esta bebida con las arritmias y las enfermedades cardíacas; qué cantidad aconsejó y por qué destacó la importancia del filtrado
 FUENTE16|La Nacion
-NOTICIA17|Qué se sabe de la internación de Jimena Barón
-DETALLE17|Según pudo saber LA NACION, la artista de 39 años permanece en la Clínica Favaloro mientras se aguarda un parte médico
+NOTICIA17|Frase del día de Séneca, filósofo estoico, sobre la suerte: “Es donde confluyen la preparaci...
+DETALLE17|La psiquiatra Marian Rojas analizó el factor suerte desde una perspectiva clínica; sostuvo que el éxito personal depende en gran medida de la capacidad de cada individuo para anticiparse y formarse con determinación
 FUENTE17|La Nacion
-NOTICIA18|Martín Quiroz, abogado de inmigración, sobre el nuevo requisito del Uscis: “Hay que manejar ...
-DETALLE18|Nuevo requisito del Uscis: el abogado Martín Quiroz explica qué deben saber los inmigrantes sobre sus redes sociales y los contenidos vinculados con ideologías políticas
+NOTICIA18|Caribe patagónico: la guía para conocer una ruta con playas solitarias, aguas cálidas, maris...
+DETALLE18|La escénica Ruta Provincial 1 de Río Negro es la única en el país que cruza una constelación de pueblos y parajes costeros mínimos y aislados; a lo largo de su recorrido, las playas, los acantilados y el color del mar evocan una postal tropical
 FUENTE18|La Nacion
-NOTICIA19|Noticias del Uscis hoy: un informe revela el estancamiento en el procesamiento de los pedido...
-DETALLE19|Noticias del Uscis hoy: un informe revela demoras en el procesamiento de solicitudes de asilo en EE.UU., con 140.097 casos pendientes y más de 2000 aprobaciones
+NOTICIA19|Qué se sabe de la internación de Jimena Barón
+DETALLE19|Según pudo saber LA NACION, la artista de 39 años permanece en la Clínica Favaloro mientras se aguarda un parte médico
 FUENTE19|La Nacion
-NOTICIA20|El permiso de trabajo EAD ya no es automático para los inmigrantes y el Uscis aplica una reg...
-DETALLE20|Las renovaciones presentadas desde el 30 de octubre de 2025 ya no prolongan la validez del permiso mientras se tramitan; la regla final rige desde octubre de 2026.
+NOTICIA20|Martín Quiroz, abogado de inmigración, sobre el nuevo requisito del Uscis: “Hay que manejar ...
+DETALLE20|Nuevo requisito del Uscis: el abogado Martín Quiroz explica qué deben saber los inmigrantes sobre sus redes sociales y los contenidos vinculados con ideologías políticas
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
