@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.6 C - Despejado - Viento 24.7 km/h SO
-ACTUALIZADO|2026-12-26 06:31:29
+CLIMA|16 C - Mayormente despejado - Viento 24 km/h SO
+ACTUALIZADO|2026-12-26 07:01:12
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería
-DETALLE1|En Caleta Olivia, Santa Cruz, una familia logró adaptar el cultivo de azafrán a las condiciones climáticas de la región; en tres años pasó de 40 a 900 flores
+NOTICIA1|Son estudiantes cordobeses y crearon la app furor para que dividir la cuenta entre amigos o ...
+DETALLE1|Cinco alumnos de la UTN desarrollaron una herramienta para gestionar deudas grupales; en diálogo con LA NACION, revelaron que el sistema automatiza cobros mediante WhatsApp y evita fricciones en los vínculos personales
 FUENTE1|La Nacion
-NOTICIA2|El negocio que crece mientras cae la industria del juguete
-DETALLE2|En un mercado que se achicó un 22% en diez años, los juegos de mesa ya concentran el 12% de las ventas y atraen a nuevos jugadores locales e internacionales
-FUENTE2|La Nacion
-NOTICIA3|Cómo se gestó la mayor inversión de la historia de la minería en la Argentina
-DETALLE3|En una entrevista exclusiva con LA NACION, Ron Hochstein, CEO global de Vicuña, describe el momento exacto en el que liberaron los US$ 8700 millones para su operación local; su admiración por Milei, las reuniones con los funcionarios y el peso del RIGI; lo que viene para un desembolso que es leading case en el mundo
+NOTICIA2|El régimen de Irán afirmó que seis petroleros chocaron contra minas en el estrecho de Ormuz
+DETALLE2|Las explosiones e incendios a bordo de los buques se produjeron en medio de una escalada de incidentes en el golfo Pérsico, donde Teherán y Washington libran un pulso por el control de esta estratégica vía marítima
+FUENTE2|Infobae Mundo
+NOTICIA3|Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería
+DETALLE3|En Caleta Olivia, Santa Cruz, una familia logró adaptar el cultivo de azafrán a las condiciones climáticas de la región; en tres años pasó de 40 a 900 flores
 FUENTE3|La Nacion
-NOTICIA4|Manuel Cuesta Morúa: “Hay segmentos de la población que aplauden una intervención norteameri...
-DETALLE4|Ante la escalada de Washington, el activista opositor sostiene que se enmarca en la fuerza que se venía ejerciendo y que ya produjo efectos en el corazón mismo del régimen; divisiones en la disidencia sobre una intervención
+NOTICIA4|El negocio que crece mientras cae la industria del juguete
+DETALLE4|En un mercado que se achicó un 22% en diez años, los juegos de mesa ya concentran el 12% de las ventas y atraen a nuevos jugadores locales e internacionales
 FUENTE4|La Nacion
-NOTICIA5|Sin amarras: la ocupación plena del puerto de Punta del Este anticipa un buen movimiento tur...
-DETALLE5|Ya hay lista de espera hasta febrero; el selecto balneario uruguayo se prepara para fiestas exclusivas con artistas y DJ internacionales
+NOTICIA5|Cómo se gestó la mayor inversión de la historia de la minería en la Argentina
+DETALLE5|En una entrevista exclusiva con LA NACION, Ron Hochstein, CEO global de Vicuña, describe el momento exacto en el que liberaron los US$ 8700 millones para su operación local; su admiración por Milei, las reuniones con los funcionarios y el peso del RIGI; lo que viene para un desembolso que es leading case en el mundo
 FUENTE5|La Nacion
-NOTICIA6|El hombre que pintaba en el aire
-DETALLE6|
+NOTICIA6|Manuel Cuesta Morúa: “Hay segmentos de la población que aplauden una intervención norteameri...
+DETALLE6|Ante la escalada de Washington, el activista opositor sostiene que se enmarca en la fuerza que se venía ejerciendo y que ya produjo efectos en el corazón mismo del régimen; divisiones en la disidencia sobre una intervención
 FUENTE6|La Nacion
-NOTICIA7|Tiempo de contrastes en el agro: Más producción, rentabilidad ajustada y actividades que no ...
-DETALLE7|La agroindustria no está en crisis, pero los récords de producción y de exportación no llega a todos los segmentos
+NOTICIA7|El hombre que pintaba en el aire
+DETALLE7|
 FUENTE7|La Nacion
-NOTICIA8|Opinión. La genética vegetal impulsa la productividad agrícola
-DETALLE8|Su aporte a la mejora de los rendimientos de los cultivos ha sido clave en las últimas décadas y contribuyó a una respuesta más eficiente en el uso de los insumos
+NOTICIA8|Sin amarras: la ocupación plena del puerto de Punta del Este anticipa un buen movimiento tur...
+DETALLE8|Ya hay lista de espera hasta febrero; el selecto balneario uruguayo se prepara para fiestas exclusivas con artistas y DJ internacionales
 FUENTE8|La Nacion
-NOTICIA9|“La plata está camuflada en cajas de hamburguesas”: el mensaje de un ladrón que sirvió para ...
-DETALLE9|La policía apresó a tres delincuentes que tenían antecedentes habían formado parte de un grupo de secuestradores y piratas del asfalto
+NOTICIA9|Tiempo de contrastes en el agro: Más producción, rentabilidad ajustada y actividades que no ...
+DETALLE9|La agroindustria no está en crisis, pero los récords de producción y de exportación no llega a todos los segmentos
 FUENTE9|La Nacion
-NOTICIA10|Diez lecturas para desintoxicarse del management
-DETALLE10|De la psicología y el liderazgo a la historia y el humor, una selección de títulos para aprovechar las vacaciones, reflexionar sobre el trabajo y redescubrir el placer de leer sin buscar resultados
+NOTICIA10|Opinión. La genética vegetal impulsa la productividad agrícola
+DETALLE10|Su aporte a la mejora de los rendimientos de los cultivos ha sido clave en las últimas décadas y contribuyó a una respuesta más eficiente en el uso de los insumos
 FUENTE10|La Nacion
-NOTICIA11|Un año intenso, con la perspectiva de resolver en 2027 los problemas pendientes
-DETALLE11|En el balance de la actividad agroindustrial, se destacó la aprobación de leyes en favor de la actividad; la baja de la presión impositiva y las mejoras de la infraestructura están en los primeros lugares de la agenda del año próximo
+NOTICIA11|“La plata está camuflada en cajas de hamburguesas”: el mensaje de un ladrón que sirvió para ...
+DETALLE11|La policía apresó a tres delincuentes que tenían antecedentes habían formado parte de un grupo de secuestradores y piratas del asfalto
 FUENTE11|La Nacion
-NOTICIA12|La bioingeniería redescubre el valor de las células sintéticas
-DETALLE12|El mundo necesita aumentar más de 70 por ciento la producción de alimentos en los próximos 20 años. El recurso esencial, ineludible, es la tecnología, que es el conocimiento aplicado.
-FUENTE12|Clarin
-NOTICIA13|Rusia atacó Ucrania con misiles balísticos tras el fin de la tregua navideña: al menos dos m...
-DETALLE13|El alcalde de Kiev, Vitali Klitschko, alertó sobre una ofensiva con misiles balísticos y pidió a los habitantes buscar refugio, tras dos detonaciones constatadas por periodistas de AFP en la capital ucraniana
-FUENTE13|Infobae Mundo
-NOTICIA14|ICE bajo la lupa: los reveladores datos sobre los mexicanos detenidos y sus antecedentes pen...
-DETALLE14|El gobierno de Estados Unidos detuvo a más de 50.000 ciudadanos mexicanos en un año y medio.La mayoría de ellos carece de una condena penal previa.
+NOTICIA12|Diez lecturas para desintoxicarse del management
+DETALLE12|De la psicología y el liderazgo a la historia y el humor, una selección de títulos para aprovechar las vacaciones, reflexionar sobre el trabajo y redescubrir el placer de leer sin buscar resultados
+FUENTE12|La Nacion
+NOTICIA13|Un año intenso, con la perspectiva de resolver en 2027 los problemas pendientes
+DETALLE13|En el balance de la actividad agroindustrial, se destacó la aprobación de leyes en favor de la actividad; la baja de la presión impositiva y las mejoras de la infraestructura están en los primeros lugares de la agenda del año próximo
+FUENTE13|La Nacion
+NOTICIA14|La bioingeniería redescubre el valor de las células sintéticas
+DETALLE14|El mundo necesita aumentar más de 70 por ciento la producción de alimentos en los próximos 20 años. El recurso esencial, ineludible, es la tecnología, que es el conocimiento aplicado.
 FUENTE14|Clarin
-NOTICIA15|Buen cierre del año; tareas pendientes
-DETALLE15|Cerramos el año con buenas noticias: hay una mayor comprensión de la sociedad sobre potencial de la Vaca Viva.
-FUENTE15|Clarin
-NOTICIA16|William James, padre de la psicología estadounidense: "No hay ser humano más desdichado que ...
-DETALLE16|El estadounidense sintetiza una de las ideas centrales de su pensamiento: la necesidad de actuar para evitar que las dudas se conviertan en un obstáculo permanente.
+NOTICIA15|Rusia atacó Ucrania con misiles balísticos tras el fin de la tregua navideña: al menos dos m...
+DETALLE15|El alcalde de Kiev, Vitali Klitschko, alertó sobre una ofensiva con misiles balísticos y pidió a los habitantes buscar refugio, tras dos detonaciones constatadas por periodistas de AFP en la capital ucraniana
+FUENTE15|Infobae Mundo
+NOTICIA16|ICE bajo la lupa: los reveladores datos sobre los mexicanos detenidos y sus antecedentes pen...
+DETALLE16|El gobierno de Estados Unidos detuvo a más de 50.000 ciudadanos mexicanos en un año y medio.La mayoría de ellos carece de una condena penal previa.
 FUENTE16|Clarin
-NOTICIA17|El atraso de la cosecha del trigo retrasa la implantación de soja de segunda
-DETALLE17|Las temperaturas promedio de la primavera fueron las más bajas de los últimos 50 años
-FUENTE17|La Nacion
-NOTICIA18|Las oportunidades que generan las nuevas leyes de Cabotaje y de Mercados de Carbono
-DETALLE18|Entidades del agro las consideraron un punto de inflexión logístico y abren expectativas sobre las posibilidades para la Argentina y en particular para la agroindustria.´
+NOTICIA17|Buen cierre del año; tareas pendientes
+DETALLE17|Cerramos el año con buenas noticias: hay una mayor comprensión de la sociedad sobre potencial de la Vaca Viva.
+FUENTE17|Clarin
+NOTICIA18|William James, padre de la psicología estadounidense: "No hay ser humano más desdichado que ...
+DETALLE18|El estadounidense sintetiza una de las ideas centrales de su pensamiento: la necesidad de actuar para evitar que las dudas se conviertan en un obstáculo permanente.
 FUENTE18|Clarin
-NOTICIA19|Este edificio parece una construcción de lujo pero no lo es: nadie imagina lo que hay adentro
-DETALLE19|Se realizó con la idea de que fuera un símbolo de innovación y desarrollo sustentable para celebrar los 40 años de vida de la empresa
+NOTICIA19|El atraso de la cosecha del trigo retrasa la implantación de soja de segunda
+DETALLE19|Las temperaturas promedio de la primavera fueron las más bajas de los últimos 50 años
 FUENTE19|La Nacion
-NOTICIA20|Pitágoras fue mucho más que el matemático de su famoso teorema: estas 5 lecciones sobre la v...
-DETALLE20|Nació en Samos, vivió en el sur de Italia y no dejó nada escrito.Aun así, cinco frases que se le atribuyen siguen circulando más de 2.500 años después.
+NOTICIA20|Las oportunidades que generan las nuevas leyes de Cabotaje y de Mercados de Carbono
+DETALLE20|Entidades del agro las consideraron un punto de inflexión logístico y abren expectativas sobre las posibilidades para la Argentina y en particular para la agroindustria.´
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
