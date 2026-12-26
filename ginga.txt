@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|21.6 C - Mayormente despejado - Viento 28.3 km/h SO
-ACTUALIZADO|2026-12-26 11:25:04
+CLIMA|22.2 C - Nublado - Viento 28.7 km/h SO
+ACTUALIZADO|2026-12-26 11:58:52
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Torneo Apertura 2027: cuándo debutan River y Boca y fechas de los Superclásicos
-DETALLE1|El Millonario y el xeneize ya conocen el periplo de la primera parte del año; estrenos, rivales, y las jornadas en las que se verán las caras
+NOTICIA1|¿Está Europa al borde de una guerra abierta con Rusia? El regalo de Navidad de Putin que ref...
+DETALLE1|Los episodios recientes en Finlandia y Serbia y las dudas sobre la reacción de Trump reavivaron los temores a una escalada del Kremlin más allá de Ucrania durante 2027
 FUENTE1|La Nacion
-NOTICIA2|El registro perdido de Spitsbergen pone en duda la presencia del megalodón en latitudes polares
-DETALLE2|La especie alcanzó hasta 24 metros de longitud y pudo conservar calor corporal por su tamaño, pero la mayoría de sus restos conocidos procede de regiones tropicales y de mares más al norte
-FUENTE2|Infobae Mundo
-NOTICIA3|Lautaro Martínez es el futbolista mejor pago de la Serie A
-DETALLE3|El delantero de Inter encabeza la nómina de salarios, según un informe publicado por La Gazzetta dello Sport; es el único argentino entre los 20 más afortunados
+NOTICIA2|La Premier League no para: Aston Villa le ganó a Leeds con un gol en contra que va a quedar ...
+DETALLE2|El conjunto de Birmingham ganó sin problemas en el primer partido del fútbol inglés del tradicional Boxing Day
+FUENTE2|La Nacion
+NOTICIA3|Tiene 25 años, no heredó un campo, pero se hizo productor y lidera a 1200 jóvenes
+DETALLE3|Francisco Flores Iglesias es tucumano y produce maíz y sorgo en campos alquilados; desde marzo preside el Ateneo CRA y busca transmitirles a otros jóvenes que no es necesario tener tierras propias para dedicarse a la actividad agropecuaria
 FUENTE3|La Nacion
-NOTICIA4|Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería
-DETALLE4|En Caleta Olivia, Santa Cruz, una familia logró adaptar el cultivo de azafrán a las condiciones climáticas de la región; en tres años pasó de 40 a 900 flores
+NOTICIA4|La película protagonizada por Brad Pitt que dura dos horas y media y ya es furor en Netflix ...
+DETALLE4|Las nuevas desventuras de Cliff Booth desembarcó en el gigante del streaming el 23 de diciembre y ya es una de las más vistas por los suscriptores
 FUENTE4|La Nacion
-NOTICIA5|Tiempo de contrastes en el agro: más producción, rentabilidad ajustada y actividades que no ...
-DETALLE5|La agroindustria no está en crisis, pero los récords de producción y de exportación no llega a todos los segmentos
+NOTICIA5|Internaron a Jimena Barón en la Clínica Favaloro
+DETALLE5|Según pudo saber LA NACION, la actriz de 39 años se encuentra en el centro de salud porteño
 FUENTE5|La Nacion
-NOTICIA6|Zelensky acusó a Putin de sabotear la diplomacia con un nuevo ataque masivo sobre Kiev al te...
-DETALLE6|El presidente ucraniano denunció que Rusia lanzó misiles y drones contra infraestructura energética e hídrica menos de una hora después del fin del cese del fuego, dejando 3.000 edificios sin calefacción
-FUENTE6|Infobae Mundo
-NOTICIA7|Irak prometió responder “con mano de hierro” tras las amenazas de un grupo proiraní contra l...
-DETALLE7|Kataeb Hezbollah había advertido a los residentes que se alejen de la sede diplomática estadounidense e instó a los depositantes de un banco vinculado al primer ministro iraquí a retirar sus fondos en 72 horas
-FUENTE7|Infobae Mundo
-NOTICIA8|El atraso de la cosecha del trigo demora la implantación de soja de segunda
-DETALLE8|Las temperaturas promedio de la primavera fueron las más bajas de los últimos 50 años
+NOTICIA6|El lado más desconocido de Jürgen Klopp: las búsquedas en internet por sus dientes y las mil...
+DETALLE6|El entrenador de Alemania dio detalles de su vida en el podcast futbolero de uno de sus mejores amigos
+FUENTE6|La Nacion
+NOTICIA7|Emanuel Ortega pasó su primera Navidad soltero después de seis años y uno de sus hermanos lo...
+DETALLE7|Martín Ortega mostró en Instagram cómo celebró el músico la Nochebuena a dos meses de su escandalosa separación de Julieta Prandi
+FUENTE7|La Nacion
+NOTICIA8|Torneo Apertura 2027: cuándo debutan River y Boca y fechas de los Superclásicos
+DETALLE8|El Millonario y el xeneize ya conocen el periplo de la primera parte del año; estrenos, rivales, y las jornadas en las que se verán las caras
 FUENTE8|La Nacion
-NOTICIA9|El esqueleto más completo de un Triceratops gigante confirma que eran una amenaza real para ...
-DETALLE9|Un equipo internacional liderado desde Milán y Baviera recurrió a escaneo 3D y análisis microscópico de tejido óseo para reconstruir al espécimen con mayor precisión que cualquier otro estudio previo sobre la especie
+NOTICIA9|El registro perdido de Spitsbergen pone en duda la presencia del megalodón en latitudes polares
+DETALLE9|La especie alcanzó hasta 24 metros de longitud y pudo conservar calor corporal por su tamaño, pero la mayoría de sus restos conocidos procede de regiones tropicales y de mares más al norte
 FUENTE9|Infobae Mundo
-NOTICIA10|Emanuel Ortega pasó su primera Navidad soltero después de seis años y uno de sus hermanos lo...
-DETALLE10|Martín Ortega mostró en Instagram cómo pasó el músico la Nochebuena a dos meses de su escandalosa separación de Julieta Prandi
+NOTICIA10|Lautaro Martínez es el futbolista mejor pago de la Serie A
+DETALLE10|El delantero de Inter encabeza la nómina de salarios, según un informe publicado por La Gazzetta dello Sport; es el único argentino entre los 20 más afortunados
 FUENTE10|La Nacion
-NOTICIA11|Quiniela de la Provincia: resultado del sorteo de la Matutina de hoy, sábado 26 de diciembre
-DETALLE11|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
-FUENTE11|Clarin
-NOTICIA12|Alerta naranja y amarilla por tormentas para este sábado 26 de diciembre: las provincias afe...
-DETALLE12|El Servicio Meteorológico Nacional prevé tormentas de fuertes a severas en el norte y el Litoral; en qué horario rige cada aviso y hasta cuándo sigue en el AMBA
+NOTICIA11|Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería
+DETALLE11|En Caleta Olivia, Santa Cruz, una familia logró adaptar el cultivo de azafrán a las condiciones climáticas de la región; en tres años pasó de 40 a 900 flores
+FUENTE11|La Nacion
+NOTICIA12|Tiempo de contrastes en el agro: más producción, rentabilidad ajustada y actividades que no ...
+DETALLE12|La agroindustria no está en crisis, pero los récords de producción y de exportación no llega a todos los segmentos
 FUENTE12|La Nacion
-NOTICIA13|Tiene 25 años, no heredó un campo, pero se hizo productor y lidera a 1200 jóvenes
-DETALLE13|Francisco Flores Iglesias es tucumano y produce maíz y sorgo en campos alquilados; desde marzo preside el Ateneo CRA y busca transmitirles a otros jóvenes que no es necesario tener tierras propias para dedicarse a la actividad agropecuaria
-FUENTE13|La Nacion
-NOTICIA14|Una joven de 15 años desapareció en Colorado en 1970, 56 años después arrestaron a un hombre...
-DETALLE14|Marilee Ruth Burt desapareció al volver de un partido escolar en Littleton. Qué halló el ADN y por qué arrestaron a William Paul Lewis.
-FUENTE14|Clarin
-NOTICIA15|Argentina vuelve a apostar por el cobre tras tres décadas de promesas
-DETALLE15|BHP y Lundin aprobaron una inversión de US$ 8.700 millones en San Juan y Glencore reactivará Alumbrera en 2027.Las promesas mineras de los años 90 y qué cambió para que la Argentina vuelva a apostar por el cobre.
-FUENTE15|Clarin
-NOTICIA16|Cómo se gestó la mayor inversión de la historia de la minería en la Argentina
-DETALLE16|En una entrevista exclusiva con LA NACION, Ron Hochstein, CEO global de Vicuña, describe el momento exacto en el que liberaron los US$8700 millones para su operación local; su admiración por Milei, las reuniones con los funcionarios y el peso del RIGI; lo que viene para un desembolso que es leading case en el mundo
-FUENTE16|La Nacion
-NOTICIA17|Los estudiantes serbios buscan hacer historia en las elecciones y afianzar el cambio polític...
-DETALLE17|La más reciente encuesta da un 76 % de los votos al candidato de la Lista de Estudiantes, Radomir Saicic, un prestigioso profesor de Química de 65 años y sin experiencia política
-FUENTE17|Infobae Mundo
-NOTICIA18|Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron una fábrica de...
-DETALLE18|Alejandro Capridi, Julián Etchegoyen y Rafael Curia, fundadores de una empresa especializada en el desarrollo y producción de coadyuvantes, bioestimulantes, fertilizantes y biológicos, tienen en Pergamino un nuevo establecimiento de fraccionamiento y producción
+NOTICIA13|Zelensky acusó a Putin de sabotear la diplomacia con un nuevo ataque masivo sobre Kiev al te...
+DETALLE13|El presidente ucraniano denunció que Rusia lanzó misiles y drones contra infraestructura energética e hídrica menos de una hora después del fin del cese del fuego, dejando 3.000 edificios sin calefacción
+FUENTE13|Infobae Mundo
+NOTICIA14|Irak prometió responder “con mano de hierro” tras las amenazas de un grupo proiraní contra l...
+DETALLE14|Kataeb Hezbollah había advertido a los residentes que se alejen de la sede diplomática estadounidense e instó a los depositantes de un banco vinculado al primer ministro iraquí a retirar sus fondos en 72 horas
+FUENTE14|Infobae Mundo
+NOTICIA15|El atraso de la cosecha del trigo demora la implantación de soja de segunda
+DETALLE15|Las temperaturas promedio de la primavera fueron las más bajas de los últimos 50 años
+FUENTE15|La Nacion
+NOTICIA16|El esqueleto más completo de un Triceratops gigante confirma que eran una amenaza real para ...
+DETALLE16|Un equipo internacional liderado desde Milán y Baviera recurrió a escaneo 3D y análisis microscópico de tejido óseo para reconstruir al espécimen con mayor precisión que cualquier otro estudio previo sobre la especie
+FUENTE16|Infobae Mundo
+NOTICIA17|Quiniela de la Provincia: resultado del sorteo de la Matutina de hoy, sábado 26 de diciembre
+DETALLE17|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
+FUENTE17|Clarin
+NOTICIA18|Alerta naranja y amarilla por tormentas para este sábado 26 de diciembre: las provincias afe...
+DETALLE18|El Servicio Meteorológico Nacional prevé tormentas de fuertes a severas en el norte y el Litoral; en qué horario rige cada aviso y hasta cuándo sigue en el AMBA
 FUENTE18|La Nacion
-NOTICIA19|Juan Pablo Vojvoda renovó con Fortaleza: volvió para conseguir el ascenso, dirigió sin cobra...
-DETALLE19|El entrenador argentino acordó la extensión de su contrato con el club brasileño hasta diciembre de 2027.Después de su salida de Racing, regresó en noviembre para conducir los últimos tres partidos de la Serie B sin percibir un salario fijo y consiguió el regreso a Primera División.
+NOTICIA19|Una joven de 15 años desapareció en Colorado en 1970, 56 años después arrestaron a un hombre...
+DETALLE19|Marilee Ruth Burt desapareció al volver de un partido escolar en Littleton. Qué halló el ADN y por qué arrestaron a William Paul Lewis.
 FUENTE19|Clarin
-NOTICIA20|Ni en la heladera ni en una bolsa de plástico: esta es la mejor manera de conservar el pan s...
-DETALLE20|Un especialista explicó cuáles son los métodos de almacenamiento más adecuados; la elección depende del momento en que se planea consumir el alimento
-FUENTE20|La Nacion
+NOTICIA20|Argentina vuelve a apostar por el cobre tras tres décadas de promesas
+DETALLE20|BHP y Lundin aprobaron una inversión de US$ 8.700 millones en San Juan y Glencore reactivará Alumbrera en 2027.Las promesas mineras de los años 90 y qué cambió para que la Argentina vuelva a apostar por el cobre.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
