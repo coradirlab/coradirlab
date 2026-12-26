@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|21.6 C - Nublado - Viento 14 km/h NE
-ACTUALIZADO|2026-12-26 16:01:13
+CLIMA|21.7 C - Parcialmente nublado - Viento 18.5 km/h NE
+ACTUALIZADO|2026-12-26 16:31:23
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Los 10 jugadores más valiosos del fútbol argentino al cierre de 2026
-DETALLE1|Hay dominio de Boca y River y gran proyección de los buenos juveniles, según Transfermarkt, sitio especializado en mercado y valuaciones
+NOTICIA1|Murió Julio Dupláa, milonguero de ley y padre de Nancy Dupláa
+DETALLE1|Personalidad Destacada de la Cultura, fue un gran difusor del tango danza y de sus tradiciones
 FUENTE1|La Nacion
-NOTICIA2|Florencia Gómez, la fiscal argentina que no se dejó amedrentar y le dio voz a los animales
-DETALLE2|Contra todas las presiones, llevó adelante durante cinco años una causa histórica por un masivo asesinato de pingüinos en Chubut y logró un fallo histórico para la protección de la fauna silvestre
+NOTICIA2|Un gran incendio en Tierra Santa obligó a evacuar el parque temático en Costanera Norte
+DETALLE2|Las llamas habrían iniciado en un maqueta de uno de los talleres en el establecimiento; una persona fue asistida por inhalar monóxido de carbono
 FUENTE2|La Nacion
-NOTICIA3|Jimena Barón contó que recibió un trasplante de riñón y le agradeció a su donante
-DETALLE3|En medio de los rumores sobre su salud, la actriz utilizó sus redes sociales para contar cómo se encuentra, hizo una profunda reflexión y le dedicó un mensaje a una persona muy especial
-FUENTE3|La Nacion
-NOTICIA4|Nueva campaña de solidaridad con el CeDincI, el centro que resguarda archivos y bibliotecas ...
-DETALLE4|Investigadores como Enzo Traverso, Maristella Svampa, Felipe Pigna y Ezequiel Adamovsky invitan a apoyar a la institución que preserva los legados de figuras como José Ingenieros, Silvio Frondizi y Beatriz Sarlo
+NOTICIA3|Más de 60 esquiadores quedaron atrapados en un teleférico averiado en Turquía
+DETALLE3|La avería ocurrió en la primera zona hotelera del monte turco, donde los pasajeros quedaron suspendidos en las sillas hasta la llegada de los equipos de rescate
+FUENTE3|Infobae Mundo
+NOTICIA4|Recuperaron una mansión art nouveau de 1914 y la dejaron “irreconocible”
+DETALLE4|Es una casona que fue recuperada para alojar un proyecto gastronómico que no solo la salve de una posible demolición sino que le devuelva su vida y esencia
 FUENTE4|La Nacion
-NOTICIA5|Quién es Mari, la mujer que le donó un riñón a Jimena Barón
-DETALLE5|A lo largo de más de tres décadas, María Trinidad López pasó de cuidar a la cantante en su infancia a ser parte central de su familia, madrina de su hijo menor y, ahora, la donante que le salvó la vida
+NOTICIA5|El salario pretendido superó los $2 millones en noviembre, pero perdió frente a la inflación
+DETALLE5|Según un informe privado, el ingreso solicitado para un nuevo empleo retrocedió levemente en el mes y quedó rezagado en términos reales en la comparación interanual
 FUENTE5|La Nacion
-NOTICIA6|“Me diste la posibilidad de seguir viva”: el sentido agradecimiento de Jimena Barón a Mari, ...
-DETALLE6|La actriz está internada en la Fundación Favaloro luego de recibir un trasplante
+NOTICIA6|Confirmado: este es el precio con el que abre el dólar el lunes 28 de diciembre
+DETALLE6|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
 FUENTE6|La Nacion
-NOTICIA7|Libertadores 2027: bombos, sorteo y cuándo empieza la copa más importante del continente
-DETALLE7|La cita que reúne a los mejores equipos de Sudamérica tendrá la participación de (al menos) seis clubes argentinos; Palmeiras será el campeón defensor
+NOTICIA7|Gritos y susurros de un peronismo sin relato
+DETALLE7|
 FUENTE7|La Nacion
-NOTICIA8|Un incendio en un geriátrico de Brasil dejó al menos 14 muertos y 8 heridos en plena Navidad
-DETALLE8|Los lesionados fueron rescatados con vida y trasladados a un hospital local; las causas son motivo de investigación
+NOTICIA8|Los 10 jugadores más valiosos del fútbol argentino al cierre de 2026
+DETALLE8|Hay dominio de Boca y River y gran proyección de los buenos juveniles, según Transfermarkt, sitio especializado en mercado y valuaciones
 FUENTE8|La Nacion
-NOTICIA9|Nuevas Plumas: lanzan un concurso de crónicas inéditas para autores jóvenes
-DETALLE9|Pueden participar argentinos y residentes en el país menores de 35 años; el escritor Martín Caparrós presidirá el jurado
+NOTICIA9|Florencia Gómez, la fiscal argentina que no se dejó amedrentar y le dio voz a los animales
+DETALLE9|Contra todas las presiones, llevó adelante durante cinco años una causa histórica por un masivo asesinato de pingüinos en Chubut y logró un fallo histórico para la protección de la fauna silvestre
 FUENTE9|La Nacion
-NOTICIA10|Verano 2027: una escala ideal en la ruta 3 para los que recorren la Patagonia costera
-DETALLE10|Frente a las aguas del golfo San Jorge, en Chubut, Comodoro Rivadavia ofrece buenas alternativas turísticas para quedarse unos días: navegación entre toninas y lobos marinos, kayakismo, SUP y visita a Rocas Coloradas
+NOTICIA10|Jimena Barón contó que recibió un trasplante de riñón y le agradeció a su donante
+DETALLE10|En medio de los rumores sobre su salud, la actriz utilizó sus redes sociales para contar cómo se encuentra, hizo una profunda reflexión y le dedicó un mensaje a una persona muy especial
 FUENTE10|La Nacion
-NOTICIA11|Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron una fábrica de...
-DETALLE11|Alejandro Capridi, Julián Etchegoyen y Rafael Curia, fundadores de una empresa especializada en el desarrollo y producción de coadyuvantes, bioestimulantes, fertilizantes y biológicos, tienen en Pergamino un nuevo establecimiento de fraccionamiento y producción
+NOTICIA11|Nueva campaña de solidaridad con el CeDincI, el centro que resguarda archivos y bibliotecas ...
+DETALLE11|Investigadores como Enzo Traverso, Maristella Svampa, Felipe Pigna y Ezequiel Adamovsky invitan a apoyar a la institución que preserva los legados de figuras como José Ingenieros, Silvio Frondizi y Beatriz Sarlo
 FUENTE11|La Nacion
-NOTICIA12|Balance 2026: un año de récords y celebraciones en el mundo del arte
-DETALLE12|Festejos de aniversarios, nuevas sedes de galerías, colaboraciones de amigos y grandes recaudaciones en el mercado internacional fueron algunas claves para terminar con saldo a favor
-FUENTE12|La Nacion
-NOTICIA13|Daniel López Rosetti reflexiona sobre el lugar de la actividad física en el bienestar cotidi...
-DETALLE13|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
-FUENTE13|La Nacion
-NOTICIA14|Zaldy Tan, experto en Alzheimer: “Perder la memoria no es lo mismo que perder la mente”
-DETALLE14|El médico e investigador especializado en envejecimiento cerebral explica qué capacidades pueden conservarse a pesar del avance de la enfermedad, cómo acompañar a un ser querido que deja de reconocernos y por qué un diagnóstico de demencia también puede ser una invitación a vivir
+NOTICIA12|Quiniela de la Provincia: resultado del sorteo de la Matutina de hoy, sábado 26 de diciembre
+DETALLE12|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
+FUENTE12|Clarin
+NOTICIA13|Colegios católicos ofrecen una guía contra la ludopatía en adolescentes
+DETALLE13|Se trata de los pertenecientes a la congregación marista. Se puede descargar en internet. Consideran que la sanción de la ley fue un paso significativo, pero que hay que seguir trabajando en la prevención, la educación y el acompañamiento a los menores.
+FUENTE13|Clarin
+NOTICIA14|Quién es Mari, la mujer que le donó un riñón a Jimena Barón
+DETALLE14|A lo largo de más de tres décadas, María Trinidad López pasó de cuidar a la cantante en su infancia a ser parte central de su familia, madrina de su hijo menor y, ahora, la donante que le salvó la vida
 FUENTE14|La Nacion
-NOTICIA15|“Ella camina libremente”: sin protocolos ni seguridad ostentosa, Villa La Angostura fraterni...
-DETALLE15|Como casi todos los años, eligieron pasar las Fiestas y descansar en la cordillera neuquina; los habitantes del pueblo afirman que pasan desapercibidos y que la reina “es una más”
-FUENTE15|La Nacion
-NOTICIA16|Se radicó junto a su familia en Paso de la Patria y perdió todo por las inundaciones: "Estoy...
-DETALLE16|A mediados de este año, Ismael Ali y su pareja, Florencia Ibarguren, llevaron su emprendimiento de empanadas salteñas a la vera del río Paraná.Hoy, a raíz de la crecida histórica, hace casi diez días que están bajo el agua y tuvieron que "bajar la persiana".Ya están buscando nuevos horizontes para volver a empezar j...
-FUENTE16|Clarin
-NOTICIA17|Independiente puso primera: arrancó la era de Gustavo Álvarez en Villa Domínico
-DETALLE17|El plantel profesional puso en marcha los trabajos en Villa Domínico con chequeos médicos de rutina bajo la conducción de su flamante entrenador.La puesta a punto apunta al debut oficial en el Torneo Apertura, programado para fines de enero ante el recién ascendido Deportivo Madryn.
-FUENTE17|Clarin
-NOTICIA18|Bruce Willis ya no puede decir su frase más famosa de Duro de matar: cómo avanza su enfermedad
-DETALLE18|El actor padece demencia frontotemporal desde 2023.Su esposa contó que la enfermedad afectó la capacidad Willis para encontrar y formar palabras.
-FUENTE18|Clarin
-NOTICIA19|Quién es Mari, la mujer que le donó su riñón a Jimena Barón: el vínculo que las une y el men...
-DETALLE19|La artista le dedicó un sentido mensaje a la donante en sus redes sociales.
-FUENTE19|Clarin
-NOTICIA20|La curiosa foto hecha con inteligencia artificial que Mauro Icardi les dedicó a sus hijas: “...
-DETALLE20|El futbolista reflexionó en las redes sociales sobre la ausencia de Francesca e Isabella en la noche de Navidad; las menores pasaron la fiesta con su madre, Wanda Nara
+NOTICIA15|Una joven desapareció en Colorado en 1970, 56 años después arrestaron a un hombre de 75 años...
+DETALLE15|Marilee Ruth Burt desapareció al volver de un partido escolar en Littleton. Qué halló el ADN y por qué arrestaron a William Paul Lewis.
+FUENTE15|Clarin
+NOTICIA16|“Me diste la posibilidad de seguir viva”: el sentido agradecimiento de Jimena Barón a Mari, ...
+DETALLE16|La actriz está internada en la Fundación Favaloro luego de recibir un trasplante
+FUENTE16|La Nacion
+NOTICIA17|Libertadores 2027: bombos, sorteo y cuándo empieza la copa más importante del continente
+DETALLE17|La cita que reúne a los mejores equipos de Sudamérica tendrá la participación de (al menos) seis clubes argentinos; Palmeiras será el campeón defensor
+FUENTE17|La Nacion
+NOTICIA18|Un incendio en un geriátrico de Brasil dejó al menos 14 muertos y 8 heridos en plena Navidad
+DETALLE18|Los lesionados fueron rescatados con vida y trasladados a un hospital local; las causas son motivo de investigación
+FUENTE18|La Nacion
+NOTICIA19|Nuevas Plumas: lanzan un concurso de crónicas inéditas para autores jóvenes
+DETALLE19|Pueden participar argentinos y residentes en el país menores de 35 años; el escritor Martín Caparrós presidirá el jurado
+FUENTE19|La Nacion
+NOTICIA20|Verano 2027: una escala ideal en la ruta 3 para los que recorren la Patagonia costera
+DETALLE20|Frente a las aguas del golfo San Jorge, en Chubut, Comodoro Rivadavia ofrece buenas alternativas turísticas para quedarse unos días: navegación entre toninas y lobos marinos, kayakismo, SUP y visita a Rocas Coloradas
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
