@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|22.5 C - Nublado - Viento 26.8 km/h SO
-ACTUALIZADO|2026-12-26 12:31:21
+CLIMA|22.5 C - Nublado - Viento 24.2 km/h SO
+ACTUALIZADO|2026-12-26 13:01:18
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La película protagonizada por Brad Pitt que dura dos horas y media y es furor en Netflix en ...
-DETALLE1|Las nuevas desventuras de Cliff Booth desembarcó en el gigante del streaming el 23 de diciembre y ya es una de las más vistas por los suscriptores
+NOTICIA1|¿Está Europa al borde de una guerra abierta con Rusia? El regalo de Navidad de Putin que ref...
+DETALLE1|Los episodios recientes en Finlandia y Serbia y las dudas sobre la reacción de Trump reavivaron los temores a una escalada del Kremlin más allá de Ucrania durante 2027
 FUENTE1|La Nacion
-NOTICIA2|Caputo se convirtió en el ministro de Economía que más duró en el cargo en 20 años
-DETALLE2|Con 1113 días de gestión, integra el reducido grupo de cinco funcionarios del área que superaron los 1000 días desde el regreso de la democracia; el respaldo de Milei, las diferencias con su paso por el macrismo y las dos caras del programa económico
+NOTICIA2|De estudiar a Bielsa y dirigir en el ascenso uruguayo a un gigante de Brasil: quién es Joaqu...
+DETALLE2|El entrenador de 40 años, que comenzó su carrera como analista de video y trabajó en el Valladolid de Ronaldo, conquistó una inédita triple corona en Ecuador; su vertiginoso crecimiento, una anécdota con un futbolista argentino que lo describe y el desafío de conducir al bicampeón brasileño
 FUENTE2|La Nacion
 NOTICIA3|Internaron a Jimena Barón en la Clínica Favaloro
 DETALLE3|Según pudo saber LA NACION, la actriz de 39 años se encuentra en el centro de salud porteño
 FUENTE3|La Nacion
-NOTICIA4|El desgarrador adiós de Scott Eastwood a su padre: la foto de su infancia con Clint que conm...
-DETALLE4|El actor, que siguió los pasos de su padre en Hollywood, agradeció las muestras de cariño recibidas en los últimos días; la fotografía que compartió
+NOTICIA4|Romain Grosjean, el hombre que volvió del infierno: de verse muerto a pensar en sus hijos y ...
+DETALLE4|La imagen del francés saliendo del fuego en Bahréin 2020 es una de las más escalofriantes de la historia. Hoy, con 40 años, disfruta de la familia y apunta a las carreras de resistencia
 FUENTE4|La Nacion
-NOTICIA5|Ameland, la isla neerlandesa de playas y dunas dentro del mar de Frisia
-DETALLE5|Con cuatro pueblos, 27 kilómetros de costa y acceso en ferry desde Holwerd, el territorio forma parte del área protegida del mar de Frisia
+NOTICIA5|Finlandia advirtió que no se puede descartar "ningún escenario" tras las recientes incursion...
+DETALLE5|El ministro de Defensa sostuvo que la conducta "agresiva" de Moscú obliga a considerar todas las hipótesis, luego de la violación del espacio aéreo por parte de un misil ruso y posteriormente por un avión militar
 FUENTE5|Infobae Mundo
-NOTICIA6|RIGI: en 2026 se aprobaron 32 proyectos por una inversión total de US$131.467 millones
-DETALLE6|El Gobierno le dio el visto bueno a estas iniciativas, pero 25 esperan ingresar al régimen antes de que cierre el plazo de adhesión a mediados de 2027
+NOTICIA6|A los 65 años, murió el historiador Roberto Schmit, vicedirector del Instituto Ravignani
+DETALLE6|Doctorado en la Universidad de Buenos Aires e investigador del Conicet, se especializó en la historia económica y política de las provincias del Litoral en el siglo XIX; dirigió numerosas investigaciones
 FUENTE6|La Nacion
-NOTICIA7|“Las puertas sí se abren”: tiene 25 años, no heredó un campo, pero se hizo productor y lider...
-DETALLE7|Francisco Flores Iglesias es tucumano y produce maíz y sorgo en campos alquilados; desde marzo preside el Ateneo CRA y busca transmitirles a otros jóvenes que no es necesario tener tierras propias para dedicarse a la actividad agropecuaria
+NOTICIA7|La película protagonizada por Brad Pitt que dura dos horas y media y es furor en Netflix en ...
+DETALLE7|Las nuevas desventuras de Cliff Booth desembarcó en el gigante del streaming el 23 de diciembre y ya es una de las más vistas por los suscriptores
 FUENTE7|La Nacion
-NOTICIA8|¿Está Europa al borde de una guerra abierta con Rusia? El regalo de Navidad de Putin que ref...
-DETALLE8|Los episodios recientes en Finlandia y Serbia y las dudas sobre la reacción de Trump reavivaron los temores a una escalada del Kremlin más allá de Ucrania durante 2027
+NOTICIA8|Caputo se convirtió en el ministro de Economía que más duró en el cargo en 20 años
+DETALLE8|Con 1113 días de gestión, integra el reducido grupo de cinco funcionarios del área que superaron los 1000 días desde el regreso de la democracia; el respaldo de Milei, las diferencias con su paso por el macrismo y las dos caras del programa económico
 FUENTE8|La Nacion
-NOTICIA9|La Premier League no para: Aston Villa le ganó a Leeds con un gol en contra que va a quedar ...
-DETALLE9|El conjunto de Birmingham ganó sin problemas en el primer partido del fútbol inglés del tradicional Boxing Day
+NOTICIA9|El desgarrador adiós de Scott Eastwood a su padre: la foto de su infancia con Clint que conm...
+DETALLE9|El actor, que siguió los pasos de su padre en Hollywood, agradeció las muestras de cariño recibidas en los últimos días; la fotografía que compartió
 FUENTE9|La Nacion
-NOTICIA10|Científicos descubren que los fármacos GLP-1 podrían reducir infartos en adultos con esteato...
-DETALLE10|La universidad de Penn State analizó a más de 440.000 adultos con hígado graso y sobrepeso: 28% menos eventos graves al año, sin probar causa y efecto.
-FUENTE10|Clarin
-NOTICIA11|El lado más desconocido de Jürgen Klopp: las búsquedas en internet por sus dientes y las mil...
-DETALLE11|El entrenador de Alemania dio detalles de su vida en el podcast futbolero de uno de sus mejores amigos
+NOTICIA10|Ameland, la isla neerlandesa de playas y dunas dentro del mar de Frisia
+DETALLE10|Con cuatro pueblos, 27 kilómetros de costa y acceso en ferry desde Holwerd, el territorio forma parte del área protegida del mar de Frisia
+FUENTE10|Infobae Mundo
+NOTICIA11|RIGI: en 2026 se aprobaron 32 proyectos por una inversión total de US$131.467 millones
+DETALLE11|El Gobierno le dio el visto bueno a estas iniciativas, pero 25 esperan ingresar al régimen antes de que cierre el plazo de adhesión a mediados de 2027
 FUENTE11|La Nacion
-NOTICIA12|J.K. Rowling defendió la nueva serie de Harry Potter tras las primeras críticas: "Esta vez l...
-DETALLE12|La escritora celebró el lanzamiento de la nueva adaptación en HBO y elogió con entusiasmo el desempeño del flamante elenco infantil.Su respaldo a la producción llega en medio de reseñas divididas de la prensa británica y tensiones históricas con los antiguos protagonistas de la saga cinematográfica.
-FUENTE12|Clarin
-NOTICIA13|Quiniela de Córdoba: resultado del sorteo de la Matutina de hoy, sábado 26 de diciembre
-DETALLE13|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE13|Clarin
-NOTICIA14|Emanuel Ortega pasó su primera Navidad soltero después de seis años y uno de sus hermanos lo...
-DETALLE14|Martín Ortega mostró en Instagram cómo celebró el músico la Nochebuena a dos meses de su escandalosa separación de Julieta Prandi
-FUENTE14|La Nacion
-NOTICIA15|Torneo Apertura 2027: cuándo debutan River y Boca y fechas de los Superclásicos
-DETALLE15|El Millonario y el xeneize ya conocen el periplo de la primera parte del año; estrenos, rivales, y las jornadas en las que se verán las caras
+NOTICIA12|“Las puertas sí se abren”: tiene 25 años, no heredó un campo, pero se hizo productor y lider...
+DETALLE12|Francisco Flores Iglesias es tucumano y produce maíz y sorgo en campos alquilados; desde marzo preside el Ateneo CRA y busca transmitirles a otros jóvenes que no es necesario tener tierras propias para dedicarse a la actividad agropecuaria
+FUENTE12|La Nacion
+NOTICIA13|La Premier League no para: Aston Villa le ganó a Leeds con un gol en contra que va a quedar ...
+DETALLE13|El conjunto de Birmingham ganó sin problemas en el primer partido del fútbol inglés del tradicional Boxing Day
+FUENTE13|La Nacion
+NOTICIA14|Científicos descubren que los fármacos GLP-1 podrían reducir infartos en adultos con esteato...
+DETALLE14|La universidad de Penn State analizó a más de 440.000 adultos con hígado graso y sobrepeso: 28% menos eventos graves al año, sin probar causa y efecto.
+FUENTE14|Clarin
+NOTICIA15|El lado más desconocido de Jürgen Klopp: las búsquedas en internet por sus dientes y las mil...
+DETALLE15|El entrenador de Alemania dio detalles de su vida en el podcast futbolero de uno de sus mejores amigos
 FUENTE15|La Nacion
-NOTICIA16|El registro perdido de Spitsbergen pone en duda la presencia del megalodón en latitudes polares
-DETALLE16|La especie alcanzó hasta 24 metros de longitud y pudo conservar calor corporal por su tamaño, pero la mayoría de sus restos conocidos procede de regiones tropicales y de mares más al norte
-FUENTE16|Infobae Mundo
-NOTICIA17|Lautaro Martínez es el futbolista mejor pago de la Serie A
-DETALLE17|El delantero de Inter encabeza la nómina de salarios, según un informe publicado por La Gazzetta dello Sport; es el único argentino entre los 20 más afortunados
-FUENTE17|La Nacion
-NOTICIA18|La transición energética pierde consenso en un mundo en guerra
-DETALLE18|La última cumbre climática terminó sin una declaración política general, algo que no ocurría desde 2009.La seguridad energética, los intereses de los países productores y las necesidades de las economías emergentes condicionan el futuro de los combustibles fósiles.
-FUENTE18|Clarin
-NOTICIA19|Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería
-DETALLE19|En Caleta Olivia, Santa Cruz, una familia logró adaptar el cultivo de azafrán a las condiciones climáticas de la región; en tres años pasó de 40 a 900 flores
+NOTICIA16|J.K. Rowling defendió la nueva serie de Harry Potter tras las primeras críticas: "Esta vez l...
+DETALLE16|La escritora celebró el lanzamiento de la nueva adaptación en HBO y elogió con entusiasmo el desempeño del flamante elenco infantil.Su respaldo a la producción llega en medio de reseñas divididas de la prensa británica y tensiones históricas con los antiguos protagonistas de la saga cinematográfica.
+FUENTE16|Clarin
+NOTICIA17|Quiniela de Córdoba: resultado del sorteo de la Matutina de hoy, sábado 26 de diciembre
+DETALLE17|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE17|Clarin
+NOTICIA18|Emanuel Ortega pasó su primera Navidad soltero después de seis años y uno de sus hermanos lo...
+DETALLE18|Martín Ortega mostró en Instagram cómo celebró el músico la Nochebuena a dos meses de su escandalosa separación de Julieta Prandi
+FUENTE18|La Nacion
+NOTICIA19|Torneo Apertura 2027: cuándo debutan River y Boca y fechas de los Superclásicos
+DETALLE19|El Millonario y el xeneize ya conocen el periplo de la primera parte del año; estrenos, rivales, y las jornadas en las que se verán las caras
 FUENTE19|La Nacion
-NOTICIA20|Una bodega argentina de alta gama pasa a manos de los chilenos de Concha y Toro
-DETALLE20|A través de Trivento, el grupo trasandino sumó un establecimiento de vinos premium en el Valle de Uco con la mira en las exportaciones.
-FUENTE20|Clarin
+NOTICIA20|El registro perdido de Spitsbergen pone en duda la presencia del megalodón en latitudes polares
+DETALLE20|La especie alcanzó hasta 24 metros de longitud y pudo conservar calor corporal por su tamaño, pero la mayoría de sus restos conocidos procede de regiones tropicales y de mares más al norte
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
