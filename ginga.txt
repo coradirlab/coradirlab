@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|23.3 C - Parcialmente nublado - Viento 19.5 km/h NE
-ACTUALIZADO|2026-12-26 19:01:15
+CLIMA|23.1 C - Nublado - Viento 17.4 km/h NE
+ACTUALIZADO|2026-12-26 19:15:02
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Agenda de TV y streaming del domingo: Chelsea, United y Arsenal en la Premier, Liga Nacional...
-DETALLE1|La actividad deportiva en el cierre del fin de semana, disponible a través de las pantallas
-FUENTE1|La Nacion
-NOTICIA2|Los diez protagonistas inesperados que marcaron el mundo en 2026
-DETALLE2|Jubilados, asesores, analistas, pilotos o dirigentes que cultivaban el perfil bajo saltaron a la fama y modelaron a su modo el devenir de 2026
+NOTICIA1|El apoyo de los famosos a Jimena Barón tras su trasplante de riñón: los mensajes de cariño y...
+DETALLE1|La actriz fue intervenida en la Fundación Favaloro. De Nico Vázquez a Yanina Latorre, decenas de celebridades le hicieron llegar su afecto en redes.
+FUENTE1|Clarin
+NOTICIA2|La triste Navidad de Mauricio Pochettino en Manchester United: “No bebí ni almorcé”
+DETALLE2|El DT argentino soporta la presión de tener que sacar del último puesto al club más popular de Inglaterra; este domingo, Nottingham Forest
 FUENTE2|La Nacion
-NOTICIA3|El ejército israelí asegura haber matado al jefe de Hezbollah en un ataque en el centro de L...
-DETALLE3|Se trata de Bilal Abu Issa identificado como jefe del Estado Mayor en un ataque aéreo
-FUENTE3|La Nacion
-NOTICIA4|El descargo de la psiquiatra de Diego Maradona tras el fallo: “Es totalmente injusto”
-DETALLE4|Agustina Cosachov dijo que espera “de corazón” que la condena “se revierta”; cómo sigue el proceso judicial hasta que la sentencia quede firme
+NOTICIA3|La Fiesta de los Malos
+DETALLE3|Una vez más, el Club de los Malos celebró el final de otro año exitoso. Generación tras generación, dedicados a devastar el alma de la sociedad y triturar sus sueños.
+FUENTE3|Clarin
+NOTICIA4|Milei y la silla vacía del peronismo
+DETALLE4|Consciente de que la economía no le alcanza, el Presidente toma riesgos para rearmar su base electoral; la oposición se empantana entre internas irresueltas, exceso de confianza e incapacidad de ofrecer futuro
 FUENTE4|La Nacion
-NOTICIA5|El Ejército de Israel lanzó un ataque contra el jefe de Estado Mayor del grupo terrorista He...
-DETALLE5|El bombardeo estuvo dirigido a Bilal Abu Isa, quien se encontraba en un apartamento que utilizaba como escondite en la zona de Monte Líbano
-FUENTE5|Infobae Mundo
-NOTICIA6|La triste Navidad de Mauricio Pochettino en Manchester United: “No bebí ni almorcé”
-DETALLE6|El DT argentino soporta la presión de tener que sacar del último puesto al club más popular de Inglaterra; este domingo, Nottingham Forest
+NOTICIA5|¿Escasez de mano de obra por el boom de Vaca Muerta?
+DETALLE5|¿Qué cabe esperar? Quiebras, no; entrenamiento, migración y nuevas carreras universitarias
+FUENTE5|La Nacion
+NOTICIA6|Tony Robbins, referente del desarrollo personal, sobre la tendencia a enfocarse en los probl...
+DETALLE6|El conferencista analizó cómo el ego y la atención centrada en uno mismo impactan en la salud emocional; propuso la gratitud como herramienta inmediata
 FUENTE6|La Nacion
-NOTICIA7|Dos mellizos de 9 años fueron entregados a la policía por su abuela, que los reconoció en la...
-DETALLE7|Los niños habrían participado del asalto a una automovilista en Lanús
+NOTICIA7|Agenda de TV y streaming del domingo: Chelsea, United y Arsenal en la Premier, Liga Nacional...
+DETALLE7|La actividad deportiva en el cierre del fin de semana, disponible a través de las pantallas
 FUENTE7|La Nacion
-NOTICIA8|“Imparable”: preocupa en Reconquista el crecimiento del río Paraná, refuerzan defensas y pid...
-DETALLE8|En el puerto de esa ciudad de Santa Fe el agua trepó los 6,20 metros; se estima que seguirá subiendo hasta fines del primer trimestre de 2027
+NOTICIA8|Los diez protagonistas inesperados que marcaron el mundo en 2026
+DETALLE8|Jubilados, asesores, analistas, pilotos o dirigentes que cultivaban el perfil bajo saltaron a la fama y modelaron a su modo el devenir de 2026
 FUENTE8|La Nacion
-NOTICIA9|Elecciones 2027: cuáles son las cuatro provincias que entrañan un dilema para La Libertad Av...
-DETALLE9|En Salta, Mendoza, Capital Federal y Santa Fe hay gobernadores aliados, pero alianzas complejas; Karina Milei debe definir si apuesta o no por candidatos propios en los próximos comicios
+NOTICIA9|El ejército israelí asegura haber matado al jefe de Hezbollah en un ataque en el centro de L...
+DETALLE9|Se trata de Bilal Abu Issa identificado como jefe del Estado Mayor en un ataque aéreo
 FUENTE9|La Nacion
-NOTICIA10|Un especialista en inversiones ratifica los riesgos de “poner todos los huevos en la misma c...
-DETALLE10|Cristian Coloca analizó en diálogo con LA NACION la diferencia entre resguardar capital y hacerlo crecer; advirtió sobre los riesgos de caer en promesas de rentabilidad irreal
+NOTICIA10|El descargo de la psiquiatra de Diego Maradona tras el fallo: “Es totalmente injusto”
+DETALLE10|Agustina Cosachov dijo que espera “de corazón” que la condena “se revierta”; cómo sigue el proceso judicial hasta que la sentencia quede firme
 FUENTE10|La Nacion
-NOTICIA11|El estrés crónico y sus efectos en el cuerpo: por qué cuesta reconocerlo, según un especialista
-DETALLE11|Mario Boskis advirtió en LN+ sobre el impacto del estrés sostenido en el organismo, explicó cómo afecta al corazón y señaló que puede duplicar el riesgo de infarto
-FUENTE11|La Nacion
-NOTICIA12|Eisenkot denunció una campaña de desinformación en contra de su gobierno: “Son mentiras dest...
-DETALLE12|“Se trata de una amenaza directa e inmediata a la estabilidad de nuestra sociedad”, afirmó el primer ministro israelí, en medio de las crecientes protestas en contra de su administración
+NOTICIA11|Alerta por inundaciones, cortes de luz y destrozos tras un feroz temporal en Tucumán, Santia...
+DETALLE11|Las intensas precipitaciones provocaron el desborde de cauces y anegamientos en San Miguel de Tucumán y Banda del Río Salí.En Santiago del Estero se reforzó la vigilancia sobre el río Dulce, mientras que en Córdoba hubo caída de granizo y ráfagas de hasta 125 km/h.
+FUENTE11|Clarin
+NOTICIA12|El Ejército de Israel lanzó un ataque contra el jefe de Estado Mayor del grupo terrorista He...
+DETALLE12|El bombardeo estuvo dirigido a Bilal Abu Isa, quien se encontraba en un apartamento que utilizaba como escondite en la zona de Monte Líbano
 FUENTE12|Infobae Mundo
-NOTICIA13|Alexis Mac Allister en modo goleador: otro tanto del crack de selección que no sabe si segui...
-DETALLE13|El volante abrió el marcador en el 1-1 entre los Reds y Hull City; pese que el club anunció hace tiempo que lo dejará, hay negociaciones
-FUENTE13|La Nacion
-NOTICIA14|Uma Thurman prueba la oferta gastronómica de Punta del Este
-DETALLE14|La actriz fue vista en un restaurante de José Ignacio
-FUENTE14|La Nacion
-NOTICIA15|Un buque de guerra, aviones militares y desvíos de vuelos a Miami: los movimientos que alime...
-DETALLE15|El Pentágono no explicó el envío de al menos 16 aviones a Florida ni la presencia del navío frente a la isla; crecen las especulaciones sobre una posible acción militar de Washington en la isla
+NOTICIA13|Quiniela de la Provincia: resultado del sorteo de la Vespertina de hoy, sábado 26 de diciembre
+DETALLE13|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
+FUENTE13|Clarin
+NOTICIA14|Quiniela de Córdoba: resultado del sorteo de la Vespertina de hoy, sábado 26 de diciembre
+DETALLE14|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE14|Clarin
+NOTICIA15|Dos mellizos de 9 años fueron entregados a la policía por su abuela, que los reconoció en la...
+DETALLE15|Los niños habrían participado del asalto a una automovilista en Lanús
 FUENTE15|La Nacion
-NOTICIA16|El increíble gol en contra en el fútbol inglés: de un insólito error del arquero a un bloope...
-DETALLE16|La desafortunada secuencia protagonizada por dos futbolistas de Cambridge United abrió el marcador en la derrota por 2-0 ante Notts County, por la tercera división de Inglaterra
-FUENTE16|La Nacion
-NOTICIA17|“Milagro de Navidad”: el frágil acuerdo sellado por la oposición para presentarse unida y de...
-DETALLE17|La centroizquierda podría imponerse en las elecciones de 2027, según los sondeos, pero la pulseada entre sus dos principales figuras y las diferencias sobre el envío de armas a Ucrania ponen en riesgo la alianza
-FUENTE17|La Nacion
-NOTICIA18|Australian Open 2027: cuándo empieza el primer Grand Slam del año
-DETALLE18|La cita de Melbourne Park es la más destacada de la primera parte de la temporada; 128 tenistas por cuadro de singles, intentarán ir por el título
-FUENTE18|La Nacion
-NOTICIA19|Netanyahu participó de forma virtual en las protestas contra el gobierno de Eisenkot en Isra...
-DETALLE19|El ex primer ministro se dirigió por transmisión remota a miles de manifestantes en Tel Aviv, acusó al gobierno de suprimir la protesta y prometió continuar la lucha sin violencia
-FUENTE19|Infobae Mundo
-NOTICIA20|Cazas polacos interceptan un avión de reconocimiento ruso en una nueva provocación a un miem...
-DETALLE20|La maniobra involucró a una nave de la era soviética utilizada para misiones de inteligencia y vigilancia; el incidente se encadena con otros registrados esta semana también en Polonia y en Finlandia
+NOTICIA16|La ilusión del 31
+DETALLE16|¿Y si esta vez el pasaje del calendario trae algo más que un simple cambio de número?
+FUENTE16|Clarin
+NOTICIA17|Conflicto por un lugar sagrado en Israel: atacaron con gas pimienta al rabino del Muro de lo...
+DETALLE17|El hecho sucedió el viernes por la noche cuando el rabino y su familia volvían a su casa desde el Muro.El primer ministro israelí, Gadi Eisenkot, dijo que se trata de incidente serio y que actuarán con firmeza.
+FUENTE17|Clarin
+NOTICIA18|El presidente de Cuba asegura que no habrá "rendición, ni sorpresas" tras las amenazas de Do...
+DETALLE18|Miguel Díaz-Canel aseguró que el país está preparado ante el "peligro latente de agresión".El embajador de EE.UU. ante la ONU dijo que "el gobierno cubano se tambalea".
+FUENTE18|Clarin
+NOTICIA19|“Imparable”: preocupa en Reconquista el crecimiento del río Paraná, refuerzan defensas y pid...
+DETALLE19|En el puerto de esa ciudad de Santa Fe el agua trepó los 6,20 metros; se estima que seguirá subiendo hasta fines del primer trimestre de 2027
+FUENTE19|La Nacion
+NOTICIA20|Elecciones 2027: cuáles son las cuatro provincias que entrañan un dilema para La Libertad Av...
+DETALLE20|En Salta, Mendoza, Capital Federal y Santa Fe hay gobernadores aliados, pero alianzas complejas; Karina Milei debe definir si apuesta o no por candidatos propios en los próximos comicios
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
