@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|22.4 C - Nublado - Viento 28.4 km/h SO
-ACTUALIZADO|2026-12-26 12:01:14
+CLIMA|22.5 C - Nublado - Viento 26.8 km/h SO
+ACTUALIZADO|2026-12-26 12:31:21
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Internaron a Jimena Barón en la Clínica Favaloro
-DETALLE1|Según pudo saber LA NACION, la actriz de 39 años se encuentra en el centro de salud porteño
+NOTICIA1|La película protagonizada por Brad Pitt que dura dos horas y media y es furor en Netflix en ...
+DETALLE1|Las nuevas desventuras de Cliff Booth desembarcó en el gigante del streaming el 23 de diciembre y ya es una de las más vistas por los suscriptores
 FUENTE1|La Nacion
-NOTICIA2|¿Está Europa al borde de una guerra abierta con Rusia? El regalo de Navidad de Putin que ref...
-DETALLE2|Los episodios recientes en Finlandia y Serbia y las dudas sobre la reacción de Trump reavivaron los temores a una escalada del Kremlin más allá de Ucrania durante 2027
+NOTICIA2|Caputo se convirtió en el ministro de Economía que más duró en el cargo en 20 años
+DETALLE2|Con 1113 días de gestión, integra el reducido grupo de cinco funcionarios del área que superaron los 1000 días desde el regreso de la democracia; el respaldo de Milei, las diferencias con su paso por el macrismo y las dos caras del programa económico
 FUENTE2|La Nacion
-NOTICIA3|La Premier League no para: Aston Villa le ganó a Leeds con un gol en contra que va a quedar ...
-DETALLE3|El conjunto de Birmingham ganó sin problemas en el primer partido del fútbol inglés del tradicional Boxing Day
+NOTICIA3|Internaron a Jimena Barón en la Clínica Favaloro
+DETALLE3|Según pudo saber LA NACION, la actriz de 39 años se encuentra en el centro de salud porteño
 FUENTE3|La Nacion
-NOTICIA4|Tiene 25 años, no heredó un campo, pero se hizo productor y lidera a 1200 jóvenes
-DETALLE4|Francisco Flores Iglesias es tucumano y produce maíz y sorgo en campos alquilados; desde marzo preside el Ateneo CRA y busca transmitirles a otros jóvenes que no es necesario tener tierras propias para dedicarse a la actividad agropecuaria
+NOTICIA4|El desgarrador adiós de Scott Eastwood a su padre: la foto de su infancia con Clint que conm...
+DETALLE4|El actor, que siguió los pasos de su padre en Hollywood, agradeció las muestras de cariño recibidas en los últimos días; la fotografía que compartió
 FUENTE4|La Nacion
-NOTICIA5|La película protagonizada por Brad Pitt que dura dos horas y media y ya es furor en Netflix ...
-DETALLE5|Las nuevas desventuras de Cliff Booth desembarcó en el gigante del streaming el 23 de diciembre y ya es una de las más vistas por los suscriptores
-FUENTE5|La Nacion
-NOTICIA6|El lado más desconocido de Jürgen Klopp: las búsquedas en internet por sus dientes y las mil...
-DETALLE6|El entrenador de Alemania dio detalles de su vida en el podcast futbolero de uno de sus mejores amigos
+NOTICIA5|Ameland, la isla neerlandesa de playas y dunas dentro del mar de Frisia
+DETALLE5|Con cuatro pueblos, 27 kilómetros de costa y acceso en ferry desde Holwerd, el territorio forma parte del área protegida del mar de Frisia
+FUENTE5|Infobae Mundo
+NOTICIA6|RIGI: en 2026 se aprobaron 32 proyectos por una inversión total de US$131.467 millones
+DETALLE6|El Gobierno le dio el visto bueno a estas iniciativas, pero 25 esperan ingresar al régimen antes de que cierre el plazo de adhesión a mediados de 2027
 FUENTE6|La Nacion
-NOTICIA7|Emanuel Ortega pasó su primera Navidad soltero después de seis años y uno de sus hermanos lo...
-DETALLE7|Martín Ortega mostró en Instagram cómo celebró el músico la Nochebuena a dos meses de su escandalosa separación de Julieta Prandi
+NOTICIA7|“Las puertas sí se abren”: tiene 25 años, no heredó un campo, pero se hizo productor y lider...
+DETALLE7|Francisco Flores Iglesias es tucumano y produce maíz y sorgo en campos alquilados; desde marzo preside el Ateneo CRA y busca transmitirles a otros jóvenes que no es necesario tener tierras propias para dedicarse a la actividad agropecuaria
 FUENTE7|La Nacion
-NOTICIA8|Torneo Apertura 2027: cuándo debutan River y Boca y fechas de los Superclásicos
-DETALLE8|El Millonario y el xeneize ya conocen el periplo de la primera parte del año; estrenos, rivales, y las jornadas en las que se verán las caras
+NOTICIA8|¿Está Europa al borde de una guerra abierta con Rusia? El regalo de Navidad de Putin que ref...
+DETALLE8|Los episodios recientes en Finlandia y Serbia y las dudas sobre la reacción de Trump reavivaron los temores a una escalada del Kremlin más allá de Ucrania durante 2027
 FUENTE8|La Nacion
-NOTICIA9|El registro perdido de Spitsbergen pone en duda la presencia del megalodón en latitudes polares
-DETALLE9|La especie alcanzó hasta 24 metros de longitud y pudo conservar calor corporal por su tamaño, pero la mayoría de sus restos conocidos procede de regiones tropicales y de mares más al norte
-FUENTE9|Infobae Mundo
-NOTICIA10|Lautaro Martínez es el futbolista mejor pago de la Serie A
-DETALLE10|El delantero de Inter encabeza la nómina de salarios, según un informe publicado por La Gazzetta dello Sport; es el único argentino entre los 20 más afortunados
-FUENTE10|La Nacion
-NOTICIA11|Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería
-DETALLE11|En Caleta Olivia, Santa Cruz, una familia logró adaptar el cultivo de azafrán a las condiciones climáticas de la región; en tres años pasó de 40 a 900 flores
+NOTICIA9|La Premier League no para: Aston Villa le ganó a Leeds con un gol en contra que va a quedar ...
+DETALLE9|El conjunto de Birmingham ganó sin problemas en el primer partido del fútbol inglés del tradicional Boxing Day
+FUENTE9|La Nacion
+NOTICIA10|Científicos descubren que los fármacos GLP-1 podrían reducir infartos en adultos con esteato...
+DETALLE10|La universidad de Penn State analizó a más de 440.000 adultos con hígado graso y sobrepeso: 28% menos eventos graves al año, sin probar causa y efecto.
+FUENTE10|Clarin
+NOTICIA11|El lado más desconocido de Jürgen Klopp: las búsquedas en internet por sus dientes y las mil...
+DETALLE11|El entrenador de Alemania dio detalles de su vida en el podcast futbolero de uno de sus mejores amigos
 FUENTE11|La Nacion
-NOTICIA12|Tiempo de contrastes en el agro: más producción, rentabilidad ajustada y actividades que no ...
-DETALLE12|La agroindustria no está en crisis, pero los récords de producción y de exportación no llega a todos los segmentos
-FUENTE12|La Nacion
-NOTICIA13|Zelensky acusó a Putin de sabotear la diplomacia con un nuevo ataque masivo sobre Kiev al te...
-DETALLE13|El presidente ucraniano denunció que Rusia lanzó misiles y drones contra infraestructura energética e hídrica menos de una hora después del fin del cese del fuego, dejando 3.000 edificios sin calefacción
-FUENTE13|Infobae Mundo
-NOTICIA14|Irak prometió responder “con mano de hierro” tras las amenazas de un grupo proiraní contra l...
-DETALLE14|Kataeb Hezbollah había advertido a los residentes que se alejen de la sede diplomática estadounidense e instó a los depositantes de un banco vinculado al primer ministro iraquí a retirar sus fondos en 72 horas
-FUENTE14|Infobae Mundo
-NOTICIA15|El atraso de la cosecha del trigo demora la implantación de soja de segunda
-DETALLE15|Las temperaturas promedio de la primavera fueron las más bajas de los últimos 50 años
+NOTICIA12|J.K. Rowling defendió la nueva serie de Harry Potter tras las primeras críticas: "Esta vez l...
+DETALLE12|La escritora celebró el lanzamiento de la nueva adaptación en HBO y elogió con entusiasmo el desempeño del flamante elenco infantil.Su respaldo a la producción llega en medio de reseñas divididas de la prensa británica y tensiones históricas con los antiguos protagonistas de la saga cinematográfica.
+FUENTE12|Clarin
+NOTICIA13|Quiniela de Córdoba: resultado del sorteo de la Matutina de hoy, sábado 26 de diciembre
+DETALLE13|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE13|Clarin
+NOTICIA14|Emanuel Ortega pasó su primera Navidad soltero después de seis años y uno de sus hermanos lo...
+DETALLE14|Martín Ortega mostró en Instagram cómo celebró el músico la Nochebuena a dos meses de su escandalosa separación de Julieta Prandi
+FUENTE14|La Nacion
+NOTICIA15|Torneo Apertura 2027: cuándo debutan River y Boca y fechas de los Superclásicos
+DETALLE15|El Millonario y el xeneize ya conocen el periplo de la primera parte del año; estrenos, rivales, y las jornadas en las que se verán las caras
 FUENTE15|La Nacion
-NOTICIA16|El esqueleto más completo de un Triceratops gigante confirma que eran una amenaza real para ...
-DETALLE16|Un equipo internacional liderado desde Milán y Baviera recurrió a escaneo 3D y análisis microscópico de tejido óseo para reconstruir al espécimen con mayor precisión que cualquier otro estudio previo sobre la especie
+NOTICIA16|El registro perdido de Spitsbergen pone en duda la presencia del megalodón en latitudes polares
+DETALLE16|La especie alcanzó hasta 24 metros de longitud y pudo conservar calor corporal por su tamaño, pero la mayoría de sus restos conocidos procede de regiones tropicales y de mares más al norte
 FUENTE16|Infobae Mundo
-NOTICIA17|Quiniela de la Provincia: resultado del sorteo de la Matutina de hoy, sábado 26 de diciembre
-DETALLE17|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
-FUENTE17|Clarin
-NOTICIA18|Alerta naranja y amarilla por tormentas para este sábado 26 de diciembre: las provincias afe...
-DETALLE18|El Servicio Meteorológico Nacional prevé tormentas de fuertes a severas en el norte y el Litoral; en qué horario rige cada aviso y hasta cuándo sigue en el AMBA
-FUENTE18|La Nacion
-NOTICIA19|Una joven de 15 años desapareció en Colorado en 1970, 56 años después arrestaron a un hombre...
-DETALLE19|Marilee Ruth Burt desapareció al volver de un partido escolar en Littleton. Qué halló el ADN y por qué arrestaron a William Paul Lewis.
-FUENTE19|Clarin
-NOTICIA20|Argentina vuelve a apostar por el cobre tras tres décadas de promesas
-DETALLE20|BHP y Lundin aprobaron una inversión de US$ 8.700 millones en San Juan y Glencore reactivará Alumbrera en 2027.Las promesas mineras de los años 90 y qué cambió para que la Argentina vuelva a apostar por el cobre.
+NOTICIA17|Lautaro Martínez es el futbolista mejor pago de la Serie A
+DETALLE17|El delantero de Inter encabeza la nómina de salarios, según un informe publicado por La Gazzetta dello Sport; es el único argentino entre los 20 más afortunados
+FUENTE17|La Nacion
+NOTICIA18|La transición energética pierde consenso en un mundo en guerra
+DETALLE18|La última cumbre climática terminó sin una declaración política general, algo que no ocurría desde 2009.La seguridad energética, los intereses de los países productores y las necesidades de las economías emergentes condicionan el futuro de los combustibles fósiles.
+FUENTE18|Clarin
+NOTICIA19|Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería
+DETALLE19|En Caleta Olivia, Santa Cruz, una familia logró adaptar el cultivo de azafrán a las condiciones climáticas de la región; en tres años pasó de 40 a 900 flores
+FUENTE19|La Nacion
+NOTICIA20|Una bodega argentina de alta gama pasa a manos de los chilenos de Concha y Toro
+DETALLE20|A través de Trivento, el grupo trasandino sumó un establecimiento de vinos premium en el Valle de Uco con la mira en las exportaciones.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
