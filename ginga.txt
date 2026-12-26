@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.3 C - Mayormente despejado - Viento 33 km/h O
-ACTUALIZADO|2026-12-26 03:22:23
+CLIMA|16 C - Mayormente despejado - Viento 31.1 km/h O
+ACTUALIZADO|2026-12-26 04:01:22
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Rusia atacó Ucrania con misiles balísticos tras el fin de la tregua navideña: al menos un mu...
-DETALLE1|El alcalde de Kiev, Vitali Klitschko, alertó sobre una ofensiva con misiles balísticos y pidió a los habitantes buscar refugio, tras dos detonaciones constatadas por periodistas de AFP en la capital ucraniana
-FUENTE1|Infobae Mundo
-NOTICIA2|Pilar Sordo reivindica el valor de atravesar situaciones incómodas: “Es necesario para poder...
-DETALLE2|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
+NOTICIA1|Joaquín Navajas: “Los algoritmos te muestran versiones más extremas de vos mismo”
+DETALLE1|El neurocientífico y próximo rector de la Universidad Torcuato Di Tella analiza los mecanismos que alimentan la polarización, los desafíos de la educación universitaria frente a la IA y el futuro laboral de las nuevas generaciones
+FUENTE1|La Nacion
+NOTICIA2|El Banco Central lanza una moneda conmemorativa de las Cataratas del Iguazú: cuánto cuesta y...
+DETALLE2|La pieza está acuñada en plata 925 y tiene un valor facial de $25; combina color y relieve para representar el paisaje natural
 FUENTE2|La Nacion
-NOTICIA3|Campeona enamorada. Mia Cambiaso posó con su novio, el también polista Tomás Panelo, antes d...
-DETALLE3|En un duelo familiar histórico, ganó el Abierto de Polo Femenino con La Dolfina Thai Polo al imponerse 17-8 a La Dolfina II, con su hermana Myla
-FUENTE3|La Nacion
-NOTICIA4|J.K. Rowling opinó sobre la nueva serie de Harry Potter que se estrenó en HBO Max: “Esta vez...
-DETALLE4|La escritora británica y best seller global se refirió al lanzamiento de la nueva pieza audiovisual a través de varios posteos en la red social X
+NOTICIA3|Rusia atacó Ucrania con misiles balísticos tras el fin de la tregua navideña: al menos un mu...
+DETALLE3|El alcalde de Kiev, Vitali Klitschko, alertó sobre una ofensiva con misiles balísticos y pidió a los habitantes buscar refugio, tras dos detonaciones constatadas por periodistas de AFP en la capital ucraniana
+FUENTE3|Infobae Mundo
+NOTICIA4|Pilar Sordo reivindica el valor de atravesar situaciones incómodas: “Es necesario para poder...
+DETALLE4|La psicóloga chilena analizó el impacto del diálogo interno en la salud mental; reflexionó sobre el duelo y la necesidad de habitar el presente con conciencia de la finitud
 FUENTE4|La Nacion
-NOTICIA5|El Ejército de Israel destruyó cinco túneles con puestos de mando de Hezbollah en el sur de ...
-DETALLE5|Las Fuerzas de Defensa israelíes reportaron la localización de “numerosas posiciones de combate, campos minados, motocicletas y decenas de cargas explosivas, minas, granadas y lanzagranadas RPG” en la zona de Wadi Zabkin, Tiro
-FUENTE5|Infobae Mundo
-NOTICIA6|Sus vecinos se quejaban por el olor de las vacas y una familia encontró la manera de convert...
-DETALLE6|Mediante la instalación de un digestor anaeróbico, logró generar electricidad para consumo propio y venta.
-FUENTE6|Clarin
-NOTICIA7|Jesús Carrasco recomienda una novela sobre la España vaciada: "Tan dura como tierna, tan hum...
-DETALLE7|El autor de Intemperie destacó la primera obra de Jorge Begega, una historia sobre la familia, las decisiones difíciles y la vida en los pueblos de España.
-FUENTE7|Clarin
-NOTICIA8|Abandonaron a 20 cachorros junto a un contenedor de basura en California: ahora buscan famil...
-DETALLE8|Un operativo de rescate en California puso en marcha un trabajo contrarreloj para atender a un grupo de animales que necesitaba asistencia.
+NOTICIA5|Campeona enamorada. Mia Cambiaso posó con su novio, el también polista Tomás Panelo, antes d...
+DETALLE5|En un duelo familiar histórico, ganó el Abierto de Polo Femenino con La Dolfina Thai Polo al imponerse 17-8 a La Dolfina II, con su hermana Myla
+FUENTE5|La Nacion
+NOTICIA6|J.K. Rowling opinó sobre la nueva serie de Harry Potter que se estrenó en HBO Max: “Esta vez...
+DETALLE6|La escritora británica y best seller global se refirió al lanzamiento de la nueva pieza audiovisual a través de varios posteos en la red social X
+FUENTE6|La Nacion
+NOTICIA7|El Ejército de Israel destruyó cinco túneles con puestos de mando de Hezbollah en el sur de ...
+DETALLE7|Las Fuerzas de Defensa israelíes reportaron la localización de “numerosas posiciones de combate, campos minados, motocicletas y decenas de cargas explosivas, minas, granadas y lanzagranadas RPG” en la zona de Wadi Zabkin, Tiro
+FUENTE7|Infobae Mundo
+NOTICIA8|Sus vecinos se quejaban por el olor de las vacas y una familia encontró la manera de convert...
+DETALLE8|Mediante la instalación de un digestor anaeróbico, logró generar electricidad para consumo propio y venta.
 FUENTE8|Clarin
-NOTICIA9|Tragedia en Brasil: al menos 14 muertos y ocho heridos tras un voraz incendio en un geriátri...
-DETALLE9|Ocurrió en el hogar de ancianos Lirio do Campo, ubicado en la localidad del estado de Santa Catarina, durante la tarde de este jueves navideño. Las autoridades locales confirmaron además que ocho personas fueron rescatadas con vida. El lugar quedó totalmente devastado.
+NOTICIA9|Jesús Carrasco recomienda una novela sobre la España vaciada: "Tan dura como tierna, tan hum...
+DETALLE9|El autor de Intemperie destacó la primera obra de Jorge Begega, una historia sobre la familia, las decisiones difíciles y la vida en los pueblos de España.
 FUENTE9|Clarin
-NOTICIA10|Conrado Estol, neurólogo, advierte cuándo la ansiedad requiere atención
-DETALLE10|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
-FUENTE10|La Nacion
-NOTICIA11|Gabriel Rolón y el instante en que se cruzan el pasado, los deseos y los temores: por qué es...
-DETALLE11|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
-FUENTE11|La Nacion
-NOTICIA12|La psicología dice que las personas que crecieron en los años 60 y 70 nunca hablaron de resi...
-DETALLE12|Las personas que crecieron en los años 60 y 70 no lo llamaban resiliencia: aprendieron a salir adelante porque no tenían otra opción.
-FUENTE12|Clarin
-NOTICIA13|Detuvieron a un efectivo bonaerense en disponibilidad que vendía armas a delincuentes e inte...
-DETALLE13|Es la segunda vez que resulta arrestado en esta misma investigación; en la anterior le habían dictado la falta de mérito
+NOTICIA10|Abandonaron a 20 cachorros junto a un contenedor de basura en California: ahora buscan famil...
+DETALLE10|Un operativo de rescate en California puso en marcha un trabajo contrarreloj para atender a un grupo de animales que necesitaba asistencia.
+FUENTE10|Clarin
+NOTICIA11|Tragedia en Brasil: al menos 14 muertos y ocho heridos tras un voraz incendio en un geriátri...
+DETALLE11|Ocurrió en el hogar de ancianos Lirio do Campo, ubicado en la localidad del estado de Santa Catarina, durante la tarde de este jueves navideño. Las autoridades locales confirmaron además que ocho personas fueron rescatadas con vida. El lugar quedó totalmente devastado.
+FUENTE11|Clarin
+NOTICIA12|Conrado Estol, neurólogo, advierte cuándo la ansiedad requiere atención
+DETALLE12|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
+FUENTE12|La Nacion
+NOTICIA13|Gabriel Rolón y el instante en que se cruzan el pasado, los deseos y los temores: por qué es...
+DETALLE13|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
 FUENTE13|La Nacion
-NOTICIA14|Isabel Fernández explica por qué las personas inteligentes eligen con más cuidado a sus amis...
-DETALLE14|La experta en bienestar sostiene que quienes poseen una mayor capacidad intelectual suelen tener círculos sociales más reducidos.La confianza, la afinidad y la calidad de los vínculos tienen un papel fundamental en su manera de relacionarse.
+NOTICIA14|La psicología dice que las personas que crecieron en los años 60 y 70 nunca hablaron de resi...
+DETALLE14|Las personas que crecieron en los años 60 y 70 no lo llamaban resiliencia: aprendieron a salir adelante porque no tenían otra opción.
 FUENTE14|Clarin
-NOTICIA15|Adiós al ICE: la Patrulla Fronteriza confirmó que hasta septiembre apresaron a 5600 personas...
-DETALLE15|La cifra corresponde a arrestos de la Patrulla Fronteriza hasta septiembre.Representa el 4,7 % de los encuentros registrados por esa agencia en el período.
-FUENTE15|Clarin
-NOTICIA16|Cuba comenzó a prepararse para una eventual intervención militar de Estados Unidos en la isla
-DETALLE16|Según informó el diario The Wall Street Journal, el gobierno de Miguel Díaz-Canel instaló sirenas antiaéreas y lanzacohetes camuflados en la costa para detectar y repeler un ataque estadounidense
-FUENTE16|La Nacion
-NOTICIA17|El dictador norcoreano Kim Jong-un inauguró un complejo de esquí “revolucionario” cerca de l...
-DETALLE17|Las imágenes difundidas por el régimen mostraron al líder de Corea del Norte acompañado por su esposa, su hija adolescente y posible sucesora, y altos dirigentes del Ejército
-FUENTE17|Infobae Mundo
-NOTICIA18|Nicole Buck, adiestradora experta: "Los huskies siberianos no fueron criados para ser perros...
-DETALLE18|Con su mirada celeste y su aire de lobo, el husky conquista a primera vista. Pero convivir con él exige conocer una historia que explica muchas de sus actitudes.
-FUENTE18|Clarin
-NOTICIA19|Cómo proteger las plantas más vulnerables de los caracoles y babosas
-DETALLE19|Pequeñas señales, como hojas mordisqueadas o rastros brillantes, pueden revelar una actividad que suele pasar inadvertida durante el día
-FUENTE19|La Nacion
-NOTICIA20|La planta que atrae colibríes, tiene flores rojas espectaculares y también se usa en gastron...
-DETALLE20|Suma color, aroma cítrico y atrae colibríes y abejas, además de ofrecer hojas y flores que se pueden aprovechar en infusiones y almíbares caseros
-FUENTE20|La Nacion
+NOTICIA15|Detuvieron a un efectivo bonaerense en disponibilidad que vendía armas a delincuentes e inte...
+DETALLE15|Es la segunda vez que resulta arrestado en esta misma investigación; en la anterior le habían dictado la falta de mérito
+FUENTE15|La Nacion
+NOTICIA16|Isabel Fernández explica por qué las personas inteligentes eligen con más cuidado a sus amis...
+DETALLE16|La experta en bienestar sostiene que quienes poseen una mayor capacidad intelectual suelen tener círculos sociales más reducidos.La confianza, la afinidad y la calidad de los vínculos tienen un papel fundamental en su manera de relacionarse.
+FUENTE16|Clarin
+NOTICIA17|Adiós al ICE: la Patrulla Fronteriza confirmó que hasta septiembre apresaron a 5600 personas...
+DETALLE17|La cifra corresponde a arrestos de la Patrulla Fronteriza hasta septiembre.Representa el 4,7 % de los encuentros registrados por esa agencia en el período.
+FUENTE17|Clarin
+NOTICIA18|Cuba comenzó a prepararse para una eventual intervención militar de Estados Unidos en la isla
+DETALLE18|Según informó el diario The Wall Street Journal, el gobierno de Miguel Díaz-Canel instaló sirenas antiaéreas y lanzacohetes camuflados en la costa para detectar y repeler un ataque estadounidense
+FUENTE18|La Nacion
+NOTICIA19|El dictador norcoreano Kim Jong-un inauguró un complejo de esquí “revolucionario” cerca de l...
+DETALLE19|Las imágenes difundidas por el régimen mostraron al líder de Corea del Norte acompañado por su esposa, su hija adolescente y posible sucesora, y altos dirigentes del Ejército
+FUENTE19|Infobae Mundo
+NOTICIA20|Nicole Buck, adiestradora experta: "Los huskies siberianos no fueron criados para ser perros...
+DETALLE20|Con su mirada celeste y su aire de lobo, el husky conquista a primera vista. Pero convivir con él exige conocer una historia que explica muchas de sus actitudes.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
