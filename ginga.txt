@@ -1,22 +1,22 @@
 CANAL|CoradirLab TV
-CLIMA|22.2 C - Nublado - Viento 28.7 km/h SO
-ACTUALIZADO|2026-12-26 11:58:52
+CLIMA|22.4 C - Nublado - Viento 28.4 km/h SO
+ACTUALIZADO|2026-12-26 12:01:14
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|¿Está Europa al borde de una guerra abierta con Rusia? El regalo de Navidad de Putin que ref...
-DETALLE1|Los episodios recientes en Finlandia y Serbia y las dudas sobre la reacción de Trump reavivaron los temores a una escalada del Kremlin más allá de Ucrania durante 2027
+NOTICIA1|Internaron a Jimena Barón en la Clínica Favaloro
+DETALLE1|Según pudo saber LA NACION, la actriz de 39 años se encuentra en el centro de salud porteño
 FUENTE1|La Nacion
-NOTICIA2|La Premier League no para: Aston Villa le ganó a Leeds con un gol en contra que va a quedar ...
-DETALLE2|El conjunto de Birmingham ganó sin problemas en el primer partido del fútbol inglés del tradicional Boxing Day
+NOTICIA2|¿Está Europa al borde de una guerra abierta con Rusia? El regalo de Navidad de Putin que ref...
+DETALLE2|Los episodios recientes en Finlandia y Serbia y las dudas sobre la reacción de Trump reavivaron los temores a una escalada del Kremlin más allá de Ucrania durante 2027
 FUENTE2|La Nacion
-NOTICIA3|Tiene 25 años, no heredó un campo, pero se hizo productor y lidera a 1200 jóvenes
-DETALLE3|Francisco Flores Iglesias es tucumano y produce maíz y sorgo en campos alquilados; desde marzo preside el Ateneo CRA y busca transmitirles a otros jóvenes que no es necesario tener tierras propias para dedicarse a la actividad agropecuaria
+NOTICIA3|La Premier League no para: Aston Villa le ganó a Leeds con un gol en contra que va a quedar ...
+DETALLE3|El conjunto de Birmingham ganó sin problemas en el primer partido del fútbol inglés del tradicional Boxing Day
 FUENTE3|La Nacion
-NOTICIA4|La película protagonizada por Brad Pitt que dura dos horas y media y ya es furor en Netflix ...
-DETALLE4|Las nuevas desventuras de Cliff Booth desembarcó en el gigante del streaming el 23 de diciembre y ya es una de las más vistas por los suscriptores
+NOTICIA4|Tiene 25 años, no heredó un campo, pero se hizo productor y lidera a 1200 jóvenes
+DETALLE4|Francisco Flores Iglesias es tucumano y produce maíz y sorgo en campos alquilados; desde marzo preside el Ateneo CRA y busca transmitirles a otros jóvenes que no es necesario tener tierras propias para dedicarse a la actividad agropecuaria
 FUENTE4|La Nacion
-NOTICIA5|Internaron a Jimena Barón en la Clínica Favaloro
-DETALLE5|Según pudo saber LA NACION, la actriz de 39 años se encuentra en el centro de salud porteño
+NOTICIA5|La película protagonizada por Brad Pitt que dura dos horas y media y ya es furor en Netflix ...
+DETALLE5|Las nuevas desventuras de Cliff Booth desembarcó en el gigante del streaming el 23 de diciembre y ya es una de las más vistas por los suscriptores
 FUENTE5|La Nacion
 NOTICIA6|El lado más desconocido de Jürgen Klopp: las búsquedas en internet por sus dientes y las mil...
 DETALLE6|El entrenador de Alemania dio detalles de su vida en el podcast futbolero de uno de sus mejores amigos
