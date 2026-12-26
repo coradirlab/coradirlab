@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
-CLIMA|18.1 C - Parcialmente nublado - Viento 32.9 km/h O
-ACTUALIZADO|2026-12-26 00:31:01
+CLIMA|17.8 C - Parcialmente nublado - Viento 34.1 km/h O
+ACTUALIZADO|2026-12-26 01:01:13
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|El debut de Edith Hermida en Vale y los cambios en Continental y Mitre
@@ -15,14 +15,14 @@ FUENTE3|La Nacion
 NOTICIA4|El arte en los intersticios del sueño y la vigilia
 DETALLE4|Desde enero, Brenda Erdei expone su obra en la galería Moria, de San Telmo
 FUENTE4|La Nacion
-NOTICIA5|Nueva ley para delitos rurales
-DETALLE5|Resulta bienvenida la flamante norma que agrava las penas para la variada cantidad de hechos ilícitos que se siguen registrando en el campo
+NOTICIA5|Milei frente a las ventajas y riesgos de tener como rival al kirchnerismo
+DETALLE5|
 FUENTE5|La Nacion
-NOTICIA6|Milei frente a las ventajas y riesgos de tener como rival al kirchnerismo
-DETALLE6|
+NOTICIA6|Maximiliano Tomas: “Hay que escribir de espaldas al lector y al mercado”
+DETALLE6|En su nuevo ensayo, el crítico y gestor cultural argumenta que buena parte de la literatura argentina actual carece de riesgo y ambición
 FUENTE6|La Nacion
-NOTICIA7|Maximiliano Tomas: “Hay que escribir de espaldas al lector y al mercado”
-DETALLE7|En su nuevo ensayo, el crítico y gestor cultural argumenta que buena parte de la literatura argentina actual carece de riesgo y ambición
+NOTICIA7|Nueva ley para delitos rurales
+DETALLE7|Resulta bienvenida la flamante norma que agrava las penas para la variada cantidad de hechos ilícitos que se siguen registrando en el campo
 FUENTE7|La Nacion
 NOTICIA8|El robo al museo: una metáfora de los males argentinos
 DETALLE8|En la Navidad de 1980 desaparecieron 16 valiosas pinturas y siete piezas chinas del Museo Nacional de Bellas Artes; lo que siguió fue una trama de novela que no habla precisamente bien de nuestra dirigencia
@@ -36,14 +36,14 @@ FUENTE10|La Nacion
 NOTICIA11|Más discrecionalidad bonaerense
 DETALLE11|
 FUENTE11|La Nacion
-NOTICIA12|Cartas de lectores: Entrevista, tobillera electrónica, imitemos a Irlanda
+NOTICIA12|Delitos sexuales imprescriptibles: la dificultad del paso del tiempo para lograr una condena
 DETALLE12|
 FUENTE12|La Nacion
-NOTICIA13|Mala suerte del país, suerte del peronismo
-DETALLE13|Los herederos de Perón siempre encuentran excusas y relatos para eludir la autocrítica por sus gestiones
+NOTICIA13|Cartas de lectores: Entrevista, tobillera electrónica, imitemos a Irlanda
+DETALLE13|
 FUENTE13|La Nacion
-NOTICIA14|Delitos sexuales imprescriptibles: la dificultad del paso del tiempo para lograr una condena
-DETALLE14|
+NOTICIA14|Mala suerte del país, suerte del peronismo
+DETALLE14|Los herederos de Perón siempre encuentran excusas y relatos para eludir la autocrítica por sus gestiones
 FUENTE14|La Nacion
 NOTICIA15|Lo que aprendí al recorrer las comunidades más vulnerables del país
 DETALLE15|
