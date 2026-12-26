@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|23.3 C - Despejado - Viento 22.4 km/h NE
-ACTUALIZADO|2026-12-26 18:10:23
+CLIMA|23.5 C - Mayormente despejado - Viento 21.5 km/h NE
+ACTUALIZADO|2026-12-26 18:42:10
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Un especialista en inversiones ratifica los riesgos de “poner todos los huevos en la misma c...
-DETALLE1|Cristian Coloca analizó en diálogo con LA NACION la diferencia entre resguardar capital y hacerlo crecer; advirtió sobre los riesgos de caer en promesas de rentabilidad irreal
+NOTICIA1|El descargo de la psiquiatra de Maradona tras el fallo: “Es totalmente injusto”
+DETALLE1|Agustina Cosachov dijo además que espera “de corazón” que la condena “se revierta”; cómo sigue el proceso judicial hasta que la sentencia quede firme
 FUENTE1|La Nacion
-NOTICIA2|El estrés crónico y sus efectos en el cuerpo: por qué cuesta reconocerlo, según un especialista
-DETALLE2|Mario Boskis advirtió en LN+ sobre el impacto del estrés sostenido en el organismo, explicó cómo afecta al corazón y señaló que puede duplicar el riesgo de infarto
+NOTICIA2|El ejército israelí asegura haber matado al jefe de Hezbollah en un ataque en el centro de L...
+DETALLE2|Se trata de Bilal Abu Issa identificado como jefe del Estado Mayor en un ataque aéreo en el área de Monte Líbano
 FUENTE2|La Nacion
-NOTICIA3|El descargo de la psiquiatra de Maradona tras el fallo: “Es totalmente injusto”
-DETALLE3|Agustina Cosachov dijo además que espera “de corazón” que la condena “se revierta”
+NOTICIA3|Dos mellizos de 9 años fueron entregados a la policía por su abuela, que los reconoció en la...
+DETALLE3|Los niños habrían participado del asalto a una automovilista en Lanús
 FUENTE3|La Nacion
-NOTICIA4|Eisenkot denunció una campaña de desinformación en contra de su gobierno: “Son mentiras dest...
-DETALLE4|“Se trata de una amenaza directa e inmediata a la estabilidad de nuestra sociedad”, afirmó el primer ministro israelí, en medio de las crecientes protestas en contra de su administración
-FUENTE4|Infobae Mundo
-NOTICIA5|Alexis Mac Allister en modo goleador: otro tanto del crack de selección que no sabe si segui...
-DETALLE5|El volante abrió el marcador en el 1-1 entre los Reds y Hull City; pese que el club anunció hace tiempo que lo dejará, hay negociaciones
+NOTICIA4|“Imparable”: preocupa en Reconquista el crecimiento del río Paraná, refuerzan defensas y pid...
+DETALLE4|En el puerto de esa ciudad de Santa Fe el agua trepó los 6,20 metros; se estima que seguirá subiendo hasta fines del primer trimestre de 2027
+FUENTE4|La Nacion
+NOTICIA5|Elecciones 2027: cuáles son las cuatro provincias que entrañan un dilema para La Libertad Av...
+DETALLE5|En Salta, Mendoza, Capital Federal y Santa Fe hay gobernadores aliados, pero alianzas complejas; Karina Milei debe definir si apuesta o no por candidatos propios en los próximos comicios
 FUENTE5|La Nacion
-NOTICIA6|Uma Thurman prueba la oferta gastronómica de Punta del Este
-DETALLE6|La actriz fue vista en un restaurante de José Ignacio
+NOTICIA6|Un especialista en inversiones ratifica los riesgos de “poner todos los huevos en la misma c...
+DETALLE6|Cristian Coloca analizó en diálogo con LA NACION la diferencia entre resguardar capital y hacerlo crecer; advirtió sobre los riesgos de caer en promesas de rentabilidad irreal
 FUENTE6|La Nacion
-NOTICIA7|Un buque de guerra, aviones militares y desvíos de vuelos a Miami: los movimientos que alime...
-DETALLE7|El Pentágono no explicó el envío de al menos 16 aviones a Florida ni la presencia del navío frente a la isla; crecen las especulaciones sobre una posible acción militar de Washington en la isla
+NOTICIA7|El estrés crónico y sus efectos en el cuerpo: por qué cuesta reconocerlo, según un especialista
+DETALLE7|Mario Boskis advirtió en LN+ sobre el impacto del estrés sostenido en el organismo, explicó cómo afecta al corazón y señaló que puede duplicar el riesgo de infarto
 FUENTE7|La Nacion
-NOTICIA8|El increíble gol en contra en el fútbol inglés: de un insólito error del arquero a un bloope...
-DETALLE8|La desafortunada secuencia protagonizada por dos futbolistas de Cambridge United abrió el marcador en la derrota por 2-0 ante Notts County, por la tercera división de Inglaterra
-FUENTE8|La Nacion
-NOTICIA9|“Milagro de Navidad”: el frágil acuerdo sellado por la oposición para presentarse unida y de...
-DETALLE9|La centroizquierda podría imponerse en las elecciones de 2027, según los sondeos, pero la pulseada entre sus dos principales figuras y las diferencias sobre el envío de armas a Ucrania ponen en riesgo la alianza
+NOTICIA8|Eisenkot denunció una campaña de desinformación en contra de su gobierno: “Son mentiras dest...
+DETALLE8|“Se trata de una amenaza directa e inmediata a la estabilidad de nuestra sociedad”, afirmó el primer ministro israelí, en medio de las crecientes protestas en contra de su administración
+FUENTE8|Infobae Mundo
+NOTICIA9|Alexis Mac Allister en modo goleador: otro tanto del crack de selección que no sabe si segui...
+DETALLE9|El volante abrió el marcador en el 1-1 entre los Reds y Hull City; pese que el club anunció hace tiempo que lo dejará, hay negociaciones
 FUENTE9|La Nacion
-NOTICIA10|Australian Open 2027: cuándo empieza el primer Grand Slam del año
-DETALLE10|La cita de Melbourne Park es la más destacada de la primera parte de la temporada; 128 tenistas por cuadro de singles, intentarán ir por el título
+NOTICIA10|Uma Thurman prueba la oferta gastronómica de Punta del Este
+DETALLE10|La actriz fue vista en un restaurante de José Ignacio
 FUENTE10|La Nacion
-NOTICIA11|Netanyahu participó de forma virtual en las protestas contra el gobierno de Eisenkot en Isra...
-DETALLE11|El ex primer ministro se dirigió por transmisión remota a miles de manifestantes en Tel Aviv, acusó al gobierno de suprimir la protesta y prometió continuar la lucha sin violencia
-FUENTE11|Infobae Mundo
-NOTICIA12|Cazas polacos interceptan un avión de reconocimiento ruso en una nueva provocación a un miem...
-DETALLE12|La maniobra involucró a una nave de la era soviética utilizada para misiones de inteligencia y vigilancia; el incidente se encadena con otros registrados esta semana también en Polonia y en Finlandia
+NOTICIA11|Un buque de guerra, aviones militares y desvíos de vuelos a Miami: los movimientos que alime...
+DETALLE11|El Pentágono no explicó el envío de al menos 16 aviones a Florida ni la presencia del navío frente a la isla; crecen las especulaciones sobre una posible acción militar de Washington en la isla
+FUENTE11|La Nacion
+NOTICIA12|El increíble gol en contra en el fútbol inglés: de un insólito error del arquero a un bloope...
+DETALLE12|La desafortunada secuencia protagonizada por dos futbolistas de Cambridge United abrió el marcador en la derrota por 2-0 ante Notts County, por la tercera división de Inglaterra
 FUENTE12|La Nacion
-NOTICIA13|Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería
-DETALLE13|En Caleta Olivia, Santa Cruz, una familia logró adaptar el cultivo de azafrán a las condiciones climáticas de la región; en tres años pasó de 40 a 900 flores
+NOTICIA13|“Milagro de Navidad”: el frágil acuerdo sellado por la oposición para presentarse unida y de...
+DETALLE13|La centroizquierda podría imponerse en las elecciones de 2027, según los sondeos, pero la pulseada entre sus dos principales figuras y las diferencias sobre el envío de armas a Ucrania ponen en riesgo la alianza
 FUENTE13|La Nacion
-NOTICIA14|Un gran incendio en Tierra Santa obligó a evacuar el parque temático en Costanera Norte
-DETALLE14|Las llamas iniciaron en un maqueta de uno de los talleres en el establecimiento; dos personas fueron asistidas por inhalar monóxido de carbono
+NOTICIA14|Australian Open 2027: cuándo empieza el primer Grand Slam del año
+DETALLE14|La cita de Melbourne Park es la más destacada de la primera parte de la temporada; 128 tenistas por cuadro de singles, intentarán ir por el título
 FUENTE14|La Nacion
-NOTICIA15|La Corte se prepara para resolver el planteo contra la reelección de Jaldo y lo diferencia d...
-DETALLE15|Lo adelantaría para hacerlo después del receso judicial; el caso del gobernador de Tucumán es distinto al del formoseño y tiene más chances de ser habilitado para competir
-FUENTE15|La Nacion
-NOTICIA16|Quiniela de Córdoba: resultado del sorteo de la Matutina de hoy, sábado 26 de diciembre
-DETALLE16|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE16|Clarin
-NOTICIA17|Julián Weich visitó a su hijo en Córdoba y se quedó sin palabras al ver la biopiscina susten...
-DETALLE17|El conductor pasó la Navidad con “Momo” y compartió en sus redes sociales la iniciativa que tuvieron para explorar debajo del agua
+NOTICIA15|Netanyahu participó de forma virtual en las protestas contra el gobierno de Eisenkot en Isra...
+DETALLE15|El ex primer ministro se dirigió por transmisión remota a miles de manifestantes en Tel Aviv, acusó al gobierno de suprimir la protesta y prometió continuar la lucha sin violencia
+FUENTE15|Infobae Mundo
+NOTICIA16|Cazas polacos interceptan un avión de reconocimiento ruso en una nueva provocación a un miem...
+DETALLE16|La maniobra involucró a una nave de la era soviética utilizada para misiones de inteligencia y vigilancia; el incidente se encadena con otros registrados esta semana también en Polonia y en Finlandia
+FUENTE16|La Nacion
+NOTICIA17|Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería
+DETALLE17|En Caleta Olivia, Santa Cruz, una familia logró adaptar el cultivo de azafrán a las condiciones climáticas de la región; en tres años pasó de 40 a 900 flores
 FUENTE17|La Nacion
-NOTICIA18|El postre frío de frutillas y crema que se prepara en 20 minutos, sin horno y es ideal para ...
-DETALLE18|Con pocos ingredientes y una preparación sencilla, esta receta es ideal para los días de calor; el paso a paso y las alternativas para personalizarla
-FUENTE18|La Nacion
-NOTICIA19|Elsa Pataky, referente fitness: “A los 50 ganás en madurez, pero perdés en vitalidad”
-DETALLE19|Nacida en España, la actriz y referencia del mundo de la bienestar expresó cómo es vivir en Australia y de qué manera encara la longevidad
+NOTICIA18|Newcastle United vs Manchester City, EN VIVO, por la Premier League: cómo va, resultado y mi...
+DETALLE18|En el Boxing Day, el equipo de Enzo Fernández busca una victoria como visitante para no perderle pisada al Arsenal.
+FUENTE18|Clarin
+NOTICIA19|Un gran incendio en Tierra Santa obligó a evacuar el parque temático en Costanera Norte
+DETALLE19|Las llamas iniciaron en un maqueta de uno de los talleres en el establecimiento; dos personas fueron asistidas por inhalar monóxido de carbono
 FUENTE19|La Nacion
-NOTICIA20|Miguel Ángel Revilla, de 83 años, recordó su etapa universitaria: “Matrículas de honor”
-DETALLE20|El expresidente de Cantabria recordó su infancia en una localidad rural; cuáles fueron sus declaraciones
+NOTICIA20|La Corte se prepara para resolver el planteo contra la reelección de Jaldo y lo diferencia d...
+DETALLE20|Lo adelantaría para hacerlo después del receso judicial; el caso del gobernador de Tucumán es distinto al del formoseño y tiene más chances de ser habilitado para competir
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
