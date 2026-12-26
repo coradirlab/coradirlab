@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|19.4 C - Mayormente despejado - Viento 35.9 km/h O
-ACTUALIZADO|2026-12-25 22:01:30
+CLIMA|19.3 C - Mayormente despejado - Viento 35.5 km/h O
+ACTUALIZADO|2026-12-25 22:15:59
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Eisenkot convocó al Consejo de Seguridad Nacional en medio de la tensión con la oposición li...
-DETALLE1|La cita del domingo reunirá a varios ministerios, incluido Educación, después de ataques contra árabes, agentes y reporteros, mientras el Ejecutivo reclama una respuesta coordinada que trascienda a las fuerzas policiales
-FUENTE1|Infobae Mundo
-NOTICIA2|Xi Jinping se prepara para su cuarto mandato y ratificó que continuará con las purgas en el ...
-DETALLE2|La campaña anticorrupción impulsada por Xi desde 2012 ha alcanzado a millones de funcionarios dentro del aparato burocrático chino y ha derivado en la destitución de cientos de altos cargos
-FUENTE2|Infobae Mundo
-NOTICIA3|Máxima busca mayordomo: requisitos, beneficios y salario para trabajar con los reyes de País...
-DETALLE3|La página oficial de la Casa Real neerlandesa publicó un aviso en el que se pide un Gerente de Servicio para cubrir un empleo en los palacios de la realeza en La Haya
-FUENTE3|La Nacion
-NOTICIA4|Finlandia denunció una nueva incursión de un avión militar ruso horas después de confirmar e...
-DETALLE4|El Ministerio de Defensa informó que la aeronave habría cruzado la frontera marítima cerca de Porvoo el viernes y abrió una investigación inmediata por la presunta vulneración territorial en el mar Báltico
-FUENTE4|Infobae Mundo
-NOTICIA5|Quién era la víctima asesinada por motochorros que le robaron la moto en Avellaneda
-DETALLE5|Mario Raúl Suárez, de 65 años, era vigilador privado de una empresa de transportes de Constitución; hacia allí se dirigía cuando fue interceptado por los delincuentes en la avenida Hipólito Yrigoyen, poco antes del terraplén del Ferrocarril Roca
-FUENTE5|La Nacion
-NOTICIA6|Egipto pidió al Consejo de Seguridad de la ONU frenar la expansión regional de la guerra en ...
-DETALLE6|La solicitud siguió a una incursión de las Fuerzas de Apoyo Rápido desde territorio etíope contra posiciones gubernamentales en Gedaref, tras la cual las autoridades sudanesas atribuyeron responsabilidad a Adís Abeba
-FUENTE6|Infobae Mundo
-NOTICIA7|Pilar Sordo describe el diálogo interno como una vía para fortalecer la estabilidad emociona...
-DETALLE7|La especialista analizó en una entrevista con LA NACION la transformación de la conducta humana frente a las experiencias de vida y el poder del lenguaje
-FUENTE7|La Nacion
-NOTICIA8|Un caso insólito: fue subcampeón olímpico, se olvidaron de anotarlo y no jugará el primer Gr...
-DETALLE8|No es la primera vez que ocurre un hecho semejante con un protagonista del ATP Tour
-FUENTE8|La Nacion
-NOTICIA9|Una manada de caballos es sorprendida por un temporal de viento y nieve: la escena navideña ...
-DETALLE9|La escena ocurrió en un parque nacional en Navarra, España.La región sufrió un fuerte temporal en los días previos a la Navidad.
+NOTICIA1|Guerra en Ucrania: Rusia lanzó un poderoso ataque contra Kiev tras el alto al fuego por Navidad
+DETALLE1|Luego del armisticio, las fuerzas del Kremlin lanzaron misiles balísticos contra la capital ucraniana y provocaron cortes de energía y de suministro de agua
+FUENTE1|La Nacion
+NOTICIA2|Horóscopo Capricornio de hoy, 26 de diciembre de 2026: las predicciones para la salud, el am...
+DETALLE2|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
+FUENTE2|Clarin
+NOTICIA3|Horóscopo Acuario de hoy, 26 de diciembre de 2026: las predicciones para la salud, el amor y...
+DETALLE3|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
+FUENTE3|Clarin
+NOTICIA4|Horóscopo Piscis de hoy, 26 de diciembre de 2026: las predicciones para la salud, el amor y ...
+DETALLE4|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
+FUENTE4|Clarin
+NOTICIA5|Horóscopo Sagitario de hoy, 26 de diciembre de 2026: las predicciones para la salud, el amor...
+DETALLE5|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
+FUENTE5|Clarin
+NOTICIA6|Horóscopo Escorpio de hoy, 26 de diciembre de 2026: las predicciones para la salud, el amor ...
+DETALLE6|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
+FUENTE6|Clarin
+NOTICIA7|Horóscopo Libra de hoy, 26 de diciembre de 2026: las predicciones para la salud, el amor y e...
+DETALLE7|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de septiembre y el 23 de octubre en este día de la semana.
+FUENTE7|Clarin
+NOTICIA8|Horóscopo Virgo de hoy, 26 de diciembre de 2026: las predicciones para la salud, el amor y e...
+DETALLE8|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de agosto y el 23 de septiembre en este día de la semana.
+FUENTE8|Clarin
+NOTICIA9|Horóscopo Leo de hoy, 26 de diciembre de 2026: las predicciones para la salud, el amor y el ...
+DETALLE9|Enterate qué dice el horóscopo de hoy para los nacidos entre el 22 de julio y el 21 de agosto en este día de la semana.
 FUENTE9|Clarin
-NOTICIA10|Rusia atacó Kiev con misiles balísticos tras el fin de la tregua navideña
-DETALLE10|El alcalde Vitali Klitschko alertó sobre una ofensiva con misiles balísticos y pidió a los habitantes buscar refugio, tras dos detonaciones constatadas por periodistas de AFP en la capital ucraniana
-FUENTE10|Infobae Mundo
-NOTICIA11|Pilar Sordo y la actitud que propone para atravesar el dolor emocional: “Es necesario ser dó...
-DETALLE11|En una entrevista con LA NACION, la especialista analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
-FUENTE11|La Nacion
-NOTICIA12|Conrado Estol defiende el valor de mantenerse activo a los 75 años
-DETALLE12|En una entrevista exclusiva para LA NACION, el especialista detalló cómo alcanzar una longevidad saludable a través de cambios en el estilo de vida; advirtió sobre el manejo médico de la salud mental
+NOTICIA10|Horóscopo Géminis de hoy, 26 de diciembre de 2026: las predicciones para la salud, el amor y...
+DETALLE10|Enterate qué dice el horóscopo de hoy para los nacidos entre el 22 de mayo y el 21 de junio en este día de la semana.
+FUENTE10|Clarin
+NOTICIA11|Horóscopo Cáncer de hoy, 26 de diciembre de 2026: las predicciones para la salud, el amor y ...
+DETALLE11|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de junio y el 23 de julio en este día de la semana.
+FUENTE11|Clarin
+NOTICIA12|René Descartes y la certeza que encontró al dudar de todo: “Si pienso, tengo que estar exist...
+DETALLE12|El filósofo analizó el vínculo entre el pensamiento y la vida cotidiana y sostuvo que cuestionar la realidad permite alcanzar una forma superior de libertad
 FUENTE12|La Nacion
-NOTICIA13|Dos controladores aéreos suspendidos por irse más temprano antes de accidente mortal en Nuev...
-DETALLE13|Dos controladores aéreos fueron suspendidos por irse del trabajo más temprano antes de un choque mortal en marzo entre un avión y un camión de bomberos en la pista de aterrizaje del aeropuerto neoyorquino de LaGuardia,
-FUENTE13|Clarin
-NOTICIA14|Pity Álvarez fue trasladado a un centro de alta complejidad tras sufrir una descompensación
-DETALLE14|El cantante cumple con una condena de 12 años de prisión por el crimen de Cristian Díaz; “Su salud no está bien”, remarcó su abogado
-FUENTE14|La Nacion
-NOTICIA15|Brasil soporta temperaturas récord en Navidad y se prepara para otro fin de semana sofocante
-DETALLE15|San Pablo registró su máxima más alta en tres años y Río de Janeiro permanece bajo alerta máxima; el pronóstico anticipa calor intenso y tormentas en distintas regiones
+NOTICIA13|Eisenkot convocó al Consejo de Seguridad Nacional en medio de la tensión con la oposición li...
+DETALLE13|La cita del domingo reunirá a varios ministerios, incluido Educación, después de ataques contra árabes, agentes y reporteros, mientras el Ejecutivo reclama una respuesta coordinada que trascienda a las fuerzas policiales
+FUENTE13|Infobae Mundo
+NOTICIA14|Xi Jinping se prepara para su cuarto mandato y ratificó que continuará con las purgas en el ...
+DETALLE14|La campaña anticorrupción impulsada por Xi desde 2012 ha alcanzado a millones de funcionarios dentro del aparato burocrático chino y ha derivado en la destitución de cientos de altos cargos
+FUENTE14|Infobae Mundo
+NOTICIA15|Máxima busca mayordomo: requisitos, beneficios y salario para trabajar con los reyes de País...
+DETALLE15|La página oficial de la Casa Real neerlandesa publicó un aviso en el que se pide un Gerente de Servicio para cubrir un empleo en los palacios de la realeza en La Haya
 FUENTE15|La Nacion
-NOTICIA16|El río Paraguay batió un récord de hace 43 años y el pronóstico agrava la preocupación
-DETALLE16|Las inundaciones ya dejaron 28 muertos y más de 45.000 familias afectadas. Las autoridades anticipan nuevas tormentas y advierten que el nivel del agua podría subir otros 67 centímetros en Asunción
-FUENTE16|La Nacion
-NOTICIA17|Carlos III alertó sobre los riesgos de la IA en una Navidad marcada por las tensiones famili...
-DETALLE17|El monarca pidió que los avances tecnológicos no eclipsen los valores humanos; Harry y Meghan quedaron fuera de las celebraciones navideñas; trascendieron diferencias entre el soberano y el príncipe Guillermo
+NOTICIA16|Finlandia denunció una nueva incursión de un avión militar ruso horas después de confirmar e...
+DETALLE16|El Ministerio de Defensa informó que la aeronave habría cruzado la frontera marítima cerca de Porvoo el viernes y abrió una investigación inmediata por la presunta vulneración territorial en el mar Báltico
+FUENTE16|Infobae Mundo
+NOTICIA17|Quién era la víctima asesinada por motochorros que le robaron la moto en Avellaneda
+DETALLE17|Mario Raúl Suárez, de 65 años, era vigilador privado de una empresa de transportes de Constitución; hacia allí se dirigía cuando fue interceptado por los delincuentes en la avenida Hipólito Yrigoyen, poco antes del terraplén del Ferrocarril Roca
 FUENTE17|La Nacion
-NOTICIA18|La ley firmada por Trump que otorga fondos clave para el control migratorio y las operacione...
-DETALLE18|Secure America Act: casi US$70.000 millones para el ICE, la CBP y el DHS hasta septiembre de 2029
-FUENTE18|La Nacion
-NOTICIA19|Conmoción en el atletismo: murió Clarence Munyai, el atleta sudafricano con el récord de su ...
-DETALLE19|Las causas de su fallecimiento no fueron confirmadas; el deportista de 28 años rompió la marca en 2018 y sigue vigente desde entonces
+NOTICIA18|Egipto pidió al Consejo de Seguridad de la ONU frenar la expansión regional de la guerra en ...
+DETALLE18|La solicitud siguió a una incursión de las Fuerzas de Apoyo Rápido desde territorio etíope contra posiciones gubernamentales en Gedaref, tras la cual las autoridades sudanesas atribuyeron responsabilidad a Adís Abeba
+FUENTE18|Infobae Mundo
+NOTICIA19|Pilar Sordo describe el diálogo interno como una vía para fortalecer la estabilidad emociona...
+DETALLE19|La especialista analizó en una entrevista con LA NACION la transformación de la conducta humana frente a las experiencias de vida y el poder del lenguaje
 FUENTE19|La Nacion
-NOTICIA20|La agenda de la TV del sábado: juegan Alexis Mac Allister y Enzo Fernández por la Premier Le...
-DETALLE20|La actividad deportiva en el inicio del fin de semana, disponible a través de las pantallas
+NOTICIA20|Un caso insólito: fue subcampeón olímpico, se olvidaron de anotarlo y no jugará el primer Gr...
+DETALLE20|No es la primera vez que ocurre un hecho semejante con un protagonista del ATP Tour
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
