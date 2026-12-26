@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|18.4 C - Parcialmente nublado - Viento 32 km/h O
-ACTUALIZADO|2026-12-26 00:01:14
+CLIMA|18.1 C - Parcialmente nublado - Viento 32.9 km/h O
+ACTUALIZADO|2026-12-26 00:31:01
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Papa León XIV: el año en que el sumo pontífice de perfil bajo encontró su propia voz
-DETALLE1|
+NOTICIA1|El debut de Edith Hermida en Vale y los cambios en Continental y Mitre
+DETALLE1|La emisora de Alpha Media suma a la conductora en plena mudanza a Colegiales, la AM 590 reacomoda horarios tras la salida de Laura Di Marco y Mitre renueva la mañana de los domingos con bajas y nuevos arribos.
 FUENTE1|La Nacion
-NOTICIA2|Las condiciones de la ley federal que impulsa María Elvira Salazar para regularizar a inmigr...
-DETALLE2|La Ley Dignidad (H.R. 4393) de María Elvira Salazar daría estatus legal a indocumentados de larga data: quién podría acceder, qué ofrece y su estado.
+NOTICIA2|Planeó su retiro, dejó su ciudad y apostó a un pueblito con bodegas para poner una posada bo...
+DETALLE2|Viajante y fotógrafo, Alejandro Gaydou encontró en la hospitalidad una forma de planificar su futuro y compartir sus experiencias
 FUENTE2|La Nacion
-NOTICIA3|Gabriel Rolón, psicoanalista, sobre las pérdidas: “Siempre habrá una herida, una ausencia qu...
-DETALLE3|El psicoanalista hizo hincapié en la importancia de momentos vividos en el pasado y la resignificación que la persona puede darle en búsqueda de plenitud personal
+NOTICIA3|El hijo del colectivero quiere su cohete a la Luna
+DETALLE3|La Argentina sigue siendo una apuesta de riesgo; aun si todo saliera bien, la inversión transformadora se daría en el transcurso de varios años, por eso es relevante la oportunidad que ofrecen las privatizaciones ¿Cuánto habrá que modificar los pliegos para que los únicos interesados no sean aquellos con llegada al ...
 FUENTE3|La Nacion
-NOTICIA4|Gabriel Rolón pone el foco en los mandatos inconscientes que pueden orientar nuestras decisi...
-DETALLE4|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
+NOTICIA4|El arte en los intersticios del sueño y la vigilia
+DETALLE4|Desde enero, Brenda Erdei expone su obra en la galería Moria, de San Telmo
 FUENTE4|La Nacion
-NOTICIA5|Villa Gesell: una mujer discutió con su amiga y la agredió con una copa de vidrio en la cara...
-DETALLE5|El episodio ocurrió durante el festejo del 25 de diciembre en la localidad balnearia; la causa fue caratulada como “lesiones graves”
+NOTICIA5|Nueva ley para delitos rurales
+DETALLE5|Resulta bienvenida la flamante norma que agrava las penas para la variada cantidad de hechos ilícitos que se siguen registrando en el campo
 FUENTE5|La Nacion
-NOTICIA6|El Gobierno, sus inconsistencias y su dificultad para alinear a los aliados
-DETALLE6|El fracaso para tratar en el Congreso el acuerdo con Estados Unidos mostró que el oficialismo fue abandonado por sus socios PRO y UCR. Y que vio resentida su capacidad de alinear gobernadores, que dudan de los efectos del nuevo tratado.
-FUENTE6|Clarin
-NOTICIA7|Rusia lanzó un ataque con misiles sobre Kiev tras la tregua de Navidad
-DETALLE7|Las primeras explosiones se escucharon en la capital ucraniana cinco minutos después de la medianoche.Hubo una segunda ronda ofensiva de Moscú. Un edificio residencial de cinco pisos fue afectado.
-FUENTE7|Clarin
-NOTICIA8|El plan de la nueva alcaldesa de Los Ángeles para ayudar a vendedores ambulantes inmigrantes...
-DETALLE8|Qué propone Nithya Raman para los vendedores ambulantes de Los Ángeles: permisos más ágiles, créditos y servicios, y qué límites tiene frente al ICE.
+NOTICIA6|Milei frente a las ventajas y riesgos de tener como rival al kirchnerismo
+DETALLE6|
+FUENTE6|La Nacion
+NOTICIA7|Maximiliano Tomas: “Hay que escribir de espaldas al lector y al mercado”
+DETALLE7|En su nuevo ensayo, el crítico y gestor cultural argumenta que buena parte de la literatura argentina actual carece de riesgo y ambición
+FUENTE7|La Nacion
+NOTICIA8|El robo al museo: una metáfora de los males argentinos
+DETALLE8|En la Navidad de 1980 desaparecieron 16 valiosas pinturas y siete piezas chinas del Museo Nacional de Bellas Artes; lo que siguió fue una trama de novela que no habla precisamente bien de nuestra dirigencia
 FUENTE8|La Nacion
-NOTICIA9|Plantó un jardín en el patio delantero de su casa como un hobby y terminó creando una comunidad
-DETALLE9|Kristen Freeland quería disfrutar de más flores frente a su ventana. Las conversaciones con sus vecinos la llevaron a fundar una organización comunitaria en Grand Rapids, Michigan.
-FUENTE9|Clarin
-NOTICIA10|Mel Robbins reflexiona sobre la resistencia de los adultos a buscar ayuda: “Tus padres no ha...
-DETALLE10|La especialista advirtió sobre la intención de muchos hijos de modificar a los progenitores; sugiere que la aceptación es el camino hacia vínculos más sanos
+NOTICIA9|Dos miradas contrastantes sobre una figura polémica
+DETALLE9|En sendos libros, Oscar Muiño y Emilio Ocampo ofrecen enfoques y valoraciones muy distintas sobre Alberdi
+FUENTE9|La Nacion
+NOTICIA10|El día en que el chancho voló
+DETALLE10|
 FUENTE10|La Nacion
-NOTICIA11|Los Ángeles: la alcaldesa Raman propone blindar registros para evitar deportaciones del ICE ...
-DETALLE11|Nithya Raman quiere impedir que datos de Los Angeles sirvan para deportaciones y nombrar otro jefe de policía. Qué rige hoy y qué pasos faltan.
+NOTICIA11|Más discrecionalidad bonaerense
+DETALLE11|
 FUENTE11|La Nacion
-NOTICIA12|Guerra en Ucrania: Rusia lanzó un poderoso ataque contra Kiev tras el alto al fuego por Navidad
-DETALLE12|Luego del armisticio, las fuerzas del Kremlin lanzaron misiles balísticos contra la capital ucraniana y provocaron cortes de energía y de suministro de agua
+NOTICIA12|Cartas de lectores: Entrevista, tobillera electrónica, imitemos a Irlanda
+DETALLE12|
 FUENTE12|La Nacion
-NOTICIA13|Horóscopo Capricornio de hoy, 26 de diciembre de 2026: las predicciones para la salud, el am...
-DETALLE13|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
-FUENTE13|Clarin
-NOTICIA14|Horóscopo Acuario de hoy, 26 de diciembre de 2026: las predicciones para la salud, el amor y...
-DETALLE14|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
-FUENTE14|Clarin
-NOTICIA15|Horóscopo Piscis de hoy, 26 de diciembre de 2026: las predicciones para la salud, el amor y ...
-DETALLE15|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
-FUENTE15|Clarin
-NOTICIA16|Horóscopo Sagitario de hoy, 26 de diciembre de 2026: las predicciones para la salud, el amor...
-DETALLE16|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
-FUENTE16|Clarin
-NOTICIA17|Horóscopo Escorpio de hoy, 26 de diciembre de 2026: las predicciones para la salud, el amor ...
-DETALLE17|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
-FUENTE17|Clarin
-NOTICIA18|Horóscopo Libra de hoy, 26 de diciembre de 2026: las predicciones para la salud, el amor y e...
-DETALLE18|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de septiembre y el 23 de octubre en este día de la semana.
-FUENTE18|Clarin
-NOTICIA19|Horóscopo Virgo de hoy, 26 de diciembre de 2026: las predicciones para la salud, el amor y e...
-DETALLE19|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de agosto y el 23 de septiembre en este día de la semana.
-FUENTE19|Clarin
-NOTICIA20|René Descartes y la certeza que encontró al dudar de todo: “Si pienso, tengo que estar exist...
-DETALLE20|El filósofo analizó el vínculo entre el pensamiento y la vida cotidiana y sostuvo que cuestionar la realidad permite alcanzar una forma superior de libertad
+NOTICIA13|Mala suerte del país, suerte del peronismo
+DETALLE13|Los herederos de Perón siempre encuentran excusas y relatos para eludir la autocrítica por sus gestiones
+FUENTE13|La Nacion
+NOTICIA14|Delitos sexuales imprescriptibles: la dificultad del paso del tiempo para lograr una condena
+DETALLE14|
+FUENTE14|La Nacion
+NOTICIA15|Lo que aprendí al recorrer las comunidades más vulnerables del país
+DETALLE15|
+FUENTE15|La Nacion
+NOTICIA16|Quiénes son los 80 intendentes bonaerenses que hoy no pueden ir por otro mandato
+DETALLE16|En el 59% de los municipios los jefes comunales llegan al límite que marca la ley vigente; en el peronismo intentan cambiarla otra vez para habilitar las reelecciones en 2027
+FUENTE16|La Nacion
+NOTICIA17|Hay alerta roja y naranja por calor extremo y tormentas para este sábado 26 de diciembre: la...
+DETALLE17|El Servicio Meteorológico Nacional advirtió por condiciones adversas en distintas regiones; en la ciudad de Buenos Aires la máxima será de 30°C
+FUENTE17|La Nacion
+NOTICIA18|De Rosalía a Luciano Castro: los escándalos en redes que marcaron 2026, entre unfollows, aud...
+DETALLE18|Cinco polémicas que surgieron en el terreno virtual y que marcaron la agenda del mundo del espectáculo durante este año
+FUENTE18|La Nacion
+NOTICIA19|Qué fue de la vida de Erin Murphy, la pequeña Tabitha de Hechizada: seis hijos, tres matrimo...
+DETALLE19|A los 62 años, la actriz volvió a la televisión con un reality que recorrió la Ruta 66; cómo fue crecer en el set junto a Elizabeth Montgomery y qué hizo después del final de la serie
+FUENTE19|La Nacion
+NOTICIA20|Reseña. Con el sudor de tu frente, de Osvaldo Baigorria (comp.)
+DETALLE20|Una reivindicación del ocio, a través de diversos autores
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
