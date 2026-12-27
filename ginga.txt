@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|26.2 C - Despejado - Viento 24.3 km/h O
-ACTUALIZADO|2026-12-27 12:24:34
+CLIMA|27 C - Mayormente despejado - Viento 23.8 km/h O
+ACTUALIZADO|2026-12-27 12:58:46
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Ucrania atacó una fábrica rusa con un misil balístico de producción nacional: "¡Habrá más!"
-DETALLE1|La planta Elektrodetal, que fabrica piezas para los misiles Iskander-K y Kinzhal, fue atacada con el proyectil FP-7 en una operación coordinada. Zelensky la describió como un hito en la historia militar del país
-FUENTE1|Infobae Mundo
-NOTICIA2|A los 89 años, Morgan Freeman habló del secreto para vivir en paz: “Hay que aprender a estar...
-DETALLE2|El reconocido actor plantea una reflexión sobre la importancia de la pausa en un mundo obsesionado con la inmediatez; asegura que la verdadera sabiduría reside en permitir el fluir de la vida sin intentos de control
+NOTICIA1|Dibu Martínez y un manotazo salvador para Chelsea frente a Coventry City en la Premier League
+DETALLE1|El arquero argentino fue el protagonista de una atajada espectacular y evitó el empate
+FUENTE1|La Nacion
+NOTICIA2|El plan secreto de un hincha de Racing para jugar, la vida por una entrada y la intimidad de...
+DETALLE2|A un cuarto de siglo del título que rompió una racha de 35 años de sequía, fanáticos y jugadores que se volvieron racinguistas revelan historias de aquella conquista en tiempos de una Argentina en plena crisis
 FUENTE2|La Nacion
-NOTICIA3|Karina Milei visitó Corrientes: se complica la situación en las provincias del Litoral con l...
-DETALLE3|En Paso de la Patria la crecida del Paraná afecta a casi el 80% de la localidad y más de 400 familias se fueron por sus propios medios; la funcionaria llegó a la zona con una comitiva de ministros
+NOTICIA3|Rescataron a un adolescente de 15 años que fue atropellado por el tren San Martín en Devoto
+DETALLE3|La víctima quedó debajo de la parte delantera de la formación de ferrocarril ramal Pilar; fue trasladado de urgencia al Hospital Pirovano debido a las lesiones
 FUENTE3|La Nacion
-NOTICIA4|Tiger Woods utilizará una excepción para seguir en el PGA Tour: el beneficio que le permitir...
-DETALLE4|El estadounidense, que cumplirá 51 años el 30 de diciembre, recurrirá a un privilegio reservado para ciertos jugadores
+NOTICIA4|Previo a Año Nuevo: ¿el 31 de diciembre es feriado o día no laborable en la Argentina?
+DETALLE4|El Gobierno nacional publicó un decreto en el Boletín Oficial para aclarar el alcance de la última jornada del 2026
 FUENTE4|La Nacion
-NOTICIA5|Accidente fatal en General Paz: murió un joven tras chocar en la bajada de Libertador
-DETALLE5|El incidente ocurrió este domingo por la mañana a la altura de la bajada de avenida del Libertador, sentido al Riachuelo; efectivos de la Policía de la Ciudad y el SAME trabajan en el lugar
+NOTICIA5|Niña actriz: triunfó con una publicidad y Hollywood se rindió a sus pies, pero decidió aleja...
+DETALLE5|Saltó a la fama en 1999 por su actuación en el Super Bowl y se convirtió en una estrella infantil de Hollywood; hoy, a los 34 años, es psicóloga y escritora
 FUENTE5|La Nacion
-NOTICIA6|Hay alerta amarilla por tormentas fuertes para este domingo 27 de diciembre: las provincias ...
-DETALLE6|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires, la máxima será de 27 grados
+NOTICIA6|Karina Milei visitó Corrientes: se complica la situación en las provincias del Litoral con l...
+DETALLE6|En Paso de la Patria la crecida del Paraná afecta a casi el 80% de la localidad y más de 400 familias se fueron por sus propios medios; la funcionaria llegó a la zona con una comitiva de ministros
 FUENTE6|La Nacion
-NOTICIA7|Las predicciones de Jimena La Torre: conocé tu horóscopo para la semana del 28 de diciembre ...
-DETALLE7|Las claves de lo que le depara a los diferentes signos del Zodíaco; cuál es la carta de la suerte de cada uno en la recta final del 2026
-FUENTE7|La Nacion
-NOTICIA8|Tragedia en Camerún: al menos 20 muertos en una estampida antes de un concierto
-DETALLE8|La avalancha ocurrió cuando miles de personas intentaban entrar al Estadio Militar para ver al rapero Tiakola, cuyo espectáculo fue cancelado antes de su salida al escenario, las víctimas tenían entre 15 y 24 años
-FUENTE8|Infobae Mundo
-NOTICIA9|En Nueva York se podrá elegir que el cuerpo se convierta en tierra después de morir: cómo fu...
-DETALLE9|El histórico cementerio de Green-Wood, en Brooklyn, prepara una alternativa a la cremación y al entierro tradicional. El proceso demora unos 90 días y permite que los restos de una persona se integren al paisaje natural.
-FUENTE9|Clarin
-NOTICIA10|Florida anuncia rebajas de hasta el 11,6% en los seguros de vivienda: qué compañías benefici...
-DETALLE10|Las rebajas afectan a los titulares de seguros de la vivienda.Una ley estatal dispone que las compañías deben devolver las ganancias excedentes a sus clientes.
-FUENTE10|Clarin
-NOTICIA11|California evalúa cobrarles a las grandes empresas por cada trabajador que depende de Medica...
-DETALLE11|California estudia cobrar a grandes compañías cuando sus empleados dependen de Medi-Cal.La propuesta busca trasladar parte del costo desde los contribuyentes hacia los empleadores.
-FUENTE11|Clarin
-NOTICIA12|Adiós al ICE: el gobierno de Trump demanda al estado de Washington por tres leyes que limita...
-DETALLE12|El estado aprobó varias leyes que restringen las operaciones de los agentes federales.Para el Departamento de Justicia estas disposiciones dificultan los operativos en busca de inmigrantes ilegales.
-FUENTE12|Clarin
-NOTICIA13|Conmoción en Nigeria por la muerte de un futbolista de 26 años: se había casado una semana a...
-DETALLE13|Godfrey Bitok Stephen, exintegrante de la selección Sub-23, se descompensó mientras participaba de una práctica informal en Jos. Había regresado de Europa para pasar las fiestas con su familia, apenas dos semanas después de casarse.
-FUENTE13|Clarin
-NOTICIA14|Hezbollah amenazó con “consecuencias peligrosas” para Líbano y la región por la muerte de su...
-DETALLE14|Ali Damoush, jefe del consejo ejecutivo del grupo terrorista, lanzó esa amenaza durante el funeral en Beirut de Abu Issa, quien fue abatido el sábado en un bombardeo israelí
-FUENTE14|Infobae Mundo
-NOTICIA15|Cuándo vuelve el fútbol argentino: fecha de inicio del Torneo Apertura 2027
-DETALLE15|Si bien la Liga Profesional no diagramó con exactitud cada día y partidos, se sabe qué fin de semana comenzará a rodar la pelota
-FUENTE15|La Nacion
-NOTICIA16|Súper Niño en Argentina, EN VIVO: tormentas en las zonas inundadas del Litoral y hay alerta ...
-DETALLE16|Este domingo pronostican precipitaciones en Formosa, Misiones y Corrientes, provincia que es visitada por Karina Milei y una comitiva oficial. Además, fuertes vientos y lluvias en la Patagonia. Cómo sigue el clima en el AMBA.
+NOTICIA7|Ucrania atacó una fábrica rusa con un misil balístico de producción nacional: "¡Habrá más!"
+DETALLE7|La planta Elektrodetal, que fabrica piezas para los misiles Iskander-K y Kinzhal, fue atacada con el proyectil FP-7 en una operación coordinada. Zelensky la describió como un hito en la historia militar del país
+FUENTE7|Infobae Mundo
+NOTICIA8|A los 89 años, Morgan Freeman habló del secreto para vivir en paz: “Hay que aprender a estar...
+DETALLE8|El reconocido actor plantea una reflexión sobre la importancia de la pausa en un mundo obsesionado con la inmediatez; asegura que la verdadera sabiduría reside en permitir el fluir de la vida sin intentos de control
+FUENTE8|La Nacion
+NOTICIA9|Tiger Woods utilizará una excepción para seguir en el PGA Tour: el beneficio que le permitir...
+DETALLE9|El estadounidense, que cumplirá 51 años el 30 de diciembre, recurrirá a un privilegio reservado para ciertos jugadores
+FUENTE9|La Nacion
+NOTICIA10|Accidente fatal en General Paz: murió un joven tras chocar en la bajada de Libertador
+DETALLE10|El incidente ocurrió este domingo por la mañana a la altura de la bajada de avenida del Libertador, sentido al Riachuelo; efectivos de la Policía de la Ciudad y el SAME trabajan en el lugar
+FUENTE10|La Nacion
+NOTICIA11|Hay alerta amarilla por tormentas fuertes para este domingo 27 de diciembre: las provincias ...
+DETALLE11|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires, la máxima será de 27 grados
+FUENTE11|La Nacion
+NOTICIA12|Las predicciones de Jimena La Torre: conocé tu horóscopo para la semana del 28 de diciembre ...
+DETALLE12|Las claves de lo que le depara a los diferentes signos del Zodíaco; cuál es la carta de la suerte de cada uno en la recta final del 2026
+FUENTE12|La Nacion
+NOTICIA13|Tragedia en Camerún: al menos 20 muertos en una estampida antes de un concierto
+DETALLE13|La avalancha ocurrió cuando miles de personas intentaban entrar al Estadio Militar para ver al rapero Tiakola, cuyo espectáculo fue cancelado antes de su salida al escenario, las víctimas tenían entre 15 y 24 años
+FUENTE13|Infobae Mundo
+NOTICIA14|En Nueva York se podrá elegir que el cuerpo se convierta en tierra después de morir: cómo fu...
+DETALLE14|El histórico cementerio de Green-Wood, en Brooklyn, prepara una alternativa a la cremación y al entierro tradicional. El proceso demora unos 90 días y permite que los restos de una persona se integren al paisaje natural.
+FUENTE14|Clarin
+NOTICIA15|Florida anuncia rebajas de hasta el 11,6% en los seguros de vivienda: qué compañías benefici...
+DETALLE15|Las rebajas afectan a los titulares de seguros de la vivienda.Una ley estatal dispone que las compañías deben devolver las ganancias excedentes a sus clientes.
+FUENTE15|Clarin
+NOTICIA16|California evalúa cobrarles a las grandes empresas por cada trabajador que depende de Medica...
+DETALLE16|California estudia cobrar a grandes compañías cuando sus empleados dependen de Medi-Cal.La propuesta busca trasladar parte del costo desde los contribuyentes hacia los empleadores.
 FUENTE16|Clarin
-NOTICIA17|El Six Kings Slam, el torneo que reúne a Alcaraz con Djokovic y entrega una raqueta de oro m...
-DETALLE17|Desde este domingo, en Riad, comenzará la tercera edición del evento de exhibición que entrega millones en premios y es transmitido sólo por Netflix
-FUENTE17|La Nacion
-NOTICIA18|Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron una fábrica de...
-DETALLE18|Alejandro Capridi, Julián Etchegoyen y Rafael Curia, fundadores de una empresa especializada en el desarrollo y producción de coadyuvantes, bioestimulantes, fertilizantes y biológicos, tienen en Pergamino un nuevo establecimiento de fraccionamiento y producción
-FUENTE18|La Nacion
-NOTICIA19|“Las puertas sí se abren”: tiene 25 años, no heredó un campo, pero se hizo productor y lider...
-DETALLE19|Francisco Flores Iglesias es tucumano y produce maíz y sorgo en campos alquilados; desde marzo preside el Ateneo CRA y busca transmitirles a otros jóvenes que no es necesario tener tierras propias para dedicarse a la actividad agropecuaria
-FUENTE19|La Nacion
-NOTICIA20|River "Monumental": volvió a ser el club más convocante del mundo por cuarto año consecutivo
-DETALLE20|El equipo de Núñez encabezó el relevamiento internacional de Transfermarkt con un promedio de 85.018 espectadores por partido durante 2026. La publicación desató el orgullo de los hinchas, que celebraron el dato con memes y mensajes dirigidos a sus rivales.
-FUENTE20|Clarin
+NOTICIA17|Adiós al ICE: el gobierno de Trump demanda al estado de Washington por tres leyes que limita...
+DETALLE17|El estado aprobó varias leyes que restringen las operaciones de los agentes federales.Para el Departamento de Justicia estas disposiciones dificultan los operativos en busca de inmigrantes ilegales.
+FUENTE17|Clarin
+NOTICIA18|Conmoción en Nigeria por la muerte de un futbolista de 26 años: se había casado una semana a...
+DETALLE18|Godfrey Bitok Stephen, exintegrante de la selección Sub-23, se descompensó mientras participaba de una práctica informal en Jos. Había regresado de Europa para pasar las fiestas con su familia, apenas dos semanas después de casarse.
+FUENTE18|Clarin
+NOTICIA19|Hezbollah amenazó con “consecuencias peligrosas” para Líbano y la región por la muerte de su...
+DETALLE19|Ali Damoush, jefe del consejo ejecutivo del grupo terrorista, lanzó esa amenaza durante el funeral en Beirut de Abu Issa, quien fue abatido el sábado en un bombardeo israelí
+FUENTE19|Infobae Mundo
+NOTICIA20|Cuándo vuelve el fútbol argentino: fecha de inicio del Torneo Apertura 2027
+DETALLE20|Si bien la Liga Profesional no diagramó con exactitud cada día y partidos, se sabe qué fin de semana comenzará a rodar la pelota
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
