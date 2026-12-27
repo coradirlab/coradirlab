@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.6 C - Despejado - Viento 25.5 km/h O
-ACTUALIZADO|2026-12-27 07:01:23
+CLIMA|16.9 C - Despejado - Viento 25.5 km/h O
+ACTUALIZADO|2026-12-27 07:23:50
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Kathy McManus, nutricionista de Harvard: “El objetivo es consumir cuatro porciones de cereal...
-DETALLE1|Consumir cuatro porciones de cereales integrales al día es la meta que Kathy McManus, directora del Departamento de Nutrición del Brigham and Women’s Hospital de Boston, afiliado a Harvard, planteó en un artículo de Harvard Health Letter en junio de 2020.
+NOTICIA1|La estrategia oficialista: Javier Milei busca acordar con gobernadores aliados un calendario...
+DETALLE1|El oficialismo pretende intercalar triunfos para neutralizar las derrotas y llegar fortalecido a las presidenciales de octubre; Santilli negocia para consensuar las fechas de los desdoblamientos
 FUENTE1|La Nacion
-NOTICIA2|El secreto detrás de esta casa de cuatro metros de ancho: se entra por una puerta de espejo,...
-DETALLE2|El acceso a la casa se realiza a través de una gran puerta con espejo situada en la planta superior
+NOTICIA2|El Uscis emite una nueva guía con una regla de 10 años para aplicantes de green card
+DETALLE2|El Uscis considera salida el viaje con advance parole: quiénes arriesgan una barrera de tres o 10 años, desde cuándo rige y qué perdón existe.
 FUENTE2|La Nacion
-NOTICIA3|Dólar hoy y dólar blue hoy: a cuánto cotiza este domingo 27 de diciembre
-DETALLE3|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
-FUENTE3|La Nacion
-NOTICIA4|Esteban Domecq, economista: “La gente le pedirá a Milei bajar la inflación y a la vez subir ...
-DETALLE4|Para el analista y consultor "reactivar la economía es fácil, el tema es cómo hacerlo afianzando el ordenamiento de la macroeconomía". Cree que el dólar subirá a la par que la inflación y que el plan de Milei "todavía está a mitad de camino".
+NOTICIA3|Dólar MEP hoy: a cuánto cotiza este domingo 27 de diciembre
+DETALLE3|Mirá la cotización para la compra y venta del dólar MEP hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
+FUENTE3|Clarin
+NOTICIA4|La fe libertaria, las dudas por un año duro y un misterio: ¿quién le puede ganar a Milei?
+DETALLE4|El peronismo intenta aprovechar los desajustes del modelo libertario, pero cierra el 2026 en estado de confusión.
 FUENTE4|Clarin
-NOTICIA5|La furia, el silencio, la corrupción
-DETALLE5|Los agravios presidenciales contra el ámbito académico contrastan con los acuerdos parlamentarios alcanzados para aprobar la reforma política.
-FUENTE5|Clarin
-NOTICIA6|Tres playas bonaerenses para este verano: precios, atractivos y algunos de los atardeceres m...
-DETALLE6|Los balnearios del sur bonaerense ofrecen playas amplias y tranquilas.Las propuestas para la temporada a 570 km de la Ciudad.
+NOTICIA5|Acuicultura argentina 2026: un ciclo que finaliza entre el avance productivo y un retroceso ...
+DETALLE5|Mientras el sector proyecta superar las 18.000 toneladas, la reciente decisión de reducir la jerarquía del área en Agricultura no tiene en cuenta el potencial de la actividad
+FUENTE5|La Nacion
+NOTICIA6|Juan Villoro, periodista y escritor mexicano: "Hoy en día un algoritmo es más influyente que...
+DETALLE6|El escritor mexicano reflexionó sobre el lugar de los intelectuales en la era digital, el avance de ChatGPT y los riesgos de la tecnología. También habló de su padre, el filósofo Luis Villoro, y de la influencia que tuvo en su formación.
 FUENTE6|Clarin
-NOTICIA7|El drama de Beth Dobbin: fue atleta olímpica y ahora pasa 22 horas al día en cama por una en...
-DETALLE7|La velocista, de 32 años, representó a su país en los Juegos de Tokio y llegó a tener el récord escocés de los 200 metros.Hoy depende de su familia para realizar tareas tan simples como lavarse el pelo. "Sentís que tu cuerpo se está apagando", confesó en una entrevista.
-FUENTE7|Clarin
-NOTICIA8|El deporte argentino, entre el alivio y la preocupación: más presupuesto en 2027, pero con l...
-DETALLE8|El ENARD contará con 45.000 millones de pesos, casi el doble que en 2026. Sin embargo, la inversión todavía está lejos de los niveles anteriores al gobierno de Milei.El panorama plantea interrogantes en la preparación para Lima 2027 y Los Ángeles 2028.
+NOTICIA7|Kathy McManus, nutricionista de Harvard: “El objetivo es consumir cuatro porciones de cereal...
+DETALLE7|Consumir cuatro porciones de cereales integrales al día es la meta que Kathy McManus, directora del Departamento de Nutrición del Brigham and Women’s Hospital de Boston, afiliado a Harvard, planteó en un artículo de Harvard Health Letter en junio de 2020.
+FUENTE7|La Nacion
+NOTICIA8|Compraron su casa en 1987 y usaban un paso para llegar al río: 36 años después, un vecino pu...
+DETALLE8|El sendero de diez pies permitía llegar al río Webhannet.La Corte Suprema estatal consideró que la cerca limitaba el uso completo del paso compartido.
 FUENTE8|Clarin
-NOTICIA9|A un año de la Ley de Inocencia Fiscal: hay más dólares en los bancos pero el impacto es aco...
-DETALLE9|Los ahorros en moneda extranjera en los bancos alcanzaron su nivel más alto desde la salida de la convertibilidad. Cuánto compraron los argentinos en el mercado oficial y qué cambios detectan las entidades en el comportamiento de sus clientes.
+NOTICIA9|Del Internet de las Cosas al Internet de los Vivos: cuando la biología toma la palabra
+DETALLE9|La revolución ocurre cuando la tecnología se vuelve invisible y le devuelve la voz a la naturaleza.
 FUENTE9|Clarin
-NOTICIA10|Polémica decisión en la UBA: una carrera nueva pone un límite inédito en la inscripción
-DETALLE10|Es la licenciatura de Sistemas Complejos, que comparten Económicas e Ingeniería.La polémica porque choca contra el ingreso irrestricto y la respuesta institucional.
-FUENTE10|Clarin
-NOTICIA11|La teoría de Lucrecia
-DETALLE11|Una mirada que invita a priorizar la creación de símbolos comunitarios antes de debatir sobre modelos ideológicos.
+NOTICIA10|El secreto detrás de esta casa de cuatro metros de ancho: se entra por una puerta de espejo,...
+DETALLE10|El acceso a la casa se realiza a través de una gran puerta con espejo situada en la planta superior
+FUENTE10|La Nacion
+NOTICIA11|Rodrigo Fresán, escritor: “Hemingway hoy es un escritor eminentemente cancelable”
+DETALLE11|El escritor argentino acaba de publicar Sol y sombra y fiesta, un ensayo dedicado a los 100 años de Fiesta, la novela de Ernest Hemingway. Desde Madrid, reflexiona sobre la vigencia de los clásicos, la amistad conflictiva entre Hemingway y Fitzgerald y el placer de la lectura. También habla de sus próximos libros y ...
 FUENTE11|Clarin
-NOTICIA12|“La libertad de pensar no se pierde de golpe; se va cediendo de a poco, por comodidad”
-DETALLE12|Entrevista a Marcelo Kuperman. Físico e investigador del Instituto Balseiro
+NOTICIA12|Cómo fueron los días de Antoine de Saint-Exupéry en la Argentina
+DETALLE12|Antoine de Saint-Exupéry llegó a la Argentina en 1929, con la misión de organizar las rutas del correo aéreo del país.El 1° de noviembre de ese año piloteó el vuelo inaugural del correo entre Bahía Blanca y Comodoro Rivadavia y en 1931 regresó a Francia.En 1943 publicó El Principito, su obra cumbre.
 FUENTE12|Clarin
-NOTICIA13|Una nueva encuesta midió tres balotajes: Milei vs. Kicillof, Milei vs. Massa y Bullrich vs. ...
-DETALLE13|Es el último estudio nacional de la consultora Synopsis y muestra ventaja libertaria. También evaluó la gestión del Presidente, la imagen de Karina e intención de voto por espacio.
+NOTICIA13|Del "hola guapa" a los casamientos express: las cinco separaciones que sacudieron la farándu...
+DETALLE13|Con escándalos virales de verano hasta divorcios en tiempo récord, el año no dio respiro en materia sentimental.Un repaso por las rupturas más resonantes de la farándula argentina que tuvieron en vilo a los medios y a las redes.
 FUENTE13|Clarin
-NOTICIA14|Movilidad de cadera: qué es el groundwork y cómo ayuda a recuperar el movimiento
-DETALLE14|Es recomendable entrenar en el suelo para aliviar tensiones que se producen de pie en esta articulación
-FUENTE14|La Nacion
-NOTICIA15|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
-DETALLE15|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
+NOTICIA14|Cuál es el significado psicológico del dinero
+DETALLE14|La relación con el dinero puede expresar conflictos emocionales que no siempre son conscientes.El problema más profundo aparece cuando se espera que el dinero resuelva necesidades que pertenecen a otros terrenos de la vida psíquica.
+FUENTE14|Clarin
+NOTICIA15|Dólar hoy y dólar blue hoy: a cuánto cotiza este domingo 27 de diciembre
+DETALLE15|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
 FUENTE15|La Nacion
-NOTICIA16|Los pasos que Trump dio antes de capturar a Maduro y que ya repitió en Cuba
-DETALLE16|El despliegue militar, las restricciones aéreas y el cerco naval alimentan las especulaciones sobre una posible intervención estadounidense en la isla, con el 3 de enero en la mira
-FUENTE16|La Nacion
-NOTICIA17|Dilema: ¿el trigo argentino seguirá los pasos del cereal alemán?
-DETALLE17|La pérdida de calidad puede desplazar las ventas hacia mercados menos rentables
+NOTICIA16|De jaulas de pollitos a lámparas: cómo las piezas con historia conquistan la deco actual
+DETALLE16|Lejos de las antigüedades europeas tradicionales, Charlie Olivares viaja desde 2001 a aldeas de Mongolia, China, Burma, Bután y Java en busca de objetos irrepetibles. En su paso por la última edición de Estilo Pilar contó que el relato vale más que el precio.
+FUENTE16|Clarin
+NOTICIA17|Movilidad de cadera: qué es el groundwork y cómo ayuda a recuperar el movimiento
+DETALLE17|Es recomendable entrenar en el suelo para aliviar tensiones que se producen de pie en esta articulación
 FUENTE17|La Nacion
-NOTICIA18|El Súper Niño y el riesgo sanitario en la Argentina, bajo la mirada de Jorge Tartaglione: “E...
-DETALLE18|Advirtió en LN+ que la combinación de lluvias, calor y acumulación de agua favorece la proliferación del mosquito que transmite el dengue; explicó los síntomas y las medidas de prevención que deben reforzarse
+NOTICIA18|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
+DETALLE18|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
 FUENTE18|La Nacion
-NOTICIA19|Alta Fidelidad: sierra electrónica, tras las huellas de una vanguardia cordobesa
-DETALLE19|
+NOTICIA19|Los pasos que Trump dio antes de capturar a Maduro y que ya repitió en Cuba
+DETALLE19|El despliegue militar, las restricciones aéreas y el cerco naval alimentan las especulaciones sobre una posible intervención estadounidense en la isla, con el 3 de enero en la mira
 FUENTE19|La Nacion
-NOTICIA20|Una familia dejó su ciudad en EE.UU. y se mudó a 800 km para poder comprar una casa: “No lo ...
-DETALLE20|Dejó Maryland para comprar una casa en Indiana, a unos 800 km: paga solo US$250 más por mes que su alquiler y cuenta cómo fue el cambio de vida allí.
+NOTICIA20|Dilema: ¿el trigo argentino seguirá los pasos del cereal alemán?
+DETALLE20|La pérdida de calidad puede desplazar las ventas hacia mercados menos rentables
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
