@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|30.7 C - Despejado - Viento 31 km/h O
-ACTUALIZADO|2026-12-27 16:27:24
+CLIMA|30.5 C - Despejado - Viento 32 km/h O
+ACTUALIZADO|2026-12-27 16:59:47
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Estas son las 10 mejores casas de Latinoamérica que sorprenden por cómo se mimetizan con la ...
-DETALLE1|Fueron reconocidas por su innovación en diseño, sostenibilidad y conexión con el entorno local por una prestigiosa plataforma de arquitectura
+NOTICIA1|Conmoción por la muerte de Bitok Stephen durante un entrenamiento: se había casado hace dos ...
+DETALLE1|Se trata de un exlateral de la selección nigeriana Sub 23; la noticia fue confirmada por la Federación
 FUENTE1|La Nacion
-NOTICIA2|Tragedia en Camerún: estaban por entrar a un concierto, hubo una estampida y al menos 21 per...
-DETALLE2|“Estaban revisando las entradas una por una ⁠para dejar entrar a la gente. La gente empezó ‌a perder la paciencia, así que los que ⁠estaban atrás empezaron a empujar y ⁠los de delante empujaban hacia atrás”, contó un testigo de 19 años
+NOTICIA2|Pese a los trascendidos, el Reino Unido elude confirmar qué medidas prepara contra la Argent...
+DETALLE2|Según los medios locales, podría embargar bienes argentinos o bloquear la incorporación a una alianza comercial; el análisis de los expertos
 FUENTE2|La Nacion
-NOTICIA3|“Ocurre en segundos”: cuál es la principal causa de muerte en menores de cinco años, según e...
-DETALLE3|En LN+, Jorge Tartaglione, médico cardiólogo, brindó las claves fundamentales para identificar un atragantamiento y detalló las maniobras de primeros auxilios
+NOTICIA3|Alerta en Neuquén: confirman un segundo caso de hantavirus en apenas una semana
+DETALLE3|El Ministerio de Salud de la provincia informó que se trata de un hombre de 45 años que reside en la localidad de Moquehue; el anterior fue en San Martín de los Andes
 FUENTE3|La Nacion
-NOTICIA4|Manchester United respira: venció a Nottingham Forest, salió del descenso y le dio un alivio...
-DETALLE4|Con goles de Youri Tielemans y Marcus Rashford, el equipo de Old Trafford se impuso por 2 a 0 y abandonó los últimos tres puestos de la Premier League
+NOTICIA4|TC 2027: este es el cronograma de todas las fechas de la próxima temporada
+DETALLE4|La categoría más popular del automovilismo argentino se pondrá en marcha en febrero y se extenderá hasta el 12 de diciembre, cuando se conocerá al campeón
 FUENTE4|La Nacion
-NOTICIA5|República Dominicana decomisó un cargamento de diésel con destino a Cuba con apoyo de Estado...
-DETALLE5|Las autoridades incautaron 265.000 litros de combustible en un buque con bandera de Comoras por irregularidades en la documentación; el operativo se produjo en medio de la creciente presión de Donald Trump sobre La Habana
+NOTICIA5|Tragedia en Camerún: estaban por entrar a un concierto, hubo una estampida y al menos 21 per...
+DETALLE5|“Estaban revisando las entradas una por una ⁠para dejar entrar a la gente. La gente empezó ‌a perder la paciencia, así que los que ⁠estaban atrás empezaron a empujar y ⁠los de delante empujaban hacia atrás”, contó un testigo de 19 años
 FUENTE5|La Nacion
-NOTICIA6|Carina, argentina y dueña de una chocolatería en un pueblo español de 40 habitantes: "Llevam...
-DETALLE6|En el 2004 su familia trasladó su conocimiento chocolatero desde la Patagonia a Europa.Bombones con combinaciones poco habituales, dátiles rellenos de almendra y una preparación que se vende durante todo el año forman parte de su catálogo.
-FUENTE6|Clarin
-NOTICIA7|El tren Mitre a Tigre vuelve a suspender sus servicios en el verano: cuántos días estará int...
-DETALLE7|El ramal Tigre estará interrumpido durante 37 días; cuáles serán las obras de mantenimiento para mejorar el servicio
+NOTICIA6|Eisenkot promete mano dura tras los disturbios en las protestas convocadas por Netanyahu
+DETALLE6|La movilización del sábado en Tel Aviv terminó con al menos 31 policías heridos y alrededor de 100 detenidos
+FUENTE6|La Nacion
+NOTICIA7|Estas son las 10 mejores casas de Latinoamérica que sorprenden por cómo se mimetizan con la ...
+DETALLE7|Fueron reconocidas por su innovación en diseño, sostenibilidad y conexión con el entorno local por una prestigiosa plataforma de arquitectura
 FUENTE7|La Nacion
-NOTICIA8|Dibu Martínez y un manotazo salvador para Chelsea en el triunfo ante Coventry City en la Pre...
-DETALLE8|El arquero argentino fue el protagonista de una atajada espectacular y evitó el empate momentáneo; Valentín Barco ingresó pocos minutos
+NOTICIA8|“Ocurre en segundos”: cuál es la principal causa de muerte en menores de cinco años, según e...
+DETALLE8|En LN+, Jorge Tartaglione, médico cardiólogo, brindó las claves fundamentales para identificar un atragantamiento y detalló las maniobras de primeros auxilios
 FUENTE8|La Nacion
-NOTICIA9|¿La última guerra humana? Ucrania y el inquietante futuro de la batalla entre robots
-DETALLE9|El exministro de Defensa ucraniano vaticina que el conflicto será el último librado por seres humanos; la promesa de salvar vidas con la inteligencia artificial abre, sin embargo, profundos interrogantes
+NOTICIA9|Manchester United respira: venció a Nottingham Forest, salió del descenso y le dio un alivio...
+DETALLE9|Con goles de Youri Tielemans y Marcus Rashford, el equipo de Old Trafford se impuso por 2 a 0 y abandonó los últimos tres puestos de la Premier League
 FUENTE9|La Nacion
-NOTICIA10|El mito de la cuarta pirámide de Giza: qué hallaron realmente los arqueólogos hace más de do...
-DETALLE10|El supuesto hallazgo de una estructura monumental generó un impacto global en la opinión pública; los especialistas aclararon que el sitio era conocido desde el siglo XIX
+NOTICIA10|República Dominicana decomisó un cargamento de diésel con destino a Cuba con apoyo de Estado...
+DETALLE10|Las autoridades incautaron 265.000 litros de combustible en un buque con bandera de Comoras por irregularidades en la documentación; el operativo se produjo en medio de la creciente presión de Donald Trump sobre La Habana
 FUENTE10|La Nacion
-NOTICIA11|Fue el padre más querido de la TV, recibió amenazas y sufrió hasta sus últimos días por no h...
-DETALLE11|Conrad Bain, o el inolvidable Mr. Drummond para los nostálgicos, tuvo una extensa carrera en Broadway y en el cine, pero nunca vivió tanto éxito como en la serie Diff’rent Strokes (Blanco y negro); descubrí los detalles
-FUENTE11|La Nacion
-NOTICIA12|Quién es Mari, la mujer que le donó un riñón a Jimena Barón
-DETALLE12|A lo largo de más de tres décadas, María Trinidad López pasó de cuidar a la cantante en su infancia a ser parte central de su familia, madrina de su hijo menor y, ahora, la donante que le salvó la vida; los detalles en la nota
+NOTICIA11|Carina, argentina y dueña de una chocolatería en un pueblo español de 40 habitantes: "Llevam...
+DETALLE11|En el 2004 su familia trasladó su conocimiento chocolatero desde la Patagonia a Europa.Bombones con combinaciones poco habituales, dátiles rellenos de almendra y una preparación que se vende durante todo el año forman parte de su catálogo.
+FUENTE11|Clarin
+NOTICIA12|El tren Mitre a Tigre vuelve a suspender sus servicios en el verano: cuántos días estará int...
+DETALLE12|El ramal Tigre estará interrumpido durante 37 días; cuáles serán las obras de mantenimiento para mejorar el servicio
 FUENTE12|La Nacion
-NOTICIA13|El desgarrador adiós de Scott Eastwood a su padre: la foto de su infancia con Clint que conm...
-DETALLE13|El actor, que siguió los pasos de su padre en Hollywood, agradeció las muestras de cariño recibidas en los últimos días; los detalles en la nota
+NOTICIA13|Dibu Martínez y un manotazo salvador para Chelsea en el triunfo ante Coventry City en la Pre...
+DETALLE13|El arquero argentino fue el protagonista de una atajada espectacular y evitó el empate momentáneo; Valentín Barco ingresó pocos minutos
 FUENTE13|La Nacion
-NOTICIA14|La película protagonizada por Brad Pitt que dura dos horas y media y es furor en Netflix en ...
-DETALLE14|Las nuevas desventuras de Cliff Booth desembarcó en el gigante del streaming el 23 de diciembre y ya es una de las más vistas por los suscriptores; los detalles en la nota
+NOTICIA14|¿La última guerra humana? Ucrania y el inquietante futuro de la batalla entre robots
+DETALLE14|El exministro de Defensa ucraniano vaticina que el conflicto será el último librado por seres humanos; la promesa de salvar vidas con la inteligencia artificial abre, sin embargo, profundos interrogantes
 FUENTE14|La Nacion
-NOTICIA15|Emanuel Ortega pasó su primera Navidad soltero después de seis años y uno de sus hermanos lo...
-DETALLE15|Martín Ortega mostró en Instagram cómo celebró el músico la Nochebuena a dos meses de su escandalosa separación de Julieta Prandi; los detalles en la nota
+NOTICIA15|El mito de la cuarta pirámide de Giza: qué hallaron realmente los arqueólogos hace más de do...
+DETALLE15|El supuesto hallazgo de una estructura monumental generó un impacto global en la opinión pública; los especialistas aclararon que el sitio era conocido desde el siglo XIX
 FUENTE15|La Nacion
-NOTICIA16|Ámbar de Benedictis, la bisnieta de Mirtha Legrand: de formarse en París a trabajar en el ba...
-DETALLE16|La joven de 23 años mantiene un bajo perfil y, si bien siguió por el camino del arte como su familia, prefirió desempeñarse detrás de cámara; los detalles en la nota
+NOTICIA16|Fue el padre más querido de la TV, recibió amenazas y sufrió hasta sus últimos días por no h...
+DETALLE16|Conrad Bain, o el inolvidable Mr. Drummond para los nostálgicos, tuvo una extensa carrera en Broadway y en el cine, pero nunca vivió tanto éxito como en la serie Diff’rent Strokes (Blanco y negro); descubrí los detalles
 FUENTE16|La Nacion
-NOTICIA17|Ni en la heladera ni en una bolsa de plástico: esta es la mejor manera de conservar el pan s...
-DETALLE17|Un especialista explicó cuáles son los métodos de almacenamiento más adecuados; la elección depende del momento en que se planea consumir el alimento; los detalles en la nota
+NOTICIA17|Quién es Mari, la mujer que le donó un riñón a Jimena Barón
+DETALLE17|A lo largo de más de tres décadas, María Trinidad López pasó de cuidar a la cantante en su infancia a ser parte central de su familia, madrina de su hijo menor y, ahora, la donante que le salvó la vida; los detalles en la nota
 FUENTE17|La Nacion
-NOTICIA18|La esposa de Bruce Willis reveló que el actor ya no puede decir su recordada frase de Duro d...
-DETALLE18|Emma Heming Willis contó cómo la demencia frontotemporal que padece el actor comprometió su habla al punto tal que ya no puede pronunciar la inolvidable línea de su personaje John McClane; los detalles en la nota
+NOTICIA18|El desgarrador adiós de Scott Eastwood a su padre: la foto de su infancia con Clint que conm...
+DETALLE18|El actor, que siguió los pasos de su padre en Hollywood, agradeció las muestras de cariño recibidas en los últimos días; los detalles en la nota
 FUENTE18|La Nacion
-NOTICIA19|Wanda Nara despertó rumores de compromiso con Martín Migueles al mostrar la foto de un impre...
-DETALLE19|La conductora compartió varias postales de sus festejos navideños en Punta del Este; los detalles de las imágenes llamaron especialmente la atención de sus seguidores
+NOTICIA19|La película protagonizada por Brad Pitt que dura dos horas y media y es furor en Netflix en ...
+DETALLE19|Las nuevas desventuras de Cliff Booth desembarcó en el gigante del streaming el 23 de diciembre y ya es una de las más vistas por los suscriptores; los detalles en la nota
 FUENTE19|La Nacion
-NOTICIA20|Julián Weich visitó a su hijo en Córdoba y se quedó sin palabras al ver la biopiscina susten...
-DETALLE20|El conductor pasó la Navidad con “Momo” y compartió en sus redes sociales la iniciativa que tuvieron para explorar debajo del agua; los detalles en la nota
+NOTICIA20|Emanuel Ortega pasó su primera Navidad soltero después de seis años y uno de sus hermanos lo...
+DETALLE20|Martín Ortega mostró en Instagram cómo celebró el músico la Nochebuena a dos meses de su escandalosa separación de Julieta Prandi; los detalles en la nota
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
