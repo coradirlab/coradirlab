@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.9 C - Despejado - Viento 25.5 km/h O
-ACTUALIZADO|2026-12-27 07:23:50
+CLIMA|17.6 C - Despejado - Viento 26.4 km/h O
+ACTUALIZADO|2026-12-27 07:58:15
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La estrategia oficialista: Javier Milei busca acordar con gobernadores aliados un calendario...
-DETALLE1|El oficialismo pretende intercalar triunfos para neutralizar las derrotas y llegar fortalecido a las presidenciales de octubre; Santilli negocia para consensuar las fechas de los desdoblamientos
-FUENTE1|La Nacion
-NOTICIA2|El Uscis emite una nueva guía con una regla de 10 años para aplicantes de green card
-DETALLE2|El Uscis considera salida el viaje con advance parole: quiénes arriesgan una barrera de tres o 10 años, desde cuándo rige y qué perdón existe.
+NOTICIA1|Un ataque ruso dejó sin electricidad a más de 50.000 hogares en la región ucraniana de Zapor...
+DETALLE1|Las defensas del país derribaron o neutralizaron 192 aparatos, pero registraron impactos en 24 puntos y restos de aeronaves interceptadas en otros nueve lugares del territorio nacional, según el parte oficial
+FUENTE1|Infobae Mundo
+NOTICIA2|Hay alerta amarilla por tormentas fuertes para este domingo 27 de diciembre: las provincias ...
+DETALLE2|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires, la máxima será de 27 grados
 FUENTE2|La Nacion
-NOTICIA3|Dólar MEP hoy: a cuánto cotiza este domingo 27 de diciembre
-DETALLE3|Mirá la cotización para la compra y venta del dólar MEP hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
-FUENTE3|Clarin
-NOTICIA4|La fe libertaria, las dudas por un año duro y un misterio: ¿quién le puede ganar a Milei?
-DETALLE4|El peronismo intenta aprovechar los desajustes del modelo libertario, pero cierra el 2026 en estado de confusión.
-FUENTE4|Clarin
-NOTICIA5|Acuicultura argentina 2026: un ciclo que finaliza entre el avance productivo y un retroceso ...
-DETALLE5|Mientras el sector proyecta superar las 18.000 toneladas, la reciente decisión de reducir la jerarquía del área en Agricultura no tiene en cuenta el potencial de la actividad
+NOTICIA3|Accidente fatal en General Paz: murió un joven tras chocar en la bajada de Libertador
+DETALLE3|El incidente ocurrió este domingo por la mañana a la altura de la bajada de avenida del Libertador, sentido al Riachuelo; efectivos de la Policía de la Ciudad y el SAME trabajan en el lugar
+FUENTE3|La Nacion
+NOTICIA4|La estrategia oficialista: Javier Milei busca acordar con gobernadores aliados un calendario...
+DETALLE4|El oficialismo pretende intercalar triunfos para neutralizar las derrotas y llegar fortalecido a las presidenciales de octubre; Santilli negocia para consensuar las fechas de los desdoblamientos
+FUENTE4|La Nacion
+NOTICIA5|El Uscis emite una nueva guía con una regla de 10 años para aplicantes de green card
+DETALLE5|El Uscis considera salida el viaje con advance parole: quiénes arriesgan una barrera de tres o 10 años, desde cuándo rige y qué perdón existe.
 FUENTE5|La Nacion
-NOTICIA6|Juan Villoro, periodista y escritor mexicano: "Hoy en día un algoritmo es más influyente que...
-DETALLE6|El escritor mexicano reflexionó sobre el lugar de los intelectuales en la era digital, el avance de ChatGPT y los riesgos de la tecnología. También habló de su padre, el filósofo Luis Villoro, y de la influencia que tuvo en su formación.
+NOTICIA6|Dólar MEP hoy: a cuánto cotiza este domingo 27 de diciembre
+DETALLE6|Mirá la cotización para la compra y venta del dólar MEP hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
 FUENTE6|Clarin
-NOTICIA7|Kathy McManus, nutricionista de Harvard: “El objetivo es consumir cuatro porciones de cereal...
-DETALLE7|Consumir cuatro porciones de cereales integrales al día es la meta que Kathy McManus, directora del Departamento de Nutrición del Brigham and Women’s Hospital de Boston, afiliado a Harvard, planteó en un artículo de Harvard Health Letter en junio de 2020.
-FUENTE7|La Nacion
-NOTICIA8|Compraron su casa en 1987 y usaban un paso para llegar al río: 36 años después, un vecino pu...
-DETALLE8|El sendero de diez pies permitía llegar al río Webhannet.La Corte Suprema estatal consideró que la cerca limitaba el uso completo del paso compartido.
-FUENTE8|Clarin
-NOTICIA9|Del Internet de las Cosas al Internet de los Vivos: cuando la biología toma la palabra
-DETALLE9|La revolución ocurre cuando la tecnología se vuelve invisible y le devuelve la voz a la naturaleza.
+NOTICIA7|La fe libertaria, las dudas por un año duro y un misterio: ¿quién le puede ganar a Milei?
+DETALLE7|El peronismo intenta aprovechar los desajustes del modelo libertario, pero cierra el 2026 en estado de confusión.
+FUENTE7|Clarin
+NOTICIA8|Acuicultura argentina 2026: un ciclo que finaliza entre el avance productivo y un retroceso ...
+DETALLE8|Mientras el sector proyecta superar las 18.000 toneladas, la reciente decisión de reducir la jerarquía del área en Agricultura no tiene en cuenta el potencial de la actividad
+FUENTE8|La Nacion
+NOTICIA9|Juan Villoro, periodista y escritor mexicano: "Hoy en día un algoritmo es más influyente que...
+DETALLE9|El escritor mexicano reflexionó sobre el lugar de los intelectuales en la era digital, el avance de ChatGPT y los riesgos de la tecnología. También habló de su padre, el filósofo Luis Villoro, y de la influencia que tuvo en su formación.
 FUENTE9|Clarin
-NOTICIA10|El secreto detrás de esta casa de cuatro metros de ancho: se entra por una puerta de espejo,...
-DETALLE10|El acceso a la casa se realiza a través de una gran puerta con espejo situada en la planta superior
+NOTICIA10|Kathy McManus, nutricionista de Harvard: “El objetivo es consumir cuatro porciones de cereal...
+DETALLE10|Consumir cuatro porciones de cereales integrales al día es la meta que Kathy McManus, directora del Departamento de Nutrición del Brigham and Women’s Hospital de Boston, afiliado a Harvard, planteó en un artículo de Harvard Health Letter en junio de 2020.
 FUENTE10|La Nacion
-NOTICIA11|Rodrigo Fresán, escritor: “Hemingway hoy es un escritor eminentemente cancelable”
-DETALLE11|El escritor argentino acaba de publicar Sol y sombra y fiesta, un ensayo dedicado a los 100 años de Fiesta, la novela de Ernest Hemingway. Desde Madrid, reflexiona sobre la vigencia de los clásicos, la amistad conflictiva entre Hemingway y Fitzgerald y el placer de la lectura. También habla de sus próximos libros y ...
+NOTICIA11|Compraron su casa en 1987 y usaban un paso para llegar al río: 36 años después, un vecino pu...
+DETALLE11|El sendero de diez pies permitía llegar al río Webhannet.La Corte Suprema estatal consideró que la cerca limitaba el uso completo del paso compartido.
 FUENTE11|Clarin
-NOTICIA12|Cómo fueron los días de Antoine de Saint-Exupéry en la Argentina
-DETALLE12|Antoine de Saint-Exupéry llegó a la Argentina en 1929, con la misión de organizar las rutas del correo aéreo del país.El 1° de noviembre de ese año piloteó el vuelo inaugural del correo entre Bahía Blanca y Comodoro Rivadavia y en 1931 regresó a Francia.En 1943 publicó El Principito, su obra cumbre.
+NOTICIA12|Del Internet de las Cosas al Internet de los Vivos: cuando la biología toma la palabra
+DETALLE12|La revolución ocurre cuando la tecnología se vuelve invisible y le devuelve la voz a la naturaleza.
 FUENTE12|Clarin
-NOTICIA13|Del "hola guapa" a los casamientos express: las cinco separaciones que sacudieron la farándu...
-DETALLE13|Con escándalos virales de verano hasta divorcios en tiempo récord, el año no dio respiro en materia sentimental.Un repaso por las rupturas más resonantes de la farándula argentina que tuvieron en vilo a los medios y a las redes.
-FUENTE13|Clarin
-NOTICIA14|Cuál es el significado psicológico del dinero
-DETALLE14|La relación con el dinero puede expresar conflictos emocionales que no siempre son conscientes.El problema más profundo aparece cuando se espera que el dinero resuelva necesidades que pertenecen a otros terrenos de la vida psíquica.
+NOTICIA13|El secreto detrás de esta casa de cuatro metros de ancho: se entra por una puerta de espejo,...
+DETALLE13|El acceso a la casa se realiza a través de una gran puerta con espejo situada en la planta superior
+FUENTE13|La Nacion
+NOTICIA14|Rodrigo Fresán, escritor: “Hemingway hoy es un escritor eminentemente cancelable”
+DETALLE14|El escritor argentino acaba de publicar Sol y sombra y fiesta, un ensayo dedicado a los 100 años de Fiesta, la novela de Ernest Hemingway. Desde Madrid, reflexiona sobre la vigencia de los clásicos, la amistad conflictiva entre Hemingway y Fitzgerald y el placer de la lectura. También habla de sus próximos libros y ...
 FUENTE14|Clarin
-NOTICIA15|Dólar hoy y dólar blue hoy: a cuánto cotiza este domingo 27 de diciembre
-DETALLE15|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
-FUENTE15|La Nacion
-NOTICIA16|De jaulas de pollitos a lámparas: cómo las piezas con historia conquistan la deco actual
-DETALLE16|Lejos de las antigüedades europeas tradicionales, Charlie Olivares viaja desde 2001 a aldeas de Mongolia, China, Burma, Bután y Java en busca de objetos irrepetibles. En su paso por la última edición de Estilo Pilar contó que el relato vale más que el precio.
+NOTICIA15|Cómo fueron los días de Antoine de Saint-Exupéry en la Argentina
+DETALLE15|Antoine de Saint-Exupéry llegó a la Argentina en 1929, con la misión de organizar las rutas del correo aéreo del país.El 1° de noviembre de ese año piloteó el vuelo inaugural del correo entre Bahía Blanca y Comodoro Rivadavia y en 1931 regresó a Francia.En 1943 publicó El Principito, su obra cumbre.
+FUENTE15|Clarin
+NOTICIA16|Del "hola guapa" a los casamientos express: las cinco separaciones que sacudieron la farándu...
+DETALLE16|Con escándalos virales de verano hasta divorcios en tiempo récord, el año no dio respiro en materia sentimental.Un repaso por las rupturas más resonantes de la farándula argentina que tuvieron en vilo a los medios y a las redes.
 FUENTE16|Clarin
-NOTICIA17|Movilidad de cadera: qué es el groundwork y cómo ayuda a recuperar el movimiento
-DETALLE17|Es recomendable entrenar en el suelo para aliviar tensiones que se producen de pie en esta articulación
-FUENTE17|La Nacion
-NOTICIA18|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
-DETALLE18|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
+NOTICIA17|Cuál es el significado psicológico del dinero
+DETALLE17|La relación con el dinero puede expresar conflictos emocionales que no siempre son conscientes.El problema más profundo aparece cuando se espera que el dinero resuelva necesidades que pertenecen a otros terrenos de la vida psíquica.
+FUENTE17|Clarin
+NOTICIA18|Dólar hoy y dólar blue hoy: a cuánto cotiza este domingo 27 de diciembre
+DETALLE18|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
 FUENTE18|La Nacion
-NOTICIA19|Los pasos que Trump dio antes de capturar a Maduro y que ya repitió en Cuba
-DETALLE19|El despliegue militar, las restricciones aéreas y el cerco naval alimentan las especulaciones sobre una posible intervención estadounidense en la isla, con el 3 de enero en la mira
-FUENTE19|La Nacion
-NOTICIA20|Dilema: ¿el trigo argentino seguirá los pasos del cereal alemán?
-DETALLE20|La pérdida de calidad puede desplazar las ventas hacia mercados menos rentables
+NOTICIA19|De jaulas de pollitos a lámparas: cómo las piezas con historia conquistan la deco actual
+DETALLE19|Lejos de las antigüedades europeas tradicionales, Charlie Olivares viaja desde 2001 a aldeas de Mongolia, China, Burma, Bután y Java en busca de objetos irrepetibles. En su paso por la última edición de Estilo Pilar contó que el relato vale más que el precio.
+FUENTE19|Clarin
+NOTICIA20|Movilidad de cadera: qué es el groundwork y cómo ayuda a recuperar el movimiento
+DETALLE20|Es recomendable entrenar en el suelo para aliviar tensiones que se producen de pie en esta articulación
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
