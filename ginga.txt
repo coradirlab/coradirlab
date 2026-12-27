@@ -1,16 +1,16 @@
 CANAL|CoradirLab TV
 CLIMA|29.8 C - Despejado - Viento 32.5 km/h O
-ACTUALIZADO|2026-12-27 18:01:15
+ACTUALIZADO|2026-12-27 18:08:34
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Manchester United respira: venció a Nottingham Forest, salió del descenso y le dio un alivio...
-DETALLE1|Con goles de Youri Tielemans y Marcus Rashford, el equipo de Old Trafford se impuso por 2 a 0 y abandonó los últimos tres puestos de la Premier League
+NOTICIA1|La Copa Argentina, entre los premios devaluados y el creciente esfuerzo económico de los hin...
+DETALLE1|La AFA aumentó un 32% el monto que recibirá el campeón en 2027, frente al incremento interanual del 100% en las entradas; las diferencias con otros países
 FUENTE1|La Nacion
-NOTICIA2|“Puede volver a pasar”: el día que el agua se tiñó de color rosado en Mar del Plata por una ...
-DETALLE2|El fenómeno se registró en las playas céntricas y tuvo como protagonistas a los camarones; la explicación de los expertos
+NOTICIA2|Manchester United respira: venció a Nottingham Forest, salió del descenso y le dio un alivio...
+DETALLE2|Con goles de Youri Tielemans y Marcus Rashford, el equipo de Old Trafford se impuso por 2 a 0 y abandonó los últimos tres puestos de la Premier League
 FUENTE2|La Nacion
-NOTICIA3|La Copa Argentina, entre los premios devaluados y el creciente esfuerzo económico de los hin...
-DETALLE3|La AFA aumentó un 32% el monto que recibirá el campeón en 2027, frente al incremento interanual del 100% en las entradas; las diferencias con otros países
+NOTICIA3|“Puede volver a pasar”: el día que el agua se tiñó de color rosado en Mar del Plata por una ...
+DETALLE3|El fenómeno se registró en las playas céntricas y tuvo como protagonistas a los camarones; la explicación de los expertos
 FUENTE3|La Nacion
 NOTICIA4|Cuba reactiva la doctrina de la “Guerra de Todo el Pueblo” ante las amenazas militares de Trump
 DETALLE4|Las Fuerzas Armadas llamaron a organizar, armar y preparar a toda la población para una eventual agresión estadounidense y advirtieron que defenderán “cada palmo” del territorio nacional
