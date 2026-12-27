@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|20 C - Despejado - Viento 27.5 km/h O
-ACTUALIZADO|2026-12-27 09:10:36
+CLIMA|21.5 C - Despejado - Viento 27.5 km/h O
+ACTUALIZADO|2026-12-27 09:59:03
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Efemérides del 27 de diciembre: ¿qué pasó un día como hoy?
-DETALLE1|La jornada incluye el cumpleaños número 83 de Joan Manuel Serrat, entre otros aniversarios y eventos asociados a la fecha
-FUENTE1|La Nacion
-NOTICIA2|Ámbar de Benedictis, la bisnieta de Mirtha Legrand: de formarse en París a trabajar en el ba...
-DETALLE2|La joven de 23 años mantiene un bajo perfil y, si bien siguió por el camino del arte como su familia, prefirió desempeñarse detrás de cámara
-FUENTE2|La Nacion
-NOTICIA3|Cuánto gana el personal de la Gendarmería Nacional Argentina en enero de 2027
-DETALLE3|Los gendarmes mantienen los mismos montos del mes pasado, hasta que se emita una nueva actualización salarial
+NOTICIA1|Corea del Sur inició la construcción de su primer submarino nuclear y afirmó que puede defen...
+DETALLE1|El mandatario Lee Jae Myung confirmó la fabricación del navío atómico hacia la próxima década, buscando garantizar la seguridad nacional frente a Pyongyang sin depender de la ayuda de socios internacionales
+FUENTE1|Infobae Mundo
+NOTICIA2|Israel lanzó una nueva oleada de bombardeos contra Hezbollah un día después de abatir al jef...
+DETALLE2|Las FDI informaron que desmantelaron una instalación de almacenamiento de armas y un sitio utilizado previamente por la organización extremista libanesa para la producción de armamento
+FUENTE2|Infobae Mundo
+NOTICIA3|Año Nuevo Chino 2027: fecha de inicio, animal, significado y todo lo que hay que saber
+DETALLE3|El próximo 6 de febrero comenzará un nuevo ciclo en el calendario lunisolar; las características del animal que protagonizará el ciclo
 FUENTE3|La Nacion
-NOTICIA4|Volcó un camión con 24 toneladas de salmón en Neuquén: saquearon el cargamento y lo venden p...
-DETALLE4|El incidente ocurrió en la ruta 40, cuando el vehículo circulaba desde Chile hacia Brasil; la Policía local trató de impedir el robo, pero no tuvo éxito y tuvo que retirarse
+NOTICIA4|Calendario electoral: cuándo se vota para gobernador en Santa Fe 2027
+DETALLE4|La provincia anunció las fechas de los comicios del año próximo; qué se vota en cada departamento
 FUENTE4|La Nacion
-NOTICIA5|Las leyes para frenar al ICE y favorecer a los inmigrantes que impulsa California para aplic...
-DETALLE5|Qué leyes de California contra el ICE entran en vigor en 2027: arrestos cerca de tribunales, vehículos de alquiler, guantes eléctricos y detención privada.
+NOTICIA5|Calendario electoral 2027: fecha confirmada para votar presidente en la Argentina
+DETALLE5|El próximo año conovocará a los argentinos nuevamente a las urnas; qué cargos se eligen y cómo se votará en los comicios
 FUENTE5|La Nacion
-NOTICIA6|Confirmado: este es el precio con el que abre el dólar el lunes 28 de diciembre
-DETALLE6|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
+NOTICIA6|¿Feriados 2027? Qué se sabe de los fines de semana largos y las fechas inamovibles, a falta ...
+DETALLE6|El calendario para el próximo año ya permite organizar las actividades principales; restan las definiciones oficiales sobre los días no laborables con fines turísticos
 FUENTE6|La Nacion
-NOTICIA7|Putin dijo que hay “cierta química” en la relación con Trump: “Confío en él y espero que él ...
-DETALLE7|El líder ruso expresó confianza en que ese vínculo dé resultados concretos para terminar la guerra en Ucrania. El sábado Volodimir Zelensky había acusado al jefe del Kremlin de sabotear los esfuerzos diplomáticos tras la nueva ola de ataques de Moscú
-FUENTE7|Infobae Mundo
-NOTICIA8|Los serbios votan a su futuro presidente: los estudiantes buscan abrir una nueva etapa y dej...
-DETALLE8|La elección, con solo tres candidatos presidenciales, la cifra más baja en casi 25 años, llega tras la caída electoral del partido que dominó la política del país durante más de una década y la suspensión de las propagandas por la tragedia de Baric
-FUENTE8|Infobae Mundo
-NOTICIA9|El calvario de un tenista, rival de Argentina en la Davis: a los 24 años deberá someterse a ...
-DETALLE9|El jugador, que fue semifinalista junior en Roland Garros, estaba recuperándose de una fractura por estrés en el pie izquierdo y afrontará un momento riesgoso
+NOTICIA7|PNC de Anses: cuál es el monto de las Pensiones No Contributivas en enero de 2027
+DETALLE7|Las pensiones aumentan un 1,52%; cuáles son las cifras con el bono para el primer mes del año
+FUENTE7|La Nacion
+NOTICIA8|A cuánto llega la jubilación mínima en enero de 2027
+DETALLE8|Los haberes previsionales se ajustan en un 1,52% por el último índice de inflación; cuáles son las cifras del primer mes del año
+FUENTE8|La Nacion
+NOTICIA9|Aumenta la AUH: de cuánto es la la Asignación Universal por Hijo en enero 2027
+DETALLE9|En el primer mes del año la ayuda económica se incrementa en un 1,52%, cuáles son los nuevos valores, según el caso
 FUENTE9|La Nacion
-NOTICIA10|Fórmula 1: dos estadísticas en las que se destacó Alpine, y que tendrá que revalidar para se...
-DETALLE10|Es el equipo que más evolucionó en la temporada, al recortarle 9 décimas a Mercedes, y el tercero en fiabilidad
+NOTICIA10|Jubilaciones de Anses: cuánto cobro en enero 2027 con el aumento y el bono
+DETALLE10|Los haberes previsionales aumentan un 1,52%, de acuerdo al último índice de inflación que publicó el Indec; cuáles son las cifras para el primer mes del año
 FUENTE10|La Nacion
-NOTICIA11|El plan secreto de un hincha de Racing para jugar, la vida por una entrada y la intimidad de...
-DETALLE11|A un cuarto de siglo del título que rompió una racha de 35 años de sequía, fanáticos y jugadores que se volvieron racinguistas revelan historias de aquella conquista en tiempos de una Argentina en plena crisis
+NOTICIA11|Monto de la Asignación Universal por Hijo: de cuánto es la AUH en enero 2027, con el aumento...
+DETALLE11|En el primer mes del año la prestación aumenta un 1,52%, cuáles son los nuevos valores, según el caso
 FUENTE11|La Nacion
-NOTICIA12|Noticias del DHS: la tabla del Uscis para pedir el Ajuste de Estatus y la green card en dici...
-DETALLE12|Ajuste de estatus en diciembre de 2026: el Uscis fija la tabla de fechas de presentación para familiares y empleo. Estas son las categorías que avanzaron.
+NOTICIA12|Cuándo es el Año Nuevo Chino 2027: el animal y su significado
+DETALLE12|El próximo 6 de febrero comenzará un nuevo ciclo en el calendario lunisolar; las características del animal que protagonizará el ciclo
 FUENTE12|La Nacion
-NOTICIA13|Accidente fatal en General Paz: murió un joven tras chocar en la bajada de Libertador
-DETALLE13|El incidente ocurrió este domingo por la mañana a la altura de la bajada de avenida del Libertador, sentido al Riachuelo; efectivos de la Policía de la Ciudad y el SAME trabajan en el lugar
+NOTICIA13|¿Es feriado? Cuándo cae Reyes en la Argentina 2027
+DETALLE13|La celebración religiosa e infantil tiene su fecha en los primeros días de enero; qué dice el calendario oficial de feriados al respecto
 FUENTE13|La Nacion
-NOTICIA14|Un ataque ruso dejó sin electricidad a más de 50.000 hogares en la región ucraniana de Zapor...
-DETALLE14|Las defensas del país derribaron o neutralizaron 192 aparatos, pero registraron impactos en 24 puntos y restos de aeronaves interceptadas en otros nueve lugares del territorio nacional, según el parte oficial
-FUENTE14|Infobae Mundo
-NOTICIA15|Hay alerta amarilla por tormentas fuertes para este domingo 27 de diciembre: las provincias ...
-DETALLE15|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires, la máxima será de 27 grados
+NOTICIA14|Fin de semana extralargo: cuándo son los feriados de Carnaval 2027 en la Argentina
+DETALLE14|La celebración genera un fin de semana extendido de cuatro días; cuál es la fecha exacta y cuál es el motivo por el que puede cambiar de mes
+FUENTE14|La Nacion
+NOTICIA15|Calendario electoral: cuándo se vota para gobernador en Tucumán 2027
+DETALLE15|La provincia definirá sus autoridades en una fecha diferente a la de los comicios nacionales; qué cargos se renuevan
 FUENTE15|La Nacion
-NOTICIA16|Lydia Bosch, a los 60 años, tiene claro qué es lo más importante en su vida: "El tiempo es e...
-DETALLE16|La actriz española reflexionó sobre los cambios que experimentó en su manera de entender la felicidad al llegar a la madurez. Qué dice la psicología sobre la importancia de reorganizar las prioridades a medida que envejecemos.
-FUENTE16|Clarin
-NOTICIA17|Dave Ramsey, experto financiero, sobre las apuestas deportivas: “Los hombres de la Generació...
-DETALLE17|El experto financiero estadounidense advirtió sobre el crecimiento de las apuestas entre los jóvenes. También cuestionó el consumo impulsivo y las promesas de dinero fácil en las redes sociales.
-FUENTE17|Clarin
-NOTICIA18|La estrategia oficialista: Javier Milei busca acordar con gobernadores aliados un calendario...
-DETALLE18|El oficialismo pretende intercalar triunfos para neutralizar las derrotas y llegar fortalecido a las presidenciales de octubre; Santilli negocia para consensuar las fechas de los desdoblamientos
+NOTICIA16|Calendario electoral: cuándo se vota para gobernador en Neuquén 2027
+DETALLE16|La provincia desdobla sus comicios de los nacionales; qué autoridades se eligen en la votación y todos los detalles, a continuación
+FUENTE16|La Nacion
+NOTICIA17|¿Es feriado el 1° de enero de 2027 en la Argentina?
+DETALLE17|La jornada es asueto en todo el país; qué día cae y cómo funcionana los servicios públicos
+FUENTE17|La Nacion
+NOTICIA18|El calendario de diciembre 2026 para imprimir en papel en la Argentina
+DETALLE18|Para tener a mano las fechas importantes del último mes del año es sumamente útil la opción en papel
 FUENTE18|La Nacion
-NOTICIA19|El Uscis emite una nueva guía con una regla de 10 años para aplicantes de green card
-DETALLE19|El Uscis considera salida el viaje con advance parole: quiénes arriesgan una barrera de tres o 10 años, desde cuándo rige y qué perdón existe.
+NOTICIA19|Fin del misterio: ¿este 2027 es un año bisiesto?
+DETALLE19|Cada cuatro año los calendarios sufren una modificación y se les debe agregar un día; ¿de dónde surge el término “bisiesto”?
 FUENTE19|La Nacion
-NOTICIA20|Dólar tarjeta hoy: a cuánto cotiza este domingo 27 de diciembre
-DETALLE20|Mirá la cotización para la compra y venta del dólar tarjeta hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
-FUENTE20|Clarin
+NOTICIA20|Fin de las demoras y las escalas: con una inversión de US$80 millones y 239.000 m2 renovados...
+DETALLE20|Las obras culminaron este mes; se hizo una plataforma de estacionamiento con siete posiciones para aviones de fuselaje estrecho, entre otras refacciones
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
