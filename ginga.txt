@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|19 C - Despejado - Viento 27.2 km/h O
-ACTUALIZADO|2026-12-27 08:35:41
+CLIMA|20 C - Despejado - Viento 27.5 km/h O
+ACTUALIZADO|2026-12-27 09:01:14
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Los serbios votan a su futuro presidente: los estudiantes buscan abrir una nueva etapa y dej...
-DETALLE1|La elección, con solo tres candidatos presidenciales, la cifra más baja en casi 25 años, llega tras la caída electoral del partido que dominó la política del país durante más de una década y la suspensión de las propagandas por la tragedia de Baric
+NOTICIA1|Putin dijo que hay “cierta química” en la relación con Trump: “Confío en él y espero que él ...
+DETALLE1|El líder ruso expresó confianza en que ese vínculo dé resultados concretos para terminar la guerra en Ucrania. El sábado Volodimir Zelensky había acusado al jefe del Kremlin de sabotear los esfuerzos diplomáticos tras la nueva ola de ataques de Moscú
 FUENTE1|Infobae Mundo
-NOTICIA2|El calvario de un tenista, rival de Argentina en la Davis: a los 24 años deberá someterse a ...
-DETALLE2|El jugador, que fue semifinalista junior en Roland Garros, estaba recuperándose de una fractura por estrés en el pie izquierdo y afrontará un momento riesgoso
-FUENTE2|La Nacion
-NOTICIA3|Fórmula 1: dos estadísticas en las que se destacó Alpine, y que tendrá que revalidar para se...
-DETALLE3|Es el equipo que más evolucionó en la temporada, al recortarle 9 décimas a Mercedes, y el tercero en fiabilidad
+NOTICIA2|Los serbios votan a su futuro presidente: los estudiantes buscan abrir una nueva etapa y dej...
+DETALLE2|La elección, con solo tres candidatos presidenciales, la cifra más baja en casi 25 años, llega tras la caída electoral del partido que dominó la política del país durante más de una década y la suspensión de las propagandas por la tragedia de Baric
+FUENTE2|Infobae Mundo
+NOTICIA3|El calvario de un tenista, rival de Argentina en la Davis: a los 24 años deberá someterse a ...
+DETALLE3|El jugador, que fue semifinalista junior en Roland Garros, estaba recuperándose de una fractura por estrés en el pie izquierdo y afrontará un momento riesgoso
 FUENTE3|La Nacion
-NOTICIA4|El plan secreto de un hincha de Racing para jugar, la vida por una entrada y la intimidad de...
-DETALLE4|A un cuarto de siglo del título que rompió una racha de 35 años de sequía, fanáticos y jugadores que se volvieron racinguistas revelan historias de aquella conquista en tiempos de una Argentina en plena crisis
+NOTICIA4|Fórmula 1: dos estadísticas en las que se destacó Alpine, y que tendrá que revalidar para se...
+DETALLE4|Es el equipo que más evolucionó en la temporada, al recortarle 9 décimas a Mercedes, y el tercero en fiabilidad
 FUENTE4|La Nacion
-NOTICIA5|Noticias del DHS: la tabla del Uscis para pedir el Ajuste de Estatus y la green card en dici...
-DETALLE5|Ajuste de estatus en diciembre de 2026: el Uscis fija la tabla de fechas de presentación para familiares y empleo. Estas son las categorías que avanzaron.
+NOTICIA5|El plan secreto de un hincha de Racing para jugar, la vida por una entrada y la intimidad de...
+DETALLE5|A un cuarto de siglo del título que rompió una racha de 35 años de sequía, fanáticos y jugadores que se volvieron racinguistas revelan historias de aquella conquista en tiempos de una Argentina en plena crisis
 FUENTE5|La Nacion
-NOTICIA6|Accidente fatal en General Paz: murió un joven tras chocar en la bajada de Libertador
-DETALLE6|El incidente ocurrió este domingo por la mañana a la altura de la bajada de avenida del Libertador, sentido al Riachuelo; efectivos de la Policía de la Ciudad y el SAME trabajan en el lugar
+NOTICIA6|Noticias del DHS: la tabla del Uscis para pedir el Ajuste de Estatus y la green card en dici...
+DETALLE6|Ajuste de estatus en diciembre de 2026: el Uscis fija la tabla de fechas de presentación para familiares y empleo. Estas son las categorías que avanzaron.
 FUENTE6|La Nacion
-NOTICIA7|Un ataque ruso dejó sin electricidad a más de 50.000 hogares en la región ucraniana de Zapor...
-DETALLE7|Las defensas del país derribaron o neutralizaron 192 aparatos, pero registraron impactos en 24 puntos y restos de aeronaves interceptadas en otros nueve lugares del territorio nacional, según el parte oficial
-FUENTE7|Infobae Mundo
-NOTICIA8|Hay alerta amarilla por tormentas fuertes para este domingo 27 de diciembre: las provincias ...
-DETALLE8|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires, la máxima será de 27 grados
-FUENTE8|La Nacion
-NOTICIA9|Lydia Bosch, a los 60 años, tiene claro qué es lo más importante en su vida: "El tiempo es e...
-DETALLE9|La actriz española reflexionó sobre los cambios que experimentó en su manera de entender la felicidad al llegar a la madurez. Qué dice la psicología sobre la importancia de reorganizar las prioridades a medida que envejecemos.
-FUENTE9|Clarin
-NOTICIA10|Dave Ramsey, experto financiero, sobre las apuestas deportivas: “Los hombres de la Generació...
-DETALLE10|El experto financiero estadounidense advirtió sobre el crecimiento de las apuestas entre los jóvenes. También cuestionó el consumo impulsivo y las promesas de dinero fácil en las redes sociales.
+NOTICIA7|Accidente fatal en General Paz: murió un joven tras chocar en la bajada de Libertador
+DETALLE7|El incidente ocurrió este domingo por la mañana a la altura de la bajada de avenida del Libertador, sentido al Riachuelo; efectivos de la Policía de la Ciudad y el SAME trabajan en el lugar
+FUENTE7|La Nacion
+NOTICIA8|Un ataque ruso dejó sin electricidad a más de 50.000 hogares en la región ucraniana de Zapor...
+DETALLE8|Las defensas del país derribaron o neutralizaron 192 aparatos, pero registraron impactos en 24 puntos y restos de aeronaves interceptadas en otros nueve lugares del territorio nacional, según el parte oficial
+FUENTE8|Infobae Mundo
+NOTICIA9|Hay alerta amarilla por tormentas fuertes para este domingo 27 de diciembre: las provincias ...
+DETALLE9|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires, la máxima será de 27 grados
+FUENTE9|La Nacion
+NOTICIA10|Lydia Bosch, a los 60 años, tiene claro qué es lo más importante en su vida: "El tiempo es e...
+DETALLE10|La actriz española reflexionó sobre los cambios que experimentó en su manera de entender la felicidad al llegar a la madurez. Qué dice la psicología sobre la importancia de reorganizar las prioridades a medida que envejecemos.
 FUENTE10|Clarin
-NOTICIA11|La estrategia oficialista: Javier Milei busca acordar con gobernadores aliados un calendario...
-DETALLE11|El oficialismo pretende intercalar triunfos para neutralizar las derrotas y llegar fortalecido a las presidenciales de octubre; Santilli negocia para consensuar las fechas de los desdoblamientos
-FUENTE11|La Nacion
-NOTICIA12|El Uscis emite una nueva guía con una regla de 10 años para aplicantes de green card
-DETALLE12|El Uscis considera salida el viaje con advance parole: quiénes arriesgan una barrera de tres o 10 años, desde cuándo rige y qué perdón existe.
+NOTICIA11|Dave Ramsey, experto financiero, sobre las apuestas deportivas: “Los hombres de la Generació...
+DETALLE11|El experto financiero estadounidense advirtió sobre el crecimiento de las apuestas entre los jóvenes. También cuestionó el consumo impulsivo y las promesas de dinero fácil en las redes sociales.
+FUENTE11|Clarin
+NOTICIA12|La estrategia oficialista: Javier Milei busca acordar con gobernadores aliados un calendario...
+DETALLE12|El oficialismo pretende intercalar triunfos para neutralizar las derrotas y llegar fortalecido a las presidenciales de octubre; Santilli negocia para consensuar las fechas de los desdoblamientos
 FUENTE12|La Nacion
-NOTICIA13|Dólar tarjeta hoy: a cuánto cotiza este domingo 27 de diciembre
-DETALLE13|Mirá la cotización para la compra y venta del dólar tarjeta hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
-FUENTE13|Clarin
-NOTICIA14|Dólar CCL hoy: a cuánto cotiza este domingo 27 de diciembre
-DETALLE14|Mirá la cotización para la compra y venta del dólar CCL hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
+NOTICIA13|El Uscis emite una nueva guía con una regla de 10 años para aplicantes de green card
+DETALLE13|El Uscis considera salida el viaje con advance parole: quiénes arriesgan una barrera de tres o 10 años, desde cuándo rige y qué perdón existe.
+FUENTE13|La Nacion
+NOTICIA14|Dólar tarjeta hoy: a cuánto cotiza este domingo 27 de diciembre
+DETALLE14|Mirá la cotización para la compra y venta del dólar tarjeta hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
 FUENTE14|Clarin
-NOTICIA15|Dólar MEP hoy: a cuánto cotiza este domingo 27 de diciembre
-DETALLE15|Mirá la cotización para la compra y venta del dólar MEP hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
+NOTICIA15|Dólar CCL hoy: a cuánto cotiza este domingo 27 de diciembre
+DETALLE15|Mirá la cotización para la compra y venta del dólar CCL hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
 FUENTE15|Clarin
-NOTICIA16|La fe libertaria, las dudas por un año duro y un misterio: ¿quién le puede ganar a Milei?
-DETALLE16|El peronismo intenta aprovechar los desajustes del modelo libertario, pero cierra el 2026 en estado de confusión.
+NOTICIA16|Dólar MEP hoy: a cuánto cotiza este domingo 27 de diciembre
+DETALLE16|Mirá la cotización para la compra y venta del dólar MEP hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
 FUENTE16|Clarin
-NOTICIA17|Acuicultura argentina 2026: un ciclo que finaliza entre el avance productivo y un retroceso ...
-DETALLE17|Mientras el sector proyecta superar las 18.000 toneladas, la reciente decisión de reducir la jerarquía del área en Agricultura no tiene en cuenta el potencial de la actividad
-FUENTE17|La Nacion
-NOTICIA18|Juan Villoro, periodista y escritor mexicano: "Hoy en día un algoritmo es más influyente que...
-DETALLE18|El escritor mexicano reflexionó sobre el lugar de los intelectuales en la era digital, el avance de ChatGPT y los riesgos de la tecnología. También habló de su padre, el filósofo Luis Villoro, y de la influencia que tuvo en su formación.
-FUENTE18|Clarin
-NOTICIA19|Kathy McManus, nutricionista de Harvard: “El objetivo es consumir cuatro porciones de cereal...
-DETALLE19|Consumir cuatro porciones de cereales integrales al día es la meta que Kathy McManus, directora del Departamento de Nutrición del Brigham and Women’s Hospital de Boston, afiliado a Harvard, planteó en un artículo de Harvard Health Letter en junio de 2020.
-FUENTE19|La Nacion
-NOTICIA20|Compraron su casa en 1987 y usaban un paso para llegar al río: 36 años después, un vecino pu...
-DETALLE20|El sendero de diez pies permitía llegar al río Webhannet.La Corte Suprema estatal consideró que la cerca limitaba el uso completo del paso compartido.
-FUENTE20|Clarin
+NOTICIA17|La fe libertaria, las dudas por un año duro y un misterio: ¿quién le puede ganar a Milei?
+DETALLE17|El peronismo intenta aprovechar los desajustes del modelo libertario, pero cierra el 2026 en estado de confusión.
+FUENTE17|Clarin
+NOTICIA18|Acuicultura argentina 2026: un ciclo que finaliza entre el avance productivo y un retroceso ...
+DETALLE18|Mientras el sector proyecta superar las 18.000 toneladas, la reciente decisión de reducir la jerarquía del área en Agricultura no tiene en cuenta el potencial de la actividad
+FUENTE18|La Nacion
+NOTICIA19|Juan Villoro, periodista y escritor mexicano: "Hoy en día un algoritmo es más influyente que...
+DETALLE19|El escritor mexicano reflexionó sobre el lugar de los intelectuales en la era digital, el avance de ChatGPT y los riesgos de la tecnología. También habló de su padre, el filósofo Luis Villoro, y de la influencia que tuvo en su formación.
+FUENTE19|Clarin
+NOTICIA20|Kathy McManus, nutricionista de Harvard: “El objetivo es consumir cuatro porciones de cereal...
+DETALLE20|Consumir cuatro porciones de cereales integrales al día es la meta que Kathy McManus, directora del Departamento de Nutrición del Brigham and Women’s Hospital de Boston, afiliado a Harvard, planteó en un artículo de Harvard Health Letter en junio de 2020.
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
