@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|29.3 C - Mayormente despejado - Viento 24.3 km/h O
-ACTUALIZADO|2026-12-27 14:38:28
+CLIMA|30 C - Despejado - Viento 25.4 km/h O
+ACTUALIZADO|2026-12-27 15:01:14
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Viento, lluvia y nieve: el fenómeno que pasará frente a Nueva York después de la tormenta de...
-DETALLE1|El nor'easter en Nueva York llega el lunes 28 con 1 a 2 pulgadas de lluvia, ráfagas de hasta 55 mph y riesgo de inundación costera. Vigilancias vigentes.
+NOTICIA1|El goleador y jugador mejor pago del calcio y la joven estrella que Real Madrid puede repesc...
+DETALLE1|Lautaro Martínez cobra 9 millones de euros por año en Inter; Nico Paz, la inversión que hizo Como y la llave que tiene Florentino Pérez para regresarlo al club
 FUENTE1|La Nacion
-NOTICIA2|Karina Milei visitó Corrientes: se complica la situación en las provincias del Litoral con l...
-DETALLE2|En Paso de la Patria la crecida del Paraná afecta a casi el 80% de la localidad y más de 400 familias se fueron por sus propios medios; la funcionaria llegó a la zona con una comitiva de ministros
+NOTICIA2|Recoleta: definen qué pasará en 2027 con las clases en el histórico colegio que sufrió el de...
+DETALLE2|Las autoridades del Nuevo Guido Spano afirmaron que el ciclo lectivo comenzará, aunque hay dudas sobre la sede
 FUENTE2|La Nacion
-NOTICIA3|Rescataron a un adolescente de 15 años que fue atropellado por el tren San Martín en Devoto
-DETALLE3|La víctima quedó debajo de la parte delantera de la formación de ferrocarril ramal Pilar; fue trasladado de urgencia al Hospital Pirovano debido a las lesiones
+NOTICIA3|El doloroso posteo de Nancy Dupláa tras la muerte de su padre
+DETALLE3|La actriz recordó a Julio Dupláa, reconocido referente del tango y la milonga porteña, quien falleció a los 89 años
 FUENTE3|La Nacion
-NOTICIA4|Mariano Recalde propuso que el subte de la ciudad de Buenos Aires sea gratis
-DETALLE4|El senador nacional y presidente del Partido Justicialista en la Ciudad apuntó contra la gestión macrista; “Buenos Aires tiene que dejar de ser tan cara para los porteños”, afirmó
+NOTICIA4|Viento, lluvia y nieve: el fenómeno que pasará frente a Nueva York después de la tormenta de...
+DETALLE4|El nor'easter en Nueva York llega el lunes 28 con 1 a 2 pulgadas de lluvia, ráfagas de hasta 55 mph y riesgo de inundación costera. Vigilancias vigentes.
 FUENTE4|La Nacion
-NOTICIA5|Pilar Sordo aborda la diferencia entre el tiempo que marca el reloj y el que sentimos: “En u...
-DETALLE5|En una entrevista con LA NACION, Pilar Sordo analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA5|Karina Milei visitó Corrientes: se complica la situación en las provincias del Litoral con l...
+DETALLE5|En Paso de la Patria la crecida del Paraná afecta a casi el 80% de la localidad y más de 400 familias se fueron por sus propios medios; la funcionaria llegó a la zona con una comitiva de ministros
 FUENTE5|La Nacion
-NOTICIA6|A partir de los 40 años, qué estudio se utiliza para detectar cambios en las mamas de forma ...
-DETALLE6|Jorge Tartaglione explicó por qué este chequeo resulta fundamental para detectar lesiones que todavía no pueden advertirse mediante el tacto; qué información brindan los controles
+NOTICIA6|Rescataron a un adolescente de 15 años que fue atropellado por el tren San Martín en Devoto
+DETALLE6|La víctima quedó debajo de la parte delantera de la formación de ferrocarril ramal Pilar; fue trasladado de urgencia al Hospital Pirovano debido a las lesiones
 FUENTE6|La Nacion
-NOTICIA7|Caída mortal en alta montaña: rescatan a un joven de 18 años y recuperan el cuerpo de su padre
-DETALLE7|El joven, que estuvo varias horas colgado de una cuerda en el pico Veleta, resultó herido y fue trasladado a un hospital en Granada.Su padre, de 53 años, se precipitó en una zona de difícil acceso y falleció. El complejo operativo para retirar el cuerpo.
-FUENTE7|Clarin
-NOTICIA8|Leonardo da Vinci, genio del Renacimiento: "Los hombres geniales empiezan grandes obras, los...
-DETALLE8|El talento y la creatividad permiten imaginar grandes proyectos, pero son la perseverancia y el trabajo los que hacen posible concretarlos.Una reflexión atribuida a Leonardo da Vinci que conserva toda su vigencia y nos invita a descubrir el verdadero valor de la constancia.
-FUENTE8|Clarin
-NOTICIA9|Gustavo Quinteros, ilusionado como DT de Vélez: “Quiero ganar la Sudamericana; hay que pensa...
-DETALLE9|Tras un paso por Gremio e Independiente, el técnico regresó al club de Liniers, donde ganó la Liga Profesional 2024
+NOTICIA7|Mariano Recalde propuso que el subte de la ciudad de Buenos Aires sea gratis
+DETALLE7|El senador nacional y presidente del Partido Justicialista en la Ciudad apuntó contra la gestión macrista; “Buenos Aires tiene que dejar de ser tan cara para los porteños”, afirmó
+FUENTE7|La Nacion
+NOTICIA8|Pilar Sordo aborda la diferencia entre el tiempo que marca el reloj y el que sentimos: “En u...
+DETALLE8|En una entrevista con LA NACION, Pilar Sordo analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+FUENTE8|La Nacion
+NOTICIA9|A partir de los 40 años, qué estudio se utiliza para detectar cambios en las mamas de forma ...
+DETALLE9|Jorge Tartaglione explicó por qué este chequeo resulta fundamental para detectar lesiones que todavía no pueden advertirse mediante el tacto; qué información brindan los controles
 FUENTE9|La Nacion
-NOTICIA10|El régimen de Irán advirtió que continuará con su programa nuclear “con más fuerza que antes”
-DETALLE10|Mohammad Eslami, director de la Organización de la Energía Atómica persa, negó que Teherán esté negociand la salida de su uranio enriquecido del país: “La transferencia de este material no está en absoluto sobre la mesa”
-FUENTE10|Infobae Mundo
-NOTICIA11|Cuándo se estrena Avenida Brasil 2: se conoció el primer tráiler oficial
-DETALLE11|La exitosa telenovela brasileña vuelve a la pantalla chica en 2027 con el mismo elenco que en la primera temporada; después de 14 años se reveló la trama principal
-FUENTE11|La Nacion
-NOTICIA12|Mauro Icardi reveló el sexo del bebé que espera con La China Suárez con una romántica foto
-DETALLE12|El futbolista publicó una nueva imagen de su Navidad con la actriz.Con un sutil mensaje, contó si el bebé será nena o nene.
-FUENTE12|Clarin
-NOTICIA13|Rating del sábado: con Mirtha repetida y sin Andy, ¿qué fue lo más visto de un día con númer...
-DETALLE13|La marca más alta de este 26 de diciembre fue de apenas 5,6 puntos.Sorpresivo empate entre Net TV y Canal 7.Los que ganaron en cada señal.
-FUENTE13|Clarin
-NOTICIA14|Dibu Martínez y un manotazo salvador para Chelsea en el triunfo ante Coventry City en la Pre...
-DETALLE14|El arquero argentino fue el protagonista de una atajada espectacular y evitó el empate momentáneo; Valentín Barco ingresó pocos minutos
+NOTICIA10|Caída mortal en alta montaña: rescatan a un joven de 18 años y recuperan el cuerpo de su padre
+DETALLE10|El joven, que estuvo varias horas colgado de una cuerda en el pico Veleta, resultó herido y fue trasladado a un hospital en Granada.Su padre, de 53 años, se precipitó en una zona de difícil acceso y falleció. El complejo operativo para retirar el cuerpo.
+FUENTE10|Clarin
+NOTICIA11|Leonardo da Vinci, genio del Renacimiento: "Los hombres geniales empiezan grandes obras, los...
+DETALLE11|El talento y la creatividad permiten imaginar grandes proyectos, pero son la perseverancia y el trabajo los que hacen posible concretarlos.Una reflexión atribuida a Leonardo da Vinci que conserva toda su vigencia y nos invita a descubrir el verdadero valor de la constancia.
+FUENTE11|Clarin
+NOTICIA12|Gustavo Quinteros, ilusionado como DT de Vélez: “Quiero ganar la Sudamericana; hay que pensa...
+DETALLE12|Tras un paso por Gremio e Independiente, el técnico regresó al club de Liniers, donde ganó la Liga Profesional 2024
+FUENTE12|La Nacion
+NOTICIA13|El régimen de Irán advirtió que continuará con su programa nuclear “con más fuerza que antes”
+DETALLE13|Mohammad Eslami, director de la Organización de la Energía Atómica persa, negó que Teherán esté negociand la salida de su uranio enriquecido del país: “La transferencia de este material no está en absoluto sobre la mesa”
+FUENTE13|Infobae Mundo
+NOTICIA14|Cuándo se estrena Avenida Brasil 2: se conoció el primer tráiler oficial
+DETALLE14|La exitosa telenovela brasileña vuelve a la pantalla chica en 2027 con el mismo elenco que en la primera temporada; después de 14 años se reveló la trama principal
 FUENTE14|La Nacion
-NOTICIA15|Evacuaron un tren en Dinamarca por una posible amenaza terrorista y detuvieron a un pasajero
-DETALLE15|La policía danesa arrestó al sospechoso en Hørning y anunció que sería imputado por amenazas, mientras investigaba el episodio en el este de Jutlandia y aseguró que no había peligro para las personas
-FUENTE15|Infobae Mundo
-NOTICIA16|El mensaje de Silvio Rodríguez que se viralizó ante una posible invasión de Estados Unidos a...
-DETALLE16|El músico cubano describió el deterioro económico y social de la isla y reconoció que nunca había visto a su país en una situación tan crítica. “Quieren exterminarnos como pueblo”, advirtió ante las amenazas de Washington.
+NOTICIA15|Mauro Icardi reveló el sexo del bebé que espera con La China Suárez con una romántica foto
+DETALLE15|El futbolista publicó una nueva imagen de su Navidad con la actriz.Con un sutil mensaje, contó si el bebé será nena o nene.
+FUENTE15|Clarin
+NOTICIA16|Rating del sábado: con Mirtha repetida y sin Andy, ¿qué fue lo más visto de un día con númer...
+DETALLE16|La marca más alta de este 26 de diciembre fue de apenas 5,6 puntos.Sorpresivo empate entre Net TV y Canal 7.Los que ganaron en cada señal.
 FUENTE16|Clarin
-NOTICIA17|United Cup 2027: cuándo juega Argentina y quiénes son sus rivales
-DETALLE17|El certamen por equipos que abre la competencia de la temporada oficia de antesala y preparación del primer Grand Slam de la temporada
+NOTICIA17|Dibu Martínez y un manotazo salvador para Chelsea en el triunfo ante Coventry City en la Pre...
+DETALLE17|El arquero argentino fue el protagonista de una atajada espectacular y evitó el empate momentáneo; Valentín Barco ingresó pocos minutos
 FUENTE17|La Nacion
-NOTICIA18|Por qué los artrópodos prehistóricos alcanzaron tamaños gigantescos: un estudio cuestiona la...
-DETALLE18|El análisis de icnofósiles indica que la fauna de esa era estaba dominada por especies pequeñas, cuyas marcas conservadas permiten reconstruir con mayor precisión sus hábitats y comportamientos en distintos ambientes
+NOTICIA18|Evacuaron un tren en Dinamarca por una posible amenaza terrorista y detuvieron a un pasajero
+DETALLE18|La policía danesa arrestó al sospechoso en Hørning y anunció que sería imputado por amenazas, mientras investigaba el episodio en el este de Jutlandia y aseguró que no había peligro para las personas
 FUENTE18|Infobae Mundo
-NOTICIA19|Cómo convertir un televisor viejo en Smart TV por HDMI sin comprar uno nuevo: opciones y pre...
-DETALLE19|Con un dispositivo de streaming conectado al puerto HDMI es posible acceder a Netflix, YouTube y otras aplicaciones desde un televisor convencional
-FUENTE19|La Nacion
-NOTICIA20|Sin rejas ni muros: la curiosa cárcel alemana donde los presos conviven con familias
-DETALLE20|Ubicada en el sur del país, esta institución rompe con el modelo tradicional de castigo para los delincuentes.Los testimonios de una familia que es parte de ella y de un presidiario.
-FUENTE20|Clarin
+NOTICIA19|El mensaje de Silvio Rodríguez que se viralizó ante una posible invasión de Estados Unidos a...
+DETALLE19|El músico cubano describió el deterioro económico y social de la isla y reconoció que nunca había visto a su país en una situación tan crítica. “Quieren exterminarnos como pueblo”, advirtió ante las amenazas de Washington.
+FUENTE19|Clarin
+NOTICIA20|United Cup 2027: cuándo juega Argentina y quiénes son sus rivales
+DETALLE20|El certamen por equipos que abre la competencia de la temporada oficia de antesala y preparación del primer Grand Slam de la temporada
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
