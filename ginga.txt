@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|30.1 C - Despejado - Viento 32.5 km/h O
-ACTUALIZADO|2026-12-27 17:32:59
+CLIMA|29.8 C - Despejado - Viento 32.5 km/h O
+ACTUALIZADO|2026-12-27 18:01:15
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Crece la presión sobre Trump para que no ataque Cuba: republicanos y demócratas cuestionan u...
-DETALLE1|Las amenazas del presidente estadounidense encendieron las alarmas en el Congreso, donde legisladores de ambos partidos advierten que no existe una justificación para iniciar otra guerra; México y la Comunidad del Caribe ofrecieron respaldo diplomático para evitar una confrontación
+NOTICIA1|Manchester United respira: venció a Nottingham Forest, salió del descenso y le dio un alivio...
+DETALLE1|Con goles de Youri Tielemans y Marcus Rashford, el equipo de Old Trafford se impuso por 2 a 0 y abandonó los últimos tres puestos de la Premier League
 FUENTE1|La Nacion
-NOTICIA2|“Puede volver a pasar”: el día que el agua de tiñó de color rosado en Mar del Plata por una ...
+NOTICIA2|“Puede volver a pasar”: el día que el agua se tiñó de color rosado en Mar del Plata por una ...
 DETALLE2|El fenómeno se registró en las playas céntricas y tuvo como protagonistas a los camarones; la explicación de los expertos
 FUENTE2|La Nacion
-NOTICIA3|Se complica la situación en las provincias del Litoral con las inundaciones que no dan tregua
-DETALLE3|En Paso de la Patria, la crecida del Paraná afecta a casi el 80% de la localidad y más de 400 familias se fueron por sus propios medios; Karina Milei visitó la zona con una comitiva de ministros
+NOTICIA3|La Copa Argentina, entre los premios devaluados y el creciente esfuerzo económico de los hin...
+DETALLE3|La AFA aumentó un 32% el monto que recibirá el campeón en 2027, frente al incremento interanual del 100% en las entradas; las diferencias con otros países
 FUENTE3|La Nacion
-NOTICIA4|El verano del Gobierno: vacaciones de ministros, esquema alternativo y sin reuniones grupale...
-DETALLE4|Por segundo año consecutivo no habrá restricciones de lugares de esparcimiento para los funcionarios, pero sí períodos concretos; Milei y su hermana Karina no toman descanso
+NOTICIA4|Cuba reactiva la doctrina de la “Guerra de Todo el Pueblo” ante las amenazas militares de Trump
+DETALLE4|Las Fuerzas Armadas llamaron a organizar, armar y preparar a toda la población para una eventual agresión estadounidense y advirtieron que defenderán “cada palmo” del territorio nacional
 FUENTE4|La Nacion
-NOTICIA5|Camila Morrone en la Argentina: el clásico bodegón porteño que eligió y sus planes para Año ...
-DETALLE5|La actriz, que atraviesa un gran momento profesional en Hollywood, regresó al país para reencontrarse con sus seres queridos; su salida gastronómica y su próximo destino
+NOTICIA5|Deportaciones masivas: la disputa sobre arrestos migratorios del ICE en tribunales de Califo...
+DETALLE5|Qué anuló el juez Pitts sobre arrestos migratorios en tribunales, por qué 21 estados y D. C. defienden el fallo y qué sigue en el Noveno Circuito.
 FUENTE5|La Nacion
-NOTICIA6|Una niña de 3 años fue herida por una bala perdida durante los festejos de Nochebuena y perm...
-DETALLE6|Yoselin Ailín Correa estaba en brazos de su mamá en La Matanza cuando recibió un disparo en la espalda y se desvanació; la operación de urgencia duró cuatro horas; sus padres piden colaboración para identificar al responsable
+NOTICIA6|Los Ángeles: la alcaldesa Raman propone blindar registros para evitar deportaciones del ICE ...
+DETALLE6|Nithya Raman quiere impedir que datos de Los Angeles sirvan para deportaciones y nombrar otro jefe de policía. Qué rige hoy y qué pasos faltan.
 FUENTE6|La Nacion
-NOTICIA7|De la frontera al Super Bowl: cómo la inmigración latina tomó por asalto la banda sonora de ...
-DETALLE7|La comunidad migrante ha sido clave en la industria musical de EE.UU.; conoce cómo la música latina y artistas como Bad Bunny han transformado el panorama cultural
+NOTICIA7|Horas antes de Navidad salió a tomar fotos al Parque Nacional Lanín: lo hallaron muerto
+DETALLE7|Los primeros indicios apuntaban a que Cirilo Ricardo Arteaga habría sufrido una caída desde altura que le provocó un traumatismo mortal en la cabeza
 FUENTE7|La Nacion
-NOTICIA8|De Messi a Boca y River: la fuerte presencia argentina en los Globe Soccer Awards
-DETALLE8|Las distinciones se entregarán este lunes en Dubai; quiénes son los nominados y con quiénes competirán en cada categoría
-FUENTE8|La Nacion
-NOTICIA9|Israel bombardea el Líbano tras matar a un jefe militar de Hezbollah
-DETALLE9|La ofensiva alcanzó localidades del valle de la Bekaa y el sur libanés, un día después de que un ataque israelí en las afueras de Beirut matara al jefe del Estado Mayor de la organización
+NOTICIA8|Sudán declaró a Etiopía “Estado agresor” por los ataques de grupos paramilitares lanzados de...
+DETALLE8|El gobierno de Abdelfattah al Burhan aseguró tener pruebas de la responsabilidad del país vecino y pidió una intervención urgente de Naciones Unidas y la Unión Africana
+FUENTE8|Infobae Mundo
+NOTICIA9|Crece la presión sobre Trump para que no ataque Cuba: republicanos y demócratas cuestionan u...
+DETALLE9|Las amenazas del presidente estadounidense encendieron las alarmas en el Congreso, donde legisladores de ambos partidos advierten que no existe una justificación para iniciar otra guerra; México y la Comunidad del Caribe ofrecieron respaldo diplomático para evitar una confrontación
 FUENTE9|La Nacion
-NOTICIA10|Juana Viale se despidió de los almuerzos para “tomar unos aires” e inspirarse
-DETALLE10|La conductora estuve seis años al frente del programa de eltrece; hace días fue su abuela, Mirtha Legrand, quien le dijo adiós a su legendario programa de TV
+NOTICIA10|Se complica la situación en las provincias del Litoral con las inundaciones que no dan tregua
+DETALLE10|En Paso de la Patria, la crecida del Paraná afecta a casi el 80% de la localidad y más de 400 familias se fueron por sus propios medios; Karina Milei visitó la zona con una comitiva de ministros
 FUENTE10|La Nacion
-NOTICIA11|El bloque de Países del Caribe se ofreció a mediar entre EE.UU. y Cuba, pero varios países s...
-DETALLE11|La CARICOM propuso oficiar como interlocutor para evitar una confrontación armada.Sin embargo, Trinidad y Tobago y Guyana se desmarcaron del pronunciamiento.
-FUENTE11|Clarin
-NOTICIA12|Tregua navideña
-DETALLE12|Un paréntesis en la guerra gracias a Noche de Paz
+NOTICIA11|El verano del Gobierno: vacaciones de ministros, esquema alternativo y sin reuniones grupale...
+DETALLE11|Por segundo año consecutivo no habrá restricciones de lugares de esparcimiento para los funcionarios, pero sí períodos concretos; Milei y su hermana Karina no toman descanso
+FUENTE11|La Nacion
+NOTICIA12|Camila Morrone en la Argentina: el clásico bodegón porteño que eligió y sus planes para Año ...
+DETALLE12|La actriz, que atraviesa un gran momento profesional en Hollywood, regresó al país para reencontrarse con sus seres queridos; su salida gastronómica y su próximo destino
 FUENTE12|La Nacion
-NOTICIA13|De la confesión que conmovió al fútbol argentino a una nueva oportunidad en Brasil: el renac...
-DETALLE13|El ex Racing y Rosario Central, que en agosto había puesto en duda su continuidad como futbolista, firmó contrato con un club de la cuarta división brasileña.El mensaje de agradecimiento a su familia después de haber atravesado una crisis personal, económica y judicial.
-FUENTE13|Clarin
-NOTICIA14|Conmoción por la muerte de Bitok Stephen durante un entrenamiento: se había casado hace dos ...
-DETALLE14|Se trata de un exlateral de la selección nigeriana Sub 23; la noticia fue confirmada por la Federación
+NOTICIA13|Una niña de 3 años fue herida por una bala perdida durante los festejos de Nochebuena y perm...
+DETALLE13|Yoselin Ailín Correa estaba en brazos de su mamá en La Matanza cuando recibió un disparo en la espalda y se desvanació; la operación de urgencia duró cuatro horas; sus padres piden colaboración para identificar al responsable
+FUENTE13|La Nacion
+NOTICIA14|De la frontera al Super Bowl: cómo la inmigración latina tomó por asalto la banda sonora de ...
+DETALLE14|La comunidad migrante ha sido clave en la industria musical de EE.UU.; conoce cómo la música latina y artistas como Bad Bunny han transformado el panorama cultural
 FUENTE14|La Nacion
-NOTICIA15|Vendieron una iglesia por 380.000 dólares y ahora pretenden pagar casi 14 veces más para rec...
-DETALLE15|Highland Park había vendido el edificio por US$380.000 en 1996.El plan para comprarlo otra vez y convertirlo en oficinas municipales fue descartado tras las objeciones vecinales.
-FUENTE15|Clarin
-NOTICIA16|Pese a los trascendidos, el Reino Unido elude confirmar qué medidas prepara contra la Argent...
-DETALLE16|Según los medios locales, podría embargar bienes argentinos o bloquear la incorporación a una alianza comercial; el análisis de los expertos
+NOTICIA15|De Messi a Boca y River: la fuerte presencia argentina en los Globe Soccer Awards
+DETALLE15|Las distinciones se entregarán este lunes en Dubai; quiénes son los nominados y con quiénes competirán en cada categoría
+FUENTE15|La Nacion
+NOTICIA16|Israel bombardea el Líbano tras matar a un jefe militar de Hezbollah
+DETALLE16|La ofensiva alcanzó localidades del valle de la Bekaa y el sur libanés, un día después de que un ataque israelí en las afueras de Beirut matara al jefe del Estado Mayor de la organización
 FUENTE16|La Nacion
-NOTICIA17|Alerta en Neuquén: confirman un segundo caso de hantavirus en apenas una semana
-DETALLE17|El Ministerio de Salud de la provincia informó que se trata de un hombre de 45 años que reside en la localidad de Moquehue; el anterior fue en San Martín de los Andes
+NOTICIA17|Juana Viale se despidió de los almuerzos para “tomar unos aires” e inspirarse
+DETALLE17|La conductora estuve seis años al frente del programa de eltrece; hace días fue su abuela, Mirtha Legrand, quien le dijo adiós a su legendario programa de TV
 FUENTE17|La Nacion
-NOTICIA18|La serie "Desaparecida: Natalee Holloway", por Netflix, es el relato de una madre incansable...
-DETALLE18|Está basada en un hecho real ocurrido en Aruba, en 2005: una joven de 18 años despareció y hasta ahora no hay condenados.La docuserie cuenta el derrotero de Beth Holloway: su lucha sostiene la historia de desidia institucional, complicidades y silencios de una isla que vive del turismo.Son tres episodios que encuent...
+NOTICIA18|El bloque de Países del Caribe se ofreció a mediar entre EE.UU. y Cuba, pero varios países s...
+DETALLE18|La CARICOM propuso oficiar como interlocutor para evitar una confrontación armada.Sin embargo, Trinidad y Tobago y Guyana se desmarcaron del pronunciamiento.
 FUENTE18|Clarin
-NOTICIA19|TC 2027: este es el cronograma de todas las fechas de la próxima temporada
-DETALLE19|La categoría más popular del automovilismo argentino se pondrá en marcha en febrero y se extenderá hasta el 12 de diciembre, cuando se conocerá al campeón
+NOTICIA19|Tregua navideña
+DETALLE19|Un paréntesis en la guerra gracias a Noche de Paz
 FUENTE19|La Nacion
-NOTICIA20|Murió Tatiana Tarasova, la legendaria maestra rusa que revolucionó el patinaje artístico
-DETALLE20|Una lesión puso fin a su carrera deportiva cuando era adolescente, pero encontró su lugar en el mundo como entrenadora. Trabajó con figuras de distintas nacionalidades durante seis décadas e ingresó en 2008 al Salón de la Fama de la disciplina.
+NOTICIA20|De la confesión que conmovió al fútbol argentino a una nueva oportunidad en Brasil: el renac...
+DETALLE20|El ex Racing y Rosario Central, que en agosto había puesto en duda su continuidad como futbolista, firmó contrato con un club de la cuarta división brasileña.El mensaje de agradecimiento a su familia después de haber atravesado una crisis personal, económica y judicial.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
