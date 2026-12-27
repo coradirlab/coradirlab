@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|20.2 C - Mayormente despejado - Viento 10.2 km/h E
-ACTUALIZADO|2026-12-26 21:01:32
+CLIMA|19.8 C - Mayormente despejado - Viento 9.2 km/h E
+ACTUALIZADO|2026-12-26 21:15:56
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|¿Está Europa al borde de una guerra abierta con Rusia? El “regalo” de Navidad de Putin que r...
-DETALLE1|Los episodios recientes en Finlandia y Serbia y las dudas sobre la reacción de Trump reavivaron los temores a una escalada del Kremlin más allá de Ucrania durante 2027
+NOTICIA1|A pura playa y relax: las fotos de Silvia Pérez en Brasil que revolucionaron las redes
+DETALLE1|En medio del receso de la obra de teatro 8 Mujeres, la actriz de 71 años compartió en sus redes sociales el álbum de fotos de sus vacaciones
 FUENTE1|La Nacion
-NOTICIA2|Una marcha convocada por Netanyahu dejó 67 heridos y atacaron al rabino del Muro de los Lame...
-DETALLE2|Miles de personas se movilizaron en Tel Aviv tras un llamado del exprimer ministro Benjamin Netanyahu; hubo enfrentamientos con la policía, cortes de rutas y amenazas contra funcionarios
-FUENTE2|La Nacion
-NOTICIA3|Conurbano violento. Asaltaron a la periodista Paula Bernini y su familia en la puerta de la ...
-DETALLE3|La conductora fue amenazada por tres delincuentes armados que tenían guantes de látex y estaban encapuchados
+NOTICIA2|El Ejército israelí abatió en Gaza al jefe del cuartel general de Hamas para Cisjordania dur...
+DETALLE2|Las FDI indicaron que Shakeeb Owewi impulsó planes de ataques contra soldados y civiles israelíes e intentó recomponer la capacidad militar del grupo terrorista en el enclave palestino
+FUENTE2|Infobae Mundo
+NOTICIA3|La mujer que fue agredida con una copa de vidrio en Villa Gesell utilizó sus redes sociales ...
+DETALLE3|La joven de 30 años había asistido a un bar y le cortaron la cara con una botella durante los festejos de Navidad
 FUENTE3|La Nacion
-NOTICIA4|Otro grueso error de Gianluigi Donnarumma en Manchester City y la advertencia de Maresca sob...
-DETALLE4|Manchester venció por 2-1 a Newcastle con un combativo Enzo Fernández; el DT italiano deslizó la chance de darle descanso al arquero
+NOTICIA4|¿Está Europa al borde de una guerra abierta con Rusia? El “regalo” de Navidad de Putin que r...
+DETALLE4|Los episodios recientes en Finlandia y Serbia y las dudas sobre la reacción de Trump reavivaron los temores a una escalada del Kremlin más allá de Ucrania durante 2027
 FUENTE4|La Nacion
-NOTICIA5|Murió el futbolista Samuele Esposito, tenía 19 años y era una promesa del club italiano Portici
-DETALLE5|La institución deportiva anunció la noticia a través de un desgarrador comunicado y recordó la labor del joven como entrenador de las categorías infantiles
+NOTICIA5|Una marcha convocada por Netanyahu dejó 67 heridos y atacaron al rabino del Muro de los Lame...
+DETALLE5|Miles de personas se movilizaron en Tel Aviv tras un llamado del exprimer ministro Benjamin Netanyahu; hubo enfrentamientos con la policía, cortes de rutas y amenazas contra funcionarios
 FUENTE5|La Nacion
-NOTICIA6|El descargo de la psiquiatra de Diego Maradona tras el fallo: “Es totalmente injusto”
-DETALLE6|Agustina Cosachov dijo que espera “de corazón” que la condena “se revierta”; cómo sigue el proceso judicial hasta que la sentencia quede firme
+NOTICIA6|Conurbano violento. Asaltaron a la periodista Paula Bernini y su familia en la puerta de la ...
+DETALLE6|La conductora fue amenazada por tres delincuentes armados que tenían guantes de látex y estaban encapuchados
 FUENTE6|La Nacion
-NOTICIA7|El permiso de trabajo EAD ya no es automático para los inmigrantes y el Uscis aplica una reg...
-DETALLE7|Las renovaciones presentadas desde el 30 de octubre de 2025 ya no prolongan la validez del permiso mientras se tramitan; la regla final rige desde octubre de 2026.
+NOTICIA7|Otro grueso error de Gianluigi Donnarumma en Manchester City y la advertencia de Maresca sob...
+DETALLE7|Manchester venció por 2-1 a Newcastle con un combativo Enzo Fernández; el DT italiano deslizó la chance de darle descanso al arquero
 FUENTE7|La Nacion
-NOTICIA8|Nueva jornada de disturbios y protestas contra el gobierno de Eisenkot en Israel: al menos 3...
-DETALLE8|La concentración, declarada ilegal por las autoridades, derivó en enfrentamientos después de que asistentes rompieran los perímetros, lanzaran pirotecnia y encendieran fogatas en la principal autopista de Tel Aviv
-FUENTE8|Infobae Mundo
-NOTICIA9|Horóscopo: cómo será tu semana del 27 de diciembre de 2026 al 2 de enero de 2027
-DETALLE9|Las predicciones de Kirón sobre el amor, el dinero y la suerte
+NOTICIA8|Murió el futbolista Samuele Esposito, tenía 19 años y era una promesa del club italiano Portici
+DETALLE8|La institución deportiva anunció la noticia a través de un desgarrador comunicado y recordó la labor del joven como entrenador de las categorías infantiles
+FUENTE8|La Nacion
+NOTICIA9|El descargo de la psiquiatra de Diego Maradona tras el fallo: “Es totalmente injusto”
+DETALLE9|Agustina Cosachov dijo que espera “de corazón” que la condena “se revierta”; cómo sigue el proceso judicial hasta que la sentencia quede firme
 FUENTE9|La Nacion
-NOTICIA10|Arqueología de un desquicio: la AFA regalona de estos años bate récords de títulos chatarra,...
-DETALLE10|Un repaso riguroso de los constantes cambios de formatos muestra la histórica ausencia de criterio de la dirigencia y desmiente que ahora el reparto de campeones sea mayor (y mejor) que antes
+NOTICIA10|El permiso de trabajo EAD ya no es automático para los inmigrantes y el Uscis aplica una reg...
+DETALLE10|Las renovaciones presentadas desde el 30 de octubre de 2025 ya no prolongan la validez del permiso mientras se tramitan; la regla final rige desde octubre de 2026.
 FUENTE10|La Nacion
-NOTICIA11|Karina Milei viajará a las zonas afectadas por las inundaciones junto con Santilli, Presti y...
-DETALLE11|Una comitiva encabezada por la secretaria general de Presidencia sobrevolará mañana el área y mantendrá reuniones con los gobernadores Valdés y Zdero
-FUENTE11|La Nacion
-NOTICIA12|“Veíamos destellos azules cuando cerrábamos los ojos”: el recuerdo de Christina Koch, astron...
-DETALLE12|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA11|Nueva jornada de disturbios y protestas contra el gobierno de Eisenkot en Israel: al menos 3...
+DETALLE11|La concentración, declarada ilegal por las autoridades, derivó en enfrentamientos después de que asistentes rompieran los perímetros, lanzaran pirotecnia y encendieran fogatas en la principal autopista de Tel Aviv
+FUENTE11|Infobae Mundo
+NOTICIA12|Horóscopo: cómo será tu semana del 27 de diciembre de 2026 al 2 de enero de 2027
+DETALLE12|Las predicciones de Kirón sobre el amor, el dinero y la suerte
 FUENTE12|La Nacion
-NOTICIA13|Con más salidas que entradas, los clubes empiezan a calentar el mercado de pases para la tem...
-DETALLE13|En su mayoría, las entidades intentan colocar en otros equipos a los futbolistas que no utilizarán, para evitar pagar sueldos
+NOTICIA13|Arqueología de un desquicio: la AFA regalona de estos años bate récords de títulos chatarra,...
+DETALLE13|Un repaso riguroso de los constantes cambios de formatos muestra la histórica ausencia de criterio de la dirigencia y desmiente que ahora el reparto de campeones sea mayor (y mejor) que antes
 FUENTE13|La Nacion
-NOTICIA14|Las inundaciones continúan en el Litoral y el número de evacuados sube a 10.000
-DETALLE14|El río Paraguay superó su nivel histórico; el Gobierno nacional destinó un nuevo giro de Aportes del Tesoro Nacional (ATN) por $19.500 millones a las provincias afectadas
+NOTICIA14|Karina Milei viajará a las zonas afectadas por las inundaciones junto con Santilli, Presti y...
+DETALLE14|Una comitiva encabezada por la secretaria general de Presidencia sobrevolará mañana el área y mantendrá reuniones con los gobernadores Valdés y Zdero
 FUENTE14|La Nacion
-NOTICIA15|La repentina metamorfosis de Milei
-DETALLE15|Debido a razones todavía difusas, el Gobierno empezó a replantear su estrategia política. La narrativa presidencial blanqueó que los últimos 18 meses fueron “muy difíciles”. Fue paciente en las entrevistas, aunque se incomodó con la corrupción y abundó en inexactitudes.
-FUENTE15|Clarin
-NOTICIA16|Alarma en Nochebuena: cierran una calle de Recoleta por el derrumbe de la pared lateral de u...
-DETALLE16|No se puede circular por Billinghurst, entre Soler y Paraguay; cedió un muro del Colegio Guido Spano, lindero a una obra en construcción; evacuaron un edificio y hay incertidumbre entre los vecinos
+NOTICIA15|“Veíamos destellos azules cuando cerrábamos los ojos”: el recuerdo de Christina Koch, astron...
+DETALLE15|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+FUENTE15|La Nacion
+NOTICIA16|Con más salidas que entradas, los clubes empiezan a calentar el mercado de pases para la tem...
+DETALLE16|En su mayoría, las entidades intentan colocar en otros equipos a los futbolistas que no utilizarán, para evitar pagar sueldos
 FUENTE16|La Nacion
-NOTICIA17|Milei avanza sobre el corazón de la Justicia: qué lugares le interesan pensando en un segund...
-DETALLE17|El Gobierno mira con atención 10 cargos vinculados con la política. Además, debe definir qué hace con el Procurador General y el sistema acusatorio. Las vacantes de la Corte quedarían para más adelanto.
-FUENTE17|Clarin
-NOTICIA18|Noticias del Uscis hoy: un informe revela el estancamiento en el procesamiento de los pedido...
-DETALLE18|Noticias del Uscis hoy: un informe revela demoras en el procesamiento de solicitudes de asilo en EE.UU., con 140.097 casos pendientes y más de 2000 aprobaciones
-FUENTE18|La Nacion
-NOTICIA19|Leandro Bolmaro habló por primera vez tras su terrible caída en la Euroliga: “Fue un momento...
-DETALLE19|El cordobés llevó tranquilidad tras sufrir una conmoción cerebral el pasado miércoles ante Paris Basketball y agradeció las muestras de cariño.
-FUENTE19|Clarin
-NOTICIA20|Miles de manifestantes volvieron a protestar en Tel Aviv contra el gobierno de Israel entre ...
-DETALLE20|Convocados por el ex primer ministro Benjamin Netanyahu, activistas de derecha marcharon contra el Ejecutivo de Gadi Eisenkot.Pese al amplio despliegue de seguridad, otra vez hubo incidentes como la semana pasada.
+NOTICIA17|Las inundaciones continúan en el Litoral y el número de evacuados sube a 10.000
+DETALLE17|El río Paraguay superó su nivel histórico; el Gobierno nacional destinó un nuevo giro de Aportes del Tesoro Nacional (ATN) por $19.500 millones a las provincias afectadas
+FUENTE17|La Nacion
+NOTICIA18|La repentina metamorfosis de Milei
+DETALLE18|Debido a razones todavía difusas, el Gobierno empezó a replantear su estrategia política. La narrativa presidencial blanqueó que los últimos 18 meses fueron “muy difíciles”. Fue paciente en las entrevistas, aunque se incomodó con la corrupción y abundó en inexactitudes.
+FUENTE18|Clarin
+NOTICIA19|Alarma en Nochebuena: cierran una calle de Recoleta por el derrumbe de la pared lateral de u...
+DETALLE19|No se puede circular por Billinghurst, entre Soler y Paraguay; cedió un muro del Colegio Guido Spano, lindero a una obra en construcción; evacuaron un edificio y hay incertidumbre entre los vecinos
+FUENTE19|La Nacion
+NOTICIA20|Milei avanza sobre el corazón de la Justicia: qué lugares le interesan pensando en un segund...
+DETALLE20|El Gobierno mira con atención 10 cargos vinculados con la política. Además, debe definir qué hace con el Procurador General y el sistema acusatorio. Las vacantes de la Corte quedarían para más adelanto.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
