@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|18.8 C - Despejado - Viento 23.9 km/h O
-ACTUALIZADO|2026-12-27 03:05:54
+CLIMA|18 C - Despejado - Viento 25.2 km/h O
+ACTUALIZADO|2026-12-27 03:56:50
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|De familia de polistas. Creció entre caballerizas en Cañuelas, es diseñadora y desde hace cu...
-DETALLE1|Justina Socas repasa su infancia entre caballos, su pasión por la moda y la vida que construyó en Francia
-FUENTE1|La Nacion
-NOTICIA2|Gabriel Rolón ahonda en el costado menos visible de la esperanza: cuándo confiar en que algo...
-DETALLE2|En una entrevista para LA NACION, el psicólogo analizó la complejidad de los vínculos, la resignificación del presente y el peligro de depositar el bienestar en promesas futuras
+NOTICIA1|Los serbios votan por su futuro presidente a la sombra de la mortal explosión en una fábrica...
+DETALLE1|La elección, con solo tres candidatos presidenciales, la cifra más baja en casi 25 años, llega tras la caída electoral del partido que dominó la política del país durante más de una década y la suspensión de las propagandas por la tragedia
+FUENTE1|Infobae Mundo
+NOTICIA2|De familia de polistas. Creció entre caballerizas en Cañuelas, es diseñadora y desde hace cu...
+DETALLE2|Justina Socas repasa su infancia entre caballos, su pasión por la moda y la vida que construyó en Francia
 FUENTE2|La Nacion
-NOTICIA3|El jefe de la SIDE pagó los impuestos de dos departamentos en Miami valuados en más de US$1,...
-DETALLE3|Los inmuebles figuran a nombre de sociedades, una de ellas controlada por una offshore de Belice; las declaraciones de bienes que presentó en la Oficina Anticorrupción no registran propiedades en el exterior
+NOTICIA3|Gabriel Rolón ahonda en el costado menos visible de la esperanza: cuándo confiar en que algo...
+DETALLE3|En una entrevista para LA NACION, el psicólogo analizó la complejidad de los vínculos, la resignificación del presente y el peligro de depositar el bienestar en promesas futuras
 FUENTE3|La Nacion
-NOTICIA4|El aeropuerto de Beirut suspendió los vuelos de este domingo durante horas tras las protesta...
-DETALLE4|La aerolínea Middle East Airlines canceló 36 viajes con origen o destino a la capital de Líbano a última hora del sábado. Otros trayectos previstos antes de la interrupción anunciada también figuraban como cancelados en los paneles de información
-FUENTE4|Infobae Mundo
-NOTICIA5|Allison Kenien, escritora y periodista independiente: "Pensé que dejar mi trabajo en la empr...
-DETALLE5|Dejó su trabajo corporativo para tomarse una pausa profesional y terminó regresando al mismo empleo que había abandonado.
-FUENTE5|Clarin
-NOTICIA6|Dinamarca creará a los “Rangers”, una unidad en sus Fuerzas Armadas para reforzar la defensa...
-DETALLE6|“Nos permitirá contar con más ‘ojos y oídos’ en zonas remotas” de la isla, aseguró el ministro de Defensa danés, Jeppe Bruus tras el anuncio del nuevo cuerpo que tendrá tareas de vigilancia y patrullaje
-FUENTE6|Infobae Mundo
-NOTICIA7|Los serbios votan por su futuro presidente a la sombra de la mortal explosión en una fábrica...
-DETALLE7|La elección, con solo tres candidatos presidenciales, la cifra más baja en casi 25 años, llega tras la caída electoral del partido que dominó la política del país durante más de una década y la suspensión de las propagandas por la tragedia
-FUENTE7|Infobae Mundo
-NOTICIA8|Adiós a ICE: qué pasó con el bombero condecorado de Texas detenido por agentes de inmigración
-DETALLE8|Permanece desde el 5 de noviembre en un centro de detención de California.Familiares, amigos y colegas tratan de reunir fondos para pagarle a los abogados.
+NOTICIA4|El jefe de la SIDE pagó los impuestos de dos departamentos en Miami valuados en más de US$1,...
+DETALLE4|Los inmuebles figuran a nombre de sociedades, una de ellas controlada por una offshore de Belice; las declaraciones de bienes que presentó en la Oficina Anticorrupción no registran propiedades en el exterior
+FUENTE4|La Nacion
+NOTICIA5|El aeropuerto de Beirut suspendió los vuelos de este domingo durante horas tras las protesta...
+DETALLE5|La aerolínea Middle East Airlines canceló 36 viajes con origen o destino a la capital de Líbano a última hora del sábado. Otros trayectos previstos antes de la interrupción anunciada también figuraban como cancelados en los paneles de información
+FUENTE5|Infobae Mundo
+NOTICIA6|Carmen Lomana, empresaria española de 78 años: "Cada año tengo el impulso de meterme en la c...
+DETALLE6|La empresaria reconoció que las celebraciones de Año Nuevo pueden despertar en ella una profunda melancolía. En una crónica publicada en enero de 2016, habló de la soledad, de la ausencia de su marido y de cómo sus amigos la ayudan a atravesar esas fechas.
+FUENTE6|Clarin
+NOTICIA7|Cómo influye tu estilo de vida en la salud intestinal de tu perro, según un estudio
+DETALLE7|Una investigación internacional analizó cómo la alimentación, los hábitos cotidianos y el entorno compartido se relacionan con la composición del microbioma intestinal de los perros.
+FUENTE7|Clarin
+NOTICIA8|Allison Kenien, escritora y periodista independiente: "Pensé que dejar mi trabajo en la empr...
+DETALLE8|Dejó su trabajo corporativo para tomarse una pausa profesional y terminó regresando al mismo empleo que había abandonado.
 FUENTE8|Clarin
-NOTICIA9|Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron una fábrica de...
-DETALLE9|Alejandro Capridi, Julián Etchegoyen y Rafael Curia, fundadores de una empresa especializada en el desarrollo y producción de coadyuvantes, bioestimulantes, fertilizantes y biológicos, tienen en Pergamino un nuevo establecimiento de fraccionamiento y producción
-FUENTE9|La Nacion
-NOTICIA10|“Las puertas sí se abren”: tiene 25 años, no heredó un campo, pero se hizo productor y lider...
-DETALLE10|Francisco Flores Iglesias es tucumano y produce maíz y sorgo en campos alquilados; desde marzo preside el Ateneo CRA y busca transmitirles a otros jóvenes que no es necesario tener tierras propias para dedicarse a la actividad agropecuaria
-FUENTE10|La Nacion
-NOTICIA11|Inauguraron un mural en homenaje a Franco Colapinto y su padre, Aníbal, en San Andrés de Giles
-DETALLE11|Se trata de una obra que muestra la relación entre ambos y la incipiente carrera del piloto pilarense en el mundo del automovilismo
+NOTICIA9|Dinamarca creará a los “Rangers”, una unidad en sus Fuerzas Armadas para reforzar la defensa...
+DETALLE9|“Nos permitirá contar con más ‘ojos y oídos’ en zonas remotas” de la isla, aseguró el ministro de Defensa danés, Jeppe Bruus tras el anuncio del nuevo cuerpo que tendrá tareas de vigilancia y patrullaje
+FUENTE9|Infobae Mundo
+NOTICIA10|Adiós a ICE: qué pasó con el bombero condecorado de Texas detenido por agentes de inmigración
+DETALLE10|Permanece desde el 5 de noviembre en un centro de detención de California.Familiares, amigos y colegas tratan de reunir fondos para pagarle a los abogados.
+FUENTE10|Clarin
+NOTICIA11|Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron una fábrica de...
+DETALLE11|Alejandro Capridi, Julián Etchegoyen y Rafael Curia, fundadores de una empresa especializada en el desarrollo y producción de coadyuvantes, bioestimulantes, fertilizantes y biológicos, tienen en Pergamino un nuevo establecimiento de fraccionamiento y producción
 FUENTE11|La Nacion
-NOTICIA12|Vacían la Fontana de Trevi y rescatan toneladas de monedas: millones de buenos deseos que ti...
-DETALLE12|Realizaron una limpieza general de la fuente barroca más grande de Roma y toneladas de monedas fueron sacadas del lugar. Más de un millón y medio de euros es lo que se recauda anualmente en monedas, que cuentan con un fin solidario.
-FUENTE12|Clarin
-NOTICIA13|A 25 años del Racing campeón de 2001: Mostaza Merlo, Úbeda y Marín y la intimidad de una haz...
-DETALLE13|El entrenador, el capitán y el responsable del gerenciamiento de la Academia se reencontraron en la redacción de Clarín para recordar cómo pusieron fin a 35 años sin títulos locales. El origen del "paso a paso", los secretos del armado del equipo y la trastienda del día en que los hinchas llenaron dos estadios al mi...
-FUENTE13|Clarin
-NOTICIA14|Boca y River cierran el año con dos motivos de orgullo por la Bombonera y el Monumental
-DETALLE14|El club rojiblanco promedia la mayor asistencia por partido en el orbe; el estadio xeneize es uno de los 11 más emblemáticos del planeta
-FUENTE14|La Nacion
-NOTICIA15|Nueva jornada de disturbios y protestas contra el gobierno de Eisenkot en Israel: al menos 3...
-DETALLE15|La concentración, declarada ilegal por las autoridades, derivó en enfrentamientos después de que asistentes rompieran los perímetros, lanzaran pirotecnia y encendieran fogatas en la principal autopista de Tel Aviv
-FUENTE15|Infobae Mundo
-NOTICIA16|Por qué hoy sería imposible que surgiera un Clint Eastwood
-DETALLE16|Su forma de arte, visión y crítica dentro del sistema perteneció a una forma de interpretar el cine muy distinta a los cánones actuales
+NOTICIA12|“Las puertas sí se abren”: tiene 25 años, no heredó un campo, pero se hizo productor y lider...
+DETALLE12|Francisco Flores Iglesias es tucumano y produce maíz y sorgo en campos alquilados; desde marzo preside el Ateneo CRA y busca transmitirles a otros jóvenes que no es necesario tener tierras propias para dedicarse a la actividad agropecuaria
+FUENTE12|La Nacion
+NOTICIA13|Inauguraron un mural en homenaje a Franco Colapinto y su padre, Aníbal, en San Andrés de Giles
+DETALLE13|Se trata de una obra que muestra la relación entre ambos y la incipiente carrera del piloto pilarense en el mundo del automovilismo
+FUENTE13|La Nacion
+NOTICIA14|Vacían la Fontana de Trevi y rescatan toneladas de monedas: millones de buenos deseos que ti...
+DETALLE14|Realizaron una limpieza general de la fuente barroca más grande de Roma y toneladas de monedas fueron sacadas del lugar. Más de un millón y medio de euros es lo que se recauda anualmente en monedas, que cuentan con un fin solidario.
+FUENTE14|Clarin
+NOTICIA15|A 25 años del Racing campeón de 2001: Mostaza Merlo, Úbeda y Marín y la intimidad de una haz...
+DETALLE15|El entrenador, el capitán y el responsable del gerenciamiento de la Academia se reencontraron en la redacción de Clarín para recordar cómo pusieron fin a 35 años sin títulos locales. El origen del "paso a paso", los secretos del armado del equipo y la trastienda del día en que los hinchas llenaron dos estadios al mi...
+FUENTE15|Clarin
+NOTICIA16|Boca y River cierran el año con dos motivos de orgullo por la Bombonera y el Monumental
+DETALLE16|El club rojiblanco promedia la mayor asistencia por partido en el orbe; el estadio xeneize es uno de los 11 más emblemáticos del planeta
 FUENTE16|La Nacion
-NOTICIA17|Buscaban una casa más pequeña y terminaron comprando casi 400 acres en Oklahoma: ahora convi...
-DETALLE17|Lo que comenzó como una búsqueda para reducir las responsabilidades domésticas terminó en un proyecto familiar en Oklahoma. Cuatro generaciones comparten el mismo terreno sin renunciar a su independencia.
-FUENTE17|Clarin
-NOTICIA18|De Retiro a Bolivia: la extraordinaria aventura de 1931 que impulsó el turismo en el norte
-DETALLE18|Un álbum conservó las imágenes de una excursión organizada por los Ferrocarriles del Estado por Tucumán, Salta, Jujuy y Bolivia. La travesía revela el nacimiento del turismo moderno, cuando el auto comenzaba a disputarle protagonismo al tren.
+NOTICIA17|Nueva jornada de disturbios y protestas contra el gobierno de Eisenkot en Israel: al menos 3...
+DETALLE17|La concentración, declarada ilegal por las autoridades, derivó en enfrentamientos después de que asistentes rompieran los perímetros, lanzaran pirotecnia y encendieran fogatas en la principal autopista de Tel Aviv
+FUENTE17|Infobae Mundo
+NOTICIA18|Por qué hoy sería imposible que surgiera un Clint Eastwood
+DETALLE18|Su forma de arte, visión y crítica dentro del sistema perteneció a una forma de interpretar el cine muy distinta a los cánones actuales
 FUENTE18|La Nacion
-NOTICIA19|Detrás de una casa incendiada y abandonada, la encontraron sobre la tierra mojada: “Estaba a...
-DETALLE19|
-FUENTE19|La Nacion
-NOTICIA20|Construyen la “cuidad del futuro”: será tres veces más grande que Nueva York y costará más d...
-DETALLE20|Se perfila como un referente global de sostenibilidad y tecnología, con una inversión histórica y un plan de desarrollo que culminará en 2049
+NOTICIA19|Buscaban una casa más pequeña y terminaron comprando casi 400 acres en Oklahoma: ahora convi...
+DETALLE19|Lo que comenzó como una búsqueda para reducir las responsabilidades domésticas terminó en un proyecto familiar en Oklahoma. Cuatro generaciones comparten el mismo terreno sin renunciar a su independencia.
+FUENTE19|Clarin
+NOTICIA20|De Retiro a Bolivia: la extraordinaria aventura de 1931 que impulsó el turismo en el norte
+DETALLE20|Un álbum conservó las imágenes de una excursión organizada por los Ferrocarriles del Estado por Tucumán, Salta, Jujuy y Bolivia. La travesía revela el nacimiento del turismo moderno, cuando el auto comenzaba a disputarle protagonismo al tren.
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
