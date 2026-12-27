@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|21.5 C - Despejado - Viento 27.5 km/h O
-ACTUALIZADO|2026-12-27 09:59:03
+CLIMA|22 C - Mayormente despejado - Viento 27.4 km/h O
+ACTUALIZADO|2026-12-27 10:01:12
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Corea del Sur inició la construcción de su primer submarino nuclear y afirmó que puede defen...
-DETALLE1|El mandatario Lee Jae Myung confirmó la fabricación del navío atómico hacia la próxima década, buscando garantizar la seguridad nacional frente a Pyongyang sin depender de la ayuda de socios internacionales
-FUENTE1|Infobae Mundo
-NOTICIA2|Israel lanzó una nueva oleada de bombardeos contra Hezbollah un día después de abatir al jef...
-DETALLE2|Las FDI informaron que desmantelaron una instalación de almacenamiento de armas y un sitio utilizado previamente por la organización extremista libanesa para la producción de armamento
-FUENTE2|Infobae Mundo
-NOTICIA3|Año Nuevo Chino 2027: fecha de inicio, animal, significado y todo lo que hay que saber
-DETALLE3|El próximo 6 de febrero comenzará un nuevo ciclo en el calendario lunisolar; las características del animal que protagonizará el ciclo
-FUENTE3|La Nacion
-NOTICIA4|Calendario electoral: cuándo se vota para gobernador en Santa Fe 2027
-DETALLE4|La provincia anunció las fechas de los comicios del año próximo; qué se vota en cada departamento
-FUENTE4|La Nacion
-NOTICIA5|Calendario electoral 2027: fecha confirmada para votar presidente en la Argentina
-DETALLE5|El próximo año conovocará a los argentinos nuevamente a las urnas; qué cargos se eligen y cómo se votará en los comicios
+NOTICIA1|Telekino 2460: todos los premios del sorteo de este domingo 27 de diciembre
+DETALLE1|El reconocido sorteo tiene en juego un premio millonario, un viaje a Europa, un crucero, una casa amueblada y otros beneficios; descubrí los detalles
+FUENTE1|La Nacion
+NOTICIA2|Cuál es el pozo del Quini 6 para el sorteo de este domingo 27 de diciembre
+DETALLE2|Esta noche, la Lotería de Santa Fe sortea un pozo estimado de $9400 millones; ¿a qué hora es el sorteo y cómo seguirlo en vivo?
+FUENTE2|La Nacion
+NOTICIA3|Corea del Sur inició la construcción de su primer submarino nuclear y afirmó que puede defen...
+DETALLE3|El mandatario Lee Jae Myung confirmó la fabricación del navío atómico hacia la próxima década, buscando garantizar la seguridad nacional frente a Pyongyang sin depender de la ayuda de socios internacionales
+FUENTE3|Infobae Mundo
+NOTICIA4|Israel lanzó una nueva oleada de bombardeos contra Hezbollah un día después de abatir al jef...
+DETALLE4|Las FDI informaron que desmantelaron una instalación de almacenamiento de armas y un sitio utilizado previamente por la organización extremista libanesa para la producción de armamento
+FUENTE4|Infobae Mundo
+NOTICIA5|Año Nuevo Chino 2027: fecha de inicio, animal, significado y todo lo que hay que saber
+DETALLE5|El próximo 6 de febrero comenzará un nuevo ciclo en el calendario lunisolar; las características del animal que protagonizará el ciclo
 FUENTE5|La Nacion
-NOTICIA6|¿Feriados 2027? Qué se sabe de los fines de semana largos y las fechas inamovibles, a falta ...
-DETALLE6|El calendario para el próximo año ya permite organizar las actividades principales; restan las definiciones oficiales sobre los días no laborables con fines turísticos
+NOTICIA6|Calendario electoral: cuándo se vota para gobernador en Santa Fe 2027
+DETALLE6|La provincia anunció las fechas de los comicios del año próximo; qué se vota en cada departamento
 FUENTE6|La Nacion
-NOTICIA7|PNC de Anses: cuál es el monto de las Pensiones No Contributivas en enero de 2027
-DETALLE7|Las pensiones aumentan un 1,52%; cuáles son las cifras con el bono para el primer mes del año
+NOTICIA7|Calendario electoral 2027: fecha confirmada para votar presidente en la Argentina
+DETALLE7|El próximo año conovocará a los argentinos nuevamente a las urnas; qué cargos se eligen y cómo se votará en los comicios
 FUENTE7|La Nacion
-NOTICIA8|A cuánto llega la jubilación mínima en enero de 2027
-DETALLE8|Los haberes previsionales se ajustan en un 1,52% por el último índice de inflación; cuáles son las cifras del primer mes del año
+NOTICIA8|¿Feriados 2027? Qué se sabe de los fines de semana largos y las fechas inamovibles, a falta ...
+DETALLE8|El calendario para el próximo año ya permite organizar las actividades principales; restan las definiciones oficiales sobre los días no laborables con fines turísticos
 FUENTE8|La Nacion
-NOTICIA9|Aumenta la AUH: de cuánto es la la Asignación Universal por Hijo en enero 2027
-DETALLE9|En el primer mes del año la ayuda económica se incrementa en un 1,52%, cuáles son los nuevos valores, según el caso
+NOTICIA9|PNC de Anses: cuál es el monto de las Pensiones No Contributivas en enero de 2027
+DETALLE9|Las pensiones aumentan un 1,52%; cuáles son las cifras con el bono para el primer mes del año
 FUENTE9|La Nacion
-NOTICIA10|Jubilaciones de Anses: cuánto cobro en enero 2027 con el aumento y el bono
-DETALLE10|Los haberes previsionales aumentan un 1,52%, de acuerdo al último índice de inflación que publicó el Indec; cuáles son las cifras para el primer mes del año
+NOTICIA10|A cuánto llega la jubilación mínima en enero de 2027
+DETALLE10|Los haberes previsionales se ajustan en un 1,52% por el último índice de inflación; cuáles son las cifras del primer mes del año
 FUENTE10|La Nacion
-NOTICIA11|Monto de la Asignación Universal por Hijo: de cuánto es la AUH en enero 2027, con el aumento...
-DETALLE11|En el primer mes del año la prestación aumenta un 1,52%, cuáles son los nuevos valores, según el caso
+NOTICIA11|Aumenta la AUH: de cuánto es la la Asignación Universal por Hijo en enero 2027
+DETALLE11|En el primer mes del año la ayuda económica se incrementa en un 1,52%, cuáles son los nuevos valores, según el caso
 FUENTE11|La Nacion
-NOTICIA12|Cuándo es el Año Nuevo Chino 2027: el animal y su significado
-DETALLE12|El próximo 6 de febrero comenzará un nuevo ciclo en el calendario lunisolar; las características del animal que protagonizará el ciclo
+NOTICIA12|Jubilaciones de Anses: cuánto cobro en enero 2027 con el aumento y el bono
+DETALLE12|Los haberes previsionales aumentan un 1,52%, de acuerdo al último índice de inflación que publicó el Indec; cuáles son las cifras para el primer mes del año
 FUENTE12|La Nacion
-NOTICIA13|¿Es feriado? Cuándo cae Reyes en la Argentina 2027
-DETALLE13|La celebración religiosa e infantil tiene su fecha en los primeros días de enero; qué dice el calendario oficial de feriados al respecto
+NOTICIA13|Monto de la Asignación Universal por Hijo: de cuánto es la AUH en enero 2027, con el aumento...
+DETALLE13|En el primer mes del año la prestación aumenta un 1,52%, cuáles son los nuevos valores, según el caso
 FUENTE13|La Nacion
-NOTICIA14|Fin de semana extralargo: cuándo son los feriados de Carnaval 2027 en la Argentina
-DETALLE14|La celebración genera un fin de semana extendido de cuatro días; cuál es la fecha exacta y cuál es el motivo por el que puede cambiar de mes
+NOTICIA14|Cuándo es el Año Nuevo Chino 2027: el animal y su significado
+DETALLE14|El próximo 6 de febrero comenzará un nuevo ciclo en el calendario lunisolar; las características del animal que protagonizará el ciclo
 FUENTE14|La Nacion
-NOTICIA15|Calendario electoral: cuándo se vota para gobernador en Tucumán 2027
-DETALLE15|La provincia definirá sus autoridades en una fecha diferente a la de los comicios nacionales; qué cargos se renuevan
+NOTICIA15|¿Es feriado? Cuándo cae Reyes en la Argentina 2027
+DETALLE15|La celebración religiosa e infantil tiene su fecha en los primeros días de enero; qué dice el calendario oficial de feriados al respecto
 FUENTE15|La Nacion
-NOTICIA16|Calendario electoral: cuándo se vota para gobernador en Neuquén 2027
-DETALLE16|La provincia desdobla sus comicios de los nacionales; qué autoridades se eligen en la votación y todos los detalles, a continuación
+NOTICIA16|Fin de semana extralargo: cuándo son los feriados de Carnaval 2027 en la Argentina
+DETALLE16|La celebración genera un fin de semana extendido de cuatro días; cuál es la fecha exacta y cuál es el motivo por el que puede cambiar de mes
 FUENTE16|La Nacion
-NOTICIA17|¿Es feriado el 1° de enero de 2027 en la Argentina?
-DETALLE17|La jornada es asueto en todo el país; qué día cae y cómo funcionana los servicios públicos
+NOTICIA17|Calendario electoral: cuándo se vota para gobernador en Tucumán 2027
+DETALLE17|La provincia definirá sus autoridades en una fecha diferente a la de los comicios nacionales; qué cargos se renuevan
 FUENTE17|La Nacion
-NOTICIA18|El calendario de diciembre 2026 para imprimir en papel en la Argentina
-DETALLE18|Para tener a mano las fechas importantes del último mes del año es sumamente útil la opción en papel
+NOTICIA18|Calendario electoral: cuándo se vota para gobernador en Neuquén 2027
+DETALLE18|La provincia desdobla sus comicios de los nacionales; qué autoridades se eligen en la votación y todos los detalles, a continuación
 FUENTE18|La Nacion
-NOTICIA19|Fin del misterio: ¿este 2027 es un año bisiesto?
-DETALLE19|Cada cuatro año los calendarios sufren una modificación y se les debe agregar un día; ¿de dónde surge el término “bisiesto”?
+NOTICIA19|¿Es feriado el 1° de enero de 2027 en la Argentina?
+DETALLE19|La jornada es asueto en todo el país; qué día cae y cómo funcionana los servicios públicos
 FUENTE19|La Nacion
-NOTICIA20|Fin de las demoras y las escalas: con una inversión de US$80 millones y 239.000 m2 renovados...
-DETALLE20|Las obras culminaron este mes; se hizo una plataforma de estacionamiento con siete posiciones para aviones de fuselaje estrecho, entre otras refacciones
+NOTICIA20|El calendario de diciembre 2026 para imprimir en papel en la Argentina
+DETALLE20|Para tener a mano las fechas importantes del último mes del año es sumamente útil la opción en papel
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
