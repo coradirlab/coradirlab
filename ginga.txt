@@ -1,16 +1,16 @@
 CANAL|CoradirLab TV
-CLIMA|17.6 C - Despejado - Viento 26.4 km/h O
-ACTUALIZADO|2026-12-27 07:58:15
+CLIMA|18 C - Despejado - Viento 26.8 km/h O
+ACTUALIZADO|2026-12-27 08:01:18
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Un ataque ruso dejó sin electricidad a más de 50.000 hogares en la región ucraniana de Zapor...
-DETALLE1|Las defensas del país derribaron o neutralizaron 192 aparatos, pero registraron impactos en 24 puntos y restos de aeronaves interceptadas en otros nueve lugares del territorio nacional, según el parte oficial
-FUENTE1|Infobae Mundo
-NOTICIA2|Hay alerta amarilla por tormentas fuertes para este domingo 27 de diciembre: las provincias ...
-DETALLE2|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires, la máxima será de 27 grados
-FUENTE2|La Nacion
-NOTICIA3|Accidente fatal en General Paz: murió un joven tras chocar en la bajada de Libertador
-DETALLE3|El incidente ocurrió este domingo por la mañana a la altura de la bajada de avenida del Libertador, sentido al Riachuelo; efectivos de la Policía de la Ciudad y el SAME trabajan en el lugar
+NOTICIA1|Accidente fatal en General Paz: murió un joven tras chocar en la bajada de Libertador
+DETALLE1|El incidente ocurrió este domingo por la mañana a la altura de la bajada de avenida del Libertador, sentido al Riachuelo; efectivos de la Policía de la Ciudad y el SAME trabajan en el lugar
+FUENTE1|La Nacion
+NOTICIA2|Un ataque ruso dejó sin electricidad a más de 50.000 hogares en la región ucraniana de Zapor...
+DETALLE2|Las defensas del país derribaron o neutralizaron 192 aparatos, pero registraron impactos en 24 puntos y restos de aeronaves interceptadas en otros nueve lugares del territorio nacional, según el parte oficial
+FUENTE2|Infobae Mundo
+NOTICIA3|Hay alerta amarilla por tormentas fuertes para este domingo 27 de diciembre: las provincias ...
+DETALLE3|El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires, la máxima será de 27 grados
 FUENTE3|La Nacion
 NOTICIA4|La estrategia oficialista: Javier Milei busca acordar con gobernadores aliados un calendario...
 DETALLE4|El oficialismo pretende intercalar triunfos para neutralizar las derrotas y llegar fortalecido a las presidenciales de octubre; Santilli negocia para consensuar las fechas de los desdoblamientos
