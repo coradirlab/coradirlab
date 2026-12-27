@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|29.8 C - Despejado - Viento 32.5 km/h O
-ACTUALIZADO|2026-12-27 18:08:34
+CLIMA|29.4 C - Despejado - Viento 33.5 km/h O
+ACTUALIZADO|2026-12-27 18:39:47
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La Copa Argentina, entre los premios devaluados y el creciente esfuerzo económico de los hin...
-DETALLE1|La AFA aumentó un 32% el monto que recibirá el campeón en 2027, frente al incremento interanual del 100% en las entradas; las diferencias con otros países
+NOTICIA1|Con temperaturas extremas en Brasil, los cariocas copan las playas de madrugada
+DETALLE1|Río de Janeiro atraviesa su primera activación del nivel máximo de alerta por calor desde que se creó el protocolo municipal, en 2024
 FUENTE1|La Nacion
-NOTICIA2|Manchester United respira: venció a Nottingham Forest, salió del descenso y le dio un alivio...
-DETALLE2|Con goles de Youri Tielemans y Marcus Rashford, el equipo de Old Trafford se impuso por 2 a 0 y abandonó los últimos tres puestos de la Premier League
+NOTICIA2|La Copa Argentina: premios devaluados, el esfuerzo económico de los hinchas y el contraste c...
+DETALLE2|La AFA aumentó un 32% el monto que recibirá el campeón en 2027, frente al incremento interanual del 100% en las entradas; las diferencias con otros países
 FUENTE2|La Nacion
-NOTICIA3|“Puede volver a pasar”: el día que el agua se tiñó de color rosado en Mar del Plata por una ...
-DETALLE3|El fenómeno se registró en las playas céntricas y tuvo como protagonistas a los camarones; la explicación de los expertos
+NOTICIA3|Bayern Munich y el villancico que no cantó un futbolista musulmán: los mensajes de odio y la...
+DETALLE3|El club bávaro difundió en sus canales oficiales un saludo navideño en el que participó todo el plantel
 FUENTE3|La Nacion
-NOTICIA4|Cuba reactiva la doctrina de la “Guerra de Todo el Pueblo” ante las amenazas militares de Trump
-DETALLE4|Las Fuerzas Armadas llamaron a organizar, armar y preparar a toda la población para una eventual agresión estadounidense y advirtieron que defenderán “cada palmo” del territorio nacional
+NOTICIA4|La China Suárez y Mauro Icardi revelaron el sexo del bebé: la foto con la que el futbolista ...
+DETALLE4|A días de anunciar el embarazo de la actriz, el delantero compartió una postal de los festejos de Navidad y reveló un nuevo detalle sobre su primer hijo en común
 FUENTE4|La Nacion
-NOTICIA5|Deportaciones masivas: la disputa sobre arrestos migratorios del ICE en tribunales de Califo...
-DETALLE5|Qué anuló el juez Pitts sobre arrestos migratorios en tribunales, por qué 21 estados y D. C. defienden el fallo y qué sigue en el Noveno Circuito.
+NOTICIA5|Manchester United respira: venció a Nottingham Forest, salió del descenso y le dio un alivio...
+DETALLE5|Con goles de Youri Tielemans y Marcus Rashford, el equipo de Old Trafford se impuso por 2 a 0 y abandonó los últimos tres puestos de la Premier League
 FUENTE5|La Nacion
-NOTICIA6|Los Ángeles: la alcaldesa Raman propone blindar registros para evitar deportaciones del ICE ...
-DETALLE6|Nithya Raman quiere impedir que datos de Los Angeles sirvan para deportaciones y nombrar otro jefe de policía. Qué rige hoy y qué pasos faltan.
+NOTICIA6|“Puede volver a pasar”: el día que el agua se tiñó de color rosado en Mar del Plata por una ...
+DETALLE6|El fenómeno se registró en las playas céntricas y tuvo como protagonistas a los camarones; la explicación de los expertos
 FUENTE6|La Nacion
-NOTICIA7|Horas antes de Navidad salió a tomar fotos al Parque Nacional Lanín: lo hallaron muerto
-DETALLE7|Los primeros indicios apuntaban a que Cirilo Ricardo Arteaga habría sufrido una caída desde altura que le provocó un traumatismo mortal en la cabeza
-FUENTE7|La Nacion
-NOTICIA8|Sudán declaró a Etiopía “Estado agresor” por los ataques de grupos paramilitares lanzados de...
-DETALLE8|El gobierno de Abdelfattah al Burhan aseguró tener pruebas de la responsabilidad del país vecino y pidió una intervención urgente de Naciones Unidas y la Unión Africana
-FUENTE8|Infobae Mundo
-NOTICIA9|Crece la presión sobre Trump para que no ataque Cuba: republicanos y demócratas cuestionan u...
-DETALLE9|Las amenazas del presidente estadounidense encendieron las alarmas en el Congreso, donde legisladores de ambos partidos advierten que no existe una justificación para iniciar otra guerra; México y la Comunidad del Caribe ofrecieron respaldo diplomático para evitar una confrontación
+NOTICIA7|Confirmado: el misil interceptado en Finlandia era de Rusia y revelan cuál era su objetivo
+DETALLE7|Una investigación policial verificó el origen del proyectil, que subió la tensión entre ese país y Moscú.Ahora, Helsinki busca conocer la carga explosiva del Kh-101.
+FUENTE7|Clarin
+NOTICIA8|Cuba reactiva la doctrina de la “Guerra de Todo el Pueblo” ante las amenazas militares de Trump
+DETALLE8|Las Fuerzas Armadas llamaron a organizar, armar y preparar a toda la población para una eventual agresión estadounidense y advirtieron que defenderán “cada palmo” del territorio nacional
+FUENTE8|La Nacion
+NOTICIA9|Deportaciones masivas: la disputa sobre arrestos migratorios del ICE en tribunales de Califo...
+DETALLE9|Qué anuló el juez Pitts sobre arrestos migratorios en tribunales, por qué 21 estados y D. C. defienden el fallo y qué sigue en el Noveno Circuito.
 FUENTE9|La Nacion
-NOTICIA10|Se complica la situación en las provincias del Litoral con las inundaciones que no dan tregua
-DETALLE10|En Paso de la Patria, la crecida del Paraná afecta a casi el 80% de la localidad y más de 400 familias se fueron por sus propios medios; Karina Milei visitó la zona con una comitiva de ministros
-FUENTE10|La Nacion
-NOTICIA11|El verano del Gobierno: vacaciones de ministros, esquema alternativo y sin reuniones grupale...
-DETALLE11|Por segundo año consecutivo no habrá restricciones de lugares de esparcimiento para los funcionarios, pero sí períodos concretos; Milei y su hermana Karina no toman descanso
+NOTICIA10|El Gobierno descarta cambios en la comunicación, aunque admiten que faltan "voceros" para el...
+DETALLE10|Tras el impacto por la entrevista de Milei a Rosemblat, en el oficialismo destacan la performance, pero no evalúan dar otras entrevistas a periodistas opositores.En medio de las versiones de un regreso de Adorni, Clarín confirmó que estuvo a en agosto en Olivos.
+FUENTE10|Clarin
+NOTICIA11|Los Ángeles: la alcaldesa Raman propone blindar registros para evitar deportaciones del ICE ...
+DETALLE11|Nithya Raman quiere impedir que datos de Los Angeles sirvan para deportaciones y nombrar otro jefe de policía. Qué rige hoy y qué pasos faltan.
 FUENTE11|La Nacion
-NOTICIA12|Camila Morrone en la Argentina: el clásico bodegón porteño que eligió y sus planes para Año ...
-DETALLE12|La actriz, que atraviesa un gran momento profesional en Hollywood, regresó al país para reencontrarse con sus seres queridos; su salida gastronómica y su próximo destino
+NOTICIA12|Horas antes de Navidad salió a tomar fotos al Parque Nacional Lanín: lo hallaron muerto
+DETALLE12|Los primeros indicios apuntaban a que Cirilo Ricardo Arteaga habría sufrido una caída desde altura que le provocó un traumatismo mortal en la cabeza
 FUENTE12|La Nacion
-NOTICIA13|Una niña de 3 años fue herida por una bala perdida durante los festejos de Nochebuena y perm...
-DETALLE13|Yoselin Ailín Correa estaba en brazos de su mamá en La Matanza cuando recibió un disparo en la espalda y se desvanació; la operación de urgencia duró cuatro horas; sus padres piden colaboración para identificar al responsable
-FUENTE13|La Nacion
-NOTICIA14|De la frontera al Super Bowl: cómo la inmigración latina tomó por asalto la banda sonora de ...
-DETALLE14|La comunidad migrante ha sido clave en la industria musical de EE.UU.; conoce cómo la música latina y artistas como Bad Bunny han transformado el panorama cultural
-FUENTE14|La Nacion
-NOTICIA15|De Messi a Boca y River: la fuerte presencia argentina en los Globe Soccer Awards
-DETALLE15|Las distinciones se entregarán este lunes en Dubai; quiénes son los nominados y con quiénes competirán en cada categoría
-FUENTE15|La Nacion
-NOTICIA16|Israel bombardea el Líbano tras matar a un jefe militar de Hezbollah
-DETALLE16|La ofensiva alcanzó localidades del valle de la Bekaa y el sur libanés, un día después de que un ataque israelí en las afueras de Beirut matara al jefe del Estado Mayor de la organización
+NOTICIA13|Las familias del AMBA aún pagan la mitad del costo de la luz, el gas, agua y transporte
+DETALLE13|Es porque persisten los subsidios a todos los hogares, incluso los de mayores ingresos. En la luz y el gas, la ayuda del Estado es igual para todo el país.
+FUENTE13|Clarin
+NOTICIA14|El año en que "el mundo" dejó de existir
+DETALLE14|Nada dejó de existir, salvo aquello que lo contenía todo. Lo que se fragmenta es el orden liberal, esa configuración del siglo pasado que reunía a Estados, mercados y mercancías bajo las mismas reglas.
+FUENTE14|Clarin
+NOTICIA15|Sudán declaró a Etiopía “Estado agresor” por los ataques de grupos paramilitares lanzados de...
+DETALLE15|El gobierno de Abdelfattah al Burhan aseguró tener pruebas de la responsabilidad del país vecino y pidió una intervención urgente de Naciones Unidas y la Unión Africana
+FUENTE15|Infobae Mundo
+NOTICIA16|Crece la presión sobre Trump para que no ataque Cuba: republicanos y demócratas cuestionan u...
+DETALLE16|Las amenazas del presidente estadounidense encendieron las alarmas en el Congreso, donde legisladores de ambos partidos advierten que no existe una justificación para iniciar otra guerra; México y la Comunidad del Caribe ofrecieron respaldo diplomático para evitar una confrontación
 FUENTE16|La Nacion
-NOTICIA17|Juana Viale se despidió de los almuerzos para “tomar unos aires” e inspirarse
-DETALLE17|La conductora estuve seis años al frente del programa de eltrece; hace días fue su abuela, Mirtha Legrand, quien le dijo adiós a su legendario programa de TV
-FUENTE17|La Nacion
-NOTICIA18|El bloque de Países del Caribe se ofreció a mediar entre EE.UU. y Cuba, pero varios países s...
-DETALLE18|La CARICOM propuso oficiar como interlocutor para evitar una confrontación armada.Sin embargo, Trinidad y Tobago y Guyana se desmarcaron del pronunciamiento.
+NOTICIA17|Proveernos de los mapas adecuados
+DETALLE17|El concepto surgió a fines del siglo XIX como una postura académica e ideológica vinculada a la fuerza militar y al espacio vital.
+FUENTE17|Clarin
+NOTICIA18|Karina Milei sobrevoló las zonas inundadas en Chaco y Corrientes y el gobernador Valdés le p...
+DETALLE18|La secretaria general de la Presidencia se reunió con los gobernadores de ambas provincias para reforzar la asistencia a los damnificados.Además, Diego Santilli se comprometió a enviar fondos para barreras defensivas en el Paraná.Es la primera vez que una comitiva nacional recorre ciudades anegadas por el Súper Niño.
 FUENTE18|Clarin
-NOTICIA19|Tregua navideña
-DETALLE19|Un paréntesis en la guerra gracias a Noche de Paz
-FUENTE19|La Nacion
-NOTICIA20|De la confesión que conmovió al fútbol argentino a una nueva oportunidad en Brasil: el renac...
-DETALLE20|El ex Racing y Rosario Central, que en agosto había puesto en duda su continuidad como futbolista, firmó contrato con un club de la cuarta división brasileña.El mensaje de agradecimiento a su familia después de haber atravesado una crisis personal, económica y judicial.
-FUENTE20|Clarin
+NOTICIA19|Del acuerdo con Estados Unidos a la Ley Malvinas: los proyectos claves del Gobierno que qued...
+DETALLE19|Patricia Bullrich tiene un cronograma exigente para febrero con iniciativas que son resistidas por los aliados.Martín Menem no pudo avanzar con la reforma de competitividad financiera y en 2027 tendrá que agregar lo que apruebe el Senado.
+FUENTE19|Clarin
+NOTICIA20|Se complica la situación en las provincias del Litoral con las inundaciones que no dan tregua
+DETALLE20|En Paso de la Patria, la crecida del Paraná afecta a casi el 80% de la localidad y más de 400 familias se fueron por sus propios medios; Karina Milei visitó la zona con una comitiva de ministros
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
