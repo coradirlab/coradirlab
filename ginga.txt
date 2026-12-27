@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|30.4 C - Despejado - Viento 32.4 km/h O
-ACTUALIZADO|2026-12-27 17:01:14
+CLIMA|30.1 C - Despejado - Viento 32.5 km/h O
+ACTUALIZADO|2026-12-27 17:32:59
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Conmoción por la muerte de Bitok Stephen durante un entrenamiento: se había casado hace dos ...
-DETALLE1|Se trata de un exlateral de la selección nigeriana Sub 23; la noticia fue confirmada por la Federación
+NOTICIA1|Crece la presión sobre Trump para que no ataque Cuba: republicanos y demócratas cuestionan u...
+DETALLE1|Las amenazas del presidente estadounidense encendieron las alarmas en el Congreso, donde legisladores de ambos partidos advierten que no existe una justificación para iniciar otra guerra; México y la Comunidad del Caribe ofrecieron respaldo diplomático para evitar una confrontación
 FUENTE1|La Nacion
-NOTICIA2|Pese a los trascendidos, el Reino Unido elude confirmar qué medidas prepara contra la Argent...
-DETALLE2|Según los medios locales, podría embargar bienes argentinos o bloquear la incorporación a una alianza comercial; el análisis de los expertos
+NOTICIA2|“Puede volver a pasar”: el día que el agua de tiñó de color rosado en Mar del Plata por una ...
+DETALLE2|El fenómeno se registró en las playas céntricas y tuvo como protagonistas a los camarones; la explicación de los expertos
 FUENTE2|La Nacion
-NOTICIA3|Alerta en Neuquén: confirman un segundo caso de hantavirus en apenas una semana
-DETALLE3|El Ministerio de Salud de la provincia informó que se trata de un hombre de 45 años que reside en la localidad de Moquehue; el anterior fue en San Martín de los Andes
+NOTICIA3|Se complica la situación en las provincias del Litoral con las inundaciones que no dan tregua
+DETALLE3|En Paso de la Patria, la crecida del Paraná afecta a casi el 80% de la localidad y más de 400 familias se fueron por sus propios medios; Karina Milei visitó la zona con una comitiva de ministros
 FUENTE3|La Nacion
-NOTICIA4|TC 2027: este es el cronograma de todas las fechas de la próxima temporada
-DETALLE4|La categoría más popular del automovilismo argentino se pondrá en marcha en febrero y se extenderá hasta el 12 de diciembre, cuando se conocerá al campeón
+NOTICIA4|El verano del Gobierno: vacaciones de ministros, esquema alternativo y sin reuniones grupale...
+DETALLE4|Por segundo año consecutivo no habrá restricciones de lugares de esparcimiento para los funcionarios, pero sí períodos concretos; Milei y su hermana Karina no toman descanso
 FUENTE4|La Nacion
-NOTICIA5|Tragedia en Camerún: estaban por entrar a un concierto, hubo una estampida y al menos 21 per...
-DETALLE5|“Estaban revisando las entradas una por una ⁠para dejar entrar a la gente. La gente empezó ‌a perder la paciencia, así que los que ⁠estaban atrás empezaron a empujar y ⁠los de delante empujaban hacia atrás”, contó un testigo de 19 años
+NOTICIA5|Camila Morrone en la Argentina: el clásico bodegón porteño que eligió y sus planes para Año ...
+DETALLE5|La actriz, que atraviesa un gran momento profesional en Hollywood, regresó al país para reencontrarse con sus seres queridos; su salida gastronómica y su próximo destino
 FUENTE5|La Nacion
-NOTICIA6|Eisenkot promete mano dura tras los disturbios en las protestas convocadas por Netanyahu
-DETALLE6|La movilización del sábado en Tel Aviv terminó con al menos 31 policías heridos y alrededor de 100 detenidos
+NOTICIA6|Una niña de 3 años fue herida por una bala perdida durante los festejos de Nochebuena y perm...
+DETALLE6|Yoselin Ailín Correa estaba en brazos de su mamá en La Matanza cuando recibió un disparo en la espalda y se desvanació; la operación de urgencia duró cuatro horas; sus padres piden colaboración para identificar al responsable
 FUENTE6|La Nacion
-NOTICIA7|Estas son las 10 mejores casas de Latinoamérica que sorprenden por cómo se mimetizan con la ...
-DETALLE7|Fueron reconocidas por su innovación en diseño, sostenibilidad y conexión con el entorno local por una prestigiosa plataforma de arquitectura
+NOTICIA7|De la frontera al Super Bowl: cómo la inmigración latina tomó por asalto la banda sonora de ...
+DETALLE7|La comunidad migrante ha sido clave en la industria musical de EE.UU.; conoce cómo la música latina y artistas como Bad Bunny han transformado el panorama cultural
 FUENTE7|La Nacion
-NOTICIA8|“Ocurre en segundos”: cuál es la principal causa de muerte en menores de cinco años, según e...
-DETALLE8|En LN+, Jorge Tartaglione, médico cardiólogo, brindó las claves fundamentales para identificar un atragantamiento y detalló las maniobras de primeros auxilios
+NOTICIA8|De Messi a Boca y River: la fuerte presencia argentina en los Globe Soccer Awards
+DETALLE8|Las distinciones se entregarán este lunes en Dubai; quiénes son los nominados y con quiénes competirán en cada categoría
 FUENTE8|La Nacion
-NOTICIA9|Manchester United respira: venció a Nottingham Forest, salió del descenso y le dio un alivio...
-DETALLE9|Con goles de Youri Tielemans y Marcus Rashford, el equipo de Old Trafford se impuso por 2 a 0 y abandonó los últimos tres puestos de la Premier League
+NOTICIA9|Israel bombardea el Líbano tras matar a un jefe militar de Hezbollah
+DETALLE9|La ofensiva alcanzó localidades del valle de la Bekaa y el sur libanés, un día después de que un ataque israelí en las afueras de Beirut matara al jefe del Estado Mayor de la organización
 FUENTE9|La Nacion
-NOTICIA10|República Dominicana decomisó un cargamento de diésel con destino a Cuba con apoyo de Estado...
-DETALLE10|Las autoridades incautaron 265.000 litros de combustible en un buque con bandera de Comoras por irregularidades en la documentación; el operativo se produjo en medio de la creciente presión de Donald Trump sobre La Habana
+NOTICIA10|Juana Viale se despidió de los almuerzos para “tomar unos aires” e inspirarse
+DETALLE10|La conductora estuve seis años al frente del programa de eltrece; hace días fue su abuela, Mirtha Legrand, quien le dijo adiós a su legendario programa de TV
 FUENTE10|La Nacion
-NOTICIA11|Carina, argentina y dueña de una chocolatería en un pueblo español de 40 habitantes: "Llevam...
-DETALLE11|En el 2004 su familia trasladó su conocimiento chocolatero desde la Patagonia a Europa.Bombones con combinaciones poco habituales, dátiles rellenos de almendra y una preparación que se vende durante todo el año forman parte de su catálogo.
+NOTICIA11|El bloque de Países del Caribe se ofreció a mediar entre EE.UU. y Cuba, pero varios países s...
+DETALLE11|La CARICOM propuso oficiar como interlocutor para evitar una confrontación armada.Sin embargo, Trinidad y Tobago y Guyana se desmarcaron del pronunciamiento.
 FUENTE11|Clarin
-NOTICIA12|El tren Mitre a Tigre vuelve a suspender sus servicios en el verano: cuántos días estará int...
-DETALLE12|El ramal Tigre estará interrumpido durante 37 días; cuáles serán las obras de mantenimiento para mejorar el servicio
+NOTICIA12|Tregua navideña
+DETALLE12|Un paréntesis en la guerra gracias a Noche de Paz
 FUENTE12|La Nacion
-NOTICIA13|Dibu Martínez y un manotazo salvador para Chelsea en el triunfo ante Coventry City en la Pre...
-DETALLE13|El arquero argentino fue el protagonista de una atajada espectacular y evitó el empate momentáneo; Valentín Barco ingresó pocos minutos
-FUENTE13|La Nacion
-NOTICIA14|¿La última guerra humana? Ucrania y el inquietante futuro de la batalla entre robots
-DETALLE14|El exministro de Defensa ucraniano vaticina que el conflicto será el último librado por seres humanos; la promesa de salvar vidas con la inteligencia artificial abre, sin embargo, profundos interrogantes
+NOTICIA13|De la confesión que conmovió al fútbol argentino a una nueva oportunidad en Brasil: el renac...
+DETALLE13|El ex Racing y Rosario Central, que en agosto había puesto en duda su continuidad como futbolista, firmó contrato con un club de la cuarta división brasileña.El mensaje de agradecimiento a su familia después de haber atravesado una crisis personal, económica y judicial.
+FUENTE13|Clarin
+NOTICIA14|Conmoción por la muerte de Bitok Stephen durante un entrenamiento: se había casado hace dos ...
+DETALLE14|Se trata de un exlateral de la selección nigeriana Sub 23; la noticia fue confirmada por la Federación
 FUENTE14|La Nacion
-NOTICIA15|El mito de la cuarta pirámide de Giza: qué hallaron realmente los arqueólogos hace más de do...
-DETALLE15|El supuesto hallazgo de una estructura monumental generó un impacto global en la opinión pública; los especialistas aclararon que el sitio era conocido desde el siglo XIX
-FUENTE15|La Nacion
-NOTICIA16|Fue el padre más querido de la TV, recibió amenazas y sufrió hasta sus últimos días por no h...
-DETALLE16|Conrad Bain, o el inolvidable Mr. Drummond para los nostálgicos, tuvo una extensa carrera en Broadway y en el cine, pero nunca vivió tanto éxito como en la serie Diff’rent Strokes (Blanco y negro); descubrí los detalles
+NOTICIA15|Vendieron una iglesia por 380.000 dólares y ahora pretenden pagar casi 14 veces más para rec...
+DETALLE15|Highland Park había vendido el edificio por US$380.000 en 1996.El plan para comprarlo otra vez y convertirlo en oficinas municipales fue descartado tras las objeciones vecinales.
+FUENTE15|Clarin
+NOTICIA16|Pese a los trascendidos, el Reino Unido elude confirmar qué medidas prepara contra la Argent...
+DETALLE16|Según los medios locales, podría embargar bienes argentinos o bloquear la incorporación a una alianza comercial; el análisis de los expertos
 FUENTE16|La Nacion
-NOTICIA17|Quién es Mari, la mujer que le donó un riñón a Jimena Barón
-DETALLE17|A lo largo de más de tres décadas, María Trinidad López pasó de cuidar a la cantante en su infancia a ser parte central de su familia, madrina de su hijo menor y, ahora, la donante que le salvó la vida; los detalles en la nota
+NOTICIA17|Alerta en Neuquén: confirman un segundo caso de hantavirus en apenas una semana
+DETALLE17|El Ministerio de Salud de la provincia informó que se trata de un hombre de 45 años que reside en la localidad de Moquehue; el anterior fue en San Martín de los Andes
 FUENTE17|La Nacion
-NOTICIA18|El desgarrador adiós de Scott Eastwood a su padre: la foto de su infancia con Clint que conm...
-DETALLE18|El actor, que siguió los pasos de su padre en Hollywood, agradeció las muestras de cariño recibidas en los últimos días; los detalles en la nota
-FUENTE18|La Nacion
-NOTICIA19|La película protagonizada por Brad Pitt que dura dos horas y media y es furor en Netflix en ...
-DETALLE19|Las nuevas desventuras de Cliff Booth desembarcó en el gigante del streaming el 23 de diciembre y ya es una de las más vistas por los suscriptores; los detalles en la nota
+NOTICIA18|La serie "Desaparecida: Natalee Holloway", por Netflix, es el relato de una madre incansable...
+DETALLE18|Está basada en un hecho real ocurrido en Aruba, en 2005: una joven de 18 años despareció y hasta ahora no hay condenados.La docuserie cuenta el derrotero de Beth Holloway: su lucha sostiene la historia de desidia institucional, complicidades y silencios de una isla que vive del turismo.Son tres episodios que encuent...
+FUENTE18|Clarin
+NOTICIA19|TC 2027: este es el cronograma de todas las fechas de la próxima temporada
+DETALLE19|La categoría más popular del automovilismo argentino se pondrá en marcha en febrero y se extenderá hasta el 12 de diciembre, cuando se conocerá al campeón
 FUENTE19|La Nacion
-NOTICIA20|Emanuel Ortega pasó su primera Navidad soltero después de seis años y uno de sus hermanos lo...
-DETALLE20|Martín Ortega mostró en Instagram cómo celebró el músico la Nochebuena a dos meses de su escandalosa separación de Julieta Prandi; los detalles en la nota
-FUENTE20|La Nacion
+NOTICIA20|Murió Tatiana Tarasova, la legendaria maestra rusa que revolucionó el patinaje artístico
+DETALLE20|Una lesión puso fin a su carrera deportiva cuando era adolescente, pero encontró su lugar en el mundo como entrenadora. Trabajó con figuras de distintas nacionalidades durante seis décadas e ingresó en 2008 al Salón de la Fama de la disciplina.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
