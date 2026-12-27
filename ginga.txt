@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16 C - Despejado - Viento 28.9 km/h O
-ACTUALIZADO|2026-12-27 06:12:51
+CLIMA|16.3 C - Despejado - Viento 26.2 km/h O
+ACTUALIZADO|2026-12-27 06:52:39
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Dólar hoy y dólar blue hoy: a cuánto cotiza este domingo 27 de diciembre
-DETALLE1|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
+NOTICIA1|Kathy McManus, nutricionista de Harvard: “El objetivo es consumir cuatro porciones de cereal...
+DETALLE1|Consumir cuatro porciones de cereales integrales al día es la meta que Kathy McManus, directora del Departamento de Nutrición del Brigham and Women’s Hospital de Boston, afiliado a Harvard, planteó en un artículo de Harvard Health Letter en junio de 2020.
 FUENTE1|La Nacion
-NOTICIA2|Movilidad de cadera: qué es el groundwork y cómo ayuda a recuperar el movimiento
-DETALLE2|Es recomendable entrenar en el suelo para aliviar tensiones que se producen de pie en esta articulación
+NOTICIA2|El secreto detrás de esta casa de cuatro metros de ancho: se entra por una puerta de espejo,...
+DETALLE2|El acceso a la casa se realiza a través de una gran puerta con espejo situada en la planta superior
 FUENTE2|La Nacion
-NOTICIA3|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
-DETALLE3|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
+NOTICIA3|Dólar hoy y dólar blue hoy: a cuánto cotiza este domingo 27 de diciembre
+DETALLE3|La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros
 FUENTE3|La Nacion
-NOTICIA4|Los pasos que Trump dio antes de capturar a Maduro y que ya repitió en Cuba
-DETALLE4|El despliegue militar, las restricciones aéreas y el cerco naval alimentan las especulaciones sobre una posible intervención estadounidense en la isla, con el 3 de enero en la mira
-FUENTE4|La Nacion
-NOTICIA5|Dilema: ¿el trigo argentino seguirá los pasos del cereal alemán?
-DETALLE5|La pérdida de calidad puede desplazar las ventas hacia mercados menos rentables
-FUENTE5|La Nacion
-NOTICIA6|El Súper Niño y el riesgo sanitario en la Argentina, bajo la mirada de Jorge Tartaglione: “E...
-DETALLE6|Advirtió en LN+ que la combinación de lluvias, calor y acumulación de agua favorece la proliferación del mosquito que transmite el dengue; explicó los síntomas y las medidas de prevención que deben reforzarse
-FUENTE6|La Nacion
-NOTICIA7|Alta Fidelidad: sierra electrónica, tras las huellas de una vanguardia cordobesa
-DETALLE7|
-FUENTE7|La Nacion
-NOTICIA8|Una familia dejó su ciudad en EE.UU. y se mudó a 800 km para poder comprar una casa: “No lo ...
-DETALLE8|Dejó Maryland para comprar una casa en Indiana, a unos 800 km: paga solo US$250 más por mes que su alquiler y cuenta cómo fue el cambio de vida allí.
-FUENTE8|La Nacion
-NOTICIA9|El aeropuerto de Beirut reanudó sus vuelos de este domingo tras el levantamiento de las prot...
-DETALLE9|La aerolínea Middle East Airlines canceló 36 viajes con origen o destino a la capital de Líbano a última hora del sábado antes de que el grupo terrorista anunciara el fin de los cortes que interrumpían las actividades en la terminal aérea
-FUENTE9|Infobae Mundo
-NOTICIA10|Horóscopo de la última semana de diciembre: qué esperar signo por signo
-DETALLE10|Balances, decisiones pendientes y expectativas por lo que viene.Las predicciones de la astróloga Rocío Sabatini para los últimos días del 2026 y los primeros del 2027.
+NOTICIA4|Esteban Domecq, economista: “La gente le pedirá a Milei bajar la inflación y a la vez subir ...
+DETALLE4|Para el analista y consultor "reactivar la economía es fácil, el tema es cómo hacerlo afianzando el ordenamiento de la macroeconomía". Cree que el dólar subirá a la par que la inflación y que el plan de Milei "todavía está a mitad de camino".
+FUENTE4|Clarin
+NOTICIA5|La furia, el silencio, la corrupción
+DETALLE5|Los agravios presidenciales contra el ámbito académico contrastan con los acuerdos parlamentarios alcanzados para aprobar la reforma política.
+FUENTE5|Clarin
+NOTICIA6|Tres playas bonaerenses para este verano: precios, atractivos y algunos de los atardeceres m...
+DETALLE6|Los balnearios del sur bonaerense ofrecen playas amplias y tranquilas.Las propuestas para la temporada a 570 km de la Ciudad.
+FUENTE6|Clarin
+NOTICIA7|El drama de Beth Dobbin: fue atleta olímpica y ahora pasa 22 horas al día en cama por una en...
+DETALLE7|La velocista, de 32 años, representó a su país en los Juegos de Tokio y llegó a tener el récord escocés de los 200 metros.Hoy depende de su familia para realizar tareas tan simples como lavarse el pelo. "Sentís que tu cuerpo se está apagando", confesó en una entrevista.
+FUENTE7|Clarin
+NOTICIA8|El deporte argentino, entre el alivio y la preocupación: más presupuesto en 2027, pero con l...
+DETALLE8|El ENARD contará con 45.000 millones de pesos, casi el doble que en 2026. Sin embargo, la inversión todavía está lejos de los niveles anteriores al gobierno de Milei.El panorama plantea interrogantes en la preparación para Lima 2027 y Los Ángeles 2028.
+FUENTE8|Clarin
+NOTICIA9|A un año de la Ley de Inocencia Fiscal: hay más dólares en los bancos pero el impacto es aco...
+DETALLE9|Los ahorros en moneda extranjera en los bancos alcanzaron su nivel más alto desde la salida de la convertibilidad. Cuánto compraron los argentinos en el mercado oficial y qué cambios detectan las entidades en el comportamiento de sus clientes.
+FUENTE9|Clarin
+NOTICIA10|Polémica decisión en la UBA: una carrera nueva pone un límite inédito en la inscripción
+DETALLE10|Es la licenciatura de Sistemas Complejos, que comparten Económicas e Ingeniería.La polémica porque choca contra el ingreso irrestricto y la respuesta institucional.
 FUENTE10|Clarin
-NOTICIA11|Montesquieu, filósofo y jurista francés: "La democracia debe guardarse de dos excesos: el es...
-DETALLE11|Montesquieu advirtió que la democracia puede corromperse tanto por la desigualdad como por la igualdad extrema. En El espíritu de las leyes, explicó cómo esos excesos debilitan la libertad y pueden conducir al despotismo.
+NOTICIA11|La teoría de Lucrecia
+DETALLE11|Una mirada que invita a priorizar la creación de símbolos comunitarios antes de debatir sobre modelos ideológicos.
 FUENTE11|Clarin
-NOTICIA12|Conrado Estol, neurólogo, señala qué riesgos trae la pasividad en una etapa de cambios para ...
-DETALLE12|En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable
-FUENTE12|La Nacion
-NOTICIA13|¿Contribuyente en EE.UU.? Estas son los límites y deducciones del IRS que conviene revisar a...
-DETALLE13|La reforma fiscal aprobada en 2025 impacta de lleno en la próxima declaración.La próxima temporada de impuestos comienza en abril de 2027.
+NOTICIA12|“La libertad de pensar no se pierde de golpe; se va cediendo de a poco, por comodidad”
+DETALLE12|Entrevista a Marcelo Kuperman. Físico e investigador del Instituto Balseiro
+FUENTE12|Clarin
+NOTICIA13|Una nueva encuesta midió tres balotajes: Milei vs. Kicillof, Milei vs. Massa y Bullrich vs. ...
+DETALLE13|Es el último estudio nacional de la consultora Synopsis y muestra ventaja libertaria. También evaluó la gestión del Presidente, la imagen de Karina e intención de voto por espacio.
 FUENTE13|Clarin
-NOTICIA14|Eisenkot liderará una junta del Consejo de Seguridad israelí tras las protestas en Tel Aviv ...
-DETALLE14|El primer ministro de Israel convocó para este domingo la reunión especial ante los disturbios de las últimas manifestaciones en el país tanto a favor y en contra del nuevo Gobierno. El mandatario cuestionó una campaña de desinformación que apunta a su administración
-FUENTE14|Infobae Mundo
-NOTICIA15|Elenor Mak, empresaria de ascendencia china: "Mi muñeca se hizo viral, pero las ventas apena...
-DETALLE15|Encontró una oportunidad de negocio en el mundo de los juguetes, creó su propia muñeca y llamó la atención de Amazon.
-FUENTE15|Clarin
-NOTICIA16|El magnate Warren Buffett dejó 3 millones de dólares a una empleada que comenzó a trabajar c...
-DETALLE16|Trabajó durante décadas junto al empresario y fue una de sus colaboradoras de mayor confianza.
-FUENTE16|Clarin
-NOTICIA17|Anton Maria Cardini, médico italiano de 101 años: "Visito a mis pacientes y leo sin gafas. A...
-DETALLE17|El infectólogo italiano reflexionó sobre la longevidad y cómo llegó a ser centenario.Su matrimonio, la familia y la alimentación, pilares de su vida.
-FUENTE17|Clarin
-NOTICIA18|Dólar blue hoy: a cuánto cotiza este domingo 27 de diciembre
-DETALLE18|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
-FUENTE18|Clarin
-NOTICIA19|A 12 meses de las protestas, cómo la Guardia Revolucionaria consolidó el control en el año m...
-DETALLE19|En medio de la guerra con Estados Unidos e Israel, y tras la muerte del líder supremo Ali Khamenei, el aparato de seguridad transformó la crisis en cohesión antes de que las calles volvieran a encenderse
-FUENTE19|Infobae Mundo
-NOTICIA20|Pidió prestados los jardines que sus vecinos no utilizaban y creó un negocio de flores que h...
-DETALLE20|A cambio de ocupar esos espacios y mantenerlos, les ofreció ramos de flores cada semana. La iniciativa comenzó con cuatro parcelas y hoy cuenta con nueve espacios de cultivo.
-FUENTE20|Clarin
+NOTICIA14|Movilidad de cadera: qué es el groundwork y cómo ayuda a recuperar el movimiento
+DETALLE14|Es recomendable entrenar en el suelo para aliviar tensiones que se producen de pie en esta articulación
+FUENTE14|La Nacion
+NOTICIA15|Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron fact...
+DETALLE15|De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones
+FUENTE15|La Nacion
+NOTICIA16|Los pasos que Trump dio antes de capturar a Maduro y que ya repitió en Cuba
+DETALLE16|El despliegue militar, las restricciones aéreas y el cerco naval alimentan las especulaciones sobre una posible intervención estadounidense en la isla, con el 3 de enero en la mira
+FUENTE16|La Nacion
+NOTICIA17|Dilema: ¿el trigo argentino seguirá los pasos del cereal alemán?
+DETALLE17|La pérdida de calidad puede desplazar las ventas hacia mercados menos rentables
+FUENTE17|La Nacion
+NOTICIA18|El Súper Niño y el riesgo sanitario en la Argentina, bajo la mirada de Jorge Tartaglione: “E...
+DETALLE18|Advirtió en LN+ que la combinación de lluvias, calor y acumulación de agua favorece la proliferación del mosquito que transmite el dengue; explicó los síntomas y las medidas de prevención que deben reforzarse
+FUENTE18|La Nacion
+NOTICIA19|Alta Fidelidad: sierra electrónica, tras las huellas de una vanguardia cordobesa
+DETALLE19|
+FUENTE19|La Nacion
+NOTICIA20|Una familia dejó su ciudad en EE.UU. y se mudó a 800 km para poder comprar una casa: “No lo ...
+DETALLE20|Dejó Maryland para comprar una casa en Indiana, a unos 800 km: paga solo US$250 más por mes que su alquiler y cuenta cómo fue el cambio de vida allí.
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
