@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|26.8 C - Despejado - Viento 36.1 km/h O
-ACTUALIZADO|2026-12-27 20:17:02
+CLIMA|26 C - Despejado - Viento 36 km/h O
+ACTUALIZADO|2026-12-27 20:50:11
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Los precios de los alimentos se aceleraron pero la inflación cerraría diciembre debajo del 2%
-DETALLE1|* Las consultoras privadas proyectan 1,6% mensual.* En noviembre, fue 1,5%.* Los alimentos subieron 1%, por encima de noviembre.
-FUENTE1|Clarin
-NOTICIA2|La ilusión del 31
-DETALLE2|Aunque sepamos que una vez traspuesta la medianoche nada definitivo habrá cambiado respecto del día anterior, seguiremos albergando la esperanza de que ese salto de un segundo a otro, como por arte de magia, provoque el milagro.
-FUENTE2|Clarin
-NOTICIA3|“Que nadie se quede afuera”: por US$60, una empresa ofrece un maíz a quienes perdieron todo ...
-DETALLE3|La iniciativa, de Stine Semillas, es para que los productores afectados puedan realizar la resiembra
+NOTICIA1|Bengalas, fuego en el piso e incidentes fuera del estadio: una final de básquetbol suspendid...
+DETALLE1|La definición se postergó para este lunes; el cruce de comunicados entre los dos clubes
+FUENTE1|La Nacion
+NOTICIA2|El papa León XIV tiene un perro, se llama Max y es un cachorro Chow Chow blanco
+DETALLE2|Le regalaron al Pontífice la mascota, que vive junto a él en el apartamento pontificio, tras su regreso del viaje a Perú, según reveló un noticiero italiano
+FUENTE2|La Nacion
+NOTICIA3|Fuertes críticas a Milei por su respaldo a Estados Unidos ante una posible intervención mili...
+DETALLE3|Myriam Bregman y Juan Grabois cuestionaron al Presidente por su respaldo a Washington ante las amenazas de Trump; “Ha alcanzado un nuevo nivel de indignidad”, expresaron
 FUENTE3|La Nacion
-NOTICIA4|La agenda de la TV del lunes: Platense vs. Boca, por la Liga Nacional de Básquetbol
-DETALLE4|La actividad deportiva en el inicio de la semana, disponible a través de las pantallas
+NOTICIA4|El regreso de Harry Potter: por qué hay que ver la serie, a 25 años de la primera película
+DETALLE4|Una nueva serie sobre el éxito de J. K. Rowling, Harry Potter, llega a HBO Max.
 FUENTE4|La Nacion
-NOTICIA5|Mareos y desmayos: la guía de Jorge Tartaglione para saber cómo actuar y reconocer una señal...
-DETALLE5|El cardiólogo explicó cómo distinguir las distintas sensaciones de mareo y qué circunstancias requieren especial atención; además, detalló cómo asistir a una persona que pierde el conocimiento
-FUENTE5|La Nacion
-NOTICIA6|El Parkinson en sus primeras etapas: qué síntoma puede aparecer y cómo se hace notar en la r...
-DETALLE6|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
+NOTICIA5|Fin de la era de Vucic: el candidato de los estudiantes arrasó en las elecciones y es el nue...
+DETALLE5|Radomir Saicic, un profesor de Química de 65 años, asumirá la jefatura del Estado dos meses después de que la fuerza que lo respalda consiguiera mayoría absoluta en el Parlamento
+FUENTE5|Infobae Mundo
+NOTICIA6|La actualización del Uscis que entra en vigor el 19 de enero de 2027 y cambiará el trámite d...
+DETALLE6|El formulario N-400 cambia el 19 de enero de 2027: el Uscis pedirá cinco años de redes sociales y rechazará ediciones previas. Qué datos hay que declarar.
 FUENTE6|La Nacion
-NOTICIA7|Max Verstappen reveló que estuvo cerca de retirarse de la Fórmula 1: la confesión a su famil...
-DETALLE7|El neerlandés reconoció que durante varios meses evaluó abandonar la máxima categoría y que incluso llegó a frenar las negociaciones para renovar su contrato con Red Bull.Su desencanto con el nuevo reglamento técnico y la esperanza que le genera el regreso de los motores V8 en 2030.
+NOTICIA7|Los precios de los alimentos se aceleraron pero la inflación cerraría diciembre debajo del 2%
+DETALLE7|* Las consultoras privadas proyectan 1,6% mensual.* En noviembre, fue 1,5%.* Los alimentos subieron 1%, por encima de noviembre.
 FUENTE7|Clarin
-NOTICIA8|Pasó de vivir en un camper prefabricado a una Tiny house de US$35.000: “Para mí fue mudarme ...
-DETALLE8|Una tiny house en Portland, Oregon, reemplazó a un camper de 18 pies; qué reglas fija la ciudad para vivir en una casa sobre ruedas y cuánto cuesta.
-FUENTE8|La Nacion
-NOTICIA9|Manchester United respira: venció a Nottingham Forest, salió del descenso y le dio un alivio...
-DETALLE9|Con goles de Youri Tielemans y Marcus Rashford, el equipo de Old Trafford se impuso por 2 a 0 y abandonó los últimos tres puestos de la Premier League
+NOTICIA8|La ilusión del 31
+DETALLE8|Aunque sepamos que una vez traspuesta la medianoche nada definitivo habrá cambiado respecto del día anterior, seguiremos albergando la esperanza de que ese salto de un segundo a otro, como por arte de magia, provoque el milagro.
+FUENTE8|Clarin
+NOTICIA9|“Que nadie se quede afuera”: por US$60, una empresa ofrece un maíz a quienes perdieron todo ...
+DETALLE9|La iniciativa, de Stine Semillas, es para que los productores afectados puedan realizar la resiembra
 FUENTE9|La Nacion
-NOTICIA10|Lizy Tagliani, Flavio Mendoza y Pedro Alfonso pusieron en marcha el teatro de verano en Mar ...
-DETALLE10|Nicolás Cabré junto a Mariano Martínez y la dupla Artaza-Cherutti también levantaron el telón
+NOTICIA10|Mareos y desmayos: la guía de Jorge Tartaglione para saber cómo actuar y reconocer una señal...
+DETALLE10|El cardiólogo explicó cómo distinguir las distintas sensaciones de mareo y qué circunstancias requieren especial atención; además, detalló cómo asistir a una persona que pierde el conocimiento
 FUENTE10|La Nacion
-NOTICIA11|Corrupción en la AFA: los jueces que aliviaron a Tapia y Toviggino y las investigaciones que...
-DETALLE11|Fallos de sobreseimiento y cautelares dictadas en Campana y Santiago del Estero otorgaron un respiro a la cúpula de la AFA.Sin embargo, Tapia y Toviggino continúan bajo la lupa en los tribunales por presunto lavado de dinero, evasión de aportes y desvío de fondos millonarios.
-FUENTE11|Clarin
-NOTICIA12|Mahiques despejó los nubarrones judiciales de Milei y busca cerrar el año con 206 magistrado...
-DETALLE12|En nueve meses rompió el récord de nombramientos, sumó poder como nadie en tribunales y despejó las causas que apuntaban contra el Presidente y su hermana Karina
+NOTICIA11|El Parkinson en sus primeras etapas: qué síntoma puede aparecer y cómo se hace notar en la r...
+DETALLE11|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
+FUENTE11|La Nacion
+NOTICIA12|La agenda de la TV del lunes: Platense vs. Boca, por la Liga Nacional de Básquetbol
+DETALLE12|La actividad deportiva en el inicio de la semana, disponible a través de las pantallas
 FUENTE12|La Nacion
-NOTICIA13|Hay más de 18.000 personas evacuadas por las inundaciones en Formosa, Chaco y Corrientes, se...
-DETALLE13|El río Paraná se estabiliza y podría empezar a bajar, pero el Paraguay no para de incrementar su caudal.Por primera vez desde que se desató el fenómeno de El Niño, funcionarios nacionales visitaron zonas afectadas.
+NOTICIA13|Max Verstappen reveló que estuvo cerca de retirarse de la Fórmula 1: la confesión a su famil...
+DETALLE13|El neerlandés reconoció que durante varios meses evaluó abandonar la máxima categoría y que incluso llegó a frenar las negociaciones para renovar su contrato con Red Bull.Su desencanto con el nuevo reglamento técnico y la esperanza que le genera el regreso de los motores V8 en 2030.
 FUENTE13|Clarin
-NOTICIA14|Trump dijo que Estados Unidos tiene la oportunidad de “liberar a Cuba” y crece el rechazo a ...
-DETALLE14|Díaz-Canel aseguró que la isla defenderá su soberanía ante una eventual agresión; republicanos y demócratas cuestionaron la posibilidad de una intervención y reclamaron que cualquier operación cuente con autorización del Congreso
+NOTICIA14|Pasó de vivir en un camper prefabricado a una Tiny house de US$35.000: “Para mí fue mudarme ...
+DETALLE14|Una tiny house en Portland, Oregon, reemplazó a un camper de 18 pies; qué reglas fija la ciudad para vivir en una casa sobre ruedas y cuánto cuesta.
 FUENTE14|La Nacion
-NOTICIA15|Persiguieron un auto que los había rozado y le balearon las gomas: detuvieron a dos policías...
-DETALLE15|Los policías, vestidos de civil, abrieron fuego contra el vehículo del que instantes antes habían descendido tres jóvenes.La secuencia sucedió en Ezeiza y quedó registrada por las cámaras de seguridad.
-FUENTE15|Clarin
-NOTICIA16|Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron una fábrica de...
-DETALLE16|Alejandro Capridi, Julián Etchegoyen y Rafael Curia, fundadores de una empresa especializada en el desarrollo y producción de coadyuvantes, bioestimulantes, fertilizantes y biológicos, tienen en Pergamino un nuevo establecimiento de fraccionamiento y producción
+NOTICIA15|Manchester United respira: venció a Nottingham Forest, salió del descenso y le dio un alivio...
+DETALLE15|Con goles de Youri Tielemans y Marcus Rashford, el equipo de Old Trafford se impuso por 2 a 0 y abandonó los últimos tres puestos de la Premier League
+FUENTE15|La Nacion
+NOTICIA16|Lizy Tagliani, Flavio Mendoza y Pedro Alfonso pusieron en marcha el teatro de verano en Mar ...
+DETALLE16|Nicolás Cabré junto a Mariano Martínez y la dupla Artaza-Cherutti también levantaron el telón
 FUENTE16|La Nacion
-NOTICIA17|Milei respaldó “la liberación del pueblo cubano” en medio de rumores de un ataque de Estados...
-DETALLE17|“Casi 70 años de comunismo. Los resultados están a la vista de todos. El 95% de la población sumido en la pobreza y el 5% restante dedicado a administrársela”, escribió en parte de su mensaje
-FUENTE17|La Nacion
-NOTICIA18|El candidato de los estudiantes ganó las elecciones presidenciales de Serbia con el 86,6% de...
-DETALLE18|Radomir Saicic, un profesor de Química de 65 años, asumirá la jefatura del Estado dos meses después de que la fuerza que lo respalda consiguiera mayoría absoluta en el Parlamento
-FUENTE18|Infobae Mundo
-NOTICIA19|Se crearon más de 100.000 puestos por la reforma laboral, pero no alcanzó a compensar la caí...
-DETALLE19|Casi 31.000 empresas utilizaron el régimen que reduce las contribuciones patronales por cuatro años; la industria y el comercio concentraron el 40% de los puestos alcanzados y explicaron el 74% de la caída del empleo privado registrado en el último año
-FUENTE19|La Nacion
-NOTICIA20|El clima extremo golpea al sur de Bolivia: reportaron 22 muertos
-DETALLE20|Las temperaturas llegaron a los 44 grados en el departamento de Tarija, donde los municipios de Bermejo y Villa Montes concentraron los principales reportes de fallecimientos
+NOTICIA17|Corrupción en la AFA: los jueces que aliviaron a Tapia y Toviggino y las investigaciones que...
+DETALLE17|Fallos de sobreseimiento y cautelares dictadas en Campana y Santiago del Estero otorgaron un respiro a la cúpula de la AFA.Sin embargo, Tapia y Toviggino continúan bajo la lupa en los tribunales por presunto lavado de dinero, evasión de aportes y desvío de fondos millonarios.
+FUENTE17|Clarin
+NOTICIA18|Mahiques despejó los nubarrones judiciales de Milei y busca cerrar el año con 206 magistrado...
+DETALLE18|En nueve meses rompió el récord de nombramientos, sumó poder como nadie en tribunales y despejó las causas que apuntaban contra el Presidente y su hermana Karina
+FUENTE18|La Nacion
+NOTICIA19|Hay más de 18.000 personas evacuadas por las inundaciones en Formosa, Chaco y Corrientes, se...
+DETALLE19|El río Paraná se estabiliza y podría empezar a bajar, pero el Paraguay no para de incrementar su caudal.Por primera vez desde que se desató el fenómeno de El Niño, funcionarios nacionales visitaron zonas afectadas.
+FUENTE19|Clarin
+NOTICIA20|Trump dijo que Estados Unidos tiene la oportunidad de “liberar a Cuba” y crece el rechazo a ...
+DETALLE20|Díaz-Canel aseguró que la isla defenderá su soberanía ante una eventual agresión; republicanos y demócratas cuestionaron la posibilidad de una intervención y reclamaron que cualquier operación cuente con autorización del Congreso
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
