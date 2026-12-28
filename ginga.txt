@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|25.5 C - Despejado - Viento 36 km/h O
-ACTUALIZADO|2026-12-27 21:01:19
+CLIMA|25.1 C - Despejado - Viento 36.1 km/h O
+ACTUALIZADO|2026-12-27 21:21:48
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Bengalas, fuego en el piso e incidentes fuera del estadio: una final de básquetbol suspendid...
-DETALLE1|La definición se postergó para este lunes; el cruce de comunicados entre los dos clubes
+NOTICIA1|La conmovedora carta de una niña a Lionel Messi por las inundaciones en Corrientes y la resp...
+DETALLE1|Antonella García, de 11 años, compartió un mensaje en Facebook antes de Navidad en el que relató las difíciles condiciones en las que atraviesan las Fiestas en su pueblo, Paso de la Patria; familiares del delantero de Inter Miami habrían aceptado brindar asistencia
 FUENTE1|La Nacion
-NOTICIA2|El papa León XIV tiene un perro, se llama Max y es un cachorro Chow Chow blanco
-DETALLE2|Le regalaron al Pontífice la mascota, que vive junto a él en el apartamento pontificio, tras su regreso del viaje a Perú, según reveló un noticiero italiano
+NOTICIA2|Gavin Newsom, sobre sus planes tras dejar la gobernación de California: “Voy a darme un resp...
+DETALLE2|Gavin Newsom dijo que se tomará una pausa con su familia al dejar la gobernación de California el 4 de enero y luego decidirá si va por 2028.
 FUENTE2|La Nacion
-NOTICIA3|Fuertes críticas a Milei por su respaldo a Estados Unidos ante una posible intervención mili...
-DETALLE3|Myriam Bregman y Juan Grabois cuestionaron al Presidente por su respaldo a Washington ante las amenazas de Trump; “Ha alcanzado un nuevo nivel de indignidad”, expresaron
+NOTICIA3|Mario Alonso Puig vincula la felicidad con la forma de amar: “Cuanto mayor sea tu capacidad ...
+DETALLE3|El cirujano y conferencista español reflexionó, en diálogo con LA NACION, sobre el bienestar, el amor y la importancia de aceptar las propias heridas
 FUENTE3|La Nacion
-NOTICIA4|El regreso de Harry Potter: por qué hay que ver la serie, a 25 años de la primera película
-DETALLE4|Una nueva serie sobre el éxito de J. K. Rowling, Harry Potter, llega a HBO Max.
+NOTICIA4|De la postura en la cama a la higiene del sueño: qué recomiendan los expertos para descansar...
+DETALLE4|El médico Jorge Tartaglione explicó en LN+ las claves fundamentales para lograr un descanso reparador; detalló desde la ambientación del cuarto hasta las posturas corporales más saludables para evitar dolencias
 FUENTE4|La Nacion
-NOTICIA5|Fin de la era de Vucic: el candidato de los estudiantes arrasó en las elecciones y es el nue...
-DETALLE5|Radomir Saicic, un profesor de Química de 65 años, asumirá la jefatura del Estado dos meses después de que la fuerza que lo respalda consiguiera mayoría absoluta en el Parlamento
-FUENTE5|Infobae Mundo
-NOTICIA6|La actualización del Uscis que entra en vigor el 19 de enero de 2027 y cambiará el trámite d...
-DETALLE6|El formulario N-400 cambia el 19 de enero de 2027: el Uscis pedirá cinco años de redes sociales y rechazará ediciones previas. Qué datos hay que declarar.
-FUENTE6|La Nacion
-NOTICIA7|Los precios de los alimentos se aceleraron pero la inflación cerraría diciembre debajo del 2%
-DETALLE7|* Las consultoras privadas proyectan 1,6% mensual.* En noviembre, fue 1,5%.* Los alimentos subieron 1%, por encima de noviembre.
-FUENTE7|Clarin
-NOTICIA8|La ilusión del 31
-DETALLE8|Aunque sepamos que una vez traspuesta la medianoche nada definitivo habrá cambiado respecto del día anterior, seguiremos albergando la esperanza de que ese salto de un segundo a otro, como por arte de magia, provoque el milagro.
-FUENTE8|Clarin
-NOTICIA9|“Que nadie se quede afuera”: por US$60, una empresa ofrece un maíz a quienes perdieron todo ...
-DETALLE9|La iniciativa, de Stine Semillas, es para que los productores afectados puedan realizar la resiembra
+NOTICIA5|Bengalas, fuego en el piso e incidentes fuera del estadio: una final de básquetbol suspendid...
+DETALLE5|La definición se postergó para este lunes; el cruce de comunicados entre los dos clubes
+FUENTE5|La Nacion
+NOTICIA6|No le pidió una camiseta, sino ayuda para su pueblo inundado: Lionel Messi respondió a la co...
+DETALLE6|Antonella García, de 11 años, solicitó colchones, alimentos, agua mineral y pañales para las familias afectadas por la crecida del río Paraná en Paso de la Patria. A tres días de que el mensaje se viralizara, el entorno del campeón del mundo se contactó con sus padres para coordinar el envío de las donaciones.
+FUENTE6|Clarin
+NOTICIA7|El papa León XIV tiene un perro, se llama Max y es un cachorro Chow Chow blanco
+DETALLE7|Le regalaron al Pontífice la mascota, que vive junto a él en el apartamento pontificio, tras su regreso del viaje a Perú, según reveló un noticiero italiano
+FUENTE7|La Nacion
+NOTICIA8|Fuertes críticas a Milei por su respaldo a Estados Unidos ante una posible intervención mili...
+DETALLE8|Myriam Bregman y Juan Grabois cuestionaron al Presidente por su respaldo a Washington ante las amenazas de Trump; “Ha alcanzado un nuevo nivel de indignidad”, expresaron
+FUENTE8|La Nacion
+NOTICIA9|El regreso de Harry Potter: por qué hay que ver la serie, a 25 años de la primera película
+DETALLE9|Una nueva serie sobre el éxito de J. K. Rowling, Harry Potter, llega a HBO Max.
 FUENTE9|La Nacion
-NOTICIA10|Mareos y desmayos: la guía de Jorge Tartaglione para saber cómo actuar y reconocer una señal...
-DETALLE10|El cardiólogo explicó cómo distinguir las distintas sensaciones de mareo y qué circunstancias requieren especial atención; además, detalló cómo asistir a una persona que pierde el conocimiento
-FUENTE10|La Nacion
-NOTICIA11|El Parkinson en sus primeras etapas: qué síntoma puede aparecer y cómo se hace notar en la r...
-DETALLE11|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
-FUENTE11|La Nacion
-NOTICIA12|La agenda de la TV del lunes: Platense vs. Boca, por la Liga Nacional de Básquetbol
-DETALLE12|La actividad deportiva en el inicio de la semana, disponible a través de las pantallas
-FUENTE12|La Nacion
-NOTICIA13|Max Verstappen reveló que estuvo cerca de retirarse de la Fórmula 1: la confesión a su famil...
-DETALLE13|El neerlandés reconoció que durante varios meses evaluó abandonar la máxima categoría y que incluso llegó a frenar las negociaciones para renovar su contrato con Red Bull.Su desencanto con el nuevo reglamento técnico y la esperanza que le genera el regreso de los motores V8 en 2030.
+NOTICIA10|Fin de la era de Vucic: el candidato de los estudiantes arrasó en las elecciones y es el nue...
+DETALLE10|Radomir Saicic, un profesor de Química de 65 años, asumirá la jefatura del Estado dos meses después de que la fuerza que lo respalda consiguiera mayoría absoluta en el Parlamento
+FUENTE10|Infobae Mundo
+NOTICIA11|La conmovedora revelación del Chapa Retegui: del oro olímpico a la carrera más importante de...
+DETALLE11|A los 57 años, el histórico entrenador de Los Leones y Las Leonas reveló que atraviesa un delicado momento de salud tras ser diagnosticado con cáncer.Su participación en un Ironman en Estados Unidos, el emotivo casamiento de su hija Micaela y el valor de los afectos en esta nueva etapa.
+FUENTE11|Clarin
+NOTICIA12|La debacle sindical y el trienio económico de Milei que culmina con un interrogante
+DETALLE12|Con casi un 75% de los asalariados fuera de las estructuras sindicales, los gremios enfrentan un marcado retroceso en su capacidad de presión política.El balance económico de la gestión libertaria muestra a la minería y el agro en alza frente al desplome de la industria y el comercio.
+FUENTE12|Clarin
+NOTICIA13|Corrupción en la AFA: apuntan contra un juez que usó pruebas falsas para favorecer a Pablo T...
+DETALLE13|Hace un año, el tesorero de la AFA logró que un juez amigo de Santiago del Estero le impusiera un bozal legal a los primeros denunciantes de sus empresas. Esta semana se descubrió que la medida se basa en un sobreseimiento del hombre del fútbol que nunca existió. El juez que lo favoreció cita una causa “fantasma” qu...
 FUENTE13|Clarin
-NOTICIA14|Pasó de vivir en un camper prefabricado a una Tiny house de US$35.000: “Para mí fue mudarme ...
-DETALLE14|Una tiny house en Portland, Oregon, reemplazó a un camper de 18 pies; qué reglas fija la ciudad para vivir en una casa sobre ruedas y cuánto cuesta.
+NOTICIA14|La actualización del Uscis que entra en vigor el 19 de enero de 2027 y cambiará el trámite d...
+DETALLE14|El formulario N-400 cambia el 19 de enero de 2027: el Uscis pedirá cinco años de redes sociales y rechazará ediciones previas. Qué datos hay que declarar.
 FUENTE14|La Nacion
-NOTICIA15|Manchester United respira: venció a Nottingham Forest, salió del descenso y le dio un alivio...
-DETALLE15|Con goles de Youri Tielemans y Marcus Rashford, el equipo de Old Trafford se impuso por 2 a 0 y abandonó los últimos tres puestos de la Premier League
-FUENTE15|La Nacion
-NOTICIA16|Lizy Tagliani, Flavio Mendoza y Pedro Alfonso pusieron en marcha el teatro de verano en Mar ...
-DETALLE16|Nicolás Cabré junto a Mariano Martínez y la dupla Artaza-Cherutti también levantaron el telón
-FUENTE16|La Nacion
-NOTICIA17|Corrupción en la AFA: los jueces que aliviaron a Tapia y Toviggino y las investigaciones que...
-DETALLE17|Fallos de sobreseimiento y cautelares dictadas en Campana y Santiago del Estero otorgaron un respiro a la cúpula de la AFA.Sin embargo, Tapia y Toviggino continúan bajo la lupa en los tribunales por presunto lavado de dinero, evasión de aportes y desvío de fondos millonarios.
-FUENTE17|Clarin
-NOTICIA18|Mahiques despejó los nubarrones judiciales de Milei y busca cerrar el año con 206 magistrado...
-DETALLE18|En nueve meses rompió el récord de nombramientos, sumó poder como nadie en tribunales y despejó las causas que apuntaban contra el Presidente y su hermana Karina
+NOTICIA15|Los precios de los alimentos se aceleraron pero la inflación cerraría diciembre debajo del 2%
+DETALLE15|* Las consultoras privadas proyectan 1,6% mensual.* En noviembre, fue 1,5%.* Los alimentos subieron 1%, por encima de noviembre.
+FUENTE15|Clarin
+NOTICIA16|La ilusión del 31
+DETALLE16|Aunque sepamos que una vez traspuesta la medianoche nada definitivo habrá cambiado respecto del día anterior, seguiremos albergando la esperanza de que ese salto de un segundo a otro, como por arte de magia, provoque el milagro.
+FUENTE16|Clarin
+NOTICIA17|“Que nadie se quede afuera”: por US$60, una empresa ofrece un maíz a quienes perdieron todo ...
+DETALLE17|La iniciativa, de Stine Semillas, es para que los productores afectados puedan realizar la resiembra
+FUENTE17|La Nacion
+NOTICIA18|Mareos y desmayos: la guía de Jorge Tartaglione para saber cómo actuar y reconocer una señal...
+DETALLE18|El cardiólogo explicó cómo distinguir las distintas sensaciones de mareo y qué circunstancias requieren especial atención; además, detalló cómo asistir a una persona que pierde el conocimiento
 FUENTE18|La Nacion
-NOTICIA19|Hay más de 18.000 personas evacuadas por las inundaciones en Formosa, Chaco y Corrientes, se...
-DETALLE19|El río Paraná se estabiliza y podría empezar a bajar, pero el Paraguay no para de incrementar su caudal.Por primera vez desde que se desató el fenómeno de El Niño, funcionarios nacionales visitaron zonas afectadas.
-FUENTE19|Clarin
-NOTICIA20|Trump dijo que Estados Unidos tiene la oportunidad de “liberar a Cuba” y crece el rechazo a ...
-DETALLE20|Díaz-Canel aseguró que la isla defenderá su soberanía ante una eventual agresión; republicanos y demócratas cuestionaron la posibilidad de una intervención y reclamaron que cualquier operación cuente con autorización del Congreso
+NOTICIA19|El Parkinson en sus primeras etapas: qué síntoma puede aparecer y cómo se hace notar en la r...
+DETALLE19|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
+FUENTE19|La Nacion
+NOTICIA20|La agenda de la TV del lunes: Platense vs. Boca, por la Liga Nacional de Básquetbol, fútbol ...
+DETALLE20|La actividad deportiva en el inicio de la semana, disponible a través de las pantallas
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
