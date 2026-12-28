@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24.3 C - Parcialmente nublado - Viento 41 km/h O
-ACTUALIZADO|2026-12-28 12:19:18
+CLIMA|25.2 C - Nublado - Viento 43.9 km/h O
+ACTUALIZADO|2026-12-28 13:01:19
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington
-DETALLE1|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA1|Punta del Este, en fotos: el día de playa de Uma Thurman, molesta con los fotógrafos que la ...
+DETALLE1|La actriz de Hollywood volvió a ser vista en suelo esteño, donde arribó para pasar las fiestas; las imágenes de su almuerzo en un famoso parador
 FUENTE1|La Nacion
-NOTICIA2|OpenAI estaría planeando abrir locales para vender sus productos de inteligencia artificial
-DETALLE2|La noticia llega luego de relevar las búsquedas laborales que publicó la compañía
+NOTICIA2|La Fiscalía apeló la decisión de un juez de frenar el juicio oral contra el ex ministro bona...
+DETALLE2|El fiscal Alvaro Garganta dijo que la decisión del juez Masi solo contiene “afirmaciones dogmáticas”; al exfuncionario de Kicillof le imputaron una presunta maniobra para beneficiar a determinadas empresas a cambio de coimas
 FUENTE2|La Nacion
-NOTICIA3|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
-DETALLE3|La ofensiva aérea destruyó una instalación militar y un astillero naval donde, de acuerdo con Washington, el gobierno cubano desarrollaba drones y misiles ofensivos
+NOTICIA3|Entradas de River vs. Inter Miami, por un amistoso internacional con Lionel Messi: precios y...
+DETALLE3|El Millonario recibirá a las Garzas, con el mejor jugador de la historia entre sus filas y una enorme expectativa; la venta general de los tickets iniciará en los próximos días
 FUENTE3|La Nacion
-NOTICIA4|Daniel López Rosetti explicó en detalle por qué llegamos tan cansados a fin de año y cómo po...
-DETALLE4|El especialista en estrés visitó los estudios de LN+, donde explicó las causas del agotamiento y cómo impacta en la vida cotidiana; “Vivimos a una velocidad digital a la que nuestro cerebro no está acostumbrado”, enfatizó
+NOTICIA4|Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington
+DETALLE4|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE4|La Nacion
-NOTICIA5|Un analista internacional explicó en detalle el ataque militar de Estados Unidos contra Cuba...
-DETALLE5|Andrés Repetto analizó en LN+ los objetivos de la ofensiva y las advertencias de Donald Trump; por qué considera que una nueva operación dependerá de la respuesta de La Habana
+NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE5|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
 FUENTE5|La Nacion
-NOTICIA6|Daniel López Rosetti y su reflexión sobre la resiliencia: qué significa realmente y por qué ...
-DETALLE6|El médico explicó en LN+ por qué superar el dolor implica salir fortalecido; relató la muerte de su padre en Sevilla y la tuberculosis que sufrió meses después
+NOTICIA6|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
+DETALLE6|Donald Trump dijo que Cuba servía de “base” para “potencias extranjeras”; advirtió que EE.UU. “podría ir hasta el final” respecto a ese país centroamericano
 FUENTE6|La Nacion
-NOTICIA7|Falta de sueño: por qué la siesta no alcanza para recuperar el descanso perdido, según un ne...
-DETALLE7|En diálogo con LA NACION, Pablo Ferrero, especialista en medicina del sueño, detalló los aspectos clave para optimizar el reposo, desde la elección del equipamiento hasta los hábitos nocturnos necesarios
+NOTICIA7|Trump calificó de exitosa la operación militar en Cuba y no descartó nuevos ataques
+DETALLE7|El presidente de Estados Unidos aseguró que si el gobierno de la isla toma medidas de represalia se enfrentará a una “fuerza como nunca han visto”
 FUENTE7|La Nacion
-NOTICIA8|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
-DETALLE8|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA8|El ataque de Estados Unidos a Cuba divide a la política argentina
+DETALLE8|Mientras los libertarios celebraron la ofensiva de Trump, Cristina Kirchner y el PJ denunciaron una violación del derecho internacional; escasos pronunciamientos de Pro y la UCR y silencio de la mayoría de los gobernadores
 FUENTE8|La Nacion
-NOTICIA9|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE9|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
+NOTICIA9|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
+DETALLE9|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE9|La Nacion
-NOTICIA10|Venden 80 departamentos en menos de tres semanas en una de las zonas que más crece de Punta ...
-DETALLE10|El corredor que conecta la playa Brava con La Barra concentra nuevos desarrollos en altura e inversiones millonarias
+NOTICIA10|Ataque de Estados Unidos a Cuba: qué pasa con los argentinos que viajan fuera del país
+DETALLE10|Las restricciones al espacio aéreo cubano obligaron a modificar vuelos en la región; qué dicen las aerolíneas y las agencias de viajes locales
 FUENTE10|La Nacion
-NOTICIA11|América Latina reacciona de forma dividida al ataque de EE.UU. en Cuba
-DETALLE11|Los gobiernos de distintos países de la región expresaron tanto su descontento como su firme respaldo a la ofensiva estadounidense en la isla
+NOTICIA11|La IA gana terreno en la publicidad, pero crece el rechazo de los consumidores
+DETALLE11|Diferentes estudios apuntan que las personas prefieren contenido “hecho a mano y humano”
 FUENTE11|La Nacion
-NOTICIA12|San Juan: imputaron al presunto administrador de un chat que difundía material de mujeres de...
-DETALLE12|Luis Héctor Pereira fue acusado de facilitar la circulación de archivos de explotación sexual de menores en un espacio denominado “El que no aporta se va”; la investigación reúne más de 80 denuncias y continuará durante un año
+NOTICIA12|Chacho Coudet y su primera imagen como DT de Elche: pedido de intensidad con la presión de e...
+DETALLE12|Después de un breve y pobre paso por River, el argentino se sumó al club español con el objetivo de mantener la permanencia en primera división
 FUENTE12|La Nacion
-NOTICIA13|Un circuito gourmet que crece escondido entre casas y edificios en el norte de la ciudad
-DETALLE13|Cerca de las grandes avenidas y en algunos casos difíciles de hallar a simple vista, los nuevos espacios de este polo gastronómico atraen visitantes de otros barrios
+NOTICIA13|Con comitiva reducida, Milei inicia hoy otro viaje exprés a Estados Unidos para apoyar a Tru...
+DETALLE13|El Presidente iniciará su vigésima primera visita a su par estadounidense; irá con Quirno para participar de la reunión del Escudo de las Américas y regresará el miércoles; calculan que costará unos US$300.000
 FUENTE13|La Nacion
-NOTICIA14|Ana Rosenfeld sufrió una fractura de tibia y peroné en Punta del Este y fue operada de urgencia
-DETALLE14|La abogada se cayó en una rampa del edificio donde se hospeda; tras recibir el alta, contó por qué decidió operarse en Uruguay y cómo seguirá su recuperación
+NOTICIA14|La actualización del Uscis que entra en vigor el 19 de enero de 2027 y cambiará el trámite d...
+DETALLE14|El formulario N-400 cambia el 19 de enero de 2027: el Uscis pedirá cinco años de redes sociales y rechazará ediciones previas. Qué datos hay que declarar.
 FUENTE14|La Nacion
-NOTICIA15|Cuba rompió relaciones diplomáticas con Estados Unidos tras el ataque ordenado por Trump
-DETALLE15|La medida fue anunciada por el canciller Bruno Rodríguez Parrilla en una conferencia de prensa; los funcionarios estadounidenses que residen en el país tendrán un plazo límite para retirarse
+NOTICIA15|OpenAI estaría planeando abrir locales para vender sus productos de inteligencia artificial
+DETALLE15|La noticia llega luego de relevar las búsquedas laborales que publicó la compañía
 FUENTE15|La Nacion
-NOTICIA16|El boom de los nuevos juegos de mesa: cuáles son los más populares y por qué este hobby ya n...
-DETALLE16|La industria cuenta con 40 lanzamientos anuales y sus principales consumidores tienen entre 25 y 30 años
+NOTICIA16|Daniel López Rosetti explicó en detalle por qué llegamos tan cansados a fin de año y cómo po...
+DETALLE16|El especialista en estrés visitó los estudios de LN+, donde explicó las causas del agotamiento y cómo impacta en la vida cotidiana; “Vivimos a una velocidad digital a la que nuestro cerebro no está acostumbrado”, enfatizó
 FUENTE16|La Nacion
-NOTICIA17|Murió Denosh Bennett, corista de Justin Timberlake, a los 50 años
-DETALLE17|La cantante canadiense fue diagnosticada con cáncer hace seis años y, pese a los tratamientos, no logró superar la enfermedad; la noticia fue confirmada por su esposo en las redes sociales
+NOTICIA17|Un analista internacional explicó en detalle el ataque militar de Estados Unidos contra Cuba...
+DETALLE17|Andrés Repetto analizó en LN+ los objetivos de la ofensiva y las advertencias de Donald Trump; por qué considera que una nueva operación dependerá de la respuesta de La Habana
 FUENTE17|La Nacion
-NOTICIA18|El ataque de Estados Unidos a Cuba divide a la política argentina
-DETALLE18|Mientras los libertarios celebraron la ofensiva de Trump, Cristina Kirchner y el PJ denunciaron una violación del derecho internacional; escasos pronunciamientos de Pro y la UCR y silencio de la mayoría de los gobernadores
+NOTICIA18|Daniel López Rosetti y su reflexión sobre la resiliencia: qué significa realmente y por qué ...
+DETALLE18|El médico explicó en LN+ por qué superar el dolor implica salir fortalecido; relató la muerte de su padre en Sevilla y la tuberculosis que sufrió meses después
 FUENTE18|La Nacion
-NOTICIA19|HyperX OMEN: probamos la notebook gamer que lleva una marca histórica del gaming a las compu...
-DETALLE19|Probamos la HyperX OMEN by HP 15-ga0007la, una portátil gamer de rendimiento equilibrado
+NOTICIA19|Falta de sueño: por qué la siesta no alcanza para recuperar el descanso perdido, según un ne...
+DETALLE19|En diálogo con LA NACION, Pablo Ferrero, especialista en medicina del sueño, detalló los aspectos clave para optimizar el reposo, desde la elección del equipamiento hasta los hábitos nocturnos necesarios
 FUENTE19|La Nacion
-NOTICIA20|Ginette Reynal, íntima, cuenta cómo superó sus adicciones y habla de su presente: “Sentí que...
-DETALLE20|Desde la estancia familiar La Concepción, la exmodelo comparte detalles del camino que le tocó atravesar
+NOTICIA20|Venden 80 departamentos en menos de tres semanas en una de las zonas que más crece de Punta ...
+DETALLE20|El corredor que conecta la playa Brava con La Barra concentra nuevos desarrollos en altura e inversiones millonarias
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
