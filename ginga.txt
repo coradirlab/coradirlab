@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|25.2 C - Nublado - Viento 43.9 km/h O
-ACTUALIZADO|2026-12-28 13:11:08
+CLIMA|25.1 C - Nublado - Viento 45.2 km/h O
+ACTUALIZADO|2026-12-28 14:00:25
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Feli Colina: cantó en el subte, grabó en Abbey Road, pensó en dejar la música y se enamoró d...
-DETALLE1|Después de ganar un concurso que le permitió grabar su primer disco, la cantante oriunda de Salta experimentó un bajón que logró canalizar en su álbum más reciente, La otra mejilla
+NOTICIA1|Llega un brusco cambio de tiempo antes de Año Nuevo: alerta por inestabilidad, tormentas sev...
+DETALLE1|El avance de un frente frío modificará las condiciones durante los últimos días de diciembre; qué regiones recibirán las lluvias más abundantes y cómo estará el tiempo para el brindis
 FUENTE1|La Nacion
-NOTICIA2|Donald Trump publicó imágenes tras el ataque a Cuba: “Estas son algunas de las poderosas arm...
-DETALLE2|El mandatario compartió fotos del presunto arsenal del régimen, eje de su argumento para justificar la acción militar
+NOTICIA2|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE3|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
+NOTICIA3|La tormenta que atraviesa EE.UU. con una bomba ciclónica, nieve y temperatura inusual
+DETALLE3|Una bomba ciclónica atraviesa EE.UU. con nieve y temperaturas inusuales. Más de 60 millones de personas están bajo alerta por inundaciones en varias regiones
 FUENTE3|La Nacion
-NOTICIA4|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
-DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA4|Plazo fijo: cuál es la tasa de interés banco por banco este lunes 28 de diciembre
+DETALLE4|El Banco Central de la República Argentina (BCRA) les permite a los ahorristas conocer el rendimiento de estos instrumentos de inversión en pesos con una tabla comparativa de tasas
 FUENTE4|La Nacion
-NOTICIA5|El ataque de Estados Unidos a Cuba divide a la política argentina
-DETALLE5|Mientras los libertarios celebraron la ofensiva de Trump, Cristina Kirchner y el PJ denunciaron una violación del derecho internacional; escasos pronunciamientos de Pro y la UCR y silencio de la mayoría de los gobernadores
+NOTICIA5|Real hoy: a cuánto cotiza la moneda brasilera oficial y el precio del blue este lunes 28 de ...
+DETALLE5|Los movimientos de la divisa brasilera sirven para el cálculo de alojamiento, traslados y gastos diarios para los argentinos que vacacionan en Brasil
 FUENTE5|La Nacion
-NOTICIA6|Punta del Este, en fotos: el día de playa de Uma Thurman, molesta con los fotógrafos que la ...
-DETALLE6|La actriz de Hollywood volvió a ser vista en suelo esteño, donde arribó para pasar las fiestas; las imágenes de su almuerzo en un famoso parador
+NOTICIA6|Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington
+DETALLE6|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE6|La Nacion
-NOTICIA7|La Fiscalía apeló la decisión de un juez de frenar el juicio oral contra el ex ministro bona...
-DETALLE7|El fiscal Alvaro Garganta dijo que la decisión del juez Masi solo contiene “afirmaciones dogmáticas”; al exfuncionario de Kicillof le imputaron una presunta maniobra para beneficiar a determinadas empresas a cambio de coimas
+NOTICIA7|Por qué Estados Unidos atacó Cuba y qué podría pasar ahora
+DETALLE7|Donald Trump anunció que el objetivo era el “programa ofensivo de drones y misiles” de la isla, aunque no está claro si el régimen comunista tiene esas capacidades
 FUENTE7|La Nacion
-NOTICIA8|Entradas de River vs. Inter Miami, por un amistoso internacional con Lionel Messi: precios y...
-DETALLE8|El Millonario recibirá a las Garzas, con el mejor jugador de la historia entre sus filas y una enorme expectativa; la venta general de los tickets iniciará en los próximos días
+NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE8|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
 FUENTE8|La Nacion
-NOTICIA9|Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington
-DETALLE9|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA9|“Graves daños”: fuerte caída de la soja en Chicago tras una advertencia de Trump sobre el co...
+DETALLE9|La oleaginosa perdía US$8,18 por tonelada cerca del mediodía; el presidente estadounidense cuestionó una ley que, según afirmó, frustraría un aumento de las compras agrícolas del gigante asiático
 FUENTE9|La Nacion
-NOTICIA10|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
-DETALLE10|Donald Trump dijo que Cuba servía de “base” para “potencias extranjeras”; advirtió que EE.UU. “podría ir hasta el final” respecto a ese país centroamericano
+NOTICIA10|El futuro de Franco Mastantuono: sin continuidad en Fiorentina, aparece el posible regreso a...
+DETALLE10|El director deportivo italiano se refirió al momento del volante argentino
 FUENTE10|La Nacion
-NOTICIA11|Trump calificó de exitosa la operación militar en Cuba y no descartó nuevos ataques
-DETALLE11|El presidente de Estados Unidos aseguró que si el gobierno de la isla toma medidas de represalia se enfrentará a una “fuerza como nunca han visto”
-FUENTE11|La Nacion
-NOTICIA12|Ataque de Estados Unidos a Cuba: qué pasa con los argentinos que viajan fuera del país
-DETALLE12|Las restricciones al espacio aéreo cubano obligaron a modificar vuelos en la región; qué dicen las aerolíneas y las agencias de viajes locales
-FUENTE12|La Nacion
-NOTICIA13|La IA gana terreno en la publicidad, pero crece el rechazo de los consumidores
-DETALLE13|Diferentes estudios apuntan que las personas prefieren contenido “hecho a mano y humano”
+NOTICIA11|Ni WhatsApp ni Telegram en Cuba: la aplicación que permite enviar mensajes sin internet
+DETALLE11|La herramienta combina la comunicación local mediante Bluetooth con una conexión basada en internet cuando esta vuelve a estar disponible, lo que permite ampliar las posibilidades de contacto a distancia
+FUENTE11|Infobae Mundo
+NOTICIA12|Villa Vals, la casa escondida dentro de los Alpes suizos a la que se llega por debajo de la ...
+DETALLE12|
+FUENTE12|Infobae Mundo
+NOTICIA13|El ataque de Estados Unidos a Cuba divide a la política argentina
+DETALLE13|Mientras los libertarios celebraron la ofensiva de Trump, Cristina Kirchner y el PJ denunciaron una violación del derecho internacional; escasos pronunciamientos de Pro y la UCR y silencio de la mayoría de los gobernadores
 FUENTE13|La Nacion
-NOTICIA14|Chacho Coudet y su primera imagen como DT de Elche: pedido de intensidad con la presión de e...
-DETALLE14|Después de un breve y pobre paso por River, el argentino se sumó al club español con el objetivo de mantener la permanencia en primera división
-FUENTE14|La Nacion
-NOTICIA15|Con comitiva reducida, Milei inicia hoy otro viaje exprés a Estados Unidos para apoyar a Tru...
-DETALLE15|El Presidente iniciará su vigésima primera visita a su par estadounidense; irá con Quirno para participar de la reunión del Escudo de las Américas y regresará el miércoles; calculan que costará unos US$300.000
+NOTICIA14|Oscar Martínez apuntó contra el "feminismo militante" y aseguró que "se pasaron varios pueblos"
+DETALLE14|El actor defendió la igualdad entre hombres y mujeres.Pero criticó los "extremos y excesos" de algunos sectores.
+FUENTE14|Clarin
+NOTICIA15|Feli Colina: cantó en el subte, grabó en Abbey Road, pensó en dejar la música y se enamoró d...
+DETALLE15|Después de ganar un concurso que le permitió grabar su primer disco, la cantante oriunda de Salta experimentó un bajón que logró canalizar en su álbum más reciente, La otra mejilla
 FUENTE15|La Nacion
-NOTICIA16|La actualización del Uscis que entra en vigor el 19 de enero de 2027 y cambiará el trámite d...
-DETALLE16|El formulario N-400 cambia el 19 de enero de 2027: el Uscis pedirá cinco años de redes sociales y rechazará ediciones previas. Qué datos hay que declarar.
+NOTICIA16|Donald Trump publicó imágenes tras el ataque a Cuba: “Estas son algunas de las poderosas arm...
+DETALLE16|El mandatario compartió fotos del presunto arsenal del régimen, eje de su argumento para justificar la acción militar
 FUENTE16|La Nacion
-NOTICIA17|OpenAI estaría planeando abrir locales para vender sus productos de inteligencia artificial
-DETALLE17|La noticia llega luego de relevar las búsquedas laborales que publicó la compañía
-FUENTE17|La Nacion
-NOTICIA18|Daniel López Rosetti explicó en detalle por qué llegamos tan cansados a fin de año y cómo po...
-DETALLE18|El especialista en estrés visitó los estudios de LN+, donde explicó las causas del agotamiento y cómo impacta en la vida cotidiana; “Vivimos a una velocidad digital a la que nuestro cerebro no está acostumbrado”, enfatizó
-FUENTE18|La Nacion
-NOTICIA19|Un analista internacional explicó en detalle el ataque militar de Estados Unidos contra Cuba...
-DETALLE19|Andrés Repetto analizó en LN+ los objetivos de la ofensiva y las advertencias de Donald Trump; por qué considera que una nueva operación dependerá de la respuesta de La Habana
-FUENTE19|La Nacion
-NOTICIA20|Daniel López Rosetti y su reflexión sobre la resiliencia: qué significa realmente y por qué ...
-DETALLE20|El médico explicó en LN+ por qué superar el dolor implica salir fortalecido; relató la muerte de su padre en Sevilla y la tuberculosis que sufrió meses después
+NOTICIA17|La pobreza entre los menores de 17 años saltó al 31% en la Ciudad de Buenos Aires
+DETALLE17|Son 178.000 en ese grupo de edad. Un año atrás, el porcentaje era de 26,6%.Son datos del Instituto de Estadística y Censos porteño.
+FUENTE17|Clarin
+NOTICIA18|El emotivo homenaje a Gaspi en el día en que hubiera cumplido 24 años: los mensajes de su fa...
+DETALLE18|La publicación reunió imágenes inéditas de distintas etapas de su vida y anécdotas de quienes compartieron momentos con él.Además, su mamá le dedicó unas sentidas palabras en redes sociales que conmovieron a sus seguidores.
+FUENTE18|Clarin
+NOTICIA19|Elon Musk y SpaceX regalaron 2.800 millones de dólares en acciones entre 9,2 millones de niñ...
+DETALLE19|Musk y SpaceX repartieron US$ 2.800 millones en acciones a 9,2 millones de niños de Estados Unidos, depositadas en las "Cuentas Trump".
+FUENTE19|Clarin
+NOTICIA20|Punta del Este, en fotos: el día de playa de Uma Thurman, molesta con los fotógrafos que la ...
+DETALLE20|La actriz de Hollywood volvió a ser vista en suelo esteño, donde arribó para pasar las fiestas; las imágenes de su almuerzo en un famoso parador
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
