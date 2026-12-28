@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24 C - Parcialmente nublado - Viento 40.2 km/h O
-ACTUALIZADO|2026-12-28 12:01:33
+CLIMA|24.3 C - Parcialmente nublado - Viento 41 km/h O
+ACTUALIZADO|2026-12-28 12:19:18
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington
 DETALLE1|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE1|La Nacion
-NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE2|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
+NOTICIA2|OpenAI estaría planeando abrir locales para vender sus productos de inteligencia artificial
+DETALLE2|La noticia llega luego de relevar las búsquedas laborales que publicó la compañía
 FUENTE2|La Nacion
-NOTICIA3|Venden 80 departamentos en menos de tres semanas en una de las zonas que más crece de Punta ...
-DETALLE3|El corredor que conecta la playa Brava con La Barra concentra nuevos desarrollos en altura e inversiones millonarias
+NOTICIA3|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
+DETALLE3|La ofensiva aérea destruyó una instalación militar y un astillero naval donde, de acuerdo con Washington, el gobierno cubano desarrollaba drones y misiles ofensivos
 FUENTE3|La Nacion
-NOTICIA4|América Latina reacciona de forma dividida al ataque de EE.UU. en Cuba
-DETALLE4|Los gobiernos de distintos países de la región expresaron tanto su descontento como su firme respaldo a la ofensiva estadounidense en la isla
+NOTICIA4|Daniel López Rosetti explicó en detalle por qué llegamos tan cansados a fin de año y cómo po...
+DETALLE4|El especialista en estrés visitó los estudios de LN+, donde explicó las causas del agotamiento y cómo impacta en la vida cotidiana; “Vivimos a una velocidad digital a la que nuestro cerebro no está acostumbrado”, enfatizó
 FUENTE4|La Nacion
-NOTICIA5|San Juan: imputaron al presunto administrador de un chat que difundía material de mujeres de...
-DETALLE5|Luis Héctor Pereira fue acusado de facilitar la circulación de archivos de explotación sexual de menores en un espacio denominado “El que no aporta se va”; la investigación reúne más de 80 denuncias y continuará durante un año
+NOTICIA5|Un analista internacional explicó en detalle el ataque militar de Estados Unidos contra Cuba...
+DETALLE5|Andrés Repetto analizó en LN+ los objetivos de la ofensiva y las advertencias de Donald Trump; por qué considera que una nueva operación dependerá de la respuesta de La Habana
 FUENTE5|La Nacion
-NOTICIA6|Un circuito gourmet que crece escondido entre casas y edificios en el norte de la ciudad
-DETALLE6|Cerca de las grandes avenidas y en algunos casos difíciles de hallar a simple vista, los nuevos espacios de este polo gastronómico atraen visitantes de otros barrios
+NOTICIA6|Daniel López Rosetti y su reflexión sobre la resiliencia: qué significa realmente y por qué ...
+DETALLE6|El médico explicó en LN+ por qué superar el dolor implica salir fortalecido; relató la muerte de su padre en Sevilla y la tuberculosis que sufrió meses después
 FUENTE6|La Nacion
-NOTICIA7|Ana Rosenfeld sufrió una fractura de tibia y peroné en Punta del Este y fue operada de urgencia
-DETALLE7|La abogada se cayó en una rampa del edificio donde se hospeda; tras recibir el alta, contó por qué decidió operarse en Uruguay y cómo seguirá su recuperación
+NOTICIA7|Falta de sueño: por qué la siesta no alcanza para recuperar el descanso perdido, según un ne...
+DETALLE7|En diálogo con LA NACION, Pablo Ferrero, especialista en medicina del sueño, detalló los aspectos clave para optimizar el reposo, desde la elección del equipamiento hasta los hábitos nocturnos necesarios
 FUENTE7|La Nacion
-NOTICIA8|Falta de sueño: por qué la siesta no alcanza para recuperar el descanso perdido, según un ne...
-DETALLE8|En diálogo con LA NACION, Pablo Ferrero, especialista en medicina del sueño, detalló los aspectos clave para optimizar el reposo, desde la elección del equipamiento hasta los hábitos nocturnos necesarios
+NOTICIA8|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
+DETALLE8|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE8|La Nacion
-NOTICIA9|Un analista internacional explicó en detalle el ataque militar de Estados Unidos contra Cuba...
-DETALLE9|Andrés Repetto analizó en LN+ los objetivos de la ofensiva y las advertencias de Donald Trump; por qué considera que una nueva operación dependerá de la respuesta de La Habana
+NOTICIA9|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE9|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
 FUENTE9|La Nacion
-NOTICIA10|Daniel López Rosetti explicó en detalle por qué llegamos tan cansados a fin de año y cómo po...
-DETALLE10|El especialista en estrés visitó los estudios de LN+, donde explicó las causas del agotamiento y cómo impacta en la vida cotidiana; “Vivimos a una velocidad digital a la que nuestro cerebro no está acostumbrado”, enfatizó
+NOTICIA10|Venden 80 departamentos en menos de tres semanas en una de las zonas que más crece de Punta ...
+DETALLE10|El corredor que conecta la playa Brava con La Barra concentra nuevos desarrollos en altura e inversiones millonarias
 FUENTE10|La Nacion
-NOTICIA11|Cuba rompió relaciones diplomáticas con Estados Unidos tras el ataque ordenado por Trump
-DETALLE11|La medida fue anunciada por el canciller Bruno Rodríguez Parrilla en una conferencia de prensa; los funcionarios estadounidenses que residen en el país tendrán un plazo límite para retirarse
+NOTICIA11|América Latina reacciona de forma dividida al ataque de EE.UU. en Cuba
+DETALLE11|Los gobiernos de distintos países de la región expresaron tanto su descontento como su firme respaldo a la ofensiva estadounidense en la isla
 FUENTE11|La Nacion
-NOTICIA12|El boom de los nuevos juegos de mesa: cuáles son los más populares y por qué este hobby ya n...
-DETALLE12|La industria cuenta con 40 lanzamientos anuales y sus principales consumidores tienen entre 25 y 30 años
+NOTICIA12|San Juan: imputaron al presunto administrador de un chat que difundía material de mujeres de...
+DETALLE12|Luis Héctor Pereira fue acusado de facilitar la circulación de archivos de explotación sexual de menores en un espacio denominado “El que no aporta se va”; la investigación reúne más de 80 denuncias y continuará durante un año
 FUENTE12|La Nacion
-NOTICIA13|Murió Denosh Bennett, corista de Justin Timberlake, a los 50 años
-DETALLE13|La cantante canadiense fue diagnosticada con cáncer hace seis años y, pese a los tratamientos, no logró superar la enfermedad; la noticia fue confirmada por su esposo en las redes sociales
+NOTICIA13|Un circuito gourmet que crece escondido entre casas y edificios en el norte de la ciudad
+DETALLE13|Cerca de las grandes avenidas y en algunos casos difíciles de hallar a simple vista, los nuevos espacios de este polo gastronómico atraen visitantes de otros barrios
 FUENTE13|La Nacion
-NOTICIA14|El ataque de Estados Unidos a Cuba divide a la política argentina
-DETALLE14|Mientras los libertarios celebraron la ofensiva de Trump, Cristina Kirchner y el PJ denunciaron una violación del derecho internacional; escasos pronunciamientos de Pro y la UCR y silencio de la mayoría de los gobernadores
+NOTICIA14|Ana Rosenfeld sufrió una fractura de tibia y peroné en Punta del Este y fue operada de urgencia
+DETALLE14|La abogada se cayó en una rampa del edificio donde se hospeda; tras recibir el alta, contó por qué decidió operarse en Uruguay y cómo seguirá su recuperación
 FUENTE14|La Nacion
-NOTICIA15|HyperX OMEN: probamos la notebook gamer que lleva una marca histórica del gaming a las compu...
-DETALLE15|Probamos la HyperX OMEN by HP 15-ga0007la, una portátil gamer de rendimiento equilibrado
+NOTICIA15|Cuba rompió relaciones diplomáticas con Estados Unidos tras el ataque ordenado por Trump
+DETALLE15|La medida fue anunciada por el canciller Bruno Rodríguez Parrilla en una conferencia de prensa; los funcionarios estadounidenses que residen en el país tendrán un plazo límite para retirarse
 FUENTE15|La Nacion
-NOTICIA16|Ginette Reynal, íntima, cuenta cómo superó sus adicciones y habla de su presente: “Sentí que...
-DETALLE16|Desde la estancia familiar La Concepción, la exmodelo comparte detalles del camino que le tocó atravesar
+NOTICIA16|El boom de los nuevos juegos de mesa: cuáles son los más populares y por qué este hobby ya n...
+DETALLE16|La industria cuenta con 40 lanzamientos anuales y sus principales consumidores tienen entre 25 y 30 años
 FUENTE16|La Nacion
-NOTICIA17|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
-DETALLE17|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA17|Murió Denosh Bennett, corista de Justin Timberlake, a los 50 años
+DETALLE17|La cantante canadiense fue diagnosticada con cáncer hace seis años y, pese a los tratamientos, no logró superar la enfermedad; la noticia fue confirmada por su esposo en las redes sociales
 FUENTE17|La Nacion
-NOTICIA18|EE.UU. lanzó un ataque militar contra Cuba en una dramática escalada tras un año de tensiones
-DETALLE18|Trump explicó que el objetivo es “eliminar el programa de drones y misiles ofensivos” de la isla; el régimen rompió las relaciones diplomáticas
+NOTICIA18|El ataque de Estados Unidos a Cuba divide a la política argentina
+DETALLE18|Mientras los libertarios celebraron la ofensiva de Trump, Cristina Kirchner y el PJ denunciaron una violación del derecho internacional; escasos pronunciamientos de Pro y la UCR y silencio de la mayoría de los gobernadores
 FUENTE18|La Nacion
-NOTICIA19|Dakar 2027: cuándo empieza, fechas, recorrido y dónde ver en vivo
-DETALLE19|La 49ª edición se realizará en Portugal y Marruecos, con la participación de corredores argentinos; serán 12 etapas más el prólogo y 7.684 kilómetros en total
+NOTICIA19|HyperX OMEN: probamos la notebook gamer que lleva una marca histórica del gaming a las compu...
+DETALLE19|Probamos la HyperX OMEN by HP 15-ga0007la, una portátil gamer de rendimiento equilibrado
 FUENTE19|La Nacion
-NOTICIA20|Por qué Estados Unidos atacó Cuba y qué podría pasar ahora
-DETALLE20|Donald Trump anunció que el objetivo era el “programa ofensivo de drones y misiles” de la isla, aunque no está claro si el régimen comunista tiene esas capacidades
+NOTICIA20|Ginette Reynal, íntima, cuenta cómo superó sus adicciones y habla de su presente: “Sentí que...
+DETALLE20|Desde la estancia familiar La Concepción, la exmodelo comparte detalles del camino que le tocó atravesar
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
