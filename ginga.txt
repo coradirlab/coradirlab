@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|19.5 C - Mayormente despejado - Viento 45.8 km/h O
-ACTUALIZADO|2026-12-28 09:01:19
+CLIMA|19.9 C - Mayormente despejado - Viento 46.2 km/h O
+ACTUALIZADO|2026-12-28 09:25:33
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Milei respaldó el ataque a Cuba y viaja esta noche a Estados Unidos
-DETALLE1|La Casa Rosada confirmó tras el ataque a la isla que el Presidente viajará esta noche Estados Unidos
+NOTICIA1|Bernardo Stamateas, psicólogo: “La calidad de una relación se reconoce por la clase de prese...
+DETALLE1|El escritor propone repensar los vínculos sanos como espejos que nos devuelven nuestra versión más auténtica
 FUENTE1|La Nacion
-NOTICIA2|Tony Robbins, referente del desarrollo personal, sobre la tendencia a enfocarse en los probl...
-DETALLE2|El conferencista analizó cómo el ego y la atención centrada en uno mismo impactan en la salud emocional; propuso la gratitud como herramienta inmediata
+NOTICIA2|Así anunció el Granma, el periódico del Partido Comunista Cubano, el ataque de Estados Unidos
+DETALLE2|El periódico se hizo eco del ataque militar norteamericano sobre el puerto de La Habana
 FUENTE2|La Nacion
-NOTICIA3|“Veíamos destellos azules cuando cerrábamos los ojos”: el recuerdo de Christina Koch, astron...
-DETALLE3|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA3|Carlos Retegui contó que tiene cáncer: el mensaje del campeón olímpico y cómo afronta el dia...
+DETALLE3|El Chapa, de 57 años, contó que recibió la noticia hace unos meses y que se prepara para iniciar una nueva etapa de su vida. Después del diagnóstico participó en un Ironman en Estados Unidos y disfrutó del casamiento de su hija Micaela
 FUENTE3|La Nacion
-NOTICIA4|Monitor en tiempo real del avance de El Niño en plena alerta naranja
-DETALLE4|
+NOTICIA4|Estados Unidos atacó a Cuba, EN VIVO: Trump ordenó una avanzada contra objetivos militares e...
+DETALLE4|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE4|La Nacion
-NOTICIA5|“El pico va a ser en diciembre”: Inti Bonomo, experto en Ciencias Ambientales, sobre el impa...
-DETALLE5|El licenciado analizó en LN+ el avance del fenómeno en el último trimestre del año; anticipó que sus efectos se prolongarían durante los primeros meses de 2027
+NOTICIA5|EE.UU. utilizó aviones de combate F-35 contra Cuba y dijo que responderá con una “fuerza abr...
+DETALLE5|Según Trump, el operativo se llevó adelante con la intención de eliminar un supuesto programa cubano de drones y misiles que amenazaba la seguridad de Estados Unidos
 FUENTE5|La Nacion
-NOTICIA6|Miguel Díaz Canel aseguró que el ataque de Estados Unidos a Cuba fue “totalmente injustificado”
-DETALLE6|“No se adquirió ni se desarrolló armamento ofensivo para atacar al territorio estadounidense y no se hará en el futuro”, afirmó el presidente de la isla; el mandatario advirtió a EE.UU “que responderá con fuerza a cualquier agresión en uso de la legítima defensa”
+NOTICIA6|Estados Unidos lanzó un ataque militar contra Cuba
+DETALLE6|El presidente Donald Trump explicó que el objetivo es “eliminar el programa de drones y misiles ofensivos” de la isla
 FUENTE6|La Nacion
-NOTICIA7|Así anunció el Granma, el periódico del Partido Comunista Cubano, el ataque de Estados Unidos
-DETALLE7|El periódico se hizo eco del ataque militar norteamericano sobre el puerto de La Habana
+NOTICIA7|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
+DETALLE7|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE7|La Nacion
-NOTICIA8|Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron una fábrica de...
-DETALLE8|Alejandro Capridi, Julián Etchegoyen y Rafael Curia, fundadores de una empresa especializada en el desarrollo y producción de coadyuvantes, bioestimulantes, fertilizantes y biológicos, tienen en Pergamino un nuevo establecimiento de fraccionamiento y producción
+NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE8|La divisa oficial cerró su última rueda cambiaria a $1655 en el Banco Nación, mientras que el dólar blue se ubicó en los $1705 para la misma operación
 FUENTE8|La Nacion
-NOTICIA9|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
-DETALLE9|La ofensiva aérea destruyó una instalación militar y un astillero naval donde, de acuerdo con Washington, el gobierno cubano desarrollaba drones y misiles ofensivos
+NOTICIA9|Hace una semana estuvo en la despedida de Tevez, pero se quedó en la Argentina y se maravill...
+DETALLE9|El exarquero de la selección de Países Bajos y Manchester United, Edwin van der Sar, realizó excursiones de trekking y escalada en el Glaciar Perito Moreno
 FUENTE9|La Nacion
-NOTICIA10|Por qué Estados Unidos atacó Cuba y qué podría pasar ahora
-DETALLE10|Donald Trump anunció que el objetivo era el “programa ofensivo de drones y misiles” de la isla, aunque no está claro si el régimen comunista tiene esas capacidades
+NOTICIA10|Resultados Telekino 2460: estos son los números ganadores del sorteo de este domingo 27 de d...
+DETALLE10|Ya se publicaron los números de la suerte del sorteo N°2460 en los que varios jugadores obtuvieron importantes premios
 FUENTE10|La Nacion
-NOTICIA11|Estados Unidos atacó a Cuba, EN VIVO: Trump ordenó una avanzada contra objetivos militares e...
-DETALLE11|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA11|Miguel Díaz Canel aseguró que el ataque de Estados Unidos a Cuba fue “totalmente injustificado”
+DETALLE11|“No se adquirió ni se desarrolló armamento ofensivo para atacar al territorio estadounidense y no se hará en el futuro”, afirmó el presidente de la isla; el mandatario advirtió a EE.UU “que responderá con fuerza a cualquier agresión en uso de la legítima defensa”
 FUENTE11|La Nacion
-NOTICIA12|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE12|La divisa oficial cerró su última rueda cambiaria a $1655 en el Banco Nación, mientras que el dólar blue se ubicó en los $1705 para la misma operación
+NOTICIA12|La historia trágica detrás del Día de los Inocentes: así se transformó el 28 de diciembre en...
+DETALLE12|Esta fecha fue producto de una celebración cristiana y una festividad pagana antigua; cómo es la historia de esta efeméride
 FUENTE12|La Nacion
-NOTICIA13|Para Milei apoyar la liberación de Cuba es una “obligación moral”; empiezan los controles co...
-DETALLE13|Además, Cuba respondió al ataque de Estados Unidos con una advertencia; el Gobierno amplió la asistencia a las provincias afectadas por las inundaciones. Estas son las noticias de la mañana del lunes 28 de diciembre de 2026
+NOTICIA13|Por qué Estados Unidos atacó Cuba y qué podría pasar ahora
+DETALLE13|Donald Trump anunció que el objetivo era el “programa ofensivo de drones y misiles” de la isla, aunque no está claro si el régimen comunista tiene esas capacidades
 FUENTE13|La Nacion
-NOTICIA14|Pete Hegseth, secretario de Guerra de EE.UU.: “Militares cubanos saben que cualquier represa...
-DETALLE14|Pete Hegseth advirtió a los militares cubanos sobre una respuesta contundente de EE.UU. tras el operativo en Cuba anunciado por Donald Trump
+NOTICIA14|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
+DETALLE14|La ofensiva aérea destruyó una instalación militar y un astillero naval donde, de acuerdo con Washington, el gobierno cubano desarrollaba drones y misiles ofensivos
 FUENTE14|La Nacion
-NOTICIA15|Milei respaldó el ataque de Estados Unidos a Cuba: “Es un imperativo categórico”
-DETALLE15|El Presidente compartió en X un mensaje de Santiago Caputo, quien aseguró que la avanzada es necesaria “para la protección del continente americano”
-FUENTE15|La Nacion
-NOTICIA16|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
-DETALLE16|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE16|La Nacion
-NOTICIA17|Bridgerton ya tiene fecha de estreno para su quinta temporada: las primeras imágenes de la n...
-DETALLE17|La ficción de Netflix regresará el 13 de mayo de 2027 con ocho episodios protagonizados por Hannah Dodd y Masali Baduza; por primera vez, la serie tendrá a dos mujeres como pareja central
+NOTICIA15|Dólar hoy: a cuánto cotizan el oficial y sus diferentes tipos de cambio este lunes 28 de dic...
+DETALLE15|Desde el oficial hasta el blue y el turista, todos los tipos de cambio.Mirá la cotización minuto a minuto.
+FUENTE15|Clarin
+NOTICIA16|Quiniela Nacional: resultado del sorteo de la Primera de hoy, lunes 28 de diciembre
+DETALLE16|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE16|Clarin
+NOTICIA17|Resultados del Quini 6 del domingo 27 de diciembre: cuáles fueron los números de la suerte e...
+DETALLE17|El primer premio de la modalidad tradicional quedó vacante; hubo 62 apostadores que se coronaron en la premiación “Siempre Sale”; a continuación, los números sorteados
 FUENTE17|La Nacion
-NOTICIA18|Son estudiantes cordobeses y crearon la app furor para que dividir la cuenta entre amigos o ...
-DETALLE18|Cinco alumnos de la UTN desarrollaron una herramienta para gestionar deudas grupales; en diálogo con LA NACION, revelaron que el sistema automatiza cobros mediante WhatsApp y evita fricciones en los vínculos personales
-FUENTE18|La Nacion
-NOTICIA19|Vacaciones en Brasil o Uruguay: cómo usar el celular sin pagar roaming con una eSIM
-DETALLE19|La eSIM permite contratar datos móviles para usar mapas, mensajería y aplicaciones durante un viaje
+NOTICIA18|“Tu primer seguro, elegido por vos”: Provy quiere acompañar a una generación que nunca se as...
+DETALLE18|Provy, el seguro 100 % digital de Provincia Seguros, apuesta a ser el primer seguro de los jóvenes: no el que exige la ley o un contrato, sino el que se elige por decisión propia para proteger lo que se valora.
+FUENTE18|Clarin
+NOTICIA19|Cómo se vivió en La Habana el ataque de Estados Unidos en plena madrugada
+DETALLE19|“Vi algunos destellos, fogonazos, es evidente que de misiles que caían en la zona del astillero, luego unas columnas de humo negro, tremenda humareda y candela a lo lejos”, relató de los testigos
 FUENTE19|La Nacion
-NOTICIA20|Las vacas “Fórmula 1″ de Irlanda: muy longevas y con el secreto de la manteca color oro
-DETALLE20|Una cooperativa irlandesa desarrolló un programa de selección genética que permitió reducir la incidencia de tuberculosis en los rodeos, mejorar la fertilidad y longevidad de las vacas y aumentar la calidad de la leche
+NOTICIA20|Gabriel Rolón examina el peso del pasado en la búsqueda de la felicidad: “A veces uno desea ...
+DETALLE20|El psicólogo reflexionó sobre la tendencia a idealizar los recuerdos o postergar el bienestar para el futuro; “Lo que fue ya está perdido”, sostuvo
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
