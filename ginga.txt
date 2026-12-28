@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24.5 C - Mayormente despejado - Viento 49.6 km/h O
-ACTUALIZADO|2026-12-28 18:01:24
+CLIMA|24.4 C - Mayormente despejado - Viento 49 km/h O
+ACTUALIZADO|2026-12-28 18:24:11
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Mañana se vota en la provincia la reforma del sistema de aprobación del secundario
+DETALLE1|El proyecto de la gobernación empezó a tratarse la semana pasada en el Consejo General de Cultura y Educación
 FUENTE1|La Nacion
-NOTICIA2|“Operación Northwood”, el documento del plan que buscaba justificar la invasión estadouniden...
-DETALLE2|El documento, que se desclasificó recién en 1997, detalla distintas opciones de ataques autoinflingidos para tener el pretexto de atacar la isla y derrocar el castrismo
+NOTICIA2|La foto de Lionel Messi, a puro descanso en Rosario tras un intenso 2026
+DETALLE2|El futbolista de Inter Miami viajó a su ciudad natal para disfrutar de las fiestas junto a su familia luego de asistir al casamiento de Rodrigo De Paul y a la despedida de Carlos Tévez
 FUENTE2|La Nacion
-NOTICIA3|En fotos: de las vacaciones en familia de Luly Drozdek y el día de playa de Benicio Gravier ...
-DETALLE3|Los famosos ya disfrutan de los primeros días de la temporada de verano en la costa uruguaya, entre tardes de playa, encuentros con amigos y eventos exclusivos
+NOTICIA3|Un analista internacional explicó en detalle el ataque militar de Estados Unidos contra Cuba...
+DETALLE3|Andrés Repetto analizó en LN+ los objetivos de la ofensiva y las advertencias de Donald Trump; por qué considera que una nueva operación dependerá de la respuesta de La Habana
 FUENTE3|La Nacion
-NOTICIA4|Las predicciones de Jimena La Torre: conocé tu horóscopo para la semana del 28 de diciembre ...
-DETALLE4|Las claves de lo que le depara a los diferentes signos del Zodíaco; cuál es la carta de la suerte de cada uno en la recta final del 2026
+NOTICIA4|Desintegración y silencio: el ataque a Cuba expone la parálisis de América Latina
+DETALLE4|Trump avanza, por ahora, sin grandes resistencias internas en la región; todo podría cambiar con la llegada del nuevo Congreso de los EE.UU.
 FUENTE4|La Nacion
-NOTICIA5|Detectan decenas de apuestas sospechosas en Polymarket momentos antes del ataque de EE.UU. e...
-DETALLE5|Según una investigación de la firma BETINT, que analiza datos, 61 cuentas de reciente creación apostaron unos US$17.000 a una ofensiva estadounidense contra la isla y podían obtener ganancias por alrededor de US$143.000
+NOTICIA5|Qué lugar tienen estos seis alimentos en una dieta orientada a controlar el colesterol
+DETALLE5|Entre las estrategias para atenuar los altos niveles de esta patología, figura la ingesta de ciertos nutrientes; Jorge Tartaglione detalló algunas maneras de lograrlo en su visita a LN+
 FUENTE5|La Nacion
-NOTICIA6|Dónde comer el 25 de diciembre y el 1 de enero: doce restaurantes abiertos en Buenos Aires l...
-DETALLE6|Desde cocina de mar y bodegones porteños hasta especialidades vietnamitas, pizzas napolitanas y coctelería en terrazas; qué ofrecen, sus horarios y direcciones
+NOTICIA6|WhatsApp: la lista de celulares que se quedan sin la app en enero 2027
+DETALLE6|La aplicación deja de ser compatible con teléfonos que no pueden ejecutar las versiones mínimas de Android o iOS; qué pasará con las actualizaciones y la seguridad
 FUENTE6|La Nacion
-NOTICIA7|San Isidro: el intendente Lanús impulsa una investigación contra Posse por viviendas inconcl...
-DETALLE7|Fueron citados a declarar exfuncionarios municipales y empresarios por el incumplimiento de un plan de 250 casas en el gobierno de Cristina Kirchner; la municipalidad pidió que se convoque al exjefe comunal
+NOTICIA7|Daniel López Rosetti y su reflexión sobre la resiliencia: qué significa realmente y por qué ...
+DETALLE7|El médico explicó en LN+ por qué superar el dolor implica salir fortalecido; relató la muerte de su padre en Sevilla y la tuberculosis que sufrió meses después
 FUENTE7|La Nacion
-NOTICIA8|Qué se sabe del joven que cayó al río Luján durante una fiesta
-DETALLE8|Facundo Herrera desapareció tras caer al agua desde una embarcación en movimiento; las autoridades mantienen un operativo de rastrillaje en la zona de Tigre para localizarlo
+NOTICIA8|El Uscis emite una nueva guía con una regla de 10 años para aplicantes de green card
+DETALLE8|El Uscis considera salida el viaje con advance parole: quiénes arriesgan una barrera de tres o 10 años, desde cuándo rige y qué perdón existe.
 FUENTE8|La Nacion
-NOTICIA9|Venden 80 departamentos en menos de tres semanas en una de las zonas que más crece de Punta ...
-DETALLE9|El corredor que conecta la playa Brava con La Barra concentra nuevos desarrollos en altura e inversiones millonarias
+NOTICIA9|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
+DETALLE9|Donald Trump dijo que Cuba servía de “base” para “potencias extranjeras”; advirtió que EE.UU. “podría ir hasta el final” respecto a ese país centroamericano
 FUENTE9|La Nacion
-NOTICIA10|Después de dos meses de investigación, desbarataron a una banda que acopiaba marihuana
-DETALLE10|Los movimientos de la organización delictiva fueron seguidos por detectives de la Policía Federal Argentina y de la fuerza de seguridad de Córdoba
+NOTICIA10|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
+DETALLE10|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE10|La Nacion
-NOTICIA11|Buscan a un joven que cayó al río Luján durante una fiesta en un yate
-DETALLE11|Facundo Herrera desapareció cuando navegaba junto a otras personas en una embarcación entre San Fernando y Tigre; Prefectura Naval desplegó un operativo con buzos y medios fluviales para encontrarlo
+NOTICIA11|Quién es “La Toretto”: Felicitas Alvite, la influencer que atropelló y mató a un motociclista
+DETALLE11|La joven de 23 años alardeaba en las redes sociales que manejaba a alta velocidad; el 12 de abril de 2024 pasó un semáforo en rojo y embistió a Walter Rubén Armand; fue condenada a 10 años de prisión
 FUENTE11|La Nacion
-NOTICIA12|Trump calificó de exitosa la operación militar en Cuba y no descartó nuevos ataques
-DETALLE12|El presidente de Estados Unidos afirmó el lunes que el gobierno de la isla estaba desarrollando armas “increíblemente sofisticadas”
+NOTICIA12|Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington
+DETALLE12|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE12|La Nacion
-NOTICIA13|Omar Khayyam, filósofo: “La vida es un viaje, y el que viaja vive dos veces; sé feliz por es...
-DETALLE13|La célebre máxima invita a una reflexión profunda sobre el presente y la fugacidad del tiempo
+NOTICIA13|Friedrich Nietzsche y el lugar de la interpretación en lo que consideramos verdadero: “No ha...
+DETALLE13|En diálogo con LA NACION, el especialista analizó la crisis de las certezas en la cotidianeidad y sostuvo que el pensamiento crítico permite cuestionar las estructuras que condicionan la existencia humana
 FUENTE13|La Nacion
-NOTICIA14|Lanzaron dos nuevas motos en la Argentina por menos de $8 millones: cómo son y qué traen
-DETALLE14|La marca presentó oficialmente el scooter ATR 300 y la adventure SRT 300 DX; dos modelos que apuntan a distintos perfiles de usuarios
-FUENTE14|La Nacion
-NOTICIA15|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
-DETALLE15|Donald Trump dijo que Cuba servía de “base” para “potencias extranjeras”; advirtió que EE.UU. “podría ir hasta el final” respecto a ese país centroamericano
+NOTICIA14|Alerta roja por calor extremo en Brasil: miles de personas copan las playas de Río de Janeir...
+DETALLE14|El viernes hizo 44 grados y el sábado 40°. Por eso muchos decidieron pasar la noche en la arena. Extendieron el nivel máximo de advertencia hasta el miércoles.
+FUENTE14|Clarin
+NOTICIA15|“Operación Northwood”, el documento del plan que buscaba justificar la invasión estadouniden...
+DETALLE15|El documento, que se desclasificó recién en 1997, detalla distintas opciones de ataques autoinflingidos para tener el pretexto de atacar la isla y derrocar el castrismo
 FUENTE15|La Nacion
-NOTICIA16|Semillas. El Gobierno reorganizó las oficinas de un organismo clave para el campo en todo el...
-DETALLE16|El Instituto Nacional de Semillas (Inase) estableció una organización con nueve oficinas regionales, ocho locales y diez anexas; buscan potenciar la fiscalización y el control de la comercialización de semillas
+NOTICIA16|En fotos: de las vacaciones en familia de Luly Drozdek y el día de playa de Benicio Gravier ...
+DETALLE16|Los famosos ya disfrutan de los primeros días de la temporada de verano en la costa uruguaya, entre tardes de playa, encuentros con amigos y eventos exclusivos
 FUENTE16|La Nacion
-NOTICIA17|Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería
-DETALLE17|En Caleta Olivia, Santa Cruz, una familia logró adaptar el cultivo de azafrán a las condiciones climáticas de la región; en tres años pasó de 40 a 900 flores
+NOTICIA17|Las predicciones de Jimena La Torre: conocé tu horóscopo para la semana del 28 de diciembre ...
+DETALLE17|Las claves de lo que le depara a los diferentes signos del Zodíaco; cuál es la carta de la suerte de cada uno en la recta final del 2026
 FUENTE17|La Nacion
-NOTICIA18|Cómo cocinar pulpo para que quede tierno y no gomoso: los secretos de seis chefs
-DETALLE18|Los cocineros explican cómo elegirlo, por qué conviene congelarlo, cuáles son los tiempos de cocción y qué fundamento tienen las técnicas tradicionales para ablandarlo; además, revelan cómo lo sirven en sus restaurantes
+NOTICIA18|Detectan decenas de apuestas sospechosas en Polymarket momentos antes del ataque de EE.UU. e...
+DETALLE18|Según una investigación de la firma BETINT, que analiza datos, 61 cuentas de reciente creación apostaron unos US$17.000 a una ofensiva estadounidense contra la isla y podían obtener ganancias por alrededor de US$143.000
 FUENTE18|La Nacion
-NOTICIA19|Proverbio chino: “Una conversación única con un sabio vale tanto como un mes estudiando libros”
-DETALLE19|El dicho milenario contrapone la acumulación de datos en textos frente a la profundidad del diálogo humano; la experiencia personal funciona como un filtro para el aprendizaje
+NOTICIA19|Dónde comer el 25 de diciembre y el 1 de enero: doce restaurantes abiertos en Buenos Aires l...
+DETALLE19|Desde cocina de mar y bodegones porteños hasta especialidades vietnamitas, pizzas napolitanas y coctelería en terrazas; qué ofrecen, sus horarios y direcciones
 FUENTE19|La Nacion
-NOTICIA20|El PJ cierra el año sin candidato definido, sin las PASO para decidirlo y con una carrera bo...
-DETALLE20|Sin las primarias nacionales, el justicialismo deberá evaluar otra alternativa para elegir a su postulante a presidente; se acumulan aspirantes para el relevo de Kicillof, que hoy se reunió con intendentes en medio del empantanamiento de las reelecciones indefinidas
+NOTICIA20|San Isidro: el intendente Lanús impulsa una investigación contra Posse por viviendas inconcl...
+DETALLE20|Fueron citados a declarar exfuncionarios municipales y empresarios por el incumplimiento de un plan de 250 casas en el gobierno de Cristina Kirchner; la municipalidad pidió que se convoque al exjefe comunal
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
