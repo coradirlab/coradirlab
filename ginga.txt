@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|23.1 C - Despejado - Viento 38.5 km/h O
-ACTUALIZADO|2026-12-27 22:41:40
+CLIMA|22.4 C - Despejado - Viento 39.7 km/h O
+ACTUALIZADO|2026-12-27 23:01:15
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Diego Santilli dijo que el modelo de Kicillof “es más parecido a Cuba”: “Si esa es la oferta...
-DETALLE1|El jefe de gabinete confirmó que si Milei se lo pide será candidato a gobernador; analizó el rol de Patricia Bullrich, la entrevista del Presidente con Rosemblat y las inundaciones
+NOTICIA1|Manchester United respira: venció a Nottingham Forest, salió del descenso y le dio un alivio...
+DETALLE1|Con goles de Youri Tielemans y Marcus Rashford, el equipo de Old Trafford se impuso por 2 a 0 y abandonó los últimos tres puestos de la Premier League
 FUENTE1|La Nacion
-NOTICIA2|Prevén fuertes multas: empiezan este lunes los controles con drones en rutas bonaerenses a l...
-DETALLE2|Una falta muy grave puede costar $2,8 millones, equivalente a unos diez y hasta 15 días de alojamiento para una familia tipo en un departamento frente al mar
+NOTICIA2|Un caso insólito: fue subcampeón olímpico, se olvidaron de anotarlo y no jugará el primer Gr...
+DETALLE2|No es la primera vez que ocurre un hecho semejante con un protagonista del ATP Tour
 FUENTE2|La Nacion
-NOTICIA3|Lanús rompe la veda de hinchas visitantes: venderá entradas durante todo el torneo Apertura
-DETALLE3|Lo anunció el presidente Nicolás Russo, para cubrir las pérdidas que le significa abrir el estadio la Fortaleza
+NOTICIA3|Gustavo y Orlando, la pareja venezolana de Chicago que volvió a reunirse tras casi un año de...
+DETALLE3|Gustavo fue arrestado el 10 de noviembre de 2025 y llevado a Texas y Nuevo México; Orlando tiene una orden de remoción y ambos apelan la negativa de asilo.
 FUENTE3|La Nacion
-NOTICIA4|Milei dijo que apoyar la liberación de Cuba es una “obligación moral” y viaja a EE.UU. para ...
-DETALLE4|Fuentes de la Casa Rosada y la Cancillería confirmaron los preparativos para participar mañana en una cumbre con el republicano, en medio de la creciente tensión con el régimen comunista
+NOTICIA4|Diego Santilli dijo que el modelo de Kicillof “es más parecido a Cuba”: “Si esa es la oferta...
+DETALLE4|El jefe de gabinete confirmó que si Milei se lo pide será candidato a gobernador; analizó el rol de Patricia Bullrich, la entrevista del Presidente con Rosemblat y las inundaciones
 FUENTE4|La Nacion
-NOTICIA5|El pez de aguas frías que se destaca por concentrar ácidos grasos omega-3, vitamina D, B12 y...
-DETALLE5|Es el único pescado que se importa en el país; cuáles son sus beneficios para el corazón y el cerebro
+NOTICIA5|Prevén fuertes multas: empiezan este lunes los controles con drones en rutas bonaerenses a l...
+DETALLE5|Una falta muy grave puede costar $2,8 millones, equivalente a unos diez y hasta 15 días de alojamiento para una familia tipo en un departamento frente al mar
 FUENTE5|La Nacion
-NOTICIA6|Fuertes críticas a Milei por su respaldo a Estados Unidos ante una posible intervención mili...
-DETALLE6|Myriam Bregman y Juan Grabois cuestionaron al Presidente por su apoyo a Washington ante las amenazas de Trump; “Ha alcanzado un nuevo nivel de indignidad”, expresaron
+NOTICIA6|Lanús rompe la veda de hinchas visitantes: venderá entradas durante todo el torneo Apertura
+DETALLE6|Lo anunció el presidente Nicolás Russo, para cubrir las pérdidas que le significa abrir el estadio la Fortaleza
 FUENTE6|La Nacion
-NOTICIA7|Pasado, deseo y temor en un mismo instante: el momento que Gabriel Rolón considera irrepetible
-DETALLE7|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+NOTICIA7|Milei dijo que apoyar la liberación de Cuba es una “obligación moral” y viaja a EE.UU. para ...
+DETALLE7|Fuentes de la Casa Rosada y la Cancillería confirmaron los preparativos para participar mañana en una cumbre con el republicano, en medio de la creciente tensión con el régimen comunista
 FUENTE7|La Nacion
-NOTICIA8|Así sintió Victor Glover el despegue de Artemis II: “Es como si te lanzaras de espaldas desd...
-DETALLE8|El astronauta describió una de las sensaciones más extremas del reingreso a la Tierra; la tripulación también repasó los hitos de una misión histórica
+NOTICIA8|El pez de aguas frías que se destaca por concentrar ácidos grasos omega-3, vitamina D, B12 y...
+DETALLE8|Es el único pescado que se importa en el país; cuáles son sus beneficios para el corazón y el cerebro
 FUENTE8|La Nacion
-NOTICIA9|Movilidad de cadera: qué es el groundwork y cómo ayuda a recuperar el movimiento
-DETALLE9|Es recomendable entrenar en el suelo para aliviar tensiones que se producen de pie en esta articulación
+NOTICIA9|Fuertes críticas a Milei por su respaldo a Estados Unidos ante una posible intervención mili...
+DETALLE9|Myriam Bregman y Juan Grabois cuestionaron al Presidente por su apoyo a Washington ante las amenazas de Trump; “Ha alcanzado un nuevo nivel de indignidad”, expresaron
 FUENTE9|La Nacion
-NOTICIA10|A los 81 años murió el economista y dirigente peronista Miguel Saiegh
-DETALLE10|Con una extensa trayectoria en la política y también en la dirigencia empresarial. Fue amigo de Carlos Mujica y formó junto a otros el Comando Tecnológico Peronista.
-FUENTE10|Clarin
-NOTICIA11|Verano 2027: una escala ideal en la ruta 3 para los que recorren la Patagonia costera
-DETALLE11|Frente a las aguas del golfo San Jorge, en Chubut, Comodoro Rivadavia ofrece buenas alternativas turísticas para quedarse unos días: navegación entre toninas y lobos marinos, kayakismo, SUP y visita a Rocas Coloradas
+NOTICIA10|Pasado, deseo y temor en un mismo instante: el momento que Gabriel Rolón considera irrepetible
+DETALLE10|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+FUENTE10|La Nacion
+NOTICIA11|Así sintió Victor Glover el despegue de Artemis II: “Es como si te lanzaras de espaldas desd...
+DETALLE11|El astronauta describió una de las sensaciones más extremas del reingreso a la Tierra; la tripulación también repasó los hitos de una misión histórica
 FUENTE11|La Nacion
-NOTICIA12|Policías de la Ciudad que estaban de civil dispararon contra un auto en el que iban tres jóv...
-DETALLE12|El violento episodio ocurrió en Ezeiza, los efectivos quedaron detenidos, acusados de intento de homicidio
+NOTICIA12|Movilidad de cadera: qué es el groundwork y cómo ayuda a recuperar el movimiento
+DETALLE12|Es recomendable entrenar en el suelo para aliviar tensiones que se producen de pie en esta articulación
 FUENTE12|La Nacion
-NOTICIA13|¿Qué alimentos no puedes llevar en la maleta al viajar a Estados Unidos? Las restricciones d...
-DETALLE13|En el operativo, los agentes se incautaron de carne vacuna y leche que procedían de Mongolia.Es una manera de prevenir el ingreso de fiebre aftosa y otras enfermedades animales a Estados Unidos.
+NOTICIA13|A los 81 años murió el economista y dirigente peronista Miguel Saiegh
+DETALLE13|Con una extensa trayectoria en la política y también en la dirigencia empresarial. Fue amigo de Carlos Mujica y formó junto a otros el Comando Tecnológico Peronista.
 FUENTE13|Clarin
-NOTICIA14|Un senador kirchnerista quiere que el subte sea gratis en la Ciudad y Jorge Macri salió a cr...
-DETALLE14|Mariano Recalde hizo la llamativa propuesta en una entrevista radial y encendió un tenso cruce con el jefe de Gobierno porteño.Mientras el camporista pidió debatir sobre "qué se hace con la plata de los porteños", el jefe de Gobierno dijo que la Ciudad "nunca será kirchnerizada".
-FUENTE14|Clarin
-NOTICIA15|La conmovedora carta de una niña a Lionel Messi por las inundaciones en Corrientes y la resp...
-DETALLE15|Antonella García, de 11 años, compartió un mensaje en Facebook antes de Navidad en el que relató las difíciles condiciones en las que atraviesan las Fiestas en su pueblo, Paso de la Patria; familiares del delantero de Inter Miami habrían aceptado brindar asistencia
+NOTICIA14|Verano 2027: una escala ideal en la ruta 3 para los que recorren la Patagonia costera
+DETALLE14|Frente a las aguas del golfo San Jorge, en Chubut, Comodoro Rivadavia ofrece buenas alternativas turísticas para quedarse unos días: navegación entre toninas y lobos marinos, kayakismo, SUP y visita a Rocas Coloradas
+FUENTE14|La Nacion
+NOTICIA15|Policías de la Ciudad que estaban de civil dispararon contra un auto en el que iban tres jóv...
+DETALLE15|El violento episodio ocurrió en Ezeiza, los efectivos quedaron detenidos, acusados de intento de homicidio
 FUENTE15|La Nacion
-NOTICIA16|Qué piden los argentinos para 2027
-DETALLE16|“Vivir más tranquilo, sin tantos sobresaltos y cambios” y “estar mejor emocionalmente” son anhelos compartidos a ambos lados de la grieta. Una palabra clave cierra un año y abre otro.
+NOTICIA16|¿Qué alimentos no puedes llevar en la maleta al viajar a Estados Unidos? Las restricciones d...
+DETALLE16|En el operativo, los agentes se incautaron de carne vacuna y leche que procedían de Mongolia.Es una manera de prevenir el ingreso de fiebre aftosa y otras enfermedades animales a Estados Unidos.
 FUENTE16|Clarin
-NOTICIA17|Gavin Newsom, sobre sus planes tras dejar la gobernación de California: “Voy a darme un resp...
-DETALLE17|Gavin Newsom dijo que se tomará una pausa con su familia al dejar la gobernación de California el 4 de enero y luego decidirá si va por 2028.
-FUENTE17|La Nacion
-NOTICIA18|Mario Alonso Puig vincula la felicidad con la forma de amar: “Cuanto mayor sea tu capacidad ...
-DETALLE18|El cirujano y conferencista español reflexionó, en diálogo con LA NACION, sobre el bienestar, el amor y la importancia de aceptar las propias heridas
+NOTICIA17|Un senador kirchnerista quiere que el subte sea gratis en la Ciudad y Jorge Macri salió a cr...
+DETALLE17|Mariano Recalde hizo la llamativa propuesta en una entrevista radial y encendió un tenso cruce con el jefe de Gobierno porteño.Mientras el camporista pidió debatir sobre "qué se hace con la plata de los porteños", el jefe de Gobierno dijo que la Ciudad "nunca será kirchnerizada".
+FUENTE17|Clarin
+NOTICIA18|La conmovedora carta de una niña a Lionel Messi por las inundaciones en Corrientes y la resp...
+DETALLE18|Antonella García, de 11 años, compartió un mensaje en Facebook antes de Navidad en el que relató las difíciles condiciones en las que atraviesan las Fiestas en su pueblo, Paso de la Patria; familiares del delantero de Inter Miami habrían aceptado brindar asistencia
 FUENTE18|La Nacion
-NOTICIA19|De la postura en la cama a la higiene del sueño: qué recomiendan los expertos para descansar...
-DETALLE19|El médico Jorge Tartaglione explicó en LN+ las claves fundamentales para lograr un descanso reparador; detalló desde la ambientación del cuarto hasta las posturas corporales más saludables para evitar dolencias
-FUENTE19|La Nacion
-NOTICIA20|Bengalas, fuego en el piso e incidentes fuera del estadio: una final de básquetbol suspendid...
-DETALLE20|La definición se postergó para este lunes; el cruce de comunicados entre los dos clubes
+NOTICIA19|Qué piden los argentinos para 2027
+DETALLE19|“Vivir más tranquilo, sin tantos sobresaltos y cambios” y “estar mejor emocionalmente” son anhelos compartidos a ambos lados de la grieta. Una palabra clave cierra un año y abre otro.
+FUENTE19|Clarin
+NOTICIA20|Gavin Newsom, sobre sus planes tras dejar la gobernación de California: “Voy a darme un resp...
+DETALLE20|Gavin Newsom dijo que se tomará una pausa con su familia al dejar la gobernación de California el 4 de enero y luego decidirá si va por 2028.
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
