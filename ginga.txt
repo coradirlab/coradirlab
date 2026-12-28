@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24.4 C - Mayormente despejado - Viento 49 km/h O
-ACTUALIZADO|2026-12-28 18:24:11
+CLIMA|23.5 C - Parcialmente nublado - Viento 45.6 km/h O
+ACTUALIZADO|2026-12-28 19:01:16
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Mañana se vota en la provincia la reforma del sistema de aprobación del secundario
-DETALLE1|El proyecto de la gobernación empezó a tratarse la semana pasada en el Consejo General de Cultura y Educación
+NOTICIA1|Para Novak Djokovic, una exhibición es cosa serie: su gran victoria sobre el número 1 del mu...
+DETALLE1|El serbio avanzó a la final del torneo Six Kings Slam, con una fortuna en juego
 FUENTE1|La Nacion
-NOTICIA2|La foto de Lionel Messi, a puro descanso en Rosario tras un intenso 2026
-DETALLE2|El futbolista de Inter Miami viajó a su ciudad natal para disfrutar de las fiestas junto a su familia luego de asistir al casamiento de Rodrigo De Paul y a la despedida de Carlos Tévez
+NOTICIA2|Desintegración y silencio: el ataque a Cuba expone la parálisis de América Latina
+DETALLE2|Trump avanza, por ahora, sin grandes resistencias internas en la región; todo podría cambiar con la llegada del nuevo Congreso de los EE.UU.
 FUENTE2|La Nacion
-NOTICIA3|Un analista internacional explicó en detalle el ataque militar de Estados Unidos contra Cuba...
-DETALLE3|Andrés Repetto analizó en LN+ los objetivos de la ofensiva y las advertencias de Donald Trump; por qué considera que una nueva operación dependerá de la respuesta de La Habana
+NOTICIA3|Caputo suma otros US$250 millones de un organismo regional para pagar la deuda
+DETALLE3|Fonplata aprobó un préstamo que se desembolsará en los primeros días de enero y se suma al crédito de la CAF; el Gobierno busca reunir los US$4500 millones que vencen el 9 del próximo mes
 FUENTE3|La Nacion
-NOTICIA4|Desintegración y silencio: el ataque a Cuba expone la parálisis de América Latina
-DETALLE4|Trump avanza, por ahora, sin grandes resistencias internas en la región; todo podría cambiar con la llegada del nuevo Congreso de los EE.UU.
+NOTICIA4|Villarruel dijo que lo que más le duele de “la Argentina de Milei” es la “desesperanza” de l...
+DETALLE4|La vicepresidenta instó a la dirigencia política a “comprender el difícil momento que atraviesa el pueblo argentino” y reconoció dificultades en rubros como trabajo e industria; “Los argentinos la están pasando mal”, sentenció; también cuestionó la manera de aliarse del Presidente
 FUENTE4|La Nacion
-NOTICIA5|Qué lugar tienen estos seis alimentos en una dieta orientada a controlar el colesterol
-DETALLE5|Entre las estrategias para atenuar los altos niveles de esta patología, figura la ingesta de ciertos nutrientes; Jorge Tartaglione detalló algunas maneras de lograrlo en su visita a LN+
+NOTICIA5|Cómo cocinar pulpo para que quede tierno y no gomoso: los secretos de seis chefs
+DETALLE5|Los cocineros explican cómo elegirlo, por qué conviene congelarlo, cuáles son los tiempos de cocción y qué fundamento tienen las técnicas tradicionales para ablandarlo; además, revelan cómo lo sirven en sus restaurantes
 FUENTE5|La Nacion
-NOTICIA6|WhatsApp: la lista de celulares que se quedan sin la app en enero 2027
-DETALLE6|La aplicación deja de ser compatible con teléfonos que no pueden ejecutar las versiones mínimas de Android o iOS; qué pasará con las actualizaciones y la seguridad
+NOTICIA6|Se activó una alerta amarilla por tormentas para el martes 29 y miércoles 30 de diciembre: l...
+DETALLE6|El Servicio Meteorológico Nacional prevé tormentas en el noreste; a qué hora llegarán las fuertes lluvias y qué recaudos tomar
 FUENTE6|La Nacion
-NOTICIA7|Daniel López Rosetti y su reflexión sobre la resiliencia: qué significa realmente y por qué ...
-DETALLE7|El médico explicó en LN+ por qué superar el dolor implica salir fortalecido; relató la muerte de su padre en Sevilla y la tuberculosis que sufrió meses después
+NOTICIA7|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
+DETALLE7|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE7|La Nacion
-NOTICIA8|El Uscis emite una nueva guía con una regla de 10 años para aplicantes de green card
-DETALLE8|El Uscis considera salida el viaje con advance parole: quiénes arriesgan una barrera de tres o 10 años, desde cuándo rige y qué perdón existe.
+NOTICIA8|El ex-Conrad de Punta del Este: se conocieron detalles del nuevo Fasano que prevé vender US$...
+DETALLE8|El emblemático hotel frente a Playa Mansa enfrenta una reconversión total; qué marcas desembarcarán en el shopping
 FUENTE8|La Nacion
-NOTICIA9|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
-DETALLE9|Donald Trump dijo que Cuba servía de “base” para “potencias extranjeras”; advirtió que EE.UU. “podría ir hasta el final” respecto a ese país centroamericano
+NOTICIA9|Condenaron a diez años de cárcel a Felicitas Alvite, “La Toretto” de La Plata, por la muerte...
+DETALLE9|La sentencia fue dada a conocer por el Tribunal Oral en lo Criminal platense N° 2; la víctima, Walter Rubén Armand, tenía 36 años
 FUENTE9|La Nacion
-NOTICIA10|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
-DETALLE10|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA10|La fiscalía pidió indagar a Piccirillo, al exnovio de Wanda Nara y a otros 77 acusados por m...
+DETALLE10|Así lo solicitó el fiscal Franco Picardi al juez Lijo en un escrito con más de 500 páginas de posibles evidencias
 FUENTE10|La Nacion
-NOTICIA11|Quién es “La Toretto”: Felicitas Alvite, la influencer que atropelló y mató a un motociclista
-DETALLE11|La joven de 23 años alardeaba en las redes sociales que manejaba a alta velocidad; el 12 de abril de 2024 pasó un semáforo en rojo y embistió a Walter Rubén Armand; fue condenada a 10 años de prisión
+NOTICIA11|Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington
+DETALLE11|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE11|La Nacion
-NOTICIA12|Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington
-DETALLE12|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA12|Mañana se vota en la provincia la reforma del sistema de aprobación del secundario
+DETALLE12|El proyecto de la gobernación empezó a tratarse la semana pasada en el Consejo General de Cultura y Educación
 FUENTE12|La Nacion
-NOTICIA13|Friedrich Nietzsche y el lugar de la interpretación en lo que consideramos verdadero: “No ha...
-DETALLE13|En diálogo con LA NACION, el especialista analizó la crisis de las certezas en la cotidianeidad y sostuvo que el pensamiento crítico permite cuestionar las estructuras que condicionan la existencia humana
+NOTICIA13|Jorge Martínez tiene nuevo amor: quién es la extenista con la que el actor se acaba de compr...
+DETALLE13|El galán de recordadas telenovelas confirmó su relación con Débora Garat, una mujer a la que conoció 25 años atrás y con la que se reencontró recientemente
 FUENTE13|La Nacion
-NOTICIA14|Alerta roja por calor extremo en Brasil: miles de personas copan las playas de Río de Janeir...
-DETALLE14|El viernes hizo 44 grados y el sábado 40°. Por eso muchos decidieron pasar la noche en la arena. Extendieron el nivel máximo de advertencia hasta el miércoles.
-FUENTE14|Clarin
-NOTICIA15|“Operación Northwood”, el documento del plan que buscaba justificar la invasión estadouniden...
-DETALLE15|El documento, que se desclasificó recién en 1997, detalla distintas opciones de ataques autoinflingidos para tener el pretexto de atacar la isla y derrocar el castrismo
+NOTICIA14|Movilidad de cadera: qué es el groundwork y cómo ayuda a recuperar el movimiento
+DETALLE14|Es recomendable entrenar en el suelo para aliviar tensiones que se producen de pie en esta articulación
+FUENTE14|La Nacion
+NOTICIA15|Aprueban el ingreso al RIGI de una inversión de US$382 millones para un nuevo oleoducto en V...
+DETALLE15|Se trata del proyecto Duplicar Norte, de Oleoductos del Valle; facilitará la evacuación del crudo y su llegada a los puertos para la exportación
 FUENTE15|La Nacion
-NOTICIA16|En fotos: de las vacaciones en familia de Luly Drozdek y el día de playa de Benicio Gravier ...
-DETALLE16|Los famosos ya disfrutan de los primeros días de la temporada de verano en la costa uruguaya, entre tardes de playa, encuentros con amigos y eventos exclusivos
+NOTICIA16|La foto de Lionel Messi, a puro descanso en Rosario tras un intenso 2026
+DETALLE16|El futbolista de Inter Miami viajó a su ciudad natal para disfrutar de las fiestas junto a su familia luego de asistir al casamiento de Rodrigo De Paul y a la despedida de Carlos Tévez
 FUENTE16|La Nacion
-NOTICIA17|Las predicciones de Jimena La Torre: conocé tu horóscopo para la semana del 28 de diciembre ...
-DETALLE17|Las claves de lo que le depara a los diferentes signos del Zodíaco; cuál es la carta de la suerte de cada uno en la recta final del 2026
+NOTICIA17|Un analista internacional explicó en detalle el ataque militar de Estados Unidos contra Cuba...
+DETALLE17|Andrés Repetto analizó en LN+ los objetivos de la ofensiva y las advertencias de Donald Trump; por qué considera que una nueva operación dependerá de la respuesta de La Habana
 FUENTE17|La Nacion
-NOTICIA18|Detectan decenas de apuestas sospechosas en Polymarket momentos antes del ataque de EE.UU. e...
-DETALLE18|Según una investigación de la firma BETINT, que analiza datos, 61 cuentas de reciente creación apostaron unos US$17.000 a una ofensiva estadounidense contra la isla y podían obtener ganancias por alrededor de US$143.000
+NOTICIA18|Qué lugar tienen estos seis alimentos en una dieta orientada a controlar el colesterol
+DETALLE18|Entre las estrategias para atenuar los altos niveles de esta patología, figura la ingesta de ciertos nutrientes; Jorge Tartaglione detalló algunas maneras de lograrlo en su visita a LN+
 FUENTE18|La Nacion
-NOTICIA19|Dónde comer el 25 de diciembre y el 1 de enero: doce restaurantes abiertos en Buenos Aires l...
-DETALLE19|Desde cocina de mar y bodegones porteños hasta especialidades vietnamitas, pizzas napolitanas y coctelería en terrazas; qué ofrecen, sus horarios y direcciones
+NOTICIA19|WhatsApp: la lista de celulares que se quedan sin la app en enero 2027
+DETALLE19|La aplicación deja de ser compatible con teléfonos que no pueden ejecutar las versiones mínimas de Android o iOS; qué pasará con las actualizaciones y la seguridad
 FUENTE19|La Nacion
-NOTICIA20|San Isidro: el intendente Lanús impulsa una investigación contra Posse por viviendas inconcl...
-DETALLE20|Fueron citados a declarar exfuncionarios municipales y empresarios por el incumplimiento de un plan de 250 casas en el gobierno de Cristina Kirchner; la municipalidad pidió que se convoque al exjefe comunal
+NOTICIA20|Daniel López Rosetti y su reflexión sobre la resiliencia: qué significa realmente y por qué ...
+DETALLE20|El médico explicó en LN+ por qué superar el dolor implica salir fortalecido; relató la muerte de su padre en Sevilla y la tuberculosis que sufrió meses después
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
