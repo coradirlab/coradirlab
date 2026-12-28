@@ -1,13 +1,13 @@
 CANAL|CoradirLab TV
-CLIMA|17.8 C - Mayormente despejado - Viento 44.2 km/h O
-ACTUALIZADO|2026-12-28 07:49:12
+CLIMA|18.2 C - Mayormente despejado - Viento 44.7 km/h O
+ACTUALIZADO|2026-12-28 08:01:18
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Las predicciones de Jimena La Torre: conocé tu horóscopo para la semana del 28 de diciembre ...
-DETALLE1|Las claves de lo que le depara a los diferentes signos del Zodíaco; cuál es la carta de la suerte de cada uno en la recta final del 2026
+NOTICIA1|Estados Unidos atacó a Cuba, EN VIVO: Trump ordenó una avanzada contra objetivos militares e...
+DETALLE1|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE1|La Nacion
-NOTICIA2|Estados Unidos atacó a Cuba, EN VIVO: Trump ordenó una avanzada contra objetivos militares e...
-DETALLE2|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA2|Las predicciones de Jimena La Torre: conocé tu horóscopo para la semana del 28 de diciembre ...
+DETALLE2|Las claves de lo que le depara a los diferentes signos del Zodíaco; cuál es la carta de la suerte de cada uno en la recta final del 2026
 FUENTE2|La Nacion
 NOTICIA3|Cómo reflejaron los medios del mundo el ataque de Estados Unidos a Cuba
 DETALLE3|Los principales diarios del planeta llevaron a sus portadas el accionar del presidente estadounidense Donald Trump; el gobierno republicano aseguró que el objetivo fue “eliminar un programa de drones y misiles ofensivos”
@@ -39,29 +39,29 @@ FUENTE11|La Nacion
 NOTICIA12|Las razones por las que es fundamental levantar pesas
 DETALLE12|Este tipo de entrenamiento no solo puede transformar el cuerpo, sino que también promueve el bienestar emocional
 FUENTE12|La Nacion
-NOTICIA13|Cuba condenó el ataque de EE.UU. y denunció la violación del derecho internacional
-DETALLE13|El viceministro cubano de Exteriores, Carlos Fernández de Cossío, fue el primer funcionario cubano que se expresó respecto de lo ocurrido en las últimas horas al escribir en una publicación en X: “¡Patria o muerte, venceremos!“
+NOTICIA13|Qué se sabe del ataque de Estados Unidos en Cuba y a qué objetivos apuntó en la Habana
+DETALLE13|Donald Trump aseguró que cazas F-35 destruyeron un astillero naval y una instalación militar donde se ensamblaban drones.
 FUENTE13|La Nacion
-NOTICIA14|La selección de Living: los dormitorios más coloridos del 2026
-DETALLE14|Elegimos 15 cuartos que se destacan por su uso del color y la textura para que saques buenas ideas
+NOTICIA14|Cuba condenó el ataque de EE.UU. y denunció la violación del derecho internacional
+DETALLE14|El viceministro cubano de Exteriores, Carlos Fernández de Cossío, fue el primer funcionario cubano que se expresó respecto de lo ocurrido en las últimas horas al escribir en una publicación en X: “¡Patria o muerte, venceremos!“
 FUENTE14|La Nacion
-NOTICIA15|Récords de público, pero lejos de muchos: por qué la cultura también tiene un código postal
-DETALLE15|Entre ferias colmadas y disparidades entre comunas, el autor de este artículo plantea fortalecer la infraestructura y las identidades del sur y el suroeste porteño.
-FUENTE15|Clarin
-NOTICIA16|"Patria o muerte, venceremos": la dura respuesta de Cuba al ataque de Estados Unidos sobre L...
-DETALLE16|El viceministro de Relaciones Exteriores cubano, Carlos Fernández de Cossío, publicó la histórica consigna de Fidel Castro en sus redes sociales.Fue la primera reacción de la isla luego de una operación a la que Donald Trump calificó como "completamente exitosa".Luego, el Ministerio de Comunicaciones exigió "respeto...
+NOTICIA15|La selección de Living: los dormitorios más coloridos del 2026
+DETALLE15|Elegimos 15 cuartos que se destacan por su uso del color y la textura para que saques buenas ideas
+FUENTE15|La Nacion
+NOTICIA16|Récords de público, pero lejos de muchos: por qué la cultura también tiene un código postal
+DETALLE16|Entre ferias colmadas y disparidades entre comunas, el autor de este artículo plantea fortalecer la infraestructura y las identidades del sur y el suroeste porteño.
 FUENTE16|Clarin
-NOTICIA17|Manuel tiene 75 años y construyó un hotel flotante en los Andes peruanos, a 4.000 metros de ...
-DETALLE17|Manuel Dávila vive entre montañas, a casi 4.000 metros de altura, donde cría animales, cultiva papas nativas y conserva las costumbres de sus antepasados. Con madera y unos 30 bidones construyó una habitación que flota sobre la laguna de Chuspicocha y quiere ampliarla para recibir visitantes.
+NOTICIA17|"Patria o muerte, venceremos": la dura respuesta de Cuba al ataque de Estados Unidos sobre L...
+DETALLE17|El viceministro de Relaciones Exteriores cubano, Carlos Fernández de Cossío, publicó la histórica consigna de Fidel Castro en sus redes sociales.Fue la primera reacción de la isla luego de una operación a la que Donald Trump calificó como "completamente exitosa".Luego, el Ministerio de Comunicaciones exigió "respeto...
 FUENTE17|Clarin
-NOTICIA18|ICE bajo la lupa: un ciudadano de Minnesota demanda al gobierno por haberlo detenido en su casa
-DETALLE18|Los agentes buscaban a dos personas que no vivían en ese domicilio.Desconocían que uno de ellos estaba en una cárcel del estado.
+NOTICIA18|Manuel tiene 75 años y construyó un hotel flotante en los Andes peruanos, a 4.000 metros de ...
+DETALLE18|Manuel Dávila vive entre montañas, a casi 4.000 metros de altura, donde cría animales, cultiva papas nativas y conserva las costumbres de sus antepasados. Con madera y unos 30 bidones construyó una habitación que flota sobre la laguna de Chuspicocha y quiere ampliarla para recibir visitantes.
 FUENTE18|Clarin
-NOTICIA19|La psicología dice por qué las personas nacidas entre 1945 y 1976 tienen menos necesidad de ...
-DETALLE19|Las experiencias generacionales pueden influir en la autonomía emocional, el establecimiento de límites y la búsqueda de aprobación social.
+NOTICIA19|ICE bajo la lupa: un ciudadano de Minnesota demanda al gobierno por haberlo detenido en su casa
+DETALLE19|Los agentes buscaban a dos personas que no vivían en ese domicilio.Desconocían que uno de ellos estaba en una cárcel del estado.
 FUENTE19|Clarin
-NOTICIA20|El ataque militar anunciado por Trump es el primero de Estados Unidos contra Cuba en casi 66...
-DETALLE20|La ofensiva "de precisión" lanzada contra instalaciones con armas en La Habana tiene como antecedente más reciente la invasión de Bahía Cochinos en 1961.
+NOTICIA20|La psicología dice por qué las personas nacidas entre 1945 y 1976 tienen menos necesidad de ...
+DETALLE20|Las experiencias generacionales pueden influir en la autonomía emocional, el establecimiento de límites y la búsqueda de aprobación social.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
