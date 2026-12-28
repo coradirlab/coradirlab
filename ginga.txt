@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|21.9 C - Parcialmente nublado - Viento 43.1 km/h O
-ACTUALIZADO|2026-12-28 10:37:53
+CLIMA|22.5 C - Parcialmente nublado - Viento 39.2 km/h O
+ACTUALIZADO|2026-12-28 11:01:18
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Cristina Kirchner condenó el ataque de Estados Unidos a Cuba y apuntó contra Trump
-DETALLE1|La expresidenta lamentó la situación en la que se encuentra la isla del Caribe; en situaciones previas se había mostrado cercana al gobierno de Miguel Díaz-Canel
+NOTICIA1|De Florida, Nueva York y Nueva Jersey: reacciones de los seis congresistas de origen cubano ...
+DETALLE1|Los congresistas cubanoamericanos de la Cámara de Representantes quedaron divididos tras el ataque de EE.UU. a un astillero naval y una instalación militar en La Habana, anunciado por Donald Trump en la madrugada del lunes 28 de diciembre.
 FUENTE1|La Nacion
-NOTICIA2|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
-DETALLE2|La ofensiva aérea destruyó una instalación militar y un astillero naval donde, de acuerdo con Washington, el gobierno cubano desarrollaba drones y misiles ofensivos
+NOTICIA2|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Emily en París: un éxito a pesar de ser una serie llena de fallas y de las duras críticas de...
-DETALLE3|El actor francés Lucas Bravo explicó porqué dijo que la ficción insultaba la inteligencia de sus espectadores
+NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE3|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
 FUENTE3|La Nacion
-NOTICIA4|La embajada de EE.UU. en La Habana pidió a sus ciudadanos en Cuba que permanezcan “a resguar...
-DETALLE4|El gobierno estadounidense habló de una situación “compleja e impredecible” en la isla luego de los bombardeos; instaron a mantenerse fuera de la vista pública y no llamar la atención
+NOTICIA4|Por qué Estados Unidos atacó Cuba y qué podría pasar ahora
+DETALLE4|Donald Trump anunció que el objetivo era el “programa ofensivo de drones y misiles” de la isla, aunque no está claro si el régimen comunista tiene esas capacidades
 FUENTE4|La Nacion
-NOTICIA5|Ramiro Castiñeira: “Si Milei hace todo bien y reelige, la Argentina vuelve a un dígito de in...
-DETALLE5|Es licenciado en Economía por la Universidad de Buenos Aires (UBA), donde también cursó una maestría en Economía; dirige la consultora Econométrica, a la que entró a trabajar en 2003; es profesor en la Fundación Faro
+NOTICIA5|Qué se sabe del ataque de Estados Unidos en Cuba y a qué objetivos apuntó en la Habana
+DETALLE5|Donald Trump aseguró que cazas F-35 destruyeron un astillero naval y una instalación militar donde se ensamblaban drones; el Pentágono habló de ataques de precisión
 FUENTE5|La Nacion
-NOTICIA6|Estados Unidos atacó a Cuba, EN VIVO: Trump ordenó una avanzada contra objetivos militares e...
-DETALLE6|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA6|Marta Fort le dio un giro a su clásico rubio y sorprendió con un cambio de look: las fotos
+DETALLE6|La hija de Ricardo Fort pasó por la peluquería a pocos días de despedir un año marcado por su desembarco en la televisión, nuevos proyectos laborales y diferencias familiares
 FUENTE6|La Nacion
-NOTICIA7|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
-DETALLE7|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA7|Estados Unidos atacó a Cuba, EN VIVO: Trump ordenó una avanzada contra objetivos militares e...
+DETALLE7|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE7|La Nacion
-NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE8|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
+NOTICIA8|María Elvira Salazar y sus aliados en Florida tras el ataque de EE.UU. a Cuba: “Los cubanos ...
+DETALLE8|María Elvira Salazar y otros políticos de Florida respaldaron el ataque de EE.UU. a Cuba. Conoce sus declaraciones y las reacciones al operativo militar
 FUENTE8|La Nacion
-NOTICIA9|“El pico va a ser en diciembre”: Inti Bonomo, experto en Ciencias Ambientales, sobre el impa...
-DETALLE9|El licenciado analizó en LN+ el avance del fenómeno en el último trimestre del año; anticipó que sus efectos se prolongarían durante los primeros meses de 2027
+NOTICIA9|Espacio aéreo restringido en Cuba y qué se sabe de los vuelos entre Florida y La Habana hoy
+DETALLE9|Espacio aéreo restringido en Cuba: conoce qué pasa con los vuelos entre Florida y La Habana tras el aviso de la FAA y los desvíos anunciados por American Airlines
 FUENTE9|La Nacion
-NOTICIA10|Gabriel Rolón examina el peso del pasado en la búsqueda de la felicidad: “A veces uno desea ...
-DETALLE10|El psicólogo reflexionó sobre la tendencia a idealizar los recuerdos o postergar el bienestar para el futuro; “Lo que fue ya está perdido”, sostuvo
+NOTICIA10|El mapa de aliados y enemigos con los que Milei encarará el año electoral
+DETALLE10|En el plano local, consolidó la sociedad con los gobernadores, mientras profundizó su distancia con la Iglesia y el periodismo; en el frente externo, ratificó el alineamiento con Donald Trump; los actores en tensión
 FUENTE10|La Nacion
-NOTICIA11|Tony Robbins, referente del desarrollo personal, sobre la tendencia a enfocarse en los probl...
-DETALLE11|El conferencista analizó cómo el ego y la atención centrada en uno mismo impactan en la salud emocional; propuso la gratitud como herramienta inmediata
+NOTICIA11|La nueva estrategia de Ferrari de cara a 2027 para cubrir el puesto que dejó Fred Vasseur
+DETALLE11|Según los medios italianos buscan una “solución interna”
 FUENTE11|La Nacion
-NOTICIA12|“Veíamos destellos azules cuando cerrábamos los ojos”: el recuerdo de Christina Koch, astron...
-DETALLE12|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA12|Cómo se vivió en La Habana el ataque de Estados Unidos en plena madrugada
+DETALLE12|“Vi algunos destellos, fogonazos, es evidente que de misiles que caían en la zona del astillero, luego unas columnas de humo negro, tremenda humareda y candela a lo lejos”, relató de los testigos
 FUENTE12|La Nacion
-NOTICIA13|Dormir más durante la siesta y arrastrar la falta de sueño: por qué el descanso diurno no al...
-DETALLE13|En diálogo con LA NACION, Pablo Ferrero, detalló los aspectos clave para optimizar el descanso, desde la elección del equipamiento hasta los hábitos nocturnos necesarios
+NOTICIA13|Qué se sabe de la salud de Carlos Retegui
+DETALLE13|El excampeón olímpico de hockey contó que tiene cáncer y que se prepara para iniciar una nueva etapa de su vida
 FUENTE13|La Nacion
-NOTICIA14|Un ejercicio de cinco minutos para recuperar la calma cuando aparece la ansiedad, según una ...
-DETALLE14|La terapeuta Marcela Pedraza compartió un video en el que explica cómo respirar y conectar con el cuerpo y las emociones para calmarse
+NOTICIA14|El ataque de Estados Unidos a Cuba incomoda a Europa y genera una preocupación que trasciend...
+DETALLE14|La acción militar de Trump despierta inquietudes sobre lo que podría representar para las ambiciones de Rusia y China
 FUENTE14|La Nacion
-NOTICIA15|Daniel López Rosetti explicó cómo bajar el estrés después de una jornada intensa de trabajo
-DETALLE15|El especialista visitó los estudios de LN+, donde explicó las causas del cansancio de fin de año y cómo impacta en la vida cotidiana; “Vivimos a una velocidad digital a la que nuestro cerebro no está acostumbrado”, enfatizó
+NOTICIA15|Un analista internacional explicó en detalle el ataque militar de Estados Unidos contra Cuba...
+DETALLE15|
 FUENTE15|La Nacion
-NOTICIA16|Daniel López Rosetti diferencia la resiliencia de lo que implica cerrar una herida: “No es c...
-DETALLE16|El médico explicó en LN+ por qué superar el dolor implica salir fortalecido; relató la muerte de su padre en Sevilla y la tuberculosis que sufrió meses después
+NOTICIA16|Mauricio Pochettino, elogiado por la “libertad y el deseo” que promovió en el ataque del nec...
+DETALLE16|Los Diablos Rojos vencieron a Nottingham Forest y salieron de la zona de descenso en la Premier League; el DT argentino busca un acercamiento con los hinchas
 FUENTE16|La Nacion
-NOTICIA17|Pasado, deseo y temor en un mismo instante: el momento que Gabriel Rolón considera irrepetible
-DETALLE17|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+NOTICIA17|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
+DETALLE17|La ofensiva aérea destruyó una instalación militar y un astillero naval donde, de acuerdo con Washington, el gobierno cubano desarrollaba drones y misiles ofensivos
 FUENTE17|La Nacion
-NOTICIA18|Así sintió Victor Glover el despegue de Artemis II: “Es como si te lanzaras de espaldas desd...
-DETALLE18|El astronauta describió una de las sensaciones más extremas del reingreso a la Tierra; la tripulación también repasó los hitos de una misión histórica
+NOTICIA18|Max Verstappen, el tetracampeón de la Fórmula 1 que analizó el retiro y se reinventó para se...
+DETALLE18|El neerlandés comunicó la decisión a su padre Jos, al manager, al equipo y a su esposa; la razones que motivaron la recuperación de Red Bull Racing
 FUENTE18|La Nacion
-NOTICIA19|Mario Alonso Puig vincula la felicidad con la forma de amar: “Cuanto mayor sea tu capacidad ...
-DETALLE19|El cirujano y conferencista español reflexionó, en diálogo con LA NACION, sobre el bienestar, el amor y la importancia de aceptar las propias heridas
+NOTICIA19|Donald Trump publicó imágenes tras el ataque a Cuba: “Estas son algunas de las poderosas arm...
+DETALLE19|El mandatario compartió fotos del presunto arsenal del régimen, eje de su argumento para justificar la acción militar
 FUENTE19|La Nacion
-NOTICIA20|De la postura en la cama a la higiene del sueño: qué recomiendan los expertos para descansar...
-DETALLE20|El médico Jorge Tartaglione explicó en LN+ las claves fundamentales para lograr un descanso reparador; detalló desde la ambientación del cuarto hasta las posturas corporales más saludables para evitar dolencias
+NOTICIA20|Cristina Kirchner condenó el ataque de Estados Unidos a Cuba y apuntó contra Trump
+DETALLE20|La expresidenta lamentó la situación en la que se encuentra la isla del Caribe; en situaciones previas se había mostrado cercana al gobierno de Miguel Díaz-Canel
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
