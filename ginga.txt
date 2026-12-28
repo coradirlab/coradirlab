@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|25.2 C - Nublado - Viento 43.9 km/h O
-ACTUALIZADO|2026-12-28 13:01:19
+ACTUALIZADO|2026-12-28 13:11:08
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Punta del Este, en fotos: el día de playa de Uma Thurman, molesta con los fotógrafos que la ...
-DETALLE1|La actriz de Hollywood volvió a ser vista en suelo esteño, donde arribó para pasar las fiestas; las imágenes de su almuerzo en un famoso parador
+NOTICIA1|Feli Colina: cantó en el subte, grabó en Abbey Road, pensó en dejar la música y se enamoró d...
+DETALLE1|Después de ganar un concurso que le permitió grabar su primer disco, la cantante oriunda de Salta experimentó un bajón que logró canalizar en su álbum más reciente, La otra mejilla
 FUENTE1|La Nacion
-NOTICIA2|La Fiscalía apeló la decisión de un juez de frenar el juicio oral contra el ex ministro bona...
-DETALLE2|El fiscal Alvaro Garganta dijo que la decisión del juez Masi solo contiene “afirmaciones dogmáticas”; al exfuncionario de Kicillof le imputaron una presunta maniobra para beneficiar a determinadas empresas a cambio de coimas
+NOTICIA2|Donald Trump publicó imágenes tras el ataque a Cuba: “Estas son algunas de las poderosas arm...
+DETALLE2|El mandatario compartió fotos del presunto arsenal del régimen, eje de su argumento para justificar la acción militar
 FUENTE2|La Nacion
-NOTICIA3|Entradas de River vs. Inter Miami, por un amistoso internacional con Lionel Messi: precios y...
-DETALLE3|El Millonario recibirá a las Garzas, con el mejor jugador de la historia entre sus filas y una enorme expectativa; la venta general de los tickets iniciará en los próximos días
+NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE3|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
 FUENTE3|La Nacion
-NOTICIA4|Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington
-DETALLE4|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA4|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
+DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE5|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
+NOTICIA5|El ataque de Estados Unidos a Cuba divide a la política argentina
+DETALLE5|Mientras los libertarios celebraron la ofensiva de Trump, Cristina Kirchner y el PJ denunciaron una violación del derecho internacional; escasos pronunciamientos de Pro y la UCR y silencio de la mayoría de los gobernadores
 FUENTE5|La Nacion
-NOTICIA6|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
-DETALLE6|Donald Trump dijo que Cuba servía de “base” para “potencias extranjeras”; advirtió que EE.UU. “podría ir hasta el final” respecto a ese país centroamericano
+NOTICIA6|Punta del Este, en fotos: el día de playa de Uma Thurman, molesta con los fotógrafos que la ...
+DETALLE6|La actriz de Hollywood volvió a ser vista en suelo esteño, donde arribó para pasar las fiestas; las imágenes de su almuerzo en un famoso parador
 FUENTE6|La Nacion
-NOTICIA7|Trump calificó de exitosa la operación militar en Cuba y no descartó nuevos ataques
-DETALLE7|El presidente de Estados Unidos aseguró que si el gobierno de la isla toma medidas de represalia se enfrentará a una “fuerza como nunca han visto”
+NOTICIA7|La Fiscalía apeló la decisión de un juez de frenar el juicio oral contra el ex ministro bona...
+DETALLE7|El fiscal Alvaro Garganta dijo que la decisión del juez Masi solo contiene “afirmaciones dogmáticas”; al exfuncionario de Kicillof le imputaron una presunta maniobra para beneficiar a determinadas empresas a cambio de coimas
 FUENTE7|La Nacion
-NOTICIA8|El ataque de Estados Unidos a Cuba divide a la política argentina
-DETALLE8|Mientras los libertarios celebraron la ofensiva de Trump, Cristina Kirchner y el PJ denunciaron una violación del derecho internacional; escasos pronunciamientos de Pro y la UCR y silencio de la mayoría de los gobernadores
+NOTICIA8|Entradas de River vs. Inter Miami, por un amistoso internacional con Lionel Messi: precios y...
+DETALLE8|El Millonario recibirá a las Garzas, con el mejor jugador de la historia entre sus filas y una enorme expectativa; la venta general de los tickets iniciará en los próximos días
 FUENTE8|La Nacion
-NOTICIA9|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
-DETALLE9|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA9|Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington
+DETALLE9|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE9|La Nacion
-NOTICIA10|Ataque de Estados Unidos a Cuba: qué pasa con los argentinos que viajan fuera del país
-DETALLE10|Las restricciones al espacio aéreo cubano obligaron a modificar vuelos en la región; qué dicen las aerolíneas y las agencias de viajes locales
+NOTICIA10|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
+DETALLE10|Donald Trump dijo que Cuba servía de “base” para “potencias extranjeras”; advirtió que EE.UU. “podría ir hasta el final” respecto a ese país centroamericano
 FUENTE10|La Nacion
-NOTICIA11|La IA gana terreno en la publicidad, pero crece el rechazo de los consumidores
-DETALLE11|Diferentes estudios apuntan que las personas prefieren contenido “hecho a mano y humano”
+NOTICIA11|Trump calificó de exitosa la operación militar en Cuba y no descartó nuevos ataques
+DETALLE11|El presidente de Estados Unidos aseguró que si el gobierno de la isla toma medidas de represalia se enfrentará a una “fuerza como nunca han visto”
 FUENTE11|La Nacion
-NOTICIA12|Chacho Coudet y su primera imagen como DT de Elche: pedido de intensidad con la presión de e...
-DETALLE12|Después de un breve y pobre paso por River, el argentino se sumó al club español con el objetivo de mantener la permanencia en primera división
+NOTICIA12|Ataque de Estados Unidos a Cuba: qué pasa con los argentinos que viajan fuera del país
+DETALLE12|Las restricciones al espacio aéreo cubano obligaron a modificar vuelos en la región; qué dicen las aerolíneas y las agencias de viajes locales
 FUENTE12|La Nacion
-NOTICIA13|Con comitiva reducida, Milei inicia hoy otro viaje exprés a Estados Unidos para apoyar a Tru...
-DETALLE13|El Presidente iniciará su vigésima primera visita a su par estadounidense; irá con Quirno para participar de la reunión del Escudo de las Américas y regresará el miércoles; calculan que costará unos US$300.000
+NOTICIA13|La IA gana terreno en la publicidad, pero crece el rechazo de los consumidores
+DETALLE13|Diferentes estudios apuntan que las personas prefieren contenido “hecho a mano y humano”
 FUENTE13|La Nacion
-NOTICIA14|La actualización del Uscis que entra en vigor el 19 de enero de 2027 y cambiará el trámite d...
-DETALLE14|El formulario N-400 cambia el 19 de enero de 2027: el Uscis pedirá cinco años de redes sociales y rechazará ediciones previas. Qué datos hay que declarar.
+NOTICIA14|Chacho Coudet y su primera imagen como DT de Elche: pedido de intensidad con la presión de e...
+DETALLE14|Después de un breve y pobre paso por River, el argentino se sumó al club español con el objetivo de mantener la permanencia en primera división
 FUENTE14|La Nacion
-NOTICIA15|OpenAI estaría planeando abrir locales para vender sus productos de inteligencia artificial
-DETALLE15|La noticia llega luego de relevar las búsquedas laborales que publicó la compañía
+NOTICIA15|Con comitiva reducida, Milei inicia hoy otro viaje exprés a Estados Unidos para apoyar a Tru...
+DETALLE15|El Presidente iniciará su vigésima primera visita a su par estadounidense; irá con Quirno para participar de la reunión del Escudo de las Américas y regresará el miércoles; calculan que costará unos US$300.000
 FUENTE15|La Nacion
-NOTICIA16|Daniel López Rosetti explicó en detalle por qué llegamos tan cansados a fin de año y cómo po...
-DETALLE16|El especialista en estrés visitó los estudios de LN+, donde explicó las causas del agotamiento y cómo impacta en la vida cotidiana; “Vivimos a una velocidad digital a la que nuestro cerebro no está acostumbrado”, enfatizó
+NOTICIA16|La actualización del Uscis que entra en vigor el 19 de enero de 2027 y cambiará el trámite d...
+DETALLE16|El formulario N-400 cambia el 19 de enero de 2027: el Uscis pedirá cinco años de redes sociales y rechazará ediciones previas. Qué datos hay que declarar.
 FUENTE16|La Nacion
-NOTICIA17|Un analista internacional explicó en detalle el ataque militar de Estados Unidos contra Cuba...
-DETALLE17|Andrés Repetto analizó en LN+ los objetivos de la ofensiva y las advertencias de Donald Trump; por qué considera que una nueva operación dependerá de la respuesta de La Habana
+NOTICIA17|OpenAI estaría planeando abrir locales para vender sus productos de inteligencia artificial
+DETALLE17|La noticia llega luego de relevar las búsquedas laborales que publicó la compañía
 FUENTE17|La Nacion
-NOTICIA18|Daniel López Rosetti y su reflexión sobre la resiliencia: qué significa realmente y por qué ...
-DETALLE18|El médico explicó en LN+ por qué superar el dolor implica salir fortalecido; relató la muerte de su padre en Sevilla y la tuberculosis que sufrió meses después
+NOTICIA18|Daniel López Rosetti explicó en detalle por qué llegamos tan cansados a fin de año y cómo po...
+DETALLE18|El especialista en estrés visitó los estudios de LN+, donde explicó las causas del agotamiento y cómo impacta en la vida cotidiana; “Vivimos a una velocidad digital a la que nuestro cerebro no está acostumbrado”, enfatizó
 FUENTE18|La Nacion
-NOTICIA19|Falta de sueño: por qué la siesta no alcanza para recuperar el descanso perdido, según un ne...
-DETALLE19|En diálogo con LA NACION, Pablo Ferrero, especialista en medicina del sueño, detalló los aspectos clave para optimizar el reposo, desde la elección del equipamiento hasta los hábitos nocturnos necesarios
+NOTICIA19|Un analista internacional explicó en detalle el ataque militar de Estados Unidos contra Cuba...
+DETALLE19|Andrés Repetto analizó en LN+ los objetivos de la ofensiva y las advertencias de Donald Trump; por qué considera que una nueva operación dependerá de la respuesta de La Habana
 FUENTE19|La Nacion
-NOTICIA20|Venden 80 departamentos en menos de tres semanas en una de las zonas que más crece de Punta ...
-DETALLE20|El corredor que conecta la playa Brava con La Barra concentra nuevos desarrollos en altura e inversiones millonarias
+NOTICIA20|Daniel López Rosetti y su reflexión sobre la resiliencia: qué significa realmente y por qué ...
+DETALLE20|El médico explicó en LN+ por qué superar el dolor implica salir fortalecido; relató la muerte de su padre en Sevilla y la tuberculosis que sufrió meses después
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
