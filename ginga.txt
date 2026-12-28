@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.6 C - Mayormente despejado - Viento 41.6 km/h O
-ACTUALIZADO|2026-12-28 03:35:19
+CLIMA|17.1 C - Parcialmente nublado - Viento 41.9 km/h O
+ACTUALIZADO|2026-12-28 04:01:21
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Las leyes para frenar al ICE y favorecer a los inmigrantes que impulsa California para aplic...
+DETALLE1|Qué leyes de California contra el ICE entran en vigor en 2027: arrestos cerca de tribunales, vehículos de alquiler, guantes eléctricos y detención privada.
 FUENTE1|La Nacion
-NOTICIA2|Una serie de explosiones provocaron incendios y destrozos en el sur de Beirut: Israel niega ...
-DETALLE2|Se tartó de tres detonaciones que habrían sido producidas por un desperfecto en una fábrica de zapatos
+NOTICIA2|Salta: una mujer desconectó el respirador de su padre internado en estado crítico y quedó de...
+DETALLE2|El hecho ocurrió en el Hospital Papa Francisco, ubicado al sudeste de la capital salteña
 FUENTE2|La Nacion
-NOTICIA3|Prevén fuertes multas: empiezan este lunes los controles con drones en rutas bonaerenses a l...
-DETALLE3|Una falta muy grave puede costar $2,8 millones, equivalente a unos diez y hasta 15 días de alojamiento para una familia tipo en un departamento frente al mar
+NOTICIA3|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
+DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Se complica la situación en las provincias del Litoral con las inundaciones que no dan tregua
-DETALLE4|En Paso de la Patria, la crecida del Paraná afecta a casi el 80% de la localidad y más de 400 familias se fueron por sus propios medios; Karina Milei visitó la zona con una comitiva de ministros
+NOTICIA4|Una serie de explosiones provocaron incendios y destrozos en el sur de Beirut: Israel niega ...
+DETALLE4|Se tartó de tres detonaciones que habrían sido producidas por un desperfecto en una fábrica de zapatos
 FUENTE4|La Nacion
-NOTICIA5|Diego Santilli dijo que el modelo de Kicillof “es más parecido a Cuba”: “Si esa es la oferta...
-DETALLE5|El jefe de gabinete confirmó que si Milei se lo pide será candidato a gobernador; analizó el rol de Patricia Bullrich y la entrevista del Presidente con Rosemblat
+NOTICIA5|Prevén fuertes multas: empiezan este lunes los controles con drones en rutas bonaerenses a l...
+DETALLE5|Una falta muy grave puede costar $2,8 millones, equivalente a unos diez y hasta 15 días de alojamiento para una familia tipo en un departamento frente al mar
 FUENTE5|La Nacion
-NOTICIA6|Milei dijo que apoyar la liberación de Cuba es una “obligación moral” y viaja a EE.UU. para ...
-DETALLE6|Fuentes de la Casa Rosada y la Cancillería confirmaron los preparativos para participar el lunes en una cumbre con el republicano, en medio de la creciente tensión con el régimen comunista
+NOTICIA6|Se complica la situación en las provincias del Litoral con las inundaciones que no dan tregua
+DETALLE6|En Paso de la Patria, la crecida del Paraná afecta a casi el 80% de la localidad y más de 400 familias se fueron por sus propios medios; Karina Milei visitó la zona con una comitiva de ministros
 FUENTE6|La Nacion
-NOTICIA7|Vivió 20 años en Buenos Aires, se recibió en la UBA, en pandemia quedó varada en China y cam...
-DETALLE7|Feiyin Chen llegó desde Shanghái a los siete años, construyó su vida en la Argentina pero las cosas se complicaron y cambió de profesión
+NOTICIA7|Diego Santilli dijo que el modelo de Kicillof “es más parecido a Cuba”: “Si esa es la oferta...
+DETALLE7|El jefe de gabinete confirmó que si Milei se lo pide será candidato a gobernador; analizó el rol de Patricia Bullrich y la entrevista del Presidente con Rosemblat
 FUENTE7|La Nacion
-NOTICIA8|El gran amor de su vida. Cate Blanchett posa junto a su marido y deja atrás los rumores de s...
-DETALLE8|La famosa actriz y el dramaturgo australiano,Andrew Upton, están juntos hace treinta años
+NOTICIA8|Milei dijo que apoyar la liberación de Cuba es una “obligación moral” y viaja a EE.UU. para ...
+DETALLE8|Fuentes de la Casa Rosada y la Cancillería confirmaron los preparativos para participar el lunes en una cumbre con el republicano, en medio de la creciente tensión con el régimen comunista
 FUENTE8|La Nacion
-NOTICIA9|Un ejercicio de cinco minutos para recuperar la calma cuando aparece la ansiedad, según una ...
-DETALLE9|La terapeuta Marcela Pedraza compartió un video en el que explica cómo respirar y conectar con el cuerpo y las emociones para calmarse
+NOTICIA9|Vivió 20 años en Buenos Aires, se recibió en la UBA, en pandemia quedó varada en China y cam...
+DETALLE9|Feiyin Chen llegó desde Shanghái a los siete años, construyó su vida en la Argentina pero las cosas se complicaron y cambió de profesión
 FUENTE9|La Nacion
-NOTICIA10|Las vacas “Fórmula 1″ de Irlanda: muy longevas y con el secreto de la manteca color oro
-DETALLE10|Una cooperativa irlandesa desarrolló un programa de selección genética que permitió reducir la incidencia de tuberculosis en los rodeos, mejorar la fertilidad y longevidad de las vacas y aumentar la calidad de la leche
+NOTICIA10|El gran amor de su vida. Cate Blanchett posa junto a su marido y deja atrás los rumores de s...
+DETALLE10|La famosa actriz y el dramaturgo australiano,Andrew Upton, están juntos hace treinta años
 FUENTE10|La Nacion
-NOTICIA11|Mariano Recalde propuso que el subte de la ciudad de Buenos Aires sea gratis
-DETALLE11|El senador nacional y presidente del Partido Justicialista en la Ciudad apuntó contra la gestión macrista; “Buenos Aires tiene que dejar de ser tan cara para los porteños”, afirmó; la respuesta de Jorge Macri
+NOTICIA11|Un ejercicio de cinco minutos para recuperar la calma cuando aparece la ansiedad, según una ...
+DETALLE11|La terapeuta Marcela Pedraza compartió un video en el que explica cómo respirar y conectar con el cuerpo y las emociones para calmarse
 FUENTE11|La Nacion
-NOTICIA12|Eisenkot ordenó crear un equipo interministerial contra la violencia tras los disturbios en ...
-DETALLE12|El primer ministro israelí dispuso que el grupo de trabajo quede bajo la dirección del viceprimer ministro Yoram Cohen, según un comunicado de su oficina difundido el domingo por la noche, después de una reunión del Consejo de Seguridad Nacional
-FUENTE12|Infobae Mundo
-NOTICIA13|José, 27 años, dejó Málaga para mudarse a la cordillera Cantábrica con nueve gatos y una cab...
-DETALLE13|El joven se instaló junto con su pareja en una aldea de Asturias, donde comenzó una nueva vida rodeado de animales y lejos de la ciudad.Después de vivir en una cabaña sin luz ni agua corriente, encontraron una casa con dos fincas por 30.000 euros y buscan avanzar hacia el autoabastecimiento.
-FUENTE13|Clarin
-NOTICIA14|Se divorció de Jeff Bezos, heredó una fortuna del matrimonio y ahora dona 1.000 millones de ...
-DETALLE14|MacKenzie Scott hace la mayor donación de su vida conocida públicamente: quiénes recibirán los 1.000 millones de dólares.
-FUENTE14|Clarin
-NOTICIA15|"Ya tengo esto resuelto": las cuatro palabras que una psicóloga formada en Harvard recomiend...
-DETALLE15|La especialista recomienda establecer límites durante las reuniones familiares sin provocar discusiones innecesarias.Una frase breve puede ayudar a responder los comentarios incómodos.
+NOTICIA12|Las vacas “Fórmula 1″ de Irlanda: muy longevas y con el secreto de la manteca color oro
+DETALLE12|Una cooperativa irlandesa desarrolló un programa de selección genética que permitió reducir la incidencia de tuberculosis en los rodeos, mejorar la fertilidad y longevidad de las vacas y aumentar la calidad de la leche
+FUENTE12|La Nacion
+NOTICIA13|Mariano Recalde propuso que el subte de la ciudad de Buenos Aires sea gratis
+DETALLE13|El senador nacional y presidente del Partido Justicialista en la Ciudad apuntó contra la gestión macrista; “Buenos Aires tiene que dejar de ser tan cara para los porteños”, afirmó; la respuesta de Jorge Macri
+FUENTE13|La Nacion
+NOTICIA14|Eisenkot ordenó crear un equipo interministerial contra la violencia tras los disturbios en ...
+DETALLE14|El primer ministro israelí dispuso que el grupo de trabajo quede bajo la dirección del viceprimer ministro Yoram Cohen, según un comunicado de su oficina difundido el domingo por la noche, después de una reunión del Consejo de Seguridad Nacional
+FUENTE14|Infobae Mundo
+NOTICIA15|José, 27 años, dejó Málaga para mudarse a la cordillera Cantábrica con nueve gatos y una cab...
+DETALLE15|El joven se instaló junto con su pareja en una aldea de Asturias, donde comenzó una nueva vida rodeado de animales y lejos de la ciudad.Después de vivir en una cabaña sin luz ni agua corriente, encontraron una casa con dos fincas por 30.000 euros y buscan avanzar hacia el autoabastecimiento.
 FUENTE15|Clarin
-NOTICIA16|Asesinaron de una puñalada a un futbolista de 20 años en Salta y prendieron fuego un auto en...
-DETALLE16|La víctima murió cuando era trasladada al hospital.Familiares y amigos realizaron una marcha pidiendo justicia.Por el crimen detuvieron a un joven de 21 años.
+NOTICIA16|Se divorció de Jeff Bezos, heredó una fortuna del matrimonio y ahora dona 1.000 millones de ...
+DETALLE16|MacKenzie Scott hace la mayor donación de su vida conocida públicamente: quiénes recibirán los 1.000 millones de dólares.
 FUENTE16|Clarin
-NOTICIA17|Noticias del DHS: la tabla del Uscis para pedir el Ajuste de Estatus y la green card en dici...
-DETALLE17|Ajuste de estatus en diciembre de 2026: el Uscis fija la tabla de fechas de presentación para familiares y empleo. Estas son las categorías que avanzaron.
-FUENTE17|La Nacion
-NOTICIA18|Tiene 108 años, vive sola, conduce y hace ejercicio todos los días: "No sé por qué vivo tant...
-DETALLE18|Susan Young Browne vive en Estados Unidos, realiza actividad física todos los días y mantiene una intensa vida social. Los hábitos que le permiten conservar su independencia.
+NOTICIA17|"Ya tengo esto resuelto": las cuatro palabras que una psicóloga formada en Harvard recomiend...
+DETALLE17|La especialista recomienda establecer límites durante las reuniones familiares sin provocar discusiones innecesarias.Una frase breve puede ayudar a responder los comentarios incómodos.
+FUENTE17|Clarin
+NOTICIA18|Asesinaron de una puñalada a un futbolista de 20 años en Salta y prendieron fuego un auto en...
+DETALLE18|La víctima murió cuando era trasladada al hospital.Familiares y amigos realizaron una marcha pidiendo justicia.Por el crimen detuvieron a un joven de 21 años.
 FUENTE18|Clarin
-NOTICIA19|Daniel López Rosetti explicó cómo bajar el estrés después de una jornada intensa de trabajo
-DETALLE19|El especialista visitó los estudios de LN+, donde explicó las causas del cansancio de fin de año y cómo impacta en la vida cotidiana; “Vivimos a una velocidad digital a la que nuestro cerebro no está acostumbrado”, enfatizó
+NOTICIA19|Noticias del DHS: la tabla del Uscis para pedir el Ajuste de Estatus y la green card en dici...
+DETALLE19|Ajuste de estatus en diciembre de 2026: el Uscis fija la tabla de fechas de presentación para familiares y empleo. Estas son las categorías que avanzaron.
 FUENTE19|La Nacion
-NOTICIA20|Daniel López Rosetti diferencia la resiliencia de lo que implica cerrar una herida: “No es c...
-DETALLE20|El médico explicó en LN+ por qué superar el dolor implica salir fortalecido; relató la muerte de su padre en Sevilla y la tuberculosis que sufrió meses después
-FUENTE20|La Nacion
+NOTICIA20|Tiene 108 años, vive sola, conduce y hace ejercicio todos los días: "No sé por qué vivo tant...
+DETALLE20|Susan Young Browne vive en Estados Unidos, realiza actividad física todos los días y mantiene una intensa vida social. Los hábitos que le permiten conservar su independencia.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
