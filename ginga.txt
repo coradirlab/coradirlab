@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|25.1 C - Nublado - Viento 45.2 km/h O
-ACTUALIZADO|2026-12-28 14:01:24
+CLIMA|24.9 C - Mayormente despejado - Viento 44.2 km/h O
+ACTUALIZADO|2026-12-28 14:46:48
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Llega un brusco cambio de tiempo antes de Año Nuevo: alerta por inestabilidad, tormentas sev...
-DETALLE1|El avance de un frente frío modificará las condiciones durante los últimos días de diciembre; qué regiones recibirán las lluvias más abundantes y cómo estará el tiempo para el brindis
+NOTICIA1|Buscan a un joven que cayó al río Luján durante una fiesta en un yate
+DETALLE1|Facundo Herrera desapareció cuando navegaba junto a otras personas en una embarcación entre San Fernando y Tigre; Prefectura Naval desplegó un operativo con buzos y medios fluviales para encontrarlo
 FUENTE1|La Nacion
-NOTICIA2|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
-DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|Euforia en el barrio de la Pequeña Habana de Miami tras el ataque de EE.UU.
+DETALLE2|Los exiliados cubanos en Florida llevan mucho tiempo reclamando el derrocamiento del régimen comunista en Cuba
 FUENTE2|La Nacion
-NOTICIA3|La tormenta que atraviesa EE.UU. con una bomba ciclónica, nieve y temperatura inusual
-DETALLE3|Una bomba ciclónica atraviesa EE.UU. con nieve y temperaturas inusuales. Más de 60 millones de personas están bajo alerta por inundaciones en varias regiones
+NOTICIA3|Vacían la Fontana de Trevi y rescatan toneladas de monedas: a qué se destinan los millones e...
+DETALLE3|Quienes están en busca del amor suelen pedir encontrar uno; quienes ya lo tienen, piden volver a la ciudad italiana
 FUENTE3|La Nacion
-NOTICIA4|Plazo fijo: cuál es la tasa de interés banco por banco este lunes 28 de diciembre
-DETALLE4|El Banco Central de la República Argentina (BCRA) les permite a los ahorristas conocer el rendimiento de estos instrumentos de inversión en pesos con una tabla comparativa de tasas
+NOTICIA4|Quién es “La Toretto”: Felicitas Alvite, la influencer que atropelló y mató a un motociclista
+DETALLE4|La joven de 23 años alardeaba en las redes sociales que manejaba a alta velocidad; el 12 de abril de 2024 pasó un semáforo en rojo y embistió a Walter Rubén Armand; fue condenada a 10 años de prisión
 FUENTE4|La Nacion
-NOTICIA5|Real hoy: a cuánto cotiza la moneda brasilera oficial y el precio del blue este lunes 28 de ...
-DETALLE5|Los movimientos de la divisa brasilera sirven para el cálculo de alojamiento, traslados y gastos diarios para los argentinos que vacacionan en Brasil
+NOTICIA5|Recopa Sudamericana: cuándo es el partido entre Boca y Palmeiras
+DETALLE5|El xeneize, campeón de la Copa Sudamericana, y el Verdão, ganador de la Libertadores, se enfrentarán en 2027 con la ilusión de levantar un nuevo trofeo internacional
 FUENTE5|La Nacion
-NOTICIA6|Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington
-DETALLE6|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA6|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
+DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|Por qué Estados Unidos atacó Cuba y qué podría pasar ahora
-DETALLE7|Donald Trump anunció que el objetivo era el “programa ofensivo de drones y misiles” de la isla, aunque no está claro si el régimen comunista tiene esas capacidades
+NOTICIA7|Nubia apuesta al gaming y a la inteligencia artificial para consolidarse en Argentina y el m...
+DETALLE7|La compañía china tiene a nuestro país como uno de sus mercados más importantes a nivel mundial; en la Argentina quiere disputarle el tercer puesto en ventas a Xiaomi
 FUENTE7|La Nacion
-NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE8|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación
+NOTICIA8|Llega un brusco cambio de tiempo antes de Año Nuevo: alerta por inestabilidad, tormentas sev...
+DETALLE8|El avance de un frente frío modificará las condiciones durante los últimos días de diciembre; qué regiones recibirán las lluvias más abundantes y cómo estará el tiempo para el brindis
 FUENTE8|La Nacion
-NOTICIA9|“Graves daños”: fuerte caída de la soja en Chicago tras una advertencia de Trump sobre el co...
-DETALLE9|La oleaginosa perdía US$8,18 por tonelada cerca del mediodía; el presidente estadounidense cuestionó una ley que, según afirmó, frustraría un aumento de las compras agrícolas del gigante asiático
+NOTICIA9|Condenaron a diez años de cárcel a Felicitas Alvite, “La Toretto” de La Plata, por la muerte...
+DETALLE9|La sentencia fue dada a conocer por el Tribunal Oral en lo Criminal platense N° 2; la víctima, Walter Rubén Armand, tenía 36 años
 FUENTE9|La Nacion
-NOTICIA10|El futuro de Franco Mastantuono: sin continuidad en Fiorentina, aparece el posible regreso a...
-DETALLE10|El director deportivo italiano se refirió al momento del volante argentino
+NOTICIA10|Chau troqueles en farmacias: estos son los cambios aplicará PAMI para el retiro de medicamen...
+DETALLE10|Se busca la utilización de medios digitales para registrar cada solicitud, en lugar del clásico troquel; este método convivirá con el anterior
 FUENTE10|La Nacion
-NOTICIA11|Ni WhatsApp ni Telegram en Cuba: la aplicación que permite enviar mensajes sin internet
-DETALLE11|La herramienta combina la comunicación local mediante Bluetooth con una conexión basada en internet cuando esta vuelve a estar disponible, lo que permite ampliar las posibilidades de contacto a distancia
-FUENTE11|Infobae Mundo
-NOTICIA12|Villa Vals, la casa escondida dentro de los Alpes suizos a la que se llega por debajo de la ...
-DETALLE12|
-FUENTE12|Infobae Mundo
-NOTICIA13|El ataque de Estados Unidos a Cuba divide a la política argentina
-DETALLE13|Mientras los libertarios celebraron la ofensiva de Trump, Cristina Kirchner y el PJ denunciaron una violación del derecho internacional; escasos pronunciamientos de Pro y la UCR y silencio de la mayoría de los gobernadores
+NOTICIA11|Palmeiras, el rival de Boca en la Recopa: un refuerzo millonario y la nacionalización del Fl...
+DETALLE11|El poderoso equipo brasileño, vigente campeón de la Copa Libertadores, pretende seguir pisando fuerte en 2027
+FUENTE11|La Nacion
+NOTICIA12|Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington
+DETALLE12|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+FUENTE12|La Nacion
+NOTICIA13|Yoshan Valois, el delantero de Lanús que fue campeón de un torneo barrial en Colombia y casi...
+DETALLE13|El episodio ocurrió a pocos días del inicio de la pretemporada; la explicación del club y las dudas sobre su futuro
 FUENTE13|La Nacion
-NOTICIA14|Oscar Martínez apuntó contra el "feminismo militante" y aseguró que "se pasaron varios pueblos"
-DETALLE14|El actor defendió la igualdad entre hombres y mujeres.Pero criticó los "extremos y excesos" de algunos sectores.
-FUENTE14|Clarin
-NOTICIA15|Feli Colina: cantó en el subte, grabó en Abbey Road, pensó en dejar la música y se enamoró d...
-DETALLE15|Después de ganar un concurso que le permitió grabar su primer disco, la cantante oriunda de Salta experimentó un bajón que logró canalizar en su álbum más reciente, La otra mejilla
+NOTICIA14|El ataque de Estados Unidos a Cuba divide a la política argentina
+DETALLE14|Mientras los libertarios celebraron la ofensiva de Trump, Cristina Kirchner y el PJ denunciaron una violación del derecho internacional; escasos pronunciamientos de Pro y la UCR y silencio de la mayoría de los gobernadores
+FUENTE14|La Nacion
+NOTICIA15|“El avión de combate más letal”: cómo son los F-35, los cazas estadounidenses que protagoniz...
+DETALLE15|El F-35 Lightning II posee tecnología de quinta generación que le otorga innumerables ventajas para las operaciones bélicas; su fabricación constituyó, además, el programa de armamentos más costoso de los Estados Unidos
 FUENTE15|La Nacion
-NOTICIA16|Donald Trump publicó imágenes tras el ataque a Cuba: “Estas son algunas de las poderosas arm...
-DETALLE16|El mandatario compartió fotos del presunto arsenal del régimen, eje de su argumento para justificar la acción militar
+NOTICIA16|Dónde comer el 25 de diciembre y el 1 de enero: doce restaurantes abiertos en Buenos Aires l...
+DETALLE16|Desde cocina de mar y bodegones porteños hasta especialidades vietnamitas, pizzas napolitanas y coctelería en terrazas; qué ofrecen, sus horarios y direcciones
 FUENTE16|La Nacion
-NOTICIA17|La pobreza entre los menores de 17 años saltó al 31% en la Ciudad de Buenos Aires
-DETALLE17|Son 178.000 en ese grupo de edad. Un año atrás, el porcentaje era de 26,6%.Son datos del Instituto de Estadística y Censos porteño.
-FUENTE17|Clarin
-NOTICIA18|El emotivo homenaje a Gaspi en el día en que hubiera cumplido 24 años: los mensajes de su fa...
-DETALLE18|La publicación reunió imágenes inéditas de distintas etapas de su vida y anécdotas de quienes compartieron momentos con él.Además, su mamá le dedicó unas sentidas palabras en redes sociales que conmovieron a sus seguidores.
-FUENTE18|Clarin
-NOTICIA19|Elon Musk y SpaceX regalaron 2.800 millones de dólares en acciones entre 9,2 millones de niñ...
-DETALLE19|Musk y SpaceX repartieron US$ 2.800 millones en acciones a 9,2 millones de niños de Estados Unidos, depositadas en las "Cuentas Trump".
-FUENTE19|Clarin
-NOTICIA20|Punta del Este, en fotos: el día de playa de Uma Thurman, molesta con los fotógrafos que la ...
-DETALLE20|La actriz de Hollywood volvió a ser vista en suelo esteño, donde arribó para pasar las fiestas; las imágenes de su almuerzo en un famoso parador
+NOTICIA17|El índice de confianza en el Gobierno de la Universidad Di Tella cayó un 4,7% en diciembre
+DETALLE17|El informe indicó que el número cayó un 21,3% en términos interanuales; mejoraron variables como las personas que creen que la situación económica mejorará dentro de un año
+FUENTE17|La Nacion
+NOTICIA18|Paritaria de servicio doméstico: cuánto cobran en enero de 2027
+DETALLE18|Los trabajadores del sector mantienen los valores del último mes, a la espera de una nueva negociación
+FUENTE18|La Nacion
+NOTICIA19|Por qué Estados Unidos atacó Cuba y qué podría pasar ahora
+DETALLE19|Donald Trump anunció que el objetivo era el “programa ofensivo de drones y misiles” de la isla, aunque no está claro si el régimen comunista tiene esas capacidades
+FUENTE19|La Nacion
+NOTICIA20|Qué hacer después de un siniestro vial: la nueva guía oficial y los teléfonos útiles
+DETALLE20|El Ministerio de Justicia lanzó un instructivo con el paso a paso para atender una emergencia
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
