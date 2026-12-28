@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24.3 C - Despejado - Viento 48.6 km/h O
-ACTUALIZADO|2026-12-28 17:05:15
+CLIMA|24.6 C - Despejado - Viento 49.6 km/h O
+ACTUALIZADO|2026-12-28 17:45:09
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
-DETALLE1|Donald Trump dijo que Cuba servía de “base” para “potencias extranjeras”; advirtió que EE.UU. “podría ir hasta el final” respecto a ese país centroamericano
+NOTICIA1|Semillas. El Gobierno reorganizó las oficinas de un organismo clave para el campo en todo el...
+DETALLE1|El Instituto Nacional de Semillas (Inase) estableció una organización con nueve oficinas regionales, ocho locales y diez anexas; buscan potenciar la fiscalización y el control de la comercialización de semillas
 FUENTE1|La Nacion
-NOTICIA2|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
-DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería
+DETALLE2|En Caleta Olivia, Santa Cruz, una familia logró adaptar el cultivo de azafrán a las condiciones climáticas de la región; en tres años pasó de 40 a 900 flores
 FUENTE2|La Nacion
-NOTICIA3|El gasto que fue una pesadilla para todos los gobiernos puede darle un alivio a Milei en el ...
-DETALLE3|El salto del precio del gas importado elevó el gasto por encima de lo que esperaba la Secretaría de Energía; para 2027 se proyecta una baja a 0,36% del PBI, por el fin de contratos eléctricos y un gas más barato
+NOTICIA3|Trump calificó de exitosa la operación militar en Cuba y no descartó nuevos ataques
+DETALLE3|El presidente de Estados Unidos afirmó el lunes que el gobierno de la isla estaba desarrollando armas “increíblemente sofisticadas”
 FUENTE3|La Nacion
-NOTICIA4|¿Logró EE.UU. sus objetivos? Los cuatro grandes interrogantes que quedaron abiertos tras el ...
-DETALLE4|El ataque de Washington abrió un escenario de incertidumbre sobre el futuro del gobierno cubano, la posible respuesta de La Habana y los riesgos de una escalada con consecuencias para toda la región.
+NOTICIA4|Cómo cocinar pulpo para que quede tierno y no gomoso: los secretos de seis chefs
+DETALLE4|Los cocineros explican cómo elegirlo, por qué conviene congelarlo, cuáles son los tiempos de cocción y qué fundamento tienen las técnicas tradicionales para ablandarlo; además, revelan cómo lo sirven en sus restaurantes
 FUENTE4|La Nacion
-NOTICIA5|Robos de autos en vacaciones: cómo protegerlo ante las nuevas modalidades delictivas
-DETALLE5|El aumento de los desplazamientos y las salidas durante el verano obliga a prestar atención a la seguridad del vehículo; cuáles son las precauciones que conviene adoptar para reducir el riesgo de robos durante las vacaciones
+NOTICIA5|Proverbio chino: “Una conversación única con un sabio vale tanto como un mes estudiando libros”
+DETALLE5|El dicho milenario contrapone la acumulación de datos en textos frente a la profundidad del diálogo humano; la experiencia personal funciona como un filtro para el aprendizaje
 FUENTE5|La Nacion
-NOTICIA6|Donald Trump y Emmanuel Macron se cruzaron en redes sociales tras el ataque de Estados Unido...
-DETALLE6|El mandatario estadounidense le reprochó a su par que opinara sobre un tema que le es ajeno y le pidió que se centre en la “Revolución Francesa” que ocurre en su país; Macron había instado a Washington a dar “muestras de moderación” tras la ofensiva
+NOTICIA6|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
+DETALLE6|Donald Trump dijo que Cuba servía de “base” para “potencias extranjeras”; advirtió que EE.UU. “podría ir hasta el final” respecto a ese país centroamericano
 FUENTE6|La Nacion
-NOTICIA7|“El avión de combate más letal”: cómo son los F-35, los cazas estadounidenses que protagoniz...
-DETALLE7|El F-35 Lightning II posee tecnología de quinta generación que le otorga innumerables ventajas para las operaciones bélicas; su fabricación constituyó, además, el programa de armamentos más costoso de los Estados Unidos
+NOTICIA7|El PJ cierra el año sin candidato definido, sin las PASO para decidirlo y con una carrera bo...
+DETALLE7|Sin las primarias nacionales, el justicialismo deberá evaluar otra alternativa para elegir a su postulante a presidente; se acumulan aspirantes para el relevo de Kicillof, que hoy se reunió con intendentes en medio del empantanamiento de las reelecciones indefinidas
 FUENTE7|La Nacion
-NOTICIA8|El contrato de Mauro Zárate con Lazio, a revisión por la agencia italiana de impuestos
-DETALLE8|
+NOTICIA8|“Graves daños”: fuerte caída de la soja en Chicago tras una advertencia de Trump sobre el co...
+DETALLE8|La oleaginosa perdió US$8,17 por tonelada; el presidente estadounidense cuestionó una ley que, según afirmó, frustraría un aumento de las compras agrícolas del gigante asiático
 FUENTE8|La Nacion
-NOTICIA9|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE9|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación; qué pasó con el MEP y el CCL
+NOTICIA9|Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington
+DETALLE9|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE9|La Nacion
-NOTICIA10|Putin reconoció que el misil que sobrevoló Finlandia era ruso, pero lo atributó a un “fallo ...
-DETALLE10|El proyectil, un misil de crucero Kh-101, fue derribado por la fuerza aérea finlandesa el 23 de diciembre
+NOTICIA10|Del Palacio Libertad al Museo Histórico Nacional: el balance de Cultura optimista que hace l...
+DETALLE10|El Centro Cultural Borges superó la marca del año pasado y el Bellas Artes fue el museo más visitado; además, presentaron el proyecto de las Colecciones Nacionales de Arte, mientras sigue pendiente la puesta en valor y reapertura del Palais de Glace
 FUENTE10|La Nacion
-NOTICIA11|Las ventas en supermercados subieron por primera vez desde mayo, pero cerrarían el año en rojo
-DETALLE11|Tuvieron una leve alza de 0,6% respecto del mes previo, pero retrocedieron 2,2% interanual; los autoservicios mayoristas también tuvieron una contracción, mientras que los shoppings mostraron un avance
+NOTICIA11|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE11|La divisa oficial operó a $1655 en el Banco Nación, mientras que el dólar blue se ubicó en los $1720 para la misma operación; qué pasó con el MEP y el CCL
 FUENTE11|La Nacion
-NOTICIA12|Nuevo revés judicial para Grabois en la causa por la toma del Instituto Juan Domingo Perón
-DETALLE12|La Cámara Federal rechazó medidas de prueba que propuso el diputado, que había sido detenido en la protesta, en junio de 2025
+NOTICIA12|Flavio Mendoza paseó a su hijo en un cuatriciclo sin casco, lo grabó y recibió una lluvia de...
+DETALLE12|El productor compartió en las redes sociales un video de un paseo por las dunas; se pudo ver cómo Dionisio viajaba en la parte delantera del vehículo sin ningún tipo de protección
 FUENTE12|La Nacion
-NOTICIA13|Herencias y sucesiones: cómo planificar el patrimonio familiar sin conflictos
-DETALLE13|Con hijos, solo se puede disponer libremente de un tercio de los bienes; cómo funcionan el testamento, la donación en vida y el usufructo, y cuáles son los errores más comunes al planificar una herencia
+NOTICIA13|¿Logró EE.UU. sus objetivos? Los cuatro grandes interrogantes que quedaron abiertos tras el ...
+DETALLE13|El ataque de Washington abrió un escenario de incertidumbre sobre el futuro del gobierno cubano, la posible respuesta de La Habana y los riesgos de una escalada con consecuencias para toda la región
 FUENTE13|La Nacion
-NOTICIA14|Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington
-DETALLE14|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA14|La fiscalía pidió indagar a Piccirillo, al exnovio de Wanda Nara y a otros 77 acusados por l...
+DETALLE14|Así lo solicitó el fiscal Franco Picardi al juez Lijo en un escrito con más de 500 páginas de evidencias
 FUENTE14|La Nacion
-NOTICIA15|El futuro de Franco Mastantuono: sin continuidad en Fiorentina, aparece el posible regreso a...
-DETALLE15|El director deportivo italiano se refirió al momento del volante argentino
+NOTICIA15|El Gobierno sostiene a Auguadra al frente de la SIDE pese a las revelaciones sobre su víncul...
+DETALLE15|No se prevén cambios en la cúpula del organismo de inteligencia, según informaron fuentes oficiales; Milei había dicho que se iba a revisar si hubo alguna irregularidad
 FUENTE15|La Nacion
-NOTICIA16|Quién es Marco Rubio, el hombre detrás de la cruzada de Trump contra el régimen cubano
-DETALLE16|Hijo de inmigrantes, el exrival del presidente estadounidense ganó influencia hasta convertirse en el primer latino en ocupar la secretaría de Estado; ahora está a cargo del diálogo con La Habana
+NOTICIA16|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
+DETALLE16|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE16|La Nacion
-NOTICIA17|Guido Kaczka habló sobre el trasplante de riñón de Jimena Barón: “Estoy completamente impres...
-DETALLE17|El conductor, que trabajó este año con la actriz y cantante en Este es mi sueño, se mostró sorprendido por la noticia y reveló que nunca imaginó que la jurado estaba atravesando un problema de salud
+NOTICIA17|Tony Popovic presentó su renuncia como entrenador de la selección de Australia
+DETALLE17|Fue jugador y luego dirigió a los Socceroos en el Mundial 2026
 FUENTE17|La Nacion
-NOTICIA18|Flavio Mendoza paseó a su hijo en un cuatriciclo sin casco, lo grabó y recibió una lluvia de...
-DETALLE18|El productor compartió en las redes sociales un video de un paseo por las dunas; se pudo ver cómo Dionisio viajaba en la parte delantera del vehículo sin ningún tipo de protección
+NOTICIA18|Alé de Basseville, después del coma: “Comprendí que esa situación pudo poner fin a mi existe...
+DETALLE18|Referente de la movida de los 90 en Punta del Este, se instaló en París; su esposa, su hijo y los recuerdos de aquellos años locos; “No me gustan los nuevos ricos”, asegura
 FUENTE18|La Nacion
-NOTICIA19|Jóvenes argentinos en Houston: el programa empresarial que premia a sus talentos con un viaj...
-DETALLE19|En el marco de la tercera edición del Global Immersion Program que organiza PAE, CGC y Honeywell, diez talentos argentinos recorrieron empresas líderes, universidades y centros de innovación
+NOTICIA19|Desde 2027: comienza el cronograma de baja de las retenciones agrícolas y piden acelerar el ...
+DETALLE19|El mes próximo entrarán en vigor las reducciones escalonadas para la soja, el maíz, el sorgo y el girasol
 FUENTE19|La Nacion
-NOTICIA20|Investigan a dos amigos del estudiante de la UTN Córdoba acusado de hackear 1400 cuentas de ...
-DETALLE20|Todavía no están imputados; el ataque tuvo como víctimas, en su mayoría, a alumnas universitarias; analizan qué pasó con las imágenes
-FUENTE20|La Nacion
+NOTICIA20|Tasmania endurece las reglas para manejar focas en salmoneras tras la muerte de 4 lobos marinos
+DETALLE20|La autoridad ambiental exigirá permiso previo y supervisión veterinaria antes de sedar ejemplares que ingresen a jaulas de cría. La medida se suma a otras disposiciones adoptadas tras los casos registrados en el primer semestre, también vinculados con redes de contención e impactos de embarcaciones
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
