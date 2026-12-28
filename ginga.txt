@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.7 C - Mayormente despejado - Viento 45 km/h O
-ACTUALIZADO|2026-12-28 05:01:34
+CLIMA|16.3 C - Mayormente despejado - Viento 46.5 km/h O
+ACTUALIZADO|2026-12-28 06:00:01
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Viento, lluvia y nieve: el fenómeno que atraviesa Nueva York después de la tormenta de Navid...
-DETALLE1|El nor'easter en Nueva York llega el lunes 28 con 1 a 2 pulgadas de lluvia, ráfagas de hasta 55 mph y riesgo de inundación costera. Vigilancias vigentes.
+NOTICIA1|Estados Unidos lanzó una operación militar en La Habana contra objetivos militares del régim...
+DETALLE1|Así lo anunció el presidente Donald Trump con una publicación en redes sociales con el objetivo de “eliminar su programa de drones y misiles ofensivos”
 FUENTE1|La Nacion
-NOTICIA2|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
-DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE2|La Nacion
-NOTICIA3|El formulario del Uscis que se renueva el 4 de enero y que podría causar retrasos en la gree...
-DETALLE3|El formulario I-829 del Uscis cambia el 4 de enero de 2027: solo se aceptará la edición del 30/11/26. Quiénes lo usan y qué otros trámites cambian.
-FUENTE3|La Nacion
-NOTICIA4|Venden 80 departamentos en menos de tres semanas en una de las zonas que más crece de Punta ...
-DETALLE4|El corredor que conecta la playa Brava con La Barra concentra nuevos desarrollos en altura e inversiones millonarias
+NOTICIA2|Estados Unidos atacó Cuba, EN VIVO: qué se sabe y todas las reacciones, minuto a minuto
+DETALLE2|El presidente estadounidense anunció una ofensiva "de precisión" para eliminar el programa cubano de drones y misiles ofensivos. Los objetivos fueron la instalación militar y el astillero naval en el puerto de La Habana.
+FUENTE2|Clarin
+NOTICIA3|De artrosis a hernias y rectificación: cómo aliviar los problemas de columna más comunes, se...
+DETALLE3|Yoga o pilates para la flexibilidad, y calistenia para la fuerza: el combo ideal para una buena postura.Lo dice Aníbal Scharovsky, osteópata y fisioterapeuta, que acaba de reeditar un libro dedicado a la columna vertebral.
+FUENTE3|Clarin
+NOTICIA4|Gabriel Rolón examina el peso del pasado en la búsqueda de la felicidad: “A veces uno desea ...
+DETALLE4|El psicólogo reflexionó sobre la tendencia a idealizar los recuerdos o postergar el bienestar para el futuro; “Lo que fue ya está perdido”, sostuvo
 FUENTE4|La Nacion
-NOTICIA5|Dormir más durante la siesta y arrastrar la falta de sueño: por qué el descanso diurno no al...
-DETALLE5|En diálogo con LA NACION, Pablo Ferrero, detalló los aspectos clave para optimizar el descanso, desde la elección del equipamiento hasta los hábitos nocturnos necesarios
-FUENTE5|La Nacion
-NOTICIA6|Viven en una montaña donde caen casi 13 metros de nieve al año y necesitan un túnel de 30 me...
-DETALLE6|Viven en un lugar donde caen casi 13 metros de nieve al año y utilizan un túnel de 30 metros para no quedar aislados
+NOTICIA5|El comunicado completo con el que Donald Trump anunció el ataque militar de Estados Unidos c...
+DETALLE5|El presidente republicano confirmó la ofensiva contra el régimen de La Habana.La foto con la que hizo el anuncio y la fuerte advertencia que lanzó sobre nuevos ataques.
+FUENTE5|Clarin
+NOTICIA6|Dejó Nueva York para mudarse a una minicasa y descubrió que podía vivir con menos dinero
+DETALLE6|Lauren Murawski, una creadora de contenido gastronómico, adaptó su trabajo a una vivienda sin horno y con espacios compartidos. Su experiencia coincide con el crecimiento de las viviendas accesorias en Estados Unidos.
 FUENTE6|Clarin
-NOTICIA7|Las leyes para frenar al ICE y favorecer a los inmigrantes que impulsa California para aplic...
-DETALLE7|Qué leyes de California contra el ICE entran en vigor en 2027: arrestos cerca de tribunales, vehículos de alquiler, guantes eléctricos y detención privada.
+NOTICIA7|Viento, lluvia y nieve: el fenómeno que atraviesa Nueva York después de la tormenta de Navid...
+DETALLE7|El nor'easter en Nueva York llega el lunes 28 con 1 a 2 pulgadas de lluvia, ráfagas de hasta 55 mph y riesgo de inundación costera. Vigilancias vigentes.
 FUENTE7|La Nacion
-NOTICIA8|Fue una de las grandes estrellas de la televisión estadounidense, pero eligió vivir durante ...
-DETALLE8|Andy Griffith, el actor que conquistó a millones de estadounidenses y encontró la felicidad en una propiedad alejada de Hollywood.
-FUENTE8|Clarin
-NOTICIA9|Salta: una mujer desconectó el respirador de su padre internado en estado crítico y quedó de...
-DETALLE9|El hecho ocurrió en el Hospital Papa Francisco, ubicado al sudeste de la capital salteña
-FUENTE9|La Nacion
-NOTICIA10|La prestigiosa escuela de los Países Bajos que cobra 14.000 dólares por formar mayordomos: a...
-DETALLE10|Son 800 horas lectivas y abarca todas las funciones esenciales. Practican en una mansión con 135 habitaciones, emulando el lujo con el que se toparán al graduarse.
+NOTICIA8|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
+DETALLE8|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE8|La Nacion
+NOTICIA9|Estados Unidos atacó Cuba: Donald Trump anunció la destrucción de instalaciones militares en...
+DETALLE9|El presidente estadounidense aseguró que la operación destruyó una instalación militar y un astillero naval en el puerto de La Habana, donde se desarrollaban drones de ataque.Washington señaló al programa cubano de misiles como una amenaza para su seguridad. El republicano advirtió que responderá con mayor fuerza an...
+FUENTE9|Clarin
+NOTICIA10|USCIS amplía las opciones para presentar el formulario I-765: quiénes pueden solicitar el pe...
+DETALLE10|Dos nuevas categorías migratorias pueden acceder al sistema digital, que facilita la presentación de solicitudes, el pago de tarifas y el seguimiento de los trámites.
 FUENTE10|Clarin
-NOTICIA11|Una serie de explosiones provocaron incendios y destrozos en el sur de Beirut: Israel niega ...
-DETALLE11|Se tartó de tres detonaciones que habrían sido producidas por un desperfecto en una fábrica de zapatos
+NOTICIA11|El formulario del Uscis que se renueva el 4 de enero y que podría causar retrasos en la gree...
+DETALLE11|El formulario I-829 del Uscis cambia el 4 de enero de 2027: solo se aceptará la edición del 30/11/26. Quiénes lo usan y qué otros trámites cambian.
 FUENTE11|La Nacion
-NOTICIA12|Prevén fuertes multas: empiezan este lunes los controles con drones en rutas bonaerenses a l...
-DETALLE12|Una falta muy grave puede costar $2,8 millones, equivalente a unos diez y hasta 15 días de alojamiento para una familia tipo en un departamento frente al mar
-FUENTE12|La Nacion
-NOTICIA13|Se complica la situación en las provincias del Litoral con las inundaciones que no dan tregua
-DETALLE13|En Paso de la Patria, la crecida del Paraná afecta a casi el 80% de la localidad y más de 400 familias se fueron por sus propios medios; Karina Milei visitó la zona con una comitiva de ministros
+NOTICIA12|Susanna Griso, 57 años, periodista, y su rutina matutina: "Me levanto a las 5 de la mañana y...
+DETALLE12|La catalana es una de las caras más reconocibles de la televisión de España. La mujer encontró una estricta rutina con una voluntad de fierro que respeta aunque no tenga ganas.
+FUENTE12|Clarin
+NOTICIA13|Venden 80 departamentos en menos de tres semanas en una de las zonas que más crece de Punta ...
+DETALLE13|El corredor que conecta la playa Brava con La Barra concentra nuevos desarrollos en altura e inversiones millonarias
 FUENTE13|La Nacion
-NOTICIA14|Diego Santilli dijo que el modelo de Kicillof “es más parecido a Cuba”: “Si esa es la oferta...
-DETALLE14|El jefe de gabinete confirmó que si Milei se lo pide será candidato a gobernador; analizó el rol de Patricia Bullrich y la entrevista del Presidente con Rosemblat
-FUENTE14|La Nacion
-NOTICIA15|Milei dijo que apoyar la liberación de Cuba es una “obligación moral” y viaja a EE.UU. para ...
-DETALLE15|Fuentes de la Casa Rosada y la Cancillería confirmaron los preparativos para participar el lunes en una cumbre con el republicano, en medio de la creciente tensión con el régimen comunista
-FUENTE15|La Nacion
-NOTICIA16|Laia Macià, 102 años, y una vida de sacrificios: "Trabajé toda para el Estado y tenía 200 eu...
-DETALLE16|A pesar de que desde joven tuvo empleo, la centenaria española tiene una jubilación muy baja.Su destino cambió luego de ganar una importante suma de dinero en un juego de azar.
+NOTICIA14|Leo Ponzio, íntimo, tras devolverle la alegría a River: "No le tenía miedo a nada"
+DETALLE14|Tras conquistar dos títulos en una semana y firmar contrato hasta 2028, el entrenador cuenta cómo reconstruyó el vínculo entre el equipo y los hinchas. Su relación con los campeones del mundo, la influencia de Gallardo, el conflicto con la AFA y los desafíos de 2027.
+FUENTE14|Clarin
+NOTICIA15|Christina Haack: “Que 2026 sea mi última lección sobre oportunistas engañosos”; el mensaje q...
+DETALLE15|La estrella de HGTV publicó una reflexión sobre las decepciones personales.Su mensaje despertó especulaciones sobre sus relaciones.
+FUENTE15|Clarin
+NOTICIA16|Dólar blue hoy: a cuánto cotiza este lunes 28 de diciembre
+DETALLE16|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
 FUENTE16|Clarin
-NOTICIA17|Vivió 20 años en Buenos Aires, se recibió en la UBA, en pandemia quedó varada en China y cam...
-DETALLE17|Feiyin Chen llegó desde Shanghái a los siete años, construyó su vida en la Argentina pero las cosas se complicaron y cambió de profesión
+NOTICIA17|Dormir más durante la siesta y arrastrar la falta de sueño: por qué el descanso diurno no al...
+DETALLE17|En diálogo con LA NACION, Pablo Ferrero, detalló los aspectos clave para optimizar el descanso, desde la elección del equipamiento hasta los hábitos nocturnos necesarios
 FUENTE17|La Nacion
-NOTICIA18|El gran amor de su vida. Cate Blanchett posa junto a su marido y deja atrás los rumores de s...
-DETALLE18|La famosa actriz y el dramaturgo australiano,Andrew Upton, están juntos hace treinta años
+NOTICIA18|Las leyes para frenar al ICE y favorecer a los inmigrantes que impulsa California para aplic...
+DETALLE18|Qué leyes de California contra el ICE entran en vigor en 2027: arrestos cerca de tribunales, vehículos de alquiler, guantes eléctricos y detención privada.
 FUENTE18|La Nacion
-NOTICIA19|Un ejercicio de cinco minutos para recuperar la calma cuando aparece la ansiedad, según una ...
-DETALLE19|La terapeuta Marcela Pedraza compartió un video en el que explica cómo respirar y conectar con el cuerpo y las emociones para calmarse
+NOTICIA19|Salta: una mujer desconectó el respirador de su padre internado en estado crítico y quedó de...
+DETALLE19|El hecho ocurrió en el Hospital Papa Francisco, ubicado al sudeste de la capital salteña
 FUENTE19|La Nacion
-NOTICIA20|Las vacas “Fórmula 1″ de Irlanda: muy longevas y con el secreto de la manteca color oro
-DETALLE20|Una cooperativa irlandesa desarrolló un programa de selección genética que permitió reducir la incidencia de tuberculosis en los rodeos, mejorar la fertilidad y longevidad de las vacas y aumentar la calidad de la leche
+NOTICIA20|Una serie de explosiones provocaron incendios y destrozos en el sur de Beirut: Israel niega ...
+DETALLE20|Se tartó de tres detonaciones que habrían sido producidas por un desperfecto en una fábrica de zapatos
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
