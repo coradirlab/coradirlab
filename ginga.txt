@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|24.8 C - Mayormente despejado - Viento 44.2 km/h O
-ACTUALIZADO|2026-12-28 15:01:17
+CLIMA|24.7 C - Llovizna - Viento 45 km/h O
+ACTUALIZADO|2026-12-28 15:26:49
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Llega un brusco cambio de tiempo antes de Año Nuevo: alerta por inestabilidad, tormentas sev...
-DETALLE1|El avance de un frente frío modificará las condiciones durante los últimos días de diciembre; qué regiones recibirán las lluvias más abundantes y cómo estará el tiempo para el brindis
+NOTICIA1|Condenaron a diez años de cárcel a Felicitas Alvite, “La Toretto” de La Plata, por la muerte...
+DETALLE1|La sentencia fue dada a conocer por el Tribunal Oral en lo Criminal platense N° 2; la víctima, Walter Rubén Armand, tenía 36 años
 FUENTE1|La Nacion
-NOTICIA2|Daniel López Rosetti explicó en detalle por qué llegamos tan cansados a fin de año y cómo po...
-DETALLE2|El especialista en estrés visitó los estudios de LN+, donde explicó las causas del agotamiento y cómo impacta en la vida cotidiana; “Vivimos a una velocidad digital a la que nuestro cerebro no está acostumbrado”, enfatizó
+NOTICIA2|Por qué le dicen “La Toretto” a Felicitas Alvite, la influencer que atropelló y mató
+DETALLE2|La joven platense adoptó el apodo tras difundir contenidos donde alardeaba de su estilo de conducción temerario; el Tribunal Oral en lo Criminal N° 2 la condenó a diez años de prisión por homicidio simple con dolo eventual tras la muerte de Walter Armand
 FUENTE2|La Nacion
-NOTICIA3|Un analista internacional explicó en detalle el ataque militar de Estados Unidos contra Cuba...
-DETALLE3|Andrés Repetto analizó en LN+ los objetivos de la ofensiva y las advertencias de Donald Trump; por qué considera que una nueva operación dependerá de la respuesta de La Habana
+NOTICIA3|Boxing Day en el rugby: un regreso importante y varios argentinos en acción en Europa
+DETALLE3|En el último fin de semana del 2026 los jugadores de los Pumas tuvieron protagonismo en Francia e Inglaterra
 FUENTE3|La Nacion
-NOTICIA4|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
-DETALLE4|Donald Trump dijo que Cuba servía de “base” para “potencias extranjeras”; advirtió que EE.UU. “podría ir hasta el final” respecto a ese país centroamericano
+NOTICIA4|Dónde comer el 25 de diciembre y el 1 de enero: doce restaurantes abiertos en Buenos Aires l...
+DETALLE4|Desde cocina de mar y bodegones porteños hasta especialidades vietnamitas, pizzas napolitanas y coctelería en terrazas; qué ofrecen, sus horarios y direcciones
 FUENTE4|La Nacion
-NOTICIA5|“El pico va a ser en diciembre”: Inti Bonomo, experto en Ciencias Ambientales, sobre el impa...
-DETALLE5|El licenciado analizó en LN+ el avance del fenómeno en el último trimestre del año; anticipó que sus efectos se prolongarían durante los primeros meses de 2027
+NOTICIA5|El Gobierno le pidió explicaciones a Meta por las restricciones a otras IA en WhatsApp
+DETALLE5|La Autoridad Nacional de la Competencia dio a la compañía 15 días hábiles para responder; en otras jurisdicciones ya se dictaron medidas cautelares
 FUENTE5|La Nacion
-NOTICIA6|Buscan a un joven que cayó al río Luján durante una fiesta en un yate
-DETALLE6|Facundo Herrera desapareció cuando navegaba junto a otras personas en una embarcación entre San Fernando y Tigre; Prefectura Naval desplegó un operativo con buzos y medios fluviales para encontrarlo
+NOTICIA6|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE6|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación
 FUENTE6|La Nacion
-NOTICIA7|Pampita, nuevamente separada de Martín Pepa: cuándo y por qué terminó la relación
-DETALLE7|Angie Balbiani, amiga de la modelo, contó que le pidió que diera la noticia de la ruptura y explicó qué llevó a la pareja a tomar la decisión después de varias reconciliaciones
+NOTICIA7|Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington
+DETALLE7|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE7|La Nacion
-NOTICIA8|Gabriel Rolón examina el peso del pasado en la búsqueda de la felicidad: “A veces uno desea ...
-DETALLE8|El psicólogo reflexionó sobre la tendencia a idealizar los recuerdos o postergar el bienestar para el futuro; “Lo que fue ya está perdido”, sostuvo
+NOTICIA8|Ni cables ni sensores táctiles: cómo el cerebro logra “sentir” un dedo robótico sumado a la ...
+DETALLE8|Un estudio de Cambridge probó el Third Thumb en más de 100 voluntarios y halló que la corteza somatosensorial reorganiza su mapa tras siete días de uso con el pie
 FUENTE8|La Nacion
-NOTICIA9|Tony Robbins, referente del desarrollo personal, sobre la tendencia a enfocarse en los probl...
-DETALLE9|El conferencista analizó cómo el ego y la atención centrada en uno mismo impactan en la salud emocional; propuso la gratitud como herramienta inmediata
+NOTICIA9|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
+DETALLE9|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE9|La Nacion
-NOTICIA10|“Veíamos destellos azules cuando cerrábamos los ojos”: el recuerdo de Christina Koch, astron...
-DETALLE10|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA10|Por qué Estados Unidos atacó Cuba y qué podría pasar ahora
+DETALLE10|Donald Trump anunció que el objetivo era el “programa ofensivo de drones y misiles” de la isla, aunque no está claro si el régimen comunista tiene esas capacidades
 FUENTE10|La Nacion
-NOTICIA11|Un ejercicio de cinco minutos para recuperar la calma cuando aparece la ansiedad, según una ...
-DETALLE11|La terapeuta Marcela Pedraza compartió un video en el que explica cómo respirar y conectar con el cuerpo y las emociones para calmarse
+NOTICIA11|El Niño: las inundaciones obligan a trasladar miles de animales
+DETALLE11|Productores de Chaco, Corrientes y Entre Ríos advierten sobre el avance del agua, las dificultades para reubicar la hacienda, el encarecimiento de los fletes y los riesgos sanitarios y productivos ante la persistencia de las lluvias
 FUENTE11|La Nacion
-NOTICIA12|Pasado, deseo y temor en un mismo instante: el momento que Gabriel Rolón considera irrepetible
-DETALLE12|El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad
+NOTICIA12|Piden el juicio político del juez federal de Campana por el manejo del caso AFA
+DETALLE12|La abogada María Eugenia Talerico también pidió el jury del camarista Alberto Lugones, que permitió que la causa cambie de jurisdicción
 FUENTE12|La Nacion
-NOTICIA13|Así sintió Victor Glover el despegue de Artemis II: “Es como si te lanzaras de espaldas desd...
-DETALLE13|El astronauta describió una de las sensaciones más extremas del reingreso a la Tierra; la tripulación también repasó los hitos de una misión histórica
+NOTICIA13|Qué pena le dieron a “La Toretto” y cuántos años tendrá cuando salga de la cárcel
+DETALLE13|El Tribunal Oral en lo Criminal N° 2 condenó a Felicitas Alvite por homicidio simple con dolo eventual; la joven cumplirá la pena bajo arresto domiciliario con monitoreo electrónico
 FUENTE13|La Nacion
-NOTICIA14|Mario Alonso Puig vincula la felicidad con la forma de amar: “Cuanto mayor sea tu capacidad ...
-DETALLE14|El cirujano y conferencista español reflexionó, en diálogo con LA NACION, sobre el bienestar, el amor y la importancia de aceptar las propias heridas
+NOTICIA14|Buscan a un joven que cayó al río Luján durante una fiesta en un yate
+DETALLE14|Facundo Herrera desapareció cuando navegaba junto a otras personas en una embarcación entre San Fernando y Tigre; Prefectura Naval desplegó un operativo con buzos y medios fluviales para encontrarlo
 FUENTE14|La Nacion
-NOTICIA15|De la postura en la cama a la higiene del sueño: qué recomiendan los expertos para descansar...
-DETALLE15|El médico Jorge Tartaglione explicó en LN+ las claves fundamentales para lograr un descanso reparador; detalló desde la ambientación del cuarto hasta las posturas corporales más saludables para evitar dolencias
+NOTICIA15|Llega un brusco cambio de tiempo antes de Año Nuevo: alerta por inestabilidad, tormentas sev...
+DETALLE15|El avance de un frente frío modificará las condiciones durante los últimos días de diciembre; qué regiones recibirán las lluvias más abundantes y cómo estará el tiempo para el brindis
 FUENTE15|La Nacion
-NOTICIA16|Mareos y desmayos: la guía de Jorge Tartaglione para saber cómo actuar y reconocer una señal...
-DETALLE16|El cardiólogo explicó cómo distinguir las distintas sensaciones de mareo y qué circunstancias requieren especial atención; además, detalló cómo asistir a una persona que pierde el conocimiento
+NOTICIA16|Daniel López Rosetti explicó en detalle por qué llegamos tan cansados a fin de año y cómo po...
+DETALLE16|El especialista en estrés visitó los estudios de LN+, donde explicó las causas del agotamiento y cómo impacta en la vida cotidiana; “Vivimos a una velocidad digital a la que nuestro cerebro no está acostumbrado”, enfatizó
 FUENTE16|La Nacion
-NOTICIA17|El Parkinson en sus primeras etapas: qué síntoma puede aparecer y cómo se hace notar en la r...
-DETALLE17|El doctor en Ciencias Biológicas, Juan Ferrario, visitó los estudios de LN+ para profundizar en la importancia de la investigación científica; “En la actualidad no tiene cura”, sentenció
+NOTICIA17|Un analista internacional explicó en detalle el ataque militar de Estados Unidos contra Cuba...
+DETALLE17|Andrés Repetto analizó en LN+ los objetivos de la ofensiva y las advertencias de Donald Trump; por qué considera que una nueva operación dependerá de la respuesta de La Habana
 FUENTE17|La Nacion
-NOTICIA18|Dónde se vive más y qué comparten los habitantes de cinco regiones del mundo con alta longev...
-DETALLE18|Jorge Tartaglione, médico cardiólogo, explicó en LN+ cómo llegar a una vejez saludable; profundizó en la importancia de mantener la mente positiva y acerca de cómo impacta el entorno
+NOTICIA18|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
+DETALLE18|Donald Trump dijo que Cuba servía de “base” para “potencias extranjeras”; advirtió que EE.UU. “podría ir hasta el final” respecto a ese país centroamericano
 FUENTE18|La Nacion
-NOTICIA19|Se buscan voluntarios para vivir gratis en un albergue ecológico de surf en Chapadmalal a ca...
-DETALLE19|Descubrí cómo podés sumarte a este proyecto ecológico abierto a viajeros de la Argentina y del exterior, que ofrece alojamiento y comida sin costo a cambio de colaborar con distintas actividades
+NOTICIA19|“El pico va a ser en diciembre”: Inti Bonomo, experto en Ciencias Ambientales, sobre el impa...
+DETALLE19|El licenciado analizó en LN+ el avance del fenómeno en el último trimestre del año; anticipó que sus efectos se prolongarían durante los primeros meses de 2027
 FUENTE19|La Nacion
-NOTICIA20|Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington
-DETALLE20|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA20|Pampita, nuevamente separada de Martín Pepa: cuándo y por qué terminó la relación
+DETALLE20|Angie Balbiani, amiga de la modelo, contó que le pidió que diera la noticia de la ruptura y explicó qué llevó a la pareja a tomar la decisión después de varias reconciliaciones
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
