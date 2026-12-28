@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|18.8 C - Mayormente despejado - Viento 45.4 km/h O
-ACTUALIZADO|2026-12-28 08:33:24
+CLIMA|19.5 C - Mayormente despejado - Viento 45.8 km/h O
+ACTUALIZADO|2026-12-28 09:01:19
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Miguel Díaz Canel aseguró que el ataque de Estados Unidos a Cuba fue “totalmente injustificado”
-DETALLE1|“Cuba no adquirió ni desarrolló armamento ofensivo para atacar al territorio estadounidense y no lo hará en el futuro”, afirmó el presidente de la isla
+NOTICIA1|Milei respaldó el ataque a Cuba y viaja esta noche a Estados Unidos
+DETALLE1|La Casa Rosada confirmó tras el ataque a la isla que el Presidente viajará esta noche Estados Unidos
 FUENTE1|La Nacion
-NOTICIA2|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
-DETALLE2|La ofensiva aérea destruyó una instalación militar y un astillero naval donde, de acuerdo con Washington, el gobierno cubano desarrollaba drones y misiles ofensivos
+NOTICIA2|Tony Robbins, referente del desarrollo personal, sobre la tendencia a enfocarse en los probl...
+DETALLE2|El conferencista analizó cómo el ego y la atención centrada en uno mismo impactan en la salud emocional; propuso la gratitud como herramienta inmediata
 FUENTE2|La Nacion
-NOTICIA3|Las razones por las que es fundamental levantar pesas
-DETALLE3|Este tipo de entrenamiento no solo puede transformar el cuerpo, sino que también promueve el bienestar emocional
+NOTICIA3|“Veíamos destellos azules cuando cerrábamos los ojos”: el recuerdo de Christina Koch, astron...
+DETALLE3|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
 FUENTE3|La Nacion
-NOTICIA4|Milei respaldó el ataque de Estados Unidos a Cuba: “Es un imperativo categórico”
-DETALLE4|El Presidente compartió en X un mensaje de Santiago Caputo, quien aseguró que la avanzada es necesaria “para la protección del continente americano”
+NOTICIA4|Monitor en tiempo real del avance de El Niño en plena alerta naranja
+DETALLE4|
 FUENTE4|La Nacion
-NOTICIA5|Por qué Estados Unidos atacó Cuba y qué podría pasar ahora
-DETALLE5|
+NOTICIA5|“El pico va a ser en diciembre”: Inti Bonomo, experto en Ciencias Ambientales, sobre el impa...
+DETALLE5|El licenciado analizó en LN+ el avance del fenómeno en el último trimestre del año; anticipó que sus efectos se prolongarían durante los primeros meses de 2027
 FUENTE5|La Nacion
-NOTICIA6|Estados Unidos atacó a Cuba, EN VIVO: Trump ordenó una avanzada contra objetivos militares e...
-DETALLE6|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA6|Miguel Díaz Canel aseguró que el ataque de Estados Unidos a Cuba fue “totalmente injustificado”
+DETALLE6|“No se adquirió ni se desarrolló armamento ofensivo para atacar al territorio estadounidense y no se hará en el futuro”, afirmó el presidente de la isla; el mandatario advirtió a EE.UU “que responderá con fuerza a cualquier agresión en uso de la legítima defensa”
 FUENTE6|La Nacion
-NOTICIA7|Sin lugar en los aviones, pero con reservas a último momento: así arranca enero en un ícono ...
-DETALLE7|Bariloche proyecta entre 85% y 90% de ocupación, con estadías promedio de cuatro noches, habitaciones dobles desde $68.000 y paseos lacustres a partir de $164.000
+NOTICIA7|Así anunció el Granma, el periódico del Partido Comunista Cubano, el ataque de Estados Unidos
+DETALLE7|El periódico se hizo eco del ataque militar norteamericano sobre el puerto de La Habana
 FUENTE7|La Nacion
 NOTICIA8|Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron una fábrica de...
 DETALLE8|Alejandro Capridi, Julián Etchegoyen y Rafael Curia, fundadores de una empresa especializada en el desarrollo y producción de coadyuvantes, bioestimulantes, fertilizantes y biológicos, tienen en Pergamino un nuevo establecimiento de fraccionamiento y producción
 FUENTE8|La Nacion
-NOTICIA9|Cómo reflejaron los medios del mundo el ataque de Estados Unidos a Cuba
-DETALLE9|Los principales diarios del planeta se hicieron eco del accionar del presidente estadounidense Donald Trump; el gobierno republicano aseguró que el objetivo fue “eliminar un programa de drones y misiles ofensivos”
+NOTICIA9|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
+DETALLE9|La ofensiva aérea destruyó una instalación militar y un astillero naval donde, de acuerdo con Washington, el gobierno cubano desarrollaba drones y misiles ofensivos
 FUENTE9|La Nacion
-NOTICIA10|Así anunció el Granma, el periódico del Partido Comunista Cubano, el ataque de Estados Unidos
-DETALLE10|El periódico se hizo eco del ataque militar norteamericano sobre el puerto de La Habana
+NOTICIA10|Por qué Estados Unidos atacó Cuba y qué podría pasar ahora
+DETALLE10|Donald Trump anunció que el objetivo era el “programa ofensivo de drones y misiles” de la isla, aunque no está claro si el régimen comunista tiene esas capacidades
 FUENTE10|La Nacion
-NOTICIA11|El calzado vintage que utilizó una figura de Cleveland Cavaliers y con el que brilló en la v...
-DETALLE11|Se trata de Jarrett Allen, que utilizó unas zapatillas muy populares entre los años 20 y 60
+NOTICIA11|Estados Unidos atacó a Cuba, EN VIVO: Trump ordenó una avanzada contra objetivos militares e...
+DETALLE11|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE11|La Nacion
-NOTICIA12|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
-DETALLE12|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA12|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE12|La divisa oficial cerró su última rueda cambiaria a $1655 en el Banco Nación, mientras que el dólar blue se ubicó en los $1705 para la misma operación
 FUENTE12|La Nacion
-NOTICIA13|Prevén fuertes multas: postergan el inicio de los controles con drones en rutas bonaerenses ...
-DETALLE13|Una falta muy grave puede costar $2,8 millones, equivalente a unos diez y hasta 15 días de alojamiento para una familia tipo en un departamento frente al mar
+NOTICIA13|Para Milei apoyar la liberación de Cuba es una “obligación moral”; empiezan los controles co...
+DETALLE13|Además, Cuba respondió al ataque de Estados Unidos con una advertencia; el Gobierno amplió la asistencia a las provincias afectadas por las inundaciones. Estas son las noticias de la mañana del lunes 28 de diciembre de 2026
 FUENTE13|La Nacion
-NOTICIA14|Calendario mensual 2027 para imprimir en la Argentina
-DETALLE14|La alternativa de contar con todos los meses en papel permite anotar fechas y eventos importantes y visualizarlos rápidamente; descubrí los detalles
+NOTICIA14|Pete Hegseth, secretario de Guerra de EE.UU.: “Militares cubanos saben que cualquier represa...
+DETALLE14|Pete Hegseth advirtió a los militares cubanos sobre una respuesta contundente de EE.UU. tras el operativo en Cuba anunciado por Donald Trump
 FUENTE14|La Nacion
-NOTICIA15|Qué se sabe del ataque de Estados Unidos en Cuba y a qué objetivos apuntó en la Habana
-DETALLE15|Donald Trump aseguró que cazas F-35 destruyeron un astillero naval y una instalación militar donde se ensamblaban drones.
+NOTICIA15|Milei respaldó el ataque de Estados Unidos a Cuba: “Es un imperativo categórico”
+DETALLE15|El Presidente compartió en X un mensaje de Santiago Caputo, quien aseguró que la avanzada es necesaria “para la protección del continente americano”
 FUENTE15|La Nacion
-NOTICIA16|Ámbar de Benedictis, la bisnieta de Mirtha Legrand: de formarse en París a trabajar en el ba...
-DETALLE16|La joven de 23 años mantiene un bajo perfil y, si bien siguió por el camino del arte como su familia, prefirió desempeñarse detrás de cámara; los detalles en la nota
+NOTICIA16|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
+DETALLE16|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE16|La Nacion
-NOTICIA17|Las vacas “Fórmula 1″ de Irlanda: muy longevas y con el secreto de la manteca color oro
-DETALLE17|Una cooperativa irlandesa desarrolló un programa de selección genética que permitió reducir la incidencia de tuberculosis en los rodeos, mejorar la fertilidad y longevidad de las vacas y aumentar la calidad de la leche
+NOTICIA17|Bridgerton ya tiene fecha de estreno para su quinta temporada: las primeras imágenes de la n...
+DETALLE17|La ficción de Netflix regresará el 13 de mayo de 2027 con ocho episodios protagonizados por Hannah Dodd y Masali Baduza; por primera vez, la serie tendrá a dos mujeres como pareja central
 FUENTE17|La Nacion
-NOTICIA18|Cuáles son los tres signos con “más suerte” en enero de 2027 en la Argentina, según la intel...
-DETALLE18|La herramienta tecnológica se adentró en el terreno astrológico e identificó patrones de conducta para dar un veredicto
+NOTICIA18|Son estudiantes cordobeses y crearon la app furor para que dividir la cuenta entre amigos o ...
+DETALLE18|Cinco alumnos de la UTN desarrollaron una herramienta para gestionar deudas grupales; en diálogo con LA NACION, revelaron que el sistema automatiza cobros mediante WhatsApp y evita fricciones en los vínculos personales
 FUENTE18|La Nacion
-NOTICIA19|Las predicciones de Jimena La Torre: conocé tu horóscopo para la semana del 28 de diciembre ...
-DETALLE19|Las claves de lo que le depara a los diferentes signos del Zodíaco; cuál es la carta de la suerte de cada uno en la recta final del 2026
+NOTICIA19|Vacaciones en Brasil o Uruguay: cómo usar el celular sin pagar roaming con una eSIM
+DETALLE19|La eSIM permite contratar datos móviles para usar mapas, mensajería y aplicaciones durante un viaje
 FUENTE19|La Nacion
-NOTICIA20|Por qué es el Día de los Inocentes hoy, 28 de diciembre
-DETALLE20|La ocasión para hacer bromas a las personas tiene un sentido que se remonta al cristianismo; cuál es la historia
+NOTICIA20|Las vacas “Fórmula 1″ de Irlanda: muy longevas y con el secreto de la manteca color oro
+DETALLE20|Una cooperativa irlandesa desarrolló un programa de selección genética que permitió reducir la incidencia de tuberculosis en los rodeos, mejorar la fertilidad y longevidad de las vacas y aumentar la calidad de la leche
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
