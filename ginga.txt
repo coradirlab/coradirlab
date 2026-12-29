@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.1 C - Mayormente despejado - Viento 20.9 km/h SO
-ACTUALIZADO|2026-12-29 19:56:39
+CLIMA|17.3 C - Mayormente despejado - Viento 22.4 km/h S
+ACTUALIZADO|2026-12-29 20:01:17
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Mar del Plata: asesinaron a balazos a un empleado municipal cuando salía de un cajero automá...
-DETALLE1|La víctima, Carlos Antonio Migliaccio, tenía 58 años y fue atacado por motochorros en la zona sur de la ciudad
+NOTICIA1|Estados Unidos atacó a Cuba, EN VIVO: fuertes cruces en el Consejo de Seguridad de la ONU po...
+DETALLE1|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
 FUENTE1|La Nacion
-NOTICIA2|Alexis Mac Allister habló de su futuro y abrió un debate: qué clubes argentinos se parecen a...
-DETALLE2|El volante dijo que, tras el retiro de Messi, la selección necesita volver a conectar con la gente: “hay jóvenes con mucho talento”
+NOTICIA2|Los expertos en veterinaria coinciden: agregar avena en la comida de los perros es bueno si ...
+DETALLE2|La inclusión de este cereal en la dieta canina aporta nutrientes clave si se respeta la preparación adecuada; los especialistas advierten sobre riesgos asociados a los aditivos
 FUENTE2|La Nacion
-NOTICIA3|La tragedia de los Pomar: el auto rojo que nadie encontró, las teorías disparatadas y los 24...
-DETALLE3|Fernando, Gabriela Viagrán y sus dos hijas viajaban de José Mármol a Pergamino cuando sufrieron un accidente fatal; mientras el país entero seguía el caso, los investigadores multiplicaban las hipótesis más insólitas
+NOTICIA3|Mar del Plata: asesinaron a balazos a un empleado municipal cuando salía de un cajero automá...
+DETALLE3|La víctima, Carlos Antonio Migliaccio, tenía 58 años y fue atacado por motochorros en la zona sur de la ciudad
 FUENTE3|La Nacion
-NOTICIA4|Javier Milei y sus medidas, EN VIVO: crece la expectativa por el encuentro entre el Presiden...
-DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA4|Alexis Mac Allister habló de su futuro y abrió un debate: qué clubes argentinos se parecen a...
+DETALLE4|El volante dijo que, tras el retiro de Messi, la selección necesita volver a conectar con la gente: “hay jóvenes con mucho talento”
 FUENTE4|La Nacion
-NOTICIA5|Intensa búsqueda de Facundo Herrera en San Fernando: un perito naval explicó la normativa vi...
-DETALLE5|Fernando Morales analizó en LN+ las condiciones de seguridad a bordo y la actuación ante una caída al agua; qué señaló sobre los chalecos salvavidas y la responsabilidad del timonel
+NOTICIA5|La tragedia de los Pomar: el auto rojo que nadie encontró, las teorías disparatadas y los 24...
+DETALLE5|Fernando, Gabriela Viagrán y sus dos hijas viajaban de José Mármol a Pergamino cuando sufrieron un accidente fatal; mientras el país entero seguía el caso, los investigadores multiplicaban las hipótesis más insólitas
 FUENTE5|La Nacion
-NOTICIA6|“Veíamos destellos azules cuando cerrábamos los ojos”: el recuerdo de Christina Koch, astron...
-DETALLE6|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA6|Javier Milei y sus medidas, EN VIVO: crece la expectativa por el encuentro entre el Presiden...
+DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|Anabólicos por estética: la advertencia de un cardiólogo sobre sus riesgos para el corazón
-DETALLE7|En diálogo con LN+, Jorge Tartaglione, alertó sobre los peligros de utilizar estas sustancias sintéticas; señaló que el uso sin supervisión profesional puede derivar en consecuencias fatales
+NOTICIA7|Intensa búsqueda de Facundo Herrera en San Fernando: un perito naval explicó la normativa vi...
+DETALLE7|Fernando Morales analizó en LN+ las condiciones de seguridad a bordo y la actuación ante una caída al agua; qué señaló sobre los chalecos salvavidas y la responsabilidad del timonel
 FUENTE7|La Nacion
-NOTICIA8|$LIBRA: la Cámara Federal rechazó un planteo de la fiscalía anticorrupción para asumir la ac...
-DETALLE8|La Sala I volvió a desestimar un pedido de la Procuraduría de Investigaciones Administrativas (PIA) para intervenir en la causa
+NOTICIA8|“Veíamos destellos azules cuando cerrábamos los ojos”: el recuerdo de Christina Koch, astron...
+DETALLE8|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
 FUENTE8|La Nacion
-NOTICIA9|Estados Unidos atacó a Cuba, EN VIVO: fuertes cruces en el Consejo de Seguridad de la ONU po...
-DETALLE9|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
+NOTICIA9|Anabólicos por estética: la advertencia de un cardiólogo sobre sus riesgos para el corazón
+DETALLE9|En diálogo con LN+, Jorge Tartaglione, alertó sobre los peligros de utilizar estas sustancias sintéticas; señaló que el uso sin supervisión profesional puede derivar en consecuencias fatales
 FUENTE9|La Nacion
-NOTICIA10|Wanda Nara confirmó que se casa con Martín Migueles: cómo y cuándo será la gran boda
-DETALLE10|La periodista Naiara Vecchio contó al aire del streaming Bondi que la conductora le aseguró haber recibido una propuesta de casamiento y adelantó que la celebración será en 2027
+NOTICIA10|$LIBRA: la Cámara Federal rechazó un planteo de la fiscalía anticorrupción para asumir la ac...
+DETALLE10|La Sala I volvió a desestimar un pedido de la Procuraduría de Investigaciones Administrativas (PIA) para intervenir en la causa
 FUENTE10|La Nacion
-NOTICIA11|Hay alerta naranja y amarilla por tormentas para este miércoles 30 de diciembre: las provinc...
-DETALLE11|El Servicio Meteorológico Nacional prevé las tormentas más fuertes en sectores de Córdoba, Santa Fe, Entre Ríos y Corrientes; también hay avisos por viento en Cuyo y la Patagonia
+NOTICIA11|Wanda Nara confirmó que se casa con Martín Migueles: cómo y cuándo será la gran boda
+DETALLE11|La periodista Naiara Vecchio contó al aire del streaming Bondi que la conductora le aseguró haber recibido una propuesta de casamiento y adelantó que la celebración será en 2027
 FUENTE11|La Nacion
-NOTICIA12|Adrián Conde, veterinario: “No recomiendo tener un Border Collie en casa con niños”
-DETALLE12|El especialista en mascotas advierte sobre las necesidades de los perros de trabajo y sostiene que la responsabilidad del cuidado recae siempre en los adultos
+NOTICIA12|Hay alerta naranja y amarilla por tormentas para este miércoles 30 de diciembre: las provinc...
+DETALLE12|El Servicio Meteorológico Nacional prevé las tormentas más fuertes en sectores de Córdoba, Santa Fe, Entre Ríos y Corrientes; también hay avisos por viento en Cuyo y la Patagonia
 FUENTE12|La Nacion
-NOTICIA13|Tiene un manantial propio y se alquila para vacaciones: la increíble casa oculta en una mont...
-DETALLE13|Esta residencia subterránea desafía la arquitectura tradicional alpina en Vals; combina diseño contemporáneo, privacidad absoluta y una conexión profunda con la naturaleza
+NOTICIA13|Adrián Conde, veterinario: “No recomiendo tener un Border Collie en casa con niños”
+DETALLE13|El especialista en mascotas advierte sobre las necesidades de los perros de trabajo y sostiene que la responsabilidad del cuidado recae siempre en los adultos
 FUENTE13|La Nacion
-NOTICIA14|Sueldos de hasta US$19.250 al mes y trabajo remoto: la millonaria búsqueda de personal del y...
-DETALLE14|Beast Industries abrió una convocatoria masiva para captar profesionales en áreas tecnológicas y de gestión; la empresa ofrece paquetes salariales competitivos con beneficios corporativos de alto nivel
+NOTICIA14|Tiene un manantial propio y se alquila para vacaciones: la increíble casa oculta en una mont...
+DETALLE14|Esta residencia subterránea desafía la arquitectura tradicional alpina en Vals; combina diseño contemporáneo, privacidad absoluta y una conexión profunda con la naturaleza
 FUENTE14|La Nacion
-NOTICIA15|La abrupta decisión que tomaron Julieta Prandi y Emanuel Ortega: “Tenía que suceder”
-DETALLE15|Tras seis años y 27 días juntos, la conductora confirmó que su vínculo legal está concluido; “Tuve dolor, tristeza, bronca, un montón de cosas. Pero me enfoqué en mí”, aseguró
+NOTICIA15|Sueldos de hasta US$19.250 al mes y trabajo remoto: la millonaria búsqueda de personal del y...
+DETALLE15|Beast Industries abrió una convocatoria masiva para captar profesionales en áreas tecnológicas y de gestión; la empresa ofrece paquetes salariales competitivos con beneficios corporativos de alto nivel
 FUENTE15|La Nacion
-NOTICIA16|Protesta frente a la embajada de Estados Unidos: grupos de izquierda marcharon en repudio al...
-DETALLE16|Decenas de personas se congregaron en Plaza Italia y marcharon hasta la se diplomática.De la manifestación participó el arquitecto Adolfo Pérez Esquivel, Premio Nobel de la Paz 1981.
-FUENTE16|Clarin
-NOTICIA17|Ataque en Cuba: un relanzamiento de la hegemonía de EE.UU. en el Caribe
-DETALLE17|El problema de fondo es que Latinoamérica no pudo contener ese avance, y es claro el repliegue de China y Rusia, señala el analista cubano Rafael Rojas.El ataque lanzado por Washington muestra la polaridad ideológica en América Latina.
+NOTICIA16|La abrupta decisión que tomaron Julieta Prandi y Emanuel Ortega: “Tenía que suceder”
+DETALLE16|Tras seis años y 27 días juntos, la conductora confirmó que su vínculo legal está concluido; “Tuve dolor, tristeza, bronca, un montón de cosas. Pero me enfoqué en mí”, aseguró
+FUENTE16|La Nacion
+NOTICIA17|Protesta frente a la embajada de Estados Unidos: grupos de izquierda marcharon en repudio al...
+DETALLE17|Decenas de personas se congregaron en Plaza Italia y marcharon hasta la se diplomática.De la manifestación participó el arquitecto Adolfo Pérez Esquivel, Premio Nobel de la Paz 1981.
 FUENTE17|Clarin
-NOTICIA18|Quiniela de Córdoba: resultado del sorteo de la Vespertina de hoy, martes 29 de diciembre
-DETALLE18|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+NOTICIA18|Ataque en Cuba: un relanzamiento de la hegemonía de EE.UU. en el Caribe
+DETALLE18|El problema de fondo es que Latinoamérica no pudo contener ese avance, y es claro el repliegue de China y Rusia, señala el analista cubano Rafael Rojas.El ataque lanzado por Washington muestra la polaridad ideológica en América Latina.
 FUENTE18|Clarin
-NOTICIA19|El postre frío de frutillas y crema que se prepara en 20 minutos, sin horno y es ideal para ...
-DETALLE19|Con pocos ingredientes y una preparación sencilla, esta receta es ideal para los días de calor; el paso a paso y las alternativas para personalizarla; los detalles en la nota
-FUENTE19|La Nacion
-NOTICIA20|La agenda de la TV del miércoles: la Premier League, con Manchester United, Chelsea, Liverpo...
-DETALLE20|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
+NOTICIA19|Quiniela de Córdoba: resultado del sorteo de la Vespertina de hoy, martes 29 de diciembre
+DETALLE19|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE19|Clarin
+NOTICIA20|El postre frío de frutillas y crema que se prepara en 20 minutos, sin horno y es ideal para ...
+DETALLE20|Con pocos ingredientes y una preparación sencilla, esta receta es ideal para los días de calor; el paso a paso y las alternativas para personalizarla; los detalles en la nota
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
