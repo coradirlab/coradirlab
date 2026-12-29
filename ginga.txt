@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|14.8 C - Mayormente despejado - Viento 31.5 km/h SO
-ACTUALIZADO|2026-12-29 10:03:05
+CLIMA|15.4 C - Despejado - Viento 30.6 km/h SO
+ACTUALIZADO|2026-12-29 10:59:42
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Estados Unidos destruyó un dron marítimo iraní sospechoso de colocar minas en Ormuz
-DETALLE1|No se precisó si la embarcación había llegado a desplegar minas antes de ser destruida, aunque la operación tenía como objetivo impedir que lo hiciera
-FUENTE1|Infobae Mundo
-NOTICIA2|Murió Ana Gabriela, la esposa de Julián Quiñones, el delantero mexicano que hizo el primer g...
-DETALLE2|La noticia fue confirmada el lunes por el Al Qadsiah de Arabia Saudita; la mujer era influencer y llevaba siete años de relación con el futbolista
+NOTICIA1|Jimena Barón reapareció tras el trasplante de riñón y se mostró junto a su donante: “Estamos...
+DETALLE1|La cantante regresó a la Fundación Favaloro para realizarse los controles médicos junto a Mari, la mujer que la cuida desde su infancia y que le donó un riñón el pasado 21 de diciembre
+FUENTE1|La Nacion
+NOTICIA2|Calendario de feriados 2027: qué se sabe de los asuetos y fines de semana largos del año que...
+DETALLE2|Conocer el detalle de los feriados inamovibles y días no laborables puede servir para planificar los descansos extendidos que se vienen; a continuación, todos los detalles
 FUENTE2|La Nacion
-NOTICIA3|Lautaro Martínez es el futbolista mejor pago de la Serie A
-DETALLE3|El delantero de Inter encabeza la nómina de salarios anuales, según un informe publicado por La Gazzetta dello Sport
+NOTICIA3|Gestión del tiempo: el hábito que ayuda a organizar el trabajo y dejar de estar pendientes t...
+DETALLE3|Robin Sharma, experto en desarrollo personal, analizó los patrones de conducta que limitan el potencial humano; advirtió sobre la necesidad de ser más rigurosos
 FUENTE3|La Nacion
-NOTICIA4|Caputo suma otros US$250 millones de un organismo regional para pagar la deuda
-DETALLE4|Fonplata aprobó un préstamo que se desembolsará en los primeros días de enero y se suma al crédito de la CAF; el Gobierno busca reunir los US$4500 millones que vencen el 9 del próximo mes
+NOTICIA4|Los ataques de Trump contra Cuba desatan una ola de condenas y ponen a prueba a los aliados ...
+DETALLE4|China y Rusia convocaron a una reunión de emergencia del Consejo de Seguridad de la ONU; Gran Bretaña y Australia dijeron que no apoyan la ofensiva, pero evitaron condenarla
 FUENTE4|La Nacion
-NOTICIA5|Desde 2027: comienza el cronograma de baja de las retenciones agrícolas y piden acelerar el ...
-DETALLE5|El mes próximo entrarán en vigor las reducciones escalonadas para la soja, el maíz, el sorgo y el girasol
+NOTICIA5|¿Cobrar o facilitarte la vida? Un informe revela la curiosa conducta de los municipios argen...
+DETALLE5|Un informe revela que los pagos online tienen un nivel de desarrollo del 88%, frente al 39% de las gestiones digitales; más del 70% de los gobiernos evaluados presenta un grado medio o bajo de digitalización
 FUENTE5|La Nacion
-NOTICIA6|Arthur Brooks replantea las prioridades en la segunda mitad de la vida con un consejo: “Pasa...
-DETALLE6|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
+NOTICIA6|Cambios en la Secundaria: cómo es la reforma que se vota hoy en la provincia de Buenos Aires
+DETALLE6|El proyecto prevé un límite de materias pendientes, cambios en los períodos de recuperación y nuevas instancias de acreditación, sin restablecer la repitencia tradicional
 FUENTE6|La Nacion
-NOTICIA7|Javier Milei y sus medidas, EN VIVO: crece la expectativa por el encuentro entre el Presiden...
-DETALLE7|El minuto a minuto de las decisiones del jefe de Estados, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA7|Jake Paul evalúa retirarse del boxeo tras sufrir dos nocauts consecutivos: “Hay consecuencia...
+DETALLE7|El youtuber estadounidense, de 29 años, puso en duda su continuidad después de perder ante Cédric Doumbé en Dubái; Si decide seguir, ya tiene un posible rival
 FUENTE7|La Nacion
-NOTICIA8|Cuba: qué produce, a quién le vende y por qué depende de las importaciones
-DETALLE8|Con más de 6,6 millones de hectáreas agrícolas, de las cuales apenas tres millones están cultivadas, la isla destina alrededor de US$2000 millones anuales a comprar alimentos en el exterior; la escasez de combustible e insumos condiciona la producción nacional
+NOTICIA8|Anabólicos por estética: la advertencia de un cardiólogo sobre sus riesgos para el corazón
+DETALLE8|En diálogo con LN+, Jorge Tartaglione, alertó sobre los peligros de utilizar estas sustancias sintéticas; señaló que el uso sin supervisión profesional puede derivar en consecuencias fatales
 FUENTE8|La Nacion
-NOTICIA9|Qué se sabe de la búsqueda de Facundo Herrera en San Fernando: el joven cayó al agua en el r...
-DETALLE9|
+NOTICIA9|Estados Unidos atacó a Cuba, EN VIVO: El Consejo de Seguridad de las Naciones Unidas convocó...
+DETALLE9|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
 FUENTE9|La Nacion
-NOTICIA10|“Veíamos destellos azules cuando cerrábamos los ojos”: el recuerdo de Christina Koch, astron...
-DETALLE10|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA10|Cuánto gana el personal de la Policía Federal Argentina en enero de 2027
+DETALLE10|Los policías mantienen los mismos montos del mes pasado, hasta que se emita una nueva actualización salarial
 FUENTE10|La Nacion
-NOTICIA11|Tiene 94, empezó a coser a los 14, sigue en su negocio y 65 años después es un símbolo de Bo...
-DETALLE11|Nació en Ibarra, quedó viuda cuando su hijo, Quique Sacco, tenía apenas 16 y salió adelante con un espacio que se convirtió en lugar de encuentro
+NOTICIA11|El Consejo de Seguridad de la ONU se reúne de urgencia tras el ataque de Estados Unidos a Cuba
+DETALLE11|Rusia y China anunciaron la iniciativa; Cuba negó las acusaciones de Washington; la operación militar generó un fuerte rechazo internacional
 FUENTE11|La Nacion
-NOTICIA12|Súper Niño: advierten que se extenderá hasta mayo con tormentas severas, calores extremos e ...
-DETALLE12|Según un informe de la Bolsa de Cereales de Buenos Aires, el fenómeno mantendrá una elevada intensidad durante el verano y el inicio del otoño, con lluvias por encima de la media en el nordeste y el noroeste
+NOTICIA12|La historia de Charalampos Kostoulas: le dicen “Babistuta”, pero el griego que brilla en la ...
+DETALLE12|El atacante, de 19 años y que juega con la camiseta del mismo número, es una de las figuras de Brighton, otra vez la revelación
 FUENTE12|La Nacion
-NOTICIA13|Condenaron a Felicitas Alvite a diez años de prisión: por qué “La Toretto” seguirá con arres...
-DETALLE13|Las razones de por qué la joven no irá a la cárcel; la víctima, Walter Rubén Armand, tenía 36 años
+NOTICIA13|Javier Milei y sus medidas, EN VIVO: crece la expectativa por el encuentro entre el Presiden...
+DETALLE13|El minuto a minuto de las decisiones del jefe de Estados, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE13|La Nacion
-NOTICIA14|Lautaro Martínez: “Mi gol a Inglaterra será recordado por los argentinos para siempre, como ...
-DETALLE14|Desde Italia, el capitán de Inter de Milán y una de las figuras de la selección argentina hace un balance profundo de su carrera: su trabajo con un psicólogo, cómo salva vidas el fútbol y la camiseta N° 10 que dejó Messi
+NOTICIA14|La caída de Agustín Almendra: de deslumbrar en Boca a ser marginado por Gustavo Costas en Ce...
+DETALLE14|El volante, de 26 años, jugó apenas cinco partidos en el último semestre y deberá buscarse club; el derrotero de un talento desperdiciado
 FUENTE14|La Nacion
-NOTICIA15|Pilar Sordo aborda la diferencia entre el tiempo que marca el reloj y el que sentimos: “En u...
-DETALLE15|En una entrevista con LA NACION, Pilar Sordo analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA15|Quién era Ana Gabriela, la esposa del futbolista Julián Quiñones que murió después de Navidad
+DETALLE15|La noticia de su fallecimiento generó conmoción en el mundo del deporte; su historia personal y la familia que formó junto al delantero
 FUENTE15|La Nacion
-NOTICIA16|SUAF de Anses: el monto de las asignaciones familiares en enero de 2027
-DETALLE16|Los titulares de esta prestación tienen un aumento del 1,52%; cuál es la cifra que se acredita en el primer mes del año
+NOTICIA16|La tiny house de Amazon estilo cabaña y llena de ventanas que se vende prefabricada por meno...
+DETALLE16|La tiny house de Amazon cuesta US$20.999, mide casi 390 pies cuadrados y tiene 12 ventanas. Qué incluye y qué exige el código local para instalarla.
 FUENTE16|La Nacion
-NOTICIA17|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE17|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación
-FUENTE17|La Nacion
-NOTICIA18|Santa Fe y Neuquén suman tres casos de hantavirus con contagio entre personas
-DETALLE18|El Boletín Epidemiológico Nacional informó 11 contactos aislados; la temporada 2026-2027 acumula 20 diagnósticos confirmados y siete muertes por esta cepa transmisible entre humanos
+NOTICIA17|El primer rincón habitado del planeta que recibe al Año Nuevo
+DETALLE17|Kiritimati, una isla de Kiribati en el Pacífico central, recibirá al 2027 antes que cualquier otro lugar en el mundo
+FUENTE17|Infobae Mundo
+NOTICIA18|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE18|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación
 FUENTE18|La Nacion
-NOTICIA19|En fotos. Todos los invitados a la concurrida fiesta que dio inicio a la temporada en La Huella
-DETALLE19|En José Ignacio, con la inauguración de un hotel se llevó a cabo la primera gran fiesta de la temporada
+NOTICIA19|Qué se sabe de la búsqueda de Facundo Herrera en San Fernando: el joven cayó al agua en el r...
+DETALLE19|Tiene 22 años y participaba de un festejo con compañeros de trabajo cuando desapareció de la embarcación; los testimonios sobre lo ocurrido y el operativo de Prefectura
 FUENTE19|La Nacion
-NOTICIA20|Estados Unidos atacó a Cuba, EN VIVO: El Consejo de Seguridad de las Naciones Unidas convocó...
-DETALLE20|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
+NOTICIA20|Milei inició otro viaje exprés a Estados Unidos para alinearse con Trump tras el ataque a Cuba
+DETALLE20|El Presidente hace su vigésima primera visita a su par estadounidense; fue acompañado solo por el canciller Quirno a participar del trumpista Escudo de las Américas; regresará el miércoles
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
