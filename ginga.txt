@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.1 C - Nublado - Viento 6.2 km/h S
-ACTUALIZADO|2026-12-29 18:10:25
+CLIMA|16.4 C - Llovizna - Viento 11.5 km/h SO
+ACTUALIZADO|2026-12-29 18:50:41
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Estados Unidos atacó a Cuba, EN VIVO: fuertes cruces en el Consejo de Seguridad de la ONU po...
-DETALLE1|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
+NOTICIA1|Secundario bonaerense sin repitencia: flexibilizar el sistema hasta convertirlo en un proble...
+DETALLE1|El resultado de los cambios introducidos hace dos años es que pocos logran terminar en tiempo y forma el nivel, y que ni siquiera hay cifras oficiales sobre las materias no acreditadas
 FUENTE1|La Nacion
-NOTICIA2|Devastación y pérdidas en Itatí: “Es desesperante ver el agua entrar a tu casa y que al día ...
-DETALLE2|En la localidad correntina hay 817 afectados por la descomunal crecida del Paraná; los problemas de abastecimiento y salud agravan la emergencia; vecinos solidarios
+NOTICIA2|El Niño: más de 860.000 hectáreas están cubiertas por agua en cuatro provincias
+DETALLE2|Según un relevamiento satelital del INTA, Santa Fe registra 392.248 hectáreas; Corrientes, 277.760; Formosa, 97.848, y Chaco, 92.796; la superficie aumentó considerablemente desde octubre
 FUENTE2|La Nacion
-NOTICIA3|El juez López Biscayart dictó la inhibición general de bienes de Adorni y su mujer y les pro...
-DETALLE3|El magistrado en lo penal económico habilitó la feria judicial de enero para avanzar con la causa por evasión; recibió el caso de los tribunales de Comodoro Py, donde el fiscal consideró que no había pruebas de enriquecimiento ilícito
-FUENTE3|La Nacion
-NOTICIA4|Javier Milei y sus medidas, EN VIVO: crece la expectativa por el encuentro entre el Presiden...
-DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Un avión se estrelló en Nigeria cuando se preparaba para aterrizar: al menos cuatro muertos
+DETALLE3|La copiloto Benita Ndoms sobrevivió al impacto ocurrido durante la aproximación a Owerri y permanece en cuidados intensivos. La aeronave había salido de Abuya y tenía previsto recoger pasajeros en su destino
+FUENTE3|Infobae Mundo
+NOTICIA4|El posteo de la novia italiana de Leo Balerdi tras pasar la Navidad en San Luis: “Volví a en...
+DETALLE4|La modelo Giulia Ciancio acompañó al defensor de la Roma a Villa Mercedes, su ciudad natal; compartió fotos de empanadas, calles y autos clásicos, y un mensaje de despedida
 FUENTE4|La Nacion
-NOTICIA5|La Justicia detectó más rarezas en torno al intento de robo del auto oficial de Horacio Rosatti
-DETALLE5|La novia de uno de los detenidos conoce al condenado por el anterior robo contra el titular de la Corte Suprema; envían el caso a la justicia federal
+NOTICIA5|Hay alerta naranja y amarilla por tormentas para este miércoles 30 de diciembre: las provinc...
+DETALLE5|El Servicio Meteorológico Nacional prevé las tormentas más fuertes en sectores de Córdoba, Santa Fe, Entre Ríos y Corrientes; también hay avisos por viento en Cuyo y la Patagonia
 FUENTE5|La Nacion
-NOTICIA6|La nueva final internacional que podría llevar a Boca a disputar nueve competencias en 2027
-DETALLE6|Cómo surgió la iniciativa y cuándo se jugaría en medio de un calendario exigente
+NOTICIA6|Zelensky denuncia la “cínica y absurda” solidaridad de Rusia con Cuba y mientras prepara nue...
+DETALLE6|El líder ucraniano denostó asimismo a los que critican el ataque de EE.UU. en La Habana pero nunca descalificaron la invasión rusa a su país
 FUENTE6|La Nacion
-NOTICIA7|La mamá de Mauro Icardi compartió una galería de fotos de su paso por Argentina y el reencue...
-DETALLE7|Analía Rivero abrió su Instagram con su primera foto familiar tras pasar Navidad con el futbolista y contó que debió tratarse por una intoxicación al volver al viejo continente
+NOTICIA7|Una de las hijas de Clint Eastwood compartió la última foto que le sacó a su padre previo a ...
+DETALLE7|En un extenso posteo, Francesca recordó además el vínculo especial que la unía al director de 96 años; destacó sus enseñanzas, su generosidad y el legado artístico que deja
 FUENTE7|La Nacion
-NOTICIA8|El Banco Central volvió a pausar la compra de reservas
-DETALLE8|La entidad lleva tres ruedas sin sumar divisas a su tenencia, pese a las recomendaciones del Fondo Monetario Internacional para seguir acumulando y evitar mayor atraso
+NOTICIA8|Estados Unidos atacó a Cuba, EN VIVO: fuertes cruces en el Consejo de Seguridad de la ONU po...
+DETALLE8|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
 FUENTE8|La Nacion
-NOTICIA9|Teatro en Mar del Plata 2027: ocho obras destacadas del verano, funciones y precios de las e...
-DETALLE9|Comedias, musicales, unipersonales y teatro de revista integran la programación de enero y febrero; quiénes protagonizan los espectáculos, cuándo se presentan y cuánto cuestan las localidades
+NOTICIA9|Multas en la ruta: una por una, cuánto cuestan las infracciones de tránsito camino a la Cost...
+DETALLE9|Los valores se actualizarán el 1° de enero pero, mientras tanto, los que van camino hacia el mar deben conocer las precauciones tras el volante
 FUENTE9|La Nacion
-NOTICIA10|De cara a un año crucial, los Pumas 7s no se toman vacaciones
-DETALLE10|En enero, jugarán un certamen en Mar del Plata y realizarán una pretemporada en Pinamar; la clasificación a los Juegos de Los Ángeles 2028 es el gran objetivo
+NOTICIA10|Una colecta en Inter, la crisis de 2001 y las historias detrás de los 25 años de la Fundació...
+DETALLE10|El proyecto nació en Lanús en uno de los momentos más críticos de la Argentina; los chicos, el apoyo de Messi y Maradona y los nuevos desafíos
 FUENTE10|La Nacion
-NOTICIA11|Alé de Basseville, después del coma: “Comprendí que esa situación pudo poner fin a mi existe...
-DETALLE11|Referente de la movida de los 90 en Punta del Este, se instaló en París; su esposa, su hijo y los recuerdos de aquellos años locos; “No me gustan los nuevos ricos”, asegura; los detalles en la nota
+NOTICIA11|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
+DETALLE11|Donald Trump dijo que Cuba servía de “base” para “potencias extranjeras”; advirtió que EE.UU. “podría ir hasta el final” respecto a ese país centroamericano; en respuesta, la dictadura rompió relaciones diplomáticas y dijo que “jamás renunciará a su legítima defensa”
 FUENTE11|La Nacion
-NOTICIA12|Qué pasa cuando escondemos la frustración y cuándo es momento de pedir ayuda, según un espec...
-DETALLE12|En diálogo con LA NACION, Estanislao Bachrach, doctor en biología molecular, reflexionó sobre los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
+NOTICIA12|Javier Milei y sus medidas, EN VIVO: crece la expectativa por el encuentro entre el Presiden...
+DETALLE12|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE12|La Nacion
-NOTICIA13|Mar del Plata: asesinaron a balazos a un empleado municipal cuando salía de un cajero automá...
-DETALLE13|La víctima, Carlos Antonio Migliaccio, tenía 58 años y fue atacado por motochorros en la zona sur de la ciudad
+NOTICIA13|La Cámpora y la izquierda se manifiestan frente a la embajada de Estados Unidos por el ataqu...
+DETALLE13|Diversas agrupaciones políticas, sociales y de derechos humanos se movilizaron este martes hacia la sede diplomática norteamericana para repudiar la ofensiva militar sobre territorio cubano
 FUENTE13|La Nacion
-NOTICIA14|Un luchador de la UFC derribó a otro de un golpe en plena conferencia de prensa y desató un ...
-DETALLE14|Shara Magomedov provocó a Giga Chikadze al mencionar su abrupta salida de la promoción que dirige Dana White en 2025; tras escuchar sus comentarios, el georgiano intentó enfrentarlo, pero recibió un puñetazo en el pecho que lo hizo caer al suelo
+NOTICIA14|Mapa de las Lenguas: diez títulos en español para descubrir tradiciones y formas de mirar el...
+DETALLE14|En 2027, el catálogo dedicado a autores hispanoamericanos incluirá novedades de España, Chile, Perú y Uruguay, y “La llorería”, novela de no ficción del argentino Martín Sivak que en el país va por su quinta edición
 FUENTE14|La Nacion
-NOTICIA15|Qué documentos hay que llevar en el auto para viajar por las rutas argentinas en el verano 2027
-DETALLE15|El inicio de la temporada turística exige una revisión profunda de la documentación obligatoria y el estado del vehículo; las autoridades intensifican los controles en los principales caminos del país
+NOTICIA15|Qué pasa cuando escondemos la frustración y cuándo es momento de pedir ayuda, según un espec...
+DETALLE15|En diálogo con LA NACION, Estanislao Bachrach, doctor en biología molecular, reflexionó sobre los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida
 FUENTE15|La Nacion
-NOTICIA16|Para FundéuRAE, la palabra del año en español es “vivienda”
-DETALLE16|La elección está vinculada con la crisis que fue noticia en España en 2026, con desahucios y alquileres impagables; en inglés ya se habían impuesto “slopaganda” y “human”
+NOTICIA16|Qué se sabe de la condena a Felicitas Alvite, “La Toretto” de La Plata, por la muerte de un ...
+DETALLE16|El Tribunal Oral en lo Criminal N° 2 dio a conocer el lunes su decisión por unanimidad; los fundamentos del fallo y cómo continuará la situación de la joven
 FUENTE16|La Nacion
-NOTICIA17|Juegos Panamericanos 2027: las expectativas de la Argentina, los candidatos al oro y el desa...
-DETALLE17|Después del retroceso en Santiago 2023, la delegación nacional buscará recuperar protagonismo en Lima, impulsada por los buenos resultados de los últimos Juegos Suramericanos
+NOTICIA17|Friedrich Nietzsche y el lugar de la interpretación en lo que consideramos verdadero: “No ha...
+DETALLE17|En diálogo con LA NACION, el especialista analizó la crisis de las certezas en la cotidianeidad y sostuvo que el pensamiento crítico permite cuestionar las estructuras que condicionan la existencia humana
 FUENTE17|La Nacion
-NOTICIA18|Disparos y la cabeza de un chancho. Diez años de prisión para el barra de Newell’s que plane...
-DETALLE18|Alejandro “Rengo” Ficcadenti aceptó en un juicio abreviado haber amedrentado a la familia del jugador. Ya cumplía una perpetua por el crimen de otro hincha
+NOTICIA18|Gabriel Rolón y su reflexión del significado de amar: aceptar las imperfecciones del otro y ...
+DETALLE18|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
 FUENTE18|La Nacion
-NOTICIA19|Tras ser internado de urgencia, Guillermo Coppola habló sobre su cuadro de salud
-DETALLE19|Fue hospitalizado por una complicación cardíaca derivada de una infección
+NOTICIA19|Llega un brusco cambio de tiempo antes de Año Nuevo: alerta por inestabilidad, tormentas sev...
+DETALLE19|El avance de un frente frío modificará las condiciones durante los últimos días de diciembre; qué regiones recibirán las lluvias más abundantes y cómo estará el tiempo para el brindis
 FUENTE19|La Nacion
-NOTICIA20|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE20|La divisa oficial operó a $1655 en el Banco Nación, mientras que el dólar blue se ubicó en los $1720 para la misma operación; qué pasó con las reservas
+NOTICIA20|Una frase de El Principito para repensar el amor propio y cómo manejamos las emociones en nu...
+DETALLE20|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
