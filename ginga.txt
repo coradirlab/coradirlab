@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|19.5 C - Nublado - Viento 16.4 km/h SO
-ACTUALIZADO|2026-12-29 16:01:22
+CLIMA|18.5 C - Nublado - Viento 10.8 km/h S
+ACTUALIZADO|2026-12-29 16:37:22
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Alerta por la calidad del agua en Brasil: las nuevas medidas que afectan a los destinos favo...
-DETALLE1|Después de 15 años, el país endureció las normas sobre vertidos cloacales e industriales, aunque su aplicación será gradual y no garantiza mejoras durante esta temporada
+NOTICIA1|El Gobierno impuso una restricción de cinco años para volver al Estado tras un retiro volunt...
+DETALLE1|La medida fija controles adicionales para las reincorporaciones y mantiene el esquema de dos bajas por cada contratación
 FUENTE1|La Nacion
-NOTICIA2|El ataque de Trump a Cuba y sus dichos sobre Taiwán encienden las alarmas en la isla ante un...
-DETALLE2|La ofensiva norteamericana contra La Habana y la afirmación del presidente de que Taipéi pertenece a Pekín alimentan los temores sobre un eventual cambio en la política de Washington
+NOTICIA2|Eric Hershberg: “Estados Unidos tiene la capacidad de incinerar la isla entera, pero no la v...
+DETALLE2|El politólogo Eric Hershberg, fundador del Centro de Estudios Latinoamericanos de la American University, advirtió a LA NACION sobre el costo interno que podría tener la operación en Cuba tras el golpe de las midterms
 FUENTE2|La Nacion
-NOTICIA3|Estados Unidos atacó a Cuba, EN VIVO: El Consejo de Seguridad de las Naciones Unidas convocó...
-DETALLE3|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
+NOTICIA3|Según los amigos de Facundo Herrera, nadie controló cuántas personas participaron en la fies...
+DETALLE3|“No nos hicieron firmar contrato, no nos pidieron documentos ni explicaron las medidas de seguridad; solo querían que paguemos”, aseguraron compañeros del joven que cayó al Río Luján
 FUENTE3|La Nacion
-NOTICIA4|Mar del Plata: asesinaron a balazos a un empleado municipal cuando salía de un cajero automá...
-DETALLE4|La víctima, Carlos Antonio Magliaccio, tenía 54 años y fue atacado por motochorros en la zona sur de la ciudad
-FUENTE4|La Nacion
-NOTICIA5|Sandra Pettovello recibió por primera vez en tres años a la cúpula de la CGT
-DETALLE5|La reunión fue en la sede de Capital Humano y se buscó comenzó a articular una mesa de diálogo con los sindicatos, que reclaman “paritarias sin techo”; habría un segundo encuentro en febrero
+NOTICIA4|Lautaro Martínez y su gol a Inglaterra en el Mundial: "Será recordado como los de Diego en e...
+DETALLE4|El delantero del Inter habló del Mundial en una entrevista con el Corriere della Sera.Recordó el cabezazo que llevó a la Selección a la final y explicó por qué no jugó contra España.Además, reveló su ilusión de heredar la camiseta número 10 de Messi.
+FUENTE4|Clarin
+NOTICIA5|En fotos. Todos los invitados a la concurrida fiesta que dio inicio a la temporada en La Huella
+DETALLE5|En José Ignacio, con la inauguración de un hotel se llevó a cabo la primera gran fiesta de la temporada
 FUENTE5|La Nacion
-NOTICIA6|Mercado Agroganadero: el Índice Novillo subió un 6,81%
-DETALLE6|En Cañuelas, los operadores del abasto y de la industria local ejercieron franca competencia para abastecerse de ganado
+NOTICIA6|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE6|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación
 FUENTE6|La Nacion
-NOTICIA7|El juez López Biscayart dictó la inhibición general de bienes de Adorni y su mujer y les pro...
-DETALLE7|El magistrado en lo penal económico habilitó la feria judicial de enero para avanzar con la causa por evasión; recibió el caso de los tribunales de Comodoro Py, donde el fiscal consideró que no había pruebas del delito de enriquecimiento ilícito
-FUENTE7|La Nacion
-NOTICIA8|Tras 15 años prófugo, el exmilitar Carlos Malatto será juzgado en Italia por crímenes de les...
-DETALLE8|Reside en Sicilia y tiene 77 años; deberá responder por el secuestro y homicidio agravado de ocho personas; el proceso comenzará el 15 de abril
+NOTICIA7|Tragedia aérea en Nigeria: un avión se estrelló cuando iba a aterrizar, murieron cuatro pers...
+DETALLE7|La aeronave cayó cuando se aproximaba al aeropuerto de Owerri, tras perder contacto con la torre de control. La única sobreviviente fue la copiloto, que fue trasladada a un hospital, mientras las autoridades investigan las causas del accidente.
+FUENTE7|Clarin
+NOTICIA8|Estados Unidos atacó a Cuba, EN VIVO: El Consejo de Seguridad de las Naciones Unidas convocó...
+DETALLE8|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
 FUENTE8|La Nacion
-NOTICIA9|Un motociclista fue víctima de un violento intento de robo en Rafael Calzada: quedó todo fil...
-DETALLE9|Dos delincuentes interceptaron a la víctima en un semáforo en rojo, en el cruce de la avenida República Argentina y Jorge; le apuntaron con un arma para robarle el vehículo
+NOTICIA9|Tiros y un herido en la puerta de la Uatre por una interna sindical
+DETALLE9|El incidente se produjo porque un grupo de opositores intentó ingresar a la sede de la Uatre, que fue intervenida por orden judicial
 FUENTE9|La Nacion
-NOTICIA10|Calendario de la selección argentina en 2027: rivales y todas las fechas clave
-DETALLE10|El seleccionado albiceleste comenzará el año con dos certezas: Lionel Scaloni seguirá siendo el entrenador y Lionel Messi ya no formará parte del plantel
-FUENTE10|La Nacion
-NOTICIA11|Según la psicología, hablar mucho no alcanza para caer bien
-DETALLE11|Un estudio con más de 600 adultos comprueba que indagar en los detalles de lo que cuenta la otra persona agiliza la fluidez del diálogo y aumenta la resonancia emocional compartida
-FUENTE11|La Nacion
-NOTICIA12|Los argentinos lideraron la compra de empresas en 2026
-DETALLE12|En el año hubo más de 150 fusiones y adquisiciones y los grupos locales protagonizaron más del 70%; para 2027 se espera un mercado más selectivo, atravesado por las elecciones
+NOTICIA10|Juegos, cocina y paseos: 40 actividades para estimular el aprendizaje de los chicos en vacac...
+DETALLE10|El término se refiere a la pérdida de las nuevas competencias adquiridas por los niños durante el año escolar.40 ideas para poner en práctica en casa, en el supermercado, en el auto o en la plaza.
+FUENTE10|Clarin
+NOTICIA11|Quiniela de Córdoba: resultado del sorteo de la Matutina de hoy, martes 29 de diciembre
+DETALLE11|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE11|Clarin
+NOTICIA12|Google confirma el robo de códigos de dos modelos de IA de Gemini en una filtración de datos
+DETALLE12|Es la primera vez que un gran desarrollador reconoce un robo de este tipo; el episodio agrava la preocupación en Washington por el espionaje
 FUENTE12|La Nacion
-NOTICIA13|Un ciberataque paraliza a la revista Nature en medio de un escándalo por datos falsos en cie...
-DETALLE13|La editorial científica detrás de la revista Nature desconectó sus plataformas tras detectar una intrusión, que coindice con el debate en la comunidad académica por el uso de IA para detectar datos inventados en investigaciones
+NOTICIA13|Evasión fiscal en la AFA: la Casación dejó firme los procesamientos de Tapia y Toviggino y s...
+DETALLE13|Los dirigentes fueron procesados en marzo por los delitos de apropiación indebida de tributos y recursos
 FUENTE13|La Nacion
-NOTICIA14|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE14|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación
-FUENTE14|La Nacion
-NOTICIA15|Por qué le dicen “La Toretto” a Felicitas Alvite, la influencer que atropelló y mató
-DETALLE15|La joven platense adoptó el apodo tras difundir contenidos donde alardeaba de su estilo de conducción temerario; el Tribunal Oral en lo Criminal N° 2 la condenó a diez años de prisión por homicidio simple con dolo eventual tras la muerte de Walter Armand
-FUENTE15|La Nacion
-NOTICIA16|Sigue creciendo la cobertura frente a un eventual salto del dólar y ya supera las compras de...
-DETALLE16|El 92% de los instrumentos financieros que ofrecen protección cambiaria corresponde a deuda del Tesoro; el volumen en manos privadas ya supera los niveles previos a las elecciones de 2025
+NOTICIA14|La Justicia ordenó la inhibición de bienes de Manuel Adorni y le prohibió salir del país
+DETALLE14|El juez Javier López Biscayart dictó las medidas contra el ex jefe de Gabinete y su esposa Bettina Angeletti. El matrimonio es investigado por supuesta evasión tributaria.
+FUENTE14|Clarin
+NOTICIA15|Corrupción en el fútbol: la Cámara de Casación confirmó el procesamiento de Tapia y Toviggin...
+DETALLE15|El tribunal rechazó las apelaciones del presidente y del tesorero de la entidad.Con esa decisión se ratificó que ambos dirigentes quedaron en condiciones de ir a juicio oral por retención de tributos de 19.300 millones de pesos.
+FUENTE15|Clarin
+NOTICIA16|Julio Soler: fue la venta récord de Lanús, citado por Scaloni a la selección y hoy busca rel...
+DETALLE16|El lateral izquierdo de 21 años, que emigró a Bournemouth en 2025, no logró continuidad en Europa y padeció lesiones
 FUENTE16|La Nacion
-NOTICIA17|Qué pasó en el centro porteño con UATRE, el sindicato de los peones rurales
-DETALLE17|Un enfrentamiento violento en el edificio central del gremio dejó al menos un herido; el conflicto escaló tras la llegada del delegado normalizador designado por la Justicia
+NOTICIA17|Cinco rituales sencillos de Año Nuevo para atraer el amor, el dinero y viajes en 2027
+DETALLE17|Desde brindar debajo de la mesa hasta guardar arroz en la billetera, una guía con las cábalas más populares de la medianoche y el significado detrás de cada una para recibir enero con nuevos objetivos
 FUENTE17|La Nacion
-NOTICIA18|Javier Milei y sus medidas, EN VIVO: crece la expectativa por el encuentro entre el Presiden...
-DETALLE18|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE18|La Nacion
-NOTICIA19|Qué se sabe de la condena a Felicitas Alvite, “La Toretto” de La Plata, por la muerte de un ...
-DETALLE19|El Tribunal Oral en lo Criminal N° 2 dio a conocer el lunes su decisión por unanimidad; los fundamentos del fallo y cómo continuará la situación de la joven
+NOTICIA18|Redescubrir los juegos de mesa, la invitación del Reino Unido tras prohibir las redes social...
+DETALLE18|La iniciativa fomenta el entretenimiento alternativo a las pantallas ante la medida prohibitiva, que busca mantener a los niños seguros en Internet.El mundo virtual, que aloja peligros como el grooming y plataformas demandadas por crear intencionadamente productos adictivos y perjudiciales, quedó en la mira de los g...
+FUENTE18|Clarin
+NOTICIA19|Javier Milei y sus medidas, EN VIVO: crece la expectativa por el encuentro entre el Presiden...
+DETALLE19|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE19|La Nacion
-NOTICIA20|Lentejas: el negocio de US$110 millones que espera su semilla y puede cubrir 200.000 hectáreas
-DETALLE20|La Argentina lleva tres décadas sin incorporar variedades nuevas de lenteja; la experiencia de la arveja muestra que se puede cambiar con la ley de semillas vigente
+NOTICIA20|Sandra Pettovello recibió por primera vez en tres años a la cúpula de la CGT
+DETALLE20|La reunión fue en la sede de Capital Humano y se buscó comenzó a articular una mesa de diálogo con los sindicatos, que reclaman “paritarias sin techo”; habría un segundo encuentro en febrero
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
