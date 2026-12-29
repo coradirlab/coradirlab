@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15 C - Despejado - Viento 33.8 km/h O
-ACTUALIZADO|2026-12-29 00:31:09
+CLIMA|14.6 C - Despejado - Viento 32.4 km/h O
+ACTUALIZADO|2026-12-29 01:01:11
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La cantina de barrio que recupera las recetas de una abuela siciliana y sirve platos para co...
-DETALLE1|Un cuaderno manuscrito que atravesó generaciones inspiró la cocina de Pietro, un restaurante que recupera los sabores de los inmigrantes italianos, con pastas caseras, porciones abundantes y espíritu familiar.
+NOTICIA1|Ataque de Estados Unidos a Cuba: de Sheinbaum a Lula, qué dijeron los presidentes de la región
+DETALLE1|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE1|La Nacion
-NOTICIA2|La agenda de la TV del martes: juega Manchester City en la Premier League, el Championship y...
-DETALLE2|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
+NOTICIA2|MasterChef Celebrity: de una inesperada eliminación, al lapidario comentario de Edith Hermid...
+DETALLE2|Una nueva gala de eliminación significó el inesperado adiós a un participante
 FUENTE2|La Nacion
-NOTICIA3|Miserias y prodigios del año que se va
-DETALLE3|Transitorios como somos, en esta época hacemos recuento de lo que ha ocurrido y de lo que nos ha ocurrido, porque vivimos de la persistencia de la memoria
+NOTICIA3|Rating: cuánto midió la última gala de eliminación del año de Masterchef Celebrity
+DETALLE3|El reality de cocina de Telefe fue seguido por más de 890.000 televidentes, en AMBA, según la medidora Ibope
 FUENTE3|La Nacion
-NOTICIA4|Donald Trump y Emmanuel Macron se cruzaron en redes sociales tras el ataque de Estados Unido...
-DETALLE4|El presidente francés cuestionó el accionar militar: “Viola el derecho internacional”; Trump reaccionó con dureza; dijo que Macron pronto será “expresidente” y que “no tiene nada que ver” con Cuba
+NOTICIA4|La cantina de barrio que recupera las recetas de una abuela siciliana y sirve platos para co...
+DETALLE4|Un cuaderno manuscrito que atravesó generaciones inspiró la cocina de Pietro, un restaurante que recupera los sabores de los inmigrantes italianos, con pastas caseras, porciones abundantes y espíritu familiar.
 FUENTE4|La Nacion
-NOTICIA5|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
-DETALLE5|Donald Trump dijo que Cuba servía de “base” para “potencias extranjeras”; advirtió que EE.UU. “podría ir hasta el final” respecto a ese país centroamericano
+NOTICIA5|La agenda de la TV del martes: juega Manchester City en la Premier League, el Championship y...
+DETALLE5|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
 FUENTE5|La Nacion
-NOTICIA6|“Cuba constituye una de las demostraciones empíricas más contundentes del fracaso del social...
-DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA6|Miserias y prodigios del año que se va
+DETALLE6|Transitorios como somos, en esta época hacemos recuento de lo que ha ocurrido y de lo que nos ha ocurrido, porque vivimos de la persistencia de la memoria
 FUENTE6|La Nacion
-NOTICIA7|Cambios positivos en el régimen de biocombustibles
-DETALLE7|La nueva ley tiene un espíritu desregulador que mejorará la eficiencia y la competitividad de una actividad clave
+NOTICIA7|Donald Trump y Emmanuel Macron se cruzaron en redes sociales tras el ataque de Estados Unido...
+DETALLE7|El presidente francés cuestionó el accionar militar: “Viola el derecho internacional”; Trump reaccionó con dureza; dijo que Macron pronto será “expresidente” y que “no tiene nada que ver” con Cuba
 FUENTE7|La Nacion
-NOTICIA8|Cristiano Ronaldo pidió por la paz mundial tras recibir el premio a mejor futbolista de la h...
-DETALLE8|El delantero portugués fue condecorado en la ceremonia de los Globe Soccer Awards, realizada en Dubái, y dejó un mensaje para los líderes del mundo
+NOTICIA8|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
+DETALLE8|Donald Trump dijo que Cuba servía de “base” para “potencias extranjeras”; advirtió que EE.UU. “podría ir hasta el final” respecto a ese país centroamericano
 FUENTE8|La Nacion
-NOTICIA9|Recorremos un departamento lleno de guiños locales y detalles a medida en el exclusivo barri...
-DETALLE9|La disposición del edificio sobre la esquina se convirtió en el punto de partida para el diseño interior de esta vivienda familiar
+NOTICIA9|“Cuba constituye una de las demostraciones empíricas más contundentes del fracaso del social...
+DETALLE9|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE9|La Nacion
-NOTICIA10|La constante confusión entre institución y persona
-DETALLE10|Aquietadas las aguas tras el escándalo por el previsto homenaje a Santucho en la UBA, suspendido en noviembre pasado, cabe tener siempre presente que quienes ejercen la función pública no deben desde el mero capricho imponer convicciones y sentimientos personales, soslayando las leyes que rigen los organismos a los ...
+NOTICIA10|Cambios positivos en el régimen de biocombustibles
+DETALLE10|La nueva ley tiene un espíritu desregulador que mejorará la eficiencia y la competitividad de una actividad clave
 FUENTE10|La Nacion
-NOTICIA11|Una errónea reforma educativa
-DETALLE11|
+NOTICIA11|Cristiano Ronaldo pidió por la paz mundial tras recibir el premio a mejor futbolista de la h...
+DETALLE11|El delantero portugués fue condecorado en la ceremonia de los Globe Soccer Awards, realizada en Dubái, y dejó un mensaje para los líderes del mundo
 FUENTE11|La Nacion
-NOTICIA12|Cartas de lectores. Trump y Cuba, aprender a respetar, modelos
-DETALLE12|
+NOTICIA12|Recorremos un departamento lleno de guiños locales y detalles a medida en el exclusivo barri...
+DETALLE12|La disposición del edificio sobre la esquina se convirtió en el punto de partida para el diseño interior de esta vivienda familiar
 FUENTE12|La Nacion
-NOTICIA13|Hay alerta amarilla por tormentas y vientos fuertes para este martes 29 de diciembre: las pr...
-DETALLE13|El Servicio Meteorológico Nacional advirtió por condiciones adversas en distintas regiones; en la ciudad de Buenos Aires la máxima será de 30°C
+NOTICIA13|La constante confusión entre institución y persona
+DETALLE13|Aquietadas las aguas tras el escándalo por el previsto homenaje a Santucho en la UBA, suspendido en noviembre pasado, cabe tener siempre presente que quienes ejercen la función pública no deben desde el mero capricho imponer convicciones y sentimientos personales, soslayando las leyes que rigen los organismos a los ...
 FUENTE13|La Nacion
-NOTICIA14|Alberto-Cristina, el espejo impensado ​​​​​​​en el que se miran Milei y Bullrich
-DETALLE14|Ante la incertidumbre creciente a nivel local e internacional, el oficialismo se enfoca en emular la lógica electoral del kirchnerismo en 2019: ganar con más del 45% de los votos
+NOTICIA14|Cartas de lectores. Trump y Cuba, aprender a respetar, modelos
+DETALLE14|
 FUENTE14|La Nacion
-NOTICIA15|Milei retroalimenta la lógica populista
-DETALLE15|El nuevo proyecto consistió en copiar los métodos kirchneristas para hacer lo contrario, en una suerte de plagio en espejo en el que el enemigo se mimetiza y usa sus mismas herramientas
+NOTICIA15|Una errónea reforma educativa
+DETALLE15|
 FUENTE15|La Nacion
-NOTICIA16|Antonio Vizintín: el fotógrafo de la tragedia de los Andes que se cambió de asiento en el av...
-DETALLE16|
+NOTICIA16|Hay alerta amarilla por tormentas y vientos fuertes para este martes 29 de diciembre: las pr...
+DETALLE16|El Servicio Meteorológico Nacional advirtió por condiciones adversas en distintas regiones; en la ciudad de Buenos Aires la máxima será de 30°C
 FUENTE16|La Nacion
-NOTICIA17|Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington
-DETALLE17|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA17|Alberto-Cristina, el espejo impensado ​​​​​​​en el que se miran Milei y Bullrich
+DETALLE17|Ante la incertidumbre creciente a nivel local e internacional, el oficialismo se enfoca en emular la lógica electoral del kirchnerismo en 2019: ganar con más del 45% de los votos
 FUENTE17|La Nacion
-NOTICIA18|Ray Dalio, multimillonario estadounidense, advierte sobre el valor del dinero: "Cuando hay d...
-DETALLE18|El multimillonario estadounidense advirtió sobre los riesgos del endeudamiento público y la pérdida de valor del dinero. Explicó por qué los gobiernos pueden preferir la inflación antes que dejar de pagar sus deudas.
-FUENTE18|Clarin
-NOTICIA19|Dolor en México: murió la esposa de Julián Quiñones, goleador de la selección en el Mundial
-DETALLE19|Ana Gabriela Amato, modelo e influencer, estaba casada con el delantero desde 2022. El club del futbolista confirmó la dura noticia que generó conmoción.
-FUENTE19|Clarin
-NOTICIA20|Gabriel Rolón examina el peso del pasado en la búsqueda de la felicidad: “A veces uno desea ...
-DETALLE20|El psicólogo reflexionó sobre la tendencia a idealizar los recuerdos o postergar el bienestar para el futuro; “Lo que fue ya está perdido”, sostuvo
-FUENTE20|La Nacion
+NOTICIA18|Milei retroalimenta la lógica populista
+DETALLE18|El nuevo proyecto consistió en copiar los métodos kirchneristas para hacer lo contrario, en una suerte de plagio en espejo en el que el enemigo se mimetiza y usa sus mismas herramientas
+FUENTE18|La Nacion
+NOTICIA19|Antonio Vizintín: el fotógrafo de la tragedia de los Andes que se cambió de asiento en el av...
+DETALLE19|
+FUENTE19|La Nacion
+NOTICIA20|Ray Dalio, multimillonario estadounidense, advierte sobre el valor del dinero: "Cuando hay d...
+DETALLE20|El multimillonario estadounidense advirtió sobre los riesgos del endeudamiento público y la pérdida de valor del dinero. Explicó por qué los gobiernos pueden preferir la inflación antes que dejar de pagar sus deudas.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
