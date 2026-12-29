@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|13.8 C - Despejado - Viento 32.1 km/h O
-ACTUALIZADO|2026-12-29 02:01:14
+CLIMA|13.4 C - Despejado - Viento 30.9 km/h O
+ACTUALIZADO|2026-12-29 02:30:55
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington y Trump no ...
-DETALLE1|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
+NOTICIA1|Este martes se vota en la provincia la reforma del sistema de aprobación del secundario
+DETALLE1|El proyecto de la gobernación empezó a tratarse la semana pasada en el Consejo General de Cultura y Educación
 FUENTE1|La Nacion
-NOTICIA2|“El caudal es monstruoso”: las 12 horas dramáticas que jaquearon a Paso de la Patria y el le...
-DETALLE2|Una crecida extraordinaria del Paraná dejó entre el 80% y el 85% de la ciudad correntina inundada; comerciantes, guías de pesca y vecinos intentan rescatar sus pertenencias
+NOTICIA2|Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington y Trump no ...
+DETALLE2|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
 FUENTE2|La Nacion
-NOTICIA3|La Unión Europea pidió “máxima contención” para evitar una escalada militar tras la operació...
-DETALLE3|La declaración, difundida por la jefa de la diplomacia comunitaria, Kaja Kallas, señala la “preocupación por la acción militar contra Cuba”. Los Veintiséis instaron a “todas las partes a ejercer la máxima contención, evitar nuevas acciones militares y reducir las tensiones”
-FUENTE3|Infobae Mundo
-NOTICIA4|Guillermo Coppola fue internado de urgencia: investigan una posible complicación cardíaca de...
-DETALLE4|El exrepresentante de Diego Maradona, de 78 años, permanecería bajo supervisión médica en el Sanatorio Finochietto; según trascendió, los profesionales le realizan distintos estudios y el cuadro estaría bajo control
+NOTICIA3|Frase del día de Epicuro sobre cómo entender la felicidad: “Ser feliz es que no duela”
+DETALLE3|En una entrevista exclusiva para LA NACION, Darío Sztajnszrajber profundizó en el concepto de “sentirse realizado” y reflexionó sobre la filosofía
+FUENTE3|La Nacion
+NOTICIA4|Javier Milei y sus medidas, EN VIVO: crece la expectativa por el encuentro entre el mandatar...
+DETALLE4|El minuto a minuto de las decisiones del jefe de Estados, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Trump calificó de exitosa la operación militar en Cuba y no descartó nuevos ataques
-DETALLE5|El presidente de Estados Unidos afirmó el lunes que el gobierno de la isla estaba desarrollando armas “increíblemente sofisticadas”
+NOTICIA5|“El caudal es monstruoso”: las 12 horas dramáticas que jaquearon a Paso de la Patria y el le...
+DETALLE5|Una crecida extraordinaria del Paraná dejó entre el 80% y el 85% de la ciudad correntina inundada; comerciantes, guías de pesca y vecinos intentan rescatar sus pertenencias
 FUENTE5|La Nacion
-NOTICIA6|Javier Milei y sus medidas, EN VIVO: crece la expectativa por el encuentro entre el mandatar...
-DETALLE6|El minuto a minuto de las decisiones del jefe de Estados, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE6|La Nacion
-NOTICIA7|Un piloto de American Airlines consoló a un bebé exhausto durante un vuelo y su gesto de ter...
-DETALLE7|Viajaba fuera de servicio cuando coincidió en un avión con una madre y sus dos hijos pequeños en un vuelo de Chicago a Dallas.
-FUENTE7|Clarin
-NOTICIA8|"Diciembre huele a jazmines y a nostalgia..."
-DETALLE8|
-FUENTE8|Clarin
-NOTICIA9|La tormenta que atraviesa EE.UU. con una bomba ciclónica, nieve y temperatura inusual
-DETALLE9|Una bomba ciclónica atraviesa EE.UU. con nieve y temperaturas inusuales. Más de 60 millones de personas están bajo alerta por inundaciones en varias regiones
-FUENTE9|La Nacion
-NOTICIA10|Ataque de Estados Unidos a Cuba: de Sheinbaum a Lula, qué dijeron los presidentes de la región
-DETALLE10|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA6|Una cantante murió junto a su hija y su nieto en un incendio que destruyó su casa en Tierra ...
+DETALLE6|Los bomberos encontraron los cuerpos de las víctimas, de 39, 11 y 4 años, tras controlar las llamas en la vivienda ubicada en Río Grande.La artista integraba la Orquesta Municipal Kayén y era profesora de canto.
+FUENTE6|Clarin
+NOTICIA7|La Unión Europea pidió “máxima contención” para evitar una escalada militar tras la operació...
+DETALLE7|La declaración, difundida por la jefa de la diplomacia comunitaria, Kaja Kallas, señala la “preocupación por la acción militar contra Cuba”. Los Veintiséis instaron a “todas las partes a ejercer la máxima contención, evitar nuevas acciones militares y reducir las tensiones”
+FUENTE7|Infobae Mundo
+NOTICIA8|Guillermo Coppola fue internado de urgencia: investigan una posible complicación cardíaca de...
+DETALLE8|El exrepresentante de Diego Maradona, de 78 años, permanecería bajo supervisión médica en el Sanatorio Finochietto; según trascendió, los profesionales le realizan distintos estudios y el cuadro estaría bajo control
+FUENTE8|La Nacion
+NOTICIA9|Lindsey Vonn, campeona olímpica de esquí, sobre cómo combinar el trabajo y la vida personal:...
+DETALLE9|La campeona olímpica explicó cómo organiza sus responsabilidades después de décadas dedicadas al deporte. Su filosofía consiste en aceptar que no siempre es posible atender todo por igual.
+FUENTE9|Clarin
+NOTICIA10|Trump calificó de exitosa la operación militar en Cuba y no descartó nuevos ataques
+DETALLE10|El presidente de Estados Unidos afirmó el lunes que el gobierno de la isla estaba desarrollando armas “increíblemente sofisticadas”
 FUENTE10|La Nacion
-NOTICIA11|MasterChef Celebrity: de una inesperada eliminación, al lapidario comentario de Edith Hermid...
-DETALLE11|Una nueva gala de eliminación significó el inesperado adiós a un participante
-FUENTE11|La Nacion
-NOTICIA12|Rating: cuánto midió la última gala de eliminación del año de Masterchef Celebrity
-DETALLE12|El reality de cocina de Telefe fue seguido por más de 890.000 televidentes, en AMBA, según la medidora Ibope
-FUENTE12|La Nacion
-NOTICIA13|A los 90 años, cumplió una promesa que les hizo a sus padres y evitó que el bosque de su fam...
-DETALLE13|Michael Uihlein quería evitar que el terreno familiar se dividiera para desarrollos.Un acuerdo de conservación mantiene la tierra en manos privadas y limita su urbanización.
+NOTICIA11|La psicología dice que las personas amables pero sin amigos íntimos a menudo pasaron décadas...
+DETALLE11|La falta de reciprocidad emocional puede explicar por qué quienes siempre están dispuestos a ayudar experimentan una profunda sensación de soledad.
+FUENTE11|Clarin
+NOTICIA12|Un piloto de American Airlines consoló a un bebé exhausto durante un vuelo y su gesto de ter...
+DETALLE12|Viajaba fuera de servicio cuando coincidió en un avión con una madre y sus dos hijos pequeños en un vuelo de Chicago a Dallas.
+FUENTE12|Clarin
+NOTICIA13|"Diciembre huele a jazmines y a nostalgia..."
+DETALLE13|
 FUENTE13|Clarin
-NOTICIA14|Buenas noticias en Nueva York: revisan solicitudes del seguro de desempleo rechazadas por er...
-DETALLE14|El Departamento de Trabajo asegura que ya corrigió los fallos que habían sido detectados en el nuevo sistema.Algunas personas denunciaron que llegaron a suspenderles los pagos semanales.
-FUENTE14|Clarin
-NOTICIA15|La cantina de barrio que recupera las recetas de una abuela siciliana y sirve platos para co...
-DETALLE15|Un cuaderno manuscrito que atravesó generaciones inspiró la cocina de Pietro, un restaurante que recupera los sabores de los inmigrantes italianos, con pastas caseras, porciones abundantes y espíritu familiar.
+NOTICIA14|La tormenta que atraviesa EE.UU. con una bomba ciclónica, nieve y temperatura inusual
+DETALLE14|Una bomba ciclónica atraviesa EE.UU. con nieve y temperaturas inusuales. Más de 60 millones de personas están bajo alerta por inundaciones en varias regiones
+FUENTE14|La Nacion
+NOTICIA15|Ataque de Estados Unidos a Cuba: de Sheinbaum a Lula, qué dijeron los presidentes de la región
+DETALLE15|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE15|La Nacion
-NOTICIA16|La agenda de la TV del martes: juega Manchester City en la Premier League, el Championship y...
-DETALLE16|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
+NOTICIA16|MasterChef Celebrity: de una inesperada eliminación, al lapidario comentario de Edith Hermid...
+DETALLE16|Una nueva gala de eliminación significó el inesperado adiós a un participante
 FUENTE16|La Nacion
-NOTICIA17|Miserias y prodigios del año que se va
-DETALLE17|Transitorios como somos, en esta época hacemos recuento de lo que ha ocurrido y de lo que nos ha ocurrido, porque vivimos de la persistencia de la memoria
+NOTICIA17|Rating: cuánto midió la última gala de eliminación del año de Masterchef Celebrity
+DETALLE17|El reality de cocina de Telefe fue seguido por más de 890.000 televidentes, en AMBA, según la medidora Ibope
 FUENTE17|La Nacion
-NOTICIA18|Donald Trump y Emmanuel Macron se cruzaron en redes sociales tras el ataque de Estados Unido...
-DETALLE18|El presidente francés cuestionó el accionar militar: “Viola el derecho internacional”; Trump reaccionó con dureza; dijo que Macron pronto será “expresidente” y que “no tiene nada que ver” con Cuba
-FUENTE18|La Nacion
-NOTICIA19|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
-DETALLE19|Donald Trump dijo que Cuba servía de “base” para “potencias extranjeras”; advirtió que EE.UU. “podría ir hasta el final” respecto a ese país centroamericano
-FUENTE19|La Nacion
-NOTICIA20|“Cuba constituye una de las demostraciones empíricas más contundentes del fracaso del social...
-DETALLE20|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA18|A los 90 años, cumplió una promesa que les hizo a sus padres y evitó que el bosque de su fam...
+DETALLE18|Michael Uihlein quería evitar que el terreno familiar se dividiera para desarrollos.Un acuerdo de conservación mantiene la tierra en manos privadas y limita su urbanización.
+FUENTE18|Clarin
+NOTICIA19|Buenas noticias en Nueva York: revisan solicitudes del seguro de desempleo rechazadas por er...
+DETALLE19|El Departamento de Trabajo asegura que ya corrigió los fallos que habían sido detectados en el nuevo sistema.Algunas personas denunciaron que llegaron a suspenderles los pagos semanales.
+FUENTE19|Clarin
+NOTICIA20|La cantina de barrio que recupera las recetas de una abuela siciliana y sirve platos para co...
+DETALLE20|Un cuaderno manuscrito que atravesó generaciones inspiró la cocina de Pietro, un restaurante que recupera los sabores de los inmigrantes italianos, con pastas caseras, porciones abundantes y espíritu familiar.
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
