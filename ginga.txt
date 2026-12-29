@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17 C - Mayormente despejado - Viento 24.8 km/h SO
-ACTUALIZADO|2026-12-29 12:34:09
+CLIMA|17.3 C - Mayormente despejado - Viento 23.6 km/h SO
+ACTUALIZADO|2026-12-29 13:01:12
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|La curiosa isla de Tailandia que parece partida en tres partes
-DETALLE1|Ubicado frente a Koh Tao, el lugar combina navegación breve, sectores de baño, esnórquel y una capacidad limitada durante la temporada alta
-FUENTE1|Infobae Mundo
+NOTICIA1|Sandra Pettovello recibe por primera vez en tres años a la cúpula de la CGT
+DETALLE1|La reunión es en la sede de Capital Humano y se buscar articular una mesa de diálogo con los sindicatos, que reclaman “paritarias libres”
+FUENTE1|La Nacion
 NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
 DETALLE2|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación
 FUENTE2|La Nacion
-NOTICIA3|La Argentina y Cuba, en el peor momento de una relación bilateral marcada por vaivenes
-DETALLE3|El vínculo diplomático está reducido al mínimo desde las votaciones a favor del bloqueo en la ONU; Milei volvió a alinearse con Trump y apoyó el ataque militar al régimen
+NOTICIA3|Tiros y un herido en la puerta de la Uatre por una interna sindical
+DETALLE3|El incidente se produjo porque un grupo de opositores intentó ingresar a la sede de la Uatre, que fue intervenida por orden judicial
 FUENTE3|La Nacion
-NOTICIA4|Polémica con la billetera cripto Ripio en redes por un incidente informático informado como ...
-DETALLE4|La billetera cripto dijo el lunes por la tarde que suspendía parte de sus operaciones por tareas de mantenimiento; hoy su CEO dijo que se trató de un incidente informático
+NOTICIA4|Javier Milei y sus medidas, EN VIVO: crece la expectativa por el encuentro entre el Presiden...
+DETALLE4|El minuto a minuto de las decisiones del jefe de Estados, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Exponenciar cerró 2026 con nuevos negocios, más eventos y la incorporación de BA Ferial
-DETALLE5|La compañía amplió su actividad con la concesión del antiguo predio de Costa Salguero por 10 años, consolidó sus exposiciones agroindustriales y proyecta nuevos encuentros para el año que comienza
+NOTICIA5|Un mecánico advirtió sobre el costo de reparar los autos y lanzó una dura predicción: “En ci...
+DETALLE5|Los nuevos diseños de fabricación y la modalidad de comercialización de los repuestos encarecen los arreglos, según el mecánico Enrique Álvarez
 FUENTE5|La Nacion
-NOTICIA6|La historia de Charalampos Kostoulas: le dicen “Babistuta”, pero el griego que brilla en la ...
-DETALLE6|El atacante, de 19 aby que juega con la camiseta del mismo número, es una de las figuras de Brighton, otra vez la revelación
+NOTICIA6|“Yo voy en cana y vamos todos en cana”: los audios que muestran cómo fue la maniobra del dól...
+DETALLE6|El fiscal Franco Picardi presentó ayer un dictamen de más de 500 páginas en el que pidió 79 indagatorias; una prueba clave fueron los mensajes que cruzaron los acusados, revelados por los investigadores
 FUENTE6|La Nacion
-NOTICIA7|El diagnóstico del titular de la UIA sobre el presente de la industria: “Es el sector más im...
-DETALLE7|Martín Rappallini enumeró la “caída de la actividad, la apertura económica y la competencia desleal” como algunas de las razones; críticas a las políticas del Gobierno
+NOTICIA7|Melatonina o magnesio, ¿cuál es mejor para cuando no se puede dormir de corrido?
+DETALLE7|Ambos son suplementos de venta libre y prometen relajar el cuerpo e inducir al sueño en poco tiempo; qué pasa cuando se los consume a largo plazo
 FUENTE7|La Nacion
-NOTICIA8|Aerolíneas Argentinas desvía sus vuelos a Miami para evitar el espacio aéreo cubano
-DETALLE8|Estados Unidos extendió las restricciones aéreas sobre la isla; la modificación de la ruta suma hasta 20 minutos de viaje, según fuentes de la compañía
-FUENTE8|La Nacion
-NOTICIA9|Córdoba: hallaron a un abogado ejecutado en el baúl de un Audi e investigan a un policía
-DETALLE9|La víctima fue identificada como Diego Britos; el sospechoso tendría una deuda con el letrado por 50.000 dólares
+NOTICIA8|La curiosa isla de Tailandia que parece partida en tres partes
+DETALLE8|Ubicado frente a Koh Tao, el lugar combina navegación breve, sectores de baño, esnórquel y una capacidad limitada durante la temporada alta
+FUENTE8|Infobae Mundo
+NOTICIA9|Vaca Muerta y las vacas vivas: sacar el freno de mano para más inversiones en el campo
+DETALLE9|El campo y la energía son los dos grandes motores de la economía argentina, pero mientras Vaca Muerta despega, el agro sigue frenado por las retenciones; reglas claras por ley y garantías similares al RIGI permitirían multiplicar la inversión y las exportaciones
 FUENTE9|La Nacion
-NOTICIA10|En el final de la cosecha, los productores necesitan un 42% más de trigo que hace un año par...
-DETALLE10|Un informe de Coninagro reveló que el cereal también perdió poder de compra frente a los salarios rurales y los fletes; en cambio, ganó frente a la maquinaria agrícola y las semillas
+NOTICIA10|Los ataques de Trump contra Cuba desatan una ola de condenas y ponen a prueba a los aliados ...
+DETALLE10|China y Rusia convocaron a una reunión de emergencia del Consejo de Seguridad de la ONU; Gran Bretaña y Australia dijeron que no apoyan la ofensiva, pero evitaron condenarla
 FUENTE10|La Nacion
-NOTICIA11|El enigmático video de Matías Palleiro que Jimena Barón tuvo que salir a explicar: “Me preoc...
-DETALLE11|A una semana del trasplante de riñón al que se sometió la actriz, el empresario dio a entender que compró la casa de campo que le prometió, pero ella lo contradijo
+NOTICIA11|Picante, Ágata Lescano reveló los verdaderos motivos de su separación de Marcelo Tinelli
+DETALLE11|La entrenadora se refirió al final de su romance con el conductor
 FUENTE11|La Nacion
-NOTICIA12|“El caudal es monstruoso”: las 12 horas dramáticas que jaquearon a Paso de la Patria y el le...
-DETALLE12|Una crecida extraordinaria del Paraná dejó entre el 80% y el 85% de la ciudad correntina inundada; comerciantes, guías de pesca y vecinos intentan rescatar sus pertenencias
+NOTICIA12|Cómo es la mansión de Wanda Nara que salió a la venta por la mitad de su precio
+DETALLE12|La empresaria decidió desprenderse de la propiedad ubicada en uno de los barrios más exclusivos de Nordelta
 FUENTE12|La Nacion
-NOTICIA13|Música, alcohol y DJ a bordo: cómo era la fiesta en el yate, según las redes de Facundo Herr...
-DETALLE13|La Prefectura Naval continúa con un rastrillaje en la zona donde fue visto por última vez el muchacho de 22 años
+NOTICIA13|Estados Unidos atacó a Cuba, EN VIVO: El Consejo de Seguridad de las Naciones Unidas convocó...
+DETALLE13|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
 FUENTE13|La Nacion
-NOTICIA14|Serie Río de la Plata: equipos, formato y cuándo se juega
-DETALLE14|El Torneo de Verano se disputa en Uruguay y la Argentina en plena pretemporada, con la participación de River, San Lorenzo, Gimnasia, Huracán, Talleres, Estudiantes, Vélez y Banfield
+NOTICIA14|“Se alinearon los patitos”: los dos récords de la minería en 2026 y la advertencia que llega...
+DETALLE14|El superávit comercial llegó a US$6557 millones en 11 meses y se aprobaron 10 proyectos en el RIGI; el derrame en una mina chilena expone el desafío de las provincias para fortalecer los controles
 FUENTE14|La Nacion
-NOTICIA15|Estados Unidos atacó a Cuba, EN VIVO: El Consejo de Seguridad de las Naciones Unidas convocó...
-DETALLE15|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
+NOTICIA15|La Argentina y Cuba, en el peor momento de una relación bilateral marcada por vaivenes
+DETALLE15|El vínculo diplomático está reducido al mínimo desde las votaciones a favor del bloqueo en la ONU; Milei volvió a alinearse con Trump y apoyó el ataque militar al régimen
 FUENTE15|La Nacion
-NOTICIA16|El arroz bajo la mirada de los nutricionistas: por qué suele ser fácil de digerir y qué dest...
-DETALLE16|El nutricionista Diego Sívori visitó los estudios de LN+ para analizar el contenido calórico de algunos alimentos y desterró varios mitos instalados
+NOTICIA16|Polémica con la billetera cripto Ripio en redes por un incidente informático informado como ...
+DETALLE16|La billetera cripto dijo el lunes por la tarde que suspendía parte de sus operaciones por tareas de mantenimiento; hoy su CEO dijo que se trató de un incidente informático
 FUENTE16|La Nacion
-NOTICIA17|Súper Niño: el fenómeno se extenderá hasta mayo con tormentas severas, calores extremos e in...
-DETALLE17|Según un informe de la Bolsa de Cereales de Buenos Aires, el fenómeno mantendrá una elevada intensidad durante el verano y el inicio del otoño, con lluvias por encima de la media en el nordeste y el noroeste
+NOTICIA17|Exponenciar cerró 2026 con nuevos negocios, más eventos y la incorporación de BA Ferial
+DETALLE17|La compañía amplió su actividad con la concesión del antiguo predio de Costa Salguero por 10 años, consolidó sus exposiciones agroindustriales y proyecta nuevos encuentros para el año que comienza
 FUENTE17|La Nacion
-NOTICIA18|"Star Wars" cumple 50 años en 2027 y en febrero llegará a los cines una versión restaurada
-DETALLE18|Se estrenará el 19 de febrero en miles de cines de todo el mundo.Todos los otros eventos que habrá.
-FUENTE18|Clarin
-NOTICIA19|La Iglesia creó una mesa técnica para impulsar la reglamentación de la ley contra la ludopat...
-DETALLE19|La iniciativa fue impulsada por la Comisión Episcopal de Pastoral Social y la Comisión Nacional de Justicia y Paz. El espacio buscará aportar conocimientos técnicos y coordinar acciones con organismos del Estado para fortalecer la prevención, la asistencia y la protección de niños y adolescentes.
-FUENTE19|Clarin
-NOTICIA20|Criadores expertos coinciden: "Un chow chow elige a una persona de la familia y se convierte...
-DETALLE20|Aunque puede desarrollar apego y proteger a toda la familia, su independencia, sus necesidades de socialización y sus hábitos requieren conocer las particularidades de la raza antes de incorporarla a una vivienda.
-FUENTE20|Clarin
+NOTICIA18|La historia de Charalampos Kostoulas: le dicen “Babistuta”, pero el griego que brilla en la ...
+DETALLE18|El atacante, de 19 años y que juega con la camiseta del mismo número, es una de las figuras de Brighton, otra vez la revelación
+FUENTE18|La Nacion
+NOTICIA19|El diagnóstico del titular de la UIA sobre el presente de la industria: “Es el sector más im...
+DETALLE19|Martín Rappallini enumeró la “caída de la actividad, la apertura económica y la competencia desleal” como algunas de las razones; críticas a las políticas del Gobierno
+FUENTE19|La Nacion
+NOTICIA20|Aerolíneas Argentinas desvía sus vuelos a Miami para evitar el espacio aéreo cubano
+DETALLE20|Estados Unidos extendió las restricciones aéreas sobre la isla; la modificación de la ruta suma hasta 20 minutos de viaje, según fuentes de la compañía
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
