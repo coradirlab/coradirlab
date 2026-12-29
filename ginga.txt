@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.3 C - Mayormente despejado - Viento 22.4 km/h S
-ACTUALIZADO|2026-12-29 20:01:17
+CLIMA|17.1 C - Mayormente despejado - Viento 22.1 km/h SO
+ACTUALIZADO|2026-12-29 20:28:35
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Estados Unidos atacó a Cuba, EN VIVO: fuertes cruces en el Consejo de Seguridad de la ONU po...
-DETALLE1|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
+NOTICIA1|Arrestaron a un adolescente de 14 años por el asesinato del joven al que intentaron robarle ...
+DETALLE1|La policía busca a cuatro prófugos que serían los cómplices del menor detenido en La Matanza
 FUENTE1|La Nacion
-NOTICIA2|Los expertos en veterinaria coinciden: agregar avena en la comida de los perros es bueno si ...
-DETALLE2|La inclusión de este cereal en la dieta canina aporta nutrientes clave si se respeta la preparación adecuada; los especialistas advierten sobre riesgos asociados a los aditivos
+NOTICIA2|Un joven fue asesinado por un grupo de delincuentes para robarle su moto cuando iba a trabaj...
+DETALLE2|El hecho ocurrió en el partido de Isidro Casanova, donde la víctima fue interceptada de modo violento; hubo protestas de vecinos para exigir justicia
 FUENTE2|La Nacion
-NOTICIA3|Mar del Plata: asesinaron a balazos a un empleado municipal cuando salía de un cajero automá...
-DETALLE3|La víctima, Carlos Antonio Migliaccio, tenía 58 años y fue atacado por motochorros en la zona sur de la ciudad
+NOTICIA3|Gerónimo Rulli aprovechó su oportunidad en Manchester City: dos grandes atajadas y el arco e...
+DETALLE3|El argentino fue determinante en el empate ante Everton, días después de que Enzo Maresca cuestionara los errores de Donnarumma
 FUENTE3|La Nacion
-NOTICIA4|Alexis Mac Allister habló de su futuro y abrió un debate: qué clubes argentinos se parecen a...
-DETALLE4|El volante dijo que, tras el retiro de Messi, la selección necesita volver a conectar con la gente: “hay jóvenes con mucho talento”
+NOTICIA4|Luis de la Fuente, entrenador de España: “Habría sido feliz incluso sin el éxito”
+DETALLE4|El DT de España describió sus sensaciones más profundas
 FUENTE4|La Nacion
-NOTICIA5|La tragedia de los Pomar: el auto rojo que nadie encontró, las teorías disparatadas y los 24...
-DETALLE5|Fernando, Gabriela Viagrán y sus dos hijas viajaban de José Mármol a Pergamino cuando sufrieron un accidente fatal; mientras el país entero seguía el caso, los investigadores multiplicaban las hipótesis más insólitas
+NOTICIA5|“El que no considera lo que tiene como la riqueza más grande es desdichado”: la lección del ...
+DETALLE5|A más de dos milenios de su escuela en Atenas, el pensador griego propone desarmar la trampa del deseo infinito y buscar la calma en lo esencial
 FUENTE5|La Nacion
 NOTICIA6|Javier Milei y sus medidas, EN VIVO: crece la expectativa por el encuentro entre el Presiden...
 DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|Intensa búsqueda de Facundo Herrera en San Fernando: un perito naval explicó la normativa vi...
-DETALLE7|Fernando Morales analizó en LN+ las condiciones de seguridad a bordo y la actuación ante una caída al agua; qué señaló sobre los chalecos salvavidas y la responsabilidad del timonel
-FUENTE7|La Nacion
-NOTICIA8|“Veíamos destellos azules cuando cerrábamos los ojos”: el recuerdo de Christina Koch, astron...
-DETALLE8|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA7|Sin romper las paredes ni sacar los azulejos: el revestimiento que permite renovar el baño s...
+DETALLE7|Las placas decorativas de gran formato se pueden colocar sobre las cerámicas existentes.Qué otras alternativas permiten modernizar el baño sin grandes reformas.
+FUENTE7|Clarin
+NOTICIA8|En qué posición conviene dormir y cómo influye la postura en el descanso, según un especiali...
+DETALLE8|El médico Jorge Tartaglione explicó en LN+ las claves fundamentales para lograr un descanso reparador; detalló desde la ambientación del cuarto hasta las posturas corporales más saludables para evitar dolencias
 FUENTE8|La Nacion
-NOTICIA9|Anabólicos por estética: la advertencia de un cardiólogo sobre sus riesgos para el corazón
-DETALLE9|En diálogo con LN+, Jorge Tartaglione, alertó sobre los peligros de utilizar estas sustancias sintéticas; señaló que el uso sin supervisión profesional puede derivar en consecuencias fatales
+NOTICIA9|Estados Unidos atacó a Cuba, EN VIVO: fuertes cruces en el Consejo de Seguridad de la ONU po...
+DETALLE9|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
 FUENTE9|La Nacion
-NOTICIA10|$LIBRA: la Cámara Federal rechazó un planteo de la fiscalía anticorrupción para asumir la ac...
-DETALLE10|La Sala I volvió a desestimar un pedido de la Procuraduría de Investigaciones Administrativas (PIA) para intervenir en la causa
-FUENTE10|La Nacion
-NOTICIA11|Wanda Nara confirmó que se casa con Martín Migueles: cómo y cuándo será la gran boda
-DETALLE11|La periodista Naiara Vecchio contó al aire del streaming Bondi que la conductora le aseguró haber recibido una propuesta de casamiento y adelantó que la celebración será en 2027
+NOTICIA10|2026: recuento de un año convulso
+DETALLE10|Las catástrofes naturales, los shocks económicos externos, los avances tecnológicos y la actuación megalomaníaca, irresponsable y egocéntrica de algunas autoridades dibujan un escenario de permanente incertidumbre.
+FUENTE10|Clarin
+NOTICIA11|Los expertos en veterinaria coinciden: agregar avena en la comida de los perros es bueno si ...
+DETALLE11|La inclusión de este cereal en la dieta canina aporta nutrientes clave si se respeta la preparación adecuada; los especialistas advierten sobre riesgos asociados a los aditivos
 FUENTE11|La Nacion
-NOTICIA12|Hay alerta naranja y amarilla por tormentas para este miércoles 30 de diciembre: las provinc...
-DETALLE12|El Servicio Meteorológico Nacional prevé las tormentas más fuertes en sectores de Córdoba, Santa Fe, Entre Ríos y Corrientes; también hay avisos por viento en Cuyo y la Patagonia
-FUENTE12|La Nacion
-NOTICIA13|Adrián Conde, veterinario: “No recomiendo tener un Border Collie en casa con niños”
-DETALLE13|El especialista en mascotas advierte sobre las necesidades de los perros de trabajo y sostiene que la responsabilidad del cuidado recae siempre en los adultos
+NOTICIA12|Una cabeza de chancho, cartas con amenazas y un regreso frustrado: 10 años de prisión para e...
+DETALLE12|Alejandro "Rengo" Ficcadenti (33) fue condenado tras un acuerdo judicial, por las amenazas con disparos y notas intimidatorias de marzo y julio de 2024.Buscaba un golpe de efecto para que el líder de Los Monos lo colocara como líder en la tribuna de Newell's en Rosario.
+FUENTE12|Clarin
+NOTICIA13|Mar del Plata: asesinaron a balazos a un empleado municipal cuando salía de un cajero automá...
+DETALLE13|La víctima, Carlos Antonio Migliaccio, tenía 58 años y fue atacado por motochorros en la zona sur de la ciudad
 FUENTE13|La Nacion
-NOTICIA14|Tiene un manantial propio y se alquila para vacaciones: la increíble casa oculta en una mont...
-DETALLE14|Esta residencia subterránea desafía la arquitectura tradicional alpina en Vals; combina diseño contemporáneo, privacidad absoluta y una conexión profunda con la naturaleza
+NOTICIA14|Alexis Mac Allister habló de su futuro y abrió un debate: qué clubes argentinos se parecen a...
+DETALLE14|El volante dijo que, tras el retiro de Messi, la selección necesita volver a conectar con la gente: “hay jóvenes con mucho talento”
 FUENTE14|La Nacion
-NOTICIA15|Sueldos de hasta US$19.250 al mes y trabajo remoto: la millonaria búsqueda de personal del y...
-DETALLE15|Beast Industries abrió una convocatoria masiva para captar profesionales en áreas tecnológicas y de gestión; la empresa ofrece paquetes salariales competitivos con beneficios corporativos de alto nivel
+NOTICIA15|La tragedia de los Pomar: el auto rojo que nadie encontró, las teorías disparatadas y los 24...
+DETALLE15|Fernando, Gabriela Viagrán y sus dos hijas viajaban de José Mármol a Pergamino cuando sufrieron un accidente fatal; mientras el país entero seguía el caso, los investigadores multiplicaban las hipótesis más insólitas
 FUENTE15|La Nacion
-NOTICIA16|La abrupta decisión que tomaron Julieta Prandi y Emanuel Ortega: “Tenía que suceder”
-DETALLE16|Tras seis años y 27 días juntos, la conductora confirmó que su vínculo legal está concluido; “Tuve dolor, tristeza, bronca, un montón de cosas. Pero me enfoqué en mí”, aseguró
-FUENTE16|La Nacion
-NOTICIA17|Protesta frente a la embajada de Estados Unidos: grupos de izquierda marcharon en repudio al...
-DETALLE17|Decenas de personas se congregaron en Plaza Italia y marcharon hasta la se diplomática.De la manifestación participó el arquitecto Adolfo Pérez Esquivel, Premio Nobel de la Paz 1981.
-FUENTE17|Clarin
-NOTICIA18|Ataque en Cuba: un relanzamiento de la hegemonía de EE.UU. en el Caribe
-DETALLE18|El problema de fondo es que Latinoamérica no pudo contener ese avance, y es claro el repliegue de China y Rusia, señala el analista cubano Rafael Rojas.El ataque lanzado por Washington muestra la polaridad ideológica en América Latina.
-FUENTE18|Clarin
-NOTICIA19|Quiniela de Córdoba: resultado del sorteo de la Vespertina de hoy, martes 29 de diciembre
-DETALLE19|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE19|Clarin
-NOTICIA20|El postre frío de frutillas y crema que se prepara en 20 minutos, sin horno y es ideal para ...
-DETALLE20|Con pocos ingredientes y una preparación sencilla, esta receta es ideal para los días de calor; el paso a paso y las alternativas para personalizarla; los detalles en la nota
+NOTICIA16|"Dale un fierrazo": dos motochorros asaltaron a un motociclista en Rafael Calzada y todo que...
+DETALLE16|Ocurrió mientras la víctima esperaba a que cambiara el semáforo. Después de un forcejeo, los ladrones huyeron y se llevaron el celular del conductor.
+FUENTE16|Clarin
+NOTICIA17|Intensa búsqueda de Facundo Herrera en San Fernando: un perito naval explicó la normativa vi...
+DETALLE17|Fernando Morales analizó en LN+ las condiciones de seguridad a bordo y la actuación ante una caída al agua; qué señaló sobre los chalecos salvavidas y la responsabilidad del timonel
+FUENTE17|La Nacion
+NOTICIA18|“Veíamos destellos azules cuando cerrábamos los ojos”: el recuerdo de Christina Koch, astron...
+DETALLE18|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+FUENTE18|La Nacion
+NOTICIA19|Anabólicos por estética: la advertencia de un cardiólogo sobre sus riesgos para el corazón
+DETALLE19|En diálogo con LN+, Jorge Tartaglione, alertó sobre los peligros de utilizar estas sustancias sintéticas; señaló que el uso sin supervisión profesional puede derivar en consecuencias fatales
+FUENTE19|La Nacion
+NOTICIA20|$LIBRA: la Cámara Federal rechazó un planteo de la fiscalía anticorrupción para asumir la ac...
+DETALLE20|La Sala I volvió a desestimar un pedido de la Procuraduría de Investigaciones Administrativas (PIA) para intervenir en la causa
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
