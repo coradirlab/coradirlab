@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|18.5 C - Mayormente despejado - Viento 21.1 km/h SO
-ACTUALIZADO|2026-12-29 14:15:38
+CLIMA|18.9 C - Parcialmente nublado - Viento 21.9 km/h SO
+ACTUALIZADO|2026-12-29 14:58:47
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Tiros y un herido en la puerta de la Uatre por una interna sindical
-DETALLE1|El incidente se produjo porque un grupo de opositores intentó ingresar a la sede de la Uatre, que fue intervenida por orden judicial
+NOTICIA1|Abbott dice adiós y comienza el mandato de Gina Hinojosa en Texas
+DETALLE1|Conoce cuándo comienza el cuarto mandato de Greg Abbott en Texas tras las elecciones de 2026, cuánto dura y qué fecha fija la Constitución estatal.
 FUENTE1|La Nacion
-NOTICIA2|Estados Unidos atacó a Cuba, EN VIVO: El Consejo de Seguridad de las Naciones Unidas convocó...
-DETALLE2|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
+NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE2|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación
 FUENTE2|La Nacion
-NOTICIA3|Cuando la mente no para: cómo cortar el ciclo de pensamientos repetitivos y descansar de verdad
-DETALLE3|La mente no se ‘apaga’ en estado de reposo, pero aprender algo nuevo o superar un reto puede ayudar a disminuir el agotamiento acumulado
+NOTICIA3|Creó un hotel flotante en los Andes a los 75 años y reveló cómo es su vida en una de las reg...
+DETALLE3|Manuel Dávila construyó con sus propias manos un alojamiento sobre una laguna, en medio de un paisaje imponente y agreste; cómo es su rutina cotidiana y qué hábitos atribuye a su longevidad
 FUENTE3|La Nacion
-NOTICIA4|Se agrava la salud de Elvio Gandolfo y su hija solicita apoyo institucional
-DETALLE4|El escritor y periodista argentino, que vive en Montevideo, atraviesa una nueva internación
+NOTICIA4|El romántico mensaje de Abel Pintos a Mora Calabrese: “Te amo con locura”
+DETALLE4|El cantante dedicó emotivas palabras a la empresaria en el día de su cumpleaños
 FUENTE4|La Nacion
-NOTICIA5|Betty, la compañera eterna de Luis Landriscina, lo recordó a una semana de su muerte: “Un ho...
-DETALLE5|La mujer tuvo unas emotivas palabras para su marido durante una misa celebrada en Villa Ángela; el humorista falleció el 19 de diciembre a los 91 años
+NOTICIA5|Cuándo asume Gina Hinojosa como gobernadora de Texas tras derrotar a Greg Abbott
+DETALLE5|Gina Hinojosa tiene previsto asumir como gobernadora de Texas el 19 de enero de 2027. Qué establece la Constitución sobre el relevo de Greg Abbott.
 FUENTE5|La Nacion
-NOTICIA6|Piscis en el trabajo 2027: cómo es y qué talento profesional podría desarrollar
-DETALLE6|La astróloga Beatriz Leveratto describe las principales virtudes del signo de Agua y su profunda conexión con la imaginación.Las tareas artísticas, el acompañamiento terapéutico y los oficios solidarios figuran entre las áreas donde mejor despliegan su potencial.
-FUENTE6|Clarin
-NOTICIA7|Capricornio en el trabajo 2027: cómo es y qué talento profesional podría desarrollar
-DETALLE7|Beatriz Leveratto detalla cómo la prudencia, el sentido práctico y la perseverancia definen a quienes nacieron bajo este signo de Tierra.En el ámbito laboral, priorizan la seguridad material y el avance gradual a través de tareas ordenadas.
-FUENTE7|Clarin
-NOTICIA8|Sagitario en el trabajo 2027: cómo es y qué talento profesional podría desarrollar
-DETALLE8|La astróloga Beatriz Leveratto detalló los rasgos de personalidad y las vocaciones asociadas a quienes nacieron entre el 23 de noviembre y el 22 de diciembre.Su entusiasmo natural, optimismo y gusto por la aventura los convierten en perfiles afines a la docencia, los viajes y la cultura.
-FUENTE8|Clarin
-NOTICIA9|Acuario en el trabajo 2027: cómo es y qué talento profesional podría desarrollar
-DETALLE9|La astróloga Beatriz Leveratto detalló las principales características laborales de quienes nacieron entre el 21 de enero y el 19 de febrero.La creatividad, la búsqueda constante de innovación y el interés por lo no convencional definen su desempeño profesional.
-FUENTE9|Clarin
-NOTICIA10|Escorpio en el trabajo 2027: cómo es y qué talento profesional podría desarrollar
-DETALLE10|La astróloga Beatriz Leveratto detalla que quienes nacieron bajo este signo de Agua se destacan en tareas vinculadas a la investigación, la medicina y la psicología.El impulso de su regente Plutón les otorga la entereza necesaria para superar obstáculos y concretar metas laborales ambiciosas.
-FUENTE10|Clarin
-NOTICIA11|Virgo en el trabajo 2027: cómo es y qué talento profesional podría desarrollar
-DETALLE11|Guiados por Mercurio, los nativos de este signo de Tierra cuentan con facilidad para transmitir conceptos y una marcada vocación de servicio.Por su oratoria y empatía, la astróloga Beatriz Leveratto señala que resultan idóneos para desempeñarse en el periodismo, la docencia o la atención al cliente.
-FUENTE11|Clarin
-NOTICIA12|Libra en el trabajo 2027: cómo es y qué talento profesional podría desarrollar
-DETALLE12|La astróloga Beatriz Leveratto detalló las virtudes laborales de este signo de Aire, caracterizado por su capacidad de mediación y búsqueda constante de armonía.Su inclinación por evaluar todas las alternativas puede demorar la toma de decisiones, por lo que resulta clave brindarles pautas claras de acción.
-FUENTE12|Clarin
-NOTICIA13|Leo en el trabajo 2027: cómo es y qué talento profesional podría desarrollar
-DETALLE13|Los nacidos entre el 24 de julio y el 23 de agosto se destacan por su entusiasmo, firmeza y gran talento para conducir proyectos.Su marcado perfil creativo los inclina hacia puestos jerárquicos o disciplinas artísticas donde puedan ocupar un rol protagónico.
-FUENTE13|Clarin
-NOTICIA14|Cáncer en el trabajo 2027: cómo es y qué talento profesional podría desarrollar
-DETALLE14|La astróloga Beatriz Leveratto detalla las áreas laborales asociadas al signo de agua, enfocadas en la protección, la nutrición y el cuidado de los demás.Entre las alternativas sugeridas sobresalen la docencia, la psicología, la pediatría, la asistencia social y la gastronomía.
-FUENTE14|Clarin
-NOTICIA15|Géminis en el trabajo 2027: cómo es y qué talento profesional podría desarrollar
-DETALLE15|La astróloga Beatriz Leveratto explica que quienes nacieron bajo este signo de Aire se destacan en áreas vinculadas con la negociación.Su capacidad para realizar múltiples tareas a la vez convive con el rechazo a la rutina y una constante búsqueda de capacitación.
-FUENTE15|Clarin
-NOTICIA16|Illy Caffè llega a la Argentina: abrió su primera cafetería en América Latina
-DETALLE16|La marca italiana de café eligió Galerías Pacífico para inaugurar su primera cafetería en la región; el proyecto llega de la mano de un grupo gastronómico local que obtuvo la master franquicia
+NOTICIA6|Días de relax: Lali Espósito y Pedro Rosemblat, de luna de miel en las playas de Brasil
+DETALLE6|La pareja, que se casó el 31 de octubre último, está en Praia do Forte, en el norteste de ese país
+FUENTE6|La Nacion
+NOTICIA7|Elías Piccirillo pidió cambiar el lugar donde cumple prisión domiciliaria: fue autorizado a ...
+DETALLE7|Alquiló una casa en Lagoon Pilar y el juez Ariel Lijo lo habilitó a trasladarse allí, donde seguirá detenido; qué condiciones se le impusieron
+FUENTE7|La Nacion
+NOTICIA8|Jimena Barón habló de su recuperación tras el trasplante de riñón y sus planes a futuro: “Si...
+DETALLE8|La cantante dio detalles sobre el tratamiento de inmunosupresión que atraviesa, explicó por qué decidió alejarse de las redes sociales y contó cómo serán sus vacaciones junto a Mari, su donante
+FUENTE8|La Nacion
+NOTICIA9|Estados Unidos atacó a Cuba, EN VIVO: El Consejo de Seguridad de las Naciones Unidas convocó...
+DETALLE9|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
+FUENTE9|La Nacion
+NOTICIA10|Rafa Nadal: “Antes se intentaba ahorrar para comprar una casa o un coche, ahora la gente val...
+DETALLE10|A los 40 años y retirado del tenis profesional, el español comenzó una nueva etapa vinculada con los negocios hoteleros y la promoción de vida saludable
+FUENTE10|La Nacion
+NOTICIA11|Lily Collins rompió el silencio sobre una polémica escena de la última temporada de Emily en...
+DETALLE11|Un fragmento de los nuevos episodios se viralizó en las redes; la protagonista recurrió a sus historias de Instagram para despejar las dudas
+FUENTE11|La Nacion
+NOTICIA12|Wanda Nara “remata” su mansión de Nordelta: los motivos que la empujaron a tomar la drástica...
+DETALLE12|En Sálvese quien pueda (América TV) contaron que la conductora buscaría irse de su casa dl El Yacht, la cual adquirió en 2025
+FUENTE12|La Nacion
+NOTICIA13|Cuándo comienza el nuevo mandato de JB Pritzker en Illinois que durará hasta 2031
+DETALLE13|Conoce cuándo asumiría JB Pritzker en Illinois si gana las elecciones de 2026, qué establece la Constitución y por qué puede buscar un tercer mandato
+FUENTE13|La Nacion
+NOTICIA14|Es alemán, llegó hace dos meses a Mar del Plata y quedó fascinado con el mate y “la joda”
+DETALLE14|Un joven fue abordado por un cronista de LN+ y contó por qué eligió La Feliz como “su nuevo hogar”; además, reveló qué es lo que más disfruta de las costumbres locales
+FUENTE14|La Nacion
+NOTICIA15|Qué revela el hábito de interrumpir a los demás durante una conversación, según la psicología
+DETALLE15|Este comportamiento puede estar relacionado con la impulsividad, el entusiasmo o la dificultad para practicar la escucha activa; cómo influye en los vínculos interpersonales
+FUENTE15|La Nacion
+NOTICIA16|Betty, la compañera eterna de Luis Landriscina, lo recordó a una semana de su muerte: “Un ho...
+DETALLE16|La mujer tuvo unas emotivas palabras para su marido durante una misa celebrada en Villa Ángela; el humorista falleció el 19 de diciembre a los 91 años
 FUENTE16|La Nacion
-NOTICIA17|La secundaria bonaerense vuelve a cambiar: habrá un límite de materias pendientes y nuevas e...
-DETALLE17|La reforma fue aprobada por siete votos contra dos y no restablece la repitencia; 2027 será un año de transición y el nuevo sistema comenzará a aplicarse plenamente en 2028
+NOTICIA17|Juana Repetto explicó la ausencia de Sebastián Graviotto en Año Nuevo y apuntó: “No me pregu...
+DETALLE17|Desde la cajita de preguntas de su cuenta de Instagram, la actriz quiso ponerle punto final a una de las dudas más recurrentes de sus seguidores
 FUENTE17|La Nacion
-NOTICIA18|Milei vs. Villarruel: siete videos que retratan el divorcio entre el Presidente y la vice
-DETALLE18|Él promete una potencia mundial en 35 años y ella describe un “territorio vacío”; también se contradicen sobre el empleo, las importaciones, la política exterior, la Justicia y los peronistas presos
+NOTICIA18|Montaron dos puentes de 115 toneladas cada uno en 48 horas: esta es la megaobra que benefici...
+DETALLE18|Ya se completó el montaje de dos estructuras de 115 toneladas cada una; la obra permitirá eliminar barreras y beneficiará a miles de vecinos diarios
 FUENTE18|La Nacion
-NOTICIA19|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE19|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación
+NOTICIA19|Vacían la Fontana de Trevi y rescatan toneladas de monedas: a qué se destinan los millones d...
+DETALLE19|Quienes están en busca del amor suelen pedir encontrar uno; quienes ya lo tienen, piden volver a la ciudad italiana; los detalles en la nota
 FUENTE19|La Nacion
-NOTICIA20|Javier Milei y sus medidas, EN VIVO: crece la expectativa por el encuentro entre el Presiden...
-DETALLE20|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA20|Se buscan voluntarios para vivir gratis en un albergue ecológico de surf en Chapadmalal a ca...
+DETALLE20|Descubrí cómo podés sumarte a este proyecto ecológico abierto a viajeros de la Argentina y del exterior, que ofrece alojamiento y comida sin costo a cambio de colaborar con distintas actividades; los detalles en la nota
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
