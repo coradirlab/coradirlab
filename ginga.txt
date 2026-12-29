@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|14.1 C - Despejado - Viento 32 km/h SO
-ACTUALIZADO|2026-12-29 09:09:08
+CLIMA|14.8 C - Mayormente despejado - Viento 31.5 km/h SO
+ACTUALIZADO|2026-12-29 10:01:15
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Ejecutaron en Japón al hombre que asesinó a 19 personas con discapacidad en un centro de cui...
-DETALLE1|Satoshi Uematsu, de 36 años, fue ahorcado el mismo día que otro condenado a muerte, Shozo Nishiyama, de 73, sentenciado por estrangular a una mujer de 87 en 1992. Qué dijo el ministro de Justicia
-FUENTE1|Infobae Mundo
-NOTICIA2|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
-DETALLE2|Donald Trump dijo que Cuba servía de “base” para “potencias extranjeras”; advirtió que EE.UU. “podría ir hasta el final” respecto a ese país centroamericano
+NOTICIA1|Murió Ana Gabriela, la esposa de Julián Quiñones, el delantero mexicano que hizo el primer g...
+DETALLE1|La noticia fue confirmada el lunes por el Al Qadsiah de Arabia Saudita; la mujer era influencer y llevaba siete años de relación con el futbolista
+FUENTE1|La Nacion
+NOTICIA2|Lautaro Martínez es el futbolista mejor pago de la Serie A
+DETALLE2|El delantero de Inter encabeza la nómina de salarios anuales, según un informe publicado por La Gazzetta dello Sport
 FUENTE2|La Nacion
-NOTICIA3|Murió Ana Gabriela, la esposa de Julián Quiñones, el delantero mexicano que hizo el primer g...
-DETALLE3|La noticia fue confirmada el lunes por el Al Qadsiah de Arabia Saudita; la mujer era influencer y llevaba siete años de relación con el futbolista
+NOTICIA3|Caputo suma otros US$250 millones de un organismo regional para pagar la deuda
+DETALLE3|Fonplata aprobó un préstamo que se desembolsará en los primeros días de enero y se suma al crédito de la CAF; el Gobierno busca reunir los US$4500 millones que vencen el 9 del próximo mes
 FUENTE3|La Nacion
-NOTICIA4|Estados Unidos atacó a Cuba, EN VIVO: El Consejo de Seguridad de las Naciones Unidas convocó...
-DETALLE4|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
+NOTICIA4|Desde 2027: comienza el cronograma de baja de las retenciones agrícolas y piden acelerar el ...
+DETALLE4|El mes próximo entrarán en vigor las reducciones escalonadas para la soja, el maíz, el sorgo y el girasol
 FUENTE4|La Nacion
-NOTICIA5|Javier Milei y sus medidas, EN VIVO: crece la expectativa por el encuentro entre el Presiden...
-DETALLE5|El minuto a minuto de las decisiones del jefe de Estados, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA5|Arthur Brooks replantea las prioridades en la segunda mitad de la vida con un consejo: “Pasa...
+DETALLE5|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
 FUENTE5|La Nacion
-NOTICIA6|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE6|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación
+NOTICIA6|Javier Milei y sus medidas, EN VIVO: crece la expectativa por el encuentro entre el Presiden...
+DETALLE6|El minuto a minuto de las decisiones del jefe de Estados, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|Arthur Brooks replantea las prioridades en la segunda mitad de la vida con un consejo: “Pasa...
-DETALLE7|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
+NOTICIA7|Cuba: qué produce, a quién le vende y por qué depende de las importaciones
+DETALLE7|Con más de 6,6 millones de hectáreas agrícolas, de las cuales apenas tres millones están cultivadas, la isla destina alrededor de US$2000 millones anuales a comprar alimentos en el exterior; la escasez de combustible e insumos condiciona la producción nacional
 FUENTE7|La Nacion
-NOTICIA8|“Veíamos destellos azules cuando cerrábamos los ojos”: el recuerdo de Christina Koch, astron...
-DETALLE8|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA8|Qué se sabe de la búsqueda de Facundo Herrera en San Fernando: el joven cayó al agua en el r...
+DETALLE8|
 FUENTE8|La Nacion
-NOTICIA9|Ley de Ajuste Cubano y la regla migratoria que podría aplicar EE.UU. en caso de un cambio de...
-DETALLE9|Ley de Ajuste Cubano: su derogación exige que el presidente certifique un gobierno democrático en Cuba. Qué pasa con los trámites de residencia pendientes.
+NOTICIA9|“Veíamos destellos azules cuando cerrábamos los ojos”: el recuerdo de Christina Koch, astron...
+DETALLE9|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
 FUENTE9|La Nacion
-NOTICIA10|Pompeyo Audivert: la obra secreta que lo obsesiona, su rechazo a la TV y una crítica feroz a...
-DETALLE10|Luego del éxito de Habitación Macbeth, que ya va por su séptima temporada, el prestigioso y galardonado actor repone Trastorno, una relectura que debió interrumpir en la pandemia; en diálogo con LA NACION, se refirió a las características “oscuras” de su personaje y a la aprobación de la polémica Ley Hojarasca
+NOTICIA10|Tiene 94, empezó a coser a los 14, sigue en su negocio y 65 años después es un símbolo de Bo...
+DETALLE10|Nació en Ibarra, quedó viuda cuando su hijo, Quique Sacco, tenía apenas 16 y salió adelante con un espacio que se convirtió en lugar de encuentro
 FUENTE10|La Nacion
-NOTICIA11|Javier Milei viaja a EEUU por el Escudo de las Américas; el Gobierno se reúne con la CGT
-DETALLE11|Además, las ventas en los supermercados mostraron una leve mejora en octubre; American Airlines anunció la suspensión de sus vuelos a Cuba hasta el 1ro de enero; Novak Djokovic volvió y le ganó al número 1. Estas son las noticias de la mañana del martes 28 de diciembre de 2026
+NOTICIA11|Súper Niño: advierten que se extenderá hasta mayo con tormentas severas, calores extremos e ...
+DETALLE11|Según un informe de la Bolsa de Cereales de Buenos Aires, el fenómeno mantendrá una elevada intensidad durante el verano y el inicio del otoño, con lluvias por encima de la media en el nordeste y el noroeste
 FUENTE11|La Nacion
-NOTICIA12|El tren Mitre vuelve a suspender uno de sus ramales durante 37 días: qué obras se harán y cu...
-DETALLE12|El servicio Retiro-Tigre estará interrumpido entre el 4 de enero y el 9 de febrero por trabajos en sectores críticos de la infraestructura ferroviaria; el corredor transporta habitualmente a 39.000 pasajeros por día
+NOTICIA12|Condenaron a Felicitas Alvite a diez años de prisión: por qué “La Toretto” seguirá con arres...
+DETALLE12|Las razones de por qué la joven no irá a la cárcel; la víctima, Walter Rubén Armand, tenía 36 años
 FUENTE12|La Nacion
-NOTICIA13|El emotivo posteo con el que la hija menor de Clint Eastwood homenajeó al actor: “Lo voy a e...
-DETALLE13|Tras la muerte del legendario actor y cineasta, Morgan Eastwood compartió una serie de fotos y un texto de despedida en el que recordó algunas de las experiencias que marcaron su infancia
+NOTICIA13|Lautaro Martínez: “Mi gol a Inglaterra será recordado por los argentinos para siempre, como ...
+DETALLE13|Desde Italia, el capitán de Inter de Milán y una de las figuras de la selección argentina hace un balance profundo de su carrera: su trabajo con un psicólogo, cómo salva vidas el fútbol y la camiseta N° 10 que dejó Messi
 FUENTE13|La Nacion
-NOTICIA14|Cómo ver todas las suscripciones que pagás en el celular y cancelar las que no usás
-DETALLE14|Tanto Android como iPhone cuentan con herramientas para gestionar las membresías activas; el paso a paso para evitar gastos innecesarios
+NOTICIA14|Pilar Sordo aborda la diferencia entre el tiempo que marca el reloj y el que sentimos: “En u...
+DETALLE14|En una entrevista con LA NACION, Pilar Sordo analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE14|La Nacion
-NOTICIA15|La actualización del Uscis que entra en vigor el 19 de enero de 2027 y cambiará el trámite d...
-DETALLE15|El formulario N-400 cambia el 19 de enero de 2027: el Uscis pedirá cinco años de redes sociales y rechazará ediciones previas. Qué datos hay que declarar.
+NOTICIA15|SUAF de Anses: el monto de las asignaciones familiares en enero de 2027
+DETALLE15|Los titulares de esta prestación tienen un aumento del 1,52%; cuál es la cifra que se acredita en el primer mes del año
 FUENTE15|La Nacion
-NOTICIA16|Pasó de vivir en un camper prefabricado a una Tiny house de US$35.000: “Para mí fue mudarme ...
-DETALLE16|Una tiny house en Portland, Oregon, reemplazó a un camper de 18 pies; qué reglas fija la ciudad para vivir en una casa sobre ruedas y cuánto cuesta.
+NOTICIA16|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE16|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación
 FUENTE16|La Nacion
-NOTICIA17|El Uscis emite una nueva guía con una regla de 10 años para aplicantes de green card
-DETALLE17|El Uscis considera salida el viaje con advance parole: quiénes arriesgan una barrera de tres o 10 años, desde cuándo rige y qué perdón existe.
+NOTICIA17|Santa Fe y Neuquén suman tres casos de hantavirus con contagio entre personas
+DETALLE17|El Boletín Epidemiológico Nacional informó 11 contactos aislados; la temporada 2026-2027 acumula 20 diagnósticos confirmados y siete muertes por esta cepa transmisible entre humanos
 FUENTE17|La Nacion
-NOTICIA18|Horror en Córdoba: encontraron a un abogado asesinado dentro del baúl de un Audi
-DETALLE18|El cuerpo fue hallado en un auto abandonado en la zona norte de la capital provincial. La víctima presentaba un disparo en la cabeza y signos de violencia. Desplegaron un gran operativo policial en la zona.
-FUENTE18|Clarin
-NOTICIA19|Quién fue eliminado de MasterChef Celebrity este lunes 28 de diciembre
-DETALLE19|Karina Mazzocco no contentó las exigencias del jurado y abandonó las cocinas del reality
+NOTICIA18|En fotos. Todos los invitados a la concurrida fiesta que dio inicio a la temporada en La Huella
+DETALLE18|En José Ignacio, con la inauguración de un hotel se llevó a cabo la primera gran fiesta de la temporada
+FUENTE18|La Nacion
+NOTICIA19|Estados Unidos atacó a Cuba, EN VIVO: El Consejo de Seguridad de las Naciones Unidas convocó...
+DETALLE19|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
 FUENTE19|La Nacion
-NOTICIA20|El Vaticano presentó a Max, el chow chow que le regalaron a León XIV, pero aclaró que no es ...
-DETALLE20|El cachorro de seis meses llegó tras una donación anónima y el Santo Padre lo dejó al cuidado de la familia pontificia, las monjas peruanas y los dos secretarios.El Vaticano desmintió que el regalo esté vinculado a su reciente viaje e Sudamérica.
-FUENTE20|Clarin
+NOTICIA20|Córdoba: hallaron a un abogado ejecutado en el baúl de un Audi
+DETALLE20|La víctima fue identificada como Diego Britos; los investigadores intentan reconstruir sus últimas horas
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
