@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|18.3 C - Mayormente despejado - Viento 37.3 km/h O
-ACTUALIZADO|2026-12-28 22:01:16
+CLIMA|17 C - Despejado - Viento 37.8 km/h O
+ACTUALIZADO|2026-12-28 22:50:33
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|“El caudal es monstruoso”: las 12 horas dramáticas de Paso de la Patria, que continúa bajo e...
-DETALLE1|Una crecida extraordinaria del Paraná dejó entre el 80% y el 85% de la ciudad correntina inundada; comerciantes, guías de pesca y vecinos intentan rescatar sus pertenencias
+NOTICIA1|Diego Simeone: 15 años en el Atlético de Madrid y por qué los jugadores no se hartan de él
+DETALLE1|Marcos Llorente, campeón del mundo con España, lleva siete años en el equipo colchonero y se refirió a la relación con el Cholo
 FUENTE1|La Nacion
-NOTICIA2|Putin admitió que el misil interceptado en Finlandia era ruso y atribuyó el incidente a una ...
-DETALLE2|El presidente finlandés exigió explicaciones detalladas y cooperación de Moscú con las pesquisas locales. También advirtió que un episodio de estas características no puede volver a ocurrir
-FUENTE2|Infobae Mundo
-NOTICIA3|Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington
-DETALLE3|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA2|Donald Trump y Emmanuel Macron se cruzaron en redes sociales tras el ataque de Estados Unido...
+DETALLE2|El presidente francés cuestionó el accionar militar: “Viola el derecho internacional”; Trump reaccionó con dureza; dijo que Macron pronto será “expresidente” y que “no tiene nada que ver” con Cuba
+FUENTE2|La Nacion
+NOTICIA3|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
+DETALLE3|Donald Trump dijo que Cuba servía de “base” para “potencias extranjeras”; advirtió que EE.UU. “podría ir hasta el final” respecto a ese país centroamericano
 FUENTE3|La Nacion
-NOTICIA4|Sebastián Méndez dirigirá a Iraklis Tesalónica de Grecia
-DETALLE4|El Gallego tendrá su primera experiencia en un club de Europa
+NOTICIA4|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
+DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|La agenda de la TV del martes: juega Manchester City en la Premier League, el Championship y...
-DETALLE5|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
+NOTICIA5|Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington
+DETALLE5|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE5|La Nacion
-NOTICIA6|Uruguayo, de selección y con un pasado exitoso: Inter Miami suma a Sergio Rochet, el nuevo d...
-DETALLE6|Quedó libre de Inter, de Porto Alegre, luego de tener poca continuidad por diversas lesiones; seguridad para el crack rosarino
+NOTICIA6|El Súper Niño y el riesgo sanitario en la Argentina, bajo la mirada de Jorge Tartaglione: “E...
+DETALLE6|Advirtió en LN+ que la combinación de lluvias, calor y acumulación de agua favorece la proliferación del mosquito que transmite el dengue; explicó los síntomas y las medidas de prevención que deben reforzarse
 FUENTE6|La Nacion
-NOTICIA7|Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía c...
-DETALLE7|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA7|Cómo distingue Aristóteles lo verdadero de lo falso y qué lugar ocupa la realidad en su defi...
+DETALLE7|En una entrevista exclusiva para LA NACION, el filósofo Darío Sztajnszrajber profundizó en las nociones de la antigüedad frente a los desafíos de la posverdad
 FUENTE7|La Nacion
-NOTICIA8|Gastón Benedetti deja Estudiantes y pasa a Botafogo
-DETALLE8|El lateral jugará en el ascenso brasileño
+NOTICIA8|Arthur Brooks replantea las prioridades en la segunda mitad de la vida con un consejo: “Pasa...
+DETALLE8|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
 FUENTE8|La Nacion
-NOTICIA9|Así sintió Victor Glover el despegue de Artemis II: “Es como si te lanzaras de espaldas desd...
-DETALLE9|El astronauta describió una de las sensaciones más extremas del reingreso a la Tierra; la tripulación también repasó los hitos de una misión histórica
+NOTICIA9|“El caudal es monstruoso”: las 12 horas dramáticas de Paso de la Patria, que continúa bajo e...
+DETALLE9|Una crecida extraordinaria del Paraná dejó entre el 80% y el 85% de la ciudad correntina inundada; comerciantes, guías de pesca y vecinos intentan rescatar sus pertenencias
 FUENTE9|La Nacion
-NOTICIA10|Donald Trump y Emmanuel Macron se cruzaron en redes sociales tras el ataque de Estados Unido...
-DETALLE10|El presidente francés cuestionó el accionar militar: “Viola el derecho internacional”; Trump reaccionó con dureza; dijo que Macron pronto será “expresidente” y que “no tiene nada que ver” con Cuba
-FUENTE10|La Nacion
-NOTICIA11|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
-DETALLE11|Donald Trump dijo que Cuba servía de “base” para “potencias extranjeras”; advirtió que EE.UU. “podría ir hasta el final” respecto a ese país centroamericano
+NOTICIA10|Putin admitió que el misil interceptado en Finlandia era ruso y atribuyó el incidente a una ...
+DETALLE10|El presidente finlandés exigió explicaciones detalladas y cooperación de Moscú con las pesquisas locales. También advirtió que un episodio de estas características no puede volver a ocurrir
+FUENTE10|Infobae Mundo
+NOTICIA11|Sebastián Méndez dirigirá a Iraklis Tesalónica de Grecia
+DETALLE11|El Gallego tendrá su primera experiencia en un club de Europa
 FUENTE11|La Nacion
-NOTICIA12|Conrado Estol, neurólogo, señala qué riesgos trae la pasividad en una etapa de cambios para ...
-DETALLE12|En una entrevista exclusiva para LA NACION, el especialista profundizó en la necesidad de abandonar la noción tradicional de tercera edad e incorporar los pilares fundamentales para alcanzar una longevidad saludable
-FUENTE12|La Nacion
-NOTICIA13|Milei inicia otro viaje exprés a Estados Unidos para alinearse con Trump tras el ataque a Cuba
-DETALLE13|El Presidente hará su vigésima primera visita a su par estadounidense; irá acompañado solo por el canciller Quirno a participar del trumpista Escudo de las Américas; regresará el miércoles
-FUENTE13|La Nacion
-NOTICIA14|Este edificio parece una construcción de lujo pero no lo es: nadie imagina lo que hay adentro
-DETALLE14|Se realizó con la idea de que fuera un símbolo de innovación y desarrollo sustentable para celebrar los 40 años de vida de la empresa
-FUENTE14|La Nacion
-NOTICIA15|El secreto detrás de esta casa de cuatro metros de ancho: se entra por una puerta de espejo,...
-DETALLE15|El acceso a la casa se realiza a través de una gran puerta con espejo situada en la planta superior
+NOTICIA12|Quiniela Nacional: resultado del sorteo de la Nocturna de hoy, lunes 28 de diciembre
+DETALLE12|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE12|Clarin
+NOTICIA13|Quiniela de Santa Fe: resultado del sorteo de la Nocturna de hoy, lunes 28 de diciembre
+DETALLE13|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE13|Clarin
+NOTICIA14|La policía irrumpió en un predio donde se realizaba un ritual de Ayahuasca en Traslasierra: ...
+DETALLE14|La Policía Federal allanó el complejo turístico que había trascendido en los medios por la reciente participación del exjugador de vóley, Facundo Conte.Allí operaba una organización que ofrecía actividades que incluían "el consumo de estupefacientes".
+FUENTE14|Clarin
+NOTICIA15|La agenda de la TV del martes: juega Manchester City en la Premier League, el Championship y...
+DETALLE15|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
 FUENTE15|La Nacion
-NOTICIA16|Aquel “largo lagarto verde” que concluyó en una pesadilla
-DETALLE16|
+NOTICIA16|Lejos de la elite mundial: en el fútbol argentino, el techo del gol en 2026 apenas llegó a 20
+DETALLE16|Mientras en el plano internacional se necesitaron 40 tantos para entrar al top ten, el paraguayo Alex Arce lideró la tabla local con la camiseta de Independiente Rivadavia,
 FUENTE16|Clarin
-NOTICIA17|Autorizan a viajar de vacaciones a una playa de Brasil a un condenado por el intento de homi...
-DETALLE17|La Justicia de Misiones concedió el permiso porque el agresor cumplió los dos tercios de la pena de 7 años de prisión y está en la etapa de libertad condicional
-FUENTE17|La Nacion
-NOTICIA18|Un triunfo de Donald Trump que busca compensar varios fracasos
-DETALLE18|Los desaciertos de la gestión del presidente de Estados Unidos a la luz de su bombardeo a La Habana.
+NOTICIA17|Se declararon en bancarrota con deudas por más de 500.000 dólares y pidieron donaciones para...
+DETALLE17|Realizó una campaña para recaudar US$4.500 que le permitieran pagar sus vacaciones.La iniciativa recibió un aluvión de críticas y burlas.
+FUENTE17|Clarin
+NOTICIA18|Quiniela de la Provincia: resultado del sorteo de la Nocturna de hoy, lunes 28 de diciembre
+DETALLE18|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
 FUENTE18|Clarin
-NOTICIA19|"Se cruzó un límite que se prometió nunca cruzar": un diputado de LLA Chubut publicó una exp...
-DETALLE19|César Treffinger reveló que la conducción nacional le exigió bajar su candidatura para respaldar la reelección de Ignacio Torres. A cambio, comentó, le ofrecieron competir por ser senador y cargos en el Ejecutivo.Fuertes críticas contra el actual gobernador.
-FUENTE19|Clarin
-NOTICIA20|Bernabé, albañil mexicano deportado por el ICE a Campeche y su relato de cómo el consulado p...
-DETALLE20|El migrante sostiene que en El Paso le dijeron que habría un apoyo para los deportados y que, al llegar, no recibió nada.
+NOTICIA19|Uruguayo, de selección y con un pasado exitoso: Inter Miami suma a Sergio Rochet, el nuevo d...
+DETALLE19|Quedó libre de Inter, de Porto Alegre, luego de tener poca continuidad por diversas lesiones; seguridad para el crack rosarino
+FUENTE19|La Nacion
+NOTICIA20|Gastón Benedetti deja Estudiantes y pasa a Botafogo
+DETALLE20|El lateral jugará en el ascenso brasileño
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
