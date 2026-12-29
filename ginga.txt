@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.5 C - Mayormente despejado - Viento 22.8 km/h SO
-ACTUALIZADO|2026-12-29 13:25:44
+CLIMA|18.3 C - Mayormente despejado - Viento 21 km/h SO
+ACTUALIZADO|2026-12-29 14:01:17
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Intensa búsqueda de Facundo Herrera en San Fernando: un perito naval explicó la normativa vi...
-DETALLE1|Fernando Morales analizó en LN+ las condiciones de seguridad a bordo y la actuación ante una caída al agua; qué señaló sobre los chalecos salvavidas y la responsabilidad del timonel
+NOTICIA1|Estados Unidos atacó a Cuba, EN VIVO: El Consejo de Seguridad de las Naciones Unidas convocó...
+DETALLE1|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
 FUENTE1|La Nacion
-NOTICIA2|La temporada más exitosa del siglo XXI: sigue la escalada de récords de público en el Recoleta
-DETALLE2|De Borges a Mafalda, el centro cultural atrajo este año más de 800.000 visitantes; también hubo una gran exposición dedicada a Federico Klemm y el Día de los Muertos fue un boom, con varias cuadras de cola
+NOTICIA2|Cuando la mente no para: cómo cortar el ciclo de pensamientos repetitivos y descansar de verdad
+DETALLE2|La mente no se ‘apaga’ en estado de reposo, pero aprender algo nuevo o superar un reto puede ayudar a disminuir el agotamiento acumulado
 FUENTE2|La Nacion
-NOTICIA3|Se incendió un barco en el puerto de Punta del Este e investigan qué pasó
-DETALLE3|Todavía se desconoce el origen del siniestro; se desplegó un amplio operativo de emergencia en el lugar
+NOTICIA3|Se agrava la salud de Elvio Gandolfo y su hija solicita apoyo institucional
+DETALLE3|El escritor y periodista argentino, que vive en Montevideo, atraviesa una nueva internación
 FUENTE3|La Nacion
-NOTICIA4|Eric Cantona, recargado: “La FIFA es una organización terrible que gira en torno a los inter...
-DETALLE4|El ex futbolista francés dijo además que repetiría su famosa patada voladora contra Gianni Infantino o Benjamin Netanyahu, ex primer ministro de Israel
+NOTICIA4|Betty, la compañera eterna de Luis Landriscina, lo recordó a una semana de su muerte: “Un ho...
+DETALLE4|La mujer tuvo unas emotivas palabras para su marido durante una misa celebrada en Villa Ángela; el humorista falleció el 19 de diciembre a los 91 años
 FUENTE4|La Nacion
-NOTICIA5|Javier Milei y sus medidas, EN VIVO: crece la expectativa por el encuentro entre el Presiden...
-DETALLE5|El minuto a minuto de las decisiones del jefe de Estados, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA5|Illy Caffè llega a la Argentina: abrió su primera cafetería en América Latina
+DETALLE5|La marca italiana de café eligió Galerías Pacífico para inaugurar su primera cafetería en la región; el proyecto llega de la mano de un grupo gastronómico local que obtuvo la master franquicia
 FUENTE5|La Nacion
 NOTICIA6|La secundaria bonaerense vuelve a cambiar: habrá un límite de materias pendientes y nuevas e...
-DETALLE6|El proyecto de la gobernación empezó a tratarse la semana pasada en el Consejo General de Cultura y Educación
+DETALLE6|La reforma fue aprobada por siete votos contra dos y no restablece la repitencia; 2027 será un año de transición y el nuevo sistema comenzará a aplicarse plenamente en 2028
 FUENTE6|La Nacion
-NOTICIA7|Tiros y un herido en la puerta de la Uatre por una interna sindical
-DETALLE7|El incidente se produjo porque un grupo de opositores intentó ingresar a la sede de la Uatre, que fue intervenida por orden judicial
+NOTICIA7|Milei vs. Villarruel: siete videos que retratan el divorcio entre el Presidente y la vice
+DETALLE7|Él promete una potencia mundial en 35 años y ella describe un “territorio vacío”; también se contradicen sobre el empleo, las importaciones, la política exterior, la Justicia y los peronistas presos
 FUENTE7|La Nacion
-NOTICIA8|La verdad sobre la estatua de Atenea que los arqueólogos tardaron 2.000 años en descubrir
-DETALLE8|Tecnología 3D recreó el Partenón tal como era en el año 430 a. C. y confirmó lo que nadie se había atrevido a sostener: la estatua de Atenea vivía en la penumbra, y ese era precisamente su poder
-FUENTE8|Infobae Mundo
-NOTICIA9|Las empresas de centros de datos se aliaron en la Argentina: qué buscan y cuáles son los des...
-DETALLE9|En un momento en que crece el interés en la Argentina por construir centros de datos que potencien el crecimiento de la IA, un grupo de empresas se alió para generar la Asociación de Centros de Datos de la Argentina
+NOTICIA8|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE8|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación
+FUENTE8|La Nacion
+NOTICIA9|Javier Milei y sus medidas, EN VIVO: crece la expectativa por el encuentro entre el Presiden...
+DETALLE9|El minuto a minuto de las decisiones del jefe de Estados, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE9|La Nacion
-NOTICIA10|Un joven fue asesinado por un grupo de delincuentes para robarle su moto cuando iba a trabaj...
-DETALLE10|El hecho ocurrió en el partido de Isidro Casanova, donde la víctima fue interceptada de modo violento; hubo protestas de vecinos para exigir justicia
+NOTICIA10|$LIBRA: la Cámara Federal rechazó un planteo de la fiscalía anticorrupción para asumir la ac...
+DETALLE10|La Sala I volvió a desestimar un pedido de la Procuraduría de Investigaciones Administrativas (PIA) para intervenir en la causa
 FUENTE10|La Nacion
-NOTICIA11|El país de las pickups: cómo China y Tailandia le dan dolor de cabeza a la Argentina
-DETALLE11|Uno de los mayores productores mundiales de camionetas busca sostener la actividad de sus fábricas; el avance de China, la competencia por los mercados de exportación y el reclamo de los autopartistas locales
+NOTICIA11|Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería
+DETALLE11|En Caleta Olivia, Santa Cruz, una familia logró adaptar el cultivo de azafrán a las condiciones climáticas de la región; en tres años pasó de 40 a 900 flores
 FUENTE11|La Nacion
-NOTICIA12|Estados Unidos atacó a Cuba, EN VIVO: El Consejo de Seguridad de las Naciones Unidas convocó...
-DETALLE12|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
+NOTICIA12|Se incendió un barco en el puerto de Punta del Este e investigan qué pasó
+DETALLE12|Todavía se desconoce el origen del siniestro; se desplegó un amplio operativo de emergencia en el lugar
 FUENTE12|La Nacion
-NOTICIA13|Sandra Pettovello recibe por primera vez en tres años a la cúpula de la CGT
-DETALLE13|La reunión es en la sede de Capital Humano y se buscar articular una mesa de diálogo con los sindicatos, que reclaman “paritarias libres”
+NOTICIA13|Sol Pérez, Denise Dumas y Maju Lozano, las que toman la posta de los programas de verano
+DETALLE13|Con las vacaciones de varias figuras, hay cambios en las grillas de los canales; si bien varios ciclos siguen adelante cambian sus conductores
 FUENTE13|La Nacion
-NOTICIA14|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE14|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación
-FUENTE14|La Nacion
-NOTICIA15|Qué es el Escudo de las Américas, para qué sirve y qué países lo integran
-DETALLE15|Uno de los objetivos es reforzar la vigilancia de las rutas utilizadas por el narcotráfico. La Argentina forma parte de los 15 países que integran la iniciativa.
-FUENTE15|Clarin
-NOTICIA16|"Dense cuenta de que han perdido": Alina Fernández, hija de Fidel Castro, rompió el silencio...
-DETALLE16|Exiliada en Florida desde 1993, cuestionó la falta de diálogo tras el ataque de EE. UU. y admitió esperanza, temor y noches sin dormir.
-FUENTE16|Clarin
-NOTICIA17|Hallaron un misterioso anillo cósmico escondido detrás de la Vía Láctea
-DETALLE17|Es visible únicamente en ondas de radio y centrado en una fuente de luz oculta tras polvo cósmico.Se esconde detrás de la Vía Láctea, en dirección a la constelación de Vela.
-FUENTE17|Clarin
-NOTICIA18|Un mecánico advirtió sobre el costo de reparar los autos y lanzó una dura predicción: “En ci...
-DETALLE18|Los nuevos diseños de fabricación y la modalidad de comercialización de los repuestos encarecen los arreglos, según el mecánico Enrique Álvarez
+NOTICIA14|Emiratos Árabes Unidos buscará romper 7 récords Guinness con sus celebraciones de Año Nuevo
+DETALLE14|Abu Dabi organizará un espectáculo pirotécnico durante 70 minutos y desplegará 7.000 drones en Al Wathba durante la noche del 31 de diciembre
+FUENTE14|Infobae Mundo
+NOTICIA15|Donald Trump anunció que el próximo canje de 1.400 prisioneros entre Rusia y Ucrania se real...
+DETALLE15|El presidente estadounidense indicó que la operación acordada por su equipo en Abu Dabi se desarrollará en los últimos dos días de 2026 para que los cautivos regresen a sus hogares antes del Año Nuevo
+FUENTE15|Infobae Mundo
+NOTICIA16|Elecciones en Salta: cuándo se vota a gobernador y qué otros cargos de eligen en 2027
+DETALLE16|La provincia desdobla la votación de las elecciones nacionales del año próximo; cuándo serán los comicios locales
+FUENTE16|La Nacion
+NOTICIA17|Qué revela el hábito de interrumpir a los demás durante una conversación, según la psicología
+DETALLE17|Este comportamiento puede estar relacionado con la impulsividad, el entusiasmo o la dificultad para practicar la escucha activa; cómo influye en los vínculos interpersonales
+FUENTE17|La Nacion
+NOTICIA18|Intensa búsqueda de Facundo Herrera en San Fernando: un perito naval explicó la normativa vi...
+DETALLE18|Fernando Morales analizó en LN+ las condiciones de seguridad a bordo y la actuación ante una caída al agua; qué señaló sobre los chalecos salvavidas y la responsabilidad del timonel
 FUENTE18|La Nacion
-NOTICIA19|“Yo voy en cana y vamos todos en cana”: los audios que muestran cómo fue la maniobra del dól...
-DETALLE19|El fiscal Franco Picardi presentó ayer un dictamen de más de 500 páginas en el que pidió 79 indagatorias; una prueba clave fueron los mensajes que cruzaron los acusados, revelados por los investigadores
+NOTICIA19|La temporada más exitosa del siglo XXI: sigue la escalada de récords de público en el Recoleta
+DETALLE19|De Borges a Mafalda, el centro cultural atrajo este año más de 800.000 visitantes; también hubo una gran exposición dedicada a Federico Klemm y el Día de los Muertos fue un boom, con varias cuadras de cola
 FUENTE19|La Nacion
-NOTICIA20|Melatonina o magnesio, ¿cuál es mejor para cuando no se puede dormir de corrido?
-DETALLE20|Ambos son suplementos de venta libre y prometen relajar el cuerpo e inducir al sueño en poco tiempo; qué pasa cuando se los consume a largo plazo
+NOTICIA20|Eric Cantona, recargado: “La FIFA es una organización terrible que gira en torno a los inter...
+DETALLE20|El ex futbolista francés dijo además que repetiría su famosa patada voladora contra Gianni Infantino o Benjamin Netanyahu, ex primer ministro de Israel
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
