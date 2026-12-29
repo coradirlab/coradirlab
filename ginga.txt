@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.4 C - Mayormente despejado - Viento 27 km/h SO
-ACTUALIZADO|2026-12-29 11:48:35
+CLIMA|16.6 C - Mayormente despejado - Viento 26.1 km/h SO
+ACTUALIZADO|2026-12-29 12:01:15
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Cómo cocinar pulpo para que quede tierno por dentro, dorado por fuera y con la piel intacta:...
-DETALLE1|Los cocineros explican cómo elegirlo, por qué conviene congelarlo, cuáles son los tiempos de cocción y qué fundamento tienen las técnicas tradicionales para ablandarlo; además, revelan cómo lo sirven en sus restaurantes
+NOTICIA1|Súper Niño: el fenómeno se extenderá hasta mayo con tormentas severas, calores extremos e in...
+DETALLE1|Según un informe de la Bolsa de Cereales de Buenos Aires, el fenómeno mantendrá una elevada intensidad durante el verano y el inicio del otoño, con lluvias por encima de la media en el nordeste y el noroeste
 FUENTE1|La Nacion
-NOTICIA2|Llega un brusco cambio de tiempo antes de Año Nuevo: alerta por inestabilidad, tormentas sev...
-DETALLE2|El avance de un frente frío modificará las condiciones durante los últimos días de diciembre; qué regiones recibirán las lluvias más abundantes y cómo estará el tiempo para el brindis
+NOTICIA2|El enigmático video de Matías Palleiro que Jimena Barón tuvo que salir a explicar: “Me preoc...
+DETALLE2|A una semana del trasplante de riñón al que se sometió la actriz, el empresario dio a entender que compró la campo que le prometió, pero ella lo contradijo
 FUENTE2|La Nacion
-NOTICIA3|Una frase de El Principito para repensar el amor propio y cómo manejamos las emociones en nu...
-DETALLE3|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA3|El diagnóstico del titular de la UIA sobre el presente de la industria: “Es el sector más im...
+DETALLE3|Martín Rappallini enumeró la “caída de la actividad, la apertura económica y la competencia desleal” como algunas de las razones; críticas a las políticas del Gobierno
 FUENTE3|La Nacion
-NOTICIA4|Pompeyo Audivert: la obra secreta que lo obsesiona, su rechazo a la TV y una crítica feroz a...
-DETALLE4|Luego del éxito de Habitación Macbeth, que ya va por su séptima temporada, el prestigioso y galardonado actor repone Trastorno, una relectura que debió interrumpir en la pandemia; en diálogo con LA NACION, se refirió a las características “oscuras” de su personaje y a la aprobación de la polémica Ley Hojarasca
+NOTICIA4|Es alemán, llegó hace dos meses a Mar del Plata y quedó fascinado con el mate y “la joda”
+DETALLE4|Un joven fue abordado por un cronista de LN+ y contó por qué eligió La Feliz como “su nuevo hogar”; además, reveló qué es lo que más disfruta de las costumbres locales
 FUENTE4|La Nacion
-NOTICIA5|Lautaro Martínez: “Mi gol a Inglaterra será recordado por los argentinos para siempre, como ...
-DETALLE5|Desde Italia, el capitán de Inter de Milán y una de las figuras de la selección argentina hace un balance profundo de su carrera: su trabajo con un psicólogo, cómo salva vidas el fútbol y la camiseta N° 10 que dejó Messi
+NOTICIA5|Javier Milei y sus medidas, EN VIVO: crece la expectativa por el encuentro entre el Presiden...
+DETALLE5|El minuto a minuto de las decisiones del jefe de Estados, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE5|La Nacion
-NOTICIA6|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
-DETALLE6|Donald Trump dijo que Cuba servía de “base” para “potencias extranjeras”; advirtió que EE.UU. “podría ir hasta el final” respecto a ese país centroamericano; en respuesta, la dictadura rompió relaciones diplomáticas y dijo que “jamás renunciará a su legítima defensa”
+NOTICIA6|Lautaro Martínez: “Mi gol a Inglaterra será recordado por los argentinos para siempre, como ...
+DETALLE6|Desde Italia, el capitán de Inter de Milán y una de las figuras de la selección argentina hace un balance profundo de su carrera: “Este deporte me ayudó a encontrar el camino correcto”
 FUENTE6|La Nacion
-NOTICIA7|Arthur Brooks replantea las prioridades en la segunda mitad de la vida con un consejo: “Pasa...
-DETALLE7|El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años
+NOTICIA7|Ruta del dólar blue: piden la indagatoria de un exagente de lotería al que le atribuyen un “...
+DETALLE7|El Banco Central cerró un nuevo sumario sobre operaciones con dólares en 2023 que presuntamente terminaban en el mercado paralelo
 FUENTE7|La Nacion
-NOTICIA8|Gabriel Rolón y su reflexión del significado de amar: aceptar las imperfecciones del otro y ...
-DETALLE8|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
+NOTICIA8|Quién era Ana Gabriela Esparza Flores, la esposa del futbolista Julián Quiñones que murió de...
+DETALLE8|La noticia de su fallecimiento generó conmoción en el mundo del deporte; su historia personal y la familia que formó junto al delantero
 FUENTE8|La Nacion
-NOTICIA9|Pilar Sordo aborda la diferencia entre el tiempo que marca el reloj y el que sentimos: “En u...
-DETALLE9|En una entrevista con LA NACION, Pilar Sordo analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA9|Suspenden un ramal del Mitre durante 37 días: cuándo será y cuáles son las alternativas de v...
+DETALLE9|El servicio Retiro-Tigre estará interrumpido entre el 4 de enero y el 9 de febrero por trabajos en sectores críticos de la infraestructura ferroviaria; el corredor transporta habitualmente a 39.000 pasajeros por día
 FUENTE9|La Nacion
-NOTICIA10|“Veíamos destellos azules cuando cerrábamos los ojos”: el recuerdo de Christina Koch, astron...
-DETALLE10|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA10|Milei inició otro viaje exprés a Estados Unidos para alinearse con Trump tras el ataque a Cuba
+DETALLE10|El Presidente hace su vigésima primer visita al país; fue acompañado solo por el canciller Quirno a participar del trumpista Escudo de las Américas; regresará el miércoles
 FUENTE10|La Nacion
-NOTICIA11|Epicuro y su enseñanza sobre la felicidad: por qué es importante aprender a vivir sin dolor
-DETALLE11|En una entrevista exclusiva para LA NACION, Darío Sztajnszrajber profundizó en el concepto de “sentirse realizado” y reflexionó sobre el rol de la filosofía en la actualidad
+NOTICIA11|Gestión del tiempo: el hábito que ayuda a organizar el trabajo y dejar de estar pendientes t...
+DETALLE11|Robin Sharma, experto en desarrollo personal, analizó los patrones de conducta que limitan el potencial humano; advirtió sobre la necesidad de ser más rigurosos
 FUENTE11|La Nacion
-NOTICIA12|Gestión del tiempo: el hábito que ayuda a organizar el trabajo y dejar de estar pendientes t...
-DETALLE12|Robin Sharma, experto en desarrollo personal, analizó los patrones de conducta que limitan el potencial humano; advirtió sobre la necesidad de ser más rigurosos
+NOTICIA12|Murió Ana Gabriela, la esposa de Julián Quiñones, el delantero mexicano que hizo el primer g...
+DETALLE12|La noticia fue confirmada el lunes por el Al Qadsiah de Arabia Saudita; la mujer era influencer y llevaba siete años de relación con el futbolista
 FUENTE12|La Nacion
-NOTICIA13|Anabólicos por estética: la advertencia de un cardiólogo sobre sus riesgos para el corazón
-DETALLE13|En diálogo con LN+, Jorge Tartaglione, alertó sobre los peligros de utilizar estas sustancias sintéticas; señaló que el uso sin supervisión profesional puede derivar en consecuencias fatales
+NOTICIA13|El café centenario donde nació uno de los tangos más populares
+DETALLE13|Refugio de la bohemia de principios del siglo XX, aún se debate si abrió en 1914 o 1927; a través de las décadas cambió de manos hasta convertirse en un ícono porteño
 FUENTE13|La Nacion
-NOTICIA14|Qué se sabe de la búsqueda de Facundo Herrera en San Fernando: el joven cayó al agua en el r...
-DETALLE14|Tiene 22 años y participaba de un festejo con compañeros de trabajo cuando desapareció de la embarcación; los testimonios sobre lo ocurrido y el operativo de Prefectura
+NOTICIA14|Fiestas en Punta del Este 2027: agenda, precios de las entradas, DJs internacionales y dónde...
+DETALLE14|Más de 50 eventos están previstos para esta temporada en el balneario uruguayo; las restricciones de ingreso según la edad, los artistas internacionales más convocantes y la agenda de fiestas entre el 27 de diciembre y el 6 de enero
 FUENTE14|La Nacion
-NOTICIA15|Australian Open 2027: los trabajos en el court central y los argentinos asegurados en el cua...
-DETALLE15|El 17 de enero se levantará el telón del primer Grand Slam de la temporada tenística; Alcaraz y Rybakina, los campeones defensores
+NOTICIA15|La República de Piratas en Palermo: cuándo abre, cuánto cuestan las entradas y cómo comprarlas
+DETALLE15|Desde el 4 de enero, una nueva aventura inmersiva se suma a otras tres propuestas que permiten viajar a la Edad Media, descubrir el Antiguo Egipto y recorrer 3500 millones de años de evolución de la vida en la Tierra; entradas desde $35.000
 FUENTE15|La Nacion
-NOTICIA16|Altura de los ríos en la Argentina, según Prefectura: esta es la situación del Paraná y el U...
-DETALLE16|El informe registra puertos por encima de los umbrales de alerta y evacuación en ambas cuencas; cuáles presentan crecientes, niveles estables y bajantes
+NOTICIA16|“El caudal es monstruoso”: las 12 horas dramáticas que jaquearon a Paso de la Patria y el le...
+DETALLE16|Una crecida extraordinaria del Paraná dejó entre el 80% y el 85% de la ciudad correntina inundada; comerciantes, guías de pesca y vecinos intentan rescatar sus pertenencias
 FUENTE16|La Nacion
-NOTICIA17|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE17|La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación
+NOTICIA17|Cómo cocinar pulpo para que quede tierno por dentro, dorado por fuera y con la piel intacta:...
+DETALLE17|Los cocineros explican cómo elegirlo, por qué conviene congelarlo, cuáles son los tiempos de cocción y qué fundamento tienen las técnicas tradicionales para ablandarlo; además, revelan cómo lo sirven en sus restaurantes
 FUENTE17|La Nacion
-NOTICIA18|Mover plata no es ganar plata
-DETALLE18|ARCA ya puede ver qué hacen los ahorristas con sus activos digitales; le falta mostrar cómo interpreta lo que ve
+NOTICIA18|Llega un brusco cambio de tiempo antes de Año Nuevo: alerta por inestabilidad, tormentas sev...
+DETALLE18|El avance de un frente frío modificará las condiciones durante los últimos días de diciembre; qué regiones recibirán las lluvias más abundantes y cómo estará el tiempo para el brindis
 FUENTE18|La Nacion
-NOTICIA19|Droguería del Sud reanuda sus servicios web luego de sufrir un incidente informático
-DETALLE19|La principal distribuidora de medicamentos del país activó sus protocolos de seguridad tras detectar el lunes actividad inusual en sus sistemas; el episodio ocurre a pocos días de la interrupción que afectó a la plataforma digital de Coto
+NOTICIA19|Una frase de El Principito para repensar el amor propio y cómo manejamos las emociones en nu...
+DETALLE19|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE19|La Nacion
-NOTICIA20|Melatonina o magnesio, ¿cuál es mejor para cuando no se puede dormir de corrido?
-DETALLE20|Ambos son suplementos de venta libre y prometen relajar el cuerpo e inducir al sueño en poco tiempo; qué pasa cuando se los consume a largo plazo
+NOTICIA20|Pompeyo Audivert: la obra secreta que lo obsesiona, su rechazo a la TV y una crítica feroz a...
+DETALLE20|Luego del éxito de Habitación Macbeth, que ya va por su séptima temporada, el prestigioso y galardonado actor repone Trastorno, una relectura que debió interrumpir en la pandemia; en diálogo con LA NACION, se refirió a las características “oscuras” de su personaje y a la aprobación de la polémica Ley Hojarasca
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
