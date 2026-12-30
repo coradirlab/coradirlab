@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|14.9 C - Llovizna - Viento 19.7 km/h SO
-ACTUALIZADO|2026-12-29 22:01:16
+CLIMA|14.3 C - Despejado - Viento 14.7 km/h SO
+ACTUALIZADO|2026-12-29 22:57:36
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Estados Unidos atacó a Cuba, EN VIVO: Junto a Bukele y Milei, Trump encabeza la cena del Esc...
-DETALLE1|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
+NOTICIA1|Cuba y la contradicción permanente
+DETALLE1|América Latina la consintió porque Fidel Castro logró, con más picardía que eficacia, convertir su régimen en un símbolo de la revolución anticapitalista
 FUENTE1|La Nacion
-NOTICIA2|NBA: Draymond Green se va de Golden State Warriors a Washington Wizards y deja “solo” a Step...
-DETALLE2|El interno, que sostuvo defensivamente al cuadro californiano, era el último compañero que le quedaba al ‘Chef’ del equipo tetracampeón
+NOTICIA2|Estados Unidos atacó a Cuba, EN VIVO: Junto a Bukele y Milei, Trump encabeza la cena del Esc...
+DETALLE2|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
 FUENTE2|La Nacion
-NOTICIA3|Sentado al lado de Trump, Milei le dio un nuevo apoyo a la intervención norteamericana en Cuba
-DETALLE3|El Presidente participó de un nuevo encuentro del Escudo de las Américas, un día después del militar en la isla del Caribe; dijo que La Habana es un “factor desestabilizador” en la región
+NOTICIA3|Llega un brusco cambio de tiempo antes de Año Nuevo: alerta por inestabilidad, tormentas sev...
+DETALLE3|El avance de un frente frío modificará las condiciones durante los últimos días de diciembre; qué regiones recibirán las lluvias más abundantes y cómo estará el tiempo para el brindis
 FUENTE3|La Nacion
-NOTICIA4|Donald Trump anticipa una nueva causa contra Nicolás Maduro en Florida: “También será acusad...
-DETALLE4|Una fiscalía investiga desde hace meses un posible lavado de dinero y una jueza de Nueva York debe resolver si el venezolano tiene inmunidad
+NOTICIA4|Gestión del tiempo: el hábito que ayuda a organizar el trabajo y dejar de estar pendientes t...
+DETALLE4|Robin Sharma, experto en desarrollo personal, analizó los patrones de conducta que limitan el potencial humano; advirtió sobre la necesidad de ser más rigurosos
 FUENTE4|La Nacion
-NOTICIA5|Javier Milei y sus medidas, EN VIVO: el Presidente participa junto a Trump de la reunión del...
-DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE5|La Nacion
-NOTICIA6|Polonia presentará ante el Kremlin las pruebas de que un dron de fabricación rusa cayó en su...
-DETALLE6|El aparato fue identificado como un Geran 5K, equipado con una cabeza explosiva activa. Cayó en Miętkie-Kolonia, a 140 metros de viviendas y 15 kilómetros de la frontera con Ucrania
-FUENTE6|Infobae Mundo
-NOTICIA7|“Lo abrazaría, tiene un corazón muy grande”: el drama de la niña que sufre la inundación de ...
-DETALLE7|En Paso de la Patria, Antonella García contó a LA NACION cómo cambió su vida por el descomunal desborde del río y por qué decidió pedirle ayuda al ídolo del fútbol
-FUENTE7|La Nacion
-NOTICIA8|NBA: Anthony Davis pasará a Golden State Warriors a cambio de Draymond Green y otros jugadores
-DETALLE8|La liga más importante del mundo cierra el año con un trueque que involucra a dos estrellas con nivel de All-Star
-FUENTE8|La Nacion
-NOTICIA9|Qué hacer si un niño toma lavandina y cuál es el error que conviene evitar, según un especia...
-DETALLE9|El especialista explicó en LN+ cómo actuar ante la ingesta accidental de un producto de limpieza y desmintió una creencia popular: la leche no neutraliza el cloro
-FUENTE9|La Nacion
-NOTICIA10|Cuando la mente no para: cómo cortar el ciclo de pensamientos repetitivos y descansar de verdad
-DETALLE10|La mente no se ‘apaga’ en estado de reposo, pero aprender algo nuevo o superar un reto puede ayudar a disminuir el agotamiento acumulado
-FUENTE10|La Nacion
-NOTICIA11|Pilar Sordo aborda la diferencia entre el tiempo que marca el reloj y el que sentimos: “En u...
-DETALLE11|En una entrevista con LA NACION, Pilar Sordo analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA5|Medicaid en Montana: cómo funcionan los requisitos laborales que el estado comenzó a aplicar
+DETALLE5|Montana se adelantó al calendario federal y puso en marcha nuevas condiciones durante 2026.Desde octubre, quienes no demuestren que cumplen los requisitos pueden perder o no obtener la cobertura.
+FUENTE5|Clarin
+NOTICIA6|Quiniela Nacional: resultado del sorteo de la Nocturna de hoy, martes 29 de diciembre
+DETALLE6|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE6|Clarin
+NOTICIA7|Quiniela de la Provincia: resultado del sorteo de la Nocturna de hoy, martes 29 de diciembre
+DETALLE7|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
+FUENTE7|Clarin
+NOTICIA8|Quiniela de Santa Fe: resultado del sorteo de la Nocturna de hoy, martes 29 de diciembre
+DETALLE8|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE8|Clarin
+NOTICIA9|Sentado junto a Trump, Milei ofreció su "más firme apoyo" al bombardeo contra Cuba
+DETALLE9|El Presidente argentino participó de un encuentro del "Escudo de las Américas", citado por el norteamericano en Palm Beach. Notable ausentismo de mandatarios sudamericanos en el cónclave.
+FUENTE9|Clarin
+NOTICIA10|Horóscopo de hoy, miércoles 30 de diciembre: las predicciones para la salud, el amor y el di...
+DETALLE10|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
+FUENTE10|Clarin
+NOTICIA11|River hizo balance: se cuelga medallas por el fútbol, el crecimiento institucional, y hasta ...
+DETALLE11|El presidente Stefano Di Carlo hizo un detallado resumen, que abarcó el fútbol, el Monumental, otras obras y la generación de recursos
 FUENTE11|La Nacion
-NOTICIA12|Por sexto año consecutivo, Max Verstappen fue elegido por los jefes de los equipos como el m...
-DETALLE12|El neerlandés superó en la votación al campeón Andrea Kimi Antonelli
-FUENTE12|La Nacion
-NOTICIA13|Gastón Revol, un histórico de los Pumas 7s, será el nuevo entrenador de la selección de Seve...
-DETALLE13|El cordobés, de 40 años, será presentado en los próximos días
-FUENTE13|La Nacion
-NOTICIA14|Tras la polémica, la secundaria bonaerense vuelve a cambiar: habrá límite de materias pendie...
-DETALLE14|La reforma fue aprobada por siete votos contra dos y no restablece la repitencia; 2027 será un año de transición y el nuevo sistema comenzará a aplicarse plenamente en 2028
-FUENTE14|La Nacion
-NOTICIA15|Wanda Nara confirmó que se casa con Martín Migueles: cómo y cuándo será la gran boda
-DETALLE15|La periodista Naiara Vecchio contó al aire del streaming Bondi que la conductora le aseguró haber recibido una propuesta de casamiento y adelantó que la celebración será en 2027; cuál es la situación judicial del empresario
-FUENTE15|La Nacion
-NOTICIA16|El mapa de la longevidad: cinco lugares donde se vive más y los hábitos que comparten sus ha...
-DETALLE16|Jorge Tartaglione, médico cardiólogo, explicó en LN+ cómo llegar a una vejez saludable; profundizó en la importancia de mantener la mente positiva y acerca de cómo impacta el entorno
+NOTICIA12|Horóscopo Piscis de hoy, 30 de diciembre de 2026: las predicciones para la salud, el amor y ...
+DETALLE12|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
+FUENTE12|Clarin
+NOTICIA13|Horóscopo Capricornio de hoy, 30 de diciembre de 2026: las predicciones para la salud, el am...
+DETALLE13|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
+FUENTE13|Clarin
+NOTICIA14|Horóscopo Acuario de hoy, 30 de diciembre de 2026: las predicciones para la salud, el amor y...
+DETALLE14|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
+FUENTE14|Clarin
+NOTICIA15|Horóscopo Escorpio de hoy, 30 de diciembre de 2026: las predicciones para la salud, el amor ...
+DETALLE15|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
+FUENTE15|Clarin
+NOTICIA16|Hígado graso y dieta: qué cambios en la alimentación pueden ayudar y qué endulzante conviene...
+DETALLE16|Aceite de oliva, pescado, frutos secos, frutas, verduras y legumbres aparecen entre los alimentos más recomendados para cuidar la salud hepática; en el otro extremo se encuentran algunos productos ricos en azúcares añadidos y endulzantes industriales
 FUENTE16|La Nacion
-NOTICIA17|El mapa de la longevidad: estos son los cinco lugares donde se vive más y los hábitos que co...
-DETALLE17|Jorge Tartaglione, médico cardiólogo, explicó en LN+ cómo llegar a una vejez saludable; profundizó en la importancia de mantener la mente positiva y acerca de cómo impacta el entorno
+NOTICIA17|NBA: Draymond Green se va de Golden State Warriors a Washington Wizards y deja “solo” a Step...
+DETALLE17|El interno, que sostuvo defensivamente al cuadro californiano, era el último compañero que le quedaba al ‘Chef’ del equipo tetracampeón
 FUENTE17|La Nacion
-NOTICIA18|Cómo se hace presente la ausencia en el duelo: la reflexión de Gabriel Rolón sobre los recue...
-DETALLE18|El psicoanalista hizo hincapié en la importancia de momentos vividos en el pasado y la resignificación que la persona puede darle en búsqueda de plenitud personal
+NOTICIA18|Sentado al lado de Trump, Milei le dio un nuevo apoyo a la intervención norteamericana en Cuba
+DETALLE18|El Presidente participó de un nuevo encuentro del Escudo de las Américas, un día después del ataque militar en la isla del Caribe; dijo que La Habana es un “factor desestabilizador” en la región
 FUENTE18|La Nacion
-NOTICIA19|Ni en la heladera ni en una bolsa de plástico: esta es la mejor manera de conservar el pan s...
-DETALLE19|Un especialista explicó cuáles son los métodos de almacenamiento más adecuados; la elección depende del momento en que se planea consumir el alimento; descubrí los detalles
+NOTICIA19|Donald Trump anticipa una nueva causa contra Nicolás Maduro en Florida: “También será acusad...
+DETALLE19|Una fiscalía investiga desde hace meses un posible lavado de dinero y una jueza de Nueva York debe resolver si el venezolano tiene inmunidad
 FUENTE19|La Nacion
-NOTICIA20|Ámbar de Benedictis, la bisnieta de Mirtha Legrand: de formarse en París a trabajar en el ba...
-DETALLE20|La joven de 23 años mantiene un bajo perfil y, si bien siguió por el camino del arte como su familia, prefirió desempeñarse detrás de cámara; los detalles en la nota
+NOTICIA20|Javier Milei y sus medidas, EN VIVO: el Presidente participa junto a Trump de la reunión del...
+DETALLE20|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
