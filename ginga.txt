@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|20.5 C - Nublado - Viento 11.8 km/h SO
-ACTUALIZADO|2026-12-30 12:01:21
+ACTUALIZADO|2026-12-30 12:13:02
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Dancing Argentina: cómo será el big show de baile que prepara Telefe para 2027
-DETALLE1|El reality, que tiene versiones en distintos países del mundo, ya tiene conductor confirmado y fecha tentativa de salida, aunque todavía hay varios detalles que permanecen sin definiciones
+NOTICIA1|Ola de calor extrema en Jujuy: 34 fallecidos en sus domicilios y picos de 55 °C de sensación...
+DETALLE1|El SAME atribuyó 11 decesos a golpes de calor en un corte previo y aclaró que la mayoría de las víctimas tenía enfermedades crónicas previas; el SMN prevé tormentas y alivio térmico
 FUENTE1|La Nacion
-NOTICIA2|Fixture de River en el Torneo Apertura 2026
-DETALLE2|El equipo dirigido por Leonardo Ponzio debutará en el certamen local ante Gimnasia de La Plata en el Monumental; luego jugará dos partidos seguidos como visitante y otros dos como local
+NOTICIA2|Fernando de Andreis, mano derecha de Mauricio Macri, dijo que no es “un momento cómodo para ...
+DETALLE2|En un mensaje de fin de año, el diputado y secretario general del partido le atribuyó esta incomodidad al surgimiento de La Libertad Avanza; ratificó su ambición de gobernar la Ciudad
 FUENTE2|La Nacion
-NOTICIA3|La Ciudad de Buenos Aires reglamentó la instalación de cargadores para autos eléctricos en e...
-DETALLE3|La normativa define las responsabilidades de los consorcios y fija nuevas exigencias para las construcciones futuras; cómo afecta a los demás vecinos y qué pasa con edificaciones antiguas
+NOTICIA3|Logro del Conicet: crearon una variedad de soja con más del 80% de vainas de cuatro granos
+DETALLE3|Se trata de TANGO 4G+, una línea parental que posee una característica con potencial para incrementar el rendimiento del cultivo; fue registrada y protegida en el Instituto Nacional de Semillas (Inase)
 FUENTE3|La Nacion
-NOTICIA4|La Fiscalía de Emiratos Árabes Unidos ordenó enjuiciar al copiloto de flydubai por intentar ...
-DETALLE4|El ciudadano omaní Hamam al-Hammami afronta cargos de secuestro, tentativa de homicidio y promoción del terrorismo tras el incidente ocurrido el 30 de septiembre en un vuelo entre Dubái y Tel Aviv
-FUENTE4|Infobae Mundo
-NOTICIA5|Real hoy: a cuánto cotiza la moneda brasilera oficial y el precio del blue este miércoles 30...
-DETALLE5|Los movimientos de la divisa brasilera sirven para el cálculo de alojamiento, traslados y gastos diarios para los argentinos que vacacionan en Brasil
-FUENTE5|La Nacion
-NOTICIA6|Hallaron el cuerpo de Facundo Herrera, el joven desaparecido tras caer de un barco en el río...
-DETALLE6|El incidente había ocurrido el lunes cuando estaba en una fiesta a bordo de la embarcación
+NOTICIA4|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE4|La divisa oficial opera a $1655 para la venta en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación
+FUENTE4|La Nacion
+NOTICIA5|Un ataque con un misil a un buque que transportaba vehículos causó un incendio a bordo frent...
+DETALLE5|El incidente se produce después de que al menos un marinero muriera tras un ataque con drones contra el MV Ocean Freedom, que navegaba por el Golfo Pérsico cerca de EAU
+FUENTE5|Infobae Mundo
+NOTICIA6|La emotiva despedida de la exmujer de Clint Eastwood: una entrevista, una predicción y casi ...
+DETALLE6|Dina Ruiz reveló detalles del inesperado primer encuentro con el cineasta, de su matrimonio y de la familia que construyeron
 FUENTE6|La Nacion
-NOTICIA7|Los líderes de las principales empresas de IA declararán ante el Congreso de EE.UU.
-DETALLE7|Los demócratas buscan que estas compañías “participen de manera productiva” en la regulación de la inteligencia artificial, señaló un legislador
+NOTICIA7|Dancing Argentina: cómo será el big show de baile que prepara Telefe para 2027
+DETALLE7|El reality, que tiene versiones en distintos países del mundo, ya tiene conductor confirmado y fecha tentativa de salida, aunque todavía hay varios detalles que permanecen sin definiciones
 FUENTE7|La Nacion
-NOTICIA8|Jujuy: murieron 34 adultos mayores durante la ola de calor con sensación térmica de 55°C
-DETALLE8|El SAME atribuyó 11 decesos a golpes de calor en un corte previo y aclaró que la mayoría de las víctimas tenía enfermedades crónicas previas; el SMN prevé tormentas y alivio térmico
+NOTICIA8|Fixture de River en el Torneo Apertura 2026
+DETALLE8|El equipo dirigido por Leonardo Ponzio debutará en el certamen local ante Gimnasia de La Plata en el Monumental; luego jugará dos partidos seguidos como visitante y otros dos como local
 FUENTE8|La Nacion
-NOTICIA9|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
-DETALLE9|Donald Trump dijo en la cena de la cumbre Escudo de las Américas que su Gobierno quiere “una Cuba libre”; el mandatario cubano, Miguel Díaz-Canel, insistió en que su país “jamás renunciará a su derecho a defenderse”
+NOTICIA9|La Ciudad de Buenos Aires reglamentó la instalación de cargadores para autos eléctricos en e...
+DETALLE9|La normativa define las responsabilidades de los consorcios y fija nuevas exigencias para las construcciones futuras; cómo afecta a los demás vecinos y qué pasa con edificaciones antiguas
 FUENTE9|La Nacion
-NOTICIA10|Qué se sabe de la muerte de Facundo Herrera en San Fernando: encontraron el cuerpo del joven...
-DETALLE10|Fuentes judiciales confirmaron a LA NACION el hallazgo; el joven, de 22 años, había caído al agua en el Río Luján en el marco de un festejo con compañeros de trabajo y era buscado desde el lunes
-FUENTE10|La Nacion
-NOTICIA11|Qué santo se celebra hoy: a quién rezarle en enero de 2027
-DETALLE11|Durante el primer mes del año hay distintas celebraciones religiosas; el santoral de la Iglesia Católica proporciona las fechas de cada figura importante de la liturgia
+NOTICIA10|La Fiscalía de Emiratos Árabes Unidos ordenó enjuiciar al copiloto de flydubai por intentar ...
+DETALLE10|El ciudadano omaní Hamam al-Hammami afronta cargos de secuestro, tentativa de homicidio y promoción del terrorismo tras el incidente ocurrido el 30 de septiembre en un vuelo entre Dubái y Tel Aviv
+FUENTE10|Infobae Mundo
+NOTICIA11|Real hoy: a cuánto cotiza la moneda brasilera oficial y el precio del blue este miércoles 30...
+DETALLE11|Los movimientos de la divisa brasilera sirven para el cálculo de alojamiento, traslados y gastos diarios para los argentinos que vacacionan en Brasil
 FUENTE11|La Nacion
-NOTICIA12|Cuando la mente no para: cómo cortar el ciclo de pensamientos repetitivos y descansar de verdad
-DETALLE12|La mente no se ‘apaga’ en estado de reposo, pero aprender algo nuevo o superar un reto puede ayudar a disminuir el agotamiento acumulado
+NOTICIA12|Hallaron el cuerpo de Facundo Herrera, el joven desaparecido tras caer de un barco en el río...
+DETALLE12|El incidente había ocurrido el lunes cuando estaba en una fiesta a bordo de la embarcación
 FUENTE12|La Nacion
-NOTICIA13|Noche de las Jugueterías y Día de Reyes 2027: cuáles son los descuentos para comprar juguete...
-DETALLE13|Del 3 al 6 de enero, 23 locales gastronómicos y 57 jugueterías porteñas se sumarán a la celebración; habrá descuentos de hasta el 65%, cuotas sin interés y actividades recreativas con Melchor, Gaspar y Baltasar en Parque Rivadavia
+NOTICIA13|Los líderes de las principales empresas de IA declararán ante el Congreso de EE.UU.
+DETALLE13|Los demócratas buscan que estas compañías “participen de manera productiva” en la regulación de la inteligencia artificial, señaló un legislador
 FUENTE13|La Nacion
-NOTICIA14|Hígado graso y dieta: qué cambios en la alimentación pueden ayudar y qué endulzante conviene...
-DETALLE14|Aceite de oliva, pescado, frutos secos, frutas, verduras y legumbres aparecen entre los alimentos más recomendados para cuidar la salud hepática; en el otro extremo se encuentran algunos productos ricos en azúcares añadidos y endulzantes industriales
+NOTICIA14|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
+DETALLE14|Donald Trump dijo en la cena de la cumbre Escudo de las Américas que su Gobierno quiere “una Cuba libre”; el mandatario cubano, Miguel Díaz-Canel, insistió en que su país “jamás renunciará a su derecho a defenderse”
 FUENTE14|La Nacion
-NOTICIA15|Gabriel Rolón examina el peso del pasado en la búsqueda de la felicidad: “A veces uno desea ...
-DETALLE15|El psicólogo reflexionó sobre la tendencia a idealizar los recuerdos o postergar el bienestar para el futuro; “Lo que fue ya está perdido”, sostuvo
+NOTICIA15|Qué se sabe de la muerte de Facundo Herrera en San Fernando: encontraron el cuerpo del joven...
+DETALLE15|Fuentes judiciales confirmaron a LA NACION el hallazgo; el joven, de 22 años, había caído al agua en el Río Luján en el marco de un festejo con compañeros de trabajo y era buscado desde el lunes
 FUENTE15|La Nacion
-NOTICIA16|El comunicado del Santos, el club donde jugaba Diógenes Vinícius, tras confirmarse su muerte
-DETALLE16|El equipo brasileño se puso a disposición para brindar asistencia a la familia; el arquero estaba desaparecido desde el martes por la tarde
+NOTICIA16|Qué santo se celebra hoy: a quién rezarle en enero de 2027
+DETALLE16|Durante el primer mes del año hay distintas celebraciones religiosas; el santoral de la Iglesia Católica proporciona las fechas de cada figura importante de la liturgia
 FUENTE16|La Nacion
-NOTICIA17|Pilar Sordo aborda la diferencia entre el tiempo que marca el reloj y el que sentimos: “En u...
-DETALLE17|En una entrevista con LA NACION, Pilar Sordo analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA17|Cuando la mente no para: cómo cortar el ciclo de pensamientos repetitivos y descansar de verdad
+DETALLE17|La mente no se ‘apaga’ en estado de reposo, pero aprender algo nuevo o superar un reto puede ayudar a disminuir el agotamiento acumulado
 FUENTE17|La Nacion
-NOTICIA18|Cómo se hace presente la ausencia en el duelo: la reflexión de Gabriel Rolón sobre los recue...
-DETALLE18|El psicoanalista hizo hincapié en la importancia de momentos vividos en el pasado y la resignificación que la persona puede darle en búsqueda de plenitud personal
+NOTICIA18|Noche de las Jugueterías y Día de Reyes 2027: cuáles son los descuentos para comprar juguete...
+DETALLE18|Del 3 al 6 de enero, 23 locales gastronómicos y 57 jugueterías porteñas se sumarán a la celebración; habrá descuentos de hasta el 65%, cuotas sin interés y actividades recreativas con Melchor, Gaspar y Baltasar en Parque Rivadavia
 FUENTE18|La Nacion
-NOTICIA19|“Veíamos destellos azules cuando cerrábamos los ojos”: el recuerdo de Christina Koch, astron...
-DETALLE19|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA19|Hígado graso y dieta: qué cambios en la alimentación pueden ayudar y qué endulzante conviene...
+DETALLE19|Aceite de oliva, pescado, frutos secos, frutas, verduras y legumbres aparecen entre los alimentos más recomendados para cuidar la salud hepática; en el otro extremo se encuentran algunos productos ricos en azúcares añadidos y endulzantes industriales
 FUENTE19|La Nacion
-NOTICIA20|Una frase de El Principito para repensar el amor propio y cómo manejamos las emociones en nu...
-DETALLE20|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA20|Gabriel Rolón examina el peso del pasado en la búsqueda de la felicidad: “A veces uno desea ...
+DETALLE20|El psicólogo reflexionó sobre la tendencia a idealizar los recuerdos o postergar el bienestar para el futuro; “Lo que fue ya está perdido”, sostuvo
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
