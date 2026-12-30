@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|22 C - Nublado - Viento 12.3 km/h S
-ACTUALIZADO|2026-12-30 16:50:09
+CLIMA|21.7 C - Nublado - Viento 10.9 km/h S
+ACTUALIZADO|2026-12-30 17:01:15
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE1|La divisa oficial operó a $1655 para la venta en el Banco Nación, mientras que el dólar blue se ubicó en los $1720 para la misma operación; qué pasó con el MEP y el CCL
+NOTICIA1|Por causas laborales y demográficas, cayeron 12% en dos años las asignaciones por hijo de lo...
+DETALLE1|En septiembre último hubo poco más de 8,4 millones de pagos, incluyendo la AUH y otros segmentos, en su gran mayoría por menores de 18 años; esa cifra es un 5,2% más reducida que la de 2024 y la baja fue mayor en el segmento registrado; por la caída de la natalidad, salen más niños que los que ingresan al sistema
 FUENTE1|La Nacion
-NOTICIA2|Anthropic sufrió intentos de intrusión fallidos casi al mismo tiempo que el robo de Google
-DETALLE2|Luego del robo informático que sufrió Google, el gigante detrás de Claude parecería haber tenido intentos de intrusión en sus sistemas
+NOTICIA2|Apartaron al empresario Tofoni como querellante en la causa por fraude contra la AFA
+DETALLE2|Lo decidió la Cámara del Crimen; no es víctima por el desvío de fondos que denunció
 FUENTE2|La Nacion
-NOTICIA3|Estados Unidos atacó Cuba, EN VIVO: Trump afirmó que Rubio mantiene “muy buenas conversacion...
-DETALLE3|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA3|El desnudo con el que la China Suárez mostró su pancita de embarazada en plena escapada a Nu...
+DETALLE3|Entre rutinas de skincare y paseos invernales por la ciudad con Mauro Icardi, la actriz compartió fotos íntimas de su embarazo mientras se preparan para recibir el 2027
 FUENTE3|La Nacion
-NOTICIA4|En primera persona: “Sobrevivimos como podemos, aguantando y pidiéndole a Dios”, el trágico ...
-DETALLE4|Vecinos de Itatí y Paso de la Patria relatan cómo el avance del Paraná transformó sus vidas: casas bajo el agua, familias evacuadas y comunidades que se organizan para asistir a los más afectados
+NOTICIA4|El Banco Central compró más dólares de lo previsto, pero una parte se fue para pagar la deuda
+DETALLE4|El superávit comercial récord le permitió a la entidad adquirir 71% más que lo proyectado en su escenario base; las reservas brutas crecieron cerca de dos tercios de ese monto, en parte por los pagos de deuda
 FUENTE4|La Nacion
-NOTICIA5|En fotos: de las vacaciones de Alessandra Ambrosio en Florianópolis a los pícaros mimos de J...
-DETALLE5|Mientras la top brasileña disfruta de unos días de descanso en su tierra natal, la cantante y el exprimer ministro canadiense compartieron besos y abrazos frente a mar; además, Kaia Gerber viajó a Los Cabos con sus padres y pasó sus primeras fiestas sin su hermano Presley
+NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE5|La divisa oficial operó a $1655 para la venta en el Banco Nación, mientras que el dólar blue se ubicó en los $1720 para la misma operación; qué pasó con el MEP y el CCL
 FUENTE5|La Nacion
-NOTICIA6|Así fue el accidente en lancha en Buzios en el que murió el arquero de Santos y parte de su ...
-DETALLE6|Diógenes Vinícius, de 25 años, fue hallado sin vida en la mañana de este miércoles; su agente reveló que saltó al agua para intentar rescatar a su bebé
+NOTICIA6|Anthropic sufrió intentos de intrusión fallidos casi al mismo tiempo que el robo de Google
+DETALLE6|Luego del robo informático que sufrió Google, el gigante detrás de Claude parecería haber tenido intentos de intrusión en sus sistemas
 FUENTE6|La Nacion
-NOTICIA7|La justicia suspendió la derogación del estatuto del periodista
-DETALLE7|La medida se tomó a dos días de la entrada en vigor de la anulación; no apunta a la discusión de fondo
+NOTICIA7|Estados Unidos atacó Cuba, EN VIVO: Trump afirmó que Rubio mantiene “muy buenas conversacion...
+DETALLE7|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE7|La Nacion
-NOTICIA8|Efecto Marianela, un vendaval que a su paso reparte magia
-DETALLE8|
+NOTICIA8|En primera persona: “Sobrevivimos como podemos, aguantando y pidiéndole a Dios”, el trágico ...
+DETALLE8|Vecinos de Itatí y Paso de la Patria relatan cómo el avance del Paraná transformó sus vidas: casas bajo el agua, familias evacuadas y comunidades que se organizan para asistir a los más afectados
 FUENTE8|La Nacion
-NOTICIA9|La hija de Fidel Castro exiliada que respalda a Trump y dice que las dictaduras necesitan “u...
-DETALLE9|La mujer, exiliada en Miami, expresó su esperanza de que la ofensiva norteamericana contribuya a poner fin al régimen, aunque advirtió sobre las consecuencias de una escalada para la sociedad cubana
+NOTICIA9|En fotos: de las vacaciones de Alessandra Ambrosio en Florianópolis a los pícaros mimos de J...
+DETALLE9|Mientras la top brasileña disfruta de unos días de descanso en su tierra natal, la cantante y el exprimer ministro canadiense compartieron besos y abrazos frente a mar; además, Kaia Gerber viajó a Los Cabos con sus padres y pasó sus primeras fiestas sin su hermano Presley
 FUENTE9|La Nacion
-NOTICIA10|Lanzan una medida clave que busca reducir el costo de financiamiento en los comercios
-DETALLE10|El Banco Central anunció la puesta en marcha de un registro de los cupones que generan los locales tras las ventas con las tarjetas de crédito; buscan abrir la competencia y que el sistema financiero ofrezca mejores tasas de descuento
+NOTICIA10|Así fue el accidente en lancha en Buzios en el que murió el arquero de Santos y parte de su ...
+DETALLE10|Diógenes Vinícius, de 25 años, fue hallado sin vida en la mañana de este miércoles; su agente reveló que saltó al agua para intentar rescatar a su bebé
 FUENTE10|La Nacion
-NOTICIA11|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
-DETALLE11|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA11|La justicia suspendió la derogación del estatuto del periodista
+DETALLE11|La medida se tomó a dos días de la entrada en vigor de la anulación; no apunta a la discusión de fondo
 FUENTE11|La Nacion
-NOTICIA12|La historia de amor de Diógenes, el arquero de Santos que murió en el accidente
-DETALLE12|El futbolista de 25 años intentó salvar a su hijo de 11 meses durante el vuelco de una lancha en Búzios; el trágico episodio terminó con la vida del deportista, su madre, el pequeño y la niñera
+NOTICIA12|Efecto Marianela, un vendaval que a su paso reparte magia
+DETALLE12|
 FUENTE12|La Nacion
-NOTICIA13|Murió un trabajador de Buquebus al volcar un remolcador en pleno temporal
-DETALLE13|El accidente ocurrió durante la maniobra de atraque de un barco de pasajeros, en medio de una alerta por fuertes vientos
+NOTICIA13|La hija de Fidel Castro exiliada que respalda a Trump y dice que las dictaduras necesitan “u...
+DETALLE13|La mujer, exiliada en Miami, expresó su esperanza de que la ofensiva norteamericana contribuya a poner fin al régimen, aunque advirtió sobre las consecuencias de una escalada para la sociedad cubana
 FUENTE13|La Nacion
-NOTICIA14|El último video con vida de Diógenes Vinícius en Buzios, antes del accidente
-DETALLE14|Se viralizó en las redes sociales una grabación en la que se ve al arquero con el resto de su familia minutos, en los momentos previos a la tragedia
+NOTICIA14|Lanzan una medida clave que busca reducir el costo de financiamiento en los comercios
+DETALLE14|El Banco Central anunció la puesta en marcha de un registro de los cupones que generan los locales tras las ventas con las tarjetas de crédito; buscan abrir la competencia y que el sistema financiero ofrezca mejores tasas de descuento
 FUENTE14|La Nacion
-NOTICIA15|Daniel López Rosetti advierte sobre los efectos del estrés crónico: “El abordaje de la reali...
-DETALLE15|En diálogo con LA NACION, el reconocido cardiólogo analizó el impacto del estrés crónico en el organismo; sostuvo que la clave para la salud reside en una filosofía de vida que permita evitar las batallas innecesarias
+NOTICIA15|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
+DETALLE15|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE15|La Nacion
-NOTICIA16|Un especialista en navegación explicó en detalle qué pudo provocar el accidente en lancha en...
-DETALLE16|El perito naval Marcelo Sarpero analizó en LN+ el oleaje, la distribución del peso y las maniobras de la embarcación; la investigación todavía no determinó las causas del vuelco en Búzios
+NOTICIA16|La historia de amor de Diógenes, el arquero de Santos que murió en el accidente
+DETALLE16|El futbolista de 25 años intentó salvar a su hijo de 11 meses durante el vuelco de una lancha en Búzios; el trágico episodio terminó con la vida del deportista, su madre, el pequeño y la niñera
 FUENTE16|La Nacion
-NOTICIA17|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
-DETALLE17|Donald Trump dijo en la cena de la cumbre Escudo de las Américas que su Gobierno quiere “una Cuba libre”; el mandatario cubano, Miguel Díaz-Canel, insistió en que su país “jamás renunciará a su derecho a defenderse”
+NOTICIA17|Murió un trabajador de Buquebus al volcar un remolcador en pleno temporal
+DETALLE17|El accidente ocurrió durante la maniobra de atraque de un barco de pasajeros, en medio de una alerta por fuertes vientos
 FUENTE17|La Nacion
-NOTICIA18|Qué se sabe de la muerte de Facundo Herrera en San Fernando: encontraron el cuerpo del joven...
-DETALLE18|Fuentes judiciales confirmaron a LA NACION el hallazgo; el joven, de 22 años, había caído al agua en el Río Luján en el marco de un festejo con compañeros de trabajo y era buscado desde el lunes
+NOTICIA18|El último video con vida de Diógenes Vinícius en Buzios, antes del accidente
+DETALLE18|Se viralizó en las redes sociales una grabación en la que se ve al arquero con el resto de su familia minutos, en los momentos previos a la tragedia
 FUENTE18|La Nacion
-NOTICIA19|Cinco argentinas crearon Pebble, para simular un encuentro con tu posible cita antes de cono...
-DETALLE19|Pebble es una app de citas en la que la inteligencia artificial simula una relación entre perfiles de usuarios y si hay compatibilidad permite que las personas conversen después
+NOTICIA19|Daniel López Rosetti advierte sobre los efectos del estrés crónico: “El abordaje de la reali...
+DETALLE19|En diálogo con LA NACION, el reconocido cardiólogo analizó el impacto del estrés crónico en el organismo; sostuvo que la clave para la salud reside en una filosofía de vida que permita evitar las batallas innecesarias
 FUENTE19|La Nacion
-NOTICIA20|Cuando la mente no para: cómo cortar el ciclo de pensamientos repetitivos y descansar de verdad
-DETALLE20|La mente no se ‘apaga’ en estado de reposo, pero aprender algo nuevo o superar un reto puede ayudar a disminuir el agotamiento acumulado
+NOTICIA20|Un especialista en navegación explicó en detalle qué pudo provocar el accidente en lancha en...
+DETALLE20|El perito naval Marcelo Sarpero analizó en LN+ el oleaje, la distribución del peso y las maniobras de la embarcación; la investigación todavía no determinó las causas del vuelco en Búzios
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
