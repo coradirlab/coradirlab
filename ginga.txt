@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|20.8 C - Nublado - Viento 7.2 km/h E
-ACTUALIZADO|2026-12-30 13:45:23
+CLIMA|20.7 C - Nublado - Viento 8.5 km/h E
+ACTUALIZADO|2026-12-30 14:01:23
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Acompañó a los bomberos de un cuartel durante 12 años, murió y le hicieron un conmovedor hom...
-DETALLE1|Los Bomberos Voluntarios de Lomas de Zamora despidieron a su mascota con un acto en la sede y las imágenes no tardaron en viralizarse
+NOTICIA1|Agustín, el hijo de Maru Botana que gana protagonismo en redes y acompaña a la pastelera en ...
+DETALLE1|El primogénito de la jurado de MasterChef Celebrity tiene 27 años, es licenciado en Administración y la rompe en la cocina como asistente de su madre
 FUENTE1|La Nacion
-NOTICIA2|Qué se sabe de la muerte de Diógenes Vinícius, el arquero de Santos, tras el vuelco de una l...
-DETALLE2|Las víctimas también son la madre del futbolista, su hijo de 11 meses y la niñera que cuidaba del menor
+NOTICIA2|Daniel López Rosetti advierte sobre los efectos del estrés crónico: “El abordaje de la reali...
+DETALLE2|En diálogo con LA NACION, el reconocido cardiólogo analizó el impacto del estrés crónico en el organismo; sostuvo que la clave para la salud reside en una filosofía de vida que permita evitar las batallas innecesarias
 FUENTE2|La Nacion
-NOTICIA3|El Gobierno fijó nuevas reglas e impuso un límite para las paritarias de la Administración P...
-DETALLE3|La medida establece que las actualizaciones salariales deberán adecuarse al presupuesto de cada ejercicio y seguir los criterios de la paritaria general del sector público
+NOTICIA3|Un especialista en navegación explicó en detalle qué pudo provocar el accidente en lancha en...
+DETALLE3|El perito naval Marcelo Sarpero analizó en LN+ el oleaje, la distribución del peso y las maniobras de la embarcación; la investigación todavía no determinó las causas del vuelco en Búzios
 FUENTE3|La Nacion
-NOTICIA4|Qué se sabe del hackeo y robo de datos de Gemini 4, la IA más reciente de Google
-DETALLE4|Google confirmó este martes que un pirata informático robó código de dos de sus modelos de inteligencia artificial más recientes, Gemini 4 Hydrogen y Carbon
+NOTICIA4|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
+DETALLE4|Donald Trump dijo en la cena de la cumbre Escudo de las Américas que su Gobierno quiere “una Cuba libre”; el mandatario cubano, Miguel Díaz-Canel, insistió en que su país “jamás renunciará a su derecho a defenderse”
 FUENTE4|La Nacion
-NOTICIA5|Omar Khayyam, filósofo y poeta persa: “La vida es un viaje, y el que viaja vive dos veces; s...
-DETALLE5|Esta reflexión invita a valorar cada instante frente a la brevedad de la existencia; de qué se trata
+NOTICIA5|Qué se sabe de la muerte de Facundo Herrera en San Fernando: encontraron el cuerpo del joven...
+DETALLE5|Fuentes judiciales confirmaron a LA NACION el hallazgo; el joven, de 22 años, había caído al agua en el Río Luján en el marco de un festejo con compañeros de trabajo y era buscado desde el lunes
 FUENTE5|La Nacion
-NOTICIA6|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
-DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA6|Cuando la mente no para: cómo cortar el ciclo de pensamientos repetitivos y descansar de verdad
+DETALLE6|La mente no se ‘apaga’ en estado de reposo, pero aprender algo nuevo o superar un reto puede ayudar a disminuir el agotamiento acumulado
 FUENTE6|La Nacion
-NOTICIA7|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE7|La divisa oficial opera a $1655 para la venta en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación
+NOTICIA7|Hígado graso y dieta: qué cambios en la alimentación pueden ayudar y qué endulzante conviene...
+DETALLE7|Aceite de oliva, pescado, frutos secos, frutas, verduras y legumbres aparecen entre los alimentos más recomendados para cuidar la salud hepática; en el otro extremo se encuentran algunos productos ricos en azúcares añadidos y endulzantes industriales
 FUENTE7|La Nacion
-NOTICIA8|Reunión por el pack fútbol en Ezeiza: los dirigentes quieren reformular el contrato de TV pa...
-DETALLE8|Habrá un encuentro con las empresas el 17 de enero; al día siguiente, los clubes tomarán una decisión en la AFA
+NOTICIA8|Gabriel Rolón examina el peso del pasado en la búsqueda de la felicidad: “A veces uno desea ...
+DETALLE8|El psicólogo reflexionó sobre la tendencia a idealizar los recuerdos o postergar el bienestar para el futuro; “Lo que fue ya está perdido”, sostuvo
 FUENTE8|La Nacion
-NOTICIA9|Deforestación: comenzó a regir una exigencia europea clave para la carne y la soja
-DETALLE9|Tras dos postergaciones, empezaron a aplicarse las principales obligaciones de la normativa que busca impedir el ingreso a la UE de productos provenientes de tierras deforestadas
+NOTICIA9|Pilar Sordo aborda la diferencia entre el tiempo que marca el reloj y el que sentimos: “En u...
+DETALLE9|En una entrevista con LA NACION, Pilar Sordo analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE9|La Nacion
-NOTICIA10|Rusia y Ucrania iniciaron la etapa final de su mayor canje de prisioneros de guerra: interca...
-DETALLE10|La operación, coordinada por Washington y Abu Dhabi, busca completar la devolución de más de 3.400 combatientes capturados de ambos países antes del alto el fuego de Año Nuevo
-FUENTE10|Infobae Mundo
-NOTICIA11|Estados Unidos atacó Cuba, EN VIVO: Trump afirmó que Rubio mantiene “muy buenas conversacion...
-DETALLE11|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA10|Cómo se hace presente la ausencia en el duelo: la reflexión de Gabriel Rolón sobre los recue...
+DETALLE10|El psicoanalista hizo hincapié en la importancia de momentos vividos en el pasado y la resignificación que la persona puede darle en búsqueda de plenitud personal
+FUENTE10|La Nacion
+NOTICIA11|“Veíamos destellos azules cuando cerrábamos los ojos”: el recuerdo de Christina Koch, astron...
+DETALLE11|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
 FUENTE11|La Nacion
-NOTICIA12|Operaba casinos ilegales, prometía como premios helicópteros, viajes a Cancún y autos: su ca...
-DETALLE12|El sospechoso detrás de la operatoria fue identificado como Matías Gabriel Garcilazo, un oficial ayudante de la Policía de Seguridad Aeroportuaria (PSA)
+NOTICIA12|Una frase de El Principito para repensar el amor propio y cómo manejamos las emociones en nu...
+DETALLE12|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE12|La Nacion
-NOTICIA13|SUAF de Anses: el monto de las asignaciones familiares en enero de 2027
-DETALLE13|Los titulares de esta prestación tienen un aumento del 1,52%; cuál es la cifra que se acredita en el primer mes del año
+NOTICIA13|Gabriel Rolón y su reflexión del significado de amar: aceptar las imperfecciones del otro y ...
+DETALLE13|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
 FUENTE13|La Nacion
-NOTICIA14|Quiniela de Córdoba: resultado del sorteo de la Primera de hoy, miércoles 30 de diciembre
-DETALLE14|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE14|Clarin
-NOTICIA15|Donald Trump dijo que habló por teléfono con Putin sobre Ucrania y Rusia anunció nuevas reun...
-DETALLE15|El mandatario estadounidense celebró el éxito de la primera jornada del nuevo intercambio masivo de prisioneros que abarcará a 1.404 personas, 702 por cada parte, y que se concretará antes de Año Nuevo
-FUENTE15|Infobae Mundo
-NOTICIA16|Quiénes son los motochorros que mataron a Emmanuel Rivero en Isidro Casanova: tienen entre 1...
-DETALLE16|Dos de ellos fueron detenidos: eran quienes manejaban las motos, una de las cuales había sido robada el día anterior. Los restantes ya fueron identificados y podrían caer en las próximas horas.La Policía secuestró la pistola calibre .380 con la que asesinaron al empleado de Carrefour.
-FUENTE16|Clarin
-NOTICIA17|Un especialista en navegación explicó en detalle qué pudo provocar el accidente en lancha en...
-DETALLE17|El perito naval Marcelo Sarpero analizó en LN+ el oleaje, la distribución del peso y las maniobras de la embarcación; la investigación todavía no determinó las causas del vuelco en Búzios
+NOTICIA14|Qué es la fibromialgia y por qué tiene una mayor incidencia entre las mujeres, según un espe...
+DETALLE14|Jorge Tartaglione detalló en LN+ el impacto del diagnóstico en la vida diaria de las pacientes; señaló que el abordaje de esta patología debe ser multidisciplinario para mejorar la calidad de vida
+FUENTE14|La Nacion
+NOTICIA15|El Gobierno decretó un aumento para las Asignaciones Familiares: así quedan las escales y to...
+DETALLE15|A través de una resolución de Anses quedaron establecidos los nuevos montos para el primer mes del año, y los topes inviduales y por grupo familiar
+FUENTE15|La Nacion
+NOTICIA16|Morena Rial: confirmaron la condena de tres años de prisión por robos en casas de San Isidro
+DETALLE16|El Tribunal de Casación Penal bonaerense rechazó un recurso que había presentado la defensa; solicitaron la excarcelación
+FUENTE16|La Nacion
+NOTICIA17|Acompañó a los bomberos de un cuartel durante 12 años, murió y le hicieron un conmovedor hom...
+DETALLE17|Los Bomberos Voluntarios de Lomas de Zamora despidieron a su mascota con un acto en la sede y las imágenes no tardaron en viralizarse
 FUENTE17|La Nacion
-NOTICIA18|Polémica con Flavio Mendoza por andar en cuatriciclo con su hijo sin casco: su duro descargo
-DETALLE18|En un video, el artista aparece junto a Dionisio circulando sin protección. Reconoció la imprudencia, aunque cuestionó el uso de las imágenes del niño de ocho años.
-FUENTE18|Clarin
-NOTICIA19|Cuba: Díaz-Canel rechazó las exigencias de Trump y prometió que Cuba no se rendirá
-DETALLE19|"No estamos dispuestos a arrodillarnos ante el imperio", dijo en una entrevista de radio.Horas antes, Trump había dicho su administración mantenía "conversaciones extremadamente buenas" con dirigentes cubanos, sin dar detalles.
-FUENTE19|Clarin
-NOTICIA20|Fixture de Boca en el Torneo Apertura 2026
-DETALLE20|El xeneize debutará en el certamen local ante Estudiantes de La Plata como visitante; luego jugará dos partidos seguidos en la Bombonera y dos lejos de su propia casa
+NOTICIA18|Inundaciones en el Litoral: cómo colaborar con las familias afectadas y las ONG que trabajan...
+DETALLE18|Cruz Roja, Cáritas, Fundación Sí, Bomberos Argentinos y Techo son algunas de las organizaciones que lanzaron campañas de donaciones para ampliar la asistencia que ofrecen
+FUENTE18|La Nacion
+NOTICIA19|Se aprobó un acuerdo económico para la continuidad de depósitos de Mercado Libre que Espinoz...
+DETALLE19|El Concejo Deliberante convalidó un entendimiento por el que la municipalidad recibirá hasta $179 millones mensuales por la operatoria de un predio logístico ubicado en terrenos del Mercado Central que la comuna reclama como propios
+FUENTE19|La Nacion
+NOTICIA20|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
+DETALLE20|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
