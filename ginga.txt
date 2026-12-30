@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|20.7 C - Nublado - Viento 8.5 km/h E
-ACTUALIZADO|2026-12-30 14:01:23
+CLIMA|20.7 C - Nublado - Viento 9.1 km/h E
+ACTUALIZADO|2026-12-30 14:28:38
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Agustín, el hijo de Maru Botana que gana protagonismo en redes y acompaña a la pastelera en ...
-DETALLE1|El primogénito de la jurado de MasterChef Celebrity tiene 27 años, es licenciado en Administración y la rompe en la cocina como asistente de su madre
+NOTICIA1|La inteligencia artificial es una enorme oportunidad para el Estado argentino
+DETALLE1|En un merendero de Merlo y en una universidad de élite pasa lo mismo: la inteligencia artificial ya le cambió la vida a la gente; falta que cambie al Estado
 FUENTE1|La Nacion
-NOTICIA2|Daniel López Rosetti advierte sobre los efectos del estrés crónico: “El abordaje de la reali...
-DETALLE2|En diálogo con LA NACION, el reconocido cardiólogo analizó el impacto del estrés crónico en el organismo; sostuvo que la clave para la salud reside en una filosofía de vida que permita evitar las batallas innecesarias
+NOTICIA2|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|Un especialista en navegación explicó en detalle qué pudo provocar el accidente en lancha en...
-DETALLE3|El perito naval Marcelo Sarpero analizó en LN+ el oleaje, la distribución del peso y las maniobras de la embarcación; la investigación todavía no determinó las causas del vuelco en Búzios
+NOTICIA3|Así le irá cada signo del Zodíaco en el trabajo durante enero en la Argentina
+DETALLE3|Durante el primer mes del año, las energías laborales se sienten distinto para cada signo del Zodíaco; qué le depara a cada uno de ellos
 FUENTE3|La Nacion
-NOTICIA4|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
-DETALLE4|Donald Trump dijo en la cena de la cumbre Escudo de las Américas que su Gobierno quiere “una Cuba libre”; el mandatario cubano, Miguel Díaz-Canel, insistió en que su país “jamás renunciará a su derecho a defenderse”
+NOTICIA4|Se conoció la causa de muerte de Facundo Herrera, el joven que se cayó desde un yate al río
+DETALLE4|El fiscal Sebastián Fitipaldi, a cargo de la investigación, recibió el informe preliminar de la autopsia
 FUENTE4|La Nacion
-NOTICIA5|Qué se sabe de la muerte de Facundo Herrera en San Fernando: encontraron el cuerpo del joven...
-DETALLE5|Fuentes judiciales confirmaron a LA NACION el hallazgo; el joven, de 22 años, había caído al agua en el Río Luján en el marco de un festejo con compañeros de trabajo y era buscado desde el lunes
+NOTICIA5|Las celebraciones más extrañas de Año Nuevo de los famosos: del festejo múltiple de Leo DiCa...
+DETALLE5|Para ellos pareciera que nada alcanza y que la tradición de comer doce uvas a las doce es solo para los mortales; del actor que celebró en dos países a la icónica pareja que se conoció un 31 de diciembre
 FUENTE5|La Nacion
-NOTICIA6|Cuando la mente no para: cómo cortar el ciclo de pensamientos repetitivos y descansar de verdad
-DETALLE6|La mente no se ‘apaga’ en estado de reposo, pero aprender algo nuevo o superar un reto puede ayudar a disminuir el agotamiento acumulado
+NOTICIA6|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE6|La divisa oficial opera a $1655 para la venta en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación
 FUENTE6|La Nacion
-NOTICIA7|Hígado graso y dieta: qué cambios en la alimentación pueden ayudar y qué endulzante conviene...
-DETALLE7|Aceite de oliva, pescado, frutos secos, frutas, verduras y legumbres aparecen entre los alimentos más recomendados para cuidar la salud hepática; en el otro extremo se encuentran algunos productos ricos en azúcares añadidos y endulzantes industriales
+NOTICIA7|Deportaciones masivas y el limbo en el que pueden quedar miles de inmigrantes cubanos en cus...
+DETALLE7|Vuelos a Cuba suspendidos hasta el 1 de enero y alerta de nivel 3: qué implica para quienes viajan, qué permite la ley y cuándo vence la restricción aérea.
 FUENTE7|La Nacion
-NOTICIA8|Gabriel Rolón examina el peso del pasado en la búsqueda de la felicidad: “A veces uno desea ...
-DETALLE8|El psicólogo reflexionó sobre la tendencia a idealizar los recuerdos o postergar el bienestar para el futuro; “Lo que fue ya está perdido”, sostuvo
-FUENTE8|La Nacion
-NOTICIA9|Pilar Sordo aborda la diferencia entre el tiempo que marca el reloj y el que sentimos: “En u...
-DETALLE9|En una entrevista con LA NACION, Pilar Sordo analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
+NOTICIA8|El mapa que sigue los 38 comienzos del Año Nuevo en el mundo
+DETALLE8|La visualización de Matt Forrest muestra cómo las decisiones políticas, los husos horarios y el horario de verano alteran la llegada de 2027 en cada territorio del planeta
+FUENTE8|Infobae Mundo
+NOTICIA9|Estados Unidos atacó Cuba, EN VIVO: Trump afirmó que Rubio mantiene “muy buenas conversacion...
+DETALLE9|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE9|La Nacion
-NOTICIA10|Cómo se hace presente la ausencia en el duelo: la reflexión de Gabriel Rolón sobre los recue...
-DETALLE10|El psicoanalista hizo hincapié en la importancia de momentos vividos en el pasado y la resignificación que la persona puede darle en búsqueda de plenitud personal
-FUENTE10|La Nacion
-NOTICIA11|“Veíamos destellos azules cuando cerrábamos los ojos”: el recuerdo de Christina Koch, astron...
-DETALLE11|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
+NOTICIA10|Cómo limpiar el sillón sin desarmarlo: el método fácil con una tapa de olla y agua tibia
+DETALLE10|Se trata de una técnica que permite retirar polvo, pelos y la suciedad superficial del tapizado. Cuáles son los cuidados a tener en cuenta para evitar dañar las telas.
+FUENTE10|Clarin
+NOTICIA11|La industria se encamina a cerrar otro año en caída y produce un 12% menos que antes de la l...
+DETALLE11|Según estimaciones de la UIA, la actividad manufacturera retrocedió un 0,6% en noviembre respecto del mes anterior y acumula una contracción del 2% en 2026; los sectores más golpeados por la debilidad de la demanda interna y la competencia de las importaciones
 FUENTE11|La Nacion
-NOTICIA12|Una frase de El Principito para repensar el amor propio y cómo manejamos las emociones en nu...
-DETALLE12|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
-FUENTE12|La Nacion
-NOTICIA13|Gabriel Rolón y su reflexión del significado de amar: aceptar las imperfecciones del otro y ...
-DETALLE13|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
+NOTICIA12|Benjamin Gardner, psicólogo e investigador británico: "Para cumplir los propósitos de Año Nu...
+DETALLE12|El reconocido experto propone dejar atrás la tradición de esperar al 1 de enero para cambiar de hábitos. Por qué anticiparse en diciembre puede ser la clave para convertir nuestros propósitos en objetivos duraderos.
+FUENTE12|Clarin
+NOTICIA13|Pagan una de las tasas viales más caras de la provincia, pero no pueden llegar a sus campos
+DETALLE13|Productores de Necochea advierten sobre la falta de mantenimiento de los caminos rurales; el Concejo Deliberante rechazó un proyecto que buscaba recuperar un ente dedicado exclusivamente a la red vial rural
 FUENTE13|La Nacion
-NOTICIA14|Qué es la fibromialgia y por qué tiene una mayor incidencia entre las mujeres, según un espe...
-DETALLE14|Jorge Tartaglione detalló en LN+ el impacto del diagnóstico en la vida diaria de las pacientes; señaló que el abordaje de esta patología debe ser multidisciplinario para mejorar la calidad de vida
+NOTICIA14|El error más desconocido al comenzar a entrenar y cómo evitarlo de acuerdo con la edad y el ...
+DETALLE14|El kinesiólogo Emiliano Gallegos destacó en LN+ los cuidados iniciales a tener en cuenta cuando se retoma la actividad física
 FUENTE14|La Nacion
-NOTICIA15|El Gobierno decretó un aumento para las Asignaciones Familiares: así quedan las escales y to...
-DETALLE15|A través de una resolución de Anses quedaron establecidos los nuevos montos para el primer mes del año, y los topes inviduales y por grupo familiar
+NOTICIA15|Agustín, el hijo de Maru Botana que gana protagonismo en redes y acompaña a la pastelera en ...
+DETALLE15|El primogénito de la jurado de MasterChef Celebrity tiene 27 años, es licenciado en Administración y la rompe en la cocina como asistente de su madre
 FUENTE15|La Nacion
-NOTICIA16|Morena Rial: confirmaron la condena de tres años de prisión por robos en casas de San Isidro
-DETALLE16|El Tribunal de Casación Penal bonaerense rechazó un recurso que había presentado la defensa; solicitaron la excarcelación
-FUENTE16|La Nacion
-NOTICIA17|Acompañó a los bomberos de un cuartel durante 12 años, murió y le hicieron un conmovedor hom...
-DETALLE17|Los Bomberos Voluntarios de Lomas de Zamora despidieron a su mascota con un acto en la sede y las imágenes no tardaron en viralizarse
+NOTICIA16|Fuerte sismo en el norte argentino: se sintió en cuatro provincias y en Chile
+DETALLE16|El fenómeno ocurrió a las 10.08 a 52 kilómetros de San Antonio de los Cobres y a una profundidad de 237 kilómetros, según el INPRES.Las autoridades dijeron que en principio no se reportaron víctimas, ni daños materiales.Organismos internacionales como el USGS y el Centro Sismológico Nacional de Chile estimaron la ma...
+FUENTE16|Clarin
+NOTICIA17|Daniel López Rosetti advierte sobre los efectos del estrés crónico: “El abordaje de la reali...
+DETALLE17|En diálogo con LA NACION, el reconocido cardiólogo analizó el impacto del estrés crónico en el organismo; sostuvo que la clave para la salud reside en una filosofía de vida que permita evitar las batallas innecesarias
 FUENTE17|La Nacion
-NOTICIA18|Inundaciones en el Litoral: cómo colaborar con las familias afectadas y las ONG que trabajan...
-DETALLE18|Cruz Roja, Cáritas, Fundación Sí, Bomberos Argentinos y Techo son algunas de las organizaciones que lanzaron campañas de donaciones para ampliar la asistencia que ofrecen
+NOTICIA18|Un especialista en navegación explicó en detalle qué pudo provocar el accidente en lancha en...
+DETALLE18|El perito naval Marcelo Sarpero analizó en LN+ el oleaje, la distribución del peso y las maniobras de la embarcación; la investigación todavía no determinó las causas del vuelco en Búzios
 FUENTE18|La Nacion
-NOTICIA19|Se aprobó un acuerdo económico para la continuidad de depósitos de Mercado Libre que Espinoz...
-DETALLE19|El Concejo Deliberante convalidó un entendimiento por el que la municipalidad recibirá hasta $179 millones mensuales por la operatoria de un predio logístico ubicado en terrenos del Mercado Central que la comuna reclama como propios
+NOTICIA19|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
+DETALLE19|Donald Trump dijo en la cena de la cumbre Escudo de las Américas que su Gobierno quiere “una Cuba libre”; el mandatario cubano, Miguel Díaz-Canel, insistió en que su país “jamás renunciará a su derecho a defenderse”
 FUENTE19|La Nacion
-NOTICIA20|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
-DETALLE20|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA20|Qué se sabe de la muerte de Facundo Herrera en San Fernando: encontraron el cuerpo del joven...
+DETALLE20|Fuentes judiciales confirmaron a LA NACION el hallazgo; el joven, de 22 años, había caído al agua en el Río Luján en el marco de un festejo con compañeros de trabajo y era buscado desde el lunes
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
