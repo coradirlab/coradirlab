@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|21 C - Nublado - Viento 8.2 km/h E
-ACTUALIZADO|2026-12-30 15:10:52
+CLIMA|23 C - Nublado - Viento 17.2 km/h S
+ACTUALIZADO|2026-12-30 16:00:06
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Hallaron el cuerpo de Facundo Herrera, el joven desaparecido tras caer de un barco en el río...
-DETALLE1|El incidente había ocurrido el lunes cuando estaba en una fiesta a bordo de la embarcación
+NOTICIA1|El Banco Central presentó su plan para 2027 sin precisar cuánto ni a qué ritmo comprará dóla...
+DETALLE1|La entidad que preside Santiago Bausili ratificó la continuidad del esquema cambiario vigente y vinculó la acumulación de reservas con la estrategia de financiamiento del Tesoro; las compras de reservas del organismo cayeron un 47% en el segundo semestre respecto del primero
 FUENTE1|La Nacion
-NOTICIA2|Encontraron el cuerpo del arquero del Santos de Brasil tras accidentarse la lancha en la que...
-DETALLE2|También fallecieron su madre, su hijo de once meses y la niñera que lo cuidaba; el conductor está detenido y fue acusado por abandonar a las víctimas
+NOTICIA2|Agustín Marchesín dio marcha atrás con Estudiantes y acordó su llegada a Independiente tras ...
+DETALLE2|El arquero de 38 años tenía encaminada su incorporación al club platense por dos temporadas, pero cambió de decisión ante la irrupción del Rojo, que buscaba un reemplazante para Rodrigo Rey
 FUENTE2|La Nacion
-NOTICIA3|Murió el humorista gráfico Ceo, célebre por “La clínica del Dr. Cureta”
-DETALLE3|La desopilante historieta, que se publicaba en la revista “Humor”, fue una radiografía de un sector de la sociedad argentina de los años 80; tenía 88 años
+NOTICIA3|Murió a los 46 años el actor español Carlos Robles
+DETALLE3|El intérprete de Águila Roja y Entrevías sufrió un accidente laboral en Pepino, Toledo; gremios reclamaron reforzar la prevención en altura
 FUENTE3|La Nacion
-NOTICIA4|Qué hacer en Villa Gesell y Mar de las Pampas más allá de la playa: tres paseos entre bosque...
-DETALLE4|Entre reservas naturales, museos, construcciones pioneras y senderos botánicos, los circuitos proponen caminatas y recorridos en bicicleta para descubrir cómo estas localidades balnearias se levantaron sobre los médanos
+NOTICIA4|Agustín, el hijo de Maru Botana que gana protagonismo en redes y acompaña a la pastelera en ...
+DETALLE4|El primogénito de la jurado de MasterChef Celebrity tiene 27 años, es licenciado en Administración y la rompe en la cocina como asistente de su madre
 FUENTE4|La Nacion
-NOTICIA5|Teatro en Mar del Plata 2027: ocho obras destacadas del verano, funciones y precios de las e...
-DETALLE5|Comedias, musicales, unipersonales y teatro de revista integran la programación de enero y febrero; quiénes protagonizan los espectáculos, cuándo se presentan y cuánto cuestan las localidades
+NOTICIA5|Adriana Brodsky: de la fama repentina al matrimonio diplomático, los giros inesperados de un...
+DETALLE5|A los 71 años, la actriz reestrena Los sospechosos del piso 10º en el Multiescena, al tiempo que se prueba en las artes culinarias dentro del repechaje de MasterChef Celebrity
 FUENTE5|La Nacion
-NOTICIA6|Cómo cocinar pulpo para que quede tierno por dentro, dorado por fuera y con la piel intacta:...
-DETALLE6|Los cocineros explican cómo elegirlo, por qué conviene congelarlo, cuáles son los tiempos de cocción y qué fundamento tienen las técnicas tradicionales para ablandarlo; además, revelan cómo lo sirven en sus restaurantes
+NOTICIA6|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
+DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE7|La divisa oficial opera a $1655 para la venta en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación
+NOTICIA7|Ámbar de Benedictis, la bisnieta de Mirtha Legrand: de formarse en París a trabajar en el ba...
+DETALLE7|La joven de 23 años mantiene un bajo perfil y, si bien siguió por el camino del arte como su familia, prefirió desempeñarse detrás de cámara; los detalles en la nota
 FUENTE7|La Nacion
-NOTICIA8|Burbujas para todos los gustos para celebrar Año Nuevo
-DETALLE8|Una selección de novedades para descubrir (y algunos clásicos) para cuando el reloj marque la medianoche
+NOTICIA8|“Estaba harta”: la hija rebelde de Fidel Castro que escapó de Cuba disfrazada, se radicó en ...
+DETALLE8|Alina Fernández es hija del dictador cubano y su amante; en 1993 huyó de la isla disfrazada de turista española
 FUENTE8|La Nacion
-NOTICIA9|Ordenan la intervención judicial de 56 inmuebles de Lázaro Báez para que no desvíe el dinero...
-DETALLE9|La decisión la tomó el juez subrogante de Río Gallegos después de que se determinó que el empresario seguía manejando negocios desde su celda en la cárcel de Ezeiza
+NOTICIA9|Díaz-Canel arremetió contra Milei y aseguró que Cuba no se arrodillará ante Estados Unidos
+DETALLE9|El líder comunista cuestionó el respaldo de la Argentina y Colombia al bombardeo y negó que los drones de la isla representen una amenaza para Washington
 FUENTE9|La Nacion
-NOTICIA10|Quién es Florencia Epelbaum, la novia de Elías Piccirillo que lo acompaña en medio de su nue...
-DETALLE10|La conductora de 35 años cuenta con una extensa trayectoria en los medios de comunicación; cómo comenzó su relación con el financista
+NOTICIA10|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE10|La divisa oficial opera a $1655 para la venta en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación; qué pasó con el MEP y el CCL
 FUENTE10|La Nacion
-NOTICIA11|Repechaje MasterChef: qué participantes volvieron para competir en el reality
-DETALLE11|Ocho participantes pujan por un lugar para retornar al certamen gastronómico; quiénes son
+NOTICIA11|Estados Unidos atacó Cuba, EN VIVO: Trump afirmó que Rubio mantiene “muy buenas conversacion...
+DETALLE11|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE11|La Nacion
-NOTICIA12|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
-DETALLE12|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA12|Qué color usar en Año Nuevo 2027, según tu signo del Zodíaco
+DETALLE12|Existe un tono especial para que cada signo luzca durante noche del 31 de diciembre; qué simboliza cada uno
 FUENTE12|La Nacion
-NOTICIA13|Agustín, el hijo de Maru Botana que gana protagonismo en redes y acompaña a la pastelera en ...
-DETALLE13|El primogénito de la jurado de MasterChef Celebrity tiene 27 años, es licenciado en Administración y la rompe en la cocina como asistente de su madre
+NOTICIA13|Mauricio Pochettino admitió que el “caso Balogun” perjudicó a la selección de Estados Unidos...
+DETALLE13|El DT de Manchester United se refirió a la decisión de la FIFA de perdonarle al delantero la suspensión por una tarjeta roja
 FUENTE13|La Nacion
-NOTICIA14|Omar Khayyam, filósofo y poeta persa: “La vida es un viaje, y el que viaja vive dos veces; s...
-DETALLE14|Esta reflexión invita a valorar cada instante frente a la brevedad de la existencia; de qué se trata
+NOTICIA14|Cuánto sale hacer milanesas caseras en Japón: un argentino mostró el ticket en detalle
+DETALLE14|Nicolás Ratti compartió en la red social el precio de cada ingrediente para prepararlas en casa y abrió un debate sobre la diferencia de costos con la Argentina
 FUENTE14|La Nacion
-NOTICIA15|Acompañó a los bomberos de un cuartel durante 12 años, murió y le hicieron un conmovedor hom...
-DETALLE15|Los Bomberos Voluntarios de Lomas de Zamora despidieron a su mascota con un acto en la sede y las imágenes no tardaron en viralizarse
+NOTICIA15|Cancelan paseos en barco en Búzios y Arraial do Cabo tras la tragedia en la que murió Diógen...
+DETALLE15|El Cuerpo de Bomberos halló hoy al arquero de Santos tras el vuelco en Búzios; también fallecieron su hijo de 11 meses, su madre y la niñera que cuidaba al niño
 FUENTE15|La Nacion
-NOTICIA16|David Beckham compró 26 hectáreas en 2016 y las transformó en una granja donde produce miel ...
-DETALLE16|El exfutbolista adquirió una propiedad en Inglaterra donde se dedica a la agricultura y la apicultura; diez años después, asegura que fue una de las mejores decisiones de su vida
+NOTICIA16|Arrestaron a un policía por la muerte del abogado, cuyo cuerpo apareció dentro del baúl de s...
+DETALLE16|El agente de la policía caminera de Córdoba habría sido informado por el letrado de la inminente ejecución de la casa de su fallecida madre
 FUENTE16|La Nacion
-NOTICIA17|El sentido mensaje de Sara Stewart Brown al cumplirse dos años de la muerte de Jorge Lanata
-DETALLE17|“Kiwita”, pareja del periodista entre 1998 y 2016, madre de su hija Lola y con quien participó del primer trasplante de riñón cruzado de Latinoamérica, recordó al periodista en las redes sociales
-FUENTE17|La Nacion
-NOTICIA18|El ritual de los siete granos de arroz para atraer la abundancia en Año Nuevo
-DETALLE18|Según las creencias populares, esta tradición está vinculada con la prosperidad económica y la buena fortuna; el paso a paso para realizarlO
+NOTICIA17|El mapa que sigue los 38 comienzos del Año Nuevo en el mundo
+DETALLE17|La visualización de Matt Forrest muestra cómo las decisiones políticas, los husos horarios y el horario de verano alteran la llegada de 2027 en cada territorio del planeta
+FUENTE17|Infobae Mundo
+NOTICIA18|Hallaron el cuerpo de Facundo Herrera, el joven desaparecido tras caer de un barco en el río...
+DETALLE18|El incidente había ocurrido en la madrugada del lunes cuando estaba en una fiesta a bordo de la embarcación
 FUENTE18|La Nacion
-NOTICIA19|Aseguran que Nicole Neumann y Manu Urcera están separados: “Vienen acarreando varias crisis”
-DETALLE19|Según relataron en LAM (América TV), la modelo y el piloto atravesarían un mal momento de su relación; se casaron hace tres años y tienen un hijo en común
+NOTICIA19|Jaime Bayly acusa a Leonardo Padura de “cómplice” de la dictadura cubana
+DETALLE19|En su canal de YouTube, el periodista peruano cuestiona las palabras y los actos del reconocido escritor cubano a partir de un artículo publicado en El País de España: “Cuba: ¿y ahora qué?”
 FUENTE19|La Nacion
-NOTICIA20|Quién era Ana Gabriela Esparza Flores, la esposa del futbolista Julián Quiñones que murió de...
-DETALLE20|La noticia de su fallecimiento generó conmoción en el mundo del deporte; su historia personal y la familia que formó junto al delantero; descubrí los detalles
-FUENTE20|La Nacion
+NOTICIA20|Marie Curie, premio Nobel de Física y de Química: “No se puede esperar construir un mundo me...
+DETALLE20|La científica la escribió en su libro dedicado a su esposo Pierre.Curie era parte de una organización clandestina dedicada a educar a obreros y campesinos.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
