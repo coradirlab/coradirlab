@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|13.5 C - Despejado - Viento 11.8 km/h S
-ACTUALIZADO|2026-12-30 00:38:18
+CLIMA|13.4 C - Despejado - Viento 16.6 km/h S
+ACTUALIZADO|2026-12-30 01:01:18
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Un fuerte temporal azotó Córdoba: caída de granizo, árboles derribados, inundaciones y corte...
-DETALLE1|La tormenta afectó al centro y al sur de la capital cordobesa, con intensos chaparrones, actividad eléctrica y ráfagas de viento; el río Suquía se desbordó y afectó la costanera
+NOTICIA1|Cómo diseñar un jardín frente al mar con plantas resistentes al viento y la salinidad
+DETALLE1|En Arenas Verdes, el paisajista Ignacio Van Heden diseñó un jardín que se integra al paisaje de médanos, con especies adaptadas al entorno y una propuesta que requiere pocos cuidados
 FUENTE1|La Nacion
-NOTICIA2|El restaurante que cambió el salmón por la trucha patagónica y la sirve en 26 platos
-DETALLE2|Una pareja de emprendedores apostó por este pescado de agua dulce como alternativa al salmón. La carta combina recetas japonesas y peruanas y es íntegramente libre de gluten.
+NOTICIA2|Un fuerte temporal azotó Córdoba: caída de granizo, árboles derribados, inundaciones y corte...
+DETALLE2|La tormenta afectó al centro y al sur de la capital cordobesa, con intensos chaparrones, actividad eléctrica y ráfagas de viento; el río Suquía se desbordó y afectó la costanera
 FUENTE2|La Nacion
-NOTICIA3|Cristina Kirchner, la tobillera y la igualdad ante la ley
-DETALLE3|La flexibilización de las condiciones de detención de la expresidenta lleva a preguntarnos si cualquier condenado sin influencia política hubiese obtenido esas concesiones
+NOTICIA3|El restaurante que cambió el salmón por la trucha patagónica y la sirve en 26 platos
+DETALLE3|Una pareja de emprendedores apostó por este pescado de agua dulce como alternativa al salmón. La carta combina recetas japonesas y peruanas y es íntegramente libre de gluten.
 FUENTE3|La Nacion
-NOTICIA4|La educación es tan buena como el valor que una sociedad esté dispuesta a darle
-DETALLE4|La familia puede jugar un rol clave y al alcance de todos cuando la escuela se convierte en parte de la conversación
+NOTICIA4|Cristina Kirchner, la tobillera y la igualdad ante la ley
+DETALLE4|La flexibilización de las condiciones de detención de la expresidenta lleva a preguntarnos si cualquier condenado sin influencia política hubiese obtenido esas concesiones
 FUENTE4|La Nacion
-NOTICIA5|Una olímpica metida de pata
-DETALLE5|
+NOTICIA5|La educación es tan buena como el valor que una sociedad esté dispuesta a darle
+DETALLE5|La familia puede jugar un rol clave y al alcance de todos cuando la escuela se convierte en parte de la conversación
 FUENTE5|La Nacion
-NOTICIA6|Del sueño de Alberdi a la realpolitik de Trump
+NOTICIA6|Una olímpica metida de pata
 DETALLE6|
 FUENTE6|La Nacion
-NOTICIA7|Paz, democracia y derechos humanos
-DETALLE7|La región debe defender a Cuba, y para eso debe abandonar la hipocresía de promover que los cubanos no tengan su democracia y sus derechos humanos, personales, individuales y colectivos
+NOTICIA7|Del sueño de Alberdi a la realpolitik de Trump
+DETALLE7|
 FUENTE7|La Nacion
-NOTICIA8|Cartas de lectores: No va más, exigencia, aprender a respetar
-DETALLE8|
+NOTICIA8|Paz, democracia y derechos humanos
+DETALLE8|La región debe defender a Cuba, y para eso debe abandonar la hipocresía de promover que los cubanos no tengan su democracia y sus derechos humanos, personales, individuales y colectivos
 FUENTE8|La Nacion
-NOTICIA9|Los ciberataques se convertirán en la mayor “amenaza permanente” para el mundo
-DETALLE9|En 2025 se registraron 7.874 agresiones “mayores” que costaron 226.000 millones de dólares; en 2026 aumentaron casi 50%. Son multinacionales del delito
+NOTICIA9|Cartas de lectores: No va más, exigencia, aprender a respetar
+DETALLE9|
 FUENTE9|La Nacion
-NOTICIA10|Willy Kohan y Pablo Wende dejaron Milenium
-DETALLE10|Los periodistas no estarán el año próximo en la emisora; Radio Rivadavia apuesta por reeditar el histórico Sexta Edición en formato semanal y Cadena 3 ya puso en marcha su programación de temporada.
+NOTICIA10|Los ciberataques se convertirán en la mayor “amenaza permanente” para el mundo
+DETALLE10|En 2025 se registraron 7.874 agresiones “mayores” que costaron 226.000 millones de dólares; en 2026 aumentaron casi 50%. Son multinacionales del delito
 FUENTE10|La Nacion
-NOTICIA11|La demanda de cuidadoras llega al pico y las familias con adultos mayores se desesperan en l...
-DETALLE11|La logística parece imposible en estas fechas, con menos personal y precios desmedidos para la atención; los mejores escenarios de acuerdo a los expertos en longevidad
+NOTICIA11|Willy Kohan y Pablo Wende dejaron Milenium
+DETALLE11|Los periodistas no estarán el año próximo en la emisora; Radio Rivadavia apuesta por reeditar el histórico Sexta Edición en formato semanal y Cadena 3 ya puso en marcha su programación de temporada.
 FUENTE11|La Nacion
-NOTICIA12|Resumen visual: el año, a través de los desarrollos más innovadores de LA NACION
-DETALLE12|
+NOTICIA12|La demanda de cuidadoras llega al pico y las familias con adultos mayores se desesperan en l...
+DETALLE12|La logística parece imposible en estas fechas, con menos personal y precios desmedidos para la atención; los mejores escenarios de acuerdo a los expertos en longevidad
 FUENTE12|La Nacion
-NOTICIA13|La agenda de la TV del miércoles: la Premier League, con Manchester United, Chelsea, Liverpo...
-DETALLE13|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
+NOTICIA13|Resumen visual: el año, a través de los desarrollos más innovadores de LA NACION
+DETALLE13|
 FUENTE13|La Nacion
-NOTICIA14|“Favaloro y De la Fuente, juntos para la salud y el bienestar”
-DETALLE14|
-FUENTE14|Clarin
-NOTICIA15|De hormigón tonalizado, la casa de un hombre que buscaba sencillez, naturaleza y espacio par...
-DETALLE15|Para un cliente en San Isidro, el arquitecto Gonzalo Bardach proyectó una casa donde el hormigón en tonos tierra y un jardín abundante en nativas le dan forma a un modo más sosegado de vivir
-FUENTE15|La Nacion
-NOTICIA16|El Gobierno le respondió a las automotrices por el exceso de stock: qué pasará en 2027
-DETALLE16|Ante la caída de las ventas y la pérdida de rentabilidad de los concesionarios, las cámaras del sector negociaron un cambio en el régimen de patentamientos
+NOTICIA14|La agenda de la TV del miércoles: la Premier League, con Manchester United, Chelsea, Liverpo...
+DETALLE14|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
+FUENTE14|La Nacion
+NOTICIA15|“Favaloro y De la Fuente, juntos para la salud y el bienestar”
+DETALLE15|
+FUENTE15|Clarin
+NOTICIA16|De hormigón tonalizado, la casa de un hombre que buscaba sencillez, naturaleza y espacio par...
+DETALLE16|Para un cliente en San Isidro, el arquitecto Gonzalo Bardach proyectó una casa donde el hormigón en tonos tierra y un jardín abundante en nativas le dan forma a un modo más sosegado de vivir
 FUENTE16|La Nacion
-NOTICIA17|Junto a Bukele y Milei, Donald Trump encabezó la cena del Escudo de las Américas: “Queremos ...
-DETALLE17|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
+NOTICIA17|El Gobierno le respondió a las automotrices por el exceso de stock: qué pasará en 2027
+DETALLE17|Ante la caída de las ventas y la pérdida de rentabilidad de los concesionarios, las cámaras del sector negociaron un cambio en el régimen de patentamientos
 FUENTE17|La Nacion
-NOTICIA18|Milei participó junto a Trump de la reunión del Escudo de las Américas: “Es inaceptable que ...
-DETALLE18|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA18|Junto a Bukele y Milei, Donald Trump encabezó la cena del Escudo de las Américas: “Queremos ...
+DETALLE18|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
 FUENTE18|La Nacion
-NOTICIA19|Gerónimo Rulli debutó en la Premier League y fue una de las figuras de Manchester City frent...
-DETALLE19|Tras los errores de Donnarumma, todo indica que el exjugador de Estudiantes tendrá más continuidad en Inglaterra
+NOTICIA19|Milei participó junto a Trump de la reunión del Escudo de las Américas: “Es inaceptable que ...
+DETALLE19|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE19|La Nacion
-NOTICIA20|Tragedia en Brasil: el arquero de Santos desapareció en un accidente de lanchas
-DETALLE20|La policía rastrea a Diógenes Vinícius; el hecho se produjo en Buzios y murieron su madre y su pequeño hijo
+NOTICIA20|Gerónimo Rulli debutó en la Premier League y fue una de las figuras de Manchester City frent...
+DETALLE20|Tras los errores de Donnarumma, todo indica que el exjugador de Estudiantes tendrá más continuidad en Inglaterra
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
