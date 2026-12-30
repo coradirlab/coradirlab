@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|19.3 C - Nublado - Viento 13.2 km/h SO
-ACTUALIZADO|2026-12-30 11:21:01
+CLIMA|20.5 C - Nublado - Viento 11.8 km/h SO
+ACTUALIZADO|2026-12-30 12:01:21
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Dancing Argentina: cómo será el big show de baile que prepara Telefe para 2027
+DETALLE1|El reality, que tiene versiones en distintos países del mundo, ya tiene conductor confirmado y fecha tentativa de salida, aunque todavía hay varios detalles que permanecen sin definiciones
 FUENTE1|La Nacion
-NOTICIA2|El sentido mensaje de Sara Stewart Brown al cumplirse dos años de la muerte de Jorge Lanata
-DETALLE2|“Kiwita”, pareja del periodista entre 1998 y 2016, madre de su hija Lola y con quien participó del primer trasplante de riñón cruzado de Latinoamérica, recordó al periodista en las redes sociales
+NOTICIA2|Fixture de River en el Torneo Apertura 2026
+DETALLE2|El equipo dirigido por Leonardo Ponzio debutará en el certamen local ante Gimnasia de La Plata en el Monumental; luego jugará dos partidos seguidos como visitante y otros dos como local
 FUENTE2|La Nacion
-NOTICIA3|Hábitos saludables: 10 expertos comparten sus principales enseñanzas de 2026
-DETALLE3|De la psicología a la nutrición, pasando por la longevidad, la medicina y la neurociencia: las voces de referentes que inspiran una vida más sana
+NOTICIA3|La Ciudad de Buenos Aires reglamentó la instalación de cargadores para autos eléctricos en e...
+DETALLE3|La normativa define las responsabilidades de los consorcios y fija nuevas exigencias para las construcciones futuras; cómo afecta a los demás vecinos y qué pasa con edificaciones antiguas
 FUENTE3|La Nacion
-NOTICIA4|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE4|La divisa oficial opera a $1655 para la venta en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación
-FUENTE4|La Nacion
-NOTICIA5|Estados Unidos atacó Cuba, EN VIVO: Trump afirmó que Rubio mantiene “muy buenas conversacion...
-DETALLE5|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA4|La Fiscalía de Emiratos Árabes Unidos ordenó enjuiciar al copiloto de flydubai por intentar ...
+DETALLE4|El ciudadano omaní Hamam al-Hammami afronta cargos de secuestro, tentativa de homicidio y promoción del terrorismo tras el incidente ocurrido el 30 de septiembre en un vuelo entre Dubái y Tel Aviv
+FUENTE4|Infobae Mundo
+NOTICIA5|Real hoy: a cuánto cotiza la moneda brasilera oficial y el precio del blue este miércoles 30...
+DETALLE5|Los movimientos de la divisa brasilera sirven para el cálculo de alojamiento, traslados y gastos diarios para los argentinos que vacacionan en Brasil
 FUENTE5|La Nacion
-NOTICIA6|La propuesta de Mohammed Ben Sulayem que hace temblar a los pilotos de la Fórmula 1
-DETALLE6|El presidente de la FIA considera que sería bueno revisar los salarios de las estrellas de la competencia
+NOTICIA6|Hallaron el cuerpo de Facundo Herrera, el joven desaparecido tras caer de un barco en el río...
+DETALLE6|El incidente había ocurrido el lunes cuando estaba en una fiesta a bordo de la embarcación
 FUENTE6|La Nacion
-NOTICIA7|Reunión por el pack fútbol en Ezeiza: los dirigentes quieren reformular el contrato de TV pa...
-DETALLE7|Habrá un encuentro con las empresas el 17 de enero; al día siguiente, los clubes tomarán una decisión en la AFA
+NOTICIA7|Los líderes de las principales empresas de IA declararán ante el Congreso de EE.UU.
+DETALLE7|Los demócratas buscan que estas compañías “participen de manera productiva” en la regulación de la inteligencia artificial, señaló un legislador
 FUENTE7|La Nacion
-NOTICIA8|El jefe de IA de Meta tildó de “retrasados” a los humanos y vaticinó que la tecnología los r...
-DETALLE8|En un encuentro privado con empresarios de Silicon Valley, Alexandr Wang, de 29 años, anticipó que un puñado de gigantes tecnológicos controlará la economía mundial y cuestionó el capitalismo
+NOTICIA8|Jujuy: murieron 34 adultos mayores durante la ola de calor con sensación térmica de 55°C
+DETALLE8|El SAME atribuyó 11 decesos a golpes de calor en un corte previo y aclaró que la mayoría de las víctimas tenía enfermedades crónicas previas; el SMN prevé tormentas y alivio térmico
 FUENTE8|La Nacion
-NOTICIA9|Hallaron el cuerpo de Facundo Herrera, el joven desaparecido tras caer de un barco en el río...
-DETALLE9|El incidente había ocurrido el lunes cuando estaba en una fiesta a bordo de la embarcación
+NOTICIA9|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
+DETALLE9|Donald Trump dijo en la cena de la cumbre Escudo de las Américas que su Gobierno quiere “una Cuba libre”; el mandatario cubano, Miguel Díaz-Canel, insistió en que su país “jamás renunciará a su derecho a defenderse”
 FUENTE9|La Nacion
-NOTICIA10|El que apuesta al dólar, “pierde”: ganaron los que invirtieron desafiando la lógica argentina
-DETALLE10|La renta fija en pesos tuvo las mayores ganancias en dólares durante el año; los bonos soberanos y las acciones argentinas cerraron en territorio negativo
+NOTICIA10|Qué se sabe de la muerte de Facundo Herrera en San Fernando: encontraron el cuerpo del joven...
+DETALLE10|Fuentes judiciales confirmaron a LA NACION el hallazgo; el joven, de 22 años, había caído al agua en el Río Luján en el marco de un festejo con compañeros de trabajo y era buscado desde el lunes
 FUENTE10|La Nacion
-NOTICIA11|Encontraron el cuerpo del arquero del Santos de Brasil tras accidentarse la lancha en la que...
-DETALLE11|También fallecieron su madre, su hijo de once meses y la niñera que lo cuidaba; el conductor está detenido y fue acusado por abandonar a las víctimas
+NOTICIA11|Qué santo se celebra hoy: a quién rezarle en enero de 2027
+DETALLE11|Durante el primer mes del año hay distintas celebraciones religiosas; el santoral de la Iglesia Católica proporciona las fechas de cada figura importante de la liturgia
 FUENTE11|La Nacion
-NOTICIA12|Naomi Campbell protagonizó una exclusiva fiesta en la noche de Punta del Este
-DETALLE12|La supermodelo británica regresó a Uruguay para participar de un evento top con entradas que superaban los 300 dólares por persona
+NOTICIA12|Cuando la mente no para: cómo cortar el ciclo de pensamientos repetitivos y descansar de verdad
+DETALLE12|La mente no se ‘apaga’ en estado de reposo, pero aprender algo nuevo o superar un reto puede ayudar a disminuir el agotamiento acumulado
 FUENTE12|La Nacion
-NOTICIA13|Cómo dos oligarcas montaron en Rusia la empresa que lava millones para financiar la guerra d...
-DETALLE13|El moldavo Ilan Shor y el director del banco estatal PSB, Pyotr Fradkov, lograron que Moscú les confíe operaciones por miles de millones de dólares mensuales, según el Financial Times. Pese a la resistencia del banco central, el Kremlin -por ahora- los protege
-FUENTE13|Infobae Mundo
-NOTICIA14|Qué se sabe de la muerte de Facundo Herrera en San Fernando: encontraron el cuerpo del joven...
-DETALLE14|Fuentes judiciales confirmaron a LA NACION el hallazgo; el joven, de 22 años, había caído al agua en el Río Luján en el marco de un festejo con compañeros de trabajo y era buscado desde el lunes
+NOTICIA13|Noche de las Jugueterías y Día de Reyes 2027: cuáles son los descuentos para comprar juguete...
+DETALLE13|Del 3 al 6 de enero, 23 locales gastronómicos y 57 jugueterías porteñas se sumarán a la celebración; habrá descuentos de hasta el 65%, cuotas sin interés y actividades recreativas con Melchor, Gaspar y Baltasar en Parque Rivadavia
+FUENTE13|La Nacion
+NOTICIA14|Hígado graso y dieta: qué cambios en la alimentación pueden ayudar y qué endulzante conviene...
+DETALLE14|Aceite de oliva, pescado, frutos secos, frutas, verduras y legumbres aparecen entre los alimentos más recomendados para cuidar la salud hepática; en el otro extremo se encuentran algunos productos ricos en azúcares añadidos y endulzantes industriales
 FUENTE14|La Nacion
-NOTICIA15|El ritual de los siete granos de arroz para atraer la abundancia en Año Nuevo
-DETALLE15|Según las creencias populares, esta tradición está vinculada con la prosperidad económica y la buena fortuna; el paso a paso para realizarlO
+NOTICIA15|Gabriel Rolón examina el peso del pasado en la búsqueda de la felicidad: “A veces uno desea ...
+DETALLE15|El psicólogo reflexionó sobre la tendencia a idealizar los recuerdos o postergar el bienestar para el futuro; “Lo que fue ya está perdido”, sostuvo
 FUENTE15|La Nacion
-NOTICIA16|A dos años de su muerte, Elba Marcovecchio recordó a Jorge Lanata con un emotivo mensaje
-DETALLE16|En un nuevo aniversario de su partida, la abogada eligió un fragmento de Romeo y Julieta para homenajear al periodista y compartió una foto de los dos
+NOTICIA16|El comunicado del Santos, el club donde jugaba Diógenes Vinícius, tras confirmarse su muerte
+DETALLE16|El equipo brasileño se puso a disposición para brindar asistencia a la familia; el arquero estaba desaparecido desde el martes por la tarde
 FUENTE16|La Nacion
-NOTICIA17|Restablecen los vuelos desde la Argentina a Cuba
-DETALLE17|Copa Airlines, la principal alternativa para viajar desde el país a la isla, reanudó sus operaciones, aunque con restricciones horarias; Estados Unidos reabrió la mayor parte del espacio aéreo cubano
+NOTICIA17|Pilar Sordo aborda la diferencia entre el tiempo que marca el reloj y el que sentimos: “En u...
+DETALLE17|En una entrevista con LA NACION, Pilar Sordo analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE17|La Nacion
-NOTICIA18|Polémica con la billetera cripto Ripio en redes por un incidente informático informado como ...
-DETALLE18|La billetera cripto dijo el lunes por la tarde que suspendía parte de sus operaciones por tareas de mantenimiento; el martes su CEO dijo que se trató de un incidente informático
+NOTICIA18|Cómo se hace presente la ausencia en el duelo: la reflexión de Gabriel Rolón sobre los recue...
+DETALLE18|El psicoanalista hizo hincapié en la importancia de momentos vividos en el pasado y la resignificación que la persona puede darle en búsqueda de plenitud personal
 FUENTE18|La Nacion
-NOTICIA19|EE.UU. emite una nueva alerta y pide a sus ciudadanos en Cuba que no salgan de sus casas
-DETALLE19|Dos días después del bombardeo, la embajada en La Habana recomendó mantener un perfil bajo y evaluar todas las opciones comerciales disponibles para abandonar la isla
+NOTICIA19|“Veíamos destellos azules cuando cerrábamos los ojos”: el recuerdo de Christina Koch, astron...
+DETALLE19|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
 FUENTE19|La Nacion
-NOTICIA20|Habló el padre de Facundo Herrera, el joven que murió en el río Luján, y le hizo un pedido a...
-DETALLE20|Su hijo estaba desaparecido desde el lunes a la madrugada, cuando fue a una fiesta en un yate; José Luis pidió esclarecer lo ocurrido
+NOTICIA20|Una frase de El Principito para repensar el amor propio y cómo manejamos las emociones en nu...
+DETALLE20|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
