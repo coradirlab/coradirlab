@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|20.3 C - Nublado - Viento 12.4 km/h NE
-ACTUALIZADO|2026-12-30 18:56:32
+CLIMA|20.2 C - Nublado - Viento 12.3 km/h NE
+ACTUALIZADO|2026-12-30 19:01:14
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Entró en vigor una nueva tregua de 48 horas entre Rusia y Ucrania por las celebraciones de A...
-DETALLE1|La pausa forma parte de una iniciativa impulsada por Estados Unidos, que también propició un acuerdo para intercambiar cientos de prisioneros de guerra
-FUENTE1|Infobae Mundo
-NOTICIA2|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
-DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Mateo del Blanco, el lateral que busca revancha tras seis meses en Europa y está en los plan...
+DETALLE1|El exUnión, de 23 años, tiene poco rodaje en Francia y es el apuntado para potenciar el plantel en un año cargado de competencias
+FUENTE1|La Nacion
+NOTICIA2|Fuerte cruce entre Javier Milei y Gerardo Zamora por un viejo video del presidente bailando ...
+DETALLE2|El senador nacional había acusado al Presidente de participar de un presunto festejo mientras temporales e inundaciones azotan al Litoral argentino; Milei aclaró que las imágenes datan de marzo y calificó al exgobernador de “mentiroso”
 FUENTE2|La Nacion
-NOTICIA3|Tenía 89 años: murió el ingeniero agrónomo que fue uno de los pioneros del mercado inmobilia...
-DETALLE3|Ingeniero agrónomo, productor agropecuario y criador de caballos criollos y ganado Hereford, fue un referente en la tasación de campos y formó a distintas generaciones de profesionales del sector
+NOTICIA3|¿Qué dirá Wanda Nara? El álbum de fotos de Mauro Icardi y la China Suárez a puro lujo en Nue...
+DETALLE3|Entre paseos invernales por Manhattan, marcas de lujo y decoraciones de fin de año, la pareja compartió imágenes de su viaje a Estados Unidos y revolucionó las redes
 FUENTE3|La Nacion
-NOTICIA4|Iliana Calabró y el motivo por el que quiere “prender fuego” el 2026: “Le puse el pecho”
-DETALLE4|En una época donde los balances están a la orden del día, la actriz y conductora habló sobre su difícil año en lo personal; a su vez, desmintió que su programa en Canal 7 tenga fecha de vencimiento
+NOTICIA4|Manchester United cerró un año para el olvido con dos triunfos consecutivos y un alivio para...
+DETALLE4|Los Diablos Rojos vencieron por 2-0 a Sunderland en Old Trafford y escalaron al 15° puesto, sacando cuatro puntos de distancia a la zona de descenso
 FUENTE4|La Nacion
-NOTICIA5|Estados Unidos atacó Cuba, EN VIVO: Trump afirmó que Rubio mantiene “muy buenas conversacion...
-DETALLE5|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA5|Un hombre se tiró en paracaídas desde la Torre de Pisa, intentó fugarse y deberá pagar una m...
+DETALLE5|Fue arrestado luego de intentar huir en una camioneta; podría recibir una pena de hasta tres años de prisión
 FUENTE5|La Nacion
-NOTICIA6|No faltan jóvenes con ganas de trabajar: lo que falta articulación público-privada
-DETALLE6|
+NOTICIA6|El texto de renuncia del concejal de LLA que fue detenido en un operativo
+DETALLE6|Cristian Fradin resultó arrestado tras un procedimiento policial por autopartes robadas en un taller mecánico de Alejandro Korn, en San Vicente; qué dijo el partido
 FUENTE6|La Nacion
-NOTICIA7|“El río es un descontrol, hay que tomar medidas urgentes”, el reclamo de la familia de Facun...
-DETALLE7|“Quiero que esto no se vuelva a repetir y que paguen los culpables, por la memoria de mi hijo”, dijo Alice, la madre del joven de 22 años que se ahogó al caer al agua desde un yate
+NOTICIA7|Proverbio africano: “Cuando las raíces son profundas, el árbol no tiene por qué temer al vie...
+DETALLE7|La sabiduría ancestral ofrece una metáfora potente para entender la resiliencia en contextos de incertidumbre; esta enseñanza vincula la fortaleza emocional con la solidez de los valores personales
 FUENTE7|La Nacion
-NOTICIA8|Para el pueblo cubano, solo buenas noticias
-DETALLE8|Es difícil imaginar cómo la reconstrucción de la vida y la economía en Cuba les puede empeorar a sus ciudadanos un día a día que ya tienen bien complicado
+NOTICIA8|Se turnan para estar las 24 horas: son voluntarios y se organizan para acompañar a personas ...
+DETALLE8|Están agrupados en la ONG Tu Esperanza y articulan con autoridades; atienden 30 emergencias por mes; 4 de cada 10 llamados los hacen jóvenes o adolescentes
 FUENTE8|La Nacion
-NOTICIA9|Eduardo Coudet, la confianza para salvar del descenso a Elche y su confusión de clubes
-DETALLE9|El Chacho tendrá su tercera experiencia en el fútbol español; asume en un equipo que está penúltimo y debuta el domingo ante Málaga
+NOTICIA9|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
+DETALLE9|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE9|La Nacion
-NOTICIA10|“Muy buen comienzo de verano”: casi 110.000 argentinos ya ingresaron a Uruguay y lideraron l...
-DETALLE10|Entre el 20 y el 29 de diciembre, representaron casi la mitad de las entradas al país; en Punta del Este, las matrículas argentinas concentraron el 60% de los vuelos privados el último fin de semana
-FUENTE10|La Nacion
-NOTICIA11|El riesgo país trepó un 40%, mientras que el dólar subió por debajo de la inflación
-DETALLE11|El indicador elaborado por JP Morgan escaló 230 unidades a lo largo del año; el tipo de cambio minorista y el mayorista aumentaron casi 12%, por debajo del IPC
+NOTICIA10|Entró en vigor una nueva tregua de 48 horas entre Rusia y Ucrania por las celebraciones de A...
+DETALLE10|La pausa forma parte de una iniciativa impulsada por Estados Unidos, que también propició un acuerdo para intercambiar cientos de prisioneros de guerra
+FUENTE10|Infobae Mundo
+NOTICIA11|Tenía 89 años: murió el ingeniero agrónomo que fue uno de los pioneros del mercado inmobilia...
+DETALLE11|Ingeniero agrónomo, productor agropecuario y criador de caballos criollos y ganado Hereford, fue un referente en la tasación de campos y formó a distintas generaciones de profesionales del sector
 FUENTE11|La Nacion
-NOTICIA12|Un hombre se tiró en paracaídas desde la Torre de Pisa, intentó fugarse y deberá pagar una m...
-DETALLE12|Fue arrestado luego de intentar huir en una camioneta; podría recibir una pena de hasta tres años de prisión
+NOTICIA12|Iliana Calabró y el motivo por el que quiere “prender fuego” el 2026: “Le puse el pecho”
+DETALLE12|En una época donde los balances están a la orden del día, la actriz y conductora habló sobre su difícil año en lo personal; a su vez, desmintió que su programa en Canal 7 tenga fecha de vencimiento
 FUENTE12|La Nacion
-NOTICIA13|Ordenan la intervención judicial de 56 inmuebles de Lázaro Báez para que no desvíe el dinero...
-DETALLE13|La decisión la tomó el juez subrogante de Río Gallegos después de que se determinó que el empresario seguía manejando negocios desde su celda en la cárcel de Ezeiza
+NOTICIA13|Estados Unidos atacó Cuba, EN VIVO: Trump afirmó que Rubio mantiene “muy buenas conversacion...
+DETALLE13|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE13|La Nacion
-NOTICIA14|Ofrecieron US$600.000 por un inmueble de una empresa vinculada a Vicentin que estaba valuado...
-DETALLE14|El abogado Lisandro Leonel Rodríguez presentó una propuesta por un edificio de Algodonera Avellaneda en la ciudad de Buenos Aires
+NOTICIA14|No faltan jóvenes con ganas de trabajar: lo que falta articulación público-privada
+DETALLE14|
 FUENTE14|La Nacion
-NOTICIA15|Un especialista en navegación explicó en detalle qué pudo provocar el accidente en lancha en...
-DETALLE15|El perito naval Marcelo Sarpero analizó en LN+ el oleaje, la distribución del peso y las maniobras de la embarcación; la investigación todavía no determinó las causas del vuelco en Búzios
+NOTICIA15|“El río es un descontrol, hay que tomar medidas urgentes”, el reclamo de la familia de Facun...
+DETALLE15|“Quiero que esto no se vuelva a repetir y que paguen los culpables, por la memoria de mi hijo”, dijo Alice, la madre del joven de 22 años que se ahogó al caer al agua desde un yate
 FUENTE15|La Nacion
-NOTICIA16|Ángela Torres y Marcos Giles, a puro amor y complicidad en las playas de Brasil
-DETALLE16|Tras dejar atrás los rumores de crisis, la cantante y el streamer compartieron postales de sus días de descanso junto a la arena y el mar
+NOTICIA16|Para el pueblo cubano, solo buenas noticias
+DETALLE16|Es difícil imaginar cómo la reconstrucción de la vida y la economía en Cuba les puede empeorar a sus ciudadanos un día a día que ya tienen bien complicado
 FUENTE16|La Nacion
-NOTICIA17|La psicología coincide: las personas más felices comparten estas seis características
-DETALLE17|Especialistas en salud mental explican que la felicidad no es una meta inalcanzable, sino una competencia que requiere de hábitos específicos para lograr un bienestar duradero
+NOTICIA17|Eduardo Coudet, la confianza para salvar del descenso a Elche y su confusión de clubes
+DETALLE17|El Chacho tendrá su tercera experiencia en el fútbol español; asume en un equipo que está penúltimo y debuta el domingo ante Málaga
 FUENTE17|La Nacion
-NOTICIA18|Glucemia: qué función cumple en el organismo y por qué es importante monitorear sus niveles
-DETALLE18|Jorge Tartaglione remarcó en LN+ la importancia del control de los niveles de azúcar en sangre, ya que funciona como una herramienta clave para evitar el desarrollo de patologías crónicas
+NOTICIA18|“Muy buen comienzo de verano”: casi 110.000 argentinos ya ingresaron a Uruguay y lideraron l...
+DETALLE18|Entre el 20 y el 29 de diciembre, representaron casi la mitad de las entradas al país; en Punta del Este, las matrículas argentinas concentraron el 60% de los vuelos privados el último fin de semana
 FUENTE18|La Nacion
-NOTICIA19|“No cerramos, vendemos”: El Obrero, el clásico bodegón que atrajo celebridades y “rebotó” a ...
-DETALLE19|Una de las propietarias comunicó la venta del bodegón de 1954 que nació como fonda obrera y se destacó por su tortilla y las rabas, junto con las carnes que elogiaron desde el príncipe de Mónaco hasta Bono de U2
+NOTICIA19|El riesgo país trepó un 40%, mientras que el dólar subió por debajo de la inflación
+DETALLE19|El indicador elaborado por JP Morgan escaló 230 unidades a lo largo del año; el tipo de cambio minorista y el mayorista aumentaron casi 12%, por debajo del IPC
 FUENTE19|La Nacion
-NOTICIA20|Un concejal de La Libertad Avanza fue detenido en un operativo por autopartes robadas y renu...
-DETALLE20|El edil de San Vicente Cristian Fradin Oucin fue aprehendido en un taller de la localidad de Alejandro Korn; presentó su dimisión “por motivos personales”
+NOTICIA20|Ordenan la intervención judicial de 56 inmuebles de Lázaro Báez para que no desvíe el dinero...
+DETALLE20|La decisión la tomó el juez subrogante de Río Gallegos después de que se determinó que el empresario seguía manejando negocios desde su celda en la cárcel de Ezeiza
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
