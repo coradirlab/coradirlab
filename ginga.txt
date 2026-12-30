@@ -1,22 +1,22 @@
 CANAL|CoradirLab TV
-CLIMA|13.6 C - Nublado - Viento 11.7 km/h O
-ACTUALIZADO|2026-12-30 07:56:46
+CLIMA|14.1 C - Nublado - Viento 11.4 km/h O
+ACTUALIZADO|2026-12-30 08:01:34
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Cuál es el pozo del Quini 6 para el sorteo de este miércoles 30 de diciembre
-DETALLE1|Esta noche, la Lotería de Santa Fe sortea un pozo estimado de $9900 millones; ¿a qué hora es el sorteo y cómo seguirlo en vivo?
+NOTICIA1|Neymar fue papá por quinta vez con Bruna Biancardi: “¡Bienvenida al mundo, hija!”
+DETALLE1|El futbolista brasileño y su mujer tuvieron a Mariah el 29 de diciembre y compartieron imágenes del parto en las redes sociales
 FUENTE1|La Nacion
-NOTICIA2|Neymar fue papá por quinta vez con Bruna Biancardi: “¡Bienvenida al mundo, hija!”
-DETALLE2|El futbolista brasileño y su mujer tuvieron a Mariah el 29 de diciembre y compartieron imágenes del parto en las redes sociales
+NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE2|Ayer la divisa oficial cerró a $1655 para la venta en el Banco Nación, mientras que el dólar blue se ubicó en los $1720 para la misma operación
 FUENTE2|La Nacion
-NOTICIA3|Marco Rubio, sobre el fin del régimen cubano: “La oportunidad existe si ellos se lo toman en...
-DETALLE3|Marco Rubio dijo que la oportunidad para Cuba existe si hay seriedad. Qué se sabe de sus palabras tras el ataque en La Habana y qué exige la ley.
+NOTICIA3|Cuál es el pozo del Quini 6 para el sorteo de este miércoles 30 de diciembre
+DETALLE3|Esta noche, la Lotería de Santa Fe sortea un pozo estimado de $9900 millones; ¿a qué hora es el sorteo y cómo seguirlo en vivo?
 FUENTE3|La Nacion
-NOTICIA4|El DHS confirma que el formulario N-400 del Uscis cambiará en enero 2027 para inmigrantes qu...
-DETALLE4|El formulario N-400 pedirá desde el 19 de enero los usuarios de redes sociales de cinco años. Qué cambia para los residentes que buscan la ciudadanía.
+NOTICIA4|Marco Rubio, sobre el fin del régimen cubano: “La oportunidad existe si ellos se lo toman en...
+DETALLE4|Marco Rubio dijo que la oportunidad para Cuba existe si hay seriedad. Qué se sabe de sus palabras tras el ataque en La Habana y qué exige la ley.
 FUENTE4|La Nacion
-NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE5|Ayer la divisa oficial cerró a $1655 para la venta en el Banco Nación, mientras que el dólar blue se ubicó en los $1720 para la misma operación
+NOTICIA5|El DHS confirma que el formulario N-400 del Uscis cambiará en enero 2027 para inmigrantes qu...
+DETALLE5|El formulario N-400 pedirá desde el 19 de enero los usuarios de redes sociales de cinco años. Qué cambia para los residentes que buscan la ciudadanía.
 FUENTE5|La Nacion
 NOTICIA6|Estados Unidos atacó Cuba, EN VIVO: Trump afirmó que Rubio mantiene “muy buenas conversacion...
 DETALLE6|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
