@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|13.6 C - Despejado - Viento 10 km/h SO
-ACTUALIZADO|2026-12-30 00:01:18
+CLIMA|13.5 C - Despejado - Viento 11.8 km/h S
+ACTUALIZADO|2026-12-30 00:38:18
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|De hormigón tonalizado, la casa de un hombre que buscaba sencillez, naturaleza y espacio par...
-DETALLE1|Para un cliente en San Isidro, el arquitecto Gonzalo Bardach proyectó una casa donde el hormigón en tonos tierra y un jardín abundante en nativas le dan forma a un modo más sosegado de vivir
+NOTICIA1|Un fuerte temporal azotó Córdoba: caída de granizo, árboles derribados, inundaciones y corte...
+DETALLE1|La tormenta afectó al centro y al sur de la capital cordobesa, con intensos chaparrones, actividad eléctrica y ráfagas de viento; el río Suquía se desbordó y afectó la costanera
 FUENTE1|La Nacion
-NOTICIA2|El Gobierno le respondió a las automotrices por el exceso de stock: qué pasará en 2027
-DETALLE2|Ante la caída de las ventas y la pérdida de rentabilidad de los concesionarios, las cámaras del sector negociaron un cambio en el régimen de patentamientos
+NOTICIA2|El restaurante que cambió el salmón por la trucha patagónica y la sirve en 26 platos
+DETALLE2|Una pareja de emprendedores apostó por este pescado de agua dulce como alternativa al salmón. La carta combina recetas japonesas y peruanas y es íntegramente libre de gluten.
 FUENTE2|La Nacion
-NOTICIA3|Un fuerte temporal azotó Córdoba: caída de granizo, árboles derribados, inundaciones y corte...
-DETALLE3|La tormenta afectó al centro y al sur de la capital cordobesa, con intensos chaparrones, actividad eléctrica y ráfagas de viento; el río Suquía se desbordó y afectó la costanera
+NOTICIA3|Cristina Kirchner, la tobillera y la igualdad ante la ley
+DETALLE3|La flexibilización de las condiciones de detención de la expresidenta lleva a preguntarnos si cualquier condenado sin influencia política hubiese obtenido esas concesiones
 FUENTE3|La Nacion
-NOTICIA4|Junto a Bukele y Milei, Donald Trump encabezó la cena del Escudo de las Américas: “Queremos ...
-DETALLE4|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
+NOTICIA4|La educación es tan buena como el valor que una sociedad esté dispuesta a darle
+DETALLE4|La familia puede jugar un rol clave y al alcance de todos cuando la escuela se convierte en parte de la conversación
 FUENTE4|La Nacion
-NOTICIA5|Milei participó junto a Trump de la reunión del Escudo de las Américas: “Es inaceptable que ...
-DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA5|Una olímpica metida de pata
+DETALLE5|
 FUENTE5|La Nacion
-NOTICIA6|Gerónimo Rulli debutó en la Premier League y fue una de las figuras de Manchester City frent...
-DETALLE6|Tras los errores de Donnarumma, todo indica que el exjugador de Estudiantes tendrá más continuidad en Inglaterra
+NOTICIA6|Del sueño de Alberdi a la realpolitik de Trump
+DETALLE6|
 FUENTE6|La Nacion
-NOTICIA7|Tragedia en Brasil: el arquero de Santos desapareció en un accidente de lanchas
-DETALLE7|La policía rastrea a Diógenes Vinícius; el hecho se produjo en Buzios y murieron su madre y su pequeño hijo
+NOTICIA7|Paz, democracia y derechos humanos
+DETALLE7|La región debe defender a Cuba, y para eso debe abandonar la hipocresía de promover que los cubanos no tengan su democracia y sus derechos humanos, personales, individuales y colectivos
 FUENTE7|La Nacion
-NOTICIA8|El arroz bajo la mirada de los nutricionistas: por qué suele ser fácil de digerir y qué dest...
-DETALLE8|El nutricionista Diego Sívori visitó los estudios de LN+ para analizar el contenido calórico de algunos alimentos y desterró varios mitos instalados
+NOTICIA8|Cartas de lectores: No va más, exigencia, aprender a respetar
+DETALLE8|
 FUENTE8|La Nacion
-NOTICIA9|River hizo balance: se cuelga medallas por el fútbol, el crecimiento institucional, y hasta ...
-DETALLE9|El presidente Stefano Di Carlo hizo un detallado resumen, que abarcó el fútbol, el Monumental, otras obras y la generación de recursos
+NOTICIA9|Los ciberataques se convertirán en la mayor “amenaza permanente” para el mundo
+DETALLE9|En 2025 se registraron 7.874 agresiones “mayores” que costaron 226.000 millones de dólares; en 2026 aumentaron casi 50%. Son multinacionales del delito
 FUENTE9|La Nacion
-NOTICIA10|Cuba y la contradicción permanente
-DETALLE10|América Latina la consintió porque Fidel Castro logró, con más picardía que eficacia, convertir su régimen en un símbolo de la revolución anticapitalista
+NOTICIA10|Willy Kohan y Pablo Wende dejaron Milenium
+DETALLE10|Los periodistas no estarán el año próximo en la emisora; Radio Rivadavia apuesta por reeditar el histórico Sexta Edición en formato semanal y Cadena 3 ya puso en marcha su programación de temporada.
 FUENTE10|La Nacion
-NOTICIA11|Llega un brusco cambio de tiempo antes de Año Nuevo: alerta por inestabilidad, tormentas sev...
-DETALLE11|El avance de un frente frío modificará las condiciones durante los últimos días de diciembre; qué regiones recibirán las lluvias más abundantes y cómo estará el tiempo para el brindis
+NOTICIA11|La demanda de cuidadoras llega al pico y las familias con adultos mayores se desesperan en l...
+DETALLE11|La logística parece imposible en estas fechas, con menos personal y precios desmedidos para la atención; los mejores escenarios de acuerdo a los expertos en longevidad
 FUENTE11|La Nacion
-NOTICIA12|Gestión del tiempo: el hábito que ayuda a organizar el trabajo y dejar de estar pendientes t...
-DETALLE12|Robin Sharma, experto en desarrollo personal, analizó los patrones de conducta que limitan el potencial humano; advirtió sobre la necesidad de ser más rigurosos
+NOTICIA12|Resumen visual: el año, a través de los desarrollos más innovadores de LA NACION
+DETALLE12|
 FUENTE12|La Nacion
-NOTICIA13|Hígado graso y dieta: qué cambios en la alimentación pueden ayudar y qué endulzante conviene...
-DETALLE13|Aceite de oliva, pescado, frutos secos, frutas, verduras y legumbres aparecen entre los alimentos más recomendados para cuidar la salud hepática; en el otro extremo se encuentran algunos productos ricos en azúcares añadidos y endulzantes industriales
+NOTICIA13|La agenda de la TV del miércoles: la Premier League, con Manchester United, Chelsea, Liverpo...
+DETALLE13|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
 FUENTE13|La Nacion
-NOTICIA14|NBA: Draymond Green se va de Golden State Warriors a Washington Wizards y deja “solo” a Step...
-DETALLE14|El interno, que sostuvo defensivamente al cuadro californiano, era el último compañero que le quedaba al ‘Chef’ del equipo tetracampeón
-FUENTE14|La Nacion
-NOTICIA15|Sentado al lado de Trump, Milei le dio un nuevo apoyo a la intervención norteamericana en Cuba
-DETALLE15|El Presidente participó de un nuevo encuentro del Escudo de las Américas, un día después del ataque militar en la isla del Caribe; dijo que La Habana es un “factor desestabilizador” en la región
+NOTICIA14|“Favaloro y De la Fuente, juntos para la salud y el bienestar”
+DETALLE14|
+FUENTE14|Clarin
+NOTICIA15|De hormigón tonalizado, la casa de un hombre que buscaba sencillez, naturaleza y espacio par...
+DETALLE15|Para un cliente en San Isidro, el arquitecto Gonzalo Bardach proyectó una casa donde el hormigón en tonos tierra y un jardín abundante en nativas le dan forma a un modo más sosegado de vivir
 FUENTE15|La Nacion
-NOTICIA16|Donald Trump anticipa una nueva causa contra Nicolás Maduro en Florida: “También será acusad...
-DETALLE16|Una fiscalía investiga desde hace meses un posible lavado de dinero y una jueza de Nueva York debe resolver si el venezolano tiene inmunidad
+NOTICIA16|El Gobierno le respondió a las automotrices por el exceso de stock: qué pasará en 2027
+DETALLE16|Ante la caída de las ventas y la pérdida de rentabilidad de los concesionarios, las cámaras del sector negociaron un cambio en el régimen de patentamientos
 FUENTE16|La Nacion
-NOTICIA17|Dudas por una foto y polémica: los fiscales piden revocar el arresto domiciliario de la Toretto
-DETALLE17|Tras la difusión de la imagen de una reunión grupal, los familiares de Walter Armand redoblaron su reclamo para que Felicitas Alvite pase a una unidad penitenciaria.La joven cumple en su casa la condena a 10 años de prisión. Las dudas que dejó la foto.
-FUENTE17|Clarin
-NOTICIA18|Quiniela de Santa Fe: resultado del sorteo de la Nocturna de hoy, martes 29 de diciembre
-DETALLE18|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE18|Clarin
-NOTICIA19|Polonia presentará ante el Kremlin las pruebas de que un dron de fabricación rusa cayó en su...
-DETALLE19|El aparato fue identificado como un Geran 5K, equipado con una cabeza explosiva activa. Cayó en Miętkie-Kolonia, a 140 metros de viviendas y 15 kilómetros de la frontera con Ucrania
-FUENTE19|Infobae Mundo
-NOTICIA20|“Lo abrazaría, tiene un corazón muy grande”: el drama de la niña que sufre la inundación de ...
-DETALLE20|En Paso de la Patria, Antonella García contó a LA NACION cómo cambió su vida por el descomunal desborde del río y por qué decidió pedirle ayuda al ídolo del fútbol
+NOTICIA17|Junto a Bukele y Milei, Donald Trump encabezó la cena del Escudo de las Américas: “Queremos ...
+DETALLE17|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
+FUENTE17|La Nacion
+NOTICIA18|Milei participó junto a Trump de la reunión del Escudo de las Américas: “Es inaceptable que ...
+DETALLE18|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE18|La Nacion
+NOTICIA19|Gerónimo Rulli debutó en la Premier League y fue una de las figuras de Manchester City frent...
+DETALLE19|Tras los errores de Donnarumma, todo indica que el exjugador de Estudiantes tendrá más continuidad en Inglaterra
+FUENTE19|La Nacion
+NOTICIA20|Tragedia en Brasil: el arquero de Santos desapareció en un accidente de lanchas
+DETALLE20|La policía rastrea a Diógenes Vinícius; el hecho se produjo en Buzios y murieron su madre y su pequeño hijo
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
