@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.8 C - Nublado - Viento 14.5 km/h SO
-ACTUALIZADO|2026-12-30 09:19:45
+CLIMA|16.6 C - Nublado - Viento 14.9 km/h SO
+ACTUALIZADO|2026-12-30 10:01:17
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Qué se sabe de la muerte de Facundo Herrera en San Fernando: encontraron el cuerpo del joven...
-DETALLE1|Fuentes judiciales confirmaron a LA NACION el hallazgo; el joven, de 22 años, había caído al agua en el Río Luján en el marco de un festejo con compañeros de trabajo y era buscado desde el lunes
+NOTICIA1|Hallaron el cuerpo de Facundo Herrera, el joven desaparecido tras caer de un barco en el río...
+DETALLE1|El incidente había ocurrido el lunes cuando estaba en una fiesta a bordo de la embarcación
 FUENTE1|La Nacion
-NOTICIA2|Cómo saber si un celular es nuevo, reacondicionado o falsificado antes de comprarlo
-DETALLE2|Existen herramientas y verificaciones que permiten conocer el estado de un dispositivo y evitar posibles engaños; cuáles son los detalles que no hay que pasar por alto
+NOTICIA2|¿Es feriado? Cuándo cae el día de los Reyes Magos en la Argentina 2027
+DETALLE2|La celebración religiosa e infantil tiene su fecha en los primeros días de enero; qué dice el calendario oficial de feriados al respecto
 FUENTE2|La Nacion
-NOTICIA3|Cómo ver todas las suscripciones que pagás en el celular y cancelar las que no usás
-DETALLE3|Tanto Android como iPhone cuentan con herramientas para gestionar las membresías activas; el paso a paso para evitar gastos innecesarios
+NOTICIA3|Encontraron el cuerpo del arquero del Santos de Brasil tras accidentarse la lancha en la que...
+DETALLE3|También fallecieron su madre, su hijo de once meses y la niñera que lo cuidaba
 FUENTE3|La Nacion
-NOTICIA4|Clásicos que ya podés jugar gratis en el celular o el navegador: de Super Mario Galaxy a Bud...
-DETALLE4|Desde aventuras de plataformas hasta títulos de fútbol, lucha y carreras, la comunidad gamer recuperó grandes éxitos del pasado
+NOTICIA4|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE4|Ayer la divisa oficial cerró a $1655 para la venta en el Banco Nación, mientras que el dólar blue se ubicó en los $1720 para la misma operación
 FUENTE4|La Nacion
-NOTICIA5|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
-DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA5|Córdoba: hallaron a un abogado ejecutado en el baúl de un Audi e investigan a un policía
+DETALLE5|La víctima fue identificada como Diego Britos; el sospechoso tendría una deuda con el letrado por 50.000 dólares
 FUENTE5|La Nacion
-NOTICIA6|Venden por US$680.000 un castillo de más de 150 años que esconde una de las historias más tr...
-DETALLE6|Ubicada en Domselaar, partido de San Vicente, la mansión de estilo francés cuenta con 24 ambientes y un parque diseñado por Carlos Thays
+NOTICIA6|Habló el padre de Facundo Herrera, el joven que murió en el río Luján, y le hizo un pedido a...
+DETALLE6|“Queremos saber si se cayó o lo empujaron”, dijo José Luis; su hijo estaba desaparecido desde el lunes a la madrugada, cuando fue a una fiesta en un yate
 FUENTE6|La Nacion
-NOTICIA7|Un fuerte temporal azotó Córdoba: caída de granizo, árboles derribados, inundaciones y corte...
-DETALLE7|La tormenta afectó centro y sur de la capital cordobesa, con intensos chaparrones, actividad eléctrica y ráfagas de viento; el río Suquía se desbordó
+NOTICIA7|“Una oportunidad”: un economista del Ieral ve viable acelerar la baja de las retenciones por...
+DETALLE7|La menor dependencia fiscal del tributo y el crecimiento de las exportaciones energéticas marcan un cambio de tendencia, según Juan Garzón
 FUENTE7|La Nacion
-NOTICIA8|Qué se sabe de los feriados 2027: las fechas ya confirmadas, a falta de una comunicación ofi...
-DETALLE8|Este es el calendario de feriados 2027; qué se sabe de los asuetos y fines de semana largos del año que viene; a continuación, todos los detalles
+NOTICIA8|Qué se sabe de la muerte de Facundo Herrera en San Fernando: encontraron el cuerpo del joven...
+DETALLE8|Fuentes judiciales confirmaron a LA NACION el hallazgo; el joven, de 22 años, había caído al agua en el Río Luján en el marco de un festejo con compañeros de trabajo y era buscado desde el lunes
 FUENTE8|La Nacion
-NOTICIA9|A horas de la tregua de Año Nuevo, Rusia y Ucrania recrudecen sus ataques mientras preparan ...
-DETALLE9|Bombardeos sobre Kiev y Kursk dejaron víctimas en ambas orillas del conflicto, al tiempo que las dos naciones alistan en Bielorrusia la liberación de 1.400 combatientes acordada en Abu Dhabi
-FUENTE9|Infobae Mundo
-NOTICIA10|Habló el padre de Facundo Herrera, el joven que murió en el río Luján, y le hizo un pedido a...
-DETALLE10|“Queremos saber si se cayó o lo empujaron”, dijo José Luis; su hijo estaba desaparecido desde el lunes a la madrugada, cuando participaba de una fiesta en un yate
+NOTICIA9|El Papa lanza un urgente llamado al diálogo y pide respetar la soberanía de Cuba
+DETALLE9|Dos días después del ataque estadounidense, León XIV expresó su “profunda preocupación” y advirtió sobre el riesgo de agravar la crisis económica que atraviesa la población
+FUENTE9|La Nacion
+NOTICIA10|El deporte de 2026: extrañaremos a Messi y quedan dos años de Trump
+DETALLE10|A Scaloni le costará reemplazar el liderazgo del 10 y el mundo sentirá alivio cuando se vaya el presidente de los Estados Unidos
 FUENTE10|La Nacion
-NOTICIA11|Estados Unidos atacó Cuba, EN VIVO: Trump afirmó que Rubio mantiene “muy buenas conversacion...
-DETALLE11|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA11|Cuando la mente no para: cómo cortar el ciclo de pensamientos repetitivos y descansar de verdad
+DETALLE11|La mente no se ‘apaga’ en estado de reposo, pero aprender algo nuevo o superar un reto puede ayudar a disminuir el agotamiento acumulado
 FUENTE11|La Nacion
-NOTICIA12|La demanda de cuidadoras llega al pico y las familias con adultos mayores se desesperan en l...
-DETALLE12|La logística parece imposible en estas fechas, con menos personal y precios desmedidos para la atención; los mejores escenarios de acuerdo a los expertos en longevidad
+NOTICIA12|Hígado graso y dieta: qué cambios en la alimentación pueden ayudar y qué endulzante conviene...
+DETALLE12|Aceite de oliva, pescado, frutos secos, frutas, verduras y legumbres aparecen entre los alimentos más recomendados para cuidar la salud hepática; en el otro extremo se encuentran algunos productos ricos en azúcares añadidos y endulzantes industriales
 FUENTE12|La Nacion
-NOTICIA13|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE13|Ayer la divisa oficial cerró a $1655 para la venta en el Banco Nación, mientras que el dólar blue se ubicó en los $1720 para la misma operación
+NOTICIA13|Pilar Sordo aborda la diferencia entre el tiempo que marca el reloj y el que sentimos: “En u...
+DETALLE13|En una entrevista con LA NACION, Pilar Sordo analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno
 FUENTE13|La Nacion
-NOTICIA14|Cuando la mente no para: cómo cortar el ciclo de pensamientos repetitivos y descansar de verdad
-DETALLE14|La mente no se ‘apaga’ en estado de reposo, pero aprender algo nuevo o superar un reto puede ayudar a disminuir el agotamiento acumulado
+NOTICIA14|Cómo se hace presente la ausencia en el duelo: la reflexión de Gabriel Rolón sobre los recue...
+DETALLE14|El psicoanalista hizo hincapié en la importancia de momentos vividos en el pasado y la resignificación que la persona puede darle en búsqueda de plenitud personal
 FUENTE14|La Nacion
-NOTICIA15|Hígado graso y dieta: qué cambios en la alimentación pueden ayudar y qué endulzante conviene...
-DETALLE15|Aceite de oliva, pescado, frutos secos, frutas, verduras y legumbres aparecen entre los alimentos más recomendados para cuidar la salud hepática; en el otro extremo se encuentran algunos productos ricos en azúcares añadidos y endulzantes industriales
+NOTICIA15|“Veíamos destellos azules cuando cerrábamos los ojos”: el recuerdo de Christina Koch, astron...
+DETALLE15|Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II
 FUENTE15|La Nacion
-NOTICIA16|El Gobierno actualizó las jubilaciones para 2027: en cuánto queda la mínima
-DETALLE16|Los nuevos valores previsionales quedaron establecidos en la Resolución 347/2026 de Anses y publicada en el Boletín Oficial
+NOTICIA16|Una frase de El Principito para repensar el amor propio y cómo manejamos las emociones en nu...
+DETALLE16|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE16|La Nacion
-NOTICIA17|Tragedia en Brasil: el arquero de Santos desapareció en un accidente de lanchas
-DETALLE17|La policía rastrea a Diógenes Vinícius; el hecho se produjo en Buzios y murieron su madre y su pequeño hijo
+NOTICIA17|Gabriel Rolón, psicoanalista, sobre el temor a ser olvidado: “La peor de las condenas posibl...
+DETALLE17|El reconocido psicólogo y escritor cuestionó los mandatos sociales y propuso una mirada sobre la finitud y el deseo
 FUENTE17|La Nacion
-NOTICIA18|Federico Gomes Gerth, de levantar la Copa del Mundo en Qatar a quedarse sin club a los 22 años
-DETALLE18|Scaloni lo citó a la selección mayor cuando tenía apenas 17 años; todavía no debutó en Primera y ahora busca equipo
+NOTICIA18|Daniel López Rosetti advierte sobre los efectos del estrés crónico: “El abordaje de la reali...
+DETALLE18|En diálogo con LA NACION, el reconocido cardiólogo analizó el impacto del estrés crónico en el organismo; sostuvo que la clave para la salud reside en una filosofía de vida que permita evitar las batallas innecesarias
 FUENTE18|La Nacion
-NOTICIA19|Gerónimo Rulli aprovechó su oportunidad en Manchester City: dos grandes atajadas y el arco e...
-DETALLE19|El argentino fue determinante en el empate ante Everton, días después de que Enzo Maresca cuestionara los errores de Donnarumma
+NOTICIA19|Operaba casinos ilegales, prometía como premios helicópteros, viajes a Cancún y autos: su ca...
+DETALLE19|El sospechoso detrás de la operatoria fue identificado como Matías Gabriel Garcilazo, un exintegrante de la Policía de Seguridad Aeroportuaria (PSA)
 FUENTE19|La Nacion
-NOTICIA20|Hábitos saludables: 10 expertos comparten sus principales enseñanzas de 2026
-DETALLE20|De la psicología a la nutrición, pasando por la longevidad, la medicina y la neurociencia: las voces de referentes que inspiran una vida más sana
-FUENTE20|La Nacion
+NOTICIA20|El Partido Comunista Chino expulsa a dos exfuncionarios por leer libros prohibidos por el ré...
+DETALLE20|Las autoridades también apartaron de sus cargos públicos a Yi Lianhong, exsecretario en Zhejiang, y a Hu Henghua, exalcalde de Chongqing, sin precisar qué libros o publicaciones habían consultado
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
