@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.1 C - Nublado - Viento 14.4 km/h SO
-ACTUALIZADO|2026-12-30 10:25:10
+CLIMA|18.8 C - Nublado - Viento 13.5 km/h SO
+ACTUALIZADO|2026-12-30 11:01:17
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|¿Es feriado mañana, miércoles 30 de diciembre, en la Argentina?
-DETALLE1|La jornada previa a las celebraciones de Fin de Año se desarrollará de manera normal; cómo se prestan los servicios en el feriado
-FUENTE1|La Nacion
-NOTICIA2|Estados Unidos atacó Cuba, EN VIVO: Trump afirmó que Rubio mantiene “muy buenas conversacion...
-DETALLE2|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA1|Cómo dos oligarcas montaron en Rusia la empresa que lava millones para financiar la guerra d...
+DETALLE1|El moldavo Ilan Shor y el director del banco estatal PSB, Pyotr Fradkov, lograron que Moscú les confíe operaciones por miles de millones de dólares mensuales, según el Financial Times. Pese a la resistencia del banco central, el Kremlin -por ahora- los protege
+FUENTE1|Infobae Mundo
+NOTICIA2|Qué se sabe de la muerte de Facundo Herrera en San Fernando: encontraron el cuerpo del joven...
+DETALLE2|Fuentes judiciales confirmaron a LA NACION el hallazgo; el joven, de 22 años, había caído al agua en el Río Luján en el marco de un festejo con compañeros de trabajo y era buscado desde el lunes
 FUENTE2|La Nacion
-NOTICIA3|Qué se sabe de la muerte de Facundo Herrera en San Fernando: encontraron el cuerpo del joven...
-DETALLE3|Fuentes judiciales confirmaron a LA NACION el hallazgo; el joven, de 22 años, había caído al agua en el Río Luján en el marco de un festejo con compañeros de trabajo y era buscado desde el lunes
+NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE3|La divisa oficial opera a $1655 para la venta en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación
 FUENTE3|La Nacion
-NOTICIA4|Endurecimiento en los controles antidoping en el tenis: se deberá comunicar el paradero cada...
-DETALLE4|La Agencia Internacional de Integridad del Tenis finalizó una temporada activa en cantidad de castigos y anunció nuevas reglas para 2027
+NOTICIA4|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
+DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE5|La divisa oficial opera a $1655 para la venta en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación
+NOTICIA5|Hallaron el cuerpo de Facundo Herrera, el joven desaparecido tras caer de un barco en el río...
+DETALLE5|El incidente había ocurrido el lunes cuando estaba en una fiesta a bordo de la embarcación
 FUENTE5|La Nacion
-NOTICIA6|Diógenes Vinicius da Silva, de su mejor temporada en el Santos al trágico accidente en el qu...
-DETALLE6|El futbolista de Santos estaba de vacaciones junto a sus allegados cuando dos embarcaciones chocaron en Praia dos Ossos y varios pasajeros cayeron al agua.En el trágico episodio también perdieron la vida la madre del deportista, su bebé de casi un año y la niñera familiar.
-FUENTE6|Clarin
-NOTICIA7|El truco con esencia de vainilla para ahuyentar los mosquitos
-DETALLE7|Este clásico de la cocina gana espacio como opción casera ante el costo de los repelentes; conoce también otras alternativas naturales
+NOTICIA6|El ritual de los siete granos de arroz para atraer la abundancia en Año Nuevo
+DETALLE6|Según las creencias populares, esta tradición está vinculada con la prosperidad económica y la buena fortuna; el paso a paso para realizarlO
+FUENTE6|La Nacion
+NOTICIA7|A dos años de su muerte, Elba Marcovecchio recordó a Jorge Lanata con un emotivo mensaje
+DETALLE7|En un nuevo aniversario de su partida, la abogada eligió un fragmento de Romeo y Julieta para homenajear al periodista y compartió una foto de los dos
 FUENTE7|La Nacion
-NOTICIA8|Córdoba: hallaron a un abogado ejecutado en el baúl de un Audi e investigan a un policía
-DETALLE8|La víctima fue identificada como Diego Britos; el sospechoso tendría una deuda con el letrado por 50.000 dólares
+NOTICIA8|Restablecen los vuelos desde la Argentina a Cuba
+DETALLE8|Copa Airlines, la principal alternativa para viajar desde el país a la isla, reanudó sus operaciones, aunque con restricciones horarias; Estados Unidos reabrió la mayor parte del espacio aéreo cubano
 FUENTE8|La Nacion
-NOTICIA9|La pelea por la caja sindical: un juez ordenó mantener los aportes de los trabajadores no af...
-DETALLE9|El gremio intervenido judicialmente recaudó en noviembre más de $1.429 millones por ese concepto. Una cámara empresaria había advertido que dejaría de realizar los descuentos a partir de enero. La decisión se conoce en medio de la investigación por presuntas irregularidades durante la gestión de Abel Furlán.
-FUENTE9|Clarin
-NOTICIA10|España será el único país europeo desde el que se podrá apreciar el "eclipse del siglo" en 2...
-DETALLE10|Será el segundo de los tres fenómenos astronómicos que forman parte del denominado "trío ibérico de eclipses". El evento podría atraer a miles de turistas al sur del territorio español.
-FUENTE10|Clarin
-NOTICIA11|El logo de Riff: de la particular coincidencia con Blade Runner al dato clave del que Pappo ...
-DETALLE11|Se cumplieron 35 años de la creación de un logo que hizo historia y que ayudó a acrecentar el mito de los “Chicos malos del rock local”
+NOTICIA9|Hábitos saludables: 10 expertos comparten sus principales enseñanzas de 2026
+DETALLE9|De la psicología a la nutrición, pasando por la longevidad, la medicina y la neurociencia: las voces de referentes que inspiran una vida más sana
+FUENTE9|La Nacion
+NOTICIA10|Polémica con la billetera cripto Ripio en redes por un incidente informático informado como ...
+DETALLE10|La billetera cripto dijo el lunes por la tarde que suspendía parte de sus operaciones por tareas de mantenimiento; el martes su CEO dijo que se trató de un incidente informático
+FUENTE10|La Nacion
+NOTICIA11|Estados Unidos atacó Cuba, EN VIVO: Trump afirmó que Rubio mantiene “muy buenas conversacion...
+DETALLE11|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE11|La Nacion
-NOTICIA12|Música, alcohol y DJ a bordo: así era la fiesta en el yate, según las redes de Facundo Herre...
-DETALLE12|La Prefectura Naval continúa con un rastrillaje en la zona donde fue visto por última vez el muchacho de 22 años
+NOTICIA12|EE.UU. emite una nueva alerta y pide a sus ciudadanos en Cuba que no salgan de sus casas
+DETALLE12|Dos días después del bombardeo, la embajada en La Habana recomendó mantener un perfil bajo y evaluar todas las opciones comerciales disponibles para abandonar la isla
 FUENTE12|La Nacion
-NOTICIA13|Qué se sabe de la muerte de Diógenes Vinícius, el arquero de Santos, tras el vuelco de una l...
-DETALLE13|Las víctimas también son la madre del futbolista, su hijo de 11 meses y la niñera que cuidaba del menor
+NOTICIA13|Habló el padre de Facundo Herrera, el joven que murió en el río Luján, y le hizo un pedido a...
+DETALLE13|Su hijo estaba desaparecido desde el lunes a la madrugada, cuando fue a una fiesta en un yate; José Luis pidió esclarecer lo ocurrido
 FUENTE13|La Nacion
-NOTICIA14|Qué es la fibromialgia y por qué tiene una mayor incidencia entre las mujeres, según un espe...
-DETALLE14|Jorge Tartaglione detalló en LN+ el impacto del diagnóstico en la vida diaria de las pacientes; señaló que el abordaje de esta patología debe ser multidisciplinario para mejorar la calidad de vida
+NOTICIA14|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
+DETALLE14|Donald Trump dijo en la cena de la cumbre Escudo de las Américas que su Gobierno quiere “una Cuba libre”; el mandatario cubano, Miguel Díaz-Canel, insistió en que su país “jamás renunciará a su derecho a defenderse”
 FUENTE14|La Nacion
-NOTICIA15|Hallaron el cuerpo de Facundo Herrera, el joven desaparecido tras caer de un barco en el río...
-DETALLE15|El incidente había ocurrido el lunes cuando estaba en una fiesta a bordo de la embarcación
+NOTICIA15|Encontraron el cuerpo del arquero del Santos de Brasil tras accidentarse la lancha en la que...
+DETALLE15|También fallecieron su madre, su hijo de once meses y la niñera que lo cuidaba; el conductor está detenido y se lo acusa de abandonar a las víctimas
 FUENTE15|La Nacion
-NOTICIA16|¿Es feriado? Cuándo cae el día de los Reyes Magos en la Argentina 2027
-DETALLE16|La celebración religiosa e infantil tiene su fecha en los primeros días de enero; qué dice el calendario oficial de feriados al respecto
+NOTICIA16|Una foto que generó polémica: pidieron revocar el arresto domiciliario de “La Toretto” de La...
+DETALLE16|La familia de Walter Armand, la víctima, sostuvo que la prisión domiciliaria “no es Justicia”
 FUENTE16|La Nacion
-NOTICIA17|Encontraron el cuerpo del arquero del Santos de Brasil tras accidentarse la lancha en la que...
-DETALLE17|También fallecieron su madre, su hijo de once meses y la niñera que lo cuidaba
+NOTICIA17|El Niño: más de 300.000 cabezas de ganado sufrirían un atraso productivo en Entre Ríos
+DETALLE17|La provincia estima que un 8% de su rodeo bovino tendrá dificultades en el engorde y la producción, aunque mantiene buenas expectativas para el maíz y la soja; en Chaco evalúan declarar la emergencia agropecuaria y en Corrientes prácticamente concluyó el retiro de hacienda de las islas
 FUENTE17|La Nacion
-NOTICIA18|Nicole Neumann publicó una llamativa imagen en medio de rumores de separación de Manuel Urcera
-DETALLE18|La modelo compartió una imagen creada con inteligencia artificial.Luego de que trascendieran detalles de una posible crisis con el piloto.
-FUENTE18|Clarin
-NOTICIA19|Julieta Prandi y Emanuel Ortega hablaron de su reencuentro, a tres meses de su separación: "...
-DETALLE19|La modelo dio precisiones sobre la charla que mantuvieron y desmintió algunas versiones que circularon.El cantante también se refirió a la ruptura y recordó su historia juntos.
-FUENTE19|Clarin
-NOTICIA20|Habló el padre de Facundo Herrera, el joven que murió en el río Luján, y le hizo un pedido a...
-DETALLE20|“Queremos saber si se cayó o lo empujaron”, dijo José Luis; su hijo estaba desaparecido desde el lunes a la madrugada, cuando fue a una fiesta en un yate
+NOTICIA18|El calendario lunar de enero 2027 en la Argentina
+DETALLE18|Ya es posible saber cuándo serán las fases del satélite natural en el primer mes del año; ¿cuándo hay Luna llena?
+FUENTE18|La Nacion
+NOTICIA19|¿Es feriado mañana, miércoles 30 de diciembre, en la Argentina?
+DETALLE19|La jornada previa a las celebraciones de Fin de Año se desarrollará de manera normal; cómo se prestan los servicios en el feriado
+FUENTE19|La Nacion
+NOTICIA20|Endurecimiento en los controles antidoping en el tenis: se deberá comunicar el paradero cada...
+DETALLE20|La Agencia Internacional de Integridad del Tenis finalizó una temporada activa en cantidad de castigos y anunció nuevas reglas para 2027
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
