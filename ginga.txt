@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
-CLIMA|13.4 C - Despejado - Viento 16.6 km/h S
-ACTUALIZADO|2026-12-30 01:01:18
+CLIMA|13 C - Despejado - Viento 17.5 km/h S
+ACTUALIZADO|2026-12-30 01:36:06
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Cómo diseñar un jardín frente al mar con plantas resistentes al viento y la salinidad
@@ -15,14 +15,14 @@ FUENTE3|La Nacion
 NOTICIA4|Cristina Kirchner, la tobillera y la igualdad ante la ley
 DETALLE4|La flexibilización de las condiciones de detención de la expresidenta lleva a preguntarnos si cualquier condenado sin influencia política hubiese obtenido esas concesiones
 FUENTE4|La Nacion
-NOTICIA5|La educación es tan buena como el valor que una sociedad esté dispuesta a darle
-DETALLE5|La familia puede jugar un rol clave y al alcance de todos cuando la escuela se convierte en parte de la conversación
+NOTICIA5|Una olímpica metida de pata
+DETALLE5|
 FUENTE5|La Nacion
-NOTICIA6|Una olímpica metida de pata
+NOTICIA6|Del sueño de Alberdi a la realpolitik de Trump
 DETALLE6|
 FUENTE6|La Nacion
-NOTICIA7|Del sueño de Alberdi a la realpolitik de Trump
-DETALLE7|
+NOTICIA7|La educación es tan buena como el valor que una sociedad esté dispuesta a darle
+DETALLE7|La familia puede jugar un rol clave y al alcance de todos cuando la escuela se convierte en parte de la conversación
 FUENTE7|La Nacion
 NOTICIA8|Paz, democracia y derechos humanos
 DETALLE8|La región debe defender a Cuba, y para eso debe abandonar la hipocresía de promover que los cubanos no tengan su democracia y sus derechos humanos, personales, individuales y colectivos
@@ -45,23 +45,23 @@ FUENTE13|La Nacion
 NOTICIA14|La agenda de la TV del miércoles: la Premier League, con Manchester United, Chelsea, Liverpo...
 DETALLE14|La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas
 FUENTE14|La Nacion
-NOTICIA15|“Favaloro y De la Fuente, juntos para la salud y el bienestar”
-DETALLE15|
-FUENTE15|Clarin
-NOTICIA16|De hormigón tonalizado, la casa de un hombre que buscaba sencillez, naturaleza y espacio par...
-DETALLE16|Para un cliente en San Isidro, el arquitecto Gonzalo Bardach proyectó una casa donde el hormigón en tonos tierra y un jardín abundante en nativas le dan forma a un modo más sosegado de vivir
+NOTICIA15|De hormigón tonalizado, la casa de un hombre que buscaba sencillez, naturaleza y espacio par...
+DETALLE15|Para un cliente en San Isidro, el arquitecto Gonzalo Bardach proyectó una casa donde el hormigón en tonos tierra y un jardín abundante en nativas le dan forma a un modo más sosegado de vivir
+FUENTE15|La Nacion
+NOTICIA16|El Gobierno le respondió a las automotrices por el exceso de stock: qué pasará en 2027
+DETALLE16|Ante la caída de las ventas y la pérdida de rentabilidad de los concesionarios, las cámaras del sector negociaron un cambio en el régimen de patentamientos
 FUENTE16|La Nacion
-NOTICIA17|El Gobierno le respondió a las automotrices por el exceso de stock: qué pasará en 2027
-DETALLE17|Ante la caída de las ventas y la pérdida de rentabilidad de los concesionarios, las cámaras del sector negociaron un cambio en el régimen de patentamientos
+NOTICIA17|Junto a Bukele y Milei, Donald Trump encabezó la cena del Escudo de las Américas: “Queremos ...
+DETALLE17|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
 FUENTE17|La Nacion
-NOTICIA18|Junto a Bukele y Milei, Donald Trump encabezó la cena del Escudo de las Américas: “Queremos ...
-DETALLE18|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
+NOTICIA18|Milei participó junto a Trump de la reunión del Escudo de las Américas: “Es inaceptable que ...
+DETALLE18|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE18|La Nacion
-NOTICIA19|Milei participó junto a Trump de la reunión del Escudo de las Américas: “Es inaceptable que ...
-DETALLE19|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA19|Gerónimo Rulli debutó en la Premier League y fue una de las figuras de Manchester City frent...
+DETALLE19|Tras los errores de Donnarumma, todo indica que el exjugador de Estudiantes tendrá más continuidad en Inglaterra
 FUENTE19|La Nacion
-NOTICIA20|Gerónimo Rulli debutó en la Premier League y fue una de las figuras de Manchester City frent...
-DETALLE20|Tras los errores de Donnarumma, todo indica que el exjugador de Estudiantes tendrá más continuidad en Inglaterra
+NOTICIA20|Tragedia en Brasil: el arquero de Santos desapareció en un accidente de lanchas
+DETALLE20|La policía rastrea a Diógenes Vinícius; el hecho se produjo en Buzios y murieron su madre y su pequeño hijo
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
