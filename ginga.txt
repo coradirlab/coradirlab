@@ -1,41 +1,41 @@
 CANAL|CoradirLab TV
-CLIMA|14.3 C - Despejado - Viento 14.7 km/h SO
-ACTUALIZADO|2026-12-29 22:57:36
+CLIMA|14.1 C - Despejado - Viento 13 km/h SO
+ACTUALIZADO|2026-12-29 23:01:17
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Cuba y la contradicción permanente
-DETALLE1|América Latina la consintió porque Fidel Castro logró, con más picardía que eficacia, convertir su régimen en un símbolo de la revolución anticapitalista
+NOTICIA1|River hizo balance: se cuelga medallas por el fútbol, el crecimiento institucional, y hasta ...
+DETALLE1|El presidente Stefano Di Carlo hizo un detallado resumen, que abarcó el fútbol, el Monumental, otras obras y la generación de recursos
 FUENTE1|La Nacion
-NOTICIA2|Estados Unidos atacó a Cuba, EN VIVO: Junto a Bukele y Milei, Trump encabeza la cena del Esc...
-DETALLE2|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
+NOTICIA2|Cuba y la contradicción permanente
+DETALLE2|América Latina la consintió porque Fidel Castro logró, con más picardía que eficacia, convertir su régimen en un símbolo de la revolución anticapitalista
 FUENTE2|La Nacion
-NOTICIA3|Llega un brusco cambio de tiempo antes de Año Nuevo: alerta por inestabilidad, tormentas sev...
-DETALLE3|El avance de un frente frío modificará las condiciones durante los últimos días de diciembre; qué regiones recibirán las lluvias más abundantes y cómo estará el tiempo para el brindis
+NOTICIA3|Estados Unidos atacó a Cuba, EN VIVO: Junto a Bukele y Milei, Trump encabeza la cena del Esc...
+DETALLE3|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias
 FUENTE3|La Nacion
-NOTICIA4|Gestión del tiempo: el hábito que ayuda a organizar el trabajo y dejar de estar pendientes t...
-DETALLE4|Robin Sharma, experto en desarrollo personal, analizó los patrones de conducta que limitan el potencial humano; advirtió sobre la necesidad de ser más rigurosos
+NOTICIA4|Llega un brusco cambio de tiempo antes de Año Nuevo: alerta por inestabilidad, tormentas sev...
+DETALLE4|El avance de un frente frío modificará las condiciones durante los últimos días de diciembre; qué regiones recibirán las lluvias más abundantes y cómo estará el tiempo para el brindis
 FUENTE4|La Nacion
-NOTICIA5|Medicaid en Montana: cómo funcionan los requisitos laborales que el estado comenzó a aplicar
-DETALLE5|Montana se adelantó al calendario federal y puso en marcha nuevas condiciones durante 2026.Desde octubre, quienes no demuestren que cumplen los requisitos pueden perder o no obtener la cobertura.
-FUENTE5|Clarin
-NOTICIA6|Quiniela Nacional: resultado del sorteo de la Nocturna de hoy, martes 29 de diciembre
-DETALLE6|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+NOTICIA5|Gestión del tiempo: el hábito que ayuda a organizar el trabajo y dejar de estar pendientes t...
+DETALLE5|Robin Sharma, experto en desarrollo personal, analizó los patrones de conducta que limitan el potencial humano; advirtió sobre la necesidad de ser más rigurosos
+FUENTE5|La Nacion
+NOTICIA6|Medicaid en Montana: cómo funcionan los requisitos laborales que el estado comenzó a aplicar
+DETALLE6|Montana se adelantó al calendario federal y puso en marcha nuevas condiciones durante 2026.Desde octubre, quienes no demuestren que cumplen los requisitos pueden perder o no obtener la cobertura.
 FUENTE6|Clarin
-NOTICIA7|Quiniela de la Provincia: resultado del sorteo de la Nocturna de hoy, martes 29 de diciembre
-DETALLE7|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
+NOTICIA7|Quiniela Nacional: resultado del sorteo de la Nocturna de hoy, martes 29 de diciembre
+DETALLE7|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
 FUENTE7|Clarin
-NOTICIA8|Quiniela de Santa Fe: resultado del sorteo de la Nocturna de hoy, martes 29 de diciembre
-DETALLE8|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+NOTICIA8|Quiniela de la Provincia: resultado del sorteo de la Nocturna de hoy, martes 29 de diciembre
+DETALLE8|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
 FUENTE8|Clarin
-NOTICIA9|Sentado junto a Trump, Milei ofreció su "más firme apoyo" al bombardeo contra Cuba
-DETALLE9|El Presidente argentino participó de un encuentro del "Escudo de las Américas", citado por el norteamericano en Palm Beach. Notable ausentismo de mandatarios sudamericanos en el cónclave.
+NOTICIA9|Quiniela de Santa Fe: resultado del sorteo de la Nocturna de hoy, martes 29 de diciembre
+DETALLE9|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
 FUENTE9|Clarin
-NOTICIA10|Horóscopo de hoy, miércoles 30 de diciembre: las predicciones para la salud, el amor y el di...
-DETALLE10|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
+NOTICIA10|Sentado junto a Trump, Milei ofreció su "más firme apoyo" al bombardeo contra Cuba
+DETALLE10|El Presidente argentino participó de un encuentro del "Escudo de las Américas", citado por el norteamericano en Palm Beach. Notable ausentismo de mandatarios sudamericanos en el cónclave.
 FUENTE10|Clarin
-NOTICIA11|River hizo balance: se cuelga medallas por el fútbol, el crecimiento institucional, y hasta ...
-DETALLE11|El presidente Stefano Di Carlo hizo un detallado resumen, que abarcó el fútbol, el Monumental, otras obras y la generación de recursos
-FUENTE11|La Nacion
+NOTICIA11|Horóscopo de hoy, miércoles 30 de diciembre: las predicciones para la salud, el amor y el di...
+DETALLE11|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
+FUENTE11|Clarin
 NOTICIA12|Horóscopo Piscis de hoy, 30 de diciembre de 2026: las predicciones para la salud, el amor y ...
 DETALLE12|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
 FUENTE12|Clarin
