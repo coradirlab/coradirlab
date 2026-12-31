@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|21.8 C - Mayormente despejado - Viento 18.7 km/h S
-ACTUALIZADO|2026-12-31 11:01:19
+CLIMA|21.9 C - Mayormente despejado - Viento 17.9 km/h S
+ACTUALIZADO|2026-12-31 11:41:10
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Milei habló con el nuevo primer ministro de Israel tras la salida de Netanyahu
-DETALLE1|Ambos mantuvieron una conversación y tocaron temas como la lucha contra el terrorismo, antisemitismo y la soberanía de las Islas Malvinas
+NOTICIA1|De qué murió Carlos Robles, actor español de 46 años
+DETALLE1|El intérprete falleció tras una caída desde diez metros de altura en una nave industrial de Toledo; los gremios calificaron el hecho como un accidente evitable
 FUENTE1|La Nacion
 NOTICIA2|EN VIVO Año Nuevo en el mundo: el imponente show de fuegos artificiales en la bahía de Sídne...
 DETALLE2|El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
 FUENTE2|Infobae Mundo
-NOTICIA3|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
-DETALLE3|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA3|Murió Peter Walker, el primer hombre Marlboro
+DETALLE3|El modelo y actor estadounidense murió el 12 de diciembre, pero recién este miércoles se confirmó oficialmente la noticia; tenía 99 años
 FUENTE3|La Nacion
-NOTICIA4|Año Nuevo en la costa: El Niño marca el inicio de la temporada y en Pinamar esperan que se c...
-DETALLE4|Cientos de visitantes ya pasean por el balneario; las reservas para la primera quincena de enero aún son tímidas; entre el optimismo y la incertidumbre
+NOTICIA4|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
+DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Oferta millonaria a Diego Simeone desde Arabia Saudita: Al-Hilal podría sacarlo de Madrid po...
-DETALLE5|Al-Hilal, de Arabia Saudita, estaría dispuesto a pagarle 50 millones de euros anuales durante cuatro temporadas
+NOTICIA5|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
+DETALLE5|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
 FUENTE5|La Nacion
-NOTICIA6|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
-DETALLE6|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
+NOTICIA6|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
+DETALLE6|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE6|La Nacion
-NOTICIA7|Aerolíneas Argentinas volvió a registrar pérdidas en el tercer trimestre del año por la suba...
-DETALLE7|La compañía acumuló un resultado económico negativo de $70.794 millones entre enero y septiembre; pese al incremento de los costos, destacó que no necesitó recurrir a fondos del Tesoro
+NOTICIA7|Trump analiza reanudar los ataques contra Irán y Teherán responde: “Estamos más preparados q...
+DETALLE7|Según medios norteamericanos, el mandatario se reunió con su equipo de seguridad para debatir los próximos pasos del conflicto
 FUENTE7|La Nacion
-NOTICIA8|United Cup 2027: cómo forma la Argentina y el cronograma de partidos
-DETALLE8|El certamen por equipos que abre la competencia de la temporada oficial sirve como antesala y preparación del primer Grand Slam de la temporada
+NOTICIA8|Impuestos, multas y transporte: lo que cambia en la economía a partir de mañana
+DETALLE8|Son medidas que habían sido anunciadas en 2026 y entran en vigencia en enero de 2027
 FUENTE8|La Nacion
-NOTICIA9|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
-DETALLE9|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA9|Alina Fernández, hija de Fidel Castro exiliada en Florida: “El gobierno cubano necesita ser ...
+DETALLE9|Alina Fernández, hija de Fidel Castro y exiliada en Florida, advirtió que el régimen cubano no dejará el poder voluntariamente y pidió no subestimarlo
 FUENTE9|La Nacion
-NOTICIA10|El intendente de Posadas desafía al gobernador Passalacqua: “Misiones necesita cambiar su ru...
-DETALLE10|Leonardo Stelatto encamina su candidatura para disputar el máximo sillón provincial; habla de un “gran acuerdo” para enfrentar los “problemas que esperan soluciones”
+NOTICIA10|Qué no hay que hacer en Año Nuevo para no atraer mala suerte: las tradiciones que advierten ...
+DETALLE10|De no barrer tras el brindis a cuidar el clima en la mesa, un repaso por los tabúes más repetidos entre el 31 de diciembre y el 1° de enero
 FUENTE10|La Nacion
-NOTICIA11|La ruta que recorre el Pacífico desde California y figura en “los imperdibles” de National G...
-DETALLE11|Recorre la Pacific Coast Highway, elegida por National Geographic entre los mejores destinos de 2027, y descubre sus pueblos artísticos y paradas clave.
+NOTICIA11|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE11|Al no haber mercados financieros hoy, se toman como referencia los cierres de ayer, último día hábil; la divisa oficial operó a $1655 para la venta, mientras que el blue lo hizo a $1715 para la misma operación
 FUENTE11|La Nacion
-NOTICIA12|Por el trágico vuelco: salidas de Buquebus demoradas, quejas y turistas que decidieron irse ...
-DETALLE12|Hay problemas con los servicios de la empresa tras la muerte de un trabajador durante una maniobra en Colonia pasado el mediodía del miércoles; confusión y ansiedad a ambos lados del río
+NOTICIA12|Facundo Pereyra, gastroenterólogo, sobre cómo disfrutar de las fiestas y las comidas sin cul...
+DETALLE12|El especialista propuso flexibilizar la alimentación durante las celebraciones sin perder de vista los hábitos cotidianos; por qué destacó la importancia de comer despacio y moderar las cantidades
 FUENTE12|La Nacion
-NOTICIA13|Aranceles de Trump al cobre: cómo afectan a la Argentina
-DETALLE13|Estados Unidos gravará el cobre refinado; la medida podría encarecer los productos que usan el metal, aunque todavía es incierto cuánto de esa suba llegaría a los productores
+NOTICIA13|Mario Alonso Puig, médico, revela la importancia de expresar las emociones: “Aguantarse, enf...
+DETALLE13|El cirujano y conferencista español reflexionó, en diálogo con LA NACION, sobre el bienestar, el amor y la importancia de aceptar las propias heridas
 FUENTE13|La Nacion
-NOTICIA14|Condenaron a una docente por abusar de una nena de 3 años en un jardín maternal de Salta
-DETALLE14|La agresora sexual, de 48 años, recibió una pena de tres años de prisión de ejecución condicional por abuso sexual simple agravado por su condición de encargada de la educación
+NOTICIA14|Año Nuevo: ocho claves para organizar la cena, ahorrar tiempo y evitar imprevistos
+DETALLE14|Desde las compras hasta una alternativa por si llueve, anticipar algunas decisiones permite llegar al festejo con menos tareas pendientes; cómo distribuir el trabajo y preparar la mesa sin corridas
 FUENTE14|La Nacion
-NOTICIA15|El cruce entre Wanda Nara y Mauro Icardi en las redes que dio de qué hablar: “Ojalá la vedet...
-DETALLE15|La conductora insinuó que el futbolista le sería infiel a María Eugenia Suárez y advirtió que en el mundo del espectáculo ya se sabe quién es la mujer con la que tendría un affaire
+NOTICIA15|Conrado Estol, neurólogo, alerta sobre la falta de descanso: “Si alguien se duerme en menos ...
+DETALLE15|El neurólogo subrayó la importancia de tener una conducta adecuada a la hora de dormir para poder descansar y rendir mejor al día siguiente
 FUENTE15|La Nacion
-NOTICIA16|Fue criado en el country donde vive Messi y se escondió en un camping del País Vasco, pero v...
-DETALLE16|Se trata de Joaquín Ruiz, apodado Chirola; está sindicado como un engranaje clave en la banda narco conocida como Los Menores
+NOTICIA16|Pilar Sordo y su reflexión sobre el valor de la existencia: “La única manera de tener concie...
+DETALLE16|La psicóloga y escritora chilena habló en detalle sobre la finitud y el diálogo interno como base de la salud mental
 FUENTE16|La Nacion
-NOTICIA17|“New Year’s Eve 2026”: así es el doodle de Google que celebra la llegada del 2027
-DETALLE17|El buscador modificó su logo tradicional con una animación festiva de globos dorados; la plataforma invita a los usuarios a activar fuegos artificiales virtuales desde la pantalla principal
+NOTICIA17|Año Nuevo: se viene un frente frío que llegará acompañado de una sudestada, tormentas matuti...
+DETALLE17|El cambio de tiempo también favorecerá una crecida del Río de la Plata y precipitaciones intensas en el Litoral; cómo evolucionarán las condiciones para la cena y el brindis del 31
 FUENTE17|La Nacion
-NOTICIA18|El Gobierno cierra su mejor año en el Congreso; bajó la morosidad bancaria de las familias e...
-DETALLE18|Además, endurecen las multas para quien encienda fuego dentro de los parques nacionales; la ONU informó que más de 4400 migrantes murieron o desaparecieron en el mar este año; Lorenzo Musetti se quedó con el Six Kings Slam. Estas son las noticias de la mañana del jueves 31 de diciembre de 2026
+NOTICIA18|Una frase de El Principito para repensar el amor propio y cómo manejamos las emociones en nu...
+DETALLE18|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE18|La Nacion
-NOTICIA19|Cuándo es el Año Nuevo Chino 2027: el animal y su significado
-DETALLE19|El próximo 6 de febrero comenzará un nuevo ciclo en el calendario lunisolar; las características del animal que protagonizará el ciclo
+NOTICIA19|Joseph Pilates, creador del método de entrenamiento: “Los hábitos incorrectos en el día a dí...
+DETALLE19|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
 FUENTE19|La Nacion
-NOTICIA20|¿Es feriado? Cuándo cae el día de los Reyes Magos en la Argentina 2027
-DETALLE20|La celebración religiosa e infantil tiene su fecha en los primeros días de enero; qué dice el calendario oficial de feriados al respecto
+NOTICIA20|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
+DETALLE20|Donald Trump dijo en la cena de la cumbre Escudo de las Américas que su Gobierno quiere “una Cuba libre”; el mandatario cubano, Miguel Díaz-Canel, insistió en que su país “jamás renunciará a su derecho a defenderse”
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
