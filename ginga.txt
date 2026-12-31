@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|22.9 C - Mayormente despejado - Viento 14 km/h NE
-ACTUALIZADO|2026-12-31 16:01:28
+CLIMA|23.1 C - Parcialmente nublado - Viento 14.2 km/h NE
+ACTUALIZADO|2026-12-31 16:20:18
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Georgina Barbarossa recordó su coqueteo con Omar Sharif y confesó su romance con Giuliano Gemma
-DETALLE1|La conductora de A la Barbarossa relató cómo conoció, en Marbella, al protagonista de Doctor Zhivago, cuando ella tenía apenas 20 años
+NOTICIA1|Dejan de cobrar el peaje en efectivo en varias rutas nacionales desde el 1 de enero de 2027:...
+DETALLE1|El Gobierno nacional elimina la opción de pago manual en los corredores viales bajo su jurisdicción; los automovilistas deben adaptar sus métodos de pago para transitar sin multas
 FUENTE1|La Nacion
-NOTICIA2|Horóscopo: ¿qué dice tu ascendente para hoy y el fin de semana del 31 de diciembre?
-DETALLE2|La Luna transita este fin de semana por Libra, cuya energía de encuentro y encantamiento puede nutrir los rituales de comienzo y los deseos para un nuevo año
+NOTICIA2|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE2|Al no haber mercados financieros hoy, se toman como referencia los cierres de ayer, último día hábil; la divisa oficial operó a $1655 para la venta, mientras que el blue lo hizo a $1715 para la misma operación
 FUENTE2|La Nacion
-NOTICIA3|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
-DETALLE3|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA3|Federico Pinedo renunció como sherpa en el G-20
+DETALLE3|El canciller Quirno le agradeció su tarea y su “valiosa experiencia”; había sido senador de Pro
 FUENTE3|La Nacion
-NOTICIA4|EN VIVO Año Nuevo en el mundo: Tailandia recibió el 2027
-DETALLE4|El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
-FUENTE4|Infobae Mundo
-NOTICIA5|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
-DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA4|Tenía 89 años: murió el ingeniero agrónomo que fue uno de los pioneros del mercado inmobilia...
+DETALLE4|Ingeniero agrónomo, productor agropecuario y criador de caballos criollos y ganado Hereford, fue un referente en la tasación de campos y formó a distintas generaciones de profesionales del sector
+FUENTE4|La Nacion
+NOTICIA5|Tenía 100 años: murió Haydée Carrique de Capelle, una mujer ligada a los orígenes de un camb...
+DETALLE5|Fue la esposa de Enrique Capelle, uno de los fundadores del Movimiento CREA; dedicó gran parte de su vida al sector y al trabajo con la comunidad rural del oeste bonaerense
 FUENTE5|La Nacion
-NOTICIA6|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
-DETALLE6|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
+NOTICIA6|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
+DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|Selección argentina de básquetbol: el sostén a Prigioni en el momento más duro e “ir por tod...
-DETALLE7|Lograda el acceso a la Copa del Mundo tras faltar en 2023, la CAB destaca mediante sus máximos dirigentes la continuidad del proceso
+NOTICIA7|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
+DETALLE7|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE7|La Nacion
-NOTICIA8|Más del 80% de los clubes de primera división cambiaron de director técnico en 2026
-DETALLE8|La histeria de un fútbol mal organizado también se filtra en este dato: 96 entrenadores recorrieron la máxima categoría en el año que se despide y apenas seis resistieron de punta a punta
+NOTICIA8|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
+DETALLE8|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
 FUENTE8|La Nacion
-NOTICIA9|La fiscal del caso Adorni quiere que lo indaguen por presunta evasión
-DETALLE9|Sostuvo que con su mujer, Bettina Angeletti, omitieron parte de sus bienes; el exjefe de Gabinete solicitó permiso para vender un departamento
+NOTICIA9|El mapa del megaoperativo de seguridad en Time Square para recibir el 2027: habrá drones y c...
+DETALLE9|Año Nuevo 2027 en Times Square: conoce las calles cerradas, los objetos prohibidos y el despliegue de drones y policías para garantizar la seguridad
 FUENTE9|La Nacion
-NOTICIA10|Tragedia en Buzios: dudas y consultas sobre la seguridad de las excursiones en lancha en Brasil
-DETALLE10|Luego de la muerte del arquero del Santos, su hijo, su madre y la niñera del menor, algunos operadores admiten más interés de los turistas por conocer las condiciones de navegación
+NOTICIA10|Alerta por la crecida del Río de la Plata en Año Nuevo: los efectos de El Niño empiezan a ba...
+DETALLE10|Durante la noche del miércoles, una sudestada provocó inundaciones en distintas localidades; el Servicio de Hidrografía Naval anticipó un nuevo ascenso del nivel del agua para la madrugada del viernes
 FUENTE10|La Nacion
-NOTICIA11|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE11|Al no haber mercados financieros hoy, se toman como referencia los cierres de ayer, último día hábil; la divisa oficial operó a $1655 para la venta, mientras que el blue lo hizo a $1715 para la misma operación
-FUENTE11|La Nacion
-NOTICIA12|Qué se sabe de los feriados 2027: las fechas ya confirmadas, a falta de una comunicación ofi...
-DETALLE12|Este es el calendario de feriados 2027; qué se sabe de los asuetos y fines de semana largos del año que viene; a continuación, todos los detalles
+NOTICIA11|EN VIVO Año Nuevo en el mundo: Tailandia recibió el 2027
+DETALLE11|El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
+FUENTE11|Infobae Mundo
+NOTICIA12|Georgina Barbarossa recordó su coqueteo con Omar Sharif y confesó su romance con Giuliano Gemma
+DETALLE12|La conductora de A la Barbarossa relató cómo conoció, en Marbella, al protagonista de Doctor Zhivago, cuando ella tenía apenas 20 años
 FUENTE12|La Nacion
-NOTICIA13|Joseph Pilates, creador del método de entrenamiento: “Los hábitos incorrectos en el día a dí...
-DETALLE13|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+NOTICIA13|Horóscopo: ¿qué dice tu ascendente para hoy y el fin de semana del 31 de diciembre?
+DETALLE13|La Luna transita este fin de semana por Libra, cuya energía de encuentro y encantamiento puede nutrir los rituales de comienzo y los deseos para un nuevo año
 FUENTE13|La Nacion
-NOTICIA14|La semilla que contribuye al mantenimiento de la masa muscular y se puede incorporar a prepa...
-DETALLE14|El nutricionista Diego Sívori visitó los estudios de LN+ para analizar el contenido calórico de los alimentos más consumidos cuando hace calor; “La sandía y el melón hidratan y brindan saciedad”, reveló
-FUENTE14|La Nacion
-NOTICIA15|Selección argentina: cuándo vuelve a jugar, cuáles son sus próximos partidos y qué se sabe d...
-DETALLE15|El equipo albiceleste comenzará el año con dos certezas: Lionel Scaloni seguirá siendo el entrenador y Lionel Messi ya no formará parte del plantel
+NOTICIA14|Dos hermanos rusos imaginaron el futuro y lo inspiraron a Tarkovski
+DETALLE14|Se editó en castellano Picnic extraterrestre, la novela de ciencia ficción de los hermanos Arkadi y Boris Strugatski.Inspiró la gran película Stalker, de Andrei Tarkovski.
+FUENTE14|Clarin
+NOTICIA15|Selección argentina de básquetbol: el sostén a Prigioni en el momento más duro e “ir por tod...
+DETALLE15|Lograda el acceso a la Copa del Mundo tras faltar en 2023, la CAB destaca mediante sus máximos dirigentes la continuidad del proceso
 FUENTE15|La Nacion
-NOTICIA16|Un meteorólogo detalló el pronóstico del tiempo para el brindis de fin de año
-DETALLE16|En diálogo con LN+, Marcelo Madelón detalló las condiciones meteorológicas para organizar el festejo al aire libre en Buenos Aires y otros puntos turísticos; anticipó temperaturas agradables
-FUENTE16|La Nacion
-NOTICIA17|Mirtha Legrand, Lionel Messi y Bad Bunny: los personajes que definieron el 2026 en la Argent...
-DETALLE17|Se dieron a conocer los términos y figuras más buscados de este año; quiénes son y por qué causaron sensación
-FUENTE17|La Nacion
-NOTICIA18|La simpática manera de Newell’s de presentar a Gonzalo Ríos como uno de sus refuerzos
-DETALLE18|El mediocampista ofensivo llega desde Independiente Rivadavia de Mendoza
+NOTICIA16|Lionel Messi no para ni a fin de año: se entrenó en Leones FC, el club familiar que juega en...
+DETALLE16|La Pulga aprovechó sus vacaciones en Funes para realizar trabajos físicos en las instalaciones de su club. La institución tiene a su hermano Matías como principal dirigente y se prepara para afrontar su segunda temporada en los torneos de la AFA.
+FUENTE16|Clarin
+NOTICIA17|Para el asombro: veinte cosas increíbles que no parecen ser verdaderas y realmente son verda...
+DETALLE17|¿Cuántas especies de microbios viven en un ombligo humano?. ¿Cuántas personas están viajando en avión en este momento en todo el mundo?.¿Qué país tiene solo 2 psiquiatras? ¿Cuántos litros de sangre usó como tinta Saddam Hussein para su copia personal del Corán?.
+FUENTE17|Clarin
+NOTICIA18|Más del 80% de los clubes de primera división cambiaron de director técnico en 2026
+DETALLE18|La histeria de un fútbol mal organizado también se filtra en este dato: 96 entrenadores recorrieron la máxima categoría en el año que se despide y apenas seis resistieron de punta a punta
 FUENTE18|La Nacion
-NOTICIA19|El Gobierno autorizó formalmente la compra del 70% de Metrogas por parte de Edenor por US$78...
-DETALLE19|La operación había sido anunciada en agosto, y obtuvo aval en la resolución 1177/2026 publicada hoy en el Boletín Oficial
+NOTICIA19|La fiscal del caso Adorni quiere que lo indaguen por presunta evasión
+DETALLE19|Sostuvo que con su mujer, Bettina Angeletti, omitieron parte de sus bienes; el exjefe de Gabinete solicitó permiso para vender un departamento
 FUENTE19|La Nacion
-NOTICIA20|Golpe a Newsom: Trump demanda a California por dictar leyes que ponen límites al ICE y prote...
-DETALLE20|Trump demanda a California por leyes que limitan las operaciones del ICE. El gobierno sostiene que las normas interfieren con la aplicación de la ley federal
+NOTICIA20|Tragedia en Buzios: dudas y consultas sobre la seguridad de las excursiones en lancha en Brasil
+DETALLE20|Luego de la muerte del arquero del Santos, su hijo, su madre y la niñera del menor, algunos operadores admiten más interés de los turistas por conocer las condiciones de navegación
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
