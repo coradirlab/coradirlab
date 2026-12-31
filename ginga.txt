@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
 CLIMA|18.8 C - Mayormente despejado - Viento 25.7 km/h SO
-ACTUALIZADO|2026-12-31 02:01:10
+ACTUALIZADO|2026-12-31 02:09:05
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
@@ -12,56 +12,56 @@ FUENTE2|La Nacion
 NOTICIA3|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
 DETALLE3|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
 FUENTE3|La Nacion
-NOTICIA4|La esposa del arquero de Santos habló tras el accidente fatal en Buzios: “No pude agarrar a ...
-DETALLE4|María Clara Coutinho reveló en un comunicado que los pasajeron fueron arrojados al agua y que apenas había un chaleco salvavidas en la embarcación
+NOTICIA4|Facundo Pereyra, gastroenterólogo, sobre cómo disfrutar de las fiestas y las comidas sin cul...
+DETALLE4|El especialista propuso flexibilizar la alimentación durante las celebraciones sin perder de vista los hábitos cotidianos; por qué destacó la importancia de comer despacio y moderar las cantidades
 FUENTE4|La Nacion
-NOTICIA5|Hasta $140 millones: endurecen las multas para quien encienda fuego dentro de los parques na...
-DETALLE5|Sucede en medio de la emergencia ígnea declarada en las áreas protegidas de la Patagonia, pero alcanza a los infractores en todo el país
+NOTICIA5|Pilar Sordo y su reflexión sobre el valor de la existencia: “La única manera de tener concie...
+DETALLE5|Los expertos también consideran que este comportamiento podría estar ligado a un trastorno
 FUENTE5|La Nacion
-NOTICIA6|Mariela Mociulsky, investigadora de mercado: “Las fiestas son casi una foto de la sociedad d...
-DETALLE6|Entre presupuestos ajustados, familias que se organizan en varias casas y brindis por videollamada, los rituales argentinos se transforman
+NOTICIA6|La esposa del arquero de Santos habló tras el accidente fatal en Buzios: “No pude agarrar a ...
+DETALLE6|María Clara Coutinho reveló en un comunicado que los pasajeron fueron arrojados al agua y que apenas había un chaleco salvavidas en la embarcación
 FUENTE6|La Nacion
-NOTICIA7|Las impactantes imágenes de la crecida del Río de la Plata: superó los tres metros y provocó...
-DETALLE7|El Servicio de Hidrografía Naval (SHN) emitió una serie de alertas; también afectó a sectores cercanos, como Quilmes y Avellaneda
+NOTICIA7|Hasta $140 millones: endurecen las multas para quien encienda fuego dentro de los parques na...
+DETALLE7|Sucede en medio de la emergencia ígnea declarada en las áreas protegidas de la Patagonia, pero alcanza a los infractores en todo el país
 FUENTE7|La Nacion
-NOTICIA8|"Le escribo a Santilli y ni me responde": la mano derecha de Axel Kicillof cruzó al Gobierno...
-DETALLE8|Carlos Bianco, ministro de Gobierno de Kicillof, calificó de "hechos desgraciados" los asesinatos cometidos por motochorros adolescentes en Isidro Casanova y Mar del Plata.Señaló a la Casa Rosada por recortes de fondos.También se refirió a un posible encuentro entre el gobernador de Buenos Aires y Cristina Kirchner.
-FUENTE8|Clarin
-NOTICIA9|Lula da Silva confirmó a los 41 ministros de su cuarto mandato presidencial en Brasil: uno p...
-DETALLE9|El presidente de Brasil terminó de armar su equipo de gobierno antes de la asunción del 5 de enero. Marca un récord, entre los 33 ministerios y las 8 estructuras con ese mismo rango.El rol de las mujeres, el reparto de juego con los partidos del "centrão" y las tres nuevas carteras, entre ellas una para las personas...
-FUENTE9|Clarin
-NOTICIA10|En la provincia del vino, apuesta a los beneficios de la leche de cabra para elaborar quesos...
-DETALLE10|Su padre es de Belgrano, se radicó en el interior del país y montó un desarrollo inmobiliario que dio lugar a la quesería
-FUENTE10|La Nacion
-NOTICIA11|Reelecciones indefinidas: ofensiva sin fin para funcionarios a perpetuidad
-DETALLE11|Lejos de pensar en resolver los urgentes problemas de los bonaerenses, diputados y senadores retomarán en febrero el debate para eternizarse en el poder
-FUENTE11|La Nacion
-NOTICIA12|El senador formoseño Francisco Paoltroni denunció a Gildo Insfrán por “crímenes de lesa huma...
-DETALLE12|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA8|Mariela Mociulsky, investigadora de mercado: “Las fiestas son casi una foto de la sociedad d...
+DETALLE8|Entre presupuestos ajustados, familias que se organizan en varias casas y brindis por videollamada, los rituales argentinos se transforman
+FUENTE8|La Nacion
+NOTICIA9|Las impactantes imágenes de la crecida del Río de la Plata: superó los tres metros y provocó...
+DETALLE9|El Servicio de Hidrografía Naval (SHN) emitió una serie de alertas; también afectó a sectores cercanos, como Quilmes y Avellaneda
+FUENTE9|La Nacion
+NOTICIA10|"Le escribo a Santilli y ni me responde": la mano derecha de Axel Kicillof cruzó al Gobierno...
+DETALLE10|Carlos Bianco, ministro de Gobierno de Kicillof, calificó de "hechos desgraciados" los asesinatos cometidos por motochorros adolescentes en Isidro Casanova y Mar del Plata.Señaló a la Casa Rosada por recortes de fondos.También se refirió a un posible encuentro entre el gobernador de Buenos Aires y Cristina Kirchner.
+FUENTE10|Clarin
+NOTICIA11|Lula da Silva confirmó a los 41 ministros de su cuarto mandato presidencial en Brasil: uno p...
+DETALLE11|El presidente de Brasil terminó de armar su equipo de gobierno antes de la asunción del 5 de enero. Marca un récord, entre los 33 ministerios y las 8 estructuras con ese mismo rango.El rol de las mujeres, el reparto de juego con los partidos del "centrão" y las tres nuevas carteras, entre ellas una para las personas...
+FUENTE11|Clarin
+NOTICIA12|En la provincia del vino, apuesta a los beneficios de la leche de cabra para elaborar quesos...
+DETALLE12|Su padre es de Belgrano, se radicó en el interior del país y montó un desarrollo inmobiliario que dio lugar a la quesería
 FUENTE12|La Nacion
-NOTICIA13|A propósito de un pensamiento de Emmanuel Carrère
-DETALLE13|“Lo contrario de la verdad no es la mentira sino la certeza”
+NOTICIA13|Reelecciones indefinidas: ofensiva sin fin para funcionarios a perpetuidad
+DETALLE13|Lejos de pensar en resolver los urgentes problemas de los bonaerenses, diputados y senadores retomarán en febrero el debate para eternizarse en el poder
 FUENTE13|La Nacion
-NOTICIA14|Cartas de lectores. Todos juntos, Año Nuevo, dictadura
-DETALLE14|
+NOTICIA14|El senador formoseño Francisco Paoltroni denunció a Gildo Insfrán por “crímenes de lesa huma...
+DETALLE14|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE14|La Nacion
-NOTICIA15|Cuba: la alternativa a la intervención es perpetuar la dictadura
-DETALLE15|El derecho internacional debe ser el primer camino, pero la inacción internacional también tiene consecuencias políticas y humanitarias, y sus costos recaen fundamentalmente sobre quienes viven bajo un régimen opresivo
+NOTICIA15|A propósito de un pensamiento de Emmanuel Carrère
+DETALLE15|“Lo contrario de la verdad no es la mentira sino la certeza”
 FUENTE15|La Nacion
-NOTICIA16|Chile y la contaminación del río Mapocho: una advertencia a la explotación minera argentina
+NOTICIA16|Cartas de lectores. Todos juntos, Año Nuevo, dictadura
 DETALLE16|
 FUENTE16|La Nacion
-NOTICIA17|Trastornos alimentarios
-DETALLE17|
+NOTICIA17|Cuba: la alternativa a la intervención es perpetuar la dictadura
+DETALLE17|El derecho internacional debe ser el primer camino, pero la inacción internacional también tiene consecuencias políticas y humanitarias, y sus costos recaen fundamentalmente sobre quienes viven bajo un régimen opresivo
 FUENTE17|La Nacion
-NOTICIA18|Cuba
+NOTICIA18|Chile y la contaminación del río Mapocho: una advertencia a la explotación minera argentina
 DETALLE18|
 FUENTE18|La Nacion
-NOTICIA19|Jessica Trosman, la elegida por Tini y Rodrigo de Paul para diseñar el altar de su boda: “Co...
-DETALLE19|La diseñadora y artista cuenta cómo fue el camino que empezó en la calle Warnes y llegó hasta las trenzas hiladas del casamiento más comentado de 2026
+NOTICIA19|Trastornos alimentarios
+DETALLE19|
 FUENTE19|La Nacion
-NOTICIA20|“Innovación y creatividad argentina, más cerca del mundo”
+NOTICIA20|Cuba
 DETALLE20|
-FUENTE20|Clarin
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
