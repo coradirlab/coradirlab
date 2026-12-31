@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|18.8 C - Nublado - Viento 22.5 km/h SO
-ACTUALIZADO|2026-12-31 08:01:18
+CLIMA|19.1 C - Parcialmente nublado - Viento 22.7 km/h SO
+ACTUALIZADO|2026-12-31 08:24:25
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|EN VIVO Año Nuevo en el mundo: el show de luces en la capital de Nueva Zelanda
-DETALLE1|El planeta cambia el calendario y celebra la fecha con fuegos artificiales, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
-FUENTE1|Infobae Mundo
-NOTICIA2|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
-DETALLE2|Donald Trump dijo en la cena de la cumbre Escudo de las Américas que su Gobierno quiere “una Cuba libre”; el mandatario cubano, Miguel Díaz-Canel, insistió en que su país “jamás renunciará a su derecho a defenderse”
+NOTICIA1|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
+DETALLE1|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
+FUENTE1|La Nacion
+NOTICIA2|US$30.011 millones: pese a un diciembre histórico para la exportación, las cerealeras cerrar...
+DETALLE2|Según Ciara-CEC, diciembre marcó el segundo registro más importante de la historia para ese mes, con US$2879 millones, un 183% más que en igual período de 2025
 FUENTE2|La Nacion
-NOTICIA3|Hay alerta amarilla por tormentas y vientos fuertes para este jueves 31 de diciembre: las pr...
-DETALLE3|El Servicio Meteorológico advirtió por condiciones adversas en distintas regiones; en la Ciudad, la máxima será de 27°C
-FUENTE3|La Nacion
-NOTICIA4|Rusia y Ucrania realizaron un segundo canje de 350 prisioneros de guerra de cada bando
-DETALLE4|La operación se realizó este jueves en el paso de Novaya Guta, en la región bielorrusa de Gómel, durante una tregua de Año Nuevo negociada con mediación de Estados Unidos
-FUENTE4|Infobae Mundo
-NOTICIA5|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
-DETALLE5|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
+NOTICIA3|EN VIVO Año Nuevo en el mundo: el show de fuegos artificiales y luces en la capital de Nueva...
+DETALLE3|El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
+FUENTE3|Infobae Mundo
+NOTICIA4|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
+DETALLE4|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+FUENTE4|La Nacion
+NOTICIA5|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
+DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE5|La Nacion
-NOTICIA6|La reforma de una antigua casa derivó en un diseño en L, con el jardín y la pileta al frente
-DETALLE6|Un matrimonio de arquitectos la puso en valor preservando gran parte del edificio existente, al que le sumaron un particular sistema de cerramiento
+NOTICIA6|Facundo Pereyra, gastroenterólogo, sobre cómo disfrutar de las fiestas y las comidas sin cul...
+DETALLE6|El especialista propuso flexibilizar la alimentación durante las celebraciones sin perder de vista los hábitos cotidianos; por qué destacó la importancia de comer despacio y moderar las cantidades
 FUENTE6|La Nacion
-NOTICIA7|Las impactantes imágenes de la crecida del Río de la Plata: superó los tres metros y provocó...
-DETALLE7|El Servicio de Hidrografía Naval emitió una serie de alertas; también afectó a sectores cercanos, como Quilmes y Avellaneda
+NOTICIA7|Mario Alonso Puig, médico, revela la importancia de expresar las emociones: “Aguantarse, enf...
+DETALLE7|El cirujano y conferencista español reflexionó, en diálogo con LA NACION, sobre el bienestar, el amor y la importancia de aceptar las propias heridas
 FUENTE7|La Nacion
-NOTICIA8|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
-DETALLE8|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA8|Año Nuevo: ocho claves para organizar la cena, ahorrar tiempo y evitar imprevistos
+DETALLE8|Desde las compras hasta una alternativa por si llueve, anticipar algunas decisiones permite llegar al festejo con menos tareas pendientes; cómo distribuir el trabajo y preparar la mesa sin corridas
 FUENTE8|La Nacion
-NOTICIA9|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
-DETALLE9|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA9|Conrado Estol, neurólogo, alerta sobre la falta de descanso: “Si alguien se duerme en menos ...
+DETALLE9|El neurólogo subrayó la importancia de tener una conducta adecuada a la hora de dormir para poder descansar y rendir mejor al día siguiente
 FUENTE9|La Nacion
-NOTICIA10|Movilidad de cadera: qué es el groundwork y cómo ayuda a recuperar el movimiento
-DETALLE10|Es recomendable entrenar en el suelo para aliviar tensiones que se producen de pie en esta articulación
+NOTICIA10|Pilar Sordo y su reflexión sobre el valor de la existencia: “La única manera de tener concie...
+DETALLE10|La psicóloga y escritora chilena habló en detalle sobre la finitud y el diálogo interno como base de la salud mental
 FUENTE10|La Nacion
-NOTICIA11|Hábitos saludables: 10 expertos comparten sus principales enseñanzas de 2026
-DETALLE11|De la psicología a la nutrición, pasando por la longevidad, la medicina y la neurociencia: las voces de referentes que inspiran una vida más sana
+NOTICIA11|Año Nuevo: se viene un frente frío que llegará acompañado de una sudestada, tormentas matuti...
+DETALLE11|El cambio de tiempo también favorecerá una crecida del Río de la Plata y precipitaciones intensas en el Litoral; cómo evolucionarán las condiciones para la cena y el brindis del 31
 FUENTE11|La Nacion
-NOTICIA12|Las 12 uvas de Año Nuevo: de dónde viene la tradición y cómo se hace bien
-DETALLE12|La costumbre nació en España a fines del siglo XIX y consiste en comer una uva por campanada; la historia detrás del ritual y los cuidados con los chicos
+NOTICIA12|Una frase de El Principito para repensar el amor propio y cómo manejamos las emociones en nu...
+DETALLE12|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE12|La Nacion
-NOTICIA13|Una frase de El Principito para repensar el amor propio y cómo manejamos las emociones en nu...
-DETALLE13|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA13|Joseph Pilates, creador del método de entrenamiento: “Los hábitos incorrectos en el día a dí...
+DETALLE13|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
 FUENTE13|La Nacion
-NOTICIA14|Efemérides del 31 de diciembre: ¿qué pasó un día como hoy?
-DETALLE14|La jornada incluye el último día del año 2026, entre otros aniversarios y eventos asociados a la fecha
+NOTICIA14|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
+DETALLE14|Donald Trump dijo en la cena de la cumbre Escudo de las Américas que su Gobierno quiere “una Cuba libre”; el mandatario cubano, Miguel Díaz-Canel, insistió en que su país “jamás renunciará a su derecho a defenderse”
 FUENTE14|La Nacion
-NOTICIA15|A horas del Año Nuevo, Irán eleva la tensión con Estados Unidos e Israel: “Tenemos las armas...
-DETALLE15|El canciller iraní Abbas Araghchi respondió así a los reportes de que Donald Trump analiza una nueva ronda de bombardeos. Mientras, el gobierno del primer ministro israelí Gadi Eisenkot elevó la alerta de sus fuerzas de seguridad
-FUENTE15|Infobae Mundo
-NOTICIA16|Año Nuevo: se viene un frente frío que llegará acompañado de una sudestada, tormentas matuti...
-DETALLE16|El cambio de tiempo también favorecerá una crecida del Río de la Plata y precipitaciones intensas en el Litoral; cómo evolucionarán las condiciones para la cena y el brindis del 31
+NOTICIA15|Qué se sabe de la muerte de Facundo Herrera en San Fernando: encontraron el cuerpo del joven...
+DETALLE15|Fuentes judiciales confirmaron a LA NACION el hallazgo; el joven, de 22 años, había caído al agua en el Río Luján en el marco de un festejo con compañeros de trabajo y era buscado desde el lunes
+FUENTE15|La Nacion
+NOTICIA16|Las impactantes imágenes de la crecida del Río de la Plata: superó los tres metros y provocó...
+DETALLE16|El Servicio de Hidrografía Naval emitió una serie de alertas; también afectó a sectores cercanos, como Quilmes y Avellaneda
 FUENTE16|La Nacion
-NOTICIA17|Mario Alonso Puig, médico, revela la importancia de expresar las emociones: “Aguantarse, enf...
-DETALLE17|El cirujano y conferencista español reflexionó, en diálogo con LA NACION, sobre el bienestar, el amor y la importancia de aceptar las propias heridas
+NOTICIA17|Hay alerta amarilla por tormentas y vientos fuertes para este jueves 31 de diciembre: las pr...
+DETALLE17|El Servicio Meteorológico advirtió por condiciones adversas en distintas regiones; en la Ciudad, la máxima será de 27°C
 FUENTE17|La Nacion
-NOTICIA18|Año Nuevo: ocho claves para organizar la cena, ahorrar tiempo y evitar imprevistos
-DETALLE18|Desde las compras hasta una alternativa por si llueve, anticipar algunas decisiones permite llegar al festejo con menos tareas pendientes; cómo distribuir el trabajo y preparar la mesa sin corridas
-FUENTE18|La Nacion
-NOTICIA19|Conrado Estol, neurólogo, alerta sobre la falta de descanso: “Si alguien se duerme en menos ...
-DETALLE19|El neurólogo subrayó la importancia de tener una conducta adecuada a la hora de dormir para poder descansar y rendir mejor al día siguiente
+NOTICIA18|Rusia y Ucrania realizaron un segundo canje de 350 prisioneros de guerra de cada bando
+DETALLE18|La operación se realizó este jueves en el paso de Novaya Guta, en la región bielorrusa de Gómel, durante una tregua de Año Nuevo negociada con mediación de Estados Unidos
+FUENTE18|Infobae Mundo
+NOTICIA19|La reforma de una antigua casa derivó en un diseño en L, con el jardín y la pileta al frente
+DETALLE19|Un matrimonio de arquitectos la puso en valor preservando gran parte del edificio existente, al que le sumaron un particular sistema de cerramiento
 FUENTE19|La Nacion
-NOTICIA20|Pilar Sordo y su reflexión sobre el valor de la existencia: “La única manera de tener concie...
-DETALLE20|La psicóloga y escritora chilena habló en detalle sobre la finitud y el diálogo interno como base de la salud mental
+NOTICIA20|Movilidad de cadera: qué es el groundwork y cómo ayuda a recuperar el movimiento
+DETALLE20|Es recomendable entrenar en el suelo para aliviar tensiones que se producen de pie en esta articulación
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
