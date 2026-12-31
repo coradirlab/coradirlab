@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|21 C - Despejado - Viento 20.3 km/h SO
-ACTUALIZADO|2026-12-31 10:01:15
+CLIMA|21.7 C - Mayormente despejado - Viento 19.1 km/h S
+ACTUALIZADO|2026-12-31 10:52:39
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Facundo Pereyra, gastroenterólogo, sobre cómo disfrutar de las fiestas y las comidas sin cul...
-DETALLE1|El especialista propuso flexibilizar la alimentación durante las celebraciones sin perder de vista los hábitos cotidianos; por qué destacó la importancia de comer despacio y moderar las cantidades
+NOTICIA1|Año Nuevo en la costa: El Niño marca el inicio de la temporada y en Pinamar esperan que se c...
+DETALLE1|Cientos de visitantes ya pasean por el balneario; las reservas para la primera quincena de enero aún son tímidas; entre el optimismo y la incertidumbre
 FUENTE1|La Nacion
-NOTICIA2|Mario Alonso Puig, médico, revela la importancia de expresar las emociones: “Aguantarse, enf...
-DETALLE2|El cirujano y conferencista español reflexionó, en diálogo con LA NACION, sobre el bienestar, el amor y la importancia de aceptar las propias heridas
+NOTICIA2|Oferta millonaria a Diego Simeone desde Arabia Saudita: Al-Hilal podría sacarlo de Madrid po...
+DETALLE2|Al-Hilal, de Arabia Saudita, estaría dispuesto a pagarle 50 millones de euros anuales durante cuatro temporadas
 FUENTE2|La Nacion
-NOTICIA3|Año Nuevo: ocho claves para organizar la cena, ahorrar tiempo y evitar imprevistos
-DETALLE3|Desde las compras hasta una alternativa por si llueve, anticipar algunas decisiones permite llegar al festejo con menos tareas pendientes; cómo distribuir el trabajo y preparar la mesa sin corridas
+NOTICIA3|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
+DETALLE3|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
 FUENTE3|La Nacion
-NOTICIA4|Conrado Estol, neurólogo, alerta sobre la falta de descanso: “Si alguien se duerme en menos ...
-DETALLE4|El neurólogo subrayó la importancia de tener una conducta adecuada a la hora de dormir para poder descansar y rendir mejor al día siguiente
+NOTICIA4|Aerolíneas Argentinas volvió a registrar pérdidas en el tercer trimestre del año por la suba...
+DETALLE4|La compañía acumuló un resultado económico negativo de $70.794 millones entre enero y septiembre; pese al incremento de los costos, destacó que no necesitó recurrir a fondos del Tesoro
 FUENTE4|La Nacion
-NOTICIA5|Pilar Sordo y su reflexión sobre el valor de la existencia: “La única manera de tener concie...
-DETALLE5|La psicóloga y escritora chilena habló en detalle sobre la finitud y el diálogo interno como base de la salud mental
+NOTICIA5|United Cup 2027: cómo forma la Argentina y el cronograma de partidos
+DETALLE5|El certamen por equipos que abre la competencia de la temporada oficial sirve como antesala y preparación del primer Grand Slam de la temporada
 FUENTE5|La Nacion
-NOTICIA6|Año Nuevo: se viene un frente frío que llegará acompañado de una sudestada, tormentas matuti...
-DETALLE6|El cambio de tiempo también favorecerá una crecida del Río de la Plata y precipitaciones intensas en el Litoral; cómo evolucionarán las condiciones para la cena y el brindis del 31
-FUENTE6|La Nacion
-NOTICIA7|Una frase de El Principito para repensar el amor propio y cómo manejamos las emociones en nu...
-DETALLE7|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA6|EN VIVO Año Nuevo en el mundo: el imponente show de fuegos artificiales en la bahía de Sídne...
+DETALLE6|El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
+FUENTE6|Infobae Mundo
+NOTICIA7|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
+DETALLE7|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE7|La Nacion
-NOTICIA8|Joseph Pilates, creador del método de entrenamiento: “Los hábitos incorrectos en el día a dí...
-DETALLE8|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+NOTICIA8|El intendente de Posadas desafía al gobernador Passalacqua: “Misiones necesita cambiar su ru...
+DETALLE8|Leonardo Stelatto encamina su candidatura para disputar el máximo sillón provincial; habla de un “gran acuerdo” para enfrentar los “problemas que esperan soluciones”
 FUENTE8|La Nacion
-NOTICIA9|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
-DETALLE9|Donald Trump dijo en la cena de la cumbre Escudo de las Américas que su Gobierno quiere “una Cuba libre”; el mandatario cubano, Miguel Díaz-Canel, insistió en que su país “jamás renunciará a su derecho a defenderse”
+NOTICIA9|La ruta que recorre el Pacífico desde California y figura en “los imperdibles” de National G...
+DETALLE9|Recorre la Pacific Coast Highway, elegida por National Geographic entre los mejores destinos de 2027, y descubre sus pueblos artísticos y paradas clave.
 FUENTE9|La Nacion
-NOTICIA10|Qué se sabe de la muerte de Facundo Herrera en San Fernando: encontraron el cuerpo del joven...
-DETALLE10|Fuentes judiciales confirmaron a LA NACION el hallazgo; el joven, de 22 años, había caído al agua en el Río Luján en el marco de un festejo con compañeros de trabajo y era buscado desde el lunes
+NOTICIA10|Por el trágico vuelco: salidas de Buquebus demoradas, quejas y turistas que decidieron irse ...
+DETALLE10|Hay problemas con los servicios de la empresa tras la muerte de un trabajador durante una maniobra en Colonia pasado el mediodía del miércoles; confusión y ansiedad a ambos lados del río
 FUENTE10|La Nacion
-NOTICIA11|EN VIVO Año Nuevo en el mundo: el show de fuegos artificiales y luces en la bahía de Sídney
-DETALLE11|El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
-FUENTE11|Infobae Mundo
-NOTICIA12|Leandro Paredes el “Rey de América” 2026: ganó el tradicional premio del diario El País de U...
-DETALLE12|El futbolista de 32 años fue la figura del equipo xeneize en la obtención de tres títulos; el Flaco López y Messi también fueron destacados
+NOTICIA11|Milei habló con el nuevo primer ministro de Israel tras la salida de Netanyahu
+DETALLE11|Ambos mantuvieron una conversación y tocaron temas como la lucha contra el terrorismo, antisemitismo y la soberanía de las Islas Malvinas
+FUENTE11|La Nacion
+NOTICIA12|Aranceles de Trump al cobre: cómo afectan a la Argentina
+DETALLE12|Estados Unidos gravará el cobre refinado; la medida podría encarecer los productos que usan el metal, aunque todavía es incierto cuánto de esa suba llegaría a los productores
 FUENTE12|La Nacion
-NOTICIA13|Donald Trump impuso un arancel de 15% a las importaciones de cobre
-DETALLE13|La medida del presidente estadounidense regirá desde el 1 de enero de 2027; el recurso natural es un componente esencial de productos electrónicos; se duplicará hasta el 30% en enero de 2028
+NOTICIA13|Condenaron a una docente por abusar de una nena de 3 años en un jardín maternal de Salta
+DETALLE13|La agresora sexual, de 48 años, recibió una pena de tres años de prisión de ejecución condicional por abuso sexual simple agravado por su condición de encargada de la educación
 FUENTE13|La Nacion
-NOTICIA14|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE14|Al no haber mercados financieros hoy, se toman como referencia los cierres de ayer, último día hábil; la divisa oficial operó a $1655 para la venta, mientras que el blue lo hizo a $1715 para la misma operación
+NOTICIA14|El cruce entre Wanda Nara y Mauro Icardi en las redes que dio de qué hablar: “Ojalá la vedet...
+DETALLE14|La conductora insinuó que el futbolista le sería infiel a María Eugenia Suárez y advirtió que en el mundo del espectáculo ya se sabe quién es la mujer con la que tendría un affaire
 FUENTE14|La Nacion
-NOTICIA15|Vicente “Chino” Fernández, a los 80 años: “El 99% de los jugadores somos locos por el golf”
-DETALLE15|El histórico jugador correntino celebró sus 80 años y repasó su carrera, desde sus experiencias con De Vicenzo hasta su consagración en St. Andrews, sin olvidar Malvinas, la discriminación y su vigencia en la enseñanza
+NOTICIA15|Fue criado en el country donde vive Messi y se escondió en un camping del País Vasco, pero v...
+DETALLE15|Se trata de Joaquín Ruiz, apodado Chirola; está sindicado como un engranaje clave en la banda narco conocida como Los Menores
 FUENTE15|La Nacion
-NOTICIA16|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
-DETALLE16|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA16|“New Year’s Eve 2026”: así es el doodle de Google que celebra la llegada del 2027
+DETALLE16|El buscador modificó su logo tradicional con una animación festiva de globos dorados; la plataforma invita a los usuarios a activar fuegos artificiales virtuales desde la pantalla principal
 FUENTE16|La Nacion
-NOTICIA17|Gonzalo Escudero, la joya de Racing: “Te agarra desprevenido que todo llegue tan rápido”
-DETALLE17|El marcador central pasó de la reserva campeona a ganarse la titularidad en uno de los momentos más delicado de la Academia
+NOTICIA17|El Gobierno cierra su mejor año en el Congreso; bajó la morosidad bancaria de las familias e...
+DETALLE17|Además, endurecen las multas para quien encienda fuego dentro de los parques nacionales; la ONU informó que más de 4400 migrantes murieron o desaparecieron en el mar este año; Lorenzo Musetti se quedó con el Six Kings Slam. Estas son las noticias de la mañana del jueves 31 de diciembre de 2026
 FUENTE17|La Nacion
-NOTICIA18|Muchas turbulencias y pocas alegrías: la crónica de otro año negro para San Lorenzo
-DETALLE18|Empezó con un gobierno transitorio tras la salida de Marcelo Moretti de la presidencia a fines de 2025, tuvo elecciones en mayo de 2026 y quien resultó ganador, Marcelo Culotta, atravesó más problemas que momentos positivos
+NOTICIA18|Cuándo es el Año Nuevo Chino 2027: el animal y su significado
+DETALLE18|El próximo 6 de febrero comenzará un nuevo ciclo en el calendario lunisolar; las características del animal que protagonizará el ciclo
 FUENTE18|La Nacion
-NOTICIA19|Efemérides del 31 de diciembre: ¿qué pasó un día como hoy?
-DETALLE19|La jornada incluye el último día del año 2026, entre otros aniversarios y eventos asociados a la fecha
+NOTICIA19|¿Es feriado? Cuándo cae el día de los Reyes Magos en la Argentina 2027
+DETALLE19|La celebración religiosa e infantil tiene su fecha en los primeros días de enero; qué dice el calendario oficial de feriados al respecto
 FUENTE19|La Nacion
-NOTICIA20|Las 95 mejores frases y saludos para desear un Feliz Año Nuevo 2027 por WhatsApp
-DETALLE20|Gracias al avance tecnológico, es posible saludar a seres queridos de manera instantánea a través de aplicaciones como WhatsApp
+NOTICIA20|Fin de semana extralargo: cuándo son los feriados de Carnaval 2027 en la Argentina
+DETALLE20|La celebración genera un fin de semana extendido de cuatro días; cuál es la fecha exacta y cuál es el motivo por el que puede cambiar de mes
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
