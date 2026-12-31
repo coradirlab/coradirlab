@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|21.6 C - Nublado - Viento 14.8 km/h E
-ACTUALIZADO|2026-12-31 13:01:13
+CLIMA|21.6 C - Nublado - Viento 14.9 km/h E
+ACTUALIZADO|2026-12-31 13:19:57
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|EN VIVO Año Nuevo en el mundo: Taiwán, Hong Kong y China se preparan para recibir el 2027
-DETALLE1|El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
-FUENTE1|Infobae Mundo
-NOTICIA2|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
-DETALLE2|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA1|Victoria Villarruel aprovechó su mensaje de Año Nuevo para apuntar contra Milei
+DETALLE1|La vicepresidenta mencionó que recorrió varias provincias e hizo énfasis en los “desafíos” que afronta el país
+FUENTE1|La Nacion
+NOTICIA2|La innovadora tecnología con la que el Garrahan logró operar a una niña de 10 años con un tu...
+DETALLE2|Jorge Tartaglione, médico cardiólogo, relató en LN+ la intervención quirúrgica de la menor en una zona crítica; los especialistas utilizaron una técnica endonasal asistida por un sistema de geolocalización de alta precisión
 FUENTE2|La Nacion
-NOTICIA3|La velada amenaza de Xi Jinping a Taiwán en su mensaje de Año Nuevo
-DETALLE3|El líder chino convocó a “los hijos e hijas de la nación china” a respaldar el proyecto de Beijing sobre la isla autogobernada que reclama como propia
-FUENTE3|Infobae Mundo
-NOTICIA4|Murió Peter Walker, el primer hombre Marlboro
-DETALLE4|El modelo y actor estadounidense murió el 12 de diciembre, pero recién este miércoles se confirmó oficialmente la noticia; tenía 99 años
+NOTICIA3|Facundo Pereyra, gastroenterólogo, sobre cómo disfrutar de las fiestas y las comidas sin cul...
+DETALLE3|El especialista propuso flexibilizar la alimentación durante las celebraciones sin perder de vista los hábitos cotidianos; por qué destacó la importancia de comer despacio y moderar las cantidades
+FUENTE3|La Nacion
+NOTICIA4|Mario Alonso Puig, médico, revela la importancia de expresar las emociones: “Aguantarse, enf...
+DETALLE4|El cirujano y conferencista español reflexionó, en diálogo con LA NACION, sobre el bienestar, el amor y la importancia de aceptar las propias heridas
 FUENTE4|La Nacion
-NOTICIA5|Victoria Villarruel aprovechó su mensaje de Año Nuevo para apuntar contra Milei
-DETALLE5|La vicepresidenta mencionó que recorrió varias provincias e hizo énfasis en los “desafíos” que afronta el país
+NOTICIA5|Año Nuevo: ocho claves para organizar la cena, ahorrar tiempo y evitar imprevistos
+DETALLE5|Desde las compras hasta una alternativa por si llueve, anticipar algunas decisiones permite llegar al festejo con menos tareas pendientes; cómo distribuir el trabajo y preparar la mesa sin corridas
 FUENTE5|La Nacion
-NOTICIA6|¿Es feriado hoy, jueves 31 de diciembre, en la Argentina?
-DETALLE6|La inquietud ronda en la mayoría de los ciudadanos; qué dice el decreto publicado en el Boletín Oficial
-FUENTE6|La Nacion
-NOTICIA7|Franco Colapinto hizo un balance de su temporada en la Fórmula 1: el error que más le dolió ...
-DETALLE7|El piloto argentino repasó su año con Alpine en una entrevista exclusiva con Motorsport
+NOTICIA6|EN VIVO Año Nuevo en el mundo: Taiwán, Hong Kong y China reciben el 2027
+DETALLE6|El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
+FUENTE6|Infobae Mundo
+NOTICIA7|Conrado Estol, neurólogo, alerta sobre la falta de descanso: “Si alguien se duerme en menos ...
+DETALLE7|El neurólogo subrayó la importancia de tener una conducta adecuada a la hora de dormir para poder descansar y rendir mejor al día siguiente
 FUENTE7|La Nacion
-NOTICIA8|“Nuestro cliente no tiene rentabilidad”: la maquinaria agrícola cierra un año dispar y con u...
-DETALLE8|El mercado de cosechadoras mostró una evolución favorable, mientras que los segmentos de tractores y pulverizadoras enfrentaron mayores dificultades; el sector reclama mejores condiciones de financiamiento para impulsar las inversiones
+NOTICIA8|Pilar Sordo y su reflexión sobre el valor de la existencia: “La única manera de tener concie...
+DETALLE8|La psicóloga y escritora chilena habló en detalle sobre la finitud y el diálogo interno como base de la salud mental
 FUENTE8|La Nacion
-NOTICIA9|Santos prepara el último adiós a Diógenes Vinicius: una despedida familiar y un gesto con su...
-DETALLE9|El arquero de 25 años será velado junto a su bebé y su madre, también víctimas del accidente en Búzios; la institución busca acompañar económicamente a su viuda
+NOTICIA9|Año Nuevo: se viene un frente frío que llegará acompañado de una sudestada, tormentas matuti...
+DETALLE9|El cambio de tiempo también favorecerá una crecida del Río de la Plata y precipitaciones intensas en el Litoral; cómo evolucionarán las condiciones para la cena y el brindis del 31
 FUENTE9|La Nacion
-NOTICIA10|Alina Fernández, hija de Fidel Castro exiliada en Florida: “El gobierno cubano necesita ser ...
-DETALLE10|Alina Fernández, hija de Fidel Castro y exiliada en Florida, advirtió que el régimen cubano no dejará el poder voluntariamente y pidió no subestimarlo
+NOTICIA10|Una frase de El Principito para repensar el amor propio y cómo manejamos las emociones en nu...
+DETALLE10|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE10|La Nacion
-NOTICIA11|Movilidad de cadera: qué es el groundwork y cómo ayuda a recuperar el movimiento
-DETALLE11|Es recomendable entrenar en el suelo para aliviar tensiones que se producen de pie en esta articulación
+NOTICIA11|Joseph Pilates, creador del método de entrenamiento: “Los hábitos incorrectos en el día a dí...
+DETALLE11|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
 FUENTE11|La Nacion
-NOTICIA12|Woody Allen habló sobre el supuesto casamiento con Soon-Yi Previn y se definió como una pers...
-DETALLE12|El cineasta de 91 años sorprendió al hablar de sus propios rasgos de personalidad y de sus sentimientos “antisociales”
+NOTICIA12|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
+DETALLE12|Donald Trump dijo en la cena de la cumbre Escudo de las Américas que su Gobierno quiere “una Cuba libre”; el mandatario cubano, Miguel Díaz-Canel, insistió en que su país “jamás renunciará a su derecho a defenderse”
 FUENTE12|La Nacion
-NOTICIA13|Sobrevivió cuatro días bajo la nieve: rescataron a un conductor atrapado por una avalancha e...
-DETALLE13|Fayaz Ahmad Tantray fue localizado en Minimarg, en la zona administrada por India, y trasladado en helicóptero a un centro médico, donde agradeció la intervención de las autoridades
-FUENTE13|Infobae Mundo
-NOTICIA14|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
-DETALLE14|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
+NOTICIA13|Qué se sabe de la muerte de Facundo Herrera en San Fernando: encontraron el cuerpo del joven...
+DETALLE13|Fuentes judiciales confirmaron a LA NACION el hallazgo; el joven, de 22 años, había caído al agua en el Río Luján en el marco de un festejo con compañeros de trabajo y era buscado desde el lunes
+FUENTE13|La Nacion
+NOTICIA14|Netflix en enero: un atraco con Robert Pattinson, los secretos de Rupert Murdoch y el regres...
+DETALLE14|Un repaso por los estrenos más importantes que llegarán a la plataforma durante las primeras semanas de 2027
 FUENTE14|La Nacion
-NOTICIA15|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
-DETALLE15|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA15|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
+DETALLE15|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
 FUENTE15|La Nacion
-NOTICIA16|Feriados 2027 para imprimir: cómo conseguir el calendario y por qué es una tradición
-DETALLE16|La opción en papel permite visualizar mejor los períodos de descanso del año y anotar los eventos relevantes de cada mes
+NOTICIA16|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
+DETALLE16|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE16|La Nacion
-NOTICIA17|Una poderosa tormenta azota California: inundaciones, evacuaciones y festejos de Año Nuevo c...
-DETALLE17|Las intensas lluvias causaron en el norte del estado y ahora amenazan al sur; postergaron el tradicional Desfile de las Rosas y advirtieron que Malibú “podría quedar como una isla”
+NOTICIA17|Jesús, 111 años: “Tomo tres vinos a las 11 y como siempre a las 2 de la tarde; he sido funci...
+DETALLE17|El adulto mayor ostenta el título de hombre más longevo de España; su rutina metódica y su afición por la lectura definen una existencia marcada por la sencillez
 FUENTE17|La Nacion
-NOTICIA18|Los vuelos que despegarán en 2027 y aterrizarán en 2026
-DETALLE18|Son al menos 37; muchos de ellos conectan China o Japón con Estados Unidos o las islas del Pacífico
+NOTICIA18|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
+DETALLE18|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE18|La Nacion
-NOTICIA19|Así es el ritual del billete en el zapato que se hace en Año Nuevo para atraer dinero en 2027
-DETALLE19|La cábala se prepara antes de la medianoche del 31 de diciembre y pide un billete de cualquier valor; en qué zapato se pone, qué simboliza y qué se hace luego
-FUENTE19|La Nacion
-NOTICIA20|En fotos: la reina Máxima despide el año en Punta del Este, con look de verano y un almuerzo...
-DETALLE20|Tras celebrar la Navidad en la Patagonia, la monarca de los Países Bajos disfruta de unos días de descanso en la costa uruguaya junto a su familia
+NOTICIA19|La velada amenaza de Xi Jinping a Taiwán en su mensaje de Año Nuevo
+DETALLE19|El líder chino convocó a “los hijos e hijas de la nación china” a respaldar el proyecto de Beijing sobre la isla autogobernada que reclama como propia
+FUENTE19|Infobae Mundo
+NOTICIA20|Murió Peter Walker, el primer hombre Marlboro
+DETALLE20|El modelo y actor estadounidense murió el 12 de diciembre, pero recién este miércoles se confirmó oficialmente la noticia; tenía 99 años
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
