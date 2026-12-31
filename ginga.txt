@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|21.9 C - Nublado - Viento 17 km/h NE
-ACTUALIZADO|2026-12-31 15:29:57
+CLIMA|22.9 C - Mayormente despejado - Viento 14 km/h NE
+ACTUALIZADO|2026-12-31 16:01:28
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Más del 80% de los clubes de primera división cambiaron de director técnico en 2026
-DETALLE1|La histeria de un fútbol mal organizado también se filtra en este dato: 96 entrenadores recorrieron la máxima categoría en el año que se despide y apenas seis resistieron de punta a punta
+NOTICIA1|Georgina Barbarossa recordó su coqueteo con Omar Sharif y confesó su romance con Giuliano Gemma
+DETALLE1|La conductora de A la Barbarossa relató cómo conoció, en Marbella, al protagonista de Doctor Zhivago, cuando ella tenía apenas 20 años
 FUENTE1|La Nacion
-NOTICIA2|La fiscal del caso Adorni quiere que lo indaguen por presunta evasión
-DETALLE2|Sostuvo que con su mujer, Angeletti, omitió parte de sus bienes; el exjefe de Gabinete solicitó permiso para vender un departamento
+NOTICIA2|Horóscopo: ¿qué dice tu ascendente para hoy y el fin de semana del 31 de diciembre?
+DETALLE2|La Luna transita este fin de semana por Libra, cuya energía de encuentro y encantamiento puede nutrir los rituales de comienzo y los deseos para un nuevo año
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
+DETALLE3|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE3|La Nacion
-NOTICIA4|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
-DETALLE4|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
-FUENTE4|La Nacion
-NOTICIA5|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
-DETALLE5|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
+NOTICIA4|EN VIVO Año Nuevo en el mundo: Tailandia recibió el 2027
+DETALLE4|El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
+FUENTE4|Infobae Mundo
+NOTICIA5|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
+DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE5|La Nacion
-NOTICIA6|Tragedia en Buzios: dudas y consultas sobre la seguridad de las excursiones en lancha en Brasil
-DETALLE6|Luego de la muerte del arquero del Santos, su hijo, su madre y la niñera del menor, algunos operadores admiten más interés de los turistas por conocer las condiciones de navegación
+NOTICIA6|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
+DETALLE6|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
 FUENTE6|La Nacion
-NOTICIA7|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE7|Al no haber mercados financieros hoy, se toman como referencia los cierres de ayer, último día hábil; la divisa oficial operó a $1655 para la venta, mientras que el blue lo hizo a $1715 para la misma operación
+NOTICIA7|Selección argentina de básquetbol: el sostén a Prigioni en el momento más duro e “ir por tod...
+DETALLE7|Lograda el acceso a la Copa del Mundo tras faltar en 2023, la CAB destaca mediante sus máximos dirigentes la continuidad del proceso
 FUENTE7|La Nacion
-NOTICIA8|Qué se sabe de los feriados 2027: las fechas ya confirmadas, a falta de una comunicación ofi...
-DETALLE8|Este es el calendario de feriados 2027; qué se sabe de los asuetos y fines de semana largos del año que viene; a continuación, todos los detalles
+NOTICIA8|Más del 80% de los clubes de primera división cambiaron de director técnico en 2026
+DETALLE8|La histeria de un fútbol mal organizado también se filtra en este dato: 96 entrenadores recorrieron la máxima categoría en el año que se despide y apenas seis resistieron de punta a punta
 FUENTE8|La Nacion
-NOTICIA9|Joseph Pilates, creador del método de entrenamiento: “Los hábitos incorrectos en el día a dí...
-DETALLE9|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+NOTICIA9|La fiscal del caso Adorni quiere que lo indaguen por presunta evasión
+DETALLE9|Sostuvo que con su mujer, Bettina Angeletti, omitieron parte de sus bienes; el exjefe de Gabinete solicitó permiso para vender un departamento
 FUENTE9|La Nacion
-NOTICIA10|La semilla que contribuye al mantenimiento de la masa muscular y se puede incorporar a prepa...
-DETALLE10|El nutricionista Diego Sívori visitó los estudios de LN+ para analizar el contenido calórico de los alimentos más consumidos cuando hace calor; “La sandía y el melón hidratan y brindan saciedad”, reveló
+NOTICIA10|Tragedia en Buzios: dudas y consultas sobre la seguridad de las excursiones en lancha en Brasil
+DETALLE10|Luego de la muerte del arquero del Santos, su hijo, su madre y la niñera del menor, algunos operadores admiten más interés de los turistas por conocer las condiciones de navegación
 FUENTE10|La Nacion
-NOTICIA11|Selección argentina: cuándo vuelve a jugar, cuáles son sus próximos partidos y qué se sabe d...
-DETALLE11|El equipo albiceleste comenzará el año con dos certezas: Lionel Scaloni seguirá siendo el entrenador y Lionel Messi ya no formará parte del plantel
+NOTICIA11|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE11|Al no haber mercados financieros hoy, se toman como referencia los cierres de ayer, último día hábil; la divisa oficial operó a $1655 para la venta, mientras que el blue lo hizo a $1715 para la misma operación
 FUENTE11|La Nacion
-NOTICIA12|Un meteorólogo detalló el pronóstico del tiempo para el brindis de fin de año
-DETALLE12|En diálogo con LN+, Marcelo Madelón detalló las condiciones meteorológicas para organizar el festejo al aire libre en Buenos Aires y otros puntos turísticos; anticipó temperaturas agradables
+NOTICIA12|Qué se sabe de los feriados 2027: las fechas ya confirmadas, a falta de una comunicación ofi...
+DETALLE12|Este es el calendario de feriados 2027; qué se sabe de los asuetos y fines de semana largos del año que viene; a continuación, todos los detalles
 FUENTE12|La Nacion
-NOTICIA13|Mirtha Legrand, Lionel Messi y Bad Bunny: los personajes que definieron el 2026 en la Argent...
-DETALLE13|Se dieron a conocer los términos y figuras más buscados de este año; quiénes son y por qué causaron sensación
+NOTICIA13|Joseph Pilates, creador del método de entrenamiento: “Los hábitos incorrectos en el día a dí...
+DETALLE13|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
 FUENTE13|La Nacion
-NOTICIA14|EN VIVO Año Nuevo en el mundo: Tailandia recibió el 2027
-DETALLE14|El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
-FUENTE14|Infobae Mundo
-NOTICIA15|La simpática manera de Newell’s de presentar a Gonzalo Ríos como uno de sus refuerzos
-DETALLE15|El mediocampista ofensivo llega desde Independiente Rivadavia de Mendoza
+NOTICIA14|La semilla que contribuye al mantenimiento de la masa muscular y se puede incorporar a prepa...
+DETALLE14|El nutricionista Diego Sívori visitó los estudios de LN+ para analizar el contenido calórico de los alimentos más consumidos cuando hace calor; “La sandía y el melón hidratan y brindan saciedad”, reveló
+FUENTE14|La Nacion
+NOTICIA15|Selección argentina: cuándo vuelve a jugar, cuáles son sus próximos partidos y qué se sabe d...
+DETALLE15|El equipo albiceleste comenzará el año con dos certezas: Lionel Scaloni seguirá siendo el entrenador y Lionel Messi ya no formará parte del plantel
 FUENTE15|La Nacion
-NOTICIA16|El Gobierno autorizó formalmente la compra del 70% de Metrogas por parte de Edenor por US$78...
-DETALLE16|La operación había sido anunciada en agosto, y obtuvo aval en la resolución 1177/2026 publicada hoy en el Boletín Oficial
+NOTICIA16|Un meteorólogo detalló el pronóstico del tiempo para el brindis de fin de año
+DETALLE16|En diálogo con LN+, Marcelo Madelón detalló las condiciones meteorológicas para organizar el festejo al aire libre en Buenos Aires y otros puntos turísticos; anticipó temperaturas agradables
 FUENTE16|La Nacion
-NOTICIA17|Golpe a Newsom: Trump demanda a California por dictar leyes que ponen límites al ICE y prote...
-DETALLE17|Trump demanda a California por leyes que limitan las operaciones del ICE. El gobierno sostiene que las normas interfieren con la aplicación de la ley federal
+NOTICIA17|Mirtha Legrand, Lionel Messi y Bad Bunny: los personajes que definieron el 2026 en la Argent...
+DETALLE17|Se dieron a conocer los términos y figuras más buscados de este año; quiénes son y por qué causaron sensación
 FUENTE17|La Nacion
-NOTICIA18|Qué color usar para recibir el Año Nuevo y qué significa cada uno, según una asesora de imagen
-DETALLE18|En comunicación con LN+, Flor Toro detalló las claves para elegir el look de esta noche; el significado de cada color
+NOTICIA18|La simpática manera de Newell’s de presentar a Gonzalo Ríos como uno de sus refuerzos
+DETALLE18|El mediocampista ofensivo llega desde Independiente Rivadavia de Mendoza
 FUENTE18|La Nacion
-NOTICIA19|Inundaciones: el campo lanzó una campaña solidaria para ayudar a las familias afectadas
-DETALLE19|La Sociedad Rural Argentina y las asociaciones de criadores de Brahman, Braford y Brangus impulsaron una colecta de fondos; Coninagro reclamó asistencia financiera para los productores damnificados
+NOTICIA19|El Gobierno autorizó formalmente la compra del 70% de Metrogas por parte de Edenor por US$78...
+DETALLE19|La operación había sido anunciada en agosto, y obtuvo aval en la resolución 1177/2026 publicada hoy en el Boletín Oficial
 FUENTE19|La Nacion
-NOTICIA20|Lionel Messi compartió una foto de su entrenamiento en la Argentina con la ropa de Leones FC
-DETALLE20|El excapitán de la selección nacional disfruta de las Fiestas en el país y se prepara con miras a la temporada con Inter Miami
+NOTICIA20|Golpe a Newsom: Trump demanda a California por dictar leyes que ponen límites al ICE y prote...
+DETALLE20|Trump demanda a California por leyes que limitan las operaciones del ICE. El gobierno sostiene que las normas interfieren con la aplicación de la ley federal
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
