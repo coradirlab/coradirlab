@@ -1,28 +1,28 @@
 CANAL|CoradirLab TV
-CLIMA|21.1 C - Despejado - Viento 16.6 km/h E
-ACTUALIZADO|2026-12-31 19:29:24
+CLIMA|16.3 C - Despejado - Viento 30.3 km/h E
+ACTUALIZADO|2026-12-31 20:01:20
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE1|La Nacion
-NOTICIA2|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
-DETALLE2|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA1|EN VIVO Año Nuevo en el mundo: España y Francia reciben el 2027 con grandes festejos, música...
+DETALLE1|El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
+FUENTE1|Infobae Mundo
+NOTICIA2|Javier Milei y sus medidas, EN VIVO: el Presidente permanecerá en funciones todo el verano y...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|EN VIVO Año Nuevo en el mundo: Grecia le dio la bienvenida al 2027
-DETALLE3|El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
-FUENTE3|Infobae Mundo
-NOTICIA4|Tragedia en Guaminí: un padre, su hijo y un hombre de 75 años murieron tras un choque en la ...
-DETALLE4|El accidente ocurrió sobre la Ruta Nacional 65, a la altura de Bonifacio; el municipio decretó duelo por dos días
+NOTICIA3|Estados Unidos atacó Cuba, EN VIVO: Díaz-Canel llamó a un diálogo “respetuoso, serio y respo...
+DETALLE3|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+FUENTE3|La Nacion
+NOTICIA4|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
+DETALLE4|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
 FUENTE4|La Nacion
-NOTICIA5|Piquet vs. Salazar: lo levantó en la ruta, lo ayudó a llegar a la F. 1 y un día lo atacó a l...
-DETALLE5|El insólito hecho ocurrió en el GP de Alemania de 1982 y sorprendió por lo inusual. El brasileño le había ganado el título a Reutemann un año antes
+NOTICIA5|Tragedia en Guaminí: un padre, su hijo y un hombre de 75 años murieron tras un choque en la ...
+DETALLE5|El accidente ocurrió sobre la Ruta Nacional 65, a la altura de Bonifacio; el municipio decretó duelo por dos días
 FUENTE5|La Nacion
-NOTICIA6|Pilar Sordo y su reflexión sobre el valor de la existencia: “La única manera de tener concie...
-DETALLE6|La psicóloga y escritora chilena habló en detalle sobre la finitud y el diálogo interno como base de la salud mental
+NOTICIA6|Piquet vs. Salazar: lo levantó en la ruta, lo ayudó a llegar a la F. 1 y un día lo atacó a l...
+DETALLE6|El insólito hecho ocurrió en el GP de Alemania de 1982 y sorprendió por lo inusual. El brasileño le había ganado el título a Reutemann un año antes
 FUENTE6|La Nacion
-NOTICIA7|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
-DETALLE7|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
+NOTICIA7|Pilar Sordo y su reflexión sobre el valor de la existencia: “La única manera de tener concie...
+DETALLE7|La psicóloga y escritora chilena habló en detalle sobre la finitud y el diálogo interno como base de la salud mental
 FUENTE7|La Nacion
 NOTICIA8|Los Angeles Lakers fue vendida por una suma récord en el deporte: 12.500.000.000 de dólares
 DETALLE8|Uno de los equipos más ganadores de la historia de la NBA pasará a manos de nuevos dueños
