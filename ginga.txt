@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|20.3 C - Nublado - Viento 8.8 km/h NE
-ACTUALIZADO|2026-12-30 20:47:49
+CLIMA|20.3 C - Nublado - Viento 8 km/h NE
+ACTUALIZADO|2026-12-30 21:01:27
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Fondos discrecionales: cómo se distribuyeron los ATN durante 2026 y qué revela el reparto so...
-DETALLE1|Ocho provincias no recibieron un solo peso por este concepto en el año; cuáles fueron los distritos más beneficiados
+NOTICIA1|Damián Szifrón reveló que Clint Eastwood quiso dirigir una remake de Relatos Salvajes
+DETALLE1|El cineasta argentino contó que la estrella de Hollywood estuvo interesada en realizar una nueva versión de su exitosa película; recordó sus encuentros con el actor y le dedicó un emotivo homenaje tras su muerte
 FUENTE1|La Nacion
-NOTICIA2|Hay alerta amarilla por tormentas y vientos fuertes para este jueves 31 de diciembre: las pr...
-DETALLE2|El Servicio Meteorológico advirtió por condiciones adversas en distintas regiones; en la Ciudad, la máxima será de 27°C
+NOTICIA2|Polémica en Santa Fe: excluirán a veterinarios que opten por vacunar contra la aftosa de for...
+DETALLE2|La Comisión de Sanidad Animal del Departamento General Obligado (Cosago) anunció que desafectará de manera definitiva a los profesionales que estén autorizados a vacunar por fuera de su estructura; hubo cuestionamientos de productores, entidades y del Senasa
 FUENTE2|La Nacion
-NOTICIA3|Estados Unidos atacó Cuba, EN VIVO: Trump afirmó que Rubio mantiene “muy buenas conversacion...
-DETALLE3|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA3|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
+DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Los hutíes lanzaron ataques contra cuatro objetivos estratégicos de Arabia Saudita y amenaza...
-DETALLE4|El portavoz militar Yahya Sarea aseguró que las operaciones alcanzaron una central eléctrica en Riad, dos puertos y el aeropuerto de Abha, pero las autoridades del reino no confirmaron de inmediato los hechos
-FUENTE4|Infobae Mundo
-NOTICIA5|La esposa del arquero de Santos habló tras el accidente fatal en Buzios: “No pude agarrar a ...
-DETALLE5|María Clara Coutinho reveló en un comunicado que los pasajeron fueron arrojados al agua y que apenas había un chaleco salvavidas en la embarcación
+NOTICIA4|Gemini en el auto: cómo activar el asistente al volante para las vacaciones y qué cosas le p...
+DETALLE4|El asistente de inteligencia artificial de Google puede utilizarse desde Android Auto para buscar destinos, enviar mensajes y controlar la música mediante comandos de voz
+FUENTE4|La Nacion
+NOTICIA5|Tenía 89 años: murió el ingeniero agrónomo que fue uno de los pioneros del mercado inmobilia...
+DETALLE5|Ingeniero agrónomo, productor agropecuario y criador de caballos criollos y ganado Hereford, fue un referente en la tasación de campos y formó a distintas generaciones de profesionales del sector
 FUENTE5|La Nacion
-NOTICIA6|Zelensky denunció que Ucrania fue atacada con misiles norcoreanos en una ofensiva rusa antes...
-DETALLE6|Las defensas antiaéreas ucranianas interceptaron 42 de los 44 misiles de crucero lanzados por Rusia hasta el mediodía, además de varios proyectiles balísticos, según informó el mandatario tras reunirse con los altos mandos militares y de la Fuerza Aérea
+NOTICIA6|Gadi Eisenkot advirtió que Israel todavía tiene objetivos pendientes en la guerra contra Hamas
+DETALLE6|El primer ministro israelí anunció que presentará una nueva doctrina de seguridad nacional en un plazo de 140 días, con mayor énfasis en la protección interna
 FUENTE6|Infobae Mundo
-NOTICIA7|Tenía 100 años: murió Haydée Carrique de Capelle, una mujer ligada a los orígenes de un camb...
-DETALLE7|Fue la esposa de Enrique Capelle, uno de los fundadores del Movimiento CREA; dedicó gran parte de su vida al sector y al trabajo con la comunidad rural del oeste bonaerense
+NOTICIA7|Fondos discrecionales: cómo se distribuyeron los ATN durante 2026 y qué revela sobre la sint...
+DETALLE7|Siete provincias no recibieron un solo peso por este concepto en el año; cuáles fueron los distritos más beneficiados
 FUENTE7|La Nacion
-NOTICIA8|Mundiales de ajedrez rápido y blitz: Candela Francisco logró la mejor actuación nacional his...
-DETALLE8|En Estambul, la chica de 20 años resultó 15º y 35º, respectivamente, por encima de sus posiciones en los rankings
+NOTICIA8|Goleó Chelsea, en una noche tranquila para Dibu Martínez y con Barco que cuenta poco para el...
+DETALLE8|Se impuso 4-0 a Ipswich, en un partido en el que el entrenador Xabi Alonso hizo rotación, y ni aun así tuvo minutos el ex-Boca
 FUENTE8|La Nacion
-NOTICIA9|Lorenzo Musetti, ganador del Six Kings Slam: de estar afuera a ganar la raqueta dorada y 6 m...
-DETALLE9|El italiano se llevó una exhibición de lujo en Riad al vencer a Djokovic en tres sets
+NOTICIA9|Hay alerta amarilla por tormentas y vientos fuertes para este jueves 31 de diciembre: las pr...
+DETALLE9|El Servicio Meteorológico advirtió por condiciones adversas en distintas regiones; en la Ciudad, la máxima será de 27°C
 FUENTE9|La Nacion
-NOTICIA10|Omar Khayyam, filósofo y poeta persa: “La vida es un viaje, y el que viaja vive dos veces; s...
-DETALLE10|Esta reflexión invita a valorar cada instante frente a la brevedad de la existencia; de qué se trata
+NOTICIA10|Estados Unidos atacó Cuba, EN VIVO: Trump afirmó que Rubio mantiene “muy buenas conversacion...
+DETALLE10|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE10|La Nacion
-NOTICIA11|Acompañó a los bomberos de un cuartel durante 12 años, murió y le hicieron un conmovedor hom...
-DETALLE11|Los Bomberos Voluntarios de Lomas de Zamora despidieron a su mascota con un acto en la sede y las imágenes no tardaron en viralizarse
-FUENTE11|La Nacion
-NOTICIA12|El sentido mensaje de Sara Stewart Brown al cumplirse dos años de la muerte de Jorge Lanata
-DETALLE12|“Kiwita”, pareja del periodista entre 1998 y 2016, madre de su hija Lola y con quien participó del primer trasplante de riñón cruzado de Latinoamérica, recordó al periodista en las redes sociales
+NOTICIA11|Los hutíes lanzaron ataques contra cuatro objetivos estratégicos de Arabia Saudita y amenaza...
+DETALLE11|El portavoz militar Yahya Sarea aseguró que las operaciones alcanzaron una central eléctrica en Riad, dos puertos y el aeropuerto de Abha, pero las autoridades del reino no confirmaron de inmediato los hechos
+FUENTE11|Infobae Mundo
+NOTICIA12|La esposa del arquero de Santos habló tras el accidente fatal en Buzios: “No pude agarrar a ...
+DETALLE12|María Clara Coutinho reveló en un comunicado que los pasajeron fueron arrojados al agua y que apenas había un chaleco salvavidas en la embarcación
 FUENTE12|La Nacion
-NOTICIA13|Gabriel Rolón examina el peso del pasado en la búsqueda de la felicidad: “A veces uno desea ...
-DETALLE13|El psicólogo reflexionó sobre la tendencia a idealizar los recuerdos o postergar el bienestar para el futuro; “Lo que fue ya está perdido”, sostuvo
-FUENTE13|La Nacion
-NOTICIA14|El ritual de los siete granos de arroz para atraer la abundancia en Año Nuevo
-DETALLE14|Según las creencias populares, esta tradición está vinculada con la prosperidad económica y la buena fortuna; el paso a paso para realizarlO
+NOTICIA13|Zelensky denunció que Ucrania fue atacada con misiles norcoreanos en una ofensiva rusa antes...
+DETALLE13|Las defensas antiaéreas ucranianas interceptaron 42 de los 44 misiles de crucero lanzados por Rusia hasta el mediodía, además de varios proyectiles balísticos, según informó el mandatario tras reunirse con los altos mandos militares y de la Fuerza Aérea
+FUENTE13|Infobae Mundo
+NOTICIA14|Tenía 100 años: murió Haydée Carrique de Capelle, una mujer ligada a los orígenes de un camb...
+DETALLE14|Fue la esposa de Enrique Capelle, uno de los fundadores del Movimiento CREA; dedicó gran parte de su vida al sector y al trabajo con la comunidad rural del oeste bonaerense
 FUENTE14|La Nacion
-NOTICIA15|Aseguran que Nicole Neumann y Manu Urcera están separados: “Vienen acarreando varias crisis”
-DETALLE15|Según relataron en LAM (América TV), la modelo y el piloto atravesarían un mal momento de su relación; se casaron hace tres años y tienen un hijo en común
+NOTICIA15|Mundiales de ajedrez rápido y blitz: Candela Francisco logró la mejor actuación nacional his...
+DETALLE15|En Estambul, la chica de 20 años resultó 15º y 35º, respectivamente, por encima de sus posiciones en los rankings
 FUENTE15|La Nacion
-NOTICIA16|Quién era Ana Gabriela Esparza Flores, la esposa del futbolista Julián Quiñones que murió de...
-DETALLE16|La noticia de su fallecimiento generó conmoción en el mundo del deporte; su historia personal y la familia que formó junto al delantero; descubrí los detalles
+NOTICIA16|Lorenzo Musetti, ganador del Six Kings Slam: de estar afuera a ganar la raqueta dorada y 6 m...
+DETALLE16|El italiano se llevó una exhibición de lujo en Riad al vencer a Djokovic en tres sets
 FUENTE16|La Nacion
-NOTICIA17|El gesto de Antonela Roccuzzo con Jimena Barón luego de su trasplante de riñón
-DETALLE17|Luego de que la actriz contara públicamente detalles de su situación de salud, la rosarina reaccionó y le dio su apoyo en este delicado momento
+NOTICIA17|Omar Khayyam, filósofo y poeta persa: “La vida es un viaje, y el que viaja vive dos veces; s...
+DETALLE17|Esta reflexión invita a valorar cada instante frente a la brevedad de la existencia; de qué se trata
 FUENTE17|La Nacion
-NOTICIA18|“El que no considera lo que tiene como la riqueza más grande es desdichado”: la lección del ...
-DETALLE18|A más de dos milenios de su escuela en Atenas, el pensador griego propone desarmar la trampa del deseo infinito y buscar la calma en lo esencial
+NOTICIA18|Acompañó a los bomberos de un cuartel durante 12 años, murió y le hicieron un conmovedor hom...
+DETALLE18|Los Bomberos Voluntarios de Lomas de Zamora despidieron a su mascota con un acto en la sede y las imágenes no tardaron en viralizarse
 FUENTE18|La Nacion
-NOTICIA19|Bernardo Stamateas, psicólogo: “La calidad de una relación se reconoce por la clase de prese...
-DETALLE19|El escritor propone repensar los vínculos sanos como espejos que nos devuelven nuestra versión más auténtica; descubrí los detalles
+NOTICIA19|El sentido mensaje de Sara Stewart Brown al cumplirse dos años de la muerte de Jorge Lanata
+DETALLE19|“Kiwita”, pareja del periodista entre 1998 y 2016, madre de su hija Lola y con quien participó del primer trasplante de riñón cruzado de Latinoamérica, recordó al periodista en las redes sociales
 FUENTE19|La Nacion
-NOTICIA20|Vacían la Fontana de Trevi y rescatan toneladas de monedas: a qué se destinan los millones d...
-DETALLE20|Quienes están en busca del amor suelen pedir encontrar uno; quienes ya lo tienen, piden volver a la ciudad italiana; descubrí los detalles
+NOTICIA20|Gabriel Rolón examina el peso del pasado en la búsqueda de la felicidad: “A veces uno desea ...
+DETALLE20|El psicólogo reflexionó sobre la tendencia a idealizar los recuerdos o postergar el bienestar para el futuro; “Lo que fue ya está perdido”, sostuvo
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
