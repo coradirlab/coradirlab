@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.3 C - Mayormente despejado - Viento 23.1 km/h SO
-ACTUALIZADO|2026-12-31 05:58:07
+CLIMA|17.2 C - Mayormente despejado - Viento 23 km/h SO
+ACTUALIZADO|2026-12-31 06:01:15
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Issel Kiperszmid, desarrollador inmobiliario: “Quien busca el refugio de valor que dan los i...
-DETALLE1|Detrás de la recesión se está dibujando un nuevo mapa de oportunidades, más federal: cómo anticiparse a lo que vendrá
-FUENTE1|La Nacion
-NOTICIA2|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
-DETALLE2|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
-FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE3|La Nacion
-NOTICIA4|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
-DETALLE4|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
-FUENTE4|La Nacion
-NOTICIA5|Año Nuevo: se viene un frente frío que llegará acompañado de una sudestada, tormentas matuti...
-DETALLE5|El cambio de tiempo también favorecerá una crecida del Río de la Plata y precipitaciones intensas en el Litoral; cómo evolucionarán las condiciones para la cena y el brindis del 31
-FUENTE5|La Nacion
-NOTICIA6|Mario Alonso Puig, médico, revela la importancia de expresar las emociones: “Aguantarse, enf...
-DETALLE6|El cirujano y conferencista español reflexionó, en diálogo con LA NACION, sobre el bienestar, el amor y la importancia de aceptar las propias heridas
-FUENTE6|La Nacion
-NOTICIA7|Dejó la ciudad para vivir con su pareja en un rancho de 27 acres situado en una isla remota:...
-DETALLE7|Con humor, un “hombre de ciudad” relata pormenores de su adaptación a la vida rural en el archipiélago de San Juan, en el estado de Washington.Ahora, él y su pareja cultivan heno, legumbres, árboles frutales y calabazas; pero no siempre fue sencillo.
-FUENTE7|Clarin
-NOTICIA8|Anthropic frenó un ciberataque contra sus sistemas un día después de que Google revelara el ...
-DETALLE8|Dario Amodei, director ejecutivo de la empresa creadora de Claude, confirmó que los intentos de intrusión no comprometieron su infraestructura tecnológica y anunció que reforzará la seguridad durante 2027. Durante Navidad, un hacker consiguió copias del código de dos modelos de inteligencia artificial Gemini, hecho ...
-FUENTE8|Clarin
-NOTICIA9|Harrison Ford, actor estadounidense, sobre su vida a los 84 años: "Estoy feliz con el lugar ...
-DETALLE9|El protagonista de Indiana Jones recordó sus primeros años en Hollywood y el apoyo que recibió de dos compañeros de trabajo. A los 84 años, reflexionó sobre su carrera y la satisfacción que siente por el camino recorrido.
-FUENTE9|Clarin
-NOTICIA10|David Beckham transformó una propiedad de 8.000 m² en Inglaterra que compró en secreto en 20...
-DETALLE10|En 2016, el exfutbolista compró junto a Victoria Beckham dos antiguos graneros en los Cotswolds, cerca de Chipping Norton. Con el paso de los años, transformó el terreno en una residencia rural de más de 10 hectáreas, con invernaderos, árboles frutales, un lago y 27 colmenas.
-FUENTE10|Clarin
-NOTICIA11|Dólar blue hoy: a cuánto cotiza este jueves 31 de diciembre
-DETALLE11|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
-FUENTE11|Clarin
-NOTICIA12|Año Nuevo: ocho claves para organizar la cena, ahorrar tiempo y evitar imprevistos
-DETALLE12|Desde las compras hasta una alternativa por si llueve, anticipar algunas decisiones permite llegar al festejo con menos tareas pendientes; cómo distribuir el trabajo y preparar la mesa sin corridas
+NOTICIA1|Tras siglos ocultos en Grecia, hallan un templo con dos puertas y 116 tumbas romanas que des...
+DETALLE1|En el yacimiento de Tenea, cerca de Corinto, un equipo liderado por Elena Korka halló una construcción única que podría cambiar lo que se sabe sobre los cultos al inframundo en el mundo heleno
+FUENTE1|Infobae Mundo
+NOTICIA2|Buenos Aires dentro de las 10 ciudades más amigables del mundo para visitar en 2027
+DETALLE2|El listado de Condé Nast Traveller, basado en votos de miles de lectores, destacó la hospitalidad porteña y la vida social alrededor de la mesa; Melbourne encabezó la clasificación
+FUENTE2|Infobae Mundo
+NOTICIA3|Del desierto al entretenimiento: cómo Las Vegas se convirtió en uno de los principales desti...
+DETALLE3|La localidad de Nevada pasó de ser una ciudad de paso a un centro de diversión y luces gracias a dos cambios históricos en la zona
+FUENTE3|Infobae Mundo
+NOTICIA4|Entre máscaras funerarias y ladrillos de barro: así una muestra reconstruye la desconocida v...
+DETALLE4|Una selección de 130 piezas incorpora hallazgos de la Ciudad Dorada, en el Antiguo Egipto. El recorrido documenta rutinas domésticas y oficios de quienes estuvieron vinculados al poder real hace unos tres mil años
+FUENTE4|Infobae Mundo
+NOTICIA5|Del calendario gregoriano al ciclo hebreo: 5 celebraciones para recibir un año nuevo
+DETALLE5|Multitudes en todo el mundo siguen fases lunares, astronómicas y esquemas cronológicos para dar comienzo a una etapa diferente. Esos festejos suman desde vestimentas rojas y mesas decoradas con pureza primaveral a ofrendas familiares para atraer buenos augurios
+FUENTE5|Infobae Mundo
+NOTICIA6|De Suecia a Alemania: los aeropuertos europeos que habilitaron espacios para mascotas durant...
+DETALLE6|Las iniciativas incluyen estacionamientos gratuitos, acceso a terminales y alojamientos especiales para quienes buscan evitar los estruendos de las celebraciones
+FUENTE6|Infobae Mundo
+NOTICIA7|Issel Kiperszmid, desarrollador inmobiliario: “Quien busca el refugio de valor que dan los i...
+DETALLE7|Detrás de la recesión se está dibujando un nuevo mapa de oportunidades, más federal: cómo anticiparse a lo que vendrá
+FUENTE7|La Nacion
+NOTICIA8|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
+DETALLE8|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
+FUENTE8|La Nacion
+NOTICIA9|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
+DETALLE9|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE9|La Nacion
+NOTICIA10|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
+DETALLE10|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+FUENTE10|La Nacion
+NOTICIA11|Año Nuevo: se viene un frente frío que llegará acompañado de una sudestada, tormentas matuti...
+DETALLE11|El cambio de tiempo también favorecerá una crecida del Río de la Plata y precipitaciones intensas en el Litoral; cómo evolucionarán las condiciones para la cena y el brindis del 31
+FUENTE11|La Nacion
+NOTICIA12|Mario Alonso Puig, médico, revela la importancia de expresar las emociones: “Aguantarse, enf...
+DETALLE12|El cirujano y conferencista español reflexionó, en diálogo con LA NACION, sobre el bienestar, el amor y la importancia de aceptar las propias heridas
 FUENTE12|La Nacion
-NOTICIA13|Claudia Osorio, soldado del Ejército del Aire y del Espacio de España: "Tienes que tener for...
-DETALLE13|La mujer de 23 años brindó un reportaje a un diario deportivo español, en el que reveló las claves para soportar el día a día en el ámbito militar.Su carrera en las Fuerzas Armadas y su desafío más duro.
+NOTICIA13|Dejó la ciudad para vivir con su pareja en un rancho de 27 acres situado en una isla remota:...
+DETALLE13|Con humor, un “hombre de ciudad” relata pormenores de su adaptación a la vida rural en el archipiélago de San Juan, en el estado de Washington.Ahora, él y su pareja cultivan heno, legumbres, árboles frutales y calabazas; pero no siempre fue sencillo.
 FUENTE13|Clarin
-NOTICIA14|Cooperativas para trabajadores inmigrantes y nuevos servicios para familias que busca aplica...
-DETALLE14|Cooperativas para inmigrantes, defensa legal y ayuda de vivienda: qué propone Nithya Raman, alcaldesa de Los Angeles, y qué falta definir para 2027.
-FUENTE14|La Nacion
-NOTICIA15|Scarlett Johansson, tras 20 años de amistad con Chris Evans: “Me produce una profunda alegrí...
-DETALLE15|Scarlett Johansson, de 42 años, revela la faceta más íntima de Chris Evans: “Es una persona muy cariñosa”.
+NOTICIA14|Anthropic frenó un ciberataque contra sus sistemas un día después de que Google revelara el ...
+DETALLE14|Dario Amodei, director ejecutivo de la empresa creadora de Claude, confirmó que los intentos de intrusión no comprometieron su infraestructura tecnológica y anunció que reforzará la seguridad durante 2027. Durante Navidad, un hacker consiguió copias del código de dos modelos de inteligencia artificial Gemini, hecho ...
+FUENTE14|Clarin
+NOTICIA15|Harrison Ford, actor estadounidense, sobre su vida a los 84 años: "Estoy feliz con el lugar ...
+DETALLE15|El protagonista de Indiana Jones recordó sus primeros años en Hollywood y el apoyo que recibió de dos compañeros de trabajo. A los 84 años, reflexionó sobre su carrera y la satisfacción que siente por el camino recorrido.
 FUENTE15|Clarin
-NOTICIA16|Entre basura y barro encontró refugio en un desagüe, pero cuando llegó la ayuda se asustó: “...
-DETALLE16|
-FUENTE16|La Nacion
-NOTICIA17|“Simplemente embiste”. Es la hija de un peso pesado del cine y aunque estudió Comunicación, ...
-DETALLE17|Se trata de Sistine Stallone, la hija del medio del protagonista de las películas Rambo y Rocky
-FUENTE17|La Nacion
-NOTICIA18|Todos de blanco. Diego Simeone reunió a su familia en Punta Cana para pasar unos días soñado...
-DETALLE18|Junto a su mamá, su mujer, cuatro de sus cinco hijos, sus hermanas y su nieto Faustino, el DT del Atlético de Madrid celebró la Navidad y despidió el año
+NOTICIA16|David Beckham transformó una propiedad de 8.000 m² en Inglaterra que compró en secreto en 20...
+DETALLE16|En 2016, el exfutbolista compró junto a Victoria Beckham dos antiguos graneros en los Cotswolds, cerca de Chipping Norton. Con el paso de los años, transformó el terreno en una residencia rural de más de 10 hectáreas, con invernaderos, árboles frutales, un lago y 27 colmenas.
+FUENTE16|Clarin
+NOTICIA17|Dólar blue hoy: a cuánto cotiza este jueves 31 de diciembre
+DETALLE17|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
+FUENTE17|Clarin
+NOTICIA18|Año Nuevo: ocho claves para organizar la cena, ahorrar tiempo y evitar imprevistos
+DETALLE18|Desde las compras hasta una alternativa por si llueve, anticipar algunas decisiones permite llegar al festejo con menos tareas pendientes; cómo distribuir el trabajo y preparar la mesa sin corridas
 FUENTE18|La Nacion
-NOTICIA19|En fotos. Todos los invitados a la muestra “Entrelazando cielos” en José Ignacio
-DETALLE19|La presentación de la obra fotográfica de Chino Moro en los bosques de José Ignacio dio inicio a la temporada artística en la costa uruguaya
-FUENTE19|La Nacion
-NOTICIA20|Conrado Estol, neurólogo, alerta sobre la falta de descanso: “Si alguien se duerme en menos ...
-DETALLE20|El neurólogo subrayó la importancia de tener una conducta adecuada a la hora de dormir para poder descansar y rendir mejor al día siguiente
+NOTICIA19|Claudia Osorio, soldado del Ejército del Aire y del Espacio de España: "Tienes que tener for...
+DETALLE19|La mujer de 23 años brindó un reportaje a un diario deportivo español, en el que reveló las claves para soportar el día a día en el ámbito militar.Su carrera en las Fuerzas Armadas y su desafío más duro.
+FUENTE19|Clarin
+NOTICIA20|Cooperativas para trabajadores inmigrantes y nuevos servicios para familias que busca aplica...
+DETALLE20|Cooperativas para inmigrantes, defensa legal y ayuda de vivienda: qué propone Nithya Raman, alcaldesa de Los Angeles, y qué falta definir para 2027.
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
