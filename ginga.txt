@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.9 C - Mayormente despejado - Viento 25.1 km/h SO
-ACTUALIZADO|2026-12-31 04:01:13
+CLIMA|17.6 C - Mayormente despejado - Viento 23.7 km/h SO
+ACTUALIZADO|2026-12-31 05:01:29
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
-DETALLE1|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA1|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
+DETALLE1|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
 FUENTE1|La Nacion
-NOTICIA2|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
-DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
+DETALLE2|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE2|La Nacion
-NOTICIA3|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
-DETALLE3|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
+NOTICIA3|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
+DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Cooperativas para trabajadores inmigrantes y nuevos servicios para familias que busca aplica...
-DETALLE4|Cooperativas para inmigrantes, defensa legal y ayuda de vivienda: qué propone Nithya Raman, alcaldesa de Los Angeles, y qué falta definir para 2027.
-FUENTE4|La Nacion
-NOTICIA5|“Simplemente embiste”. Es la hija de un peso pesado del cine y aunque estudió Comunicación, ...
-DETALLE5|Se trata de Sistine Stallone, la hija del medio del protagonista de las películas Rambo y Rocky
-FUENTE5|La Nacion
-NOTICIA6|Todos de blanco. Diego Simeone reunió a su familia en Punta Cana para pasar unos días soñado...
-DETALLE6|Junto a su mamá, su mujer, cuatro de sus cinco hijos, sus hermanas y su nieto Faustino, el DT del Atlético de Madrid celebró la Navidad y despidió el año
-FUENTE6|La Nacion
-NOTICIA7|En fotos. Todos los invitados a la muestra “Entrelazando cielos” en José Ignacio
-DETALLE7|La presentación de la obra fotográfica de Chino Moro en los bosques de José Ignacio dio inicio a la temporada artística en la costa uruguaya
+NOTICIA4|Harrison Ford, actor estadounidense, sobre su vida a los 84 años: "Estoy feliz con el lugar ...
+DETALLE4|El protagonista de Indiana Jones recordó sus primeros años en Hollywood y el apoyo que recibió de dos compañeros de trabajo. A los 84 años, reflexionó sobre su carrera y la satisfacción que siente por el camino recorrido.
+FUENTE4|Clarin
+NOTICIA5|David Beckham transformó una propiedad de 8.000 m² en Inglaterra que compró en secreto en 20...
+DETALLE5|En 2016, el exfutbolista compró junto a Victoria Beckham dos antiguos graneros en los Cotswolds, cerca de Chipping Norton. Con el paso de los años, transformó el terreno en una residencia rural de más de 10 hectáreas, con invernaderos, árboles frutales, un lago y 27 colmenas.
+FUENTE5|Clarin
+NOTICIA6|Dólar blue hoy: a cuánto cotiza este jueves 31 de diciembre
+DETALLE6|Mirá la cotización para la compra y venta del dólar blue hoy.La brecha con el dólar oficial.
+FUENTE6|Clarin
+NOTICIA7|Año Nuevo: ocho claves para organizar la cena, ahorrar tiempo y evitar imprevistos
+DETALLE7|Desde las compras hasta una alternativa por si llueve, anticipar algunas decisiones permite llegar al festejo con menos tareas pendientes; cómo distribuir el trabajo y preparar la mesa sin corridas
 FUENTE7|La Nacion
-NOTICIA8|Entre basura y barro encontró refugio en un desagüe, pero cuando llegó la ayuda se asustó: “...
-DETALLE8|
-FUENTE8|La Nacion
-NOTICIA9|Conrado Estol, neurólogo, alerta sobre la falta de descanso: “Si alguien se duerme en menos ...
-DETALLE9|El neurólogo subrayó la importancia de tener una conducta adecuada a la hora de dormir para poder descansar y rendir mejor al día siguiente
+NOTICIA8|Claudia Osorio, soldado del Ejército del Aire y del Espacio de España: "Tienes que tener for...
+DETALLE8|La mujer de 23 años brindó un reportaje a un diario deportivo español, en el que reveló las claves para soportar el día a día en el ámbito militar.Su carrera en las Fuerzas Armadas y su desafío más duro.
+FUENTE8|Clarin
+NOTICIA9|Cooperativas para trabajadores inmigrantes y nuevos servicios para familias que busca aplica...
+DETALLE9|Cooperativas para inmigrantes, defensa legal y ayuda de vivienda: qué propone Nithya Raman, alcaldesa de Los Angeles, y qué falta definir para 2027.
 FUENTE9|La Nacion
-NOTICIA10|Las impactantes imágenes de la crecida del Río de la Plata: superó los tres metros y provocó...
-DETALLE10|El Servicio de Hidrografía Naval (SHN) emitió una serie de alertas; también afectó a sectores cercanos, como Quilmes y Avellaneda
-FUENTE10|La Nacion
-NOTICIA11|Ucrania instó a Rusia a respetar la tregua de Año Nuevo tras denunciar violaciones de altos ...
-DETALLE11|Las autoridades ucranianas confían en que Moscú respete sus obligaciones esta vez, pese a los incumplimientos atribuidos al Kremlin durante el alto el fuego por Navidad
-FUENTE11|Infobae Mundo
-NOTICIA12|A un año del trágico incendio en Suiza que dejó 41 muertos: sobrevivientes y familiares de v...
-DETALLE12|El encuentro tendrá lugar a la 01:26 de la madrugada, horario del inicio de las llamas en el local, este próximo 1 de enero. Las iglesias de Crans-Montana harán sonar sus campanas un minuto más tarde
-FUENTE12|Infobae Mundo
-NOTICIA13|El Ejército de Israel destruyó un cargamento de armas en Líbano que estaba destinado a Hezbo...
-DETALLE13|Las fuerzas libanesas detuvieron a dos ciudadanos sirios que abandonaron el autobús poco antes del impacto y ambos quedaron bajo interrogatorio por orden de las autoridades judiciales
-FUENTE13|Infobae Mundo
-NOTICIA14|MasterChef Celebrity: María Susini se burló de la patada a Pablo Giralt y Wanda Nara confesó...
-DETALLE14|Además, en un mano a mano con el periodista deportivo, la conductora reveló quién es el hombre de su vida en la segunda noche de repechaje
+NOTICIA10|Scarlett Johansson, tras 20 años de amistad con Chris Evans: “Me produce una profunda alegrí...
+DETALLE10|Scarlett Johansson, de 42 años, revela la faceta más íntima de Chris Evans: “Es una persona muy cariñosa”.
+FUENTE10|Clarin
+NOTICIA11|Entre basura y barro encontró refugio en un desagüe, pero cuando llegó la ayuda se asustó: “...
+DETALLE11|
+FUENTE11|La Nacion
+NOTICIA12|“Simplemente embiste”. Es la hija de un peso pesado del cine y aunque estudió Comunicación, ...
+DETALLE12|Se trata de Sistine Stallone, la hija del medio del protagonista de las películas Rambo y Rocky
+FUENTE12|La Nacion
+NOTICIA13|Todos de blanco. Diego Simeone reunió a su familia en Punta Cana para pasar unos días soñado...
+DETALLE13|Junto a su mamá, su mujer, cuatro de sus cinco hijos, sus hermanas y su nieto Faustino, el DT del Atlético de Madrid celebró la Navidad y despidió el año
+FUENTE13|La Nacion
+NOTICIA14|En fotos. Todos los invitados a la muestra “Entrelazando cielos” en José Ignacio
+DETALLE14|La presentación de la obra fotográfica de Chino Moro en los bosques de José Ignacio dio inicio a la temporada artística en la costa uruguaya
 FUENTE14|La Nacion
-NOTICIA15|Canadá y la OEA discutieron sobre las iniciativas para reducir las tensiones entre Estados U...
-DETALLE15|La canciller Anita Anand y el secretario general del organismo continental, Albert Ramdin, abordaron el miércoles vías de distensión al conflicto, con prioridad en la protección de la población civil
-FUENTE15|Infobae Mundo
-NOTICIA16|El Gobierno oficializó las tarifas de luz y gas que regirán en enero de 2027
-DETALLE16|Las actualizaciones fueron fijadas a través de una serie de resoluciones publicadas en el Boletín Oficial
-FUENTE16|La Nacion
-NOTICIA17|Facundo Pereyra, gastroenterólogo, sobre cómo disfrutar de las fiestas y las comidas sin cul...
-DETALLE17|El especialista propuso flexibilizar la alimentación durante las celebraciones sin perder de vista los hábitos cotidianos; por qué destacó la importancia de comer despacio y moderar las cantidades
+NOTICIA15|Conrado Estol, neurólogo, alerta sobre la falta de descanso: “Si alguien se duerme en menos ...
+DETALLE15|El neurólogo subrayó la importancia de tener una conducta adecuada a la hora de dormir para poder descansar y rendir mejor al día siguiente
+FUENTE15|La Nacion
+NOTICIA16|Detectaron una bacteria en ampollas de fentanilo: qué medidas tomó la ANMAT contra el labora...
+DETALLE16|La decisión fue establecida mediante la Disposición 8261/2026, publicada en el Boletín Oficial de este jueves, el último del año. La investigación comenzó tras una alerta de un hospital de La Pampa por posibles problemas de calidad en el medicamento. Los análisis definitivos confirmaron la contaminación bacteriana.
+FUENTE16|Clarin
+NOTICIA17|Las impactantes imágenes de la crecida del Río de la Plata: superó los tres metros y provocó...
+DETALLE17|El Servicio de Hidrografía Naval (SHN) emitió una serie de alertas; también afectó a sectores cercanos, como Quilmes y Avellaneda
 FUENTE17|La Nacion
-NOTICIA18|Pilar Sordo y su reflexión sobre el valor de la existencia: “La única manera de tener concie...
-DETALLE18|Los expertos también consideran que este comportamiento podría estar ligado a un trastorno
-FUENTE18|La Nacion
-NOTICIA19|La esposa del arquero de Santos habló tras el accidente fatal en Buzios: “No pude agarrar a ...
-DETALLE19|María Clara Coutinho reveló en un comunicado que los pasajeron fueron arrojados al agua y que apenas había un chaleco salvavidas en la embarcación
-FUENTE19|La Nacion
-NOTICIA20|Son padres, están casados y cada uno tiene una noche libre: "Nos turnamos para tener noches ...
-DETALLE20|Están casados, tienen un hijo y se turnan para pasar noches por separado: “No queríamos perder nuestra identidad”.
+NOTICIA18|Ucrania instó a Rusia a respetar la tregua de Año Nuevo tras denunciar violaciones de altos ...
+DETALLE18|Las autoridades ucranianas confían en que Moscú respete sus obligaciones esta vez, pese a los incumplimientos atribuidos al Kremlin durante el alto el fuego por Navidad
+FUENTE18|Infobae Mundo
+NOTICIA19|A un año del trágico incendio en Suiza que dejó 41 muertos: sobrevivientes y familiares de v...
+DETALLE19|El encuentro tendrá lugar a la 01:26 de la madrugada, horario del inicio de las llamas en el local, este próximo 1 de enero. Las iglesias de Crans-Montana harán sonar sus campanas un minuto más tarde
+FUENTE19|Infobae Mundo
+NOTICIA20|Kelsey Grammer, protagonista de Frasier, y su polémico consejo a quienes no llegan a fin de ...
+DETALLE20|El actor de Frasier provocó una polémica al recomendar mudarse o buscar otro empleo para enfrentar el costo de vida.Sus declaraciones generaron críticas por la dificultad de aplicar esas soluciones.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
