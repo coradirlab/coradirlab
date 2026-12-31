@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.7 C - Nublado - Viento 23 km/h SO
-ACTUALIZADO|2026-12-31 06:47:46
+CLIMA|17.9 C - Nublado - Viento 23.1 km/h SO
+ACTUALIZADO|2026-12-31 07:01:28
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|EN VIVO Año Nuevo 2027 en el mundo
-DETALLE1|El mundo cambia el calendario y celebra la fecha con fuegos artificiales, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
+NOTICIA1|Año Nuevo 2027: cuáles son los primeros países en recibirlo y cuáles los últimos
+DETALLE1|El recorrido estará marcado por la Línea Internacional de Cambio de Fecha, que determina cuándo comienza un nuevo día en cada región del mundo
 FUENTE1|Infobae Mundo
-NOTICIA2|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
-DETALLE2|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
+NOTICIA2|Tarjeta de “Feliz Año Nuevo” para enviar hoy, jueves 31 de diciembre
+DETALLE2|¿Buscás postales de Año Nuevo 2027? Descubrí tarjetas con mensajes de amor, salud y prosperidad; además, frases para mandar por WhatsApp
 FUENTE2|La Nacion
-NOTICIA3|Ver el Countdown Concert 2027 Starto to World en Netflix: horario para seguir desde la Argen...
-DETALLE3|El evento genera mucha expectativa en los fanáticos; cómo verlo y todo lo que tenés que saber
+NOTICIA3|Así fue el accidente en lancha en Buzios en el que murieron el arquero de Santos y parte de ...
+DETALLE3|Diógenes Vinícius, de 25 años, fue hallado sin vida en la mañana de este miércoles; su agente reveló que saltó al agua para intentar rescatar a su bebé
 FUENTE3|La Nacion
-NOTICIA4|El fuerte descargo de Ángela Torres por los comentarios sobre su cuerpo: "Mi felicidad no de...
-DETALLE4|La cantante disfruta de unos días de descanso junto a su pareja, Marcos Giles, en Río de Janeiro.Compartió una profunda reflexión sobre el impacto de los mensajes que recibe en las redes sociales.
-FUENTE4|Clarin
-NOTICIA5|El presidente de la FIA quiere ponerles un techo a los salarios de los pilotos de F1: "Pront...
-DETALLE5|"Algunos de los pilotos, sin dar nombres, están hablando de más de 110 millones de dólares", señaló Mohammed Ben Sulayem.Los diez pilotos mejor pagos de la F1 percibieron US$ 344,5 millones en 2026, entre salarios y bonificaciones, según Forbes.
-FUENTE5|Clarin
-NOTICIA6|Fútbol a la hora del brindis: los 10 insólitos partidos oficiales que se jugaron un 31 de di...
-DETALLE6|Entre el amateurismo y la Segunda División de 1939, hubo tres jornadas históricas en la víspera de Año Nuevo.El triunfo de Boca en el Viejo Gasómetro, el camino de Independiente al título y el ascenso manchado de Banfield.
-FUENTE6|Clarin
-NOTICIA7|Crimen del abogado Nicolás Britos: quién es el policía preso y qué dicen sus vecinos en un b...
-DETALLE7|Las calles de esta localidad del norte de Córdoba quedó perturbada por la captura del cabo Emanuel Arrieta (36), en cuya casa se sospecha fue cometido el crimen.Los peritos buscaron allí rastros de sangre.La dolorosa despedida de los colegas locales de la víctima.
-FUENTE7|Clarin
-NOTICIA8|Fiestas en yates y caos en el Delta: el negocio fuera de control detrás de la tragedia de Fa...
-DETALLE8|El caso del chico de 22 años que murió ahogado expuso el descontrol de lo que pasa en el agua todos los fines de semana.Denuncian que se incumple con el límite máximo de pasajeros, no se chequea si hay chalecos salvavidas y tripulación idónea. Además, hay caos en el río con las motos de agua y lanchas que pasan a to...
-FUENTE8|Clarin
-NOTICIA9|Cheques por $9.500 millones e instalaciones en estado "deplorable": la "pesada herencia" que...
-DETALLE9|A dos semanas de asumir, la conducción de Nakis detectó compromisos emitidos por la gestión saliente hasta junio de 2027. A ese frente financiero se suma el alarmante diagnóstico edilicio que arrojó un relevamiento en la sede y el estadio. Todo ocurre dentro de un pasivo total que supera los 35,5 millones de dólares...
+NOTICIA4|EN VIVO Año Nuevo 2027 en el mundo
+DETALLE4|El mundo cambia el calendario y celebra la fecha con fuegos artificiales, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
+FUENTE4|Infobae Mundo
+NOTICIA5|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
+DETALLE5|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+FUENTE5|La Nacion
+NOTICIA6|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
+DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE6|La Nacion
+NOTICIA7|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
+DETALLE7|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
+FUENTE7|La Nacion
+NOTICIA8|Ver el Countdown Concert 2027 Starto to World en Netflix: horario para seguir desde la Argen...
+DETALLE8|El evento genera mucha expectativa en los fanáticos; cómo verlo y todo lo que tenés que saber
+FUENTE8|La Nacion
+NOTICIA9|El fuerte descargo de Ángela Torres por los comentarios sobre su cuerpo: "Mi felicidad no de...
+DETALLE9|La cantante disfruta de unos días de descanso junto a su pareja, Marcos Giles, en Río de Janeiro.Compartió una profunda reflexión sobre el impacto de los mensajes que recibe en las redes sociales.
 FUENTE9|Clarin
-NOTICIA10|Se fueron de gira: los personajes de la televisión y el teatro que nos dejaron en 2026
-DETALLE10|Varias partidas dolorosas en los estudios y las tablas en un año que no dio tregua.De Griselda Gambaro a Marcelo Araujo, pasando por María Neves, Rubens Correa, María Rosa Fugazot y Chiche Gelblung.
+NOTICIA10|El presidente de la FIA quiere ponerles un techo a los salarios de los pilotos de F1: "Pront...
+DETALLE10|"Algunos de los pilotos, sin dar nombres, están hablando de más de 110 millones de dólares", señaló Mohammed Ben Sulayem.Los diez pilotos mejor pagos de la F1 percibieron US$ 344,5 millones en 2026, entre salarios y bonificaciones, según Forbes.
 FUENTE10|Clarin
-NOTICIA11|Cuánto cuesta estacionar el auto en Ezeiza y Aeroparque en vacaciones: tarifas de larga esta...
-DETALLE11|Las opciones en cada terminal, junto con los sectores que incluyen traslado o valet parking. También, cuánto se paga si te excedés del horario previsto.
+NOTICIA11|Fútbol a la hora del brindis: los 10 insólitos partidos oficiales que se jugaron un 31 de di...
+DETALLE11|Entre el amateurismo y la Segunda División de 1939, hubo tres jornadas históricas en la víspera de Año Nuevo.El triunfo de Boca en el Viejo Gasómetro, el camino de Independiente al título y el ascenso manchado de Banfield.
 FUENTE11|Clarin
-NOTICIA12|El cantante argentino, ídolo de jóvenes cubanos, que fue despojado de sus bienes por Fidel y...
-DETALLE12|La historia de Luis Aguilé y su éxito fulminante en La Habana de los 50. Su diálogo con el Che antes de dejar la isla sin nada y la historia de amor en Cuba que fue canción.
+NOTICIA12|Crimen del abogado Nicolás Britos: quién es el policía preso y qué dicen sus vecinos en un b...
+DETALLE12|Las calles de esta localidad del norte de Córdoba quedó perturbada por la captura del cabo Emanuel Arrieta (36), en cuya casa se sospecha fue cometido el crimen.Los peritos buscaron allí rastros de sangre.La dolorosa despedida de los colegas locales de la víctima.
 FUENTE12|Clarin
-NOTICIA13|"Vamos a pasar Año Nuevo bajo un árbol": más de 1.100 personas dejaron sus casas en Corrient...
-DETALLE13|El río Paraná ya tocó los 8,37 metros y quedó a sólo dos centímetros de equiparar la cuarta peor crecida que sufrió la ciudad.Solo el 10% de la gente fue a centros de evacuados, ya que en la mayoría no admiten mascotas. Además denuncian que les roban hasta las chapas de sus casas.
+NOTICIA13|Fiestas en yates y caos en el Delta: el negocio fuera de control detrás de la tragedia de Fa...
+DETALLE13|El caso del chico de 22 años que murió ahogado expuso el descontrol de lo que pasa en el agua todos los fines de semana.Denuncian que se incumple con el límite máximo de pasajeros, no se chequea si hay chalecos salvavidas y tripulación idónea. Además, hay caos en el río con las motos de agua y lanchas que pasan a to...
 FUENTE13|Clarin
-NOTICIA14|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
-DETALLE14|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
-FUENTE14|La Nacion
-NOTICIA15|Stand Up Paddle: el entrenamiento que conquista ríos y lagunas para escapar del gimnasio y r...
-DETALLE15|Con raíces en las playas de Hawái y un crecimiento sostenido en la Argentina, la disciplina de remar erguido sobre una tabla ofrece un trabajo físico integral de bajo impacto
-FUENTE15|La Nacion
-NOTICIA16|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
-DETALLE16|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE16|La Nacion
-NOTICIA17|Viral: Cómo es Trapitos, el juego para estacionar en la calle
-DETALLE17|Para su desarrollo, Tomás Cerdeira utilizó el modelo Opus 5.6 de Anthropic; alrededor de 20.000 usuarios ya lo jugaron
-FUENTE17|La Nacion
-NOTICIA18|Starlink, pero en la Luna: Elon Musk presenta el proyecto Lunarlink, para ofrecer internet l...
-DETALLE18|La empresa pide permiso al regulador para lanzar una nueva constelación de satélites para ofrecer el servicio
-FUENTE18|La Nacion
-NOTICIA19|El duelo después de Malvinas: dos veteranos cuentan cómo conviven con las ausencias
-DETALLE19|Los veteranos Gabriel Sagastume y Antonio Reda reflexionan sobre el trauma de la posguerra, la necesidad de procesar el duelo y el poder sanador de los encuentros humanos
+NOTICIA14|Cheques por $9.500 millones e instalaciones en estado "deplorable": la "pesada herencia" que...
+DETALLE14|A dos semanas de asumir, la conducción de Nakis detectó compromisos emitidos por la gestión saliente hasta junio de 2027. A ese frente financiero se suma el alarmante diagnóstico edilicio que arrojó un relevamiento en la sede y el estadio. Todo ocurre dentro de un pasivo total que supera los 35,5 millones de dólares...
+FUENTE14|Clarin
+NOTICIA15|Se fueron de gira: los personajes de la televisión y el teatro que nos dejaron en 2026
+DETALLE15|Varias partidas dolorosas en los estudios y las tablas en un año que no dio tregua.De Griselda Gambaro a Marcelo Araujo, pasando por María Neves, Rubens Correa, María Rosa Fugazot y Chiche Gelblung.
+FUENTE15|Clarin
+NOTICIA16|Cuánto cuesta estacionar el auto en Ezeiza y Aeroparque en vacaciones: tarifas de larga esta...
+DETALLE16|Las opciones en cada terminal, junto con los sectores que incluyen traslado o valet parking. También, cuánto se paga si te excedés del horario previsto.
+FUENTE16|Clarin
+NOTICIA17|El cantante argentino, ídolo de jóvenes cubanos, que fue despojado de sus bienes por Fidel y...
+DETALLE17|La historia de Luis Aguilé y su éxito fulminante en La Habana de los 50. Su diálogo con el Che antes de dejar la isla sin nada y la historia de amor en Cuba que fue canción.
+FUENTE17|Clarin
+NOTICIA18|"Vamos a pasar Año Nuevo bajo un árbol": más de 1.100 personas dejaron sus casas en Corrient...
+DETALLE18|El río Paraná ya tocó los 8,37 metros y quedó a sólo dos centímetros de equiparar la cuarta peor crecida que sufrió la ciudad.Solo el 10% de la gente fue a centros de evacuados, ya que en la mayoría no admiten mascotas. Además denuncian que les roban hasta las chapas de sus casas.
+FUENTE18|Clarin
+NOTICIA19|Stand Up Paddle: el entrenamiento que conquista ríos y lagunas para escapar del gimnasio y r...
+DETALLE19|Con raíces en las playas de Hawái y un crecimiento sostenido en la Argentina, la disciplina de remar erguido sobre una tabla ofrece un trabajo físico integral de bajo impacto
 FUENTE19|La Nacion
-NOTICIA20|Entre máscaras funerarias y ladrillos de barro: así una muestra reconstruye la desconocida v...
-DETALLE20|Una selección de 130 piezas incorpora hallazgos de la Ciudad Dorada, en el Antiguo Egipto. El recorrido documenta rutinas domésticas y oficios de quienes estuvieron vinculados al poder real hace unos tres mil años
-FUENTE20|Infobae Mundo
+NOTICIA20|Viral: Cómo es Trapitos, el juego para estacionar en la calle
+DETALLE20|Para su desarrollo, Tomás Cerdeira utilizó el modelo Opus 5.6 de Anthropic; alrededor de 20.000 usuarios ya lo jugaron
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
