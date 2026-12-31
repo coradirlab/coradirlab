@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.3 C - Despejado - Viento 30.3 km/h E
-ACTUALIZADO|2026-12-31 20:08:22
+CLIMA|15.3 C - Despejado - Viento 27.6 km/h NE
+ACTUALIZADO|2026-12-31 20:41:10
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, EN VIVO: el Presidente permanecerá en funciones todo el verano y...
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|La ley propuesta en Estados Unidos que ayudaría a migrantes que fueron elegibles para el TPS
+DETALLE1|El proyecto H.R. 1589 permitiría a ciertas personas elegibles para el Estatus de Protección Temporal pedir la residencia permanente; sigue en el Congreso y no es ley
 FUENTE1|La Nacion
-NOTICIA2|Estados Unidos atacó Cuba, EN VIVO: Díaz-Canel llamó a un diálogo “respetuoso, serio y respo...
-DETALLE2|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
-FUENTE2|La Nacion
-NOTICIA3|EN VIVO Año Nuevo en el mundo: España y Francia reciben el 2027 con grandes festejos, música...
-DETALLE3|El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
-FUENTE3|Infobae Mundo
-NOTICIA4|La innovadora tecnología con la que el Garrahan logró operar a una niña de 10 años con un tu...
-DETALLE4|Jorge Tartaglione, médico cardiólogo, relató en LN+ la intervención quirúrgica de la menor en una zona crítica; los especialistas utilizaron una técnica endonasal asistida por un sistema de geolocalización de alta precisión
+NOTICIA2|León XIV llamó a recibir 2027 siguiendo el ejemplo de la Virgen María: “Seamos tejedores de ...
+DETALLE2|Durante la celebración del Te Deum en la Basílica de San Pedro, el Pontífice invitó a los fieles a hacer un balance del año con gratitud y alabanza a Dios
+FUENTE2|Infobae Mundo
+NOTICIA3|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
+DETALLE3|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
+FUENTE3|La Nacion
+NOTICIA4|Javier Milei y sus medidas, EN VIVO: el Presidente permanecerá en funciones todo el verano y...
+DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Conrado Estol, neurólogo, alerta sobre la falta de descanso: “Si alguien se duerme en menos ...
-DETALLE5|El neurólogo subrayó la importancia de tener una conducta adecuada a la hora de dormir para poder descansar y rendir mejor al día siguiente
+NOTICIA5|Estados Unidos atacó Cuba, EN VIVO: Díaz-Canel llamó a un diálogo “respetuoso, serio y respo...
+DETALLE5|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE5|La Nacion
-NOTICIA6|Año Nuevo: ocho claves para organizar la cena, ahorrar tiempo y evitar imprevistos
-DETALLE6|Desde las compras hasta una alternativa por si llueve, anticipar algunas decisiones permite llegar al festejo con menos tareas pendientes; cómo distribuir el trabajo y preparar la mesa sin corridas
+NOTICIA6|La nueva reglamentación en Pinamar desalienta las corridas de cuatriciclos, 4x4 y UTV en La ...
+DETALLE6|El municipio endureció los controles en la zona de los médanos con el objetivo de reducir los incidentes viales en picadas y carreras; las quejas de los turistas que se sienten “controlados”
 FUENTE6|La Nacion
-NOTICIA7|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
-DETALLE7|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
-FUENTE7|La Nacion
-NOTICIA8|Balance ARQ 2026: los premios, los hechos relevantes y la obra del año
-DETALLE8|Las noticias más significativas en el universo de la arquitectura, el diseño y la construcción en un año en que la economía no jugó a favor del sector.
-FUENTE8|Clarin
-NOTICIA9|Tragedia en Guaminí: un padre, su hijo y un hombre de 75 años murieron tras un choque en la ...
-DETALLE9|El accidente ocurrió sobre la Ruta Nacional 65, a la altura de Bonifacio; el municipio decretó duelo por dos días
+NOTICIA7|EN VIVO Año Nuevo en el mundo: España y Francia reciben el 2027 con grandes festejos, música...
+DETALLE7|El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
+FUENTE7|Infobae Mundo
+NOTICIA8|La innovadora tecnología con la que el Garrahan logró operar a una niña de 10 años con un tu...
+DETALLE8|Jorge Tartaglione, médico cardiólogo, relató en LN+ la intervención quirúrgica de la menor en una zona crítica; los especialistas utilizaron una técnica endonasal asistida por un sistema de geolocalización de alta precisión
+FUENTE8|La Nacion
+NOTICIA9|Conrado Estol, neurólogo, alerta sobre la falta de descanso: “Si alguien se duerme en menos ...
+DETALLE9|El neurólogo subrayó la importancia de tener una conducta adecuada a la hora de dormir para poder descansar y rendir mejor al día siguiente
 FUENTE9|La Nacion
-NOTICIA10|Piquet vs. Salazar: lo levantó en la ruta, lo ayudó a llegar a la F. 1 y un día lo atacó a l...
-DETALLE10|El insólito hecho ocurrió en el GP de Alemania de 1982 y sorprendió por lo inusual. El brasileño le había ganado el título a Reutemann un año antes
+NOTICIA10|Año Nuevo: ocho claves para organizar la cena, ahorrar tiempo y evitar imprevistos
+DETALLE10|Desde las compras hasta una alternativa por si llueve, anticipar algunas decisiones permite llegar al festejo con menos tareas pendientes; cómo distribuir el trabajo y preparar la mesa sin corridas
 FUENTE10|La Nacion
-NOTICIA11|Pilar Sordo y su reflexión sobre el valor de la existencia: “La única manera de tener concie...
-DETALLE11|La psicóloga y escritora chilena habló en detalle sobre la finitud y el diálogo interno como base de la salud mental
-FUENTE11|La Nacion
-NOTICIA12|Los Angeles Lakers fue vendida por una suma récord en el deporte: 12.500.000.000 de dólares
-DETALLE12|Uno de los equipos más ganadores de la historia de la NBA pasará a manos de nuevos dueños
+NOTICIA11|Balance ARQ 2026: los premios, los hechos relevantes y la obra del año
+DETALLE11|Las noticias más significativas en el universo de la arquitectura, el diseño y la construcción en un año en que la economía no jugó a favor del sector.
+FUENTE11|Clarin
+NOTICIA12|Tragedia en Guaminí: un padre, su hijo y un hombre de 75 años murieron tras un choque en la ...
+DETALLE12|El accidente ocurrió sobre la Ruta Nacional 65, a la altura de Bonifacio; el municipio decretó duelo por dos días
 FUENTE12|La Nacion
-NOTICIA13|Récord de ciudades en alerta desde que comenzó a golpear El Niño
-DETALLE13|
+NOTICIA13|Piquet vs. Salazar: lo levantó en la ruta, lo ayudó a llegar a la F. 1 y un día lo atacó a l...
+DETALLE13|El insólito hecho ocurrió en el GP de Alemania de 1982 y sorprendió por lo inusual. El brasileño le había ganado el título a Reutemann un año antes
 FUENTE13|La Nacion
-NOTICIA14|Un cisne rescatado que había resultado herido en un incidente con un hilo de pesca regresó a...
-DETALLE14|El ave acuática volvió a su hábitat natural luego de recibir atención veterinaria.Ocurrió en Inglaterra.
-FUENTE14|Clarin
-NOTICIA15|Hackearon la empresa que procesa pagos de Visa, Mastercard y American Express, y miles de cl...
-DETALLE15|Prisma sufrió una filtración de datos por un ciberataque e inhabilitó los plásticos como medida preventiva.Los bancos ya les están comunicando la situación a los clientes afectados, que recibirán una reimpresión de sus tarjetas.
-FUENTE15|Clarin
-NOTICIA16|Arsenal se aseguró a su joya: los récords de Max Dowman, que al cumplir 17 años firmó su pri...
-DETALLE16|El adolescente bate marcas de precocidad en la Premier y la Champions League; el incial de su carrera profesional fue un golazo
+NOTICIA14|Pilar Sordo y su reflexión sobre el valor de la existencia: “La única manera de tener concie...
+DETALLE14|La psicóloga y escritora chilena habló en detalle sobre la finitud y el diálogo interno como base de la salud mental
+FUENTE14|La Nacion
+NOTICIA15|Los Angeles Lakers fue vendida por una suma récord en el deporte: 12.500.000.000 de dólares
+DETALLE15|Uno de los equipos más ganadores de la historia de la NBA pasará a manos de nuevos dueños
+FUENTE15|La Nacion
+NOTICIA16|Récord de ciudades en alerta desde que comenzó a golpear El Niño
+DETALLE16|
 FUENTE16|La Nacion
-NOTICIA17|Estuvo perdido durante semanas en el desierto de Arizona y sobrevivió hasta que unos descono...
-DETALLE17|El hombre estaba perdido desde el Día de Acción de Gracias. La escasa cobertura telefónica dificultó el operativo de rescate en el condado de Yavapai.
+NOTICIA17|Un cisne rescatado que había resultado herido en un incidente con un hilo de pesca regresó a...
+DETALLE17|El ave acuática volvió a su hábitat natural luego de recibir atención veterinaria.Ocurrió en Inglaterra.
 FUENTE17|Clarin
-NOTICIA18|Quiniela de Santa Fe: resultado del sorteo de la Nocturna de hoy, jueves 31 de diciembre
-DETALLE18|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+NOTICIA18|Hackearon la empresa que procesa pagos de Visa, Mastercard y American Express, y miles de cl...
+DETALLE18|Prisma sufrió una filtración de datos por un ciberataque e inhabilitó los plásticos como medida preventiva.Los bancos ya les están comunicando la situación a los clientes afectados, que recibirán una reimpresión de sus tarjetas.
 FUENTE18|Clarin
-NOTICIA19|Quiniela de Córdoba: resultado del sorteo de la Nocturna de hoy, jueves 31 de diciembre
-DETALLE19|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
-FUENTE19|Clarin
-NOTICIA20|Él se jubiló después de 28 años como policía y ella dejó la docencia: se mudaron a una cabañ...
-DETALLE20|Él era policía y ella maestra: abandonaron sus carreras para vivir en una cabaña en medio de la nada.
+NOTICIA19|Arsenal se aseguró a su joya: los récords de Max Dowman, que al cumplir 17 años firmó su pri...
+DETALLE19|El adolescente bate marcas de precocidad en la Premier y la Champions League; el incial de su carrera profesional fue un golazo
+FUENTE19|La Nacion
+NOTICIA20|Estuvo perdido durante semanas en el desierto de Arizona y sobrevivió hasta que unos descono...
+DETALLE20|El hombre estaba perdido desde el Día de Acción de Gracias. La escasa cobertura telefónica dificultó el operativo de rescate en el condado de Yavapai.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
