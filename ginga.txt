@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|18.4 C - Nublado - Viento 10.5 km/h N
-ACTUALIZADO|2026-12-30 23:22:19
+CLIMA|18.3 C - Parcialmente nublado - Viento 9.4 km/h NO
+ACTUALIZADO|2026-12-31 00:01:18
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Estados Unidos atacó Cuba, EN VIVO: La Habana negó que haya negociaciones con Washington, au...
-DETALLE1|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA1|Las impactantes imágenes de la crecida del Río de la Plata: superó los tres metros y provocó...
+DETALLE1|El Servicio de Hidrografía Naval (SHN) emitió una serie de alertas; también afectó a sectores cercanos, como Quilmes y Avellaneda
 FUENTE1|La Nacion
-NOTICIA2|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
-DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE2|La Nacion
-NOTICIA3|Quiénes eran las tres víctimas que viajaban en la lancha junto al arquero del Santos Diógene...
-DETALLE3|El cuerpo del futbolista fue encontrado este miércoles por la mañana; las autoridades investigan las causas del incidente
+NOTICIA2|La misión de paz de Naciones Unidas en el Líbano concluyó su mandato y prepara su retirada
+DETALLE2|El Consejo de Seguridad fijó un plazo de doce meses para completar la salida, durante el cual los efectivos mantendrán las funciones prioritarias previstas en las resoluciones 2790 de 2025 y 2844 de 2026
+FUENTE2|Infobae Mundo
+NOTICIA3|La Habana negó que haya negociaciones con Washington, aunque se mostró dispuesta al diálogo
+DETALLE3|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE3|La Nacion
-NOTICIA4|Por el trágico vuelco: salidas de Buquebus demoradas, quejas y turistas que deciden irse por...
-DETALLE4|Hay problemas con los servicios de la empresa tras la muerte de un trabajador durante una maniobra en Colonia pasado el mediodía; confusión y ansiedad a ambos lados del río
+NOTICIA4|Una avioneta de la Fuerza Aérea de Ecuador se estrelló durante un aterrizaje de emergencia: ...
+DETALLE4|La aeronave trasladaba a cinco personas cuando reportó una pérdida total de los controles y sobrepasó la pista del aeropuerto de Cuenca; el Ministerio de Defensa confirmó los nombres de las víctimas
 FUENTE4|La Nacion
-NOTICIA5|Tenía 100 años: murió Haydée Carrique de Capelle, una mujer ligada a los orígenes de un camb...
-DETALLE5|Fue la esposa de Enrique Capelle, uno de los fundadores del Movimiento CREA; dedicó gran parte de su vida al sector y al trabajo con la comunidad rural del oeste bonaerense
+NOTICIA5|Tragedia en Mendoza: murió un bebé de seis meses tras el vuelco de un auto en la Ruta 7
+DETALLE5|El accidente ocurrió en el departamento de La Paz; las circunstancias que desencadenaron el accidente todavía no fueron esclarecidas
 FUENTE5|La Nacion
-NOTICIA6|Una avioneta de la Fuerza Aérea de Ecuador se estrelló durante un aterrizaje de emergencia y...
-DETALLE6|El aparato trasladaba a cinco personas cuando reportó una pérdida total de los controles y sobrepasó la pista del aeropuerto de Cuenca; las autoridades aún no precisaron el saldo que dejó el siniestro
+NOTICIA6|Por el trágico vuelco: salidas de Buquebus demoradas, quejas y turistas que decidieron irse ...
+DETALLE6|Hay problemas con los servicios de la empresa tras la muerte de un trabajador durante una maniobra en Colonia pasado el mediodía; confusión y ansiedad a ambos lados del río
 FUENTE6|La Nacion
-NOTICIA7|El 2026 consagró a Venezuela en el beisbol y tuvo dos finales mundiales con sello latino en ...
-DETALLE7|Miami y Nueva Jersey recibieron los duelos decisivos del Clásico y de la Copa del Mundo, que rompieron marcas de audiencia en inglés y en español en el país.
+NOTICIA7|La agenda de la TV del jueves: el Mundial 2026 y los especiales en el último día del año
+DETALLE7|La actividad deportiva en el último día del año, disponible a través de las pantallas
 FUENTE7|La Nacion
-NOTICIA8|El piloto de Fórmula 1 Lando Norris recibe una distinción del rey Carlos III
-DETALLE8|El campeón de 2025 figura entre las 1171 personas de la lista de honores
+NOTICIA8|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
+DETALLE8|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE8|La Nacion
-NOTICIA9|“Muy buen comienzo de verano”: casi 110.000 argentinos ya ingresaron a Uruguay y lideraron l...
-DETALLE9|Entre el 20 y el 29 de diciembre, representaron casi la mitad de las entradas al país; en Punta del Este, las matrículas argentinas concentraron el 60% de los vuelos privados el último fin de semana
+NOTICIA9|Quiénes eran las tres víctimas que viajaban en la lancha junto al arquero del Santos Diógene...
+DETALLE9|El cuerpo del futbolista fue encontrado este miércoles por la mañana; las autoridades investigan las causas del incidente
 FUENTE9|La Nacion
-NOTICIA10|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
-DETALLE10|Donald Trump dijo en la cena de la cumbre Escudo de las Américas que su Gobierno quiere “una Cuba libre”; el mandatario cubano, Miguel Díaz-Canel, insistió en que su país “jamás renunciará a su derecho a defenderse”
+NOTICIA10|Tenía 100 años: murió Haydée Carrique de Capelle, una mujer ligada a los orígenes de un camb...
+DETALLE10|Fue la esposa de Enrique Capelle, uno de los fundadores del Movimiento CREA; dedicó gran parte de su vida al sector y al trabajo con la comunidad rural del oeste bonaerense
 FUENTE10|La Nacion
-NOTICIA11|A 22 años de Cromañón, sobrevivientes y familiares de víctimas participaron en una misa
-DETALLE11|El evento, que se realizó en la Catedral de Buenos Aires, fue encabezado por Jorge García Cuerva; también hubo una movilización desde Plaza de Mayo hacia el Santuario de Once y un acto en el que cantó Patricio Fontanet
+NOTICIA11|El 2026 consagró a Venezuela en el beisbol y tuvo dos finales mundiales con sello latino en ...
+DETALLE11|Miami y Nueva Jersey recibieron los duelos decisivos del Clásico y de la Copa del Mundo, que rompieron marcas de audiencia en inglés y en español en el país.
 FUENTE11|La Nacion
-NOTICIA12|A qué hora es el Countdown Concert 2027 desde Tokio en Netflix
-DETALLE12|La transmisión se dará este jueves a las 8, horario de Argentina; quiénes pueden verlo
+NOTICIA12|El piloto de Fórmula 1 Lando Norris recibe una distinción del rey Carlos III
+DETALLE12|El campeón de 2025 figura entre las 1171 personas de la lista de honores
 FUENTE12|La Nacion
-NOTICIA13|Platón y el sentido de la vida: “Vamos en busca de un saber que no vamos a alcanzar”
-DETALLE13|En una entrevista exlusiva para LA NACION, el filósofo argentino Darío Sztajnszrajber profundizó en la definición de la filosofía y en el concepto de “sentirse realizado”
-FUENTE13|La Nacion
-NOTICIA14|Año Nuevo en la costa: El Niño marca el inicio de la temporada y en Pinamar esperan que se c...
-DETALLE14|Cientos de visitantes ya pasean por el balneario; las reservas para la primera quincena de enero aún son tímidas; entre el optimismo y la incertidumbre
-FUENTE14|La Nacion
-NOTICIA15|Tras el brote mortal de meningitis, clausuran el principal hospital de PAMI en Mendoza por n...
-DETALLE15|A fines de octubre, dos pacientes murieron tras contraer una bacteria y otros cinco se contagiaron; desde Salud provincial, dijeron que es un cierre preventivo
-FUENTE15|La Nacion
-NOTICIA16|Noticias de Mamdani: las siete promesas que el alcalde de Nueva York no logró en 2026
-DETALLE16|Zohran Mamdani está por cumplir un año como alcalde de Nueva York y aún tiene siete promesas pendientes. Conoce qué pasó con las viviendas y supermercados municipales
-FUENTE16|La Nacion
-NOTICIA17|El DHS confirma que el formulario N-400 del Uscis cambiará en enero 2027 para inmigrantes qu...
-DETALLE17|El formulario N-400 pedirá desde el 19 de enero los usuarios de redes sociales de cinco años. Qué cambia para los residentes que buscan la ciudadanía.
+NOTICIA13|Quiniela de Córdoba: resultado del sorteo de la Nocturna de hoy, miércoles 30 de diciembre
+DETALLE13|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE13|Clarin
+NOTICIA14|Quiniela Nacional: resultado del sorteo de la Nocturna de hoy, miércoles 30 de diciembre
+DETALLE14|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE14|Clarin
+NOTICIA15|Quiniela de la Provincia: resultado del sorteo de la Nocturna de hoy, miércoles 30 de diciembre
+DETALLE15|Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.
+FUENTE15|Clarin
+NOTICIA16|Quiniela de Santa Fe: resultado del sorteo de la Nocturna de hoy, miércoles 30 de diciembre
+DETALLE16|Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.
+FUENTE16|Clarin
+NOTICIA17|“Muy buen comienzo de verano”: casi 110.000 argentinos ya ingresaron a Uruguay y lideraron l...
+DETALLE17|Entre el 20 y el 29 de diciembre, representaron casi la mitad de las entradas al país; en Punta del Este, las matrículas argentinas concentraron el 60% de los vuelos privados el último fin de semana
 FUENTE17|La Nacion
-NOTICIA18|El gobernador de Misiones pidió ayuda a Nación ante las demoras de 72 horas en el paso front...
-DETALLE18|Hugo Passalacqua exigió que el Gobierno nacional intervenga y tome “medidas concretas”; hay filas de hasta ocho kilómetros y más de 300 camiones varados
-FUENTE18|La Nacion
-NOTICIA19|Cuando la mente no para: cómo cortar el ciclo de pensamientos repetitivos y descansar de verdad
-DETALLE19|La mente no se ‘apaga’ en estado de reposo, pero aprender algo nuevo o superar un reto puede ayudar a disminuir el agotamiento acumulado
+NOTICIA18|Proponen otorgar hasta 50.000 dólares para comprar la primera vivienda en Estados Unidos: qu...
+DETALLE18|La iniciativa busca ofrecer hasta US$50.000 a compradores jóvenes que cumplan ciertos requisitos.El plan también incluye fondos para construir o rehabilitar viviendas más accesibles.
+FUENTE18|Clarin
+NOTICIA19|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
+DETALLE19|Donald Trump dijo en la cena de la cumbre Escudo de las Américas que su Gobierno quiere “una Cuba libre”; el mandatario cubano, Miguel Díaz-Canel, insistió en que su país “jamás renunciará a su derecho a defenderse”
 FUENTE19|La Nacion
-NOTICIA20|Damián Szifrón reveló que Clint Eastwood quiso dirigir una remake de Relatos Salvajes
-DETALLE20|El cineasta argentino contó que el fallecido realizador de Hollywood estuvo interesado en llevar a cabo una nueva versión de su exitosa película; el emotivo posteo generó furor en las redes
+NOTICIA20|A 22 años de Cromañón, sobrevivientes y familiares de víctimas participaron en una misa
+DETALLE20|El evento, que se realizó en la Catedral de Buenos Aires, fue encabezado por Jorge García Cuerva; también hubo una movilización desde Plaza de Mayo hacia el Santuario de Once y un acto en el que cantó Patricio Fontanet
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
