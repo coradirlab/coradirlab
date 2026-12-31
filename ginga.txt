@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|21.8 C - Mayormente despejado - Viento 16.9 km/h SE
-ACTUALIZADO|2026-12-31 12:01:19
+CLIMA|21.7 C - Parcialmente nublado - Viento 15.9 km/h SE
+ACTUALIZADO|2026-12-31 12:29:57
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Un video muestra al arquero de Santos antes del accidente en Buzios: se mete al mar con chal...
-DETALLE1|Las imágenes fueron enviadas por la madre de Diógenes Vinícius a una amiga entre las 12 y las 14 del martes; por el vuelco murieron el futbolista, su madre, su hijo y la niñera del menor
+NOTICIA1|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
+DETALLE1|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE1|La Nacion
-NOTICIA2|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
-DETALLE2|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
-FUENTE2|La Nacion
-NOTICIA3|EN VIVO Año Nuevo en el mundo: Japón, Corea del Norte y Corea del Sur reciben al 2027
-DETALLE3|El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
-FUENTE3|Infobae Mundo
-NOTICIA4|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
-DETALLE4|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA2|EN VIVO Año Nuevo en el mundo: Japón, Corea del Norte y Corea del Sur reciben al 2027
+DETALLE2|El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
+FUENTE2|Infobae Mundo
+NOTICIA3|Feriados 2027 para imprimir: cómo conseguir el calendario y por qué es una tradición
+DETALLE3|La opción en papel permite visualizar mejor los períodos de descanso del año y anotar los eventos relevantes de cada mes
+FUENTE3|La Nacion
+NOTICIA4|Una poderosa tormenta azota California: inundaciones, evacuaciones y festejos de Año Nuevo c...
+DETALLE4|Las intensas lluvias causaron en el norte del estado y ahora amenazan al sur; postergaron el tradicional Desfile de las Rosas y advirtieron que Malibú “podría quedar como una isla”
 FUENTE4|La Nacion
-NOTICIA5|Tomar un avión en la Argentina: cuáles son las nuevas opciones, según adónde vayas
-DETALLE5|El Gobierno contabiliza 40 nuevas conexiones de pasajeros, entre servicios regulares y estacionales; algunas no lograron consolidarse y para 2027 se prevén nuevas incorporaciones
+NOTICIA5|Los vuelos que despegarán en 2027 y aterrizarán en 2026
+DETALLE5|Son al menos 37; muchos de ellos conectan China o Japón con Estados Unidos o las islas del Pacífico
 FUENTE5|La Nacion
-NOTICIA6|Santos prepara el último adiós a Diógenes Vinicius: una despedida familiar y un gesto con su...
-DETALLE6|El arquero de 25 años será velado junto a su bebé y su madre, también víctimas del accidente en Búzios; la institución busca acompañar económicamente a su viuda
+NOTICIA6|Así es el ritual del billete en el zapato que se hace en Año Nuevo para atraer dinero en 2027
+DETALLE6|La cábala se prepara antes de la medianoche del 31 de diciembre y pide un billete de cualquier valor; en qué zapato se pone, qué simboliza y qué se hace luego
 FUENTE6|La Nacion
-NOTICIA7|A los 77 años, murió Dora Isdatne, una artista que unió la cerámica, el color y la escultura
-DETALLE7|Se formó en la Argentina y en Francia, donde vivió varios años; el cruce entre la naturaleza, el artificio y la materia caracteriza su obra
+NOTICIA7|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
+DETALLE7|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
 FUENTE7|La Nacion
-NOTICIA8|De qué murió Carlos Robles, actor español de 46 años
-DETALLE8|El intérprete falleció tras una caída desde diez metros de altura en una nave industrial de Toledo; los gremios calificaron el hecho como un accidente evitable
+NOTICIA8|En fotos: la reina Máxima despide el año en Punta del Este, con look de verano y un almuerzo...
+DETALLE8|Tras celebrar la Navidad en la Patagonia, la monarca de los Países Bajos disfruta de unos días de descanso en la costa uruguaya junto a su familia
 FUENTE8|La Nacion
-NOTICIA9|Murió Peter Walker, el primer hombre Marlboro
-DETALLE9|El modelo y actor estadounidense murió el 12 de diciembre, pero recién este miércoles se confirmó oficialmente la noticia; tenía 99 años
+NOTICIA9|La innovadora tecnología con la que el Garrahan logró operar a una niña de 10 años con un tu...
+DETALLE9|Jorge Tartaglione, médico cardiólogo, relató en LN+ la intervención quirúrgica de la menor en una zona crítica; los especialistas utilizaron una técnica endonasal asistida por un sistema de geolocalización de alta precisión
 FUENTE9|La Nacion
-NOTICIA10|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
-DETALLE10|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA10|Facundo Pereyra, gastroenterólogo, sobre cómo disfrutar de las fiestas y las comidas sin cul...
+DETALLE10|El especialista propuso flexibilizar la alimentación durante las celebraciones sin perder de vista los hábitos cotidianos; por qué destacó la importancia de comer despacio y moderar las cantidades
 FUENTE10|La Nacion
-NOTICIA11|Trump analiza reanudar los ataques contra Irán y Teherán responde: “Estamos más preparados q...
-DETALLE11|Según medios norteamericanos, el mandatario se reunió con su equipo de seguridad para debatir los próximos pasos del conflicto
+NOTICIA11|Mario Alonso Puig, médico, revela la importancia de expresar las emociones: “Aguantarse, enf...
+DETALLE11|El cirujano y conferencista español reflexionó, en diálogo con LA NACION, sobre el bienestar, el amor y la importancia de aceptar las propias heridas
 FUENTE11|La Nacion
-NOTICIA12|Impuestos, multas y transporte: lo que cambia en la economía a partir de mañana
-DETALLE12|Son medidas que habían sido anunciadas en 2026 y entran en vigencia en enero de 2027
+NOTICIA12|Año Nuevo: ocho claves para organizar la cena, ahorrar tiempo y evitar imprevistos
+DETALLE12|Desde las compras hasta una alternativa por si llueve, anticipar algunas decisiones permite llegar al festejo con menos tareas pendientes; cómo distribuir el trabajo y preparar la mesa sin corridas
 FUENTE12|La Nacion
-NOTICIA13|Alina Fernández, hija de Fidel Castro exiliada en Florida: “El gobierno cubano necesita ser ...
-DETALLE13|Alina Fernández, hija de Fidel Castro y exiliada en Florida, advirtió que el régimen cubano no dejará el poder voluntariamente y pidió no subestimarlo
+NOTICIA13|Conrado Estol, neurólogo, alerta sobre la falta de descanso: “Si alguien se duerme en menos ...
+DETALLE13|El neurólogo subrayó la importancia de tener una conducta adecuada a la hora de dormir para poder descansar y rendir mejor al día siguiente
 FUENTE13|La Nacion
-NOTICIA14|Qué no hay que hacer en Año Nuevo para no atraer mala suerte: las tradiciones que advierten ...
-DETALLE14|De no barrer tras el brindis a cuidar el clima en la mesa, un repaso por los tabúes más repetidos entre el 31 de diciembre y el 1° de enero
+NOTICIA14|Pilar Sordo y su reflexión sobre el valor de la existencia: “La única manera de tener concie...
+DETALLE14|La psicóloga y escritora chilena habló en detalle sobre la finitud y el diálogo interno como base de la salud mental
 FUENTE14|La Nacion
-NOTICIA15|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE15|Al no haber mercados financieros hoy, se toman como referencia los cierres de ayer, último día hábil; la divisa oficial operó a $1655 para la venta, mientras que el blue lo hizo a $1715 para la misma operación
+NOTICIA15|Año Nuevo: se viene un frente frío que llegará acompañado de una sudestada, tormentas matuti...
+DETALLE15|El cambio de tiempo también favorecerá una crecida del Río de la Plata y precipitaciones intensas en el Litoral; cómo evolucionarán las condiciones para la cena y el brindis del 31
 FUENTE15|La Nacion
-NOTICIA16|Facundo Pereyra, gastroenterólogo, sobre cómo disfrutar de las fiestas y las comidas sin cul...
-DETALLE16|El especialista propuso flexibilizar la alimentación durante las celebraciones sin perder de vista los hábitos cotidianos; por qué destacó la importancia de comer despacio y moderar las cantidades
+NOTICIA16|Una frase de El Principito para repensar el amor propio y cómo manejamos las emociones en nu...
+DETALLE16|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE16|La Nacion
-NOTICIA17|Mario Alonso Puig, médico, revela la importancia de expresar las emociones: “Aguantarse, enf...
-DETALLE17|El cirujano y conferencista español reflexionó, en diálogo con LA NACION, sobre el bienestar, el amor y la importancia de aceptar las propias heridas
+NOTICIA17|Joseph Pilates, creador del método de entrenamiento: “Los hábitos incorrectos en el día a dí...
+DETALLE17|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
 FUENTE17|La Nacion
-NOTICIA18|Año Nuevo: ocho claves para organizar la cena, ahorrar tiempo y evitar imprevistos
-DETALLE18|Desde las compras hasta una alternativa por si llueve, anticipar algunas decisiones permite llegar al festejo con menos tareas pendientes; cómo distribuir el trabajo y preparar la mesa sin corridas
+NOTICIA18|Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de ...
+DETALLE18|Donald Trump dijo en la cena de la cumbre Escudo de las Américas que su Gobierno quiere “una Cuba libre”; el mandatario cubano, Miguel Díaz-Canel, insistió en que su país “jamás renunciará a su derecho a defenderse”
 FUENTE18|La Nacion
-NOTICIA19|Conrado Estol, neurólogo, alerta sobre la falta de descanso: “Si alguien se duerme en menos ...
-DETALLE19|El neurólogo subrayó la importancia de tener una conducta adecuada a la hora de dormir para poder descansar y rendir mejor al día siguiente
+NOTICIA19|Qué se sabe de la muerte de Facundo Herrera en San Fernando: encontraron el cuerpo del joven...
+DETALLE19|Fuentes judiciales confirmaron a LA NACION el hallazgo; el joven, de 22 años, había caído al agua en el Río Luján en el marco de un festejo con compañeros de trabajo y era buscado desde el lunes
 FUENTE19|La Nacion
-NOTICIA20|Pilar Sordo y su reflexión sobre el valor de la existencia: “La única manera de tener concie...
-DETALLE20|La psicóloga y escritora chilena habló en detalle sobre la finitud y el diálogo interno como base de la salud mental
+NOTICIA20|In memoriam: artistas, escritores e intelectuales que partieron en 2026
+DETALLE20|Un repaso por las personalidades de la cultura que murieron este año y el recuerdo de su trayectoria, sus palabras y su legado
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
