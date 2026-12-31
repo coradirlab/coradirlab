@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|22.7 C - Despejado - Viento 12.3 km/h NE
-ACTUALIZADO|2026-12-31 18:01:10
+CLIMA|22.7 C - Despejado - Viento 11.7 km/h E
+ACTUALIZADO|2026-12-31 18:16:57
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|“¿A dónde van?“ Turistas de todo el mundo palpitan las exclusivas fiestas de Año Nuevo en Pu...
-DETALLE1|La oferta para recibir 2027 incluye DJ internacionales, fiestas frente al mar o en hoteles, propuestas con cena y baile, y hasta una salida en barco hacia la isla Gorriti
+NOTICIA1|Su cámara de seguridad captó el momento del ataque de EE.UU. a Cuba: “Sentí miedo como nunca...
+DETALLE1|Guillermo Sánchez, de 34 años, se despertó el lunes a la madrugada por el ruido de una explosión, sin saber que se trataba de un ataque de Estados Unidos a metros de su gimnasio
 FUENTE1|La Nacion
-NOTICIA2|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
-DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
+DETALLE2|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE2|La Nacion
-NOTICIA3|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
-DETALLE3|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
-FUENTE3|La Nacion
-NOTICIA4|Un ciberataque a Prisma obligó a bloquear miles de tarjetas de crédito Visa, Mastercard y Am...
-DETALLE4|Los atacantes obtuvieron datos de los plásticos y ya comenzó su reemplazo; qué deben hacer los afectados y por qué algunos pueden seguir pagando con el celular
+NOTICIA3|EN VIVO Año Nuevo en el mundo: El cielo de Bahréin se ilumina con fuegos artificiales para r...
+DETALLE3|El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
+FUENTE3|Infobae Mundo
+NOTICIA4|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
+DETALLE4|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
 FUENTE4|La Nacion
-NOTICIA5|Las fotos y el mensaje de fin de año de Mateo Retegui, el delantero que interesa a River par...
-DETALLE5|En Instagram, el delantero de la selección de Italia publicó entre varias imágenes una con su padre, Carlos, que atraviesa un cáncer
+NOTICIA5|Mario Alonso Puig, médico, revela la importancia de expresar las emociones: “Aguantarse, enf...
+DETALLE5|El cirujano y conferencista español reflexionó, en diálogo con LA NACION, sobre el bienestar, el amor y la importancia de aceptar las propias heridas
 FUENTE5|La Nacion
-NOTICIA6|Confirman que una empresa de Tofoni no puede ser querellante en una causa contra la AFA
-DETALLE6|Así lo decidió la Sala V de la Cámara Nacional de Apelaciones en lo Criminal y Correccional; de todos modos, la compañía puede volver a hacer el reclamo en el futuro
+NOTICIA6|Anunciaron un paro de cuatro horas en el sector marítimo uruguayo tras la muerte de un traba...
+DETALLE6|La medida fue convocada para este jueves, entre las 9 y las 13, por la Intergremial Marítima; la empresa aseguró que sus servicios operaban con normalidad
 FUENTE6|La Nacion
-NOTICIA7|El deseo de fin de año de León XIV: “Mirar el mundo desde abajo, con los ojos de quien sufre”
-DETALLE7|El Pontífice, que despidió el 2026 con el tradicional “Te Deum” en la Basílica de San Pedro, también pidió invertir con renovado ímpetu en la educación
+NOTICIA7|Año Nuevo: se viene un frente frío que llegará acompañado de una sudestada, tormentas matuti...
+DETALLE7|El cambio de tiempo también favorecerá una crecida del Río de la Plata y precipitaciones intensas en el Litoral; cómo evolucionarán las condiciones para la cena y el brindis del 31
 FUENTE7|La Nacion
-NOTICIA8|Hábitos saludables: 10 expertos comparten sus principales enseñanzas de 2026
-DETALLE8|De la psicología a la nutrición, pasando por la longevidad, la medicina y la neurociencia: las voces de referentes que inspiran una vida más sana
+NOTICIA8|Tenebris Somnia: cómo es el multipremiado juego argentino de terror que combina pixel art co...
+DETALLE8|El proyecto de Andrés Borghi y Saibot Studios ya cosecha varios premios internacionales y fue elegido el mejor de Latinoamérica; el testimonio de Clara Kovacic, la actriz que da vida a la protagonista
 FUENTE8|La Nacion
-NOTICIA9|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
-DETALLE9|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
+NOTICIA9|“¿A dónde van?“ Turistas de todo el mundo palpitan las exclusivas fiestas de Año Nuevo en Pu...
+DETALLE9|La oferta para recibir 2027 incluye DJ internacionales, fiestas frente al mar o en hoteles, propuestas con cena y baile, y hasta una salida en barco hacia la isla Gorriti
 FUENTE9|La Nacion
-NOTICIA10|Investigan un doble crimen en San Martín cometido por un tirador en motocicleta
-DETALLE10|Familiares y amigos de las víctimas señalan la responsabilidad en los disparos de un presunto narco conocido como Tiki, que es buscado por la policía
+NOTICIA10|Qué hacer si tu tarjeta de crédito quedó bloqueada por el ciberataque a Prisma
+DETALLE10|Aunque el plástico puede estar bloqueado, hay una chance de usar la tarjeta en su versión virtual
 FUENTE10|La Nacion
-NOTICIA11|Gwyneth Paltrow, acusada de destratar a una compañera durante el rodaje de Emma: “¿Quién sos...
-DETALLE11|La actriz británica Ruth Jones recordó el mal momento que vivió junto a la ganadora del Oscar en los comienzos de su carrera
+NOTICIA11|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
+DETALLE11|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE11|La Nacion
-NOTICIA12|Lula dejó afuera del gobierno a la ambientalista Marina Silva y provocó una ola de críticas ...
-DETALLE12|La exministra, reconocida en todo el mundo por su defensa de la Amazonia, salió al cruce del presidente después de que este atribuyera su exclusión del gabinete al cansancio de la dirigente
+NOTICIA12|Un ciberataque a Prisma obligó a bloquear miles de tarjetas de crédito Visa, Mastercard y Am...
+DETALLE12|Los atacantes obtuvieron datos de los plásticos y ya comenzó su reemplazo; qué deben hacer los afectados y por qué algunos pueden seguir pagando con el celular
 FUENTE12|La Nacion
-NOTICIA13|San Isidro: finalizó una megaobra hidráulica clave para evitar anegamientos y reabrió así un...
-DETALLE13|Con financiamiento 100% municipal, se completaron los más de 2000 metros de conductos subterráneos que habían quedado inconclusos
+NOTICIA13|Las fotos y el mensaje de fin de año de Mateo Retegui, el delantero que interesa a River par...
+DETALLE13|En Instagram, el delantero de la selección de Italia publicó entre varias imágenes una con su padre, Carlos, que atraviesa un cáncer
 FUENTE13|La Nacion
-NOTICIA14|EN VIVO Año Nuevo en el mundo: Emiratos Árabes Unidos recibió el 2027 con un impactante show...
-DETALLE14|El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
-FUENTE14|Infobae Mundo
-NOTICIA15|El joven prodigio hijo de inmigrantes que se recibió con 42 matrículas de honor: “Mi padre s...
-DETALLE15|Sharan Haresh Belani completó su formación en la Universidad de Granada con un desempeño académico excepcional; el estudiante atribuye su éxito al esfuerzo familiar y a una disciplina constante
+NOTICIA14|Confirman que una empresa de Tofoni no puede ser querellante en una causa contra la AFA
+DETALLE14|Así lo decidió la Sala V de la Cámara Nacional de Apelaciones en lo Criminal y Correccional; de todos modos, la compañía puede volver a hacer el reclamo en el futuro
+FUENTE14|La Nacion
+NOTICIA15|El deseo de fin de año de León XIV: “Mirar el mundo desde abajo, con los ojos de quien sufre”
+DETALLE15|El Pontífice, que despidió el 2026 con el tradicional “Te Deum” en la Basílica de San Pedro, también pidió invertir con renovado ímpetu en la educación
 FUENTE15|La Nacion
-NOTICIA16|Facundo Pereyra, gastroenterólogo, sobre cómo disfrutar de las fiestas y las comidas sin cul...
-DETALLE16|El especialista propuso flexibilizar la alimentación durante las celebraciones sin perder de vista los hábitos cotidianos; por qué destacó la importancia de comer despacio y moderar las cantidades
+NOTICIA16|Hábitos saludables: 10 expertos comparten sus principales enseñanzas de 2026
+DETALLE16|De la psicología a la nutrición, pasando por la longevidad, la medicina y la neurociencia: las voces de referentes que inspiran una vida más sana
 FUENTE16|La Nacion
-NOTICIA17|Una frase de El Principito para repensar el amor propio y cómo manejamos las emociones en nu...
-DETALLE17|La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA17|Investigan un doble crimen en San Martín cometido por un tirador en motocicleta
+DETALLE17|Familiares y amigos de las víctimas señalan la responsabilidad en los disparos de un presunto narco conocido como Tiki, que es buscado por la policía
 FUENTE17|La Nacion
-NOTICIA18|Se complica la situación del funcionario judicial acusado de ser proveedor de una banda narco
-DETALLE18|El juez federal Juan Manuel Culotta procesó con prisión preventiva a Fernando Pascarella; el magistrado además le trabó un embargo sobre sus bienes hasta cubrir la suma de $40.000.000
+NOTICIA18|Gwyneth Paltrow, acusada de destratar a una compañera durante el rodaje de Emma: “¿Quién sos...
+DETALLE18|La actriz británica Ruth Jones recordó el mal momento que vivió junto a la ganadora del Oscar en los comienzos de su carrera
 FUENTE18|La Nacion
-NOTICIA19|Copa Familia de polo: el torneo que fomenta el juego entre generaciones de parientes sin gri...
-DETALLE19|Protagonizado por muchos chicos y mujeres, el certamen cumplió este año su 33ª realización, con 44 participantes en dos divisiones
+NOTICIA19|Lula dejó afuera del gobierno a la ambientalista Marina Silva y provocó una ola de críticas ...
+DETALLE19|La exministra, reconocida en todo el mundo por su defensa de la Amazonia, salió al cruce del presidente después de que este atribuyera su exclusión del gabinete al cansancio de la dirigente
 FUENTE19|La Nacion
-NOTICIA20|San Telmo: un vendedor ambulante atacó a un hombre que no quiso comprarle, se enfrentó con l...
-DETALLE20|El episodio ocurrió en la intersección de Estados Unidos y Defensa, a solo metros de la Plaza Dorrego, y fue captado por el teléfono celular de un particular
+NOTICIA20|San Isidro: finalizó una megaobra hidráulica clave para evitar anegamientos y reabrió así un...
+DETALLE20|Con financiamiento 100% municipal, se completaron los más de 2000 metros de conductos subterráneos que habían quedado inconclusos
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
