@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|20.1 C - Nublado - Viento 6.5 km/h NE
-ACTUALIZADO|2026-12-30 21:21:54
+CLIMA|19.3 C - Nublado - Viento 2.1 km/h E
+ACTUALIZADO|2026-12-30 22:01:16
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Cuando la mente no para: cómo cortar el ciclo de pensamientos repetitivos y descansar de verdad
-DETALLE1|La mente no se ‘apaga’ en estado de reposo, pero aprender algo nuevo o superar un reto puede ayudar a disminuir el agotamiento acumulado
+NOTICIA1|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
+DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
-DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA2|Platón y el sentido de la vida: “Vamos en busca de un saber que no vamos a alcanzar”
+DETALLE2|En una entrevista exlusiva para LA NACION, el filósofo argentino Darío Sztajnszrajber profundizó en la definición de la filosofía y en el concepto de “sentirse realizado”
 FUENTE2|La Nacion
 NOTICIA3|Estados Unidos atacó Cuba, EN VIVO: Trump afirmó que Rubio mantiene “muy buenas conversacion...
 DETALLE3|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE3|La Nacion
-NOTICIA4|Damián Szifrón reveló que Clint Eastwood quiso dirigir una remake de Relatos Salvajes
-DETALLE4|El cineasta argentino contó que el fallecido realizador de Hollywood estuvo interesado en llevar a cabo una nueva versión de su exitosa película; el emotivo posteo generó furor en las redes
+NOTICIA4|A 22 años de Cromañón, sobrevivientes y familiares de víctimas participaron en una misa
+DETALLE4|El evento, que se realizó en la Catedral de Buenos Aires, fue encabezado por Jorge García Cuerva; también hubo una movilización desde Plaza de Mayo hacia el Santuario de Once y un acto en el que cantó Patricio Fontanet
 FUENTE4|La Nacion
-NOTICIA5|Daniel López Rosetti y el papel de las emociones en la conducta humana: “No somos seres raci...
-DETALLE5|El especialista en estrés detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
+NOTICIA5|Año Nuevo en la costa: El Niño marca el inicio de la temporada y en Pinamar esperan que se c...
+DETALLE5|Cientos de visitantes ya pasean por el balneario; las reservas para la primera quincena de enero aún son tímidas; entre el optimismo y la incertidumbre
 FUENTE5|La Nacion
-NOTICIA6|Joseph Pilates, creador del método de entrenamiento: “Los hábitos incorrectos en el día a dí...
-DETALLE6|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
+NOTICIA6|Tras el brote mortal de meningitis, clausuran el principal hospital de PAMI en Mendoza por n...
+DETALLE6|A fines de octubre, dos pacientes murieron tras contraer una bacteria y otros cinco se contagiaron; desde Salud provincial, dijeron que es un cierre preventivo
 FUENTE6|La Nacion
-NOTICIA7|“Muy buen comienzo de verano”: casi 110.000 argentinos ya ingresaron a Uruguay y lideraron l...
-DETALLE7|Entre el 20 y el 29 de diciembre, representaron casi la mitad de las entradas al país; en Punta del Este, las matrículas argentinas concentraron el 60% de los vuelos privados el último fin de semana
+NOTICIA7|Noticias de Mamdani: las siete promesas que el alcalde de Nueva York no logró en 2026
+DETALLE7|Zohran Mamdani está por cumplir un año como alcalde de Nueva York y aún tiene siete promesas pendientes. Conoce qué pasó con las viviendas y supermercados municipales
 FUENTE7|La Nacion
-NOTICIA8|Polémica en Santa Fe: excluirán a veterinarios que opten por vacunar contra la aftosa de for...
-DETALLE8|La Comisión de Sanidad Animal del Departamento General Obligado (Cosago) anunció que desafectará de manera definitiva a los profesionales que estén autorizados a vacunar por fuera de su estructura; hubo cuestionamientos de productores, entidades y del Senasa
+NOTICIA8|El DHS confirma que el formulario N-400 del Uscis cambiará en enero 2027 para inmigrantes qu...
+DETALLE8|El formulario N-400 pedirá desde el 19 de enero los usuarios de redes sociales de cinco años. Qué cambia para los residentes que buscan la ciudadanía.
 FUENTE8|La Nacion
-NOTICIA9|Gemini en el auto: cómo activar el asistente al volante para las vacaciones y qué cosas le p...
-DETALLE9|El asistente de inteligencia artificial de Google puede utilizarse desde Android Auto para buscar destinos, enviar mensajes y controlar la música mediante comandos de voz
+NOTICIA9|El gobernador de Misiones pidió ayuda a Nación ante las demoras de 72 horas en el paso front...
+DETALLE9|Hugo Passalacqua exigió que el Gobierno nacional intervenga y tome “medidas concretas”; hay filas de hasta ocho kilómetros y más de 300 camiones varados
 FUENTE9|La Nacion
-NOTICIA10|Tenía 89 años: murió el ingeniero agrónomo que fue uno de los pioneros del mercado inmobilia...
-DETALLE10|Ingeniero agrónomo, productor agropecuario y criador de caballos criollos y ganado Hereford, fue un referente en la tasación de campos y formó a distintas generaciones de profesionales del sector
+NOTICIA10|Cuando la mente no para: cómo cortar el ciclo de pensamientos repetitivos y descansar de verdad
+DETALLE10|La mente no se ‘apaga’ en estado de reposo, pero aprender algo nuevo o superar un reto puede ayudar a disminuir el agotamiento acumulado
 FUENTE10|La Nacion
-NOTICIA11|Gadi Eisenkot advirtió que Israel todavía tiene objetivos pendientes en la guerra contra Hamas
-DETALLE11|El primer ministro israelí anunció que presentará una nueva doctrina de seguridad nacional en un plazo de 140 días, con mayor énfasis en la protección interna
-FUENTE11|Infobae Mundo
-NOTICIA12|Fondos discrecionales: cómo se distribuyeron los ATN durante 2026 y qué revela sobre la sint...
-DETALLE12|Siete provincias no recibieron un solo peso por este concepto en el año; cuáles fueron los distritos más beneficiados
+NOTICIA11|Damián Szifrón reveló que Clint Eastwood quiso dirigir una remake de Relatos Salvajes
+DETALLE11|El cineasta argentino contó que el fallecido realizador de Hollywood estuvo interesado en llevar a cabo una nueva versión de su exitosa película; el emotivo posteo generó furor en las redes
+FUENTE11|La Nacion
+NOTICIA12|Daniel López Rosetti y el papel de las emociones en la conducta humana: “No somos seres raci...
+DETALLE12|El especialista en estrés detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica
 FUENTE12|La Nacion
-NOTICIA13|Goleó Chelsea, en una noche tranquila para Dibu Martínez y con Barco que cuenta poco para el...
-DETALLE13|Se impuso 4-0 a Ipswich, en un partido en el que el entrenador Xabi Alonso hizo rotación, y ni aun así tuvo minutos el ex-Boca
+NOTICIA13|Joseph Pilates, creador del método de entrenamiento: “Los hábitos incorrectos en el día a dí...
+DETALLE13|Un móvil de LN+ dialogó con la instructora Melani Giommetti, quien sostuvo que “la actividad sirve para fortalecer nuestros músculos de forma consciente y a largo plazo”
 FUENTE13|La Nacion
-NOTICIA14|Hay alerta amarilla por tormentas y vientos fuertes para este jueves 31 de diciembre: las pr...
-DETALLE14|El Servicio Meteorológico advirtió por condiciones adversas en distintas regiones; en la Ciudad, la máxima será de 27°C
+NOTICIA14|“Muy buen comienzo de verano”: casi 110.000 argentinos ya ingresaron a Uruguay y lideraron l...
+DETALLE14|Entre el 20 y el 29 de diciembre, representaron casi la mitad de las entradas al país; en Punta del Este, las matrículas argentinas concentraron el 60% de los vuelos privados el último fin de semana
 FUENTE14|La Nacion
-NOTICIA15|Los hutíes lanzaron ataques contra cuatro objetivos estratégicos de Arabia Saudita y amenaza...
-DETALLE15|El portavoz militar Yahya Sarea aseguró que las operaciones alcanzaron una central eléctrica en Riad, dos puertos y el aeropuerto de Abha, pero las autoridades del reino no confirmaron de inmediato los hechos
-FUENTE15|Infobae Mundo
-NOTICIA16|La esposa del arquero de Santos habló tras el accidente fatal en Buzios: “No pude agarrar a ...
-DETALLE16|María Clara Coutinho reveló en un comunicado que los pasajeron fueron arrojados al agua y que apenas había un chaleco salvavidas en la embarcación
+NOTICIA15|Victoria Villarruel habló por primera vez sobre una posible candidatura: "Hago las críticas ...
+DETALLE15|La vicepresidenta deslizó ese eventual escenario, al responderle a un usuario de X.Nuevo dardo contra Javier Milei y su círculo más cercano.
+FUENTE15|Clarin
+NOTICIA16|Polémica en Santa Fe: excluirán a veterinarios que opten por vacunar contra la aftosa de for...
+DETALLE16|La Comisión de Sanidad Animal del Departamento General Obligado (Cosago) anunció que desafectará de manera definitiva a los profesionales que estén autorizados a vacunar por fuera de su estructura; hubo cuestionamientos de productores, entidades y del Senasa
 FUENTE16|La Nacion
-NOTICIA17|Zelensky denunció que Ucrania fue atacada con misiles norcoreanos en una ofensiva rusa antes...
-DETALLE17|Las defensas antiaéreas ucranianas interceptaron 42 de los 44 misiles de crucero lanzados por Rusia hasta el mediodía, además de varios proyectiles balísticos, según informó el mandatario tras reunirse con los altos mandos militares y de la Fuerza Aérea
-FUENTE17|Infobae Mundo
-NOTICIA18|Tenía 100 años: murió Haydée Carrique de Capelle, una mujer ligada a los orígenes de un camb...
-DETALLE18|Fue la esposa de Enrique Capelle, uno de los fundadores del Movimiento CREA; dedicó gran parte de su vida al sector y al trabajo con la comunidad rural del oeste bonaerense
+NOTICIA17|Gemini en el auto: cómo activar el asistente al volante para las vacaciones y qué cosas le p...
+DETALLE17|El asistente de inteligencia artificial de Google puede utilizarse desde Android Auto para buscar destinos, enviar mensajes y controlar la música mediante comandos de voz
+FUENTE17|La Nacion
+NOTICIA18|Tenía 89 años: murió el ingeniero agrónomo que fue uno de los pioneros del mercado inmobilia...
+DETALLE18|Ingeniero agrónomo, productor agropecuario y criador de caballos criollos y ganado Hereford, fue un referente en la tasación de campos y formó a distintas generaciones de profesionales del sector
 FUENTE18|La Nacion
-NOTICIA19|Mundiales de ajedrez rápido y blitz: Candela Francisco logró la mejor actuación nacional his...
-DETALLE19|En Estambul, la chica de 20 años resultó 15º y 35º, respectivamente, por encima de sus posiciones en los rankings
-FUENTE19|La Nacion
-NOTICIA20|Lorenzo Musetti, ganador del Six Kings Slam: de estar afuera a ganar la raqueta dorada y 6 m...
-DETALLE20|El italiano se llevó una exhibición de lujo en Riad al vencer a Djokovic en tres sets
+NOTICIA19|Gadi Eisenkot advirtió que Israel todavía tiene objetivos pendientes en la guerra contra Hamas
+DETALLE19|El primer ministro israelí anunció que presentará una nueva doctrina de seguridad nacional en un plazo de 140 días, con mayor énfasis en la protección interna
+FUENTE19|Infobae Mundo
+NOTICIA20|Fondos discrecionales: cómo se distribuyeron los ATN durante 2026 y qué revela sobre la sint...
+DETALLE20|Siete provincias no recibieron un solo peso por este concepto en el año; cuáles fueron los distritos más beneficiados
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
