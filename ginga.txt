@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|18.5 C - Parcialmente nublado - Viento 10.2 km/h O
-ACTUALIZADO|2026-12-31 00:15:25
+CLIMA|19.1 C - Parcialmente nublado - Viento 20.9 km/h SO
+ACTUALIZADO|2026-12-31 01:01:15
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Las impactantes imágenes de la crecida del Río de la Plata: superó los tres metros y provocó...
-DETALLE1|El Servicio de Hidrografía Naval (SHN) emitió una serie de alertas; también afectó a sectores cercanos, como Quilmes y Avellaneda
+NOTICIA1|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
+DETALLE1|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE1|La Nacion
-NOTICIA2|Reelecciones indefinidas: ofensiva sin fin para funcionarios a perpetuidad
-DETALLE2|Lejos de pensar en resolver los urgentes problemas de los bonaerenses, diputados y senadores retomarán en febrero el debate para eternizarse en el poder
+NOTICIA2|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE2|La Nacion
-NOTICIA3|El senador formoseño Francisco Paoltroni denunció a Gildo Insfrán por “crímenes de lesa huma...
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Mariela Mociulsky, investigadora de mercado: “Las fiestas son casi una foto de la sociedad d...
+DETALLE3|Entre presupuestos ajustados, familias que se organizan en varias casas y brindis por videollamada, los rituales argentinos se transforman
 FUENTE3|La Nacion
-NOTICIA4|A propósito de un pensamiento de Emmanuel Carrère
-DETALLE4|“Lo contrario de la verdad no es la mentira sino la certeza”
+NOTICIA4|Las impactantes imágenes de la crecida del Río de la Plata: superó los tres metros y provocó...
+DETALLE4|El Servicio de Hidrografía Naval (SHN) emitió una serie de alertas; también afectó a sectores cercanos, como Quilmes y Avellaneda
 FUENTE4|La Nacion
-NOTICIA5|Cuba: la alternativa a la intervención es perpetuar la dictadura
-DETALLE5|El derecho internacional debe ser el primer camino, pero la inacción internacional también tiene consecuencias políticas y humanitarias, y sus costos recaen fundamentalmente sobre quienes viven bajo un régimen opresivo
+NOTICIA5|En la provincia del vino, apuesta a los beneficios de la leche de cabra para elaborar quesos...
+DETALLE5|Su padre es de Belgrano, se radicó en el interior del país y montó un desarrollo inmobiliario que dio lugar a la quesería
 FUENTE5|La Nacion
-NOTICIA6|Cartas de lectores. Todos juntos, Año Nuevo, dictadura
-DETALLE6|
+NOTICIA6|Reelecciones indefinidas: ofensiva sin fin para funcionarios a perpetuidad
+DETALLE6|Lejos de pensar en resolver los urgentes problemas de los bonaerenses, diputados y senadores retomarán en febrero el debate para eternizarse en el poder
 FUENTE6|La Nacion
-NOTICIA7|Chile y la contaminación del río Mapocho: una advertencia a la explotación minera argentina
-DETALLE7|
+NOTICIA7|El senador formoseño Francisco Paoltroni denunció a Gildo Insfrán por “crímenes de lesa huma...
+DETALLE7|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE7|La Nacion
-NOTICIA8|Trastornos alimentarios
-DETALLE8|
+NOTICIA8|A propósito de un pensamiento de Emmanuel Carrère
+DETALLE8|“Lo contrario de la verdad no es la mentira sino la certeza”
 FUENTE8|La Nacion
-NOTICIA9|Cuba
+NOTICIA9|Cartas de lectores. Todos juntos, Año Nuevo, dictadura
 DETALLE9|
 FUENTE9|La Nacion
-NOTICIA10|Jessica Trosman, la elegida por Tini y Rodrigo de Paul para diseñar el altar de su boda: “Co...
-DETALLE10|La diseñadora y artista cuenta cómo fue el camino que empezó en la calle Warnes y llegó hasta las trenzas hiladas del casamiento más comentado de 2026
+NOTICIA10|Cuba: la alternativa a la intervención es perpetuar la dictadura
+DETALLE10|El derecho internacional debe ser el primer camino, pero la inacción internacional también tiene consecuencias políticas y humanitarias, y sus costos recaen fundamentalmente sobre quienes viven bajo un régimen opresivo
 FUENTE10|La Nacion
-NOTICIA11|Sanguine: entre La sustancia y David Cronenberg, una pesadilla con identidad propia y mucho ...
-DETALLE11|El film de Marion Le Corroller, que fue muy bien recibido en Cannes y ganó el premio a la Mejor Película en el Festival de Sitges, combina terror corporal, violencia extrema y una inquietante crítica a las exigencias de una sociedad obsesionada con el rendimiento y la productividad
+NOTICIA11|Chile y la contaminación del río Mapocho: una advertencia a la explotación minera argentina
+DETALLE11|
 FUENTE11|La Nacion
-NOTICIA12|Es la cara menos conocida de una gran bodega, pero creó una de sus etiquetas más premiadas
-DETALLE12|Cocreadora de El Enemigo, Adrianna Catena reparte su tiempo entre el mundo del vino y su trabajo como historiadora
+NOTICIA12|Trastornos alimentarios
+DETALLE12|
 FUENTE12|La Nacion
-NOTICIA13|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
-DETALLE13|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA13|Cuba
+DETALLE13|
 FUENTE13|La Nacion
-NOTICIA14|Subastan cerca de 70 autos, SUV, motos y pickups desde $1 millón: cómo participar
-DETALLE14|El remate tendrá lugar de forma online durante la primera semana de enero; los lotes disponibles y las condiciones de participación
+NOTICIA14|Jessica Trosman, la elegida por Tini y Rodrigo de Paul para diseñar el altar de su boda: “Co...
+DETALLE14|La diseñadora y artista cuenta cómo fue el camino que empezó en la calle Warnes y llegó hasta las trenzas hiladas del casamiento más comentado de 2026
 FUENTE14|La Nacion
-NOTICIA15|La misión de paz de Naciones Unidas en el Líbano concluyó su mandato y prepara su retirada
-DETALLE15|El Consejo de Seguridad fijó un plazo de doce meses para completar la salida, durante el cual los efectivos mantendrán las funciones prioritarias previstas en las resoluciones 2790 de 2025 y 2844 de 2026
-FUENTE15|Infobae Mundo
-NOTICIA16|La Habana negó que haya negociaciones con Washington, aunque se mostró dispuesta al diálogo
-DETALLE16|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA15|Sanguine: entre La sustancia y David Cronenberg, una pesadilla con identidad propia y mucho ...
+DETALLE15|El film de Marion Le Corroller, que fue muy bien recibido en Cannes y ganó el premio a la Mejor Película en el Festival de Sitges, combina terror corporal, violencia extrema y una inquietante crítica a las exigencias de una sociedad obsesionada con el rendimiento y la productividad
+FUENTE15|La Nacion
+NOTICIA16|Es la cara menos conocida de una gran bodega, pero creó una de sus etiquetas más premiadas
+DETALLE16|Cocreadora de El Enemigo, Adrianna Catena reparte su tiempo entre el mundo del vino y su trabajo como historiadora
 FUENTE16|La Nacion
-NOTICIA17|Una avioneta de la Fuerza Aérea de Ecuador se estrelló durante un aterrizaje de emergencia: ...
-DETALLE17|La aeronave trasladaba a cinco personas cuando reportó una pérdida total de los controles y sobrepasó la pista del aeropuerto de Cuenca; el Ministerio de Defensa confirmó los nombres de las víctimas
+NOTICIA17|Subastan cerca de 70 autos, SUV, motos y pickups desde $1 millón: cómo participar
+DETALLE17|El remate tendrá lugar de forma online durante la primera semana de enero; los lotes disponibles y las condiciones de participación
 FUENTE17|La Nacion
-NOTICIA18|Tragedia en Mendoza: murió un bebé de seis meses tras el vuelco de un auto en la Ruta 7
-DETALLE18|El accidente ocurrió en el departamento de La Paz; las circunstancias que desencadenaron el accidente todavía no fueron esclarecidas
-FUENTE18|La Nacion
-NOTICIA19|Por el trágico vuelco: salidas de Buquebus demoradas, quejas y turistas que decidieron irse ...
-DETALLE19|Hay problemas con los servicios de la empresa tras la muerte de un trabajador durante una maniobra en Colonia pasado el mediodía; confusión y ansiedad a ambos lados del río
+NOTICIA18|La misión de paz de Naciones Unidas en el Líbano concluyó su mandato y prepara su retirada
+DETALLE18|El Consejo de Seguridad fijó un plazo de doce meses para completar la salida, durante el cual los efectivos mantendrán las funciones prioritarias previstas en las resoluciones 2790 de 2025 y 2844 de 2026
+FUENTE18|Infobae Mundo
+NOTICIA19|La Habana negó que haya negociaciones con Washington, aunque se mostró dispuesta al diálogo
+DETALLE19|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE19|La Nacion
-NOTICIA20|La agenda de la TV del jueves: el Mundial 2026 y los especiales en el último día del año
-DETALLE20|La actividad deportiva en el último día del año, disponible a través de las pantallas
+NOTICIA20|Una avioneta de la Fuerza Aérea de Ecuador se estrelló durante un aterrizaje de emergencia: ...
+DETALLE20|La aeronave trasladaba a cinco personas cuando reportó una pérdida total de los controles y sobrepasó la pista del aeropuerto de Cuenca; el Ministerio de Defensa confirmó los nombres de las víctimas
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
