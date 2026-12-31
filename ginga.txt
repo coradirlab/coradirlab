@@ -1,23 +1,23 @@
 CANAL|CoradirLab TV
-CLIMA|23.6 C - Parcialmente nublado - Viento 15 km/h NE
-ACTUALIZADO|2026-12-31 16:59:56
+CLIMA|23.7 C - Parcialmente nublado - Viento 14.8 km/h NE
+ACTUALIZADO|2026-12-31 17:01:14
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Se complica la situación del funcionario judicial acusado de ser proveedor de una banda narco
-DETALLE1|El juez federal Juan Manuel Culotta procesó con prisión preventiva a Fernando Pascarella; el magistrado además le trabó un embargo sobre sus bienes hasta cubrir la suma de $40.000.000
-FUENTE1|La Nacion
-NOTICIA2|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
-DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|EN VIVO Año Nuevo en el mundo: Emiratos Árabes Unidos recibe el 2027 con un impactante show ...
+DETALLE1|El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
+FUENTE1|Infobae Mundo
+NOTICIA2|Se complica la situación del funcionario judicial acusado de ser proveedor de una banda narco
+DETALLE2|El juez federal Juan Manuel Culotta procesó con prisión preventiva a Fernando Pascarella; el magistrado además le trabó un embargo sobre sus bienes hasta cubrir la suma de $40.000.000
 FUENTE2|La Nacion
-NOTICIA3|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
-DETALLE3|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA3|Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto ...
+DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Copa Familia de polo: el torneo que fomenta el juego entre generaciones de parientes sin gri...
-DETALLE4|Protagonizado por muchos chicos y mujeres, el certamen cumplió este año su 33ª realización, con 44 participantes en dos divisiones
+NOTICIA4|Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio o...
+DETALLE4|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE4|La Nacion
-NOTICIA5|EN VIVO Año Nuevo en el mundo: Tailandia recibió el 2027
-DETALLE5|El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
-FUENTE5|Infobae Mundo
+NOTICIA5|Copa Familia de polo: el torneo que fomenta el juego entre generaciones de parientes sin gri...
+DETALLE5|Protagonizado por muchos chicos y mujeres, el certamen cumplió este año su 33ª realización, con 44 participantes en dos divisiones
+FUENTE5|La Nacion
 NOTICIA6|San Telmo: un vendedor ambulante atacó a un hombre que no quiso comprarle, se enfrentó con l...
 DETALLE6|El episodio ocurrió en la intersección de Estados Unidos y Defensa, a solo metros de la Plaza Dorrego, y fue captado por el teléfono celular de un particular
 FUENTE6|La Nacion
