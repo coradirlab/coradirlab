@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|21 C - Despejado - Viento 16.8 km/h NE
-ACTUALIZADO|2027-01-01 17:47:13
+CLIMA|20.8 C - Despejado - Viento 17.1 km/h NE
+ACTUALIZADO|2027-01-01 18:01:13
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Según The Washington Post, Milei apuesta a su vínculo con Trump para fortalecer su reclamo “...
+DETALLE1|El diario estadounidense dijo que el presidente argentino extremó su postura en un escenario de economía estancada y preelectoral; advirtió que pese a las señales que podrían ilusionar a Milei, el Departamento de Estado respondió que la posición de EE.UU. no cambió
 FUENTE1|La Nacion
-NOTICIA2|La localidad etíope de Metema queda desierta tras una semana de combates y bombardeos fronte...
-DETALLE2|Los cuatro residentes consultados por AFP relataron que huyeron de sus hogares y que varias personas murieron durante los ataques, mientras gran parte de la población se dirigió a Kokit, a 16 kilómetros
-FUENTE2|Infobae Mundo
-NOTICIA3|Ni cemento ni ladrillo tradicional: los innovadores bloques de vidrio que permiten hacer par...
-DETALLE3|Un material que durante décadas estuvo relegado a los baños y las cocinas recupera protagonismo en el diseño de viviendas y edificios
+NOTICIA2|Unos 58 conductores dieron positivo de alcoholemia durante los festejos de Año Nuevo y les r...
+DETALLE2|El Gobierno porteño realizó 5725 testeos y registró una tasa de positividad del 1,01%
+FUENTE2|La Nacion
+NOTICIA3|Al menos 72 muertos en una avalancha que sepultó una aldea aislada en los Himalayas
+DETALLE3|El desastre hundió bajo la nieve un remoto caserío del lado indio de la región altamente militarizada de Cachemira, en la sensible frontera con Pakistán
 FUENTE3|La Nacion
-NOTICIA4|De brillar en Cantaniño a cantar ante el papa León XIV: la historia de Athenas Vénica y el l...
-DETALLE4|La artista de 34 años dialogó con LA NACION y se refirió a su experiencia en la visita del sumo pontífice, sus inicios en la música y los planes a futuro
-FUENTE4|La Nacion
-NOTICIA5|De la abogacía a buscar agua: el hombre que sigue las señales de una cinta de acero
-DETALLE5|Manuel Ferrari, de 39 años, aprendió de su tío una antigua práctica conocida como rabdomancia; asegura haber realizado alrededor de 2500 marcaciones en los últimos 17 años
+NOTICIA4|Canadá rechazó los aranceles anunciados por Trump y analiza represalias
+DETALLE4|Las autoridades canadienses consideran injustificado el aumento del gravamen automotor y el jefe de Gobierno afirmó que no dudará en adoptar las medidas necesarias para proteger a los trabajadores del país
+FUENTE4|Infobae Mundo
+NOTICIA5|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
+DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE5|La Nacion
-NOTICIA6|Estados Unidos atacó Cuba, EN VIVO: La Habana reconoció que fabricaba drones “defensivos” en...
-DETALLE6|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
-FUENTE6|La Nacion
-NOTICIA7|Abel Ferreira: el DT más laureado de América del Sur combate el exitismo con la obsesión por...
-DETALLE7|El portugués recibió otra vez el premio de El País como el mejor DT; hace seis años dirige a Palmeiras
+NOTICIA6|La localidad etíope de Metema queda desierta tras una semana de combates y bombardeos fronte...
+DETALLE6|Los cuatro residentes consultados por AFP relataron que huyeron de sus hogares y que varias personas murieron durante los ataques, mientras gran parte de la población se dirigió a Kokit, a 16 kilómetros
+FUENTE6|Infobae Mundo
+NOTICIA7|Ni cemento ni ladrillo tradicional: los innovadores bloques de vidrio que permiten hacer par...
+DETALLE7|Un material que durante décadas estuvo relegado a los baños y las cocinas recupera protagonismo en el diseño de viviendas y edificios
 FUENTE7|La Nacion
-NOTICIA8|Una menor de 17 años, la primera víctima mortal de la violencia de género en 2027
-DETALLE8|La adolescente fue baleada por su novio, de 18 años, que se suicidó poco después del crimen
+NOTICIA8|De brillar en Cantaniño a cantar ante el papa León XIV: la historia de Athenas Vénica y el l...
+DETALLE8|La artista de 34 años dialogó con LA NACION y se refirió a su experiencia en la visita del sumo pontífice, sus inicios en la música y los planes a futuro
 FUENTE8|La Nacion
-NOTICIA9|José, 104 años: “Mi plato favorito son los huevos fritos con pisto y como mucha fruta y dulc...
-DETALLE9|El madrileño está próximo a cumplir 105 años y se animó a revelar los hábitos que lo mantienen saludable y con la mente activa
+NOTICIA9|De la abogacía a buscar agua: el hombre que sigue las señales de una cinta de acero
+DETALLE9|Manuel Ferrari, de 39 años, aprendió de su tío una antigua práctica conocida como rabdomancia; asegura haber realizado alrededor de 2500 marcaciones en los últimos 17 años
 FUENTE9|La Nacion
-NOTICIA10|De Wanda Nara a Lali Espósito y Griselda Siciliani: así recibieron el Año Nuevo los famosos
-DETALLE10|Mediante sus perfiles de Instagram y desde otras partes del mundo, las figuras argentinas hicieron un balance de 2026 y recibieron con entusiasmo el 2027
+NOTICIA10|Estados Unidos atacó Cuba, EN VIVO: La Habana reconoció que fabricaba drones “defensivos” en...
+DETALLE10|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE10|La Nacion
-NOTICIA11|Cierra la estación Ángel Gallardo de la Línea B: desde cuándo y por cuánto tiempo
-DETALLE11|La parada dejará de funcionar este lunes 4 de enero por aproximadamente tres meses para llevar adelante obras de renovación integral; qué trabajos se harán y qué otras estaciones permanecen cerradas
+NOTICIA11|Abel Ferreira: el DT más laureado de América del Sur combate el exitismo con la obsesión por...
+DETALLE11|El portugués recibió otra vez el premio de El País como el mejor DT; hace seis años dirige a Palmeiras
 FUENTE11|La Nacion
-NOTICIA12|Enero a pura música: la guía de recitales y festivales para quienes se quedan en Buenos Aires
-DETALLE12|Aunque la temporada alta invita a armar las valijas, el calendario porteño no se detiene; desde leyendas del rock internacional hasta ciclos al aire libre, las propuestas para el primer mes del año
+NOTICIA12|Una menor de 17 años, la primera víctima mortal de la violencia de género en 2027
+DETALLE12|La adolescente fue baleada por su novio, de 18 años, que se suicidó poco después del crimen
 FUENTE12|La Nacion
-NOTICIA13|Los expertos en veterinaria coinciden: agregar avena en la comida de los perros es bueno si ...
-DETALLE13|La inclusión de este cereal en la dieta canina aporta nutrientes clave si se respeta la preparación adecuada; los especialistas advierten sobre riesgos asociados a los aditivos
+NOTICIA13|José, 104 años: “Mi plato favorito son los huevos fritos con pisto y como mucha fruta y dulc...
+DETALLE13|El madrileño está próximo a cumplir 105 años y se animó a revelar los hábitos que lo mantienen saludable y con la mente activa
 FUENTE13|La Nacion
-NOTICIA14|“¡Feliz vida nueva para mí!“: la emotiva celebración de Año Nuevo de Jimena Barón tras el tr...
-DETALLE14|La artista recibió el 2027 en su casa de campo rodeada de su familia y la niñera que le salvó la vida; además, compartió imágenes junto al equipo médico de la Fundación Favaloro
+NOTICIA14|De Wanda Nara a Lali Espósito y Griselda Siciliani: así recibieron el Año Nuevo los famosos
+DETALLE14|Mediante sus perfiles de Instagram y desde otras partes del mundo, las figuras argentinas hicieron un balance de 2026 y recibieron con entusiasmo el 2027
 FUENTE14|La Nacion
-NOTICIA15|Adrián Conde, veterinario: “No recomiendo tener un Border Collie en casa con niños”
-DETALLE15|El especialista en mascotas advierte sobre las necesidades de los perros de trabajo y sostiene que la responsabilidad del cuidado recae siempre en los adultos; descubrí los detalles
+NOTICIA15|Cierra la estación Ángel Gallardo de la Línea B: desde cuándo y por cuánto tiempo
+DETALLE15|La parada dejará de funcionar este lunes 4 de enero por aproximadamente tres meses para llevar adelante obras de renovación integral; qué trabajos se harán y qué otras estaciones permanecen cerradas
 FUENTE15|La Nacion
-NOTICIA16|Carlos Gutiérrez, veterinario: “Tu gato no es una copia directa de ti, pero sí acaba refleja...
-DETALLE16|El especialista advierte que el clima emocional y las rutinas del hogar pesan en la conducta felina, aunque no explican por sí solas su carácter
+NOTICIA16|Enero a pura música: la guía de recitales y festivales para quienes se quedan en Buenos Aires
+DETALLE16|Aunque la temporada alta invita a armar las valijas, el calendario porteño no se detiene; desde leyendas del rock internacional hasta ciclos al aire libre, las propuestas para el primer mes del año
 FUENTE16|La Nacion
-NOTICIA17|Un imperio sin trono y una disputa silenciosa: así viven hoy los descendientes de los Romano...
-DETALLE17|Más de un siglo después, el linaje zarista mantiene con vida los títulos, las tradiciones y las disputas por la sucesión a un inexistente trono que cayó en 1917
+NOTICIA17|Los expertos en veterinaria coinciden: agregar avena en la comida de los perros es bueno si ...
+DETALLE17|La inclusión de este cereal en la dieta canina aporta nutrientes clave si se respeta la preparación adecuada; los especialistas advierten sobre riesgos asociados a los aditivos
 FUENTE17|La Nacion
-NOTICIA18|Qué se sabe del hackeo que obligó a bloquear miles de tarjetas de crédito en la Argentina
-DETALLE18|Un acceso no autorizado en Prisma Medios de Pago encendió las alarmas en el sistema financiero a fin de año y activó bloqueos preventivos y recambios sin costo
+NOTICIA18|“¡Feliz vida nueva para mí!“: la emotiva celebración de Año Nuevo de Jimena Barón tras el tr...
+DETALLE18|La artista recibió el 2027 en su casa de campo rodeada de su familia y la niñera que le salvó la vida; además, compartió imágenes junto al equipo médico de la Fundación Favaloro
 FUENTE18|La Nacion
-NOTICIA19|Susanna Griso, 57 años: “Tuve a mi hijo y 15 días después de parir empecé a hacer pilates y ...
-DETALLE19|La conductora española organiza su jornada desde la madrugada con un plan físico integral; prioriza el pilates y el entrenamiento de fuerza para mantener su vitalidad
+NOTICIA19|Adrián Conde, veterinario: “No recomiendo tener un Border Collie en casa con niños”
+DETALLE19|El especialista en mascotas advierte sobre las necesidades de los perros de trabajo y sostiene que la responsabilidad del cuidado recae siempre en los adultos; descubrí los detalles
 FUENTE19|La Nacion
-NOTICIA20|Agustín, el hijo de Maru Botana que gana protagonismo en redes y acompaña a la pastelera en ...
-DETALLE20|El primogénito de la jurado de MasterChef Celebrity tiene 27 años, es licenciado en Administración y la rompe en la cocina como asistente de su mamá
+NOTICIA20|Carlos Gutiérrez, veterinario: “Tu gato no es una copia directa de ti, pero sí acaba refleja...
+DETALLE20|El especialista advierte que el clima emocional y las rutinas del hogar pesan en la conducta felina, aunque no explican por sí solas su carácter
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
