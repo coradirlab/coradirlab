@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|19.9 C - Despejado - Viento 18.4 km/h NE
-ACTUALIZADO|2027-01-01 19:29:54
+CLIMA|19.5 C - Despejado - Viento 18.4 km/h NE
+ACTUALIZADO|2027-01-01 20:01:12
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Con una maniobra en el cierre del año, la AFA buscó debilitar la acusación en una de las cau...
-DETALLE1|La entidad que lidera Claudio Tapia consiguió apartar como querellante al empresario que aportó información clave en la investigación
+NOTICIA1|Informan sobre explosiones en tres ciudades de Irán, en plena tensión con Estados Unidos
+DETALLE1|El presidente norteamericano había dicho que no tenía prevista ninguna acción inminente, pero expresó su frustración con Teherán; los alcances del ataque
 FUENTE1|La Nacion
-NOTICIA2|En un intento de robo mataron a un oficial de la Policía de la Ciudad delante de su novia en...
-DETALLE2|La víctima, Federico Agustín Salazar, tenía 27 años; detuvieron a dos sospechosos
+NOTICIA2|Estados Unidos atacó Cuba, EN VIVO: La Habana reconoció que fabricaba drones “defensivos” en...
+DETALLE2|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE2|La Nacion
-NOTICIA3|Quirno y Carlos Bianco se cruzaron en redes por los drones cubanos: “¿Usted lee y comprende?"
-DETALLE3|El ministro de Gobierno bonaerense cuestionó al canciller por el respaldo argentino a los argumentos de Washington para justificar el bombardeo sobre La Habana
-FUENTE3|La Nacion
-NOTICIA4|Estados Unidos atacó Cuba, EN VIVO: La Habana reconoció que fabricaba drones “defensivos” en...
-DETALLE4|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA3|Terminó la tregua de Año Nuevo entre Rusia y Ucrania entre denuncias cruzadas de miles de vi...
+DETALLE3|El cese al fuego de 48 horas venció a la medianoche de Moscú, mientras las sirenas de alerta de misiles sonaban en Kiev y otras regiones, según la agencia Reuters
+FUENTE3|Infobae Mundo
+NOTICIA4|Qué deben hacer los afectados por el ciberataque que bloqueó miles de tarjetas de crédito en...
+DETALLE4|Tras el incidente en Prisma Medios de Pago, los especialistas recomiendan confirmar el estado del plástico solo por canales oficiales, revisar consumos y extremar cuidados ante estafas
 FUENTE4|La Nacion
-NOTICIA5|Asistencia de pecho, doble enganche y zurdazo demoledor: la Premier League recibió el año a ...
-DETALLE5|Leeds le ganó a Everton en el único partido que se jugó el 1° de enero en las cinco principales ligas de Europa; un grito de Charly Alcaraz
+NOTICIA5|Aumenta el Seguro Social en Texas: cuánto cobrará un jubilado a partir del 1° de enero de 2027
+DETALLE5|Aumenta el Seguro Social en Texas: conoce cuánto cobrará un jubilado desde el 1 de enero de 2027 tras el ajuste por costo de vida y qué factores pueden modificar el monto final
 FUENTE5|La Nacion
-NOTICIA6|El presidente de Taiwán pide preservar la paz y reforzar la defensa de la isla frente a China
-DETALLE6|La intervención de Año Nuevo de Lai Ching-te en Taipéi llegó horas después de que Xi Jinping instara a la reunificación pacífica y defendió el derecho de los isleños a decidir su futuro
-FUENTE6|Infobae Mundo
+NOTICIA6|Asistencia de pecho, doble enganche y zurdazo demoledor: la Premier League recibió el año a ...
+DETALLE6|Leeds le ganó a Everton en el único partido que se jugó el 1° de enero en las cinco principales ligas de Europa; un grito de Charly Alcaraz
+FUENTE6|La Nacion
 NOTICIA7|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
 DETALLE7|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE7|La Nacion
-NOTICIA8|Deck, piedra o porcelanato para el patio: cuál se calienta menos al sol y cuánto cuesta cada...
-DETALLE8|La combinación entre material, color y ubicación son claves para conseguir una superficie confortable durante todo el verano
+NOTICIA8|Mar del Plata: cómo es la zona de parques y pendientes en la que, en tres veranos, ya murier...
+DETALLE8|Se trata del Paseo Guillermo Volpe, en Playa Grande; entre 2023 y esta mañana, al menos tres jóvenes se cayeron y fallecieron por las heridas
 FUENTE8|La Nacion
-NOTICIA9|Aumentos en las dietas: los senadores nacionales cobrarán este mes más de $13 millones en bruto
-DETALLE9|Forman parte de un acuerdo homologado por Villarruel; las actualizaciones fueron de 1,9% en septiembre, 1,8% en octubre, 1,6% en noviembre y 1,5% en diciembre; acumulan 6,96%
+NOTICIA9|Con una maniobra en el cierre del año, la AFA buscó debilitar la acusación en una de las cau...
+DETALLE9|La entidad que lidera Claudio Tapia consiguió apartar como querellante al empresario que aportó información clave en la investigación
 FUENTE9|La Nacion
-NOTICIA10|Es la cara menos conocida de una gran bodega, pero creó una de sus etiquetas más premiadas
-DETALLE10|Cocreadora de El Enemigo, Adrianna Catena reparte su tiempo entre el mundo del vino y su trabajo como historiadora
+NOTICIA10|En un intento de robo mataron a un oficial de la Policía de la Ciudad delante de su novia en...
+DETALLE10|La víctima, Federico Agustín Salazar, tenía 27 años; detuvieron a dos sospechosos
 FUENTE10|La Nacion
-NOTICIA11|De brillar en Cantaniño a cantar ante el papa León XIV: la historia de Athenas y el llamado ...
-DETALLE11|La artista de 34 años dialogó con LA NACION y se refirió a su experiencia en la visita del sumo pontífice, sus inicios en la música y los planes a futuro
+NOTICIA11|Quirno y Carlos Bianco se cruzaron en redes por los drones cubanos: “¿Usted lee y comprende?"
+DETALLE11|El ministro de Gobierno bonaerense cuestionó al canciller por el respaldo argentino a los argumentos de Washington para justificar el bombardeo sobre La Habana
 FUENTE11|La Nacion
-NOTICIA12|“Enorme potencial”: una cadena de alimentos de Vietnam empezó a comprar mozzarella de una py...
-DETALLE12|También realiza envíos a Dubai. Invirtieron en robotizar el tampo y modernizar el equipamiento
-FUENTE12|La Nacion
-NOTICIA13|"Tengo mi propio tuit firmado por Trump": la anécdota que contó Milei en un streaming de Año...
-DETALLE13|El mandatario se refirió al posteo que realizó en su cuenta de X en las horas previas a que Estados Unidos ataque Cuba. "Cuba constituye una de las demostraciones empíricas más contundentes del fracaso del socialismo", había publicado el libertario.
-FUENTE13|Clarin
-NOTICIA14|El Mundial de básquetbol tendrá el regreso de Argentina y se jugará en Medio Oriente por pri...
-DETALLE14|El certamen se disputará entre el 27 de agosto y el 12 de septiembre en Qatar; la selección albiceleste dirá presente tras ausentarse en 2023
+NOTICIA12|El presidente de Taiwán pide preservar la paz y reforzar la defensa de la isla frente a China
+DETALLE12|La intervención de Año Nuevo de Lai Ching-te en Taipéi llegó horas después de que Xi Jinping instara a la reunificación pacífica y defendió el derecho de los isleños a decidir su futuro
+FUENTE12|Infobae Mundo
+NOTICIA13|Deck, piedra o porcelanato para el patio: cuál se calienta menos al sol y cuánto cuesta cada...
+DETALLE13|La combinación entre material, color y ubicación son claves para conseguir una superficie confortable durante todo el verano
+FUENTE13|La Nacion
+NOTICIA14|Aumentos en las dietas: los senadores nacionales cobrarán este mes más de $13 millones en bruto
+DETALLE14|Forman parte de un acuerdo homologado por Villarruel; las actualizaciones fueron de 1,9% en septiembre, 1,8% en octubre, 1,6% en noviembre y 1,5% en diciembre; acumulan 6,96%
 FUENTE14|La Nacion
-NOTICIA15|Los bancos esperan ruido político, tensión con el dólar y más ciberataques
-DETALLE15|Cinco grandes entidades financieras que operan en el país señalaron que, a pesar de fundamentos más sólidos, la política dominará 2027; la competencia entre el mercado del pesos y el de dólares se impondrá en la agenda
+NOTICIA15|Es la cara menos conocida de una gran bodega, pero creó una de sus etiquetas más premiadas
+DETALLE15|Cocreadora de El Enemigo, Adrianna Catena reparte su tiempo entre el mundo del vino y su trabajo como historiadora
 FUENTE15|La Nacion
-NOTICIA16|Tiene más de 140 mil hectáreas, ocho lagos y bosques patagónicos: dónde está el Parque Nacio...
-DETALLE16|En el sur argentino hay un área protegida con aguas turquesas, montañas y animales difíciles de ver en otros lugares.Para llegar se necesitan muchas horas de viaje y un último tramo de ripio.
-FUENTE16|Clarin
-NOTICIA17|Qué nos enseña El Principito sobre el amor propio, los vínculos y las emociones
-DETALLE17|La reconocida obra de Antoine de Saint-Exupéry, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA16|De brillar en Cantaniño a cantar ante el papa León XIV: la historia de Athenas y el llamado ...
+DETALLE16|La artista de 34 años dialogó con LA NACION y se refirió a su experiencia en la visita del sumo pontífice, sus inicios en la música y los planes a futuro
+FUENTE16|La Nacion
+NOTICIA17|“Enorme potencial”: una cadena de alimentos de Vietnam empezó a comprar mozzarella de una py...
+DETALLE17|También realiza envíos a Dubai. Invirtieron en robotizar el tampo y modernizar el equipamiento
 FUENTE17|La Nacion
-NOTICIA18|Los dos hábitos clave que recomienda un especialista para llegar mejor a las vacaciones
-DETALLE18|Ante la acumulación de cansancio y las presiones económicas, Jorge Tartaglione brindó recomendaciones prácticas para transitar el cierre del calendario con mayor calma
-FUENTE18|La Nacion
-NOTICIA19|Optimismo, balance económico y una advertencia al nuevo Congreso: qué dijo Donald Trump en s...
-DETALLE19|El mandatario aseguró en su plataforma Truth que la nación alcanzará marcas históricas si republicanos y demócratas colaboran de manera conjunta.Además, ponderó la apertura de miles de fábricas y plantas industriales a lo largo del territorio norteamericano.
-FUENTE19|Clarin
-NOTICIA20|Mejor no desempolvar "Belleza americana": hoy funciona demasiado bien como biopic de Kevin S...
-DETALLE20|A más de 25 años de su estreno, la película de Sam Mendes ganó otra lectura a la luz de las denuncias contra su protagonista. El actor ganó el Oscar por interpretar a un hombre obsesionado con una adolescente. Hoy, volver a verla puede resultar bastante más incómodo...
-FUENTE20|Clarin
+NOTICIA18|"Tengo mi propio tuit firmado por Trump": la anécdota que contó Milei en un streaming de Año...
+DETALLE18|El mandatario se refirió al posteo que realizó en su cuenta de X en las horas previas a que Estados Unidos ataque Cuba. "Cuba constituye una de las demostraciones empíricas más contundentes del fracaso del socialismo", había publicado el libertario.
+FUENTE18|Clarin
+NOTICIA19|El Mundial de básquetbol tendrá el regreso de Argentina y se jugará en Medio Oriente por pri...
+DETALLE19|El certamen se disputará entre el 27 de agosto y el 12 de septiembre en Qatar; la selección albiceleste dirá presente tras ausentarse en 2023
+FUENTE19|La Nacion
+NOTICIA20|Los bancos esperan ruido político, tensión con el dólar y más ciberataques
+DETALLE20|Cinco grandes entidades financieras que operan en el país señalaron que, a pesar de fundamentos más sólidos, la política dominará 2027; la competencia entre el mercado del pesos y el de dólares se impondrá en la agenda
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
