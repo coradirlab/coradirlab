@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|18.8 C - Despejado - Viento 5.8 km/h E
-ACTUALIZADO|2027-01-01 09:01:24
+CLIMA|19.1 C - Despejado - Viento 6.5 km/h E
+ACTUALIZADO|2027-01-01 09:27:19
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
 DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Cuatro años, el límite clave: qué arriesga Agostina Páez mientras espera la sentencia por in...
-DETALLE2|La fiscalía descartó un acuerdo penal y el expediente sigue frenado hasta el 20 de enero de 2027; si supera ese tope, podría cumplir un régimen semiabierto en el país
+NOTICIA2|De la abogacía a buscar agua: el hombre que sigue las señales de una cinta de acero
+DETALLE2|Manuel Ferrari, de 39 años, aprendió de su tío una antigua práctica conocida como rabdomancia; asegura haber realizado alrededor de 2500 marcaciones en los últimos 17 años
 FUENTE2|La Nacion
-NOTICIA3|En su mensaje de Año Nuevo, el papa León XIV alertó: “El culto al poder y la tecnología no g...
-DETALLE3|En la misa de la Solemnidad de Santa María, el pontífice instó a reconstruir los vínculos rotos y a cuidar al planeta, convencido de que “de las ruinas puede surgir una civilización del amor”
-FUENTE3|Infobae Mundo
-NOTICIA4|Israel abatió en Gaza a un jefe de célula Nukhba del grupo terrorista Hamas
-DETALLE4|La ofensiva aérea en el centro del enclave causó la muerte de Baraa Hassan Muhammad Taha, señalado por las autoridades israelíes como participante del ataque del 7 de octubre de 2023
+NOTICIA3|Cuatro años, el límite clave: qué arriesga Agostina Páez mientras espera la sentencia por in...
+DETALLE3|La fiscalía descartó un acuerdo penal y el expediente sigue frenado hasta el 20 de enero de 2027; si supera ese tope, podría cumplir un régimen semiabierto en el país
+FUENTE3|La Nacion
+NOTICIA4|En su mensaje de Año Nuevo, el papa León XIV alertó: “El culto al poder y la tecnología no g...
+DETALLE4|En la misa de la Solemnidad de Santa María, el pontífice instó a reconstruir los vínculos rotos y a cuidar al planeta, convencido de que “de las ruinas puede surgir una civilización del amor”
 FUENTE4|Infobae Mundo
-NOTICIA5|Primera generación sin tabaco en el Reino Unido: prohibió la venta de cigarrillos a los naci...
-DETALLE5|Una norma histórica entró en vigor este 1 de enero en el territorio británico, con respaldo parlamentario transversal: veda de por vida la compra de tabaco a quienes nacieron a partir de esa fecha
+NOTICIA5|Israel abatió en Gaza a un jefe de célula Nukhba del grupo terrorista Hamas
+DETALLE5|La ofensiva aérea en el centro del enclave causó la muerte de Baraa Hassan Muhammad Taha, señalado por las autoridades israelíes como participante del ataque del 7 de octubre de 2023
 FUENTE5|Infobae Mundo
-NOTICIA6|Feriados 2027: este es el calendario oficial, mes por mes
-DETALLE6|Si bien algunas fechas ya están confirmadas, resta conocer los puente; qué se sabe de los asuetos y fines de semana largos del año que viene
-FUENTE6|La Nacion
-NOTICIA7|Cena de Año Nuevo: seis (malos) hábitos que pueden terminar en una urgencia tras los festejos
-DETALLE7|Algunas costumbres de la mesa pueden provocar fracturas, dañar arreglos o agravar molestias previas; qué cuidados aconsejan los especialistas para atravesar las celebraciones
-FUENTE7|La Nacion
-NOTICIA8|Verano en estancias de Córdoba: casas centenarias, parques creados por paisajistas europeos ...
-DETALLE8|Alrededor de varias de ellas nacieron las localidades que las rodean; la oferta conjuga historia, sierras y ríos
-FUENTE8|La Nacion
-NOTICIA9|La reacción de Beijing ante la prohibición estadounidense de vender autos chinos: amenazas, ...
-DETALLE9|El Ministerio de Comercio prometió represalias “contundentes” aunque no precisó cuáles serán. Donald Trump firmó la ley que veta los vehículos del gigante asiático hasta 2042
-FUENTE9|Infobae Mundo
-NOTICIA10|Pinamar recibió el Año Nuevo con cenas privadas, fiestas y miles de personas en la calle
-DETALLE10|La ciudad balnearia dio la bienvenida al 2027 y a una temporada que no termina de acomodarse en números; los festejos de los jóvenes y las tradiciones familiares
+NOTICIA6|Anthony Ong, psicólogo de la Universidad de Cornell, sobre las amistades y el envejecimiento...
+DETALLE6|Una investigación de la Universidad de Cornell encontró una relación entre los vínculos sociales duraderos y un envejecimiento biológico más lento. El especialista explicó por qué las amistades pueden representar una inversión para la salud.
+FUENTE6|Clarin
+NOTICIA7|Eugenia Osborne, a los 40 años, recuerda el consejo de belleza que recibió de su hermana a l...
+DETALLE7|La dermatología insiste en la prevención: lo que se hace antes de las primeras arrugas importa tanto como lo posterior.Un especialista explica qué es el collagen banking y qué factores aceleran la pérdida de colágeno.
+FUENTE7|Clarin
+NOTICIA8|Primera generación sin tabaco en el Reino Unido: prohibió la venta de cigarrillos a los naci...
+DETALLE8|Una norma histórica entró en vigor este 1 de enero en el territorio británico, con respaldo parlamentario transversal: veda de por vida la compra de tabaco a quienes nacieron a partir de esa fecha
+FUENTE8|Infobae Mundo
+NOTICIA9|Feriados 2027: este es el calendario oficial, mes por mes
+DETALLE9|Si bien algunas fechas ya están confirmadas, resta conocer los puente; qué se sabe de los asuetos y fines de semana largos del año que viene
+FUENTE9|La Nacion
+NOTICIA10|Cena de Año Nuevo: seis (malos) hábitos que pueden terminar en una urgencia tras los festejos
+DETALLE10|Algunas costumbres de la mesa pueden provocar fracturas, dañar arreglos o agravar molestias previas; qué cuidados aconsejan los especialistas para atravesar las celebraciones
 FUENTE10|La Nacion
-NOTICIA11|Año nuevo: cómo aprovecharlo al máximo, según la numerología
-DETALLE11|El nuevo ciclo planea cultivar la paciencia, la espera inteligente, despertar la conciencia, animarse al silencio y bajar el ritmo acelerado
+NOTICIA11|Verano en estancias de Córdoba: casas centenarias, parques creados por paisajistas europeos ...
+DETALLE11|Alrededor de varias de ellas nacieron las localidades que las rodean; la oferta conjuga historia, sierras y ríos
 FUENTE11|La Nacion
-NOTICIA12|Ethereum hoy: cotización y precio del ETH este viernes 1 de enero de 2027
-DETALLE12|El valor actualizado de la segunda criptomoneda más importante por capitalización.Origen e historia de Ethereum.
+NOTICIA12|Euro hoy en Panamá: precio y cotización de la divisa este viernes 1 de enero de 2027
+DETALLE12|Mirá la cotización del euro en Panamá, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE12|Clarin
-NOTICIA13|Retenciones 2027: ¿conviene vender la cosecha o esperar la próxima rebaja?
-DETALLE13|La baja gradual de los derechos de exportación mejora la capacidad de pago de la cadena, pero no garantiza una suba del precio del grano. El costo de esperar será decisivo en la estrategia comercial de los productores
-FUENTE13|La Nacion
-NOTICIA14|Donald Trump afirmó que “no hay nada inminente” sobre ataques contra Irán, pero lo acusó de ...
-DETALLE14|El mandatario norteamericano hizo las declaraciones en medio de reportes que lo señalan evaluando una nueva ofensiva militar contra Teherán
-FUENTE14|Infobae Mundo
-NOTICIA15|Real hoy: precio y a cuánto cotiza este viernes 1 de enero de 2027
-DETALLE15|Conocé la variación del real para la compra y venta.La cotización de la divisa de Brasil según el Banco Nación.
+NOTICIA13|Euro hoy en México: precio y cotización de la divisa este viernes 1 de enero de 2027
+DETALLE13|Mirá la cotización del euro en México, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+FUENTE13|Clarin
+NOTICIA14|Euro hoy en Honduras: precio y cotización de la divisa este viernes 1 de enero de 2027
+DETALLE14|Mirá la cotización del euro en Honduras, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+FUENTE14|Clarin
+NOTICIA15|Euro hoy en Guatemala: precio y cotización de la divisa este viernes 1 de enero de 2027
+DETALLE15|Mirá la cotización del euro en Guatemala, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE15|Clarin
-NOTICIA16|Euro hoy: precio y a cuánto cotiza este viernes 1 de enero de 2027
-DETALLE16|Mirá la cotización para la compra y venta del euro oficial.Todas las variaciones y la referencia del Banco Nación.
+NOTICIA16|Euro hoy en Costa Rica: precio y cotización de la divisa este viernes 1 de enero de 2027
+DETALLE16|Mirá la cotización del euro en Costa Rica, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE16|Clarin
-NOTICIA17|Cuándo será la primera Luna llena de 2027: fecha y hora de la Superluna del Lobo en España, ...
-DETALLE17|El primer plenilunio del año llegará el viernes 22 de enero y coincidirá con una superluna. El fenómeno, conocido como Luna del Lobo, alcanzará su máxima iluminación durante la mañana y tendrá distintos horarios según el país.
+NOTICIA17|Euro hoy en República Dominicana: precio y cotización de la divisa este viernes 1 de enero d...
+DETALLE17|Mirá la cotización del euro en República Dominicana, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE17|Clarin
-NOTICIA18|Bitcoin hoy: cotización y precio del BTC este viernes 1 de enero de 2027
-DETALLE18|El valor actualizado del Bitcoin y la comparación con la jornada previa.Las claves para entender la volatilidad de la principal criptomoneda en el mercado.
+NOTICIA18|Euro hoy en Colombia: precio y cotización de la divisa este viernes 1 de enero de 2027
+DETALLE18|Mirá la cotización del euro en Colombia, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE18|Clarin
-NOTICIA19|Dólar tarjeta hoy: a cuánto cotiza este viernes 01 de enero
-DETALLE19|Mirá la cotización para la compra y venta del dólar tarjeta hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
+NOTICIA19|Euro hoy en Chile: precio y cotización de la divisa este viernes 1 de enero de 2027
+DETALLE19|Mirá la cotización del euro en Chile, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE19|Clarin
-NOTICIA20|Dólar CCL hoy: a cuánto cotiza este viernes 01 de enero
-DETALLE20|Mirá la cotización para la compra y venta del dólar CCL hoy.Cotizaciones, evolución, previsiones e información para el cambio de monedas.
-FUENTE20|Clarin
+NOTICIA20|La reacción de Beijing ante la prohibición estadounidense de vender autos chinos: amenazas, ...
+DETALLE20|El Ministerio de Comercio prometió represalias “contundentes” aunque no precisó cuáles serán. Donald Trump firmó la ley que veta los vehículos del gigante asiático hasta 2042
+FUENTE20|Infobae Mundo
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
