@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|14.2 C - Mayormente despejado - Viento 16.2 km/h NE
-ACTUALIZADO|2027-01-01 00:19:46
+CLIMA|13.9 C - Mayormente despejado - Viento 17.2 km/h NE
+ACTUALIZADO|2027-01-01 01:01:08
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
-DETALLE1|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
+NOTICIA1|Cuándo comienza el nuevo mandato de Kathy Hochul en Nueva York
+DETALLE1|La gobernadora Kathy Hochul asumirá su nuevo mandato en Nueva York para liderar la gestión demócrata en el estado con continuidad hasta 2031.
 FUENTE1|La Nacion
-NOTICIA2|La paradoja del “outsider”: llegar desde afuera, gobernar desde adentro
-DETALLE2|La democracia no debería juzgar a sus gobernantes por el lugar del que vienen, sino por el poder que ejercen y los límites que aceptan. No importa tanto si llegaron desde fuera del sistema como si, una vez dentro, están dispuestos a someterse a sus reglas.
-FUENTE2|La Nacion
-NOTICIA3|Nunca tuvimos tantos datos en educación. ¿Y ahora, qué hacemos con todo lo que sabemos?
-DETALLE3|
+NOTICIA2|La ONU inicia 2027 con una secretaria general interina por primera vez en 65 años y una cris...
+DETALLE2|
+FUENTE2|Infobae Mundo
+NOTICIA3|La nueva ruta turística de la Patagonia que conecta 11 destinos entre lagos, bosques y montañas
+DETALLE3|De Bariloche a Esquel, un recorrido de 281 kilómetros invita a descubrir pueblos con encanto, parques nacionales y rincones poco explorados de la cordillera. Qué visitar y cuánto cuesta viajar.
 FUENTE3|La Nacion
-NOTICIA4|Cobarde: una historia de amor, miedo y rebeldía en tiempos de guerra
-DETALLE4|En su nueva película, Lukas Dhont se aleja de la épica bélica para explorar los vínculos, el deseo y las jerarquías sociales en las trincheras de la Primera Guerra Mundial
+NOTICIA4|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
+DETALLE4|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
 FUENTE4|La Nacion
-NOTICIA5|El regalo más preciado y menos pensado
-DETALLE5|Para una época de desencuentros y crisis de todo tipo, brindar (y brindarse) tiempo puede hacer la diferencia
+NOTICIA5|La paradoja del “outsider”: llegar desde afuera, gobernar desde adentro
+DETALLE5|La democracia no debería juzgar a sus gobernantes por el lugar del que vienen, sino por el poder que ejercen y los límites que aceptan. No importa tanto si llegaron desde fuera del sistema como si, una vez dentro, están dispuestos a someterse a sus reglas.
 FUENTE5|La Nacion
-NOTICIA6|Jumanji: en el mundo real impone un cierre apagado y sin gracia para una trilogía que promet...
-DETALLE6|La idea de llevar los asombrosos desafíos del juego al mundo real no es más que un espejismo que contagia incluso a figuras tan confiables como Dwayne Johnson
+NOTICIA6|Nunca tuvimos tantos datos en educación. ¿Y ahora, qué hacemos con todo lo que sabemos?
+DETALLE6|
 FUENTE6|La Nacion
-NOTICIA7|El ser querido: un sagaz juego de espejos para un drama sobre vínculos rotos y contradiccion...
-DETALLE7|El film, estrenado este año en el Festival de Cannes, cuenta con muy buenos trabajos de sus protagonistas, Javier Bardem y Victoria Luengo
+NOTICIA7|Cobarde: una historia de amor, miedo y rebeldía en tiempos de guerra
+DETALLE7|En su nueva película, Lukas Dhont se aleja de la épica bélica para explorar los vínculos, el deseo y las jerarquías sociales en las trincheras de la Primera Guerra Mundial
 FUENTE7|La Nacion
-NOTICIA8|Marina Callis: dejó la medicina para diseñar collares entre metales y pliegues
-DETALLE8|En 2004 encontró en los pañuelos de su madre una cinta textil y, con ella, un lenguaje propio; hoy pliega y cose a mano estructuras geométricas que se sostienen sin metal
+NOTICIA8|Jumanji: en el mundo real impone un cierre apagado y sin gracia para una trilogía que promet...
+DETALLE8|La idea de llevar los asombrosos desafíos del juego al mundo real no es más que un espejismo que contagia incluso a figuras tan confiables como Dwayne Johnson
 FUENTE8|La Nacion
-NOTICIA9|JonBenét Ramsey: la verdadera historia del asesinato de la pequeña reina de belleza que recr...
-DETALLE9|La niña de seis años apareció muerta en el sótano de su casa en la Navidad de 1996; su caso, que ahora revive el gigante del streaming, conmovió a los Estados Unidos y generó un sinfín de sospechosos, entre ellos, los padres de la pequeña
+NOTICIA9|El regalo más preciado y menos pensado
+DETALLE9|Para una época de desencuentros y crisis de todo tipo, brindar (y brindarse) tiempo puede hacer la diferencia
 FUENTE9|La Nacion
-NOTICIA10|Punta del Este gourmet: una guía para saber dónde comer esta temporada
-DETALLE10|Un recorrido por los mejores paradores y restaurantes desde Punta Negra hasta Garzón, pasando por La Barra, Manantiales, La Juanita y José Ignacio
+NOTICIA10|El ser querido: un sagaz juego de espejos para un drama sobre vínculos rotos y contradiccion...
+DETALLE10|El film, estrenado este año en el Festival de Cannes, cuenta con muy buenos trabajos de sus protagonistas, Javier Bardem y Victoria Luengo
 FUENTE10|La Nacion
-NOTICIA11|El Superniño ya golpea a la economía argentina más allá del campo
-DETALLE11|Desde la demora de obras hasta inconvenientes en la provisión de insumos, pasando por el turismo, los efectos son varios
+NOTICIA11|Marina Callis: dejó la medicina para diseñar collares entre metales y pliegues
+DETALLE11|En 2004 encontró en los pañuelos de su madre una cinta textil y, con ella, un lenguaje propio; hoy pliega y cose a mano estructuras geométricas que se sostienen sin metal
 FUENTE11|La Nacion
-NOTICIA12|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
-DETALLE12|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA12|El Superniño ya golpea a la economía argentina más allá del campo
+DETALLE12|Desde la demora de obras hasta inconvenientes en la provisión de insumos, pasando por el turismo, los efectos son varios
 FUENTE12|La Nacion
-NOTICIA13|Estados Unidos atacó Cuba, EN VIVO: Raúl Castro envió un mensaje al pueblo cubano y aseguró ...
-DETALLE13|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA13|Punta del Este gourmet: una guía para saber dónde comer esta temporada
+DETALLE13|Un recorrido por los mejores paradores y restaurantes desde Punta Negra hasta Garzón, pasando por La Barra, Manantiales, La Juanita y José Ignacio
 FUENTE13|La Nacion
-NOTICIA14|Es ceramista, diseñadora y arquitecta, hoy crea la vajilla de los mejores restaurantes
-DETALLE14|En el corazón de Belgrano R, visitamos el taller de la ceramista Antonella Meloni, donde el arte, el diseño y la sensibilidad italiana se encuentran con la creatividad argentina para dar forma a piezas únicas.
+NOTICIA14|JonBenét Ramsey: la verdadera historia del asesinato de la pequeña reina de belleza que recr...
+DETALLE14|La niña de seis años apareció muerta en el sótano de su casa en la Navidad de 1996; su caso, que ahora revive el gigante del streaming, conmovió a los Estados Unidos y generó un sinfín de sospechosos, entre ellos, los padres de la pequeña
 FUENTE14|La Nacion
-NOTICIA15|Se conocieron por MSN y unos meses después acordaron verse las caras en un boliche: “Si no m...
-DETALLE15|Las historias de la era digital también tuvieron su oportunidad, como la de Esteban y Mariela, simple pero cargada de amor
+NOTICIA15|Estados Unidos atacó Cuba, EN VIVO: Raúl Castro envió un mensaje al pueblo cubano y aseguró ...
+DETALLE15|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE15|La Nacion
-NOTICIA16|“Enorme potencial”: una cadena de alimentos de Vietnam empezó a comprar mozzarella de una py...
-DETALLE16|También realiza envíos a Dubai. Invirtieron en robotizar el tampo y modernizar el equipamiento
+NOTICIA16|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
+DETALLE16|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE16|La Nacion
-NOTICIA17|Impuestos, multas y transporte: lo que cambia en la economía a partir de hoy
-DETALLE17|Son medidas que habían sido anunciadas en 2026 y entran en vigencia en enero de 2027
+NOTICIA17|Es ceramista, diseñadora y arquitecta, hoy crea la vajilla de los mejores restaurantes
+DETALLE17|En el corazón de Belgrano R, visitamos el taller de la ceramista Antonella Meloni, donde el arte, el diseño y la sensibilidad italiana se encuentran con la creatividad argentina para dar forma a piezas únicas.
 FUENTE17|La Nacion
 NOTICIA18|Agenda de TV del viernes: Premier League, NBA y liga Championship en el comienzo de 2027
 DETALLE18|La actividad deportiva en el primer día del año, disponible a través de las pantallas en televisión y streaming
 FUENTE18|La Nacion
-NOTICIA19|EN VIVO Año Nuevo en el mundo: las celebraciones por la llegada del 2027
-DETALLE19|El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
-FUENTE19|Infobae Mundo
-NOTICIA20|Green Card e ICE: cómo pueden influir delitos menores de hace décadas en los procesos de dep...
-DETALLE20|La tarjeta de residente permanente ya no alcanza para evitar una detención.Haber cometido un pequeño hurto, por ejemplo, podría convertirse en un antecedente negativo.
-FUENTE20|Clarin
+NOTICIA19|“Enorme potencial”: una cadena de alimentos de Vietnam empezó a comprar mozzarella de una py...
+DETALLE19|También realiza envíos a Dubai. Invirtieron en robotizar el tampo y modernizar el equipamiento
+FUENTE19|La Nacion
+NOTICIA20|Impuestos, multas y transporte: lo que cambia en la economía a partir de hoy
+DETALLE20|Son medidas que habían sido anunciadas en 2026 y entran en vigencia en enero de 2027
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
