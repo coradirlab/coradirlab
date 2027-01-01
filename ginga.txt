@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
-CLIMA|20.3 C - Despejado - Viento 18.1 km/h NE
-ACTUALIZADO|2027-01-01 18:56:49
+CLIMA|20.1 C - Despejado - Viento 18.4 km/h NE
+ACTUALIZADO|2027-01-01 19:01:07
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Estados Unidos atacó Cuba, EN VIVO: La Habana reconoció que fabricaba drones “defensivos” en...
@@ -36,11 +36,11 @@ FUENTE10|La Nacion
 NOTICIA11|Los bancos esperan ruido político, tensión con el dólar y más ciberataques
 DETALLE11|Cinco grandes entidades financieras que operan en el país señalaron que, a pesar de fundamentos más sólidos, la política dominará 2027; la competencia entre el mercado del pesos y el de dólares se impondrá en la agenda
 FUENTE11|La Nacion
-NOTICIA12|Los dos hábitos clave que recomienda un especialista para llegar mejor a las vacaciones
-DETALLE12|Ante la acumulación de cansancio y las presiones económicas, Jorge Tartaglione brindó recomendaciones prácticas para transitar el cierre del calendario con mayor calma
+NOTICIA12|Qué nos enseña El Principito sobre el amor propio, los vínculos y las emociones
+DETALLE12|La reconocida obra de Antoine de Saint-Exupéry, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
 FUENTE12|La Nacion
-NOTICIA13|Qué nos enseña El Principito sobre el amor propio, los vínculos y las emociones
-DETALLE13|La reconocida obra de Antoine de Saint-Exupéry, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos
+NOTICIA13|Los dos hábitos clave que recomienda un especialista para llegar mejor a las vacaciones
+DETALLE13|Ante la acumulación de cansancio y las presiones económicas, Jorge Tartaglione brindó recomendaciones prácticas para transitar el cierre del calendario con mayor calma
 FUENTE13|La Nacion
 NOTICIA14|Según The Washington Post, Milei apuesta a su vínculo con Trump para fortalecer su reclamo “...
 DETALLE14|El diario estadounidense dijo que el presidente argentino extremó su postura en un escenario de economía estancada y preelectoral; advirtió que pese a las señales que podrían ilusionar a Milei, el Departamento de Estado respondió que la posición de EE.UU. no cambió
