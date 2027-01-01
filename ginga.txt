@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|19.5 C - Despejado - Viento 18.4 km/h NE
-ACTUALIZADO|2027-01-01 20:05:59
+CLIMA|19.2 C - Despejado - Viento 17.4 km/h NE
+ACTUALIZADO|2027-01-01 20:39:00
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Informan sobre explosiones en tres ciudades de Irán, en plena tensión con Estados Unidos
-DETALLE1|El presidente norteamericano había dicho que no tenía prevista ninguna acción inminente, pero expresó su frustración con Teherán; los alcances del ataque
-FUENTE1|La Nacion
-NOTICIA2|Estados Unidos e Israel lanzaron nuevos ataques contra Irán
-DETALLE2|La ofensiva se produce después de que Donald Trump se reuniera el viernes con su equipo de seguridad nacional y menos de 48 horas antes de que tome posesión el nuevo Congreso, controlado por los demócratas
+NOTICIA1|Estados Unidos e Israel lanzaron nuevos ataques contra Irán
+DETALLE1|La ofensiva se produce después de que Donald Trump se reuniera el viernes con su equipo de seguridad nacional y menos de 48 horas antes de que tome posesión el nuevo Congreso, controlado por los demócratas
+FUENTE1|Infobae Mundo
+NOTICIA2|El mensaje de Donald Trump tras lanzar nuevos ataques contra Irán
+DETALLE2|El presidente estadounidense calificó la operación como la mayor de la era militar moderna y la justificó con acusaciones de agresión sostenida durante 47 años contra su país y el mundo
 FUENTE2|Infobae Mundo
-NOTICIA3|Barcelona confirma que Lamine Yamal podrá jugar el clásico ante Espanyol por la Liga de España
-DETALLE3|El delantero superó una molestia muscular, aunque no se sabe si será titular
+NOTICIA3|Estados Unidos e Israel lanzaron un fuerte bombardeo sobre Irán
+DETALLE3|Se registraron explosiones en tres ciudades, incluida la capital, Teherán; Trump había advertido que el país “se estaba portando mal”
 FUENTE3|La Nacion
-NOTICIA4|¿Te dormís apenas apoyás la cabeza? La explicación de Conrado Estol sobre la falta de sueño
-DETALLE4|El neurólogo subrayó la importancia de tener una conducta adecuada a la hora de dormir para poder descansar y rendir mejor al día siguiente
+NOTICIA4|Estados Unidos atacó Cuba, EN VIVO: La Habana reconoció que fabricaba drones “defensivos” en...
+DETALLE4|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE4|La Nacion
-NOTICIA5|Agenda de TV y streaming del sábado: Premier League, el regreso de las ligas de España e Ita...
-DETALLE5|La actividad deportiva en el inicio del fin de semana, disponible a través de las pantallas
+NOTICIA5|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
+DETALLE5|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE5|La Nacion
-NOTICIA6|Estados Unidos atacó Cuba, EN VIVO: La Habana reconoció que fabricaba drones “defensivos” en...
-DETALLE6|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA6|Un bombardeo del Ejército deja 29 muertos de un grupo ilegal armado en Colombia
+DETALLE6|Es el mayor número de bajas que sufre un grupo armado en los 16 bombardeos ordenados ​por Abelardo de la Espriella desde ⁠que asumió la presidencia en agosto de 2026
 FUENTE6|La Nacion
-NOTICIA7|Terminó la tregua de Año Nuevo entre Rusia y Ucrania entre denuncias cruzadas de miles de vi...
-DETALLE7|El cese al fuego de 48 horas venció a la medianoche de Moscú, mientras las sirenas de alerta de misiles sonaban en Kiev y otras regiones, según la agencia Reuters
-FUENTE7|Infobae Mundo
-NOTICIA8|Qué deben hacer los afectados por el ciberataque que bloqueó miles de tarjetas de crédito en...
-DETALLE8|Tras el incidente en Prisma Medios de Pago, los especialistas recomiendan confirmar el estado del plástico solo por canales oficiales, revisar consumos y extremar cuidados ante estafas
+NOTICIA7|Mundial femenino 2027: el desafío histórico de la Argentina, que se medirá con España, la gr...
+DETALLE7|El seleccionado de Germán Portanova disputará su quinta Copa del Mundo y buscará superar por primera vez la etapa de grupos; Brasil será el anfitrión de una edición inédita en Sudamérica
+FUENTE7|La Nacion
+NOTICIA8|Barcelona confirma que Lamine Yamal podrá jugar el clásico ante Espanyol por la Liga de España
+DETALLE8|El delantero superó una molestia muscular, aunque no se sabe si será titular
 FUENTE8|La Nacion
-NOTICIA9|Aumenta el Seguro Social en Texas: cuánto cobrará un jubilado a partir del 1° de enero de 2027
-DETALLE9|Aumenta el Seguro Social en Texas: conoce cuánto cobrará un jubilado desde el 1 de enero de 2027 tras el ajuste por costo de vida y qué factores pueden modificar el monto final
+NOTICIA9|¿Te dormís apenas apoyás la cabeza? La explicación de Conrado Estol sobre la falta de sueño
+DETALLE9|El neurólogo subrayó la importancia de tener una conducta adecuada a la hora de dormir para poder descansar y rendir mejor al día siguiente
 FUENTE9|La Nacion
-NOTICIA10|Asistencia de pecho, doble enganche y zurdazo demoledor: la Premier League recibió el año a ...
-DETALLE10|Leeds le ganó a Everton en el único partido que se jugó el 1° de enero en las cinco principales ligas de Europa; un grito de Charly Alcaraz
+NOTICIA10|Agenda de TV y streaming del sábado: Premier League, el regreso de las ligas de España e Ita...
+DETALLE10|La actividad deportiva en el inicio del fin de semana, disponible a través de las pantallas
 FUENTE10|La Nacion
-NOTICIA11|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
-DETALLE11|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE11|La Nacion
-NOTICIA12|Mar del Plata: cómo es la zona de parques y pendientes en la que, en tres veranos, ya murier...
-DETALLE12|Se trata del Paseo Guillermo Volpe, en Playa Grande; entre 2023 y esta mañana, al menos tres jóvenes se cayeron y fallecieron por las heridas
-FUENTE12|La Nacion
-NOTICIA13|Con una maniobra en el cierre del año, la AFA buscó debilitar la acusación en una de las cau...
-DETALLE13|La entidad que lidera Claudio Tapia consiguió apartar como querellante al empresario que aportó información clave en la investigación
-FUENTE13|La Nacion
-NOTICIA14|En un intento de robo mataron a un oficial de la Policía de la Ciudad delante de su novia en...
-DETALLE14|La víctima, Federico Agustín Salazar, tenía 27 años; detuvieron a dos sospechosos
+NOTICIA11|Terminó la tregua de Año Nuevo entre Rusia y Ucrania entre denuncias cruzadas de miles de vi...
+DETALLE11|El cese al fuego de 48 horas venció a la medianoche de Moscú, mientras las sirenas de alerta de misiles sonaban en Kiev y otras regiones, según la agencia Reuters
+FUENTE11|Infobae Mundo
+NOTICIA12|Boca y River, recargados: así se preparan para un 2027 con la Copa Libertadores como princip...
+DETALLE12|Tras repartirse cinco de los nueve títulos de la última temporada, los dos gigantes del fútbol argentino quieren iniciar un nuevo ciclo de dominio.Con Arruabarrena y Ponzio respaldados y refuerzos puntuales en carpeta, apuntan a cortar la hegemonía brasileña en Sudamérica.El calendario ya asegura dos Superclásicos l...
+FUENTE12|Clarin
+NOTICIA13|Gregory Walton, psicólogo de la Universidad de Stanford, sobre cómo superar las inseguridade...
+DETALLE13|La psicología estudia cómo las inseguridades pueden condicionar nuestras decisiones y qué pequeños cambios ayudan a recuperar la confianza y afrontar nuevos desafíos.
+FUENTE13|Clarin
+NOTICIA14|Qué deben hacer los afectados por el ciberataque que bloqueó miles de tarjetas de crédito en...
+DETALLE14|Tras el incidente en Prisma Medios de Pago, los especialistas recomiendan confirmar el estado del plástico solo por canales oficiales, revisar consumos y extremar cuidados ante estafas
 FUENTE14|La Nacion
-NOTICIA15|Quirno y Carlos Bianco se cruzaron en redes por los drones cubanos: “¿Usted lee y comprende?"
-DETALLE15|El ministro de Gobierno bonaerense cuestionó al canciller por el respaldo argentino a los argumentos de Washington para justificar el bombardeo sobre La Habana
+NOTICIA15|Aumenta el Seguro Social en Texas: cuánto cobrará un jubilado a partir del 1° de enero de 2027
+DETALLE15|Aumenta el Seguro Social en Texas: conoce cuánto cobrará un jubilado desde el 1 de enero de 2027 tras el ajuste por costo de vida y qué factores pueden modificar el monto final
 FUENTE15|La Nacion
-NOTICIA16|El presidente de Taiwán pide preservar la paz y reforzar la defensa de la isla frente a China
-DETALLE16|La intervención de Año Nuevo de Lai Ching-te en Taipéi llegó horas después de que Xi Jinping instara a la reunificación pacífica y defendió el derecho de los isleños a decidir su futuro
-FUENTE16|Infobae Mundo
-NOTICIA17|Deck, piedra o porcelanato para el patio: cuál se calienta menos al sol y cuánto cuesta cada...
-DETALLE17|La combinación entre material, color y ubicación son claves para conseguir una superficie confortable durante todo el verano
-FUENTE17|La Nacion
-NOTICIA18|Aumentos en las dietas: los senadores nacionales cobrarán este mes más de $13 millones en bruto
-DETALLE18|Forman parte de un acuerdo homologado por Villarruel; las actualizaciones fueron de 1,9% en septiembre, 1,8% en octubre, 1,6% en noviembre y 1,5% en diciembre; acumulan 6,96%
+NOTICIA16|Asistencia de pecho, doble enganche y zurdazo demoledor: la Premier League recibió el año a ...
+DETALLE16|Leeds le ganó a Everton en el único partido que se jugó el 1° de enero en las cinco principales ligas de Europa; un grito de Charly Alcaraz
+FUENTE16|La Nacion
+NOTICIA17|Reportan explosiones en una ciudad clave para el régimen de Irán, en medio de amenazas de at...
+DETALLE17|Mohsen Rezaei advirtió a Estados Unidos que una nueva agresión provocará una respuesta con una capacidad ofensiva inédita de las Fuerzas Armadas de la República Islámica.Londres había retirado a su personal militar del país.
+FUENTE17|Clarin
+NOTICIA18|Mar del Plata: cómo es la zona de parques y pendientes en la que, en tres veranos, ya murier...
+DETALLE18|Se trata del Paseo Guillermo Volpe, en Playa Grande; entre 2023 y esta mañana, al menos tres jóvenes se cayeron y fallecieron por las heridas
 FUENTE18|La Nacion
-NOTICIA19|Es la cara menos conocida de una gran bodega, pero creó una de sus etiquetas más premiadas
-DETALLE19|Cocreadora de El Enemigo, Adrianna Catena reparte su tiempo entre el mundo del vino y su trabajo como historiadora
+NOTICIA19|Con una maniobra en el cierre del año, la AFA buscó debilitar la acusación en una de las cau...
+DETALLE19|La entidad que lidera Claudio Tapia consiguió apartar como querellante al empresario que aportó información clave en la investigación
 FUENTE19|La Nacion
-NOTICIA20|De brillar en Cantaniño a cantar ante el papa León XIV: la historia de Athenas y el llamado ...
-DETALLE20|La artista de 34 años dialogó con LA NACION y se refirió a su experiencia en la visita del sumo pontífice, sus inicios en la música y los planes a futuro
+NOTICIA20|En un intento de robo mataron a un oficial de la Policía de la Ciudad delante de su novia en...
+DETALLE20|La víctima, Federico Agustín Salazar, tenía 27 años; detuvieron a dos sospechosos
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
