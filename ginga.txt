@@ -1,22 +1,22 @@
 CANAL|CoradirLab TV
-CLIMA|13.4 C - Mayormente despejado - Viento 13.4 km/h N
-ACTUALIZADO|2027-01-01 02:21:50
+CLIMA|13.2 C - Despejado - Viento 11.6 km/h N
+ACTUALIZADO|2027-01-01 03:01:11
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Estanislao Bachrach explicó por qué el camino del descubrimiento personal no llega por sí solo
-DETALLE1|En diálogo con LA NACION, el especialista en neurociencia reflexionó sobre los desafíos actuales que plantea el autoconocimiento en la búsqueda del bienestar y la plenitud
+NOTICIA1|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
+DETALLE1|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
 FUENTE1|La Nacion
-NOTICIA2|Dejó su trabajo para mudarse con su madre de 90 años: "Ella me lava la ropa y me prepara el ...
-DETALLE2|Renunció a su trabajo tras 35 años de carrera y se mudó con su madre de 90 años: creyó que iba a cuidarla, pero ocurrió lo contrario.
-FUENTE2|Clarin
-NOTICIA3|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
-FUENTE3|La Nacion
-NOTICIA4|Estados Unidos atacó Cuba, EN VIVO: Raúl Castro envió un mensaje al pueblo cubano y aseguró ...
-DETALLE4|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA2|Estanislao Bachrach explicó por qué el camino del descubrimiento personal no llega por sí solo
+DETALLE2|En diálogo con LA NACION, el especialista en neurociencia reflexionó sobre los desafíos actuales que plantea el autoconocimiento en la búsqueda del bienestar y la plenitud
+FUENTE2|La Nacion
+NOTICIA3|Dejó su trabajo para mudarse con su madre de 90 años: "Ella me lava la ropa y me prepara el ...
+DETALLE3|Renunció a su trabajo tras 35 años de carrera y se mudó con su madre de 90 años: creyó que iba a cuidarla, pero ocurrió lo contrario.
+FUENTE3|Clarin
+NOTICIA4|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
+DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
-DETALLE5|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
+NOTICIA5|Estados Unidos atacó Cuba, EN VIVO: Raúl Castro envió un mensaje al pueblo cubano y aseguró ...
+DETALLE5|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE5|La Nacion
 NOTICIA6|Europa afrontará un año electoral clave que podría alterar el equilibrio político y paraliza...
 DETALLE6|Para finales de 2027, cuatro de los cinco países más grandes de la Unión Europea habrán votado en elecciones marcadas por el auge de las fuerzas euroescépticas —grupos recelosos de la influencia de Bruselas— que buscan otorgar más poder a los Estados miembros individualmente.
