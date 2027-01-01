@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
-CLIMA|13.4 C - Despejado - Viento 6.9 km/h NO
-ACTUALIZADO|2027-01-01 06:25:55
+CLIMA|15.2 C - Despejado - Viento 6.7 km/h N
+ACTUALIZADO|2027-01-01 07:01:12
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|Sergio Vainman: los secretos detrás de Montaña rusa, La banda del Golden Rocket y de la polé...
@@ -9,26 +9,26 @@ FUENTE1|La Nacion
 NOTICIA2|El Superniño ya golpea a la economía argentina más allá del campo
 DETALLE2|Desde la demora de obras hasta inconvenientes en la provisión de insumos, pasando por el turismo, los efectos son varios
 FUENTE2|La Nacion
-NOTICIA3|Cuál es el río más corto de Europa y por qué nadie puede verlo completo a simple vista
-DETALLE3|Lo que parece una curiosidad geográfica esconde un sistema de cavidades subterráneas que conecta a Croacia con Bosnia y Herzegovina, y que entrega un caudal capaz de oscilar entre pocos metros cúbicos por segundo y hasta cien en días de lluvia intensa
+NOTICIA3|El origen de los propósitos de Año Nuevo, una tradición que nació hace más de 4.000 años
+DETALLE3|Babilonia instaló votos religiosos durante festivales vinculados al ciclo agrícola; Roma y el puritanismo reformularon aquella práctica hasta volverla un hábito individual
 FUENTE3|Infobae Mundo
-NOTICIA4|Cómo un fósil de 50 millones de años y el tamaño de un ratón podría reescribir el árbol gene...
-DETALLE4|Investigadores del Real Instituto Belga de Ciencias Naturales hallaron en el Himalaya indio restos dentales de una especie diminuta de artiodáctilo, cuyas dimensiones corporales cuestionan lo que se sabía sobre los antepasados de ciervos, cerdos y ballenas
+NOTICIA4|Una tumba vikinga ignorada durante décadas cambia el mapa de la producción artesanal escandi...
+DETALLE4|Arqueólogos de la Universidad Noruega de Ciencia y Tecnología reexaminaron un enterramiento hallado por accidente en 1998 y descubrieron materiales que reescriben la historia artesanal de la región de Trøndelag durante el siglo octavo
 FUENTE4|Infobae Mundo
-NOTICIA5|Momificación, conversaciones y espera de meses para la sepultura: así es el curioso ritual f...
-DETALLE5|En las tierras altas de Sulawesi, los toraja comparten la vida cotidiana con sus parientes fallecidos, les llevan comida y los visten de nuevo años después del entierro, una tradición que resistió los intentos de conversión religiosa durante el siglo pasado
+NOTICIA5|Un nuevo índice global reveló cuáles son las 10 ciudades más poderosas del mundo en 2026
+DETALLE5|La Fundación Mori Memorial evaluó 48 grandes urbes del mundo y coronó a la capital británica, con la gran sorpresa de la capital surcoreana entrando al top 5 por primera vez
 FUENTE5|Infobae Mundo
-NOTICIA6|Hallan 63 tumbas de la Edad del Hierro excavadas en ceniza volcánica cerca del Vesubio
-DETALLE6|Los objetos funerarios recuperados, desde armas de hierro hasta adornos de ámbar y cerámicas importadas, permiten seguir los vínculos de estas comunidades con el mundo griego, en un terreno cubierto por erupciones anteriores a la que sepultó Pompeya en el año 79
+NOTICIA6|Cuál es el río más corto de Europa y por qué nadie puede verlo completo a simple vista
+DETALLE6|Lo que parece una curiosidad geográfica esconde un sistema de cavidades subterráneas que conecta a Croacia con Bosnia y Herzegovina, y que entrega un caudal capaz de oscilar entre pocos metros cúbicos por segundo y hasta cien en días de lluvia intensa
 FUENTE6|Infobae Mundo
-NOTICIA7|El origen de los propósitos de Año Nuevo, una tradición que nació hace más de 4.000 años
-DETALLE7|Babilonia instaló votos religiosos durante festivales vinculados al ciclo agrícola; Roma y el puritanismo reformularon aquella práctica hasta volverla un hábito individual
+NOTICIA7|Cómo un fósil de 50 millones de años y el tamaño de un ratón podría reescribir el árbol gene...
+DETALLE7|Investigadores del Real Instituto Belga de Ciencias Naturales hallaron en el Himalaya indio restos dentales de una especie diminuta de artiodáctilo, cuyas dimensiones corporales cuestionan lo que se sabía sobre los antepasados de ciervos, cerdos y ballenas
 FUENTE7|Infobae Mundo
-NOTICIA8|Una tumba vikinga ignorada durante décadas cambia el mapa de la producción artesanal escandi...
-DETALLE8|Arqueólogos de la Universidad Noruega de Ciencia y Tecnología reexaminaron un enterramiento hallado por accidente en 1998 y descubrieron materiales que reescriben la historia artesanal de la región de Trøndelag durante el siglo octavo
+NOTICIA8|Momificación, conversaciones y espera de meses para la sepultura: así es el curioso ritual f...
+DETALLE8|En las tierras altas de Sulawesi, los toraja comparten la vida cotidiana con sus parientes fallecidos, les llevan comida y los visten de nuevo años después del entierro, una tradición que resistió los intentos de conversión religiosa durante el siglo pasado
 FUENTE8|Infobae Mundo
-NOTICIA9|Un nuevo índice global reveló cuáles son las 10 ciudades más poderosas del mundo en 2026
-DETALLE9|La Fundación Mori Memorial evaluó 48 grandes urbes del mundo y coronó a la capital británica, con la gran sorpresa de la capital surcoreana entrando al top 5 por primera vez
+NOTICIA9|Hallan 63 tumbas de la Edad del Hierro excavadas en ceniza volcánica cerca del Vesubio
+DETALLE9|Los objetos funerarios recuperados, desde armas de hierro hasta adornos de ámbar y cerámicas importadas, permiten seguir los vínculos de estas comunidades con el mundo griego, en un terreno cubierto por erupciones anteriores a la que sepultó Pompeya en el año 79
 FUENTE9|Infobae Mundo
 NOTICIA10|Mauricio Asta: la carrera que dejó inconclusa, su mirada sobre MasterChef y las ganas de reg...
 DETALLE10|El pastelero, que conduce un especial sobre helado que se estrena en El Gourmet, repasa el modo en que la gastronomía llegó a su vida y los desafíos que tiene por delante
