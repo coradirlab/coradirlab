@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|13.4 C - Mayormente despejado - Viento 14.1 km/h N
-ACTUALIZADO|2027-01-01 02:01:12
+CLIMA|13.4 C - Mayormente despejado - Viento 13.4 km/h N
+ACTUALIZADO|2027-01-01 02:21:50
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
-DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA1|Estanislao Bachrach explicó por qué el camino del descubrimiento personal no llega por sí solo
+DETALLE1|En diálogo con LA NACION, el especialista en neurociencia reflexionó sobre los desafíos actuales que plantea el autoconocimiento en la búsqueda del bienestar y la plenitud
 FUENTE1|La Nacion
-NOTICIA2|Estados Unidos atacó Cuba, EN VIVO: Raúl Castro envió un mensaje al pueblo cubano y aseguró ...
-DETALLE2|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
-FUENTE2|La Nacion
-NOTICIA3|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
-DETALLE3|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
+NOTICIA2|Dejó su trabajo para mudarse con su madre de 90 años: "Ella me lava la ropa y me prepara el ...
+DETALLE2|Renunció a su trabajo tras 35 años de carrera y se mudó con su madre de 90 años: creyó que iba a cuidarla, pero ocurrió lo contrario.
+FUENTE2|Clarin
+NOTICIA3|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
+DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE3|La Nacion
-NOTICIA4|Europa afrontará un año electoral clave que podría alterar el equilibrio político y paraliza...
-DETALLE4|Para finales de 2027, cuatro de los cinco países más grandes de la Unión Europea habrán votado en elecciones marcadas por el auge de las fuerzas euroescépticas —grupos recelosos de la influencia de Bruselas— que buscan otorgar más poder a los Estados miembros individualmente.
-FUENTE4|Infobae Mundo
-NOTICIA5|Cuándo comienza el nuevo mandato de Kathy Hochul en Nueva York
-DETALLE5|La gobernadora Kathy Hochul asumirá su nuevo mandato en Nueva York para liderar la gestión demócrata en el estado con continuidad hasta 2031.
+NOTICIA4|Estados Unidos atacó Cuba, EN VIVO: Raúl Castro envió un mensaje al pueblo cubano y aseguró ...
+DETALLE4|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+FUENTE4|La Nacion
+NOTICIA5|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
+DETALLE5|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
 FUENTE5|La Nacion
-NOTICIA6|Adiós a la “edad plena de jubilación” en el Seguro Social: qué cambia en 2027 con la nueva l...
-DETALLE6|La legislación introduce modificaciones en las denominaciones de los umbrales para cobrar los haberes.Iniciar los trámites a diferentes edades implica menores o mayores ingresos respecto de la jubilación estándar.
-FUENTE6|Clarin
-NOTICIA7|La ONU inicia 2027 con una secretaria general interina por primera vez en 65 años y una cris...
-DETALLE7|
-FUENTE7|Infobae Mundo
-NOTICIA8|La nueva ruta turística de la Patagonia que conecta 11 destinos entre lagos, bosques y montañas
-DETALLE8|De Bariloche a Esquel, un recorrido de 281 kilómetros invita a descubrir pueblos con encanto, parques nacionales y rincones poco explorados de la cordillera. Qué visitar y cuánto cuesta viajar.
-FUENTE8|La Nacion
-NOTICIA9|La paradoja del “outsider”: llegar desde afuera, gobernar desde adentro
-DETALLE9|La democracia no debería juzgar a sus gobernantes por el lugar del que vienen, sino por el poder que ejercen y los límites que aceptan. No importa tanto si llegaron desde fuera del sistema como si, una vez dentro, están dispuestos a someterse a sus reglas.
+NOTICIA6|Europa afrontará un año electoral clave que podría alterar el equilibrio político y paraliza...
+DETALLE6|Para finales de 2027, cuatro de los cinco países más grandes de la Unión Europea habrán votado en elecciones marcadas por el auge de las fuerzas euroescépticas —grupos recelosos de la influencia de Bruselas— que buscan otorgar más poder a los Estados miembros individualmente.
+FUENTE6|Infobae Mundo
+NOTICIA7|Sonia de Noruega, a los 89 años: los tres retos que afronta para apoyar a su hijo y acompaña...
+DETALLE7|La viuda del rey Harald mantiene una agenda institucional activa pese a sus casi 90 años.La ausencia de Mette-Marit y el nuevo reinado de Haakon amplían sus responsabilidades dentro de la monarquía.
+FUENTE7|Clarin
+NOTICIA8|Se mudó con sus cuatro hijos a un pueblo de Alaska de menos de 100 habitantes y gasta 4.000 ...
+DETALLE8|La familia viaja a los supermercados de Anchorage para abastecerse.Lleva una planilla de cálculo para establecer cuántos alimentos va a necesitar.
+FUENTE8|Clarin
+NOTICIA9|Cuándo comienza el nuevo mandato de Kathy Hochul en Nueva York
+DETALLE9|La gobernadora Kathy Hochul asumirá su nuevo mandato en Nueva York para liderar la gestión demócrata en el estado con continuidad hasta 2031.
 FUENTE9|La Nacion
-NOTICIA10|Nunca tuvimos tantos datos en educación. ¿Y ahora, qué hacemos con todo lo que sabemos?
-DETALLE10|
-FUENTE10|La Nacion
-NOTICIA11|Tim Buschman, neurocientífico de Princeton, sobre cómo aprender nuevas habilidades: "El cere...
-DETALLE11|Una investigación científica descubrió cómo la mente aprovecha habilidades adquiridas para resolver problemas diferentes y adaptarse a situaciones desconocidas.
-FUENTE11|Clarin
-NOTICIA12|Cobarde: una historia de amor, miedo y rebeldía en tiempos de guerra
-DETALLE12|En su nueva película, Lukas Dhont se aleja de la épica bélica para explorar los vínculos, el deseo y las jerarquías sociales en las trincheras de la Primera Guerra Mundial
+NOTICIA10|Adiós a la “edad plena de jubilación” en el Seguro Social: qué cambia en 2027 con la nueva l...
+DETALLE10|La legislación introduce modificaciones en las denominaciones de los umbrales para cobrar los haberes.Iniciar los trámites a diferentes edades implica menores o mayores ingresos respecto de la jubilación estándar.
+FUENTE10|Clarin
+NOTICIA11|La ONU inicia 2027 con una secretaria general interina por primera vez en 65 años y una cris...
+DETALLE11|
+FUENTE11|Infobae Mundo
+NOTICIA12|La nueva ruta turística de la Patagonia que conecta 11 destinos entre lagos, bosques y montañas
+DETALLE12|De Bariloche a Esquel, un recorrido de 281 kilómetros invita a descubrir pueblos con encanto, parques nacionales y rincones poco explorados de la cordillera. Qué visitar y cuánto cuesta viajar.
 FUENTE12|La Nacion
-NOTICIA13|Jumanji: en el mundo real impone un cierre apagado y sin gracia para una trilogía que promet...
-DETALLE13|La idea de llevar los asombrosos desafíos del juego al mundo real no es más que un espejismo que contagia incluso a figuras tan confiables como Dwayne Johnson
+NOTICIA13|La paradoja del “outsider”: llegar desde afuera, gobernar desde adentro
+DETALLE13|La democracia no debería juzgar a sus gobernantes por el lugar del que vienen, sino por el poder que ejercen y los límites que aceptan. No importa tanto si llegaron desde fuera del sistema como si, una vez dentro, están dispuestos a someterse a sus reglas.
 FUENTE13|La Nacion
-NOTICIA14|El regalo más preciado y menos pensado
-DETALLE14|Para una época de desencuentros y crisis de todo tipo, brindar (y brindarse) tiempo puede hacer la diferencia
+NOTICIA14|Nunca tuvimos tantos datos en educación. ¿Y ahora, qué hacemos con todo lo que sabemos?
+DETALLE14|
 FUENTE14|La Nacion
-NOTICIA15|Marina Callis: dejó la medicina para diseñar collares entre metales y pliegues
-DETALLE15|En 2004 encontró en los pañuelos de su madre una cinta textil y, con ella, un lenguaje propio; hoy pliega y cose a mano estructuras geométricas que se sostienen sin metal
-FUENTE15|La Nacion
-NOTICIA16|El ser querido: un sagaz juego de espejos para un drama sobre vínculos rotos y contradiccion...
-DETALLE16|El film, estrenado este año en el Festival de Cannes, cuenta con muy buenos trabajos de sus protagonistas, Javier Bardem y Victoria Luengo
+NOTICIA15|Tim Buschman, neurocientífico de Princeton, sobre cómo aprender nuevas habilidades: "El cere...
+DETALLE15|Una investigación científica descubrió cómo la mente aprovecha habilidades adquiridas para resolver problemas diferentes y adaptarse a situaciones desconocidas.
+FUENTE15|Clarin
+NOTICIA16|Cobarde: una historia de amor, miedo y rebeldía en tiempos de guerra
+DETALLE16|En su nueva película, Lukas Dhont se aleja de la épica bélica para explorar los vínculos, el deseo y las jerarquías sociales en las trincheras de la Primera Guerra Mundial
 FUENTE16|La Nacion
-NOTICIA17|El Superniño ya golpea a la economía argentina más allá del campo
-DETALLE17|Desde la demora de obras hasta inconvenientes en la provisión de insumos, pasando por el turismo, los efectos son varios
+NOTICIA17|El regalo más preciado y menos pensado
+DETALLE17|Para una época de desencuentros y crisis de todo tipo, brindar (y brindarse) tiempo puede hacer la diferencia
 FUENTE17|La Nacion
-NOTICIA18|Punta del Este gourmet: una guía para saber dónde comer esta temporada
-DETALLE18|Un recorrido por los mejores paradores y restaurantes desde Punta Negra hasta Garzón, pasando por La Barra, Manantiales, La Juanita y José Ignacio
+NOTICIA18|Jumanji: en el mundo real impone un cierre apagado y sin gracia para una trilogía que promet...
+DETALLE18|La idea de llevar los asombrosos desafíos del juego al mundo real no es más que un espejismo que contagia incluso a figuras tan confiables como Dwayne Johnson
 FUENTE18|La Nacion
-NOTICIA19|JonBenét Ramsey: la verdadera historia del asesinato de la pequeña reina de belleza que recr...
-DETALLE19|La niña de seis años apareció muerta en el sótano de su casa en la Navidad de 1996; su caso, que ahora revive el gigante del streaming, conmovió a los Estados Unidos y generó un sinfín de sospechosos, entre ellos, los padres de la pequeña
+NOTICIA19|Marina Callis: dejó la medicina para diseñar collares entre metales y pliegues
+DETALLE19|En 2004 encontró en los pañuelos de su madre una cinta textil y, con ella, un lenguaje propio; hoy pliega y cose a mano estructuras geométricas que se sostienen sin metal
 FUENTE19|La Nacion
-NOTICIA20|Es ceramista, diseñadora y arquitecta, hoy crea la vajilla de los mejores restaurantes
-DETALLE20|En el corazón de Belgrano R, visitamos el taller de la ceramista Antonella Meloni, donde el arte, el diseño y la sensibilidad italiana se encuentran con la creatividad argentina para dar forma a piezas únicas.
+NOTICIA20|El ser querido: un sagaz juego de espejos para un drama sobre vínculos rotos y contradiccion...
+DETALLE20|El film, estrenado este año en el Festival de Cannes, cuenta con muy buenos trabajos de sus protagonistas, Javier Bardem y Victoria Luengo
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
