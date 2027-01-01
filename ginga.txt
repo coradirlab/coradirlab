@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|20.5 C - Despejado - Viento 10.6 km/h E
-ACTUALIZADO|2027-01-01 13:01:24
+CLIMA|21.1 C - Mayormente despejado - Viento 11.6 km/h E
+ACTUALIZADO|2027-01-01 13:40:50
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE1|La divisa oficial opera a $1655 para la venta en el Banco Nación, mientras que el dólar blue se ubica en los $1715 para la misma operación
+NOTICIA1|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
+DETALLE1|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE1|La Nacion
-NOTICIA2|Enzo Maresca no descarta mantener a Gerónimo Rulli como titular en Manchester City ante Tott...
-DETALLE2|Tras la baja en el rendimiento de Donnarumma, el DT podría sostener al argentino en el arco tras el debut en el equipo en el 0-0 ante Everton
+NOTICIA2|Quién es Murilo Tartaglia, el empresario brasileño al que vinculan con Pampita en Punta del ...
+DETALLE2|A casi un mes de su separación de Martín Pepa, la coincidencia en un evento en la costa esteña desató rumores de romance
 FUENTE2|La Nacion
-NOTICIA3|Pinamar recibió el Año Nuevo con cenas privadas, fiestas y miles de personas en la calle
-DETALLE3|La ciudad balnearia dio la bienvenida al 2027 y a una temporada que no termina de acomodarse en números; los festejos de los jóvenes y las tradiciones familiares
+NOTICIA3|Aumenta el Seguro Social en Texas: cuánto cobrará un jubilado a partir del 1° de enero de 2027
+DETALLE3|Aumenta el Seguro Social en Texas: conoce cuánto cobrará un jubilado desde el 1 de enero de 2027 tras el ajuste por costo de vida y qué factores pueden modificar el monto final
 FUENTE3|La Nacion
-NOTICIA4|Enero a pura música: la guía de recitales y festivales para quienes se quedan en Buenos Aires
-DETALLE4|Aunque la temporada alta invita a armar las valijas, el calendario porteño no se detiene; desde leyendas del rock internacional hasta ciclos al aire libre, las propuestas para el primer mes del año
+NOTICIA4|Más de 100 metros disparando desde el techo: el video viral de Año Nuevo que indignó en Punt...
+DETALLE4|Un ocupante de un Volkswagen blanco arrojó pirotecnia sobre la rambla Claudio Williman, cerca de familias en las dunas de Playa Mansa; aún no hay parte policial oficial
 FUENTE4|La Nacion
-NOTICIA5|El sugestivo mensaje de la mamá de Tini en Año Nuevo: “A este año no le faltó nada, sobre to...
-DETALLE5|Tras un 2026 atravesado por la distancia familiar y la boda sin sus padres, el vínculo entre ‘La Triple T’ y su entorno atraviesa su momento más tenso
+NOTICIA5|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE5|La divisa oficial opera a $1655 para la venta en el Banco Nación, mientras que el dólar blue se ubica en los $1715 para la misma operación
 FUENTE5|La Nacion
-NOTICIA6|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
-DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA6|Sin nombrarla, Milei volvió a acusar a Victoria Villarruel de golpista, después del mensaje ...
+DETALLE6|El Presidente dijo que está “cada vez más claro” que en 2025 el kirchnerismo intentó un “golpe de Estado” y que tuvo “una cómplice” que desde adentro “trabajó activamente” para ayudar a que eso se concretara
 FUENTE6|La Nacion
-NOTICIA7|Nuevo aumento de transporte público en el AMBA de enero 2027: cuánto sale viajar en colectiv...
-DETALLE7|Rigen desde este viernes 1° de enero las subas del 3,5% en colectivos porteños y subte; las líneas bonaerenses aplicarán su ajuste en los primeros días del mes y las nacionales siguen sin cambios
+NOTICIA7|Agustín, el hijo de Maru Botana que gana protagonismo en redes y acompaña a la pastelera en ...
+DETALLE7|El primogénito de la jurado de MasterChef Celebrity tiene 27 años, es licenciado en Administración y la rompe en la cocina como asistente de su mamá
 FUENTE7|La Nacion
-NOTICIA8|Un hombre murió tras caer de un murallón en Mar del Plata
-DETALLE8|Ocurrió en la zona de Playa Grande, en el centro de la ciudad; de momento se desconoce el motivo del accidente
+NOTICIA8|La emotiva celebración de Año Nuevo de Jimena Barón tras el trasplante de riñón: su mensaje ...
+DETALLE8|La artista recibió el 2027 en su casa de campo rodeada de su familia y la niñera que le salvó la vida; además, compartió imágenes junto al equipo médico de la Fundación Favaloro
 FUENTE8|La Nacion
-NOTICIA9|Fernando Zampedri, el goleador de 38 años que se metió entre los diez mejores del mundo y qu...
-DETALLE9|Nacionalizado chileno, convirtió 40 tantos en 48 partidos con Universidad Católica durante 2026; fue el máximo artillero de la liga de Chile por séptima temporada consecutiva y no piensa en el retiro
+NOTICIA9|Del cachengue bajo las estrellas a la electrónica: cómo fue la maratón de fiestas que abrió ...
+DETALLE9|Con entradas desde US$100 hasta US$200, demoras viales por 50 minutos y 80 eventos autorizados, miles volvieron caminando hacia José Ignacio o por medialunas con Colet
 FUENTE9|La Nacion
-NOTICIA10|En un intento de robo mataron a un oficial de la Policía de la Ciudad delante de su novia en...
-DETALLE10|La víctima, Federico Agustín Salazar, tenía 27 años; detuvieron a dos sospechosos
-FUENTE10|La Nacion
-NOTICIA11|Los aumentos establecidos para enero del 2027: qué servicios actualizan su valor este mes
-DETALLE11|Las tarifas de transporte, energía, agua, peajes, prepagas y alquileres se ven afectadas con el comienzo del año
+NOTICIA10|La tormenta Éric cubre de blanco la campiña británica y azota a Francia con vientos de 140 k...
+DETALLE10|Nevadas, vendavales y decenas de miles de viviendas sin electricidad marcaron el primer día del año en el Reino Unido y la fachada atlántica gala, donde el tráfico ferroviario quedó paralizado en tres regiones
+FUENTE10|Infobae Mundo
+NOTICIA11|Con un cambio en la matriz productiva, 2027 se encamina hacia un nuevo récord de exportaciones
+DETALLE11|Las ventas externas en bienes y servicios podrían llegar a los US$134.000 millones; la expectativa se mantiene en torno a la importación de insumos para la producción, con bajo rendimiento en 2026
 FUENTE11|La Nacion
-NOTICIA12|Los Angeles Lakers fue vendida por una suma récord en el deporte: 12.500.000.000 de dólares
-DETALLE12|Uno de los equipos más ganadores de la historia de la NBA pasará a manos de nuevos dueños
+NOTICIA12|Cuándo empiezan las Eliminatorias para el Mundial 2030 y qué se sabe de la selección argentina
+DETALLE12|El certamen que otorgará tres lugares directos para la próxima Copa del Mundo y dos clasificados a los repechajes intercontinentales comenzaría en 2027
 FUENTE12|La Nacion
-NOTICIA13|Después de Año Nuevo: qué alimentos elegir para recuperar una rutina saludable, según expertos
-DETALLE13|Especialistas destacaron la importancia de sostener una alimentación variada sin prohibiciones ni excesos; qué lugar darles a los vegetales, las frutas y las comidas habituales después de las celebraciones
+NOTICIA13|Enzo Maresca no descarta mantener a Gerónimo Rulli como titular en Manchester City ante Tott...
+DETALLE13|Tras la baja en el rendimiento de Donnarumma, el DT podría sostener al argentino en el arco tras el debut en el equipo en el 0-0 ante Everton
 FUENTE13|La Nacion
-NOTICIA14|Juegos Panamericanos 2027: las expectativas de la Argentina, los candidatos al oro y el desa...
-DETALLE14|Después del retroceso en Santiago 2023, la delegación nacional buscará recuperar protagonismo en Lima, impulsada por los buenos resultados de los últimos Juegos Suramericanos
+NOTICIA14|Pinamar recibió el Año Nuevo con cenas privadas, fiestas y miles de personas en la calle
+DETALLE14|La ciudad balnearia dio la bienvenida al 2027 y a una temporada que no termina de acomodarse en números; los festejos de los jóvenes y las tradiciones familiares
 FUENTE14|La Nacion
-NOTICIA15|El Uscis emite una nueva guía con una regla de 10 años para aplicantes de green card
-DETALLE15|El Uscis considera salida el viaje con advance parole: quiénes arriesgan una barrera de tres o 10 años, desde cuándo rige y qué perdón existe.
+NOTICIA15|Enero a pura música: la guía de recitales y festivales para quienes se quedan en Buenos Aires
+DETALLE15|Aunque la temporada alta invita a armar las valijas, el calendario porteño no se detiene; desde leyendas del rock internacional hasta ciclos al aire libre, las propuestas para el primer mes del año
 FUENTE15|La Nacion
-NOTICIA16|Qué se sabe del hackeo que obligó a bloquear miles de tarjetas de crédito en la Argentina
-DETALLE16|Un acceso no autorizado en Prisma Medios de Pago encendió las alarmas en el sistema financiero a fin de año y activó bloqueos preventivos y recambios sin costo
+NOTICIA16|El sugestivo mensaje de la mamá de Tini en Año Nuevo: “A este año no le faltó nada, sobre to...
+DETALLE16|Tras un 2026 atravesado por la distancia familiar y la boda sin sus padres, el vínculo entre ‘La Triple T’ y su entorno atraviesa su momento más tenso
 FUENTE16|La Nacion
-NOTICIA17|Las leyes para frenar al ICE y favorecer a los inmigrantes que impulsa California para aplic...
-DETALLE17|Qué leyes de California contra el ICE entran en vigor en 2027: arrestos cerca de tribunales, vehículos de alquiler, guantes eléctricos y detención privada.
-FUENTE17|La Nacion
-NOTICIA18|El derrumbe de la pared de un iceberg dejó al descubierto un tesoro oculto durante siglos
-DETALLE18|La gigantesca pared de hielo milenario se desplomó en el este de Groenlandia.El tesoro congelado estuvo lejos de la luz del sol. Mirá el video en esta nota.
+NOTICIA17|Andrea Bocelli, demandado por un robo de más de US$ 535.000 en una villa de la Toscana: relo...
+DETALLE17|Un abogado estadounidense aseguró que le sustrajeron relojes Rolex, joyas, carteras de lujo y dinero en efectivo durante una estadía familiar en una propiedad del tenor en la Toscana. La demanda también cuestiona las medidas de seguridad y menciona antecedentes de otros intentos de robo.
+FUENTE17|Clarin
+NOTICIA18|Una médica de 27 años murió tras un derrumbe en una fiesta de Año Nuevo, en el norte de Bras...
+DETALLE18|El suelo cedió y golpeó a varias personas que se encontraban abajo. Se cree que la estructura tenía signos de corrosión.El lugar, ubicado en Rio Vermelho, fue clausurado.
 FUENTE18|Clarin
-NOTICIA19|Procesaron al funcionario judicial acusado de ser proveedor de una banda narco: fabricaba y ...
-DETALLE19|El juez federal Juan Manuel Culotta embargo los bienes de Fernando Pascarella hasta cubrir la suma de $40.000.000
+NOTICIA19|Nuevo aumento de transporte público en el AMBA de enero 2027: cuánto sale viajar en colectiv...
+DETALLE19|Rigen desde este viernes 1° de enero las subas del 3,5% en colectivos porteños y subte; las líneas bonaerenses aplicarán su ajuste en los primeros días del mes y las nacionales siguen sin cambios
 FUENTE19|La Nacion
-NOTICIA20|Victor Wembanyama batió un récord de San Antonio Spurs: 19 partidos seguidos con 25 puntos o...
-DETALLE20|En Charlotte, el pivote fue figura en el 30º triunfo de la temporada de un equipo que lidera la etapa regular con 83% de eficacia
-FUENTE20|La Nacion
+NOTICIA20|Orgullosas por las canas: ¿serán una nueva minifalda?
+DETALLE20|Las de + 50 ya no esconden el pelo gris como si fuera una falla: lo usan orgullosas. Liberar, libera. ¿Será como la prenda que creó de Mary Quant en los años sesenta?
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
