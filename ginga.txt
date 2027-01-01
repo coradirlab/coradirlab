@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|21.2 C - Despejado - Viento 17 km/h E
-ACTUALIZADO|2027-01-01 16:28:21
+ACTUALIZADO|2027-01-01 17:01:23
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Murió Louie Pérez, uno de los fundadores de Los Lobos, grupo famoso por su versión de “La Ba...
-DETALLE1|Fue uno de los compositores principales de la banda mexicana-estadounidense; tenía 73 años
+NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE1|La divisa oficial opera a $1655 para la venta en el Banco Nación, mientras que el dólar blue se ubica en los $1715 para la misma operación
 FUENTE1|La Nacion
-NOTICIA2|Estados Unidos atacó Cuba, EN VIVO: La Habana reconoció que fabricaba drones “defensivos” en...
-DETALLE2|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
+NOTICIA2|Garante a la carta: Nación avaló US$2150 millones de deuda de diez provincias, con Neuquén a...
+DETALLE2|Con 17 operaciones firmadas en 2026, el Tesoro salió como fiador ante el BID, la CAF, el Banco Mundial y otros organismos; los proyectos para mejorar las rutas se llevaron casi la mitad
 FUENTE2|La Nacion
-NOTICIA3|En un intento de robo mataron a un oficial de la Policía de la Ciudad delante de su novia en...
-DETALLE3|La víctima, Federico Agustín Salazar, tenía 27 años; detuvieron a dos sospechosos
-FUENTE3|La Nacion
-NOTICIA4|Identificaron por una huella al hombre que intentó robar una joyería disfrazado de mujer en ...
-DETALLE4|El sospechoso había saltado el mostrador y forcejeado con una empleada, que logró resistirse al asalto; escapó sin llevarse objetos de valor y permanece prófugo
+NOTICIA3|La inteligencia de Estados Unidos aseguró que la dictadura cubana depende de China y Rusia p...
+DETALLE3|El informe desclasificado llegó al Congreso después del operativo ordenado por Donald Trump
+FUENTE3|Infobae Mundo
+NOTICIA4|Estados Unidos atacó Cuba, EN VIVO: La Habana reconoció que fabricaba drones “defensivos” en...
+DETALLE4|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE4|La Nacion
-NOTICIA5|Aumenta el saldo negativo de la tarjeta SUBE: desde cuándo rige y cuál es el nuevo monto
-DETALLE5|El tope de emergencia subirá a -$2000 a partir del 5 de enero para permitir seguir viajando hasta la próxima recarga; además, desde este 1° de enero la tarjeta física cuesta $2800 en puntos de venta habilitados
-FUENTE5|La Nacion
+NOTICIA5|El servicio de inteligencia de Irak capturó a tres terroristas del Estado Islámico
+DETALLE5|La operación contó con supervisión judicial y apoyo de agencias aliadas, tras años de seguimiento a los sospechosos en varios países de la región, aunque las autoridades no precisaron dónde fueron detenidos
+FUENTE5|Infobae Mundo
 NOTICIA6|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
 DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|Procesaron al funcionario judicial acusado de ser proveedor de una banda narco: fabricaba y ...
-DETALLE7|El juez federal Juan Manuel Culotta embargó los bienes de Fernando Pascarella hasta cubrir la suma de $40.000.000
+NOTICIA7|Qué ver en Netflix: las mejores películas y series para disfrutar durante el primer fin de s...
+DETALLE7|La plataforma de streaming ya preparó su top ten de las producciones más vistas de Argentina; tomá nota para poder disfrutarlas durante estos días de descanso
 FUENTE7|La Nacion
-NOTICIA8|Atención hasta los sábados: un hospital odontológico universitario amplía sus servicios dura...
-DETALLE8|El Hospital de la UBA incluirá prestaciones pediátricas; 500 profesionales estarán al frente de la actividad que comienza el lunes 4 de enero
+NOTICIA8|De Bertolt Brecht al autor de Winnie-the-Pooh, los escritores que entran en dominio público ...
+DETALLE8|En el país, la obra de los escritores que murieron en 1956 quedan libres de derechos; entre otros, están también el Balzac español Pío Baroja y el poeta, escritor y periodista Vicente Barbieri, amigo de Borges
 FUENTE8|La Nacion
-NOTICIA9|La FINUL anunció el inicio de su retirada gradual de Líbano
-DETALLE9|El proceso, que comenzó un día después de vencer su mandato, deberá completarse a finales de 2027 con el traspaso de personal, equipos e instalaciones
-FUENTE9|Infobae Mundo
-NOTICIA10|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE10|La divisa oficial opera a $1655 para la venta en el Banco Nación, mientras que el dólar blue se ubica en los $1715 para la misma operación
+NOTICIA9|Murió Louie Pérez, uno de los fundadores de Los Lobos, grupo famoso por su versión de “La Ba...
+DETALLE9|Fue uno de los compositores principales de la banda mexicana-estadounidense; tenía 73 años
+FUENTE9|La Nacion
+NOTICIA10|En un intento de robo mataron a un oficial de la Policía de la Ciudad delante de su novia en...
+DETALLE10|La víctima, Federico Agustín Salazar, tenía 27 años; detuvieron a dos sospechosos
 FUENTE10|La Nacion
-NOTICIA11|Cuba admite que construía drones, pero la CIA descarta que fuera un peligro para EE.UU.
-DETALLE11|Un militar cubano informó que el material que fabricaba era puramente defensivo.Los propios expertos de la CIA contradijeron a Donald Trump y afirmaron en una carta al Congreso que esos equipos no significaban una amenaza real.
-FUENTE11|Clarin
-NOTICIA12|Alina Fernández, hija de Fidel Castro exiliada en Florida: “El gobierno cubano necesita ser ...
-DETALLE12|Alina Fernández, hija de Fidel Castro y exiliada en Florida, advirtió que el régimen cubano no dejará el poder voluntariamente y pidió no subestimarlo
+NOTICIA11|Identificaron por una huella al hombre que intentó robar una joyería disfrazado de mujer en ...
+DETALLE11|El sospechoso había saltado el mostrador y forcejeado con una empleada, que logró resistirse al asalto; escapó sin llevarse objetos de valor y permanece prófugo
+FUENTE11|La Nacion
+NOTICIA12|Aumenta el saldo negativo de la tarjeta SUBE: desde cuándo rige y cuál es el nuevo monto
+DETALLE12|El tope de emergencia subirá a -$2000 a partir del 5 de enero para permitir seguir viajando hasta la próxima recarga; además, desde este 1° de enero la tarjeta física cuesta $2800 en puntos de venta habilitados
 FUENTE12|La Nacion
-NOTICIA13|Cierra la estación Ángel Gallardo de la Línea B: desde cuándo y por cuánto tiempo
-DETALLE13|La parada dejará de funcionar este lunes 4 de enero por aproximadamente tres meses para llevar adelante obras de renovación integral; qué trabajos se harán y qué otras estaciones permanecen cerradas
+NOTICIA13|Procesaron al funcionario judicial acusado de ser proveedor de una banda narco: fabricaba y ...
+DETALLE13|El juez federal Juan Manuel Culotta embargó los bienes de Fernando Pascarella hasta cubrir la suma de $40.000.000
 FUENTE13|La Nacion
-NOTICIA14|Los libros más pedidos y los más vendidos de 2026
-DETALLE14|La literatura escrita por autoras como Mariana Enriquez y Samanta Schweblin encabezaron los rankings en las bibliotecas; en las principales cadenas de librerías, los clásicos se codean con las novedades
+NOTICIA14|Atención hasta los sábados: un hospital odontológico universitario amplía sus servicios dura...
+DETALLE14|El Hospital de la UBA incluirá prestaciones pediátricas; 500 profesionales estarán al frente de la actividad que comienza el lunes 4 de enero
 FUENTE14|La Nacion
-NOTICIA15|Video: un joven que se puso a tirar pirotecnia desde un auto a toda velocidad por una rambla...
-DETALLE15|Hubo un repudio generalizado en redes sociales tras viralizarse la grabación.A bordo de un automóvil blanco en movimiento, el muchacho asomó el torso para accionar elementos pirotécnicos en plena vía pública.
-FUENTE15|Clarin
-NOTICIA16|Las provincias afrontan 2027 con menos recursos, cuentas ajustadas y presión para gastar más...
-DETALLE16|La caída de las transferencias nacionales y de la recaudación propia redujo el margen fiscal; el desafío de los gobernadores será sostener el equilibrio sin resignar inversión pública
-FUENTE16|La Nacion
-NOTICIA17|Citaron a indagatoria al exintendente de La Plata Julio Garro por loteos ilegales
-DETALLE17|El exjefe comunal deberá presentarse el 19 de febrero; lo acusan de negociaciones incompatibles con el ejercicio de funciones públicas para facilitar countries y clubes de campo
+NOTICIA15|La FINUL anunció el inicio de su retirada gradual de Líbano
+DETALLE15|El proceso, que comenzó un día después de vencer su mandato, deberá completarse a finales de 2027 con el traspaso de personal, equipos e instalaciones
+FUENTE15|Infobae Mundo
+NOTICIA16|Cuba admite que construía drones, pero la CIA descarta que fuera un peligro para EE.UU.
+DETALLE16|Un militar cubano informó que el material que fabricaba era puramente defensivo.Los propios expertos de la CIA contradijeron a Donald Trump y afirmaron en una carta al Congreso que esos equipos no significaban una amenaza real.
+FUENTE16|Clarin
+NOTICIA17|Alina Fernández, hija de Fidel Castro exiliada en Florida: “El gobierno cubano necesita ser ...
+DETALLE17|Alina Fernández, hija de Fidel Castro y exiliada en Florida, advirtió que el régimen cubano no dejará el poder voluntariamente y pidió no subestimarlo
 FUENTE17|La Nacion
-NOTICIA18|Cuándo asume Gina Hinojosa como gobernadora de Texas tras derrotar a Greg Abbott
-DETALLE18|Gina Hinojosa tiene previsto asumir como gobernadora de Texas el 19 de enero de 2027. Qué establece la Constitución sobre el relevo de Greg Abbott.
+NOTICIA18|Cierra la estación Ángel Gallardo de la Línea B: desde cuándo y por cuánto tiempo
+DETALLE18|La parada dejará de funcionar este lunes 4 de enero por aproximadamente tres meses para llevar adelante obras de renovación integral; qué trabajos se harán y qué otras estaciones permanecen cerradas
 FUENTE18|La Nacion
-NOTICIA19|Mirtha recibió el año en Mar del Plata: de la sugestiva visita de Suar a las condiciones de ...
-DETALLE19|“La Chiqui” volvió a repetir uno de sus rituales preferidos y, junto a un grupo selecto de amigos, se convirtió en la estrella de la primera gran fiesta de la temporada
+NOTICIA19|Los libros más pedidos y los más vendidos de 2026
+DETALLE19|La literatura escrita por autoras como Mariana Enriquez y Samanta Schweblin encabezaron los rankings en las bibliotecas; en las principales cadenas de librerías, los clásicos se codean con las novedades
 FUENTE19|La Nacion
-NOTICIA20|Cristiano Ronaldo y su peor inicio de 2027: no hizo goles, Al Nassr perdió el clásico y los ...
-DETALLE20|El "Bicho" sigue a ocho tantos de los 1.000 y fue reemplazado en el final del duelo contra Al Hilal, que ganó 1-0 y abrió la brecha como líder a seis puntos.Mirá el resumen.
+NOTICIA20|Video: un joven que se puso a tirar pirotecnia desde un auto a toda velocidad por una rambla...
+DETALLE20|Hubo un repudio generalizado en redes sociales tras viralizarse la grabación.A bordo de un automóvil blanco en movimiento, el muchacho asomó el torso para accionar elementos pirotécnicos en plena vía pública.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
