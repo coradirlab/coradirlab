@@ -1,14 +1,14 @@
 CANAL|CoradirLab TV
-CLIMA|14.4 C - Mayormente despejado - Viento 18.1 km/h NE
-ACTUALIZADO|2026-12-31 23:27:23
+CLIMA|14.2 C - Mayormente despejado - Viento 16.1 km/h NE
+ACTUALIZADO|2027-01-01 00:01:30
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|EN VIVO Año Nuevo en el mundo: las celebraciones por la llegada del 2027
-DETALLE1|El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
-FUENTE1|Infobae Mundo
-NOTICIA2|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
-DETALLE2|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
-FUENTE2|La Nacion
+NOTICIA1|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
+DETALLE1|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
+FUENTE1|La Nacion
+NOTICIA2|EN VIVO Año Nuevo en el mundo: las celebraciones por la llegada del 2027
+DETALLE2|El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos
+FUENTE2|Infobae Mundo
 NOTICIA3|Green Card e ICE: cómo pueden influir delitos menores de hace décadas en los procesos de dep...
 DETALLE3|La tarjeta de residente permanente ya no alcanza para evitar una detención.Haber cometido un pequeño hurto, por ejemplo, podría convertirse en un antecedente negativo.
 FUENTE3|Clarin
