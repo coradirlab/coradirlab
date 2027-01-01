@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|19.4 C - Despejado - Viento 10.8 km/h SE
-ACTUALIZADO|2027-01-01 12:01:10
+ACTUALIZADO|2027-01-01 12:11:57
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El Uscis emite una nueva guía con una regla de 10 años para aplicantes de green card
-DETALLE1|El Uscis considera salida el viaje con advance parole: quiénes arriesgan una barrera de tres o 10 años, desde cuándo rige y qué perdón existe.
+NOTICIA1|Los aumentos establecidos para enero del 2027: qué servicios actualizan su valor este mes
+DETALLE1|Las tarifas de transporte, energía, agua, peajes, prepagas y alquileres se ven afectadas con el comienzo del año
 FUENTE1|La Nacion
-NOTICIA2|Qué se sabe del hackeo que obligó a bloquear miles de tarjetas de crédito en la Argentina
-DETALLE2|Un acceso no autorizado en Prisma Medios de Pago encendió las alarmas en el sistema financiero a fin de año y activó bloqueos preventivos y recambios sin costo
+NOTICIA2|Los Angeles Lakers fue vendida por una suma récord en el deporte: 12.500.000.000 de dólares
+DETALLE2|Uno de los equipos más ganadores de la historia de la NBA pasará a manos de nuevos dueños
 FUENTE2|La Nacion
-NOTICIA3|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
-DETALLE3|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA3|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE3|La divisa oficial opera a $1655 para la venta en el Banco Nación, mientras que el dólar blue se ubica en los $1715 para la misma operación
 FUENTE3|La Nacion
-NOTICIA4|Las leyes para frenar al ICE y favorecer a los inmigrantes que impulsa California para aplic...
-DETALLE4|Qué leyes de California contra el ICE entran en vigor en 2027: arrestos cerca de tribunales, vehículos de alquiler, guantes eléctricos y detención privada.
+NOTICIA4|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
+DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|Procesaron al funcionario judicial acusado de ser proveedor de una banda narco: fabricaba y ...
-DETALLE5|El juez federal Juan Manuel Culotta embargo los bienes de Fernando Pascarella hasta cubrir la suma de $40.000.000
+NOTICIA5|Después de Año Nuevo: qué alimentos elegir para recuperar una rutina saludable, según expertos
+DETALLE5|Especialistas destacaron la importancia de sostener una alimentación variada sin prohibiciones ni excesos; qué lugar darles a los vegetales, las frutas y las comidas habituales después de las celebraciones
 FUENTE5|La Nacion
-NOTICIA6|Un hombre murió tras caer de un murallón en Mar del Plata
-DETALLE6|Ocurrió en la zona de Playa Grande, en el centro de la ciudad; de momento se desconoce el motivo del accidente
+NOTICIA6|Juegos Panamericanos 2027: las expectativas de la Argentina, los candidatos al oro y el desa...
+DETALLE6|Después del retroceso en Santiago 2023, la delegación nacional buscará recuperar protagonismo en Lima, impulsada por los buenos resultados de los últimos Juegos Suramericanos
 FUENTE6|La Nacion
-NOTICIA7|Victor Wembanyama batió un récord de San Antonio Spurs: 19 partidos seguidos con 25 puntos o...
-DETALLE7|En Charlotte, el pivote fue figura en el 30º triunfo de la temporada de un equipo que lidera la etapa regular con 83% de eficacia
+NOTICIA7|El Uscis emite una nueva guía con una regla de 10 años para aplicantes de green card
+DETALLE7|El Uscis considera salida el viaje con advance parole: quiénes arriesgan una barrera de tres o 10 años, desde cuándo rige y qué perdón existe.
 FUENTE7|La Nacion
-NOTICIA8|La ley propuesta en Estados Unidos que ayudaría a migrantes que fueron elegibles para el TPS
-DETALLE8|El proyecto H.R. 1589 permitiría a ciertas personas elegibles para el Estatus de Protección Temporal pedir la residencia permanente; sigue en el Congreso y no es ley
+NOTICIA8|Qué se sabe del hackeo que obligó a bloquear miles de tarjetas de crédito en la Argentina
+DETALLE8|Un acceso no autorizado en Prisma Medios de Pago encendió las alarmas en el sistema financiero a fin de año y activó bloqueos preventivos y recambios sin costo
 FUENTE8|La Nacion
-NOTICIA9|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE9|La divisa oficial opera a $1655 para la venta en el Banco Nación, mientras que el dólar blue se ubica en los $1715 para la misma operación
+NOTICIA9|Las leyes para frenar al ICE y favorecer a los inmigrantes que impulsa California para aplic...
+DETALLE9|Qué leyes de California contra el ICE entran en vigor en 2027: arrestos cerca de tribunales, vehículos de alquiler, guantes eléctricos y detención privada.
 FUENTE9|La Nacion
-NOTICIA10|Juegos Panamericanos 2027: las expectativas de la Argentina, los candidatos al oro y el desa...
-DETALLE10|Después del retroceso en Santiago 2023, la delegación nacional buscará recuperar protagonismo en Lima, impulsada por los buenos resultados de los últimos Juegos Suramericanos
-FUENTE10|La Nacion
-NOTICIA11|La ONU inicia 2027 con una secretaria general interina por primera vez en 65 años y una cris...
-DETALLE11|
-FUENTE11|Infobae Mundo
-NOTICIA12|Calendario de Anses de enero 2027: cuándo cobran jubilados, pensionados y beneficiarios de AUH
-DETALLE12|El organismo nacional difundió el cronograma de pagos de todas las prestaciones sociales del primer mes del año, según la terminación del DNI
+NOTICIA10|El derrumbe de la pared de un iceberg dejó al descubierto un tesoro oculto durante siglos
+DETALLE10|La gigantesca pared de hielo milenario se desplomó en el este de Groenlandia.El tesoro congelado estuvo lejos de la luz del sol. Mirá el video en esta nota.
+FUENTE10|Clarin
+NOTICIA11|Procesaron al funcionario judicial acusado de ser proveedor de una banda narco: fabricaba y ...
+DETALLE11|El juez federal Juan Manuel Culotta embargo los bienes de Fernando Pascarella hasta cubrir la suma de $40.000.000
+FUENTE11|La Nacion
+NOTICIA12|Un hombre murió tras caer de un murallón en Mar del Plata
+DETALLE12|Ocurrió en la zona de Playa Grande, en el centro de la ciudad; de momento se desconoce el motivo del accidente
 FUENTE12|La Nacion
-NOTICIA13|Congreso demócrata, Casa Blanca más dura: qué pueden esperar los latinos que planean emigrar...
-DETALLE13|¿Qué cambia para los latinos que buscan emigrar a EE.UU. tras las midterms 2026? Un abogado analiza el impacto de un Congreso demócrata y la política de Trump
+NOTICIA13|Victor Wembanyama batió un récord de San Antonio Spurs: 19 partidos seguidos con 25 puntos o...
+DETALLE13|En Charlotte, el pivote fue figura en el 30º triunfo de la temporada de un equipo que lidera la etapa regular con 83% de eficacia
 FUENTE13|La Nacion
-NOTICIA14|Tiene 28 años, era budista, pero decidió crear el “ChatGPT de los católicos”
-DETALLE14|Chatolic es una IA que funciona como herramienta para aprender la fe católica y crecer en la vida espiritual
+NOTICIA14|La ley propuesta en Estados Unidos que ayudaría a migrantes que fueron elegibles para el TPS
+DETALLE14|El proyecto H.R. 1589 permitiría a ciertas personas elegibles para el Estatus de Protección Temporal pedir la residencia permanente; sigue en el Congreso y no es ley
 FUENTE14|La Nacion
-NOTICIA15|De Wanda Nara a Lali Espósito y Griselda Siciliani: así recibieron el Año Nuevo los famosos
-DETALLE15|Mediante sus perfiles de Instagram y desde otras partes del mundo, las figuras argentinas hicieron un balance de 2026 y recibieron con entusiasmo el 2027
-FUENTE15|La Nacion
-NOTICIA16|Qué Mundiales se juegan este año
-DETALLE16|En este 2027, las citas ecuménicas más destacadas son las de fútbol femenino; rugby y básquetbol masculino; y vóleibol y handball masculino y femenino
-FUENTE16|La Nacion
-NOTICIA17|Un auto chocó contra otro que estaba estacionado y volcó: tres personas resultaron heridas
-DETALLE17|El accidente ocurrió esta madrugada sobre la calle Enrique Martínez, en Colegiales; en Monte Castro, un automóvil chocó contra un patrullero y una mujer fue hospitalizada
-FUENTE17|La Nacion
-NOTICIA18|Piquet vs. Salazar: lo levantó en la ruta, lo ayudó a llegar a la F. 1 y un día lo atacó a l...
-DETALLE18|El insólito hecho ocurrió en el GP de Alemania de 1982 y sorprendió por lo inusual. El brasileño le había ganado el título a Reutemann un año antes
+NOTICIA15|Una investigación revela que compartimos nuestro hogar con más de 2000 especies de insectos ...
+DETALLE15|El insecto más común no son las arañas ni las cucarachas, sino las mariquitas.El 60% son insectos y un 30% son arañas.
+FUENTE15|Clarin
+NOTICIA16|Problemas con USCIS y alerta por la ciudadanía estadounidense: denuncian que los trámites si...
+DETALLE16|Ciudadanía americana: las aprobaciones cayeron un 72% y crece la preocupación por las demoras.
+FUENTE16|Clarin
+NOTICIA17|La ONU inicia 2027 con una secretaria general interina por primera vez en 65 años y una cris...
+DETALLE17|
+FUENTE17|Infobae Mundo
+NOTICIA18|Calendario de Anses de enero 2027: cuándo cobran jubilados, pensionados y beneficiarios de AUH
+DETALLE18|El organismo nacional difundió el cronograma de pagos de todas las prestaciones sociales del primer mes del año, según la terminación del DNI
 FUENTE18|La Nacion
-NOTICIA19|Cuba celebra 68 años de la Revolución "bajo las peores amenazas", dice Díaz Canel
-DETALLE19|En un mensaje en X, el presidente cubano remarcó los "enormes sacrificios y extraordinarios esfuerzos, de muchas generaciones"."Saldremos adelante y venceremos todos los obstáculos", había dicho antes Raúl Castro.
+NOTICIA19|Una joven de 24 años viajó a Turquía para realizarse tres cirugías estéticas, se desplomó al...
+DETALLE19|Su familia afrontó una larga batalla legal para acceder a su historial médico y exigir explicaciones.La acusación contra el cirujano y los resultados de la autopsia.
 FUENTE19|Clarin
-NOTICIA20|Ni La Granja de Zenón ni Plim Plim: tres dibujos animados que ayudan a los chicos a aprender...
-DETALLE20|A través de canciones, rimas y personajes coloridos, estas series acercan a los más pequeños a los números, el abecedario, los colores y las primeras palabras.
-FUENTE20|Clarin
+NOTICIA20|Congreso demócrata, Casa Blanca más dura: qué pueden esperar los latinos que planean emigrar...
+DETALLE20|¿Qué cambia para los latinos que buscan emigrar a EE.UU. tras las midterms 2026? Un abogado analiza el impacto de un Congreso demócrata y la política de Trump
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
