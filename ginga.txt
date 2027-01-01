@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|12.3 C - Mayormente despejado - Viento 8 km/h N
-ACTUALIZADO|2027-01-01 04:01:12
+CLIMA|12.2 C - Mayormente despejado - Viento 7.6 km/h N
+ACTUALIZADO|2027-01-01 04:39:15
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El OIEA alertó por dos cortes eléctricos en un día en la central de Zaporiyia
-DETALLE1|Los generadores diésel de emergencia mantuvieron operativos los sistemas de seguridad durante ambas desconexiones, según el OIEA, que advirtió de los riesgos para la instalación ocupada por Rusia en el sureste de Ucrania
-FUENTE1|Infobae Mundo
-NOTICIA2|La Armada portuguesa triplicó en 2026 las horas de seguimiento de buques rusos
-DETALLE2|El despliegue acumuló 1.886 frente a las 606 registradas en 2025 y acompañó el tránsito de 75 embarcaciones, seis más que en el ejercicio anterior, con 33 misiones realizadas durante el año
-FUENTE2|Infobae Mundo
-NOTICIA3|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
-DETALLE3|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
+NOTICIA1|Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1°...
+DETALLE1|El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales
+FUENTE1|La Nacion
+NOTICIA2|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
+DETALLE2|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+FUENTE2|La Nacion
+NOTICIA3|Estados Unidos atacó Cuba, EN VIVO: Raúl Castro envió un mensaje al pueblo cubano y aseguró ...
+DETALLE3|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
 FUENTE3|La Nacion
-NOTICIA4|Javier Milei pasa el fin de año en la quinta de Olivos y pone en pausa la agenda oficial has...
-DETALLE4|Sin invitados a la cena, el Presidente permanecerá en la residencia durante los próximos días; regresó el miércoles a la noche de Estados Unidos y este jueves a la mañana habló con el nuevo primer ministro de Israel
-FUENTE4|La Nacion
-NOTICIA5|Milei publicó un mensaje de fin de año: “Sé que todavía hay millones que esperan que la recu...
-DETALLE5|El Presidente compartió una publicación en X, donde agradeció el esfuerzo de las familias argentinas y auguró un 2027 con menos inflación y recuperación del poder adquisitivo
-FUENTE5|La Nacion
-NOTICIA6|Hay alerta amarilla por tormentas y calor extremo para este viernes 1 de enero: las provinci...
-DETALLE6|El Servicio Meteorológico compartió el pronóstico del tiempo para el primer día del año 2027; en la ciudad de Buenos Aires se espera buen tiempo, con una máxima de 30°C
+NOTICIA4|El OIEA alertó por dos cortes eléctricos en un día en la central de Zaporiyia
+DETALLE4|Los generadores diésel de emergencia mantuvieron operativos los sistemas de seguridad durante ambas desconexiones, según el OIEA, que advirtió de los riesgos para la instalación ocupada por Rusia en el sureste de Ucrania
+FUENTE4|Infobae Mundo
+NOTICIA5|La Armada portuguesa triplicó en 2026 las horas de seguimiento de buques rusos
+DETALLE5|El despliegue acumuló 1.886 frente a las 606 registradas en 2025 y acompañó el tránsito de 75 embarcaciones, seis más que en el ejercicio anterior, con 33 misiones realizadas durante el año
+FUENTE5|Infobae Mundo
+NOTICIA6|Javier Milei pasa el fin de año en la quinta de Olivos y pone en pausa la agenda oficial has...
+DETALLE6|Sin invitados a la cena, el Presidente permanecerá en la residencia durante los próximos días; regresó el miércoles a la noche de Estados Unidos y este jueves a la mañana habló con el nuevo primer ministro de Israel
 FUENTE6|La Nacion
-NOTICIA7|Revista Lugares 369. Enero 2027.
-DETALLE7|
+NOTICIA7|Milei publicó un mensaje de fin de año: “Sé que todavía hay millones que esperan que la recu...
+DETALLE7|El Presidente compartió una publicación en X, donde agradeció el esfuerzo de las familias argentinas y auguró un 2027 con menos inflación y recuperación del poder adquisitivo
 FUENTE7|La Nacion
-NOTICIA8|La ruta que recorre el Pacífico desde California y figura en “los imperdibles” de National G...
-DETALLE8|Recorre la Pacific Coast Highway, elegida por National Geographic entre los mejores destinos de 2027, y descubre sus pueblos artísticos y paradas clave.
+NOTICIA8|Hay alerta amarilla por tormentas y calor extremo para este viernes 1 de enero: las provinci...
+DETALLE8|El Servicio Meteorológico compartió el pronóstico del tiempo para el primer día del año 2027; en la ciudad de Buenos Aires se espera buen tiempo, con una máxima de 30°C
 FUENTE8|La Nacion
-NOTICIA9|“Renacer de mis cenizas”. Figura magnética del cine, los hombres que amó la dejaron por otra...
-DETALLE9|Isabelle Adjani, la diva francesa que construyó una vida en la que la gloria y los fantasmas personales siempre estuvieron cerca
+NOTICIA9|Revista Lugares 369. Enero 2027.
+DETALLE9|
 FUENTE9|La Nacion
-NOTICIA10|Daniel López Rosetti ahonda en los motivos por los que llegamos tan agotados a las fiestas
-DETALLE10|El especialista en estrés visitó los estudios de LN+, donde explicó las causas y cómo esto impacta en la vida cotidiana
+NOTICIA10|La ruta que recorre el Pacífico desde California y figura en “los imperdibles” de National G...
+DETALLE10|Recorre la Pacific Coast Highway, elegida por National Geographic entre los mejores destinos de 2027, y descubre sus pueblos artísticos y paradas clave.
 FUENTE10|La Nacion
-NOTICIA11|Shay Mitchell, actriz canadiense de 39 años, de estrella de 'Pretty Little Liars' a empresar...
-DETALLE11|La actriz canadiense fundó una compañía de equipaje y accesorios de viaje en 2018. El acuerdo con uno de los gigantes del sector contempla una operación de 178,5 millones de dólares.
-FUENTE11|Clarin
-NOTICIA12|Dolores Albarracín, profesora de la Universidad de Pensilvania, sobre el poder de los mensaj...
-DETALLE12|Una investigación reveló qué tipo de mensajes tienen mayor poder de persuasión y por qué expresar una opinión no siempre es suficiente para convencer a los demás.
-FUENTE12|Clarin
-NOTICIA13|Patrick Mahomes, quarterback de los Kansas City Chiefs, sobre cómo la paternidad cambió su m...
-DETALLE13|El quarterback reflexionó sobre cómo cambió su relación con el deporte después de convertirse en padre.También explicó qué aprendió mientras se recuperaba de una importante lesión.
-FUENTE13|Clarin
-NOTICIA14|Donald Trump no descartó nuevos ataques contra Cuba y lanzó una advertencia sobre el futuro ...
-DETALLE14|El presidente estadounidense aseguró que "todas las opciones están abiertas" y evitó precisar si Washington contempla una intervención militar con tropas terrestres. Las declaraciones fueron realizadas durante la celebración de Año Nuevo en Mar-a-Lago, Florida, tres días después del bombardeo estadounidense contra i...
-FUENTE14|Clarin
-NOTICIA15|Estanislao Bachrach explicó por qué el camino del descubrimiento personal no llega por sí solo
-DETALLE15|En diálogo con LA NACION, el especialista en neurociencia reflexionó sobre los desafíos actuales que plantea el autoconocimiento en la búsqueda del bienestar y la plenitud
-FUENTE15|La Nacion
-NOTICIA16|Dejó su trabajo para mudarse con su madre de 90 años: "Ella me lava la ropa y me prepara el ...
-DETALLE16|Renunció a su trabajo tras 35 años de carrera y se mudó con su madre de 90 años: creyó que iba a cuidarla, pero ocurrió lo contrario.
+NOTICIA11|“Renacer de mis cenizas”. Figura magnética del cine, los hombres que amó la dejaron por otra...
+DETALLE11|Isabelle Adjani, la diva francesa que construyó una vida en la que la gloria y los fantasmas personales siempre estuvieron cerca
+FUENTE11|La Nacion
+NOTICIA12|Daniel López Rosetti ahonda en los motivos por los que llegamos tan agotados a las fiestas
+DETALLE12|El especialista en estrés visitó los estudios de LN+, donde explicó las causas y cómo esto impacta en la vida cotidiana
+FUENTE12|La Nacion
+NOTICIA13|Estanislao Bachrach explicó por qué el camino del descubrimiento personal no llega por sí solo
+DETALLE13|En diálogo con LA NACION, el especialista en neurociencia reflexionó sobre los desafíos actuales que plantea el autoconocimiento en la búsqueda del bienestar y la plenitud
+FUENTE13|La Nacion
+NOTICIA14|Europa afrontará un año electoral clave que podría alterar el equilibrio político y paraliza...
+DETALLE14|Para finales de 2027, cuatro de los cinco países más grandes de la Unión Europea habrán votado en elecciones marcadas por el auge de las fuerzas euroescépticas —grupos recelosos de la influencia de Bruselas— que buscan otorgar más poder a los Estados miembros individualmente.
+FUENTE14|Infobae Mundo
+NOTICIA15|Sonia de Noruega, a los 89 años: los tres retos que afronta para apoyar a su hijo y acompaña...
+DETALLE15|La viuda del rey Harald mantiene una agenda institucional activa pese a sus casi 90 años.La ausencia de Mette-Marit y el nuevo reinado de Haakon amplían sus responsabilidades dentro de la monarquía.
+FUENTE15|Clarin
+NOTICIA16|Se mudó con sus cuatro hijos a un pueblo de Alaska de menos de 100 habitantes y gasta 4.000 ...
+DETALLE16|La familia viaja a los supermercados de Anchorage para abastecerse.Lleva una planilla de cálculo para establecer cuántos alimentos va a necesitar.
 FUENTE16|Clarin
-NOTICIA17|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
-DETALLE17|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA17|Cuándo comienza el nuevo mandato de Kathy Hochul en Nueva York
+DETALLE17|La gobernadora Kathy Hochul asumirá su nuevo mandato en Nueva York para liderar la gestión demócrata en el estado con continuidad hasta 2031.
 FUENTE17|La Nacion
-NOTICIA18|Estados Unidos atacó Cuba, EN VIVO: Raúl Castro envió un mensaje al pueblo cubano y aseguró ...
-DETALLE18|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
-FUENTE18|La Nacion
-NOTICIA19|Europa afrontará un año electoral clave que podría alterar el equilibrio político y paraliza...
-DETALLE19|Para finales de 2027, cuatro de los cinco países más grandes de la Unión Europea habrán votado en elecciones marcadas por el auge de las fuerzas euroescépticas —grupos recelosos de la influencia de Bruselas— que buscan otorgar más poder a los Estados miembros individualmente.
+NOTICIA18|Adiós a la “edad plena de jubilación” en el Seguro Social: qué cambia en 2027 con la nueva l...
+DETALLE18|La legislación introduce modificaciones en las denominaciones de los umbrales para cobrar los haberes.Iniciar los trámites a diferentes edades implica menores o mayores ingresos respecto de la jubilación estándar.
+FUENTE18|Clarin
+NOTICIA19|La ONU inicia 2027 con una secretaria general interina por primera vez en 65 años y una cris...
+DETALLE19|
 FUENTE19|Infobae Mundo
-NOTICIA20|Sonia de Noruega, a los 89 años: los tres retos que afronta para apoyar a su hijo y acompaña...
-DETALLE20|La viuda del rey Harald mantiene una agenda institucional activa pese a sus casi 90 años.La ausencia de Mette-Marit y el nuevo reinado de Haakon amplían sus responsabilidades dentro de la monarquía.
-FUENTE20|Clarin
+NOTICIA20|La nueva ruta turística de la Patagonia que conecta 11 destinos entre lagos, bosques y montañas
+DETALLE20|De Bariloche a Esquel, un recorrido de 281 kilómetros invita a descubrir pueblos con encanto, parques nacionales y rincones poco explorados de la cordillera. Qué visitar y cuánto cuesta viajar.
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
