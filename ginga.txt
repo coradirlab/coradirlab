@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|20.5 C - Despejado - Viento 10.6 km/h E
-ACTUALIZADO|2027-01-01 12:57:20
+ACTUALIZADO|2027-01-01 13:01:24
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Pinamar recibió el Año Nuevo con cenas privadas, fiestas y miles de personas en la calle
-DETALLE1|La ciudad balnearia dio la bienvenida al 2027 y a una temporada que no termina de acomodarse en números; los festejos de los jóvenes y las tradiciones familiares
+NOTICIA1|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
+DETALLE1|La divisa oficial opera a $1655 para la venta en el Banco Nación, mientras que el dólar blue se ubica en los $1715 para la misma operación
 FUENTE1|La Nacion
-NOTICIA2|Enero a pura música: la guía de recitales y festivales para quienes se quedan en Buenos Aires
-DETALLE2|Aunque la temporada alta invita a armar las valijas, el calendario porteño no se detiene; desde leyendas del rock internacional hasta ciclos al aire libre, las propuestas para el primer mes del año
+NOTICIA2|Enzo Maresca no descarta mantener a Gerónimo Rulli como titular en Manchester City ante Tott...
+DETALLE2|Tras la baja en el rendimiento de Donnarumma, el DT podría sostener al argentino en el arco tras el debut en el equipo en el 0-0 ante Everton
 FUENTE2|La Nacion
-NOTICIA3|El sugestivo mensaje de la mamá de Tini en Año Nuevo: “A este año no le faltó nada, sobre to...
-DETALLE3|Tras un 2026 atravesado por la distancia familiar y la boda sin sus padres, el vínculo entre ‘La Triple T’ y su entorno atraviesa su momento más tenso
+NOTICIA3|Pinamar recibió el Año Nuevo con cenas privadas, fiestas y miles de personas en la calle
+DETALLE3|La ciudad balnearia dio la bienvenida al 2027 y a una temporada que no termina de acomodarse en números; los festejos de los jóvenes y las tradiciones familiares
 FUENTE3|La Nacion
-NOTICIA4|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
-DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA4|Enero a pura música: la guía de recitales y festivales para quienes se quedan en Buenos Aires
+DETALLE4|Aunque la temporada alta invita a armar las valijas, el calendario porteño no se detiene; desde leyendas del rock internacional hasta ciclos al aire libre, las propuestas para el primer mes del año
 FUENTE4|La Nacion
-NOTICIA5|Nuevo aumento de transporte público en el AMBA de enero 2027: cuánto sale viajar en colectiv...
-DETALLE5|Rigen desde este viernes 1° de enero las subas del 3,5% en colectivos porteños y subte; las líneas bonaerenses aplicarán su ajuste en los primeros días del mes y las nacionales siguen sin cambios
+NOTICIA5|El sugestivo mensaje de la mamá de Tini en Año Nuevo: “A este año no le faltó nada, sobre to...
+DETALLE5|Tras un 2026 atravesado por la distancia familiar y la boda sin sus padres, el vínculo entre ‘La Triple T’ y su entorno atraviesa su momento más tenso
 FUENTE5|La Nacion
-NOTICIA6|Un hombre murió tras caer de un murallón en Mar del Plata
-DETALLE6|Ocurrió en la zona de Playa Grande, en el centro de la ciudad; de momento se desconoce el motivo del accidente
+NOTICIA6|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
+DETALLE6|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE6|La Nacion
-NOTICIA7|Fernando Zampedri, el goleador de 38 años que se metió entre los diez mejores del mundo y qu...
-DETALLE7|Nacionalizado chileno, convirtió 40 tantos en 48 partidos con Universidad Católica durante 2026; fue el máximo artillero de la liga de Chile por séptima temporada consecutiva y no piensa en el retiro
+NOTICIA7|Nuevo aumento de transporte público en el AMBA de enero 2027: cuánto sale viajar en colectiv...
+DETALLE7|Rigen desde este viernes 1° de enero las subas del 3,5% en colectivos porteños y subte; las líneas bonaerenses aplicarán su ajuste en los primeros días del mes y las nacionales siguen sin cambios
 FUENTE7|La Nacion
-NOTICIA8|En un intento de robo mataron a un oficial de la Policía de la Ciudad delante de su novia en...
-DETALLE8|La víctima, Federico Agustín Salazar, tenía 27 años; detuvieron a dos sospechosos
+NOTICIA8|Un hombre murió tras caer de un murallón en Mar del Plata
+DETALLE8|Ocurrió en la zona de Playa Grande, en el centro de la ciudad; de momento se desconoce el motivo del accidente
 FUENTE8|La Nacion
-NOTICIA9|Los aumentos establecidos para enero del 2027: qué servicios actualizan su valor este mes
-DETALLE9|Las tarifas de transporte, energía, agua, peajes, prepagas y alquileres se ven afectadas con el comienzo del año
+NOTICIA9|Fernando Zampedri, el goleador de 38 años que se metió entre los diez mejores del mundo y qu...
+DETALLE9|Nacionalizado chileno, convirtió 40 tantos en 48 partidos con Universidad Católica durante 2026; fue el máximo artillero de la liga de Chile por séptima temporada consecutiva y no piensa en el retiro
 FUENTE9|La Nacion
-NOTICIA10|Los Angeles Lakers fue vendida por una suma récord en el deporte: 12.500.000.000 de dólares
-DETALLE10|Uno de los equipos más ganadores de la historia de la NBA pasará a manos de nuevos dueños
+NOTICIA10|En un intento de robo mataron a un oficial de la Policía de la Ciudad delante de su novia en...
+DETALLE10|La víctima, Federico Agustín Salazar, tenía 27 años; detuvieron a dos sospechosos
 FUENTE10|La Nacion
-NOTICIA11|Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo...
-DETALLE11|La divisa oficial opera a $1655 para la venta en el Banco Nación, mientras que el dólar blue se ubica en los $1715 para la misma operación
+NOTICIA11|Los aumentos establecidos para enero del 2027: qué servicios actualizan su valor este mes
+DETALLE11|Las tarifas de transporte, energía, agua, peajes, prepagas y alquileres se ven afectadas con el comienzo del año
 FUENTE11|La Nacion
-NOTICIA12|Después de Año Nuevo: qué alimentos elegir para recuperar una rutina saludable, según expertos
-DETALLE12|Especialistas destacaron la importancia de sostener una alimentación variada sin prohibiciones ni excesos; qué lugar darles a los vegetales, las frutas y las comidas habituales después de las celebraciones
+NOTICIA12|Los Angeles Lakers fue vendida por una suma récord en el deporte: 12.500.000.000 de dólares
+DETALLE12|Uno de los equipos más ganadores de la historia de la NBA pasará a manos de nuevos dueños
 FUENTE12|La Nacion
-NOTICIA13|Juegos Panamericanos 2027: las expectativas de la Argentina, los candidatos al oro y el desa...
-DETALLE13|Después del retroceso en Santiago 2023, la delegación nacional buscará recuperar protagonismo en Lima, impulsada por los buenos resultados de los últimos Juegos Suramericanos
+NOTICIA13|Después de Año Nuevo: qué alimentos elegir para recuperar una rutina saludable, según expertos
+DETALLE13|Especialistas destacaron la importancia de sostener una alimentación variada sin prohibiciones ni excesos; qué lugar darles a los vegetales, las frutas y las comidas habituales después de las celebraciones
 FUENTE13|La Nacion
-NOTICIA14|El Uscis emite una nueva guía con una regla de 10 años para aplicantes de green card
-DETALLE14|El Uscis considera salida el viaje con advance parole: quiénes arriesgan una barrera de tres o 10 años, desde cuándo rige y qué perdón existe.
+NOTICIA14|Juegos Panamericanos 2027: las expectativas de la Argentina, los candidatos al oro y el desa...
+DETALLE14|Después del retroceso en Santiago 2023, la delegación nacional buscará recuperar protagonismo en Lima, impulsada por los buenos resultados de los últimos Juegos Suramericanos
 FUENTE14|La Nacion
-NOTICIA15|Qué se sabe del hackeo que obligó a bloquear miles de tarjetas de crédito en la Argentina
-DETALLE15|Un acceso no autorizado en Prisma Medios de Pago encendió las alarmas en el sistema financiero a fin de año y activó bloqueos preventivos y recambios sin costo
+NOTICIA15|El Uscis emite una nueva guía con una regla de 10 años para aplicantes de green card
+DETALLE15|El Uscis considera salida el viaje con advance parole: quiénes arriesgan una barrera de tres o 10 años, desde cuándo rige y qué perdón existe.
 FUENTE15|La Nacion
-NOTICIA16|Las leyes para frenar al ICE y favorecer a los inmigrantes que impulsa California para aplic...
-DETALLE16|Qué leyes de California contra el ICE entran en vigor en 2027: arrestos cerca de tribunales, vehículos de alquiler, guantes eléctricos y detención privada.
+NOTICIA16|Qué se sabe del hackeo que obligó a bloquear miles de tarjetas de crédito en la Argentina
+DETALLE16|Un acceso no autorizado en Prisma Medios de Pago encendió las alarmas en el sistema financiero a fin de año y activó bloqueos preventivos y recambios sin costo
 FUENTE16|La Nacion
-NOTICIA17|El derrumbe de la pared de un iceberg dejó al descubierto un tesoro oculto durante siglos
-DETALLE17|La gigantesca pared de hielo milenario se desplomó en el este de Groenlandia.El tesoro congelado estuvo lejos de la luz del sol. Mirá el video en esta nota.
-FUENTE17|Clarin
-NOTICIA18|Procesaron al funcionario judicial acusado de ser proveedor de una banda narco: fabricaba y ...
-DETALLE18|El juez federal Juan Manuel Culotta embargo los bienes de Fernando Pascarella hasta cubrir la suma de $40.000.000
-FUENTE18|La Nacion
-NOTICIA19|Victor Wembanyama batió un récord de San Antonio Spurs: 19 partidos seguidos con 25 puntos o...
-DETALLE19|En Charlotte, el pivote fue figura en el 30º triunfo de la temporada de un equipo que lidera la etapa regular con 83% de eficacia
+NOTICIA17|Las leyes para frenar al ICE y favorecer a los inmigrantes que impulsa California para aplic...
+DETALLE17|Qué leyes de California contra el ICE entran en vigor en 2027: arrestos cerca de tribunales, vehículos de alquiler, guantes eléctricos y detención privada.
+FUENTE17|La Nacion
+NOTICIA18|El derrumbe de la pared de un iceberg dejó al descubierto un tesoro oculto durante siglos
+DETALLE18|La gigantesca pared de hielo milenario se desplomó en el este de Groenlandia.El tesoro congelado estuvo lejos de la luz del sol. Mirá el video en esta nota.
+FUENTE18|Clarin
+NOTICIA19|Procesaron al funcionario judicial acusado de ser proveedor de una banda narco: fabricaba y ...
+DETALLE19|El juez federal Juan Manuel Culotta embargo los bienes de Fernando Pascarella hasta cubrir la suma de $40.000.000
 FUENTE19|La Nacion
-NOTICIA20|La ley propuesta en Estados Unidos que ayudaría a migrantes que fueron elegibles para el TPS
-DETALLE20|El proyecto H.R. 1589 permitiría a ciertas personas elegibles para el Estatus de Protección Temporal pedir la residencia permanente; sigue en el Congreso y no es ley
+NOTICIA20|Victor Wembanyama batió un récord de San Antonio Spurs: 19 partidos seguidos con 25 puntos o...
+DETALLE20|En Charlotte, el pivote fue figura en el 30º triunfo de la temporada de un equipo que lidera la etapa regular con 83% de eficacia
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
