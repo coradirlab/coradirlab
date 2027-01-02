@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.7 C - Mayormente despejado - Viento 14.1 km/h NE
-ACTUALIZADO|2027-01-02 00:01:13
+CLIMA|17.5 C - Mayormente despejado - Viento 12.3 km/h NE
+ACTUALIZADO|2027-01-02 00:32:06
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
-DETALLE1|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
-FUENTE1|La Nacion
-NOTICIA2|Javier Milei felicitó a Pedro Rosemblat por la entrevista que le hizo: “Tuvo un comportamien...
-DETALLE2|El mandatario recordó en un programa de streaming su intercambio con el conductor de Gelatina
+NOTICIA1|Estados Unidos e Israel lanzaron nuevos ataques contra Irán
+DETALLE1|La ofensiva se produce después de que Donald Trump se reuniera el viernes con su equipo de seguridad nacional y menos de 48 horas antes de que tome posesión el nuevo Congreso, controlado por los demócratas
+FUENTE1|Infobae Mundo
+NOTICIA2|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán
+DETALLE2|Se registraron explosiones en varias ciudades, incluida la capital; Trump confirmó que para el ataque se usaron aviones, misiles y drones; Teherán respondió lanzando misiles a Tel Aviv
 FUENTE2|La Nacion
-NOTICIA3|Estados Unidos e Israel lanzaron nuevos ataques contra Irán
-DETALLE3|La ofensiva se produce después de que Donald Trump se reuniera el viernes con su equipo de seguridad nacional y menos de 48 horas antes de que tome posesión el nuevo Congreso, controlado por los demócratas
-FUENTE3|Infobae Mundo
-NOTICIA4|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán
-DETALLE4|Se registraron explosiones en varias ciudades, incluida la capital; Trump confirmó que para el ataque se usaron aviones, misiles y drones; Teherán respondió lanzando misiles a Tel Aviv
+NOTICIA3|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
+DETALLE3|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
+FUENTE3|La Nacion
+NOTICIA4|Qué pasará con los programas que se van de Radio con vos
+DETALLE4|Después de la salida en bloque de los conductores de la 89.9 se abren negociaciones e interrogantes sobre el futuro radial de Ernesto Tenembaum, Reynaldo Sietecase y María O’Donnell
 FUENTE4|La Nacion
-NOTICIA5|Cómo es la fortaleza nuclear que Irán construyó bajo una montaña y que habría atacado Estado...
-DETALLE5|La base, ubicada cerca del complejo nuclear de Natanz, alberga túneles excavados a gran profundidad; Trump había amenazado con destruirla en junio y ahora medios israelíes informan que fue alcanzada
+NOTICIA5|Cómo es y qué poder destructivo tiene “la madre de todas las bombas”, el arma que Estados Un...
+DETALLE5|La Fuerza Aérea estadounidense utilizó una GBU-43/B Massive Ordnance Air Blast (MOAB), que fue lanzada desde un avión de transporte militar C-130
 FUENTE5|La Nacion
-NOTICIA6|“Enorme potencial”: una cadena de alimentos de Vietnam empezó a comprar mozzarella de una py...
-DETALLE6|También realiza envíos a Dubai. Invirtieron en robotizar el tampo y modernizar el equipamiento
+NOTICIA6|La democracia, la IA y el big bang
+DETALLE6|Si no intervenimos inmediatamente y no pensamos un nuevo constitucionalismo digital que asuma los desafíos de nuestro tiempo, la inteligencia artificial superará a los seres humanos y seremos para ella lo que los simios fueron para nosotros
 FUENTE6|La Nacion
-NOTICIA7|De la abogacía a buscar agua: el hombre que sigue las señales de una cinta de acero
-DETALLE7|Manuel Ferrari, de 39 años, aprendió de su tío una antigua práctica conocida como rabdomancia; asegura haber realizado alrededor de 2500 marcaciones en los últimos 17 años
+NOTICIA7|Punta del Este: siete restaurantes y cafés para tener en el radar esta temporada
+DETALLE7|Entre aperturas y regresos, una guía para comer y beber bien en la temporada esteña, desde la Mansa hasta José Ignacio.
 FUENTE7|La Nacion
-NOTICIA8|Cómo es y qué poder destructivo tiene “la madre de todas las bombas”, el arma que Estados Un...
-DETALLE8|La Fuerza Aérea estadounidense utilizó una GBU-43/B Massive Ordnance Air Blast (MOAB), que fue lanzada desde un avión de transporte militar C-130
+NOTICIA8|El futuro de Cuba y su dictadura
+DETALLE8|Es inmoral defender la legitimidad de la soberanía cubana, sin considerar la ilegitimidad de sus gobernantes y su violación de los derechos humanos
 FUENTE8|La Nacion
-NOTICIA9|Israel, en máxima alerta: cerró su espacio aéreo, suspendió las clases y restringió las acti...
-DETALLE9|Las Fuerzas de Defensa de Israel informaron que se activaron las sirenas de alerta en todo el país tras la ofensiva conjunta con Estados Unidos contra territorio iraní
+NOTICIA9|La política exterior de Milei: una alianza segura hoy, una factura incierta mañana
+DETALLE9|
 FUENTE9|La Nacion
-NOTICIA10|El mensaje del primer ministro de Israel, Gadi Eisenkot, tras la nueva ofensiva contra Irán
-DETALLE10|El sucesor de Netanhayu aseguró que el régimen representa una “amenaza grave” y dedicó unas líneas a los “enemigos” de su país
+NOTICIA10|Cuba. ¿Puede haber liberación sin libertad?
+DETALLE10|La dictadura cubana debe terminar, pero no mediante la ley del más fuerte de Trump
 FUENTE10|La Nacion
-NOTICIA11|Quién es Mojtaba Khamenei, el líder supremo iraní que aseguran que fue blanco de uno de los ...
-DETALLE11|Asumió al mando en marzo de 2026 tras el asesinato de su padre, el ayatollah Alí Khamenei; estaba junto con el jefe del Cuerpo de la Guardia Revolucionaria Islámica en un búnker en Mashhad que fue alcanzado
+NOTICIA11|Jordi Rodríguez Virgili: “Deslegitimar al que piensa diferente impide el diálogo”
+DETALLE11|Cuando se odia al otro o se piensa que no busca el bien común se mina la confianza en el sistema democrático, dice el experto español, autor del libro “Nosotros o ellos”
 FUENTE11|La Nacion
-NOTICIA12|Trump reaviva la guerra con Irán a dos días de perder el control del Congreso y los demócrat...
-DETALLE12|La oposición asumirá este domingo la mayoría en ambas cámaras y anticipó que impulsará una legislación para poner fin al conflicto; dos legisladores anunciaron que promoverán un juicio político contra el presidente
+NOTICIA12|FOBO: el miedo a volverse obsoleto
+DETALLE12|
 FUENTE12|La Nacion
-NOTICIA13|Estados Unidos e Israel lanzaron una ofensiva aérea masiva contra Irán que sacudió Teherán y...
-DETALLE13|La ofensiva se produce después de que Donald Trump se reuniera el viernes con su equipo de seguridad nacional y menos de 48 horas antes de que tome posesión el nuevo Congreso, controlado por los demócratas
-FUENTE13|Infobae Mundo
-NOTICIA14|Por el momento, el bombardeo de Estados Unidos e Israel no busca un cambio de régimen en Irán
-DETALLE14|El propósito declarado es reducir la capacidad de respuesta de la Guardia Revolucionaria, con ataques dirigidos a sus instalaciones, mandos y recursos, incluidos los vinculados con armas químicas y programas nucleares
-FUENTE14|Infobae Mundo
-NOTICIA15|Quién es Gadi Eisenkot, el sucesor de Netanyahu que enfrenta su primera gran prueba con Irán
-DETALLE15|Fue jefe del Estado Mayor israelí, perdió a un hijo en Gaza y llegó al poder con la promesa de reconciliar a una sociedad dividida; la nueva ofensiva militar junto a Estados Unidos pone a prueba su liderazgo a tres semanas de asumir
+NOTICIA13|Infancia y discapacidad
+DETALLE13|
+FUENTE13|La Nacion
+NOTICIA14|La política exterior como algo más que una sucesión de gestos
+DETALLE14|El libro “Argentina y el mundo”, de Felipe de la Balze ofrece claves para reinsertar al país entre las naciones desarrolladas
+FUENTE14|La Nacion
+NOTICIA15|Si hay alguien leyendo: feliz 2027 de elecciones presidenciales
+DETALLE15|
 FUENTE15|La Nacion
-NOTICIA16|USCIS y residencia para jóvenes inmigrantes: qué cambia en expedientes con estatus especial
-DETALLE16|El Servicio de Ciudadanía e Inmigración modificó los criterios para otorgar este tipo de permisos.Los requisitos se impondrán a los trámites en curso y a los iniciados desde noviembre de 2026.
-FUENTE16|Clarin
-NOTICIA17|Horóscopo de hoy, sábado 02 de enero: las predicciones para la salud, el amor y el dinero
-DETALLE17|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
-FUENTE17|Clarin
-NOTICIA18|Crece la escalada bélica: Irán anunció el inicio de una ofensiva contra Estados Unidos e Isr...
-DETALLE18|El portavoz del Cuartel General Central Jatam al Anbiya, coronel Ebrahim Zolfagari, confirmó el inicio de una contestación contundente ante las recientes agresiones.Desde Teherán advirtieron que cualquier amenaza recibirá una réplica devastadora e inmediata que no reconocerá fronteras.
-FUENTE18|Clarin
-NOTICIA19|Horóscopo Piscis de hoy, 02 de enero de 2027: las predicciones para la salud, el amor y el d...
-DETALLE19|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
+NOTICIA16|Cartas de lectores: Premisas, convivencia, Alberdi
+DETALLE16|
+FUENTE16|La Nacion
+NOTICIA17|Las cuatro pasiones de la Argentina
+DETALLE17|En el polo, el fútbol, la carne vacuna y el tango, los argentinos tienen sobrados motivos para justificar su fama de inmodestos
+FUENTE17|La Nacion
+NOTICIA18|Convirtió el lavadero de su casa en un aula para 64 alumnos de contextos vulnerables: “Los c...
+DETALLE18|
+FUENTE18|La Nacion
+NOTICIA19|"Fue aterrador": un bebé de menos de tres meses quedó inconsciente y la reacción de su padre...
+DETALLE19|El pequeño Cooper tenía menos de tres meses cuando dejó de respirar.Su padre comenzó a realizar maniobras de reanimación mientras esperaba la llegada de los equipos de emergencia.
 FUENTE19|Clarin
-NOTICIA20|Horóscopo Acuario de hoy, 02 de enero de 2027: las predicciones para la salud, el amor y el ...
-DETALLE20|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
-FUENTE20|Clarin
+NOTICIA20|“Uno de los principales problemas es no escucharse como padres, y no mirar al chico que tene...
+DETALLE20|Pediatra, divulgadora y madre de dos niñas, Jimena Le Bellot se volvió un fenómeno en redes sociales al compartir anécdotas de su propia vida en familia y herramientas “reales” para la crianza
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
