@@ -1,31 +1,31 @@
 CANAL|CoradirLab TV
-CLIMA|17.2 C - Parcialmente nublado - Viento 17 km/h S
-ACTUALIZADO|2027-01-02 10:01:12
+CLIMA|17.3 C - Llovizna - Viento 16.6 km/h S
+ACTUALIZADO|2027-01-02 10:17:36
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Quién es Mojtaba Khamenei, el líder supremo iraní que aseguran que fue blanco de uno de los ...
-DETALLE1|Asumió al mando en marzo de 2026 tras el asesinato de su padre, el ayatollah Alí Khamenei; estaba junto con el jefe del Cuerpo de la Guardia Revolucionaria Islámica en un búnker en Mashhad que fue alcanzado
+NOTICIA1|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
+DETALLE1|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
 FUENTE1|La Nacion
-NOTICIA2|El paso a paso de Jimena Monteverde para preparar una deliciosa pignolata frita
-DETALLE2|Durante una emisión de La cocina rebelde (eltrece), la conductora compartió una de sus recetas familiares; cómo conseguir un buen resultado
-FUENTE2|La Nacion
-NOTICIA3|Israel atacó la planta de enriquecimiento de uranio de Irán en Natanz
-DETALLE3|Lo confirmaron las Fuerzas de Defensa y también la televisión estatal iraní; la planta había sido dañada el 28 de febrero del 2026 y el régimen la estaba reconstruyendo; otros dos sitios también fueron afectados
+NOTICIA2|Guerra en Medio Oriente EN VIVO El régimen de Irán aseguró que el ayatollah Mojtaba Khamenei...
+DETALLE2|El comandante del Cuerpo de la Guardia Revolucionaria Islámica, Ahmad Vahidi, desmintió los rumores de fallecimiento. Sin embargo, en Jerusalén indicaron que siguen trabajando para conocer el resultado del operativo
+FUENTE2|Infobae Mundo
+NOTICIA3|El paso a paso de Jimena Monteverde para preparar una deliciosa pignolata frita
+DETALLE3|Durante una emisión de La cocina rebelde (eltrece), la conductora compartió una de sus recetas familiares; cómo conseguir un buen resultado
 FUENTE3|La Nacion
-NOTICIA4|Guerra en Medio Oriente EN VIVO El Ejército de Israel informó que está atacando la central n...
-DETALLE4|Las Fuerzas de Defensa indicaron que llevan adelante un operativo “a gran escala” contra la mayor instalación de enriquecimiento de uranio iraní
-FUENTE4|Infobae Mundo
-NOTICIA5|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán: la respuesta del régimen
-DETALLE5|Luego de las explosiones que se reportaron en varias ciudades, Teherán reaccionó y lanzó misiles; dudas sobre los paraderos de los líderes del régimen
+NOTICIA4|Quién es Mojtaba Khamenei, el líder supremo iraní que aseguran que fue blanco de uno de los ...
+DETALLE4|Asumió al mando en marzo de 2026 tras el asesinato de su padre, el ayatollah Alí Khamenei; estaba junto con el jefe del Cuerpo de la Guardia Revolucionaria Islámica en un búnker en Mashhad que fue alcanzado
+FUENTE4|La Nacion
+NOTICIA5|Israel atacó la planta de enriquecimiento de uranio de Irán en Natanz
+DETALLE5|Lo confirmaron las Fuerzas de Defensa y también la televisión estatal iraní; la planta había sido dañada el 28 de febrero del 2026 y el régimen la estaba reconstruyendo; otros dos sitios también fueron afectados
 FUENTE5|La Nacion
-NOTICIA6|El operativo de Estados Unidos e Israel contra el régimen de Irán también alcanzó varios pun...
-DETALLE6|Bagdad ordenó el cierre del espacio aéreo nacional durante 24 horas
-FUENTE6|Infobae Mundo
-NOTICIA7|Las mejores fotos del cumpleaños de Lando, el hijo de Maxi López y Daniela Christiansson: “E...
-DETALLE7|El pequeño, nacido el 31 de diciembre de 2025 en Ginebra, cumplió un año y sus padres organizaron un íntimo festejo en su casa
-FUENTE7|La Nacion
-NOTICIA8|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
-DETALLE8|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
+NOTICIA6|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán: la respuesta del régimen
+DETALLE6|Luego de las explosiones que se reportaron en varias ciudades, Teherán reaccionó y lanzó misiles; dudas sobre los paraderos de los líderes del régimen
+FUENTE6|La Nacion
+NOTICIA7|El operativo de Estados Unidos e Israel contra el régimen de Irán también alcanzó varios pun...
+DETALLE7|Bagdad ordenó el cierre del espacio aéreo nacional durante 24 horas
+FUENTE7|Infobae Mundo
+NOTICIA8|Las mejores fotos del cumpleaños de Lando, el hijo de Maxi López y Daniela Christiansson: “E...
+DETALLE8|El pequeño, nacido el 31 de diciembre de 2025 en Ginebra, cumplió un año y sus padres organizaron un íntimo festejo en su casa
 FUENTE8|La Nacion
 NOTICIA9|Caso Cuadernos: la lista de testigos se redujo a la mitad y la acusación final a Cristina Ki...
 DETALLE9|Las partes desistieron de pruebas que habían ofrecido y restaría escuchar 100 declaraciones, la mitad de las que estaban previstas; el juicio se retomará a fines de enero, durante la feria judicial
