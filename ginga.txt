@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.7 C - Despejado - Viento 10.1 km/h NE
-ACTUALIZADO|2027-01-02 02:11:38
+CLIMA|16.2 C - Mayormente despejado - Viento 10.5 km/h NE
+ACTUALIZADO|2027-01-02 02:52:25
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|El momento en el que se activaron las sirenas en Tel Aviv por una respuesta de Irán
-DETALLE1|Las cámaras de televisión estadounidenses captaron el momento en que los misiles iraníes ingresaron al espacio aéreo de Israel
+NOTICIA1|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
+DETALLE1|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
 FUENTE1|La Nacion
-NOTICIA2|EN VIVO: Trump afirmó que los ataques de EEUU tuvieron como objetivo una reunión del líder s...
-DETALLE2|El mandatario sostuvo que Washington podría conocer el resultado del bombardeo “quizás en 24 a 48 horas” o “cuando aparezcan los cuerpos”. Además, descartó reanudar las negociaciones con Teherán y aseguró que la ofensiva continuará “el tiempo que haga falta”
+NOTICIA2|El canciller del régimen iraní aseguró que Teherán responderá “con todas sus fuerzas” a los ...
+DETALLE2|“Confiamos en que la línea de acción iniciada por el enemigo no dará resultado”, escribió Abbas Araghchi en redes sociales. Por su parte, el presidente del Parlamento iraní, Mohammad Bagher Ghalibaf, amenazó con asestar “golpes devastadores” contra sus enemigos
 FUENTE2|Infobae Mundo
-NOTICIA3|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán
-DETALLE3|Se registraron explosiones en varias ciudades, incluida la capital; Trump confirmó que para el ataque se usaron aviones, misiles y drones; Teherán respondió lanzando misiles
+NOTICIA3|Hay alerta naranja y amarilla por tormentas y vientos para este sábado 2 de enero: las provi...
+DETALLE3|El Servicio Meteorológico advirtió por condiciones adversas en distintas regiones; en la Ciudad, la máxima será de 30°C
 FUENTE3|La Nacion
-NOTICIA4|Gabriel Rolón y una reflexión sobre el deseo: cómo nos afecta querer lo que no tenemos
-DETALLE4|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
-FUENTE4|La Nacion
-NOTICIA5|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
-DETALLE5|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
+NOTICIA4|EN VIVO: Trump afirmó que los ataques de EEUU tuvieron como objetivo una reunión del líder s...
+DETALLE4|El mandatario sostuvo que Washington podría conocer el resultado del bombardeo “quizás en 24 a 48 horas” o “cuando aparezcan los cuerpos”. Además, descartó reanudar las negociaciones con Teherán y aseguró que la ofensiva continuará “el tiempo que haga falta”
+FUENTE4|Infobae Mundo
+NOTICIA5|El momento en el que se activaron las sirenas en Tel Aviv por una respuesta de Irán
+DETALLE5|Las cámaras de televisión estadounidenses captaron el momento en que los misiles iraníes ingresaron al espacio aéreo de Israel; el comunicado del régimen sobre su contraofensiva
 FUENTE5|La Nacion
-NOTICIA6|Laurie Santos, psicóloga de Yale, advierte sobre la sobreprotección de los hijos universitar...
-DETALLE6|La profesora de Yale observó cómo algunos padres continúan interviniendo en la vida cotidiana de sus hijos incluso cuando ya comenzaron la universidad. Su reflexión apunta a los límites entre acompañar y resolverles todos.
-FUENTE6|Clarin
-NOTICIA7|Quién es Gadi Eisenkot, el sucesor de Netanyahu que enfrenta su primera gran prueba con Irán
-DETALLE7|Fue jefe del Estado Mayor israelí, perdió a un hijo en Gaza y llegó al poder con la promesa de reconciliar a una sociedad dividida; la nueva ofensiva militar junto a Estados Unidos pone a prueba su liderazgo a tres semanas de asumir
+NOTICIA6|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán
+DETALLE6|Se registraron explosiones en varias ciudades, incluida la capital; Trump confirmó que para el ataque se usaron aviones, misiles y drones; Teherán respondió lanzando misiles
+FUENTE6|La Nacion
+NOTICIA7|Gabriel Rolón y una reflexión sobre el deseo: cómo nos afecta querer lo que no tenemos
+DETALLE7|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
 FUENTE7|La Nacion
-NOTICIA8|Irán lanzó ataques contra instalaciones militares israelíes y bases de EEUU en Kuwait, Arabi...
-DETALLE8|Entre los objetivos que los Guardianes de la Revolución de Irán mencionaron en sus comunicados figuran las bases israelíes de Palmachim y Haifa, instalaciones de radar en la base aérea kuwaití de Ali Al Salem y posiciones militares estadounidenses en la base saudí Rey Khalid
-FUENTE8|Infobae Mundo
-NOTICIA9|Se quedaron a vivir en su casa mientras la remodelaban, pero nada salió como esperaban: "El ...
-DETALLE9|María y su esposo llevan gastados unos 31,000 dólares en una obra que hicieron ellos mismos. Permisos tardíos, tuberías congeladas y un gatito entre los ductos complicaron el proyecto.
-FUENTE9|Clarin
-NOTICIA10|Felipe VI y Letizia comenzaron 2027 con un mensaje de esperanza: "Avanzando juntos, con espe...
-DETALLE10|Los Reyes de España compartieron una felicitación de Año Nuevo a través de los canales oficiales de la Casa Real. En pocas líneas, apelaron a la convivencia, el respeto y la construcción de un futuro compartido, en continuidad con el mensaje que el monarca había transmitido en Nochebuena.
-FUENTE10|Clarin
-NOTICIA11|Dejaron los suburbios y se mudaron a una cabaña aislada de Alaska, donde crían a su hija: “N...
-DETALLE11|Una pareja apostó por una vida autosuficiente.Realizan cultivos, pescan, cazan y obtienen el agua de un río cercano.
+NOTICIA8|Laurie Santos, psicóloga de Yale, advierte sobre la sobreprotección de los hijos universitar...
+DETALLE8|La profesora de Yale observó cómo algunos padres continúan interviniendo en la vida cotidiana de sus hijos incluso cuando ya comenzaron la universidad. Su reflexión apunta a los límites entre acompañar y resolverles todos.
+FUENTE8|Clarin
+NOTICIA9|Quién es Gadi Eisenkot, el sucesor de Netanyahu que enfrenta su primera gran prueba con Irán
+DETALLE9|Fue jefe del Estado Mayor israelí, perdió a un hijo en Gaza y llegó al poder con la promesa de reconciliar a una sociedad dividida; la nueva ofensiva militar junto a Estados Unidos pone a prueba su liderazgo a tres semanas de asumir
+FUENTE9|La Nacion
+NOTICIA10|Irán lanzó ataques contra instalaciones militares israelíes y bases de EEUU en Kuwait, Arabi...
+DETALLE10|Entre los objetivos que los Guardianes de la Revolución de Irán mencionaron en sus comunicados figuran las bases israelíes de Palmachim y Haifa, instalaciones de radar en la base aérea kuwaití de Ali Al Salem y posiciones militares estadounidenses en la base saudí Rey Khalid
+FUENTE10|Infobae Mundo
+NOTICIA11|Se quedaron a vivir en su casa mientras la remodelaban, pero nada salió como esperaban: "El ...
+DETALLE11|María y su esposo llevan gastados unos 31,000 dólares en una obra que hicieron ellos mismos. Permisos tardíos, tuberías congeladas y un gatito entre los ductos complicaron el proyecto.
 FUENTE11|Clarin
-NOTICIA12|Trump afirmó que los ataques de EEUU tuvieron como objetivo una reunión del líder supremo ir...
-DETALLE12|El mandatario sostuvo que Washington podría conocer el resultado del bombardeo “quizás en 24 a 48 horas” o “cuando aparezcan los cuerpos”. Además, descartó reanudar las negociaciones con Teherán y aseguró que la ofensiva continuará “el tiempo que haga falta”
-FUENTE12|Infobae Mundo
-NOTICIA13|Revelan las primeras imágenes del ataque que lanzó con EE.UU. a Irán: los videos y las fotos...
-DETALLE13|Las Fuerzas Defensivas israelíes publicaron una grabación que muestra el impacto de una bomba en territorio iraní.Además, el video de la "madre de todas las bombas", el despliegue militar de Estados Unidos y las fotos de la respuesta de Irán contra Israel.
+NOTICIA12|Felipe VI y Letizia comenzaron 2027 con un mensaje de esperanza: "Avanzando juntos, con espe...
+DETALLE12|Los Reyes de España compartieron una felicitación de Año Nuevo a través de los canales oficiales de la Casa Real. En pocas líneas, apelaron a la convivencia, el respeto y la construcción de un futuro compartido, en continuidad con el mensaje que el monarca había transmitido en Nochebuena.
+FUENTE12|Clarin
+NOTICIA13|Dejaron los suburbios y se mudaron a una cabaña aislada de Alaska, donde crían a su hija: “N...
+DETALLE13|Una pareja apostó por una vida autosuficiente.Realizan cultivos, pescan, cazan y obtienen el agua de un río cercano.
 FUENTE13|Clarin
-NOTICIA14|Elecciones 2027: el calendario completo, el mapa de los gobernadores y cómo juega Milei en c...
-DETALLE14|De febrero a octubre, 22 provincias renuevan su gobernador; cuándo vota cada uno, quiénes compiten y qué está en juego antes de las presidenciales de octubre
-FUENTE14|La Nacion
-NOTICIA15|Alina Fernández, hija de Fidel Castro exiliada en Florida: “El gobierno cubano necesita ser ...
-DETALLE15|Alina Fernández, hija de Fidel Castro y exiliada en Florida, advirtió que el régimen cubano no dejará el poder voluntariamente y pidió no subestimarlo
-FUENTE15|La Nacion
-NOTICIA16|Janice McCabe, socióloga de Dartmouth College, sobre cómo elegimos a nuestros amigos: "Es má...
-DETALLE16|La especialista explicó por qué la cercanía física influye en la formación de las amistades. Una experiencia universitaria muestra cómo los espacios compartidos pueden favorecer relaciones duraderas.
-FUENTE16|Clarin
-NOTICIA17|En un masivo ataque, Estados Unidos e Israel alcanzaron el búnker del líder supremo de Irán,...
-DETALLE17|Se reportaron múltiples estallidos en la capital iraní. También en Mashhad, la segunda ciudad del país y en la que se cree estaba el líder del régimen teocrático. El presidente de EE.UU. dijo que la ofensiva tiene una magnitud "como rara vez se ha visto en la era militar moderna".
-FUENTE17|Clarin
-NOTICIA18|Trump se enfrenta ante todo al lobby anti-China, no a los demócratas
-DETALLE18|Después de señalar que no vetará la ley restrictiva agregó que no la firmará porque es una norma “que sólo va a provocar graves problemas en las cadenas globales de producción”.
+NOTICIA14|Trump afirmó que los ataques de EEUU tuvieron como objetivo una reunión del líder supremo ir...
+DETALLE14|El mandatario sostuvo que Washington podría conocer el resultado del bombardeo “quizás en 24 a 48 horas” o “cuando aparezcan los cuerpos”. Además, descartó reanudar las negociaciones con Teherán y aseguró que la ofensiva continuará “el tiempo que haga falta”
+FUENTE14|Infobae Mundo
+NOTICIA15|Revelan las primeras imágenes del ataque que lanzó con EE.UU. a Irán: los videos y las fotos...
+DETALLE15|Las Fuerzas Defensivas israelíes publicaron una grabación que muestra el impacto de una bomba en territorio iraní.Además, el video de la "madre de todas las bombas", el despliegue militar de Estados Unidos y las fotos de la respuesta de Irán contra Israel.
+FUENTE15|Clarin
+NOTICIA16|Elecciones 2027: el calendario completo, el mapa de los gobernadores y cómo juega Milei en c...
+DETALLE16|De febrero a octubre, 22 provincias renuevan su gobernador; cuándo vota cada uno, quiénes compiten y qué está en juego antes de las presidenciales de octubre
+FUENTE16|La Nacion
+NOTICIA17|Alina Fernández, hija de Fidel Castro exiliada en Florida: “El gobierno cubano necesita ser ...
+DETALLE17|Alina Fernández, hija de Fidel Castro y exiliada en Florida, advirtió que el régimen cubano no dejará el poder voluntariamente y pidió no subestimarlo
+FUENTE17|La Nacion
+NOTICIA18|Janice McCabe, socióloga de Dartmouth College, sobre cómo elegimos a nuestros amigos: "Es má...
+DETALLE18|La especialista explicó por qué la cercanía física influye en la formación de las amistades. Una experiencia universitaria muestra cómo los espacios compartidos pueden favorecer relaciones duraderas.
 FUENTE18|Clarin
-NOTICIA19|Seguro Social: piden al Congreso un pago extra de 1.400 dólares para los jubilados pese al a...
-DETALLE19|Una organización de presión legislativa quiere que el Congreso apruebe un pago único.Para ello deberá discutirse y aprobarse una ley.
+NOTICIA19|En un masivo ataque, Estados Unidos e Israel alcanzaron el búnker del líder supremo de Irán,...
+DETALLE19|Se reportaron múltiples estallidos en la capital iraní. También en Mashhad, la segunda ciudad del país y en la que se cree estaba el líder del régimen teocrático. El presidente de EE.UU. dijo que la ofensiva tiene una magnitud "como rara vez se ha visto en la era militar moderna".
 FUENTE19|Clarin
-NOTICIA20|Qué pasará con los programas que se van de Radio con vos
-DETALLE20|Después de la salida en bloque de los conductores de la 89.9 se abren negociaciones e interrogantes sobre el futuro radial de Ernesto Tenembaum, Reynaldo Sietecase y María O’Donnell
-FUENTE20|La Nacion
+NOTICIA20|Trump se enfrenta ante todo al lobby anti-China, no a los demócratas
+DETALLE20|Después de señalar que no vetará la ley restrictiva agregó que no la firmará porque es una norma “que sólo va a provocar graves problemas en las cadenas globales de producción”.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
