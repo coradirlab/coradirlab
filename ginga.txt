@@ -1,50 +1,50 @@
 CANAL|CoradirLab TV
-CLIMA|17.7 C - Mayormente despejado - Viento 14.9 km/h NE
-ACTUALIZADO|2027-01-01 23:52:07
+CLIMA|17.7 C - Mayormente despejado - Viento 14.1 km/h NE
+ACTUALIZADO|2027-01-02 00:01:13
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Cómo es la fortaleza nuclear que Irán construyó bajo una montaña y que habría atacado Estado...
-DETALLE1|La base, ubicada cerca del complejo nuclear de Natanz, alberga túneles excavados a gran profundidad; Trump había amenazado con destruirla en junio y ahora medios israelíes informan que fue alcanzada
+NOTICIA1|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
+DETALLE1|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
 FUENTE1|La Nacion
-NOTICIA2|“Enorme potencial”: una cadena de alimentos de Vietnam empezó a comprar mozzarella de una py...
-DETALLE2|También realiza envíos a Dubai. Invirtieron en robotizar el tampo y modernizar el equipamiento
+NOTICIA2|Javier Milei felicitó a Pedro Rosemblat por la entrevista que le hizo: “Tuvo un comportamien...
+DETALLE2|El mandatario recordó en un programa de streaming su intercambio con el conductor de Gelatina
 FUENTE2|La Nacion
-NOTICIA3|De la abogacía a buscar agua: el hombre que sigue las señales de una cinta de acero
-DETALLE3|Manuel Ferrari, de 39 años, aprendió de su tío una antigua práctica conocida como rabdomancia; asegura haber realizado alrededor de 2500 marcaciones en los últimos 17 años
-FUENTE3|La Nacion
-NOTICIA4|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
-DETALLE4|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
+NOTICIA3|Estados Unidos e Israel lanzaron nuevos ataques contra Irán
+DETALLE3|La ofensiva se produce después de que Donald Trump se reuniera el viernes con su equipo de seguridad nacional y menos de 48 horas antes de que tome posesión el nuevo Congreso, controlado por los demócratas
+FUENTE3|Infobae Mundo
+NOTICIA4|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán
+DETALLE4|Se registraron explosiones en varias ciudades, incluida la capital; Trump confirmó que para el ataque se usaron aviones, misiles y drones; Teherán respondió lanzando misiles a Tel Aviv
 FUENTE4|La Nacion
-NOTICIA5|Cómo es y qué poder destructivo tiene “la madre de todas las bombas”, el arma que Estados Un...
-DETALLE5|La Fuerza Aérea estadounidense utilizó una GBU-43/B Massive Ordnance Air Blast (MOAB), que fue lanzada desde un avión de transporte militar C-130
+NOTICIA5|Cómo es la fortaleza nuclear que Irán construyó bajo una montaña y que habría atacado Estado...
+DETALLE5|La base, ubicada cerca del complejo nuclear de Natanz, alberga túneles excavados a gran profundidad; Trump había amenazado con destruirla en junio y ahora medios israelíes informan que fue alcanzada
 FUENTE5|La Nacion
-NOTICIA6|Israel, en máxima alerta: cerró su espacio aéreo, suspendió las clases y restringió las acti...
-DETALLE6|Las Fuerzas de Defensa de Israel informaron que se activaron las sirenas de alerta en todo el país tras la ofensiva conjunta con Estados Unidos contra territorio iraní
+NOTICIA6|“Enorme potencial”: una cadena de alimentos de Vietnam empezó a comprar mozzarella de una py...
+DETALLE6|También realiza envíos a Dubai. Invirtieron en robotizar el tampo y modernizar el equipamiento
 FUENTE6|La Nacion
-NOTICIA7|Estados Unidos e Israel lanzaron nuevos ataques contra Irán
-DETALLE7|La ofensiva se produce después de que Donald Trump se reuniera el viernes con su equipo de seguridad nacional y menos de 48 horas antes de que tome posesión el nuevo Congreso, controlado por los demócratas
-FUENTE7|Infobae Mundo
-NOTICIA8|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
-DETALLE8|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA7|De la abogacía a buscar agua: el hombre que sigue las señales de una cinta de acero
+DETALLE7|Manuel Ferrari, de 39 años, aprendió de su tío una antigua práctica conocida como rabdomancia; asegura haber realizado alrededor de 2500 marcaciones en los últimos 17 años
+FUENTE7|La Nacion
+NOTICIA8|Cómo es y qué poder destructivo tiene “la madre de todas las bombas”, el arma que Estados Un...
+DETALLE8|La Fuerza Aérea estadounidense utilizó una GBU-43/B Massive Ordnance Air Blast (MOAB), que fue lanzada desde un avión de transporte militar C-130
 FUENTE8|La Nacion
-NOTICIA9|El mensaje del primer ministro de Israel, Gadi Eisenkot, tras la nueva ofensiva contra Irán
-DETALLE9|El sucesor de Netanhayu aseguró que el régimen representa una “amenaza grave” y dedicó unas líneas a los “enemigos” de su país
+NOTICIA9|Israel, en máxima alerta: cerró su espacio aéreo, suspendió las clases y restringió las acti...
+DETALLE9|Las Fuerzas de Defensa de Israel informaron que se activaron las sirenas de alerta en todo el país tras la ofensiva conjunta con Estados Unidos contra territorio iraní
 FUENTE9|La Nacion
-NOTICIA10|Quién es Mojtaba Khamenei, el líder supremo iraní que aseguran que fue blanco de uno de los ...
-DETALLE10|Asumió al mando en marzo de 2026 tras el asesinato de su padre, el ayatollah Alí Khamenei; estaba junto con el jefe del Cuerpo de la Guardia Revolucionaria Islámica en un búnker en Mashhad que fue alcanzado
+NOTICIA10|El mensaje del primer ministro de Israel, Gadi Eisenkot, tras la nueva ofensiva contra Irán
+DETALLE10|El sucesor de Netanhayu aseguró que el régimen representa una “amenaza grave” y dedicó unas líneas a los “enemigos” de su país
 FUENTE10|La Nacion
-NOTICIA11|Trump reaviva la guerra con Irán a dos días de perder el control del Congreso y los demócrat...
-DETALLE11|La oposición asumirá este domingo la mayoría en ambas cámaras y anticipó que impulsará una legislación para poner fin al conflicto; dos legisladores anunciaron que promoverán un juicio político contra el presidente
+NOTICIA11|Quién es Mojtaba Khamenei, el líder supremo iraní que aseguran que fue blanco de uno de los ...
+DETALLE11|Asumió al mando en marzo de 2026 tras el asesinato de su padre, el ayatollah Alí Khamenei; estaba junto con el jefe del Cuerpo de la Guardia Revolucionaria Islámica en un búnker en Mashhad que fue alcanzado
 FUENTE11|La Nacion
-NOTICIA12|Estados Unidos e Israel lanzaron una ofensiva aérea masiva contra Irán que sacudió Teherán y...
-DETALLE12|La ofensiva se produce después de que Donald Trump se reuniera el viernes con su equipo de seguridad nacional y menos de 48 horas antes de que tome posesión el nuevo Congreso, controlado por los demócratas
-FUENTE12|Infobae Mundo
-NOTICIA13|Por el momento, el bombardeo de Estados Unidos e Israel no busca un cambio de régimen en Irán
-DETALLE13|El propósito declarado es reducir la capacidad de respuesta de la Guardia Revolucionaria, con ataques dirigidos a sus instalaciones, mandos y recursos, incluidos los vinculados con armas químicas y programas nucleares
+NOTICIA12|Trump reaviva la guerra con Irán a dos días de perder el control del Congreso y los demócrat...
+DETALLE12|La oposición asumirá este domingo la mayoría en ambas cámaras y anticipó que impulsará una legislación para poner fin al conflicto; dos legisladores anunciaron que promoverán un juicio político contra el presidente
+FUENTE12|La Nacion
+NOTICIA13|Estados Unidos e Israel lanzaron una ofensiva aérea masiva contra Irán que sacudió Teherán y...
+DETALLE13|La ofensiva se produce después de que Donald Trump se reuniera el viernes con su equipo de seguridad nacional y menos de 48 horas antes de que tome posesión el nuevo Congreso, controlado por los demócratas
 FUENTE13|Infobae Mundo
-NOTICIA14|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán
-DETALLE14|Se registraron explosiones en varias ciudades, incluida la capital; Trump confirmó que para el ataque se usaron aviones, misiles y drones; Teherán respondió lanzando misiles a Tel Aviv
-FUENTE14|La Nacion
+NOTICIA14|Por el momento, el bombardeo de Estados Unidos e Israel no busca un cambio de régimen en Irán
+DETALLE14|El propósito declarado es reducir la capacidad de respuesta de la Guardia Revolucionaria, con ataques dirigidos a sus instalaciones, mandos y recursos, incluidos los vinculados con armas químicas y programas nucleares
+FUENTE14|Infobae Mundo
 NOTICIA15|Quién es Gadi Eisenkot, el sucesor de Netanyahu que enfrenta su primera gran prueba con Irán
 DETALLE15|Fue jefe del Estado Mayor israelí, perdió a un hijo en Gaza y llegó al poder con la promesa de reconciliar a una sociedad dividida; la nueva ofensiva militar junto a Estados Unidos pone a prueba su liderazgo a tres semanas de asumir
 FUENTE15|La Nacion
