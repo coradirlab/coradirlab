@@ -1,25 +1,25 @@
 CANAL|CoradirLab TV
-CLIMA|16.2 C - Mayormente despejado - Viento 10.5 km/h NE
-ACTUALIZADO|2027-01-02 02:52:25
+CLIMA|16.1 C - Mayormente despejado - Viento 10.8 km/h NE
+ACTUALIZADO|2027-01-02 03:01:10
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
-DETALLE1|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
+NOTICIA1|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán
+DETALLE1|Se registraron explosiones en varias ciudades, incluida la capital; Trump confirmó que para el ataque se usaron aviones, misiles y drones; Teherán respondió lanzando misiles
 FUENTE1|La Nacion
-NOTICIA2|El canciller del régimen iraní aseguró que Teherán responderá “con todas sus fuerzas” a los ...
-DETALLE2|“Confiamos en que la línea de acción iniciada por el enemigo no dará resultado”, escribió Abbas Araghchi en redes sociales. Por su parte, el presidente del Parlamento iraní, Mohammad Bagher Ghalibaf, amenazó con asestar “golpes devastadores” contra sus enemigos
+NOTICIA2|EN VIVO: Trump afirmó que los ataques de EEUU tuvieron como objetivo una reunión del líder s...
+DETALLE2|El mandatario sostuvo que Washington podría conocer el resultado del bombardeo “quizás en 24 a 48 horas” o “cuando aparezcan los cuerpos”. Además, descartó reanudar las negociaciones con Teherán y aseguró que la ofensiva continuará “el tiempo que haga falta”
 FUENTE2|Infobae Mundo
-NOTICIA3|Hay alerta naranja y amarilla por tormentas y vientos para este sábado 2 de enero: las provi...
-DETALLE3|El Servicio Meteorológico advirtió por condiciones adversas en distintas regiones; en la Ciudad, la máxima será de 30°C
+NOTICIA3|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
+DETALLE3|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
 FUENTE3|La Nacion
-NOTICIA4|EN VIVO: Trump afirmó que los ataques de EEUU tuvieron como objetivo una reunión del líder s...
-DETALLE4|El mandatario sostuvo que Washington podría conocer el resultado del bombardeo “quizás en 24 a 48 horas” o “cuando aparezcan los cuerpos”. Además, descartó reanudar las negociaciones con Teherán y aseguró que la ofensiva continuará “el tiempo que haga falta”
+NOTICIA4|El canciller del régimen iraní aseguró que Teherán responderá “con todas sus fuerzas” a los ...
+DETALLE4|“Confiamos en que la línea de acción iniciada por el enemigo no dará resultado”, escribió Abbas Araghchi en redes sociales. Por su parte, el presidente del Parlamento iraní, Mohammad Bagher Ghalibaf, amenazó con asestar “golpes devastadores” contra sus enemigos
 FUENTE4|Infobae Mundo
-NOTICIA5|El momento en el que se activaron las sirenas en Tel Aviv por una respuesta de Irán
-DETALLE5|Las cámaras de televisión estadounidenses captaron el momento en que los misiles iraníes ingresaron al espacio aéreo de Israel; el comunicado del régimen sobre su contraofensiva
+NOTICIA5|Hay alerta naranja y amarilla por tormentas y vientos para este sábado 2 de enero: las provi...
+DETALLE5|El Servicio Meteorológico advirtió por condiciones adversas en distintas regiones; en la Ciudad, la máxima será de 30°C
 FUENTE5|La Nacion
-NOTICIA6|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán
-DETALLE6|Se registraron explosiones en varias ciudades, incluida la capital; Trump confirmó que para el ataque se usaron aviones, misiles y drones; Teherán respondió lanzando misiles
+NOTICIA6|El momento en el que se activaron las sirenas en Tel Aviv por una respuesta de Irán
+DETALLE6|Las cámaras de televisión estadounidenses captaron el momento en que los misiles iraníes ingresaron al espacio aéreo de Israel; el comunicado del régimen sobre su contraofensiva
 FUENTE6|La Nacion
 NOTICIA7|Gabriel Rolón y una reflexión sobre el deseo: cómo nos afecta querer lo que no tenemos
 DETALLE7|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
