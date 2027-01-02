@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.6 C - Llovizna - Viento 14.1 km/h S
-ACTUALIZADO|2027-01-02 09:01:12
+CLIMA|16.2 C - Mayormente despejado - Viento 13 km/h S
+ACTUALIZADO|2027-01-02 09:23:10
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Israel atacó la planta de enriquecimiento de uranio de Irán en Natanz
-DETALLE1|Lo confirmaron las Fuerzas de Defensa y también la televisión estatal iraní; la planta había sido dañada el 28 de febrero del 2026 y el régimen la estaba reconstruyendo
+NOTICIA1|Abel Ferreira: el DT más laureado de América del Sur combate el exitismo con la obsesión por...
+DETALLE1|El portugués recibió otra vez el premio de El País como el mejor DT; hace seis años dirige a Palmeiras
 FUENTE1|La Nacion
-NOTICIA2|Una familia fue condenada por tener 84 perros y dos gatos en condiciones deplorables en su casa
-DETALLE2|David, Delphine y Sam Parkes recibieron una prohibición indefinida para tener mascotas, luego de que se constatara que los ejemplares estaban desnutridos, tenían heridas y no recibían atención veterinaria
-FUENTE2|Infobae Mundo
-NOTICIA3|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán: la respuesta del régimen
-DETALLE3|Luego de las explosiones que se reportaron en varias ciudades, Teherán reaccionó y lanzó misiles; dudas sobre los paraderos de los líderes del régimen
-FUENTE3|La Nacion
-NOTICIA4|Guerra en Medio Oriente EN VIVO El Ejército de Israel informó que está atacando la central n...
-DETALLE4|Las Fuerzas de Defensa indicaron que llevan adelante un operativo “a gran escala” contra la mayor instalación de enriquecimiento de uranio iraní
-FUENTE4|Infobae Mundo
-NOTICIA5|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
-DETALLE5|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
-FUENTE5|La Nacion
-NOTICIA6|Rendir y también disfrutar: el plan de Inter Miami para que Lionel Messi vuelva a ser feliz
-DETALLE6|Después de un año en el que le costó volver a disfrutar del fútbol, el argentino se alista para la pretemporada; qué busca cambiar el club para acompañarlo
+NOTICIA2|Alvaro Montoro se acerca a River: las señales que lo identifican y un pase que no parece una...
+DETALLE2|El hábil jugador formado en Vélez podría llegar al equipo de Ponzio a cambio de unos 10 millones de dólares
+FUENTE2|La Nacion
+NOTICIA3|Guerra en Medio Oriente EN VIVO El Ejército de Israel informó que está atacando la central n...
+DETALLE3|Las Fuerzas de Defensa indicaron que llevan adelante un operativo “a gran escala” contra la mayor instalación de enriquecimiento de uranio iraní
+FUENTE3|Infobae Mundo
+NOTICIA4|Israel atacó la planta de enriquecimiento de uranio de Irán en Natanz
+DETALLE4|Lo confirmaron las Fuerzas de Defensa y también la televisión estatal iraní; la planta había sido dañada el 28 de febrero del 2026 y el régimen la estaba reconstruyendo; otros dos sitios también fueron afectados
+FUENTE4|La Nacion
+NOTICIA5|"159 ubicaciones en 27 provincias": Donald Trump compartió un mapa que mostró la magnitud de...
+DETALLE5|La infografía difundida por el presidente estadounidense señaló puntos alcanzados durante la ofensiva militar y coincidió con reportes de bombardeos de fuerzas de Estados Unidos e Israel contra objetivos iraníes
+FUENTE5|Infobae Mundo
+NOTICIA6|Hay alerta naranja y amarilla por tormentas y vientos fuertes para este sábado 2 de enero: l...
+DETALLE6|El Servicio Meteorológico advirtió por condiciones adversas en distintas regiones; en la Ciudad, la máxima será de 30°C
 FUENTE6|La Nacion
-NOTICIA7|Nicki Nicole confirmó su romance con un joven trapero y compartió las primeras fotos juntos
-DETALLE7|Tras varias semanas de rumores, la artista decidió hacer público su noviazgo; las imágenes que compartió en Instagram
+NOTICIA7|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán: la respuesta del régimen
+DETALLE7|Luego de las explosiones que se reportaron en varias ciudades, Teherán reaccionó y lanzó misiles; dudas sobre los paraderos de los líderes del régimen
 FUENTE7|La Nacion
-NOTICIA8|Tras separarse de Franco Colapinto, aseguran que Maia Reficco habría iniciado un romance con...
-DETALLE8|La actriz habría estado muy cerca de un tenista argentino durante los festejos de Año Nuevo; en octubre confirmó el final de su relación con el piloto de Alpine
+NOTICIA8|Nicki Nicole confirmó su romance con un joven trapero y compartió las primeras fotos juntos
+DETALLE8|Tras varias semanas de rumores, la artista decidió hacer público su noviazgo; las imágenes que compartió en Instagram
 FUENTE8|La Nacion
-NOTICIA9|Pinamar anticipa una temporada récord y busca consolidarse como una ciudad para todo el año
-DETALLE9|El intendente Juan Ibarguren habló sobre la expectativa de cara a la primera quincena de enero; el crecimiento de la localidad costera y los desafíos a enfrentar
-FUENTE9|La Nacion
-NOTICIA10|Efemérides del 2 de enero: ¿qué pasó un día como hoy?
-DETALLE10|Las efemérides de este sábado incluyen el cumpleaños de Maxi Rodríguez, entre otros eventos y aniversarios asociados a la fecha
+NOTICIA9|Una familia fue condenada por tener 84 perros y dos gatos en condiciones deplorables en su casa
+DETALLE9|David, Delphine y Sam Parkes recibieron una prohibición indefinida para tener mascotas, luego de que se constatara que los ejemplares estaban desnutridos, tenían heridas y no recibían atención veterinaria
+FUENTE9|Infobae Mundo
+NOTICIA10|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
+DETALLE10|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
 FUENTE10|La Nacion
-NOTICIA11|Súper Niño: hasta mayo habrá tormentas severas, calores extremos e inundaciones
-DETALLE11|Según un informe de la Bolsa de Cereales de Buenos Aires, el fenómeno mantendrá una elevada intensidad durante el verano y el inicio del otoño, con lluvias por encima de la media en el nordeste y el noroeste
+NOTICIA11|Rendir y también disfrutar: el plan de Inter Miami para que Lionel Messi vuelva a ser feliz
+DETALLE11|Después de un año en el que le costó volver a disfrutar del fútbol, el argentino se alista para la pretemporada; qué busca cambiar el club para acompañarlo
 FUENTE11|La Nacion
-NOTICIA12|Quién es Mojtaba Khamenei, el líder supremo iraní que aseguran que fue blanco de uno de los ...
-DETALLE12|Asumió al mando en marzo de 2026 tras el asesinato de su padre, el ayatollah Alí Khamenei; estaba junto con el jefe del Cuerpo de la Guardia Revolucionaria Islámica en un búnker en Mashhad que fue alcanzado
-FUENTE12|La Nacion
-NOTICIA13|Euro hoy en Venezuela: precio y cotización de la divisa este sábado 2 de enero de 2027
-DETALLE13|Mirá la cotización del euro en Venezuela, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+NOTICIA12|Brighton vs Manchester United, por la Premier League EN VIVO: a qué hora juegan, formaciones...
+DETALLE12|El equipo de Mauricio Pochettino busca su tercera victoria al hilo para despegar del fondo de la tabla. Por ESPN y Disney+.
+FUENTE12|Clarin
+NOTICIA13|Del líder supremo iraní a Ahmad Vahidi, acusado por el atentado a la AMIA: la lista de objet...
+DETALLE13|La ofensiva militar apuntó contra las principales figuras de la estructura de poder de la República Islámica. Quiénes son los seis jerarcas iraníes y qué papel desempeñan dentro del régimen.
 FUENTE13|Clarin
-NOTICIA14|Euro hoy en Uruguay: precio y cotización de la divisa este sábado 2 de enero de 2027
-DETALLE14|Mirá la cotización del euro en Uruguay, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
-FUENTE14|Clarin
-NOTICIA15|Euro hoy en Paraguay: precio y cotización de la divisa este sábado 2 de enero de 2027
-DETALLE15|Mirá la cotización del euro en Paraguay, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
-FUENTE15|Clarin
-NOTICIA16|Euro hoy en Panamá: precio y cotización de la divisa este sábado 2 de enero de 2027
-DETALLE16|Mirá la cotización del euro en Panamá, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
-FUENTE16|Clarin
-NOTICIA17|Euro hoy en Perú: precio y cotización de la divisa este sábado 2 de enero de 2027
-DETALLE17|Mirá la cotización del euro en Perú, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
-FUENTE17|Clarin
-NOTICIA18|Euro hoy en México: precio y cotización de la divisa este sábado 2 de enero de 2027
-DETALLE18|Mirá la cotización del euro en México, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
-FUENTE18|Clarin
-NOTICIA19|Euro hoy en Nicaragua: precio y cotización de la divisa este sábado 2 de enero de 2027
-DETALLE19|Mirá la cotización del euro en Nicaragua, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+NOTICIA14|Tras separarse de Franco Colapinto, aseguran que Maia Reficco habría iniciado un romance con...
+DETALLE14|La actriz habría estado muy cerca de un tenista argentino durante los festejos de Año Nuevo; en octubre confirmó el final de su relación con el piloto de Alpine
+FUENTE14|La Nacion
+NOTICIA15|Pinamar anticipa una temporada récord y busca consolidarse como una ciudad para todo el año
+DETALLE15|El intendente Juan Ibarguren habló sobre la expectativa de cara a la primera quincena de enero; el crecimiento de la localidad costera y los desafíos a enfrentar
+FUENTE15|La Nacion
+NOTICIA16|Efemérides del 2 de enero: ¿qué pasó un día como hoy?
+DETALLE16|Las efemérides de este sábado incluyen el cumpleaños de Maxi Rodríguez, entre otros eventos y aniversarios asociados a la fecha
+FUENTE16|La Nacion
+NOTICIA17|Súper Niño: hasta mayo habrá tormentas severas, calores extremos e inundaciones
+DETALLE17|Según un informe de la Bolsa de Cereales de Buenos Aires, el fenómeno mantendrá una elevada intensidad durante el verano y el inicio del otoño, con lluvias por encima de la media en el nordeste y el noroeste
+FUENTE17|La Nacion
+NOTICIA18|Quién es Mojtaba Khamenei, el líder supremo iraní que aseguran que fue blanco de uno de los ...
+DETALLE18|Asumió al mando en marzo de 2026 tras el asesinato de su padre, el ayatollah Alí Khamenei; estaba junto con el jefe del Cuerpo de la Guardia Revolucionaria Islámica en un búnker en Mashhad que fue alcanzado
+FUENTE18|La Nacion
+NOTICIA19|Euro hoy en Venezuela: precio y cotización de la divisa este sábado 2 de enero de 2027
+DETALLE19|Mirá la cotización del euro en Venezuela, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE19|Clarin
-NOTICIA20|Euro hoy en Honduras: precio y cotización de la divisa este sábado 2 de enero de 2027
-DETALLE20|Mirá la cotización del euro en Honduras, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+NOTICIA20|Euro hoy en Uruguay: precio y cotización de la divisa este sábado 2 de enero de 2027
+DETALLE20|Mirá la cotización del euro en Uruguay, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
