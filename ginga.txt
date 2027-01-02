@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|13.9 C - Despejado - Viento 2.5 km/h N
-ACTUALIZADO|2027-01-02 06:01:40
+CLIMA|14.5 C - Mayormente despejado - Viento 1.9 km/h SO
+ACTUALIZADO|2027-01-02 06:38:43
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|“El Niño potente”: prever la logística de la cosecha en lotes con riesgo de excesos hídricos
-DETALLE1|Juan Balbín, expresidente de CREA y del INTA, advierte sobre las dificultades que pueden generar las lluvias en los caminos rurales y recomienda flexibilidad en los compromisos de entrega
-FUENTE1|La Nacion
-NOTICIA2|El campo, ante un año marcado por las elecciones
-DETALLE2|El sector agropecuario afronta un año clave por los comicios presidenciales, que definirán la continuidad o no del modelo económico de Javier Milei
+NOTICIA1|Guerra en Medio Oriente EN VIVO Irán amenazó con atacar cualquier buque petrolero que atraqu...
+DETALLE1|La Guardia Revolucionaria anunció que todos los buques cisterna tienen prohibido atracar en esas zonas a partir de las 17:00 del sábado, hora local. “Cualquier buque petrolero que viole la prohibición será considerado un objetivo legítimo por nuestra parte”, advirtió el cuerpo militar iraní
+FUENTE1|Infobae Mundo
+NOTICIA2|Cómo conviene pagar en Brasil y qué opciones evitar
+DETALLE2|PIX, tarjetas, billeteras virtuales o efectivo: cada alternativa tiene sus ventajas, pero la clave está en el tipo de cambio que se aplica a las operaciones
 FUENTE2|La Nacion
-NOTICIA3|EN VIVO: Irán amenazó con atacar cualquier buque petrolero que atraque en terminales del Gol...
-DETALLE3|La Guardia Revolucionaria anunció que todos los buques cisterna tienen prohibido atracar en esas zonas a partir de las 17:00 del sábado, hora local. “Cualquier buque petrolero que viole la prohibición será considerado un objetivo legítimo por nuestra parte”, advirtió el cuerpo militar iraní
-FUENTE3|Infobae Mundo
-NOTICIA4|Congreso demócrata, Casa Blanca más dura: qué pueden esperar los latinos que planean emigrar...
-DETALLE4|¿Qué cambia para los latinos que buscan emigrar a EE.UU. tras las midterms 2026? Un abogado analiza el impacto de un Congreso demócrata y la política de Trump
+NOTICIA3|Mercado convulsionado: cuando los precios están en manos de distintos factores exógenos
+DETALLE3|Las guerras, las tensiones políticas, el clima y los movimientos de los grandes fondos de inversión están alterando las reglas del mercado mundial de granos
+FUENTE3|La Nacion
+NOTICIA4|Hace falta bajar un cambio
+DETALLE4|
 FUENTE4|La Nacion
-NOTICIA5|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
-DETALLE5|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
+NOTICIA5|Un llamado, una impresora en el living y el “fracaso comercial más duradero” de la edición a...
+DETALLE5|Miguel Balaguer, arquitecto de formación, repasa la historia de Bajo la Luna, el sello que fundó su madre, la poeta y traductora Mirta Rosenberg, y que él continuó
 FUENTE5|La Nacion
-NOTICIA6|02027, el presente ya llegó
-DETALLE6|La aceleración tecnológica acorta la vigencia de los pronósticos y reduce nuestra paciencia; frente a la inmediatez y la abundancia artificial, ganan valor el encuentro en vivo, lo analógico y el criterio humano
-FUENTE6|La Nacion
-NOTICIA7|No termines todo
-DETALLE7|Antes de cargar con culpa por lo que quedó a medias, conviene preguntarse si todo merece ser terminado; cuatro ideas para decidir qué cerrar, qué achicar y qué dejar ir antes de empezar 2027
+NOTICIA6|Thelma Biral, a los 85: la enfermedad que la alejó, sus diferencias con Norma Aleandro y el ...
+DETALLE6|La actriz de 85 años relató el duro impacto del síndrome de Sjögren, un cuadro que afectó su salud y la obligó a alejarse de los escenarios.En una charla íntima, recordó sus comienzos junto a Alfredo Alcón y reveló que evalúa regresar al teatro con un monólogo dirigido por Santiago Doria.
+FUENTE6|Clarin
+NOTICIA7|“El Niño potente”: prever la logística de la cosecha en lotes con riesgo de excesos hídricos
+DETALLE7|Juan Balbín, expresidente de CREA y del INTA, advierte sobre las dificultades que pueden generar las lluvias en los caminos rurales y recomienda flexibilidad en los compromisos de entrega
 FUENTE7|La Nacion
-NOTICIA8|Tony Robbins explicó por qué la mente tiende a enfocarse en los problemas
-DETALLE8|El conferencista analizó cómo el ego y la atención centrada en uno mismo impactan en la salud emocional; propuso la gratitud como herramienta inmediata
+NOTICIA8|El campo, ante un año marcado por las elecciones
+DETALLE8|El sector agropecuario afronta un año clave por los comicios presidenciales, que definirán la continuidad o no del modelo económico de Javier Milei
 FUENTE8|La Nacion
-NOTICIA9|María Tellez y el invalorable oficio de zurcir antiguos ponchos
-DETALLE9|En Castilla, partido de Chacabuco, hay un taller dedicado al trabajo artesanal de restaurar esas pilchas gauchas
-FUENTE9|La Nacion
-NOTICIA10|El departamento de policía de Texas que ganaría hasta US$13 millones por ayudar al ICE a enc...
-DETALLE10|La Policía de Moulton, Texas, con solo cinco agentes a tiempo completo, recibiría US$13 millones por su cooperación con el ICE bajo el programa 287(g)
-FUENTE10|La Nacion
-NOTICIA11|Enrique Andrés, escritor soriano de 65 años: "Lo que importa en la literatura es el latido d...
-DETALLE11|Su trabajo reconstruye la vida de un profesor nacido en Soria que enseñó en la Universidad de Columbia.Sostiene que la ficción debe infundir vida a los datos y no limitarse a informar.
+NOTICIA9|Del tenis al campo: la historia de uno de los agrónomos más innovadores de la Argentina
+DETALLE9|Pablo Calviño fue pionero de la siembra directa en el sudeste bonaerense y es uno de los responsables de la expansión del manejo por ambientes. Este año recibió el Testimonio Clarín Rural en la categoría Innovación en Manejo Agrícola.
+FUENTE9|Clarin
+NOTICIA10|Carbono y biocombustibles: la Argentina ante la nueva bioeconomía global
+DETALLE10|El país puede construir nuevas actividades sobre capacidades existentes, combinando producción competitiva de biomasa con ciencia, tecnología, empresas e infraestructura industrial.
+FUENTE10|Clarin
+NOTICIA11|La producción china depende cada vez más de la ciencia agrícola
+DETALLE11|Con solo el 9 por ciento de las tierras fértiles del mundo, han generado el autoabastecimiento alimentario de sus 1.440 millones de habitantes.La productividad ha crecido mediante la unión de la ciencia, la acción de gobierno, y el alto crecimiento industrial.
 FUENTE11|Clarin
-NOTICIA12|Cuándo asume Gina Hinojosa como gobernadora de Texas tras derrotar a Greg Abbott
-DETALLE12|Gina Hinojosa tiene previsto asumir como gobernadora de Texas el 19 de enero de 2027. Qué establece la Constitución sobre el relevo de Greg Abbott.
-FUENTE12|La Nacion
-NOTICIA13|Seguro Social 2027: el nuevo límite de ingresos para quienes trabajan mientras cobran su jub...
-DETALLE13|Consulta cuánto pueden ganar los jubilados que trabajan en EE.UU. en 2027, cuándo se retienen beneficios y cómo suben los pagos con el COLA.
+NOTICIA12|EN VIVO: Irán amenazó con atacar cualquier buque petrolero que atraque en terminales del Gol...
+DETALLE12|La Guardia Revolucionaria anunció que todos los buques cisterna tienen prohibido atracar en esas zonas a partir de las 17:00 del sábado, hora local. “Cualquier buque petrolero que viole la prohibición será considerado un objetivo legítimo por nuestra parte”, advirtió el cuerpo militar iraní
+FUENTE12|Infobae Mundo
+NOTICIA13|Congreso demócrata, Casa Blanca más dura: qué pueden esperar los latinos que planean emigrar...
+DETALLE13|¿Qué cambia para los latinos que buscan emigrar a EE.UU. tras las midterms 2026? Un abogado analiza el impacto de un Congreso demócrata y la política de Trump
 FUENTE13|La Nacion
-NOTICIA14|Joe Burrow, quarterback de los Cincinnati Bengals, sobre sus comienzos en el fútbol american...
-DETALLE14|El jugador estadounidense reveló que, cuando era niño, no tenía intenciones de convertirse en quarterback. Una decisión de su primer entrenador cambió el rumbo de su carrera.
+NOTICIA14|Donald Trump firma una orden ejecutiva que endurece el control del fraude en visas para Esta...
+DETALLE14|Establece nuevos criterios para que los funcionarios consulares evalúen las solicitudes.El USCIS tiene la instrucción de detectar declaraciones falsas, antecedentes de violencia y posiciones ideológicas "antiamericanas".
 FUENTE14|Clarin
-NOTICIA15|¿Qué empresas tecnológicas contrataron más extranjeros en 2026? Amazon, Google y la tecnológ...
-DETALLE15|El gobierno otorga este tipo de visas a profesionales universitarios que llegan del extranjero.También a extranjeros que obtienen su diploma en Estados Unidos.
-FUENTE15|Clarin
-NOTICIA16|Tiene 63 años, pasó décadas tiñéndose el pelo para parecer más joven en el trabajo y ahora r...
-DETALLE16|Amy Simmons Farber tiene 63 años y durante décadas se tiñó para disimular el pelo blanco y proyectar una imagen más joven en el ámbito laboral.Después de dejar su puesto como ejecutiva y comenzar una jubilación parcial, decidió quedarse con su color natural y cambiar sus prioridades.
+NOTICIA15|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
+DETALLE15|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
+FUENTE15|La Nacion
+NOTICIA16|La agricultura tiene que animarse a afrontar su futuro
+DETALLE16|Una mirada sobre cómo Argentina produce, cuida sus suelos y da lugar a los bioinsumos.
 FUENTE16|Clarin
-NOTICIA17|Trump ofrecerá una conferencia de prensa en Mar-a-Lago junto a los jefes militares de EEUU p...
-DETALLE17|“Hablarán y documentarán el ataque hasta ahora muy exitoso contra el principal Estado patrocinador del terrorismo en el mundo, la República Islámica iraní”, escribió el presidente estadounidense en su red social Truth Social
-FUENTE17|Infobae Mundo
-NOTICIA18|Kareem El-Badry, astrónomo de Caltech, sobre el destino de las estrellas que se convierten e...
-DETALLE18|El científico estadounidense estudia cómo mueren las estrellas y qué sucede con los restos que dejan.Sus descubrimientos permitieron identificar agujeros negros y estrellas de neutrones que permanecían ocultos.
-FUENTE18|Clarin
-NOTICIA19|Amagoia Eizaguirre, psicóloga y divulgadora vasca de hábitos saludables, advierte: "Tendemos...
-DETALLE19|La especialista considera que la energía humana, al igual que el dinero, es limitada.Sus consejos para administrarla correctamente.
-FUENTE19|Clarin
-NOTICIA20|La reflexión de Carmen Martín Gaite sobre la necesidad de escucharnos y conectar con los dem...
-DETALLE20|La escritora fue una de las grandes renovadoras de las letras españolas.El diálogo con sus lectores en cada obra, su sello personal de oralidad y la escritura como herramienta de catarsis.
-FUENTE20|Clarin
+NOTICIA17|02027, el presente ya llegó
+DETALLE17|La aceleración tecnológica acorta la vigencia de los pronósticos y reduce nuestra paciencia; frente a la inmediatez y la abundancia artificial, ganan valor el encuentro en vivo, lo analógico y el criterio humano
+FUENTE17|La Nacion
+NOTICIA18|No termines todo
+DETALLE18|Antes de cargar con culpa por lo que quedó a medias, conviene preguntarse si todo merece ser terminado; cuatro ideas para decidir qué cerrar, qué achicar y qué dejar ir antes de empezar 2027
+FUENTE18|La Nacion
+NOTICIA19|El departamento de policía de Texas que ganaría hasta US$13 millones por ayudar al ICE a enc...
+DETALLE19|La Policía de Moulton, Texas, con solo cinco agentes a tiempo completo, recibiría US$13 millones por su cooperación con el ICE bajo el programa 287(g)
+FUENTE19|La Nacion
+NOTICIA20|María Tellez y el invalorable oficio de zurcir antiguos ponchos
+DETALLE20|En Castilla, partido de Chacabuco, hay un taller dedicado al trabajo artesanal de restaurar esas pilchas gauchas
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
