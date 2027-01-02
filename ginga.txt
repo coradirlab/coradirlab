@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.1 C - Mayormente despejado - Viento 10.8 km/h NE
-ACTUALIZADO|2027-01-02 03:01:10
+CLIMA|16 C - Mayormente despejado - Viento 11.3 km/h NE
+ACTUALIZADO|2027-01-02 03:28:25
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán
 DETALLE1|Se registraron explosiones en varias ciudades, incluida la capital; Trump confirmó que para el ataque se usaron aviones, misiles y drones; Teherán respondió lanzando misiles
 FUENTE1|La Nacion
-NOTICIA2|EN VIVO: Trump afirmó que los ataques de EEUU tuvieron como objetivo una reunión del líder s...
-DETALLE2|El mandatario sostuvo que Washington podría conocer el resultado del bombardeo “quizás en 24 a 48 horas” o “cuando aparezcan los cuerpos”. Además, descartó reanudar las negociaciones con Teherán y aseguró que la ofensiva continuará “el tiempo que haga falta”
-FUENTE2|Infobae Mundo
-NOTICIA3|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
-DETALLE3|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
+NOTICIA2|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
+DETALLE2|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
+FUENTE2|La Nacion
+NOTICIA3|Un bosque como regalo de Reyes: una idea diferente que deja huella y sigue creciendo
+DETALLE3|¿Y si este año los Reyes Magos regalaran un bosque? Banco de Bosques permite convertir una donación en una forma de proteger los bosques nativos argentinos
 FUENTE3|La Nacion
-NOTICIA4|El canciller del régimen iraní aseguró que Teherán responderá “con todas sus fuerzas” a los ...
-DETALLE4|“Confiamos en que la línea de acción iniciada por el enemigo no dará resultado”, escribió Abbas Araghchi en redes sociales. Por su parte, el presidente del Parlamento iraní, Mohammad Bagher Ghalibaf, amenazó con asestar “golpes devastadores” contra sus enemigos
+NOTICIA4|EN VIVO: Trump afirmó que los ataques de EEUU tuvieron como objetivo una reunión del líder s...
+DETALLE4|El mandatario sostuvo que Washington podría conocer el resultado del bombardeo “quizás en 24 a 48 horas” o “cuando aparezcan los cuerpos”. Además, descartó reanudar las negociaciones con Teherán y aseguró que la ofensiva continuará “el tiempo que haga falta”
 FUENTE4|Infobae Mundo
-NOTICIA5|Hay alerta naranja y amarilla por tormentas y vientos para este sábado 2 de enero: las provi...
-DETALLE5|El Servicio Meteorológico advirtió por condiciones adversas en distintas regiones; en la Ciudad, la máxima será de 30°C
+NOTICIA5|Daniel López Rosetti explicó por qué moverse es fundamental para la salud del cuerpo y la mente
+DETALLE5|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
 FUENTE5|La Nacion
-NOTICIA6|El momento en el que se activaron las sirenas en Tel Aviv por una respuesta de Irán
-DETALLE6|Las cámaras de televisión estadounidenses captaron el momento en que los misiles iraníes ingresaron al espacio aéreo de Israel; el comunicado del régimen sobre su contraofensiva
+NOTICIA6|Amor sobre ruedas: Descubrimos a Adolfo Cambiaso y María Vázquez durante un paseo por José I...
+DETALLE6|Además, todas las fotos de Ámbar de Bendictis, Charo Calamaro y Wanda Nara en sus primeros días en Punta del Este
 FUENTE6|La Nacion
-NOTICIA7|Gabriel Rolón y una reflexión sobre el deseo: cómo nos afecta querer lo que no tenemos
-DETALLE7|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
+NOTICIA7|Casas abiertas al jardín: cinco proyectos con quincho y galerías para disfrutar de la natura...
+DETALLE7|Desde una vivienda en Luján que se organiza alrededor de tres pérgolas hasta una casa familiar que recuperó su galería para disfrutar de un parque añoso, cada propuesta acerca el verde a la vida cotidiana
 FUENTE7|La Nacion
-NOTICIA8|Laurie Santos, psicóloga de Yale, advierte sobre la sobreprotección de los hijos universitar...
-DETALLE8|La profesora de Yale observó cómo algunos padres continúan interviniendo en la vida cotidiana de sus hijos incluso cuando ya comenzaron la universidad. Su reflexión apunta a los límites entre acompañar y resolverles todos.
-FUENTE8|Clarin
-NOTICIA9|Quién es Gadi Eisenkot, el sucesor de Netanyahu que enfrenta su primera gran prueba con Irán
-DETALLE9|Fue jefe del Estado Mayor israelí, perdió a un hijo en Gaza y llegó al poder con la promesa de reconciliar a una sociedad dividida; la nueva ofensiva militar junto a Estados Unidos pone a prueba su liderazgo a tres semanas de asumir
+NOTICIA8|Tendencia 2027: las 10 plantas para encontrar el color Pantone del año en el jardín
+DETALLE8|Inspirado en el color del año PANTONE 14-4812 Aqua Splash, un recorrido botánico por diez especies de flores y follajes fríos que transforman canteros, pergolados y borduras en refugios de paz y frescura
+FUENTE8|La Nacion
+NOTICIA9|Emprendedor: la fórmula para ser un campeón de los quesos en el mundo
+DETALLE9|Miguel Ángel Nucete siguió el espíritu emprendedor de su padre, fundador de Nucete en 1947, pero eligió otro camino y en 2001 abrió una fábrica de estos lácteos en Vedia; los premios que ya ganó
 FUENTE9|La Nacion
-NOTICIA10|Irán lanzó ataques contra instalaciones militares israelíes y bases de EEUU en Kuwait, Arabi...
-DETALLE10|Entre los objetivos que los Guardianes de la Revolución de Irán mencionaron en sus comunicados figuran las bases israelíes de Palmachim y Haifa, instalaciones de radar en la base aérea kuwaití de Ali Al Salem y posiciones militares estadounidenses en la base saudí Rey Khalid
+NOTICIA10|El régimen de Irán ratificó su respaldo a la dictadura cubana tras el operativo de Estados U...
+DETALLE10|La cancillería felicitó este viernes a las autoridades y a la población de la isla por el Día de la Liberación y denunció la presión económica ejercida por Washington contra el país caribeño
 FUENTE10|Infobae Mundo
-NOTICIA11|Se quedaron a vivir en su casa mientras la remodelaban, pero nada salió como esperaban: "El ...
-DETALLE11|María y su esposo llevan gastados unos 31,000 dólares en una obra que hicieron ellos mismos. Permisos tardíos, tuberías congeladas y un gatito entre los ductos complicaron el proyecto.
+NOTICIA11|Así es MOAB, la poderosa arma que lanzó Estados Unidos este sábado contra Irán: "la madre de...
+DETALLE11|Trump confirmó que lanzaron el proyectil durante la ofensiva. Desde la guerra contra Afganistán que Estados Unidos no la utilizaba. Es considerada el arma no nuclear más poderosa de Estados Unidos. Pesa casi 10.000 kilos.
 FUENTE11|Clarin
-NOTICIA12|Felipe VI y Letizia comenzaron 2027 con un mensaje de esperanza: "Avanzando juntos, con espe...
-DETALLE12|Los Reyes de España compartieron una felicitación de Año Nuevo a través de los canales oficiales de la Casa Real. En pocas líneas, apelaron a la convivencia, el respeto y la construcción de un futuro compartido, en continuidad con el mensaje que el monarca había transmitido en Nochebuena.
-FUENTE12|Clarin
-NOTICIA13|Dejaron los suburbios y se mudaron a una cabaña aislada de Alaska, donde crían a su hija: “N...
-DETALLE13|Una pareja apostó por una vida autosuficiente.Realizan cultivos, pescan, cazan y obtienen el agua de un río cercano.
+NOTICIA12|El canciller del régimen iraní aseguró que Teherán responderá “con todas sus fuerzas” a los ...
+DETALLE12|“Confiamos en que la línea de acción iniciada por el enemigo no dará resultado”, escribió Abbas Araghchi en redes sociales. Por su parte, el presidente del Parlamento iraní, Mohammad Bagher Ghalibaf, amenazó con asestar “golpes devastadores” contra sus enemigos
+FUENTE12|Infobae Mundo
+NOTICIA13|Frederike Petzschner, neurocientífica de la Universidad de Brown, sobre el vínculo entre el ...
+DETALLE13|Las señales que el corazón y los pulmones envían al cerebro pueden ayudar a comprender cómo se generan las emociones y por qué las personas experimentan la ansiedad de distintas maneras.
 FUENTE13|Clarin
-NOTICIA14|Trump afirmó que los ataques de EEUU tuvieron como objetivo una reunión del líder supremo ir...
-DETALLE14|El mandatario sostuvo que Washington podría conocer el resultado del bombardeo “quizás en 24 a 48 horas” o “cuando aparezcan los cuerpos”. Además, descartó reanudar las negociaciones con Teherán y aseguró que la ofensiva continuará “el tiempo que haga falta”
-FUENTE14|Infobae Mundo
-NOTICIA15|Revelan las primeras imágenes del ataque que lanzó con EE.UU. a Irán: los videos y las fotos...
-DETALLE15|Las Fuerzas Defensivas israelíes publicaron una grabación que muestra el impacto de una bomba en territorio iraní.Además, el video de la "madre de todas las bombas", el despliegue militar de Estados Unidos y las fotos de la respuesta de Irán contra Israel.
-FUENTE15|Clarin
-NOTICIA16|Elecciones 2027: el calendario completo, el mapa de los gobernadores y cómo juega Milei en c...
-DETALLE16|De febrero a octubre, 22 provincias renuevan su gobernador; cuándo vota cada uno, quiénes compiten y qué está en juego antes de las presidenciales de octubre
-FUENTE16|La Nacion
-NOTICIA17|Alina Fernández, hija de Fidel Castro exiliada en Florida: “El gobierno cubano necesita ser ...
-DETALLE17|Alina Fernández, hija de Fidel Castro y exiliada en Florida, advirtió que el régimen cubano no dejará el poder voluntariamente y pidió no subestimarlo
+NOTICIA14|Josh Allen, quarterback de los Buffalo Bills, sobre la presión de rendir en la NFL: "No he j...
+DETALLE14|El quarterback reconoció que atravesaba un período de rendimiento irregular, aunque su equipo continuaba ganando. Sus palabras reflejan la presión que enfrentan las grandes figuras del deporte profesional.
+FUENTE14|Clarin
+NOTICIA15|Hay alerta naranja y amarilla por tormentas y vientos para este sábado 2 de enero: las provi...
+DETALLE15|El Servicio Meteorológico advirtió por condiciones adversas en distintas regiones; en la Ciudad, la máxima será de 30°C
+FUENTE15|La Nacion
+NOTICIA16|Rosa Gallardo, 41 años, explica qué encontró en un pueblo de Málaga para dejar atrás la ciud...
+DETALLE16|La decisión respondió al deseo de llevar una vida más tranquila, con gastos más moderados respecto a una gran ciudad.En su nuevo lugar, encontró el espacio para desarrollar su pasión por la fotografía.
+FUENTE16|Clarin
+NOTICIA17|El momento en el que se activaron las sirenas en Tel Aviv por una respuesta de Irán
+DETALLE17|Las cámaras de televisión estadounidenses captaron el momento en que los misiles iraníes ingresaron al espacio aéreo de Israel; el comunicado del régimen sobre su contraofensiva
 FUENTE17|La Nacion
-NOTICIA18|Janice McCabe, socióloga de Dartmouth College, sobre cómo elegimos a nuestros amigos: "Es má...
-DETALLE18|La especialista explicó por qué la cercanía física influye en la formación de las amistades. Una experiencia universitaria muestra cómo los espacios compartidos pueden favorecer relaciones duraderas.
-FUENTE18|Clarin
-NOTICIA19|En un masivo ataque, Estados Unidos e Israel alcanzaron el búnker del líder supremo de Irán,...
-DETALLE19|Se reportaron múltiples estallidos en la capital iraní. También en Mashhad, la segunda ciudad del país y en la que se cree estaba el líder del régimen teocrático. El presidente de EE.UU. dijo que la ofensiva tiene una magnitud "como rara vez se ha visto en la era militar moderna".
+NOTICIA18|Gabriel Rolón y una reflexión sobre el deseo: cómo nos afecta querer lo que no tenemos
+DETALLE18|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
+FUENTE18|La Nacion
+NOTICIA19|El ataque de EE.UU. tuvo como objetivo a Mojtaba Khamenei, el misterioso líder supremo de Ir...
+DETALLE19|La ofensiva que lanzaron EE.UU. e Israel apuntó a un edificio en el que estaban Khamenei estaba reunido con autoridades de las Guardias Revolucionarias. En febrero, el inicio de la operación Epic Fury había matado a su padre y había sembrado dudas sobre la salud del nuevo líder supremo.
 FUENTE19|Clarin
-NOTICIA20|Trump se enfrenta ante todo al lobby anti-China, no a los demócratas
-DETALLE20|Después de señalar que no vetará la ley restrictiva agregó que no la firmará porque es una norma “que sólo va a provocar graves problemas en las cadenas globales de producción”.
+NOTICIA20|Laurie Santos, psicóloga de Yale, advierte sobre la sobreprotección de los hijos universitar...
+DETALLE20|La profesora de Yale observó cómo algunos padres continúan interviniendo en la vida cotidiana de sus hijos incluso cuando ya comenzaron la universidad. Su reflexión apunta a los límites entre acompañar y resolverles todos.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
