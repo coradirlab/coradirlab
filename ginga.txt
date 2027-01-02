@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
 CLIMA|17.9 C - Mayormente despejado - Viento 16.5 km/h NE
-ACTUALIZADO|2027-01-01 23:01:12
+ACTUALIZADO|2027-01-01 23:07:41
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Estados Unidos e Israel lanzaron nuevos ataques contra Irán
-DETALLE1|La ofensiva se produce después de que Donald Trump se reuniera el viernes con su equipo de seguridad nacional y menos de 48 horas antes de que tome posesión el nuevo Congreso, controlado por los demócratas
-FUENTE1|Infobae Mundo
+NOTICIA1|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
+DETALLE1|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
+FUENTE1|La Nacion
 NOTICIA2|Quién es Mojtaba Khamenei, el líder supremo iraní que aseguran que fue blanco de uno de los ...
 DETALLE2|Asumió al mando en marzo de 2026 tras el asesinato de su padre, el ayatollah Alí Khamenei; estaba junto con el jefe del Cuerpo de la Guardia Revolucionaria Islámica en un búnker en Mashhad que fue alcanzado
 FUENTE2|La Nacion
-NOTICIA3|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
-DETALLE3|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
+NOTICIA3|El mensaje del primer ministro de Israel, Gadi Eisenkot, tras la nueva ofensiva contra Irán
+DETALLE3|El sucesor de Netanhayu aseguró que el régimen representa una “amenaza grave” y dedicó unas líneas a los “enemigos” de su país
 FUENTE3|La Nacion
-NOTICIA4|Trump reaviva la guerra con Irán a dos días de perder el control del Congreso y los demócrat...
-DETALLE4|La oposición asumirá este domingo la mayoría en ambas cámaras y anticipó que impulsará una legislación para poner fin al conflicto; dos legisladores anunciaron que promoverán un juicio político contra el presidente
+NOTICIA4|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
+DETALLE4|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
 FUENTE4|La Nacion
-NOTICIA5|El mensaje del primer ministro de Israel, Gadi Eisenkot, tras la nueva ofensiva contra Irán
-DETALLE5|El sucesor de Netanhayu aseguró que el régimen representa una “amenaza grave” y dedicó unas líneas a los “enemigos” de su país
-FUENTE5|La Nacion
-NOTICIA6|Estados Unidos e Israel lanzaron una ofensiva aérea masiva contra Irán que sacudió Teherán y...
-DETALLE6|La ofensiva se produce después de que Donald Trump se reuniera el viernes con su equipo de seguridad nacional y menos de 48 horas antes de que tome posesión el nuevo Congreso, controlado por los demócratas
-FUENTE6|Infobae Mundo
-NOTICIA7|Por el momento, el bombardeo de Estados Unidos e Israel no busca un cambio de régimen en Irán
-DETALLE7|El propósito declarado es reducir la capacidad de respuesta de la Guardia Revolucionaria, con ataques dirigidos a sus instalaciones, mandos y recursos, incluidos los vinculados con armas químicas y programas nucleares
+NOTICIA5|Estados Unidos e Israel lanzaron nuevos ataques contra Irán
+DETALLE5|La ofensiva se produce después de que Donald Trump se reuniera el viernes con su equipo de seguridad nacional y menos de 48 horas antes de que tome posesión el nuevo Congreso, controlado por los demócratas
+FUENTE5|Infobae Mundo
+NOTICIA6|Trump reaviva la guerra con Irán a dos días de perder el control del Congreso y los demócrat...
+DETALLE6|La oposición asumirá este domingo la mayoría en ambas cámaras y anticipó que impulsará una legislación para poner fin al conflicto; dos legisladores anunciaron que promoverán un juicio político contra el presidente
+FUENTE6|La Nacion
+NOTICIA7|Estados Unidos e Israel lanzaron una ofensiva aérea masiva contra Irán que sacudió Teherán y...
+DETALLE7|La ofensiva se produce después de que Donald Trump se reuniera el viernes con su equipo de seguridad nacional y menos de 48 horas antes de que tome posesión el nuevo Congreso, controlado por los demócratas
 FUENTE7|Infobae Mundo
-NOTICIA8|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán
-DETALLE8|Se registraron explosiones en varias ciudades, incluida la capital; Trump confirmó que para el ataque se usaron aviones, misiles y drones; Teherán respondió lanzando misiles a Tel Aviv
-FUENTE8|La Nacion
-NOTICIA9|Quién es Gadi Eisenkot, el sucesor de Netanyahu que enfrenta su primera gran prueba con Irán
-DETALLE9|Fue jefe del Estado Mayor israelí, perdió a un hijo en Gaza y llegó al poder con la promesa de reconciliar a una sociedad dividida; la nueva ofensiva militar junto a Estados Unidos pone a prueba su liderazgo a tres semanas de asumir
+NOTICIA8|Por el momento, el bombardeo de Estados Unidos e Israel no busca un cambio de régimen en Irán
+DETALLE8|El propósito declarado es reducir la capacidad de respuesta de la Guardia Revolucionaria, con ataques dirigidos a sus instalaciones, mandos y recursos, incluidos los vinculados con armas químicas y programas nucleares
+FUENTE8|Infobae Mundo
+NOTICIA9|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán
+DETALLE9|Se registraron explosiones en varias ciudades, incluida la capital; Trump confirmó que para el ataque se usaron aviones, misiles y drones; Teherán respondió lanzando misiles a Tel Aviv
 FUENTE9|La Nacion
-NOTICIA10|Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”,...
-DETALLE10|El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios
+NOTICIA10|Quién es Gadi Eisenkot, el sucesor de Netanyahu que enfrenta su primera gran prueba con Irán
+DETALLE10|Fue jefe del Estado Mayor israelí, perdió a un hijo en Gaza y llegó al poder con la promesa de reconciliar a una sociedad dividida; la nueva ofensiva militar junto a Estados Unidos pone a prueba su liderazgo a tres semanas de asumir
 FUENTE10|La Nacion
-NOTICIA11|Eisenkot habló del ataque a Irán y aseguró que la vía diplomática "ha sido agotada"
-DETALLE11|El primer ministro israelí atribuyó esa conclusión a Washington y señaló que mantuvo varias conversaciones durante las últimas semanas con el presidente Donald Trump antes del lanzamiento de la ofensiva conjunta
-FUENTE11|Infobae Mundo
-NOTICIA12|Daphna Shohamy, neurocientífica de Columbia, explica por qué estudiar la memoria es uno de l...
-DETALLE12|La investigadora compartió sus descubrimientos sobre los recuerdos y su relación con el tiempo y el espacio. Una conversación sobre ciencia, experiencias personales y la manera en que construimos nuestra identidad.
+NOTICIA11|USCIS y residencia para jóvenes inmigrantes: qué cambia en expedientes con estatus especial
+DETALLE11|El Servicio de Ciudadanía e Inmigración modificó los criterios para otorgar este tipo de permisos.Los requisitos se impondrán a los trámites en curso y a los iniciados desde noviembre de 2026.
+FUENTE11|Clarin
+NOTICIA12|Horóscopo de hoy, sábado 02 de enero: las predicciones para la salud, el amor y el dinero
+DETALLE12|Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.
 FUENTE12|Clarin
-NOTICIA13|El régimen iraní amenazó con una respuesta “inmediata y devastadora” contra EEUU e Israel tr...
-DETALLE13|
-FUENTE13|Infobae Mundo
-NOTICIA14|El comunicado completo de Donald Trump tras el ataque a Irán
-DETALLE14|“Lo más importante es que el mayor patrocinador estatal del terrorismo del mundo nunca puede tener un arma nuclear”, afirmó el presidente norteamericano desde sus redes sociales
-FUENTE14|La Nacion
-NOTICIA15|Mirtha Legrand: de los festejos por Año Nuevo a su visita a “Las hijas” en Mar del Plata
-DETALLE15|Ya sin compromisos televisivos, la diva de los almuerzos comenzó su raid por la temporada teatral marplatense
-FUENTE15|La Nacion
-NOTICIA16|Los demócratas toman el control del Congreso e impulsarán una ley para frenar la ofensiva de...
-DETALLE16|El líder de la bancada, Hakeem Jeffries, anunció el calendario en redes sociales, horas después del lanzamiento de la operación conjunta de Estados Unidos e Israel sobre territorio iraní este sábado
-FUENTE16|Infobae Mundo
-NOTICIA17|Jennifer Aniston, actriz estadounidense, sobre lo que aprendió al protagonizar The Morning S...
-DETALLE17|La actriz se acercó al funcionamiento de una redacción televisiva real para interpretar a Alex Levy, su personaje en la exitosa serie de Apple TV.
+NOTICIA13|Crece la escalada bélica: Irán anunció el inicio de una ofensiva contra Estados Unidos e Isr...
+DETALLE13|El portavoz del Cuartel General Central Jatam al Anbiya, coronel Ebrahim Zolfagari, confirmó el inicio de una contestación contundente ante las recientes agresiones.Desde Teherán advirtieron que cualquier amenaza recibirá una réplica devastadora e inmediata que no reconocerá fronteras.
+FUENTE13|Clarin
+NOTICIA14|Horóscopo Piscis de hoy, 02 de enero de 2027: las predicciones para la salud, el amor y el d...
+DETALLE14|Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.
+FUENTE14|Clarin
+NOTICIA15|Horóscopo Acuario de hoy, 02 de enero de 2027: las predicciones para la salud, el amor y el ...
+DETALLE15|Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.
+FUENTE15|Clarin
+NOTICIA16|Horóscopo Capricornio de hoy, 02 de enero de 2027: las predicciones para la salud, el amor y...
+DETALLE16|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.
+FUENTE16|Clarin
+NOTICIA17|Horóscopo Sagitario de hoy, 02 de enero de 2027: las predicciones para la salud, el amor y e...
+DETALLE17|Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.
 FUENTE17|Clarin
-NOTICIA18|Israel cerró su espacio aéreo y suspendió todos los vuelos ante la posible contraofensiva de...
-DETALLE18|Las Fuerzas de Defensa de Israel informaron que se activaron las sirenas de alerta en todo el país tras la ofensiva conjunta con Estados Unidos contra territorio iraní
-FUENTE18|La Nacion
-NOTICIA19|Estados Unidos atacó Cuba, EN VIVO: La Habana reconoció que fabricaba drones “defensivos” en...
-DETALLE19|El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos
-FUENTE19|La Nacion
-NOTICIA20|Israel informó que los ataques buscan frenar el programa nuclear y de armas no convencionale...
-DETALLE20|La unidad del portavoz israelí informó que también fueron blanco comandantes y emplazamientos de lanzamiento de misiles durante la acción conjunta con Estados Unidos, iniciada por instrucciones del liderazgo político
-FUENTE20|Infobae Mundo
+NOTICIA18|Horóscopo Escorpio de hoy, 02 de enero de 2027: las predicciones para la salud, el amor y el...
+DETALLE18|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.
+FUENTE18|Clarin
+NOTICIA19|Horóscopo Libra de hoy, 02 de enero de 2027: las predicciones para la salud, el amor y el di...
+DETALLE19|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de septiembre y el 23 de octubre en este día de la semana.
+FUENTE19|Clarin
+NOTICIA20|Horóscopo Virgo de hoy, 02 de enero de 2027: las predicciones para la salud, el amor y el di...
+DETALLE20|Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de agosto y el 23 de septiembre en este día de la semana.
+FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
