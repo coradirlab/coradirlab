@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.7 C - Despejado - Viento 12.1 km/h NE
-ACTUALIZADO|2027-01-02 04:01:12
+CLIMA|15.5 C - Mayormente despejado - Viento 9.8 km/h NE
+ACTUALIZADO|2027-01-02 04:31:47
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán
-DETALLE1|Se registraron explosiones en varias ciudades, incluida la capital; Trump confirmó que para el ataque se usaron aviones, misiles y drones; Teherán respondió lanzando misiles
-FUENTE1|La Nacion
-NOTICIA2|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
-DETALLE2|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
-FUENTE2|La Nacion
-NOTICIA3|EN VIVO: Trump afirmó que los ataques de EEUU tuvieron como objetivo una reunión del líder s...
-DETALLE3|El mandatario sostuvo que Washington podría conocer el resultado del bombardeo “quizás en 24 a 48 horas” o “cuando aparezcan los cuerpos”. Además, descartó reanudar las negociaciones con Teherán y aseguró que la ofensiva continuará “el tiempo que haga falta”
-FUENTE3|Infobae Mundo
-NOTICIA4|Un bosque como regalo de Reyes: una idea diferente que deja huella y sigue creciendo
-DETALLE4|¿Y si este año los Reyes Magos regalaran un bosque? Banco de Bosques permite convertir una donación en una forma de proteger los bosques nativos argentinos
+NOTICIA1|EN VIVO: Trump afirmó que los ataques de EEUU tuvieron como objetivo una reunión del líder s...
+DETALLE1|El mandatario sostuvo que Washington podría conocer el resultado del bombardeo “quizás en 24 a 48 horas” o “cuando aparezcan los cuerpos”. Además, descartó reanudar las negociaciones con Teherán y aseguró que la ofensiva continuará “el tiempo que haga falta”
+FUENTE1|Infobae Mundo
+NOTICIA2|Trump ofrecerá una conferencia de prensa en Mar-a-Lago junto a los jefes militares de EEUU p...
+DETALLE2|“Hablarán y documentarán el ataque hasta ahora muy exitoso contra el principal Estado patrocinador del terrorismo en el mundo, la República Islámica iraní”, escribió el presidente estadounidense en su red social Truth Social
+FUENTE2|Infobae Mundo
+NOTICIA3|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán
+DETALLE3|Se registraron explosiones en varias ciudades, incluida la capital; Trump confirmó que para el ataque se usaron aviones, misiles y drones; Teherán respondió lanzando misiles
+FUENTE3|La Nacion
+NOTICIA4|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
+DETALLE4|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
 FUENTE4|La Nacion
-NOTICIA5|Daniel López Rosetti explicó por qué moverse es fundamental para la salud del cuerpo y la mente
-DETALLE5|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
-FUENTE5|La Nacion
-NOTICIA6|Amor sobre ruedas: Descubrimos a Adolfo Cambiaso y María Vázquez durante un paseo por José I...
-DETALLE6|Además, todas las fotos de Ámbar de Bendictis, Charo Calamaro y Wanda Nara en sus primeros días en Punta del Este
-FUENTE6|La Nacion
-NOTICIA7|Casas abiertas al jardín: cinco proyectos con quincho y galerías para disfrutar de la natura...
-DETALLE7|Desde una vivienda en Luján que se organiza alrededor de tres pérgolas hasta una casa familiar que recuperó su galería para disfrutar de un parque añoso, cada propuesta acerca el verde a la vida cotidiana
-FUENTE7|La Nacion
-NOTICIA8|Tendencia 2027: las 10 plantas para encontrar el color Pantone del año en el jardín
-DETALLE8|Inspirado en el color del año PANTONE 14-4812 Aqua Splash, un recorrido botánico por diez especies de flores y follajes fríos que transforman canteros, pergolados y borduras en refugios de paz y frescura
-FUENTE8|La Nacion
-NOTICIA9|Emprendedor: la fórmula para ser un campeón de los quesos en el mundo
-DETALLE9|Miguel Ángel Nucete siguió el espíritu emprendedor de su padre, fundador de Nucete en 1947, pero eligió otro camino y en 2001 abrió una fábrica de estos lácteos en Vedia; los premios que ya ganó
+NOTICIA5|Fuego en el lago Huechulafquen: sospechan que se desató por un festejo de Año Nuevo con piro...
+DETALLE5|Ocurrió durante las primeras horas del 2027, dentro del Parque Nacional Lanín, en Neuquén. Fuentes oficiales confirmaron que el fuego se habría originado "por la acción humana".
+FUENTE5|Clarin
+NOTICIA6|Eva Amaral, compositora española de 54 años, recuerda: "De niña gané un concurso de dibujo y...
+DETALLE6|La cantante recordó en una entrevista una experiencia artística y su curioso desenlace.Junto a Juan Aguirre prepara dos presentaciones para cerrar el recorrido de su último trabajo discográfico.
+FUENTE6|Clarin
+NOTICIA7|Sin elecciones PASO se anotan todos
+DETALLE7|Sin las primarias desaparecen las restricciones a competir que había creado la ley de 2010 sancionada por iniciativa de Néstor Kirchner con un solo objetivo: fortalecer los partidos impidiendo que los perdedores de una interna buscasen un repechaje integrando otras agrupaciones o partidos.
+FUENTE7|Clarin
+NOTICIA8|Viajó a Indonesia para jugar al básquet, pasó 19 meses en prisión y finalmente pudo volver a...
+DETALLE8|Pasó 19 meses en una cárcel de Indonesia y regresó a Estados Unidos para reencontrarse con su madre.
+FUENTE8|Clarin
+NOTICIA9|Un bosque como regalo de Reyes: una idea diferente que deja huella y sigue creciendo
+DETALLE9|¿Y si este año los Reyes Magos regalaran un bosque? Banco de Bosques permite convertir una donación en una forma de proteger los bosques nativos argentinos
 FUENTE9|La Nacion
-NOTICIA10|El régimen de Irán ratificó su respaldo a la dictadura cubana tras el operativo de Estados U...
-DETALLE10|La cancillería felicitó este viernes a las autoridades y a la población de la isla por el Día de la Liberación y denunció la presión económica ejercida por Washington contra el país caribeño
-FUENTE10|Infobae Mundo
-NOTICIA11|Así es MOAB, la poderosa arma que lanzó Estados Unidos este sábado contra Irán: "la madre de...
-DETALLE11|Trump confirmó que lanzaron el proyectil durante la ofensiva. Desde la guerra contra Afganistán que Estados Unidos no la utilizaba. Es considerada el arma no nuclear más poderosa de Estados Unidos. Pesa casi 10.000 kilos.
-FUENTE11|Clarin
-NOTICIA12|El canciller del régimen iraní aseguró que Teherán responderá “con todas sus fuerzas” a los ...
-DETALLE12|“Confiamos en que la línea de acción iniciada por el enemigo no dará resultado”, escribió Abbas Araghchi en redes sociales. Por su parte, el presidente del Parlamento iraní, Mohammad Bagher Ghalibaf, amenazó con asestar “golpes devastadores” contra sus enemigos
-FUENTE12|Infobae Mundo
-NOTICIA13|Frederike Petzschner, neurocientífica de la Universidad de Brown, sobre el vínculo entre el ...
-DETALLE13|Las señales que el corazón y los pulmones envían al cerebro pueden ayudar a comprender cómo se generan las emociones y por qué las personas experimentan la ansiedad de distintas maneras.
-FUENTE13|Clarin
-NOTICIA14|Josh Allen, quarterback de los Buffalo Bills, sobre la presión de rendir en la NFL: "No he j...
-DETALLE14|El quarterback reconoció que atravesaba un período de rendimiento irregular, aunque su equipo continuaba ganando. Sus palabras reflejan la presión que enfrentan las grandes figuras del deporte profesional.
-FUENTE14|Clarin
-NOTICIA15|Hay alerta naranja y amarilla por tormentas y vientos para este sábado 2 de enero: las provi...
-DETALLE15|El Servicio Meteorológico advirtió por condiciones adversas en distintas regiones; en la Ciudad, la máxima será de 30°C
+NOTICIA10|Napoleón Bonaparte, estadista y emperador de Francia: "Tan tranquilas son las personas honra...
+DETALLE10|La reflexión atribuida a este líder célebre y controvertido.La importancia de concretar la acción, más allá de los principios.
+FUENTE10|Clarin
+NOTICIA11|Casas abiertas al jardín: cinco proyectos con quincho y galerías para disfrutar de la natura...
+DETALLE11|Desde una vivienda en Luján que se organiza alrededor de tres pérgolas hasta una casa familiar que recuperó su galería para disfrutar de un parque añoso, cada propuesta acerca el verde a la vida cotidiana
+FUENTE11|La Nacion
+NOTICIA12|Daniel López Rosetti explicó por qué moverse es fundamental para la salud del cuerpo y la mente
+DETALLE12|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
+FUENTE12|La Nacion
+NOTICIA13|Amor sobre ruedas: Descubrimos a Adolfo Cambiaso y María Vázquez durante un paseo por José I...
+DETALLE13|Además, todas las fotos de Ámbar de Bendictis, Charo Calamaro y Wanda Nara en sus primeros días en Punta del Este
+FUENTE13|La Nacion
+NOTICIA14|Tendencia 2027: las 10 plantas para encontrar el color Pantone del año en el jardín
+DETALLE14|Inspirado en el color del año PANTONE 14-4812 Aqua Splash, un recorrido botánico por diez especies de flores y follajes fríos que transforman canteros, pergolados y borduras en refugios de paz y frescura
+FUENTE14|La Nacion
+NOTICIA15|Emprendedor: la fórmula para ser un campeón de los quesos en el mundo
+DETALLE15|Miguel Ángel Nucete siguió el espíritu emprendedor de su padre, fundador de Nucete en 1947, pero eligió otro camino y en 2001 abrió una fábrica de estos lácteos en Vedia; los premios que ya ganó
 FUENTE15|La Nacion
-NOTICIA16|Rosa Gallardo, 41 años, explica qué encontró en un pueblo de Málaga para dejar atrás la ciud...
-DETALLE16|La decisión respondió al deseo de llevar una vida más tranquila, con gastos más moderados respecto a una gran ciudad.En su nuevo lugar, encontró el espacio para desarrollar su pasión por la fotografía.
-FUENTE16|Clarin
-NOTICIA17|El momento en el que se activaron las sirenas en Tel Aviv por una respuesta de Irán
-DETALLE17|Las cámaras de televisión estadounidenses captaron el momento en que los misiles iraníes ingresaron al espacio aéreo de Israel; el comunicado del régimen sobre su contraofensiva
-FUENTE17|La Nacion
-NOTICIA18|Gabriel Rolón y una reflexión sobre el deseo: cómo nos afecta querer lo que no tenemos
-DETALLE18|En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales
-FUENTE18|La Nacion
-NOTICIA19|El ataque de EE.UU. tuvo como objetivo a Mojtaba Khamenei, el misterioso líder supremo de Ir...
-DETALLE19|La ofensiva que lanzaron EE.UU. e Israel apuntó a un edificio en el que estaban Khamenei estaba reunido con autoridades de las Guardias Revolucionarias. En febrero, el inicio de la operación Epic Fury había matado a su padre y había sembrado dudas sobre la salud del nuevo líder supremo.
+NOTICIA16|El régimen de Irán ratificó su respaldo a la dictadura cubana tras el operativo de Estados U...
+DETALLE16|La cancillería felicitó este viernes a las autoridades y a la población de la isla por el Día de la Liberación y denunció la presión económica ejercida por Washington contra el país caribeño
+FUENTE16|Infobae Mundo
+NOTICIA17|Así es MOAB, la poderosa arma que lanzó Estados Unidos este sábado contra Irán: "la madre de...
+DETALLE17|Trump confirmó que lanzaron el proyectil durante la ofensiva. Desde la guerra contra Afganistán que Estados Unidos no la utilizaba. Es considerada el arma no nuclear más poderosa de Estados Unidos. Pesa casi 10.000 kilos.
+FUENTE17|Clarin
+NOTICIA18|El canciller del régimen iraní aseguró que Teherán responderá “con todas sus fuerzas” a los ...
+DETALLE18|“Confiamos en que la línea de acción iniciada por el enemigo no dará resultado”, escribió Abbas Araghchi en redes sociales. Por su parte, el presidente del Parlamento iraní, Mohammad Bagher Ghalibaf, amenazó con asestar “golpes devastadores” contra sus enemigos
+FUENTE18|Infobae Mundo
+NOTICIA19|Frederike Petzschner, neurocientífica de la Universidad de Brown, sobre el vínculo entre el ...
+DETALLE19|Las señales que el corazón y los pulmones envían al cerebro pueden ayudar a comprender cómo se generan las emociones y por qué las personas experimentan la ansiedad de distintas maneras.
 FUENTE19|Clarin
-NOTICIA20|Laurie Santos, psicóloga de Yale, advierte sobre la sobreprotección de los hijos universitar...
-DETALLE20|La profesora de Yale observó cómo algunos padres continúan interviniendo en la vida cotidiana de sus hijos incluso cuando ya comenzaron la universidad. Su reflexión apunta a los límites entre acompañar y resolverles todos.
+NOTICIA20|Josh Allen, quarterback de los Buffalo Bills, sobre la presión de rendir en la NFL: "No he j...
+DETALLE20|El quarterback reconoció que atravesaba un período de rendimiento irregular, aunque su equipo continuaba ganando. Sus palabras reflejan la presión que enfrentan las grandes figuras del deporte profesional.
 FUENTE20|Clarin
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
