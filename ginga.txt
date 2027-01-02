@@ -1,6 +1,6 @@
 CANAL|CoradirLab TV
-CLIMA|16 C - Mayormente despejado - Viento 11.3 km/h NE
-ACTUALIZADO|2027-01-02 03:28:25
+CLIMA|15.7 C - Despejado - Viento 12.1 km/h NE
+ACTUALIZADO|2027-01-02 04:01:12
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
 NOTICIA1|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán
@@ -9,12 +9,12 @@ FUENTE1|La Nacion
 NOTICIA2|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
 DETALLE2|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
 FUENTE2|La Nacion
-NOTICIA3|Un bosque como regalo de Reyes: una idea diferente que deja huella y sigue creciendo
-DETALLE3|¿Y si este año los Reyes Magos regalaran un bosque? Banco de Bosques permite convertir una donación en una forma de proteger los bosques nativos argentinos
-FUENTE3|La Nacion
-NOTICIA4|EN VIVO: Trump afirmó que los ataques de EEUU tuvieron como objetivo una reunión del líder s...
-DETALLE4|El mandatario sostuvo que Washington podría conocer el resultado del bombardeo “quizás en 24 a 48 horas” o “cuando aparezcan los cuerpos”. Además, descartó reanudar las negociaciones con Teherán y aseguró que la ofensiva continuará “el tiempo que haga falta”
-FUENTE4|Infobae Mundo
+NOTICIA3|EN VIVO: Trump afirmó que los ataques de EEUU tuvieron como objetivo una reunión del líder s...
+DETALLE3|El mandatario sostuvo que Washington podría conocer el resultado del bombardeo “quizás en 24 a 48 horas” o “cuando aparezcan los cuerpos”. Además, descartó reanudar las negociaciones con Teherán y aseguró que la ofensiva continuará “el tiempo que haga falta”
+FUENTE3|Infobae Mundo
+NOTICIA4|Un bosque como regalo de Reyes: una idea diferente que deja huella y sigue creciendo
+DETALLE4|¿Y si este año los Reyes Magos regalaran un bosque? Banco de Bosques permite convertir una donación en una forma de proteger los bosques nativos argentinos
+FUENTE4|La Nacion
 NOTICIA5|Daniel López Rosetti explicó por qué moverse es fundamental para la salud del cuerpo y la mente
 DETALLE5|El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza
 FUENTE5|La Nacion
