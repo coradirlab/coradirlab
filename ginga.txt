@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.2 C - Llovizna - Viento 14.2 km/h S
-ACTUALIZADO|2027-01-02 12:08:36
+CLIMA|17.9 C - Mayormente despejado - Viento 12.5 km/h S
+ACTUALIZADO|2027-01-02 12:39:49
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Murió el actor Raúl Cimas a los 50 años
-DETALLE1|El humorista español, reconocido por sus trabajos en Poquita fe y La hora chanante, falleció este sábado 2 de enero
-FUENTE1|La Nacion
-NOTICIA2|Agustín, el hijo de Maru Botana que gana protagonismo en redes y acompaña a la pastelera en ...
-DETALLE2|El primogénito de la jurado de MasterChef Celebrity tiene 27 años, es licenciado en Administración y la rompe en la cocina como asistente de su mamá
+NOTICIA1|Guerra en Medio Oriente EN VIVO El régimen de Irán aseguró que el ayatollah Mojtaba Khamenei...
+DETALLE1|El comandante del Cuerpo de la Guardia Revolucionaria Islámica, Ahmad Vahidi, desmintió los rumores de fallecimiento. Sin embargo, en Jerusalén indicaron que siguen trabajando para conocer el resultado del operativo
+FUENTE1|Infobae Mundo
+NOTICIA2|Cómo es y qué poder destructivo tiene “la madre de todas las bombas”, el arma que Estados Un...
+DETALLE2|La Fuerza Aérea estadounidense utilizó una GBU-43/B Massive Ordnance Air Blast (MOAB), que fue lanzada desde un avión de transporte militar C-130
 FUENTE2|La Nacion
-NOTICIA3|José, 104 años: “Mi plato favorito son los huevos fritos con pisto y como mucha fruta y dulc...
-DETALLE3|El madrileño está próximo a cumplir 105 años y se animó a revelar los hábitos que lo mantienen saludable y con la mente activa
-FUENTE3|La Nacion
-NOTICIA4|Guerra en Medio Oriente EN VIVO El régimen de Irán aseguró que el ayatollah Mojtaba Khamenei...
-DETALLE4|El comandante del Cuerpo de la Guardia Revolucionaria Islámica, Ahmad Vahidi, desmintió los rumores de fallecimiento. Sin embargo, en Jerusalén indicaron que siguen trabajando para conocer el resultado del operativo
-FUENTE4|Infobae Mundo
-NOTICIA5|Trump destacó el ataque contra Irán y aseguró que el régimen “perdió fuerza”
-DETALLE5|El presidente de Estados Unidos dijo que la operación fue un “éxito” y que la República Islámica resultó “considerablemente dañada”
+NOTICIA3|Donald Trump afirmó que los ataques contra Irán eclipsaron a los del año pasado y señaló: “N...
+DETALLE3|El presidente de Estados Unidos brindó un primer balance de los operativos realizados junto a Israel. “Los iraníes esperan que nosotros nos marchemos pero no nos vamos a marchar”, anunció
+FUENTE3|Infobae Mundo
+NOTICIA4|Murió el actor Raúl Cimas a los 50 años
+DETALLE4|El humorista español, reconocido por sus trabajos en Poquita fe y La hora chanante, falleció este sábado 2 de enero
+FUENTE4|La Nacion
+NOTICIA5|Julián Alvarez empezó 2027 a puro grito en Atlético de Madrid: gol y dedicatoria para Amadeo...
+DETALLE5|El delantero argentino dejó atrás un olvidable 2026 e inició con todo el año; anotó en el triunfo de Atlético de Madrid y tuvo un gesto especial para su hijo; Giuliano Simeone aportó el tanto de la victoria
 FUENTE5|La Nacion
-NOTICIA6|Donald Trump afirmó que los ataques contra Irán eclipsaron a los del año pasado y señaló: “N...
-DETALLE6|El presidente de Estados Unidos brinda un primer balance de los operativos realizados junto a Israel
-FUENTE6|Infobae Mundo
-NOTICIA7|Quiénes eran los altos funcionarios de Irán que murieron en los ataques de Estados Unidos
-DETALLE7|Los exnegociadores nucleares Ali Bagheri Kani y Saeed Jalili, cercanos a Khamenei, fueron confirmados muertos por el régimen; persisten las dudas sobre el destino de líder supremo
+NOTICIA6|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
+DETALLE6|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
+FUENTE6|La Nacion
+NOTICIA7|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán: la respuesta del régimen
+DETALLE7|Luego de las explosiones que se reportaron en varias ciudades, Teherán reaccionó y lanzó misiles; dudas sobre los paraderos de los líderes del régimen
 FUENTE7|La Nacion
-NOTICIA8|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
-DETALLE8|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
+NOTICIA8|Eustaquio Pérez, 105 años: “Me levanto a las cuatro de la mañana, desayuno café negro y cami...
+DETALLE8|Lejos de abandonar sus tareas cotidianas, el centenario continúa dedicado al cuidado de sus animales; cómo transcurren sus jornadas
 FUENTE8|La Nacion
-NOTICIA9|Ricky Martin posó con sus cuatro hijos y dejó a sus seguidores sin palabras
-DETALLE9|El cantante recibió el 2027 en Puerto Rico y subió a Instagram una postal familiar con sus mellizos Matteo y Valentino y los pequeños Lucía y Renn que causó furor
+NOTICIA9|Trump aseguró que los ataques continuarán “hasta la destrucción de la maquinaria de guerra d...
+DETALLE9|El presidente de Estados Unidos dijo que la operación fue un “éxito” y que la República Islámica resultó “considerablemente dañada”
 FUENTE9|La Nacion
-NOTICIA10|Los días de Benjamín Vicuña en Chile con sus hijos y su novia: juegos en la playa, tiempo de...
-DETALLE10|El actor recibió el Año Nuevo en su país natal con Bautista, Benicio, Magnolia y Amancio y su pareja Anita Espasandin y mostró las mejores postales de su estadía
-FUENTE10|La Nacion
-NOTICIA11|Misiles iraníes mataron a 12 civiles en Riad mientras Teherán amplía sus represalias a seis ...
-DETALLE11|La caída de metralla de dos proyectiles interceptados sobre la capital saudí dejó además 13 heridos y daños en instalaciones civiles, en el peor ataque en suelo árabe desde que la guerra volvió a escalar esta madrugada
-FUENTE11|Infobae Mundo
-NOTICIA12|Murió la poeta uruguaya Circe Maia
-DETALLE12|Muy premiada en Iberoamérica por su obra dedicada a lo cotidiano, fue una de las referentes del género más importante de su país
+NOTICIA10|Un alto oficial de la Fuerza Aérea israelí advirtió que la campaña contra Irán podría prolon...
+DETALLE10|El general de brigada describió los objetivos militares de la campaña “Alianza Verdadera” e insistió en la coordinación con Estados Unidos para enfrentar los lanzamientos contra territorio israelí
+FUENTE10|Infobae Mundo
+NOTICIA11|Agustín, el hijo de Maru Botana que gana protagonismo en redes y acompaña a la pastelera en ...
+DETALLE11|El primogénito de la jurado de MasterChef Celebrity tiene 27 años, es licenciado en Administración y la rompe en la cocina como asistente de su mamá
+FUENTE11|La Nacion
+NOTICIA12|José, 104 años: “Mi plato favorito son los huevos fritos con pisto y como mucha fruta y dulc...
+DETALLE12|El madrileño está próximo a cumplir 105 años y se animó a revelar los hábitos que lo mantienen saludable y con la mente activa
 FUENTE12|La Nacion
-NOTICIA13|Se paraliza el tráfico aéreo en Medio Oriente tras el ataque a Irán: vuelos cancelados y rut...
-DETALLE13|Las rutas que atraviesan Irak, Israel, Jordania, el Líbano y Siria también se ven afectadas; aerolíneas como Emirates, Qatar y Air France también comunicaron medidas de seguridad
+NOTICIA13|Quiénes eran los altos funcionarios de Irán que murieron en los ataques de Estados Unidos
+DETALLE13|Los exnegociadores nucleares Ali Bagheri Kani y Saeed Jalili, cercanos a Khamenei, fueron confirmados muertos por el régimen; persisten las dudas sobre el destino de líder supremo
 FUENTE13|La Nacion
-NOTICIA14|Francia lidera el ranking de los países más pesimistas en el balance de 2026
-DETALLE14|Según Ipsos, un 95% consideró que fue un mal año para su nación. Rumania (88%) y Chile (84%) ocuparon las siguientes posiciones
-FUENTE14|Infobae Mundo
-NOTICIA15|Joyce Carol Oates se disculpó con el actor Seth Rogen tras considerarlo “poco atractivo” en ...
-DETALLE15|Sandy Rogen, la madre del actor, le respondió a la escritora y se desató una suerte de comedia en X que terminó con final feliz
+NOTICIA14|Ricky Martin posó con sus cuatro hijos y dejó a sus seguidores sin palabras
+DETALLE14|El cantante recibió el 2027 en Puerto Rico y subió a Instagram una postal familiar con sus mellizos Matteo y Valentino y los pequeños Lucía y Renn que causó furor
+FUENTE14|La Nacion
+NOTICIA15|Los días de Benjamín Vicuña en Chile con sus hijos y su novia: juegos en la playa, tiempo de...
+DETALLE15|El actor recibió el Año Nuevo en su país natal con Bautista, Benicio, Magnolia y Amancio y su pareja Anita Espasandin y mostró las mejores postales de su estadía
 FUENTE15|La Nacion
-NOTICIA16|Para qué sirve envolver los billetes en papel aluminio y por qué recomiendan hacerlo
-DETALLE16|Este material puede actuar como una barrera frente al polvo y la luz; qué precauciones tomar para evitar el deterioro del dinero
-FUENTE16|La Nacion
-NOTICIA17|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán: la respuesta del régimen
-DETALLE17|Luego de las explosiones que se reportaron en varias ciudades, Teherán reaccionó y lanzó misiles; dudas sobre los paraderos de los líderes del régimen
+NOTICIA16|Misiles iraníes mataron a 12 civiles en Riad mientras Teherán amplía sus represalias a seis ...
+DETALLE16|La caída de metralla de dos proyectiles interceptados sobre la capital saudí dejó además 13 heridos y daños en instalaciones civiles, en el peor ataque en suelo árabe desde que la guerra volvió a escalar esta madrugada
+FUENTE16|Infobae Mundo
+NOTICIA17|Murió la poeta uruguaya Circe Maia
+DETALLE17|Muy premiada en Iberoamérica por su obra dedicada a lo cotidiano, fue una de las referentes del género más importante de su país
 FUENTE17|La Nacion
-NOTICIA18|Dra. Polo de Caso Cerrado: “Soy latina y tengo miedo de vivir en EE.UU.”
-DETALLE18|La Dra. Polo, conductora de “Caso Cerrado”, confesó que tiene miedo de vivir en EE.UU. y explicó qué situaciones del país le generan preocupación
+NOTICIA18|Se paraliza el tráfico aéreo en Medio Oriente tras el ataque a Irán: vuelos cancelados y rut...
+DETALLE18|Las rutas que atraviesan Irak, Israel, Jordania, el Líbano y Siria también se ven afectadas; aerolíneas como Emirates, Qatar y Air France también comunicaron medidas de seguridad
 FUENTE18|La Nacion
-NOTICIA19|Ataques masivos y un final incierto
-DETALLE19|El presidente Trump volvió a llevar al país a la guerra contra Irán sin explicar cómo esta nueva ronda logrará lo que los bombardeos anteriores no lograron.
-FUENTE19|Clarin
-NOTICIA20|Fotos y videos: así fue el ataque de Estados Unidos e Israel a Irán
-DETALLE20|La operación fue lanzada el viernes por la tarde y tuvo como blanco varios puntos de la República Islámica, que respondió con una ola de misiles
+NOTICIA19|Francia lidera el ranking de los países más pesimistas en el balance de 2026
+DETALLE19|Según Ipsos, un 95% consideró que fue un mal año para su nación. Rumania (88%) y Chile (84%) ocuparon las siguientes posiciones
+FUENTE19|Infobae Mundo
+NOTICIA20|Joyce Carol Oates se disculpó con el actor Seth Rogen tras considerarlo “poco atractivo” en ...
+DETALLE20|Sandy Rogen, la madre del actor, le respondió a la escritora y se desató una suerte de comedia en X que terminó con final feliz
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
