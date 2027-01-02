@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|17.5 C - Mayormente despejado - Viento 12.3 km/h NE
-ACTUALIZADO|2027-01-02 00:32:06
+CLIMA|17.3 C - Despejado - Viento 10.7 km/h NE
+ACTUALIZADO|2027-01-02 01:01:09
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Estados Unidos e Israel lanzaron nuevos ataques contra Irán
-DETALLE1|La ofensiva se produce después de que Donald Trump se reuniera el viernes con su equipo de seguridad nacional y menos de 48 horas antes de que tome posesión el nuevo Congreso, controlado por los demócratas
-FUENTE1|Infobae Mundo
-NOTICIA2|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán
-DETALLE2|Se registraron explosiones en varias ciudades, incluida la capital; Trump confirmó que para el ataque se usaron aviones, misiles y drones; Teherán respondió lanzando misiles a Tel Aviv
+NOTICIA1|Elecciones 2027: el calendario completo, el mapa de los gobernadores y cómo juega Milei en c...
+DETALLE1|De febrero a octubre, 22 provincias renuevan su gobernador; cuándo vota cada uno, quiénes compiten y qué está en juego antes de las presidenciales de octubre
+FUENTE1|La Nacion
+NOTICIA2|Alina Fernández, hija de Fidel Castro exiliada en Florida: “El gobierno cubano necesita ser ...
+DETALLE2|Alina Fernández, hija de Fidel Castro y exiliada en Florida, advirtió que el régimen cubano no dejará el poder voluntariamente y pidió no subestimarlo
 FUENTE2|La Nacion
 NOTICIA3|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
 DETALLE3|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
 FUENTE3|La Nacion
-NOTICIA4|Qué pasará con los programas que se van de Radio con vos
-DETALLE4|Después de la salida en bloque de los conductores de la 89.9 se abren negociaciones e interrogantes sobre el futuro radial de Ernesto Tenembaum, Reynaldo Sietecase y María O’Donnell
-FUENTE4|La Nacion
-NOTICIA5|Cómo es y qué poder destructivo tiene “la madre de todas las bombas”, el arma que Estados Un...
-DETALLE5|La Fuerza Aérea estadounidense utilizó una GBU-43/B Massive Ordnance Air Blast (MOAB), que fue lanzada desde un avión de transporte militar C-130
+NOTICIA4|Estados Unidos e Israel lanzaron nuevos ataques contra Irán
+DETALLE4|La ofensiva se produce después de que Donald Trump se reuniera el viernes con su equipo de seguridad nacional y menos de 48 horas antes de que tome posesión el nuevo Congreso, controlado por los demócratas
+FUENTE4|Infobae Mundo
+NOTICIA5|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán
+DETALLE5|Se registraron explosiones en varias ciudades, incluida la capital; Trump confirmó que para el ataque se usaron aviones, misiles y drones; Teherán respondió lanzando misiles a Tel Aviv
 FUENTE5|La Nacion
-NOTICIA6|La democracia, la IA y el big bang
-DETALLE6|Si no intervenimos inmediatamente y no pensamos un nuevo constitucionalismo digital que asuma los desafíos de nuestro tiempo, la inteligencia artificial superará a los seres humanos y seremos para ella lo que los simios fueron para nosotros
+NOTICIA6|Qué pasará con los programas que se van de Radio con vos
+DETALLE6|Después de la salida en bloque de los conductores de la 89.9 se abren negociaciones e interrogantes sobre el futuro radial de Ernesto Tenembaum, Reynaldo Sietecase y María O’Donnell
 FUENTE6|La Nacion
-NOTICIA7|Punta del Este: siete restaurantes y cafés para tener en el radar esta temporada
-DETALLE7|Entre aperturas y regresos, una guía para comer y beber bien en la temporada esteña, desde la Mansa hasta José Ignacio.
+NOTICIA7|Cómo es y qué poder destructivo tiene “la madre de todas las bombas”, el arma que Estados Un...
+DETALLE7|La Fuerza Aérea estadounidense utilizó una GBU-43/B Massive Ordnance Air Blast (MOAB), que fue lanzada desde un avión de transporte militar C-130
 FUENTE7|La Nacion
-NOTICIA8|El futuro de Cuba y su dictadura
-DETALLE8|Es inmoral defender la legitimidad de la soberanía cubana, sin considerar la ilegitimidad de sus gobernantes y su violación de los derechos humanos
+NOTICIA8|Punta del Este: siete restaurantes y cafés para tener en el radar esta temporada
+DETALLE8|Entre aperturas y regresos, una guía para comer y beber bien en la temporada esteña, desde la Mansa hasta José Ignacio.
 FUENTE8|La Nacion
-NOTICIA9|La política exterior de Milei: una alianza segura hoy, una factura incierta mañana
-DETALLE9|
+NOTICIA9|La democracia, la IA y el big bang
+DETALLE9|Si no intervenimos inmediatamente y no pensamos un nuevo constitucionalismo digital que asuma los desafíos de nuestro tiempo, la inteligencia artificial superará a los seres humanos y seremos para ella lo que los simios fueron para nosotros
 FUENTE9|La Nacion
-NOTICIA10|Cuba. ¿Puede haber liberación sin libertad?
-DETALLE10|La dictadura cubana debe terminar, pero no mediante la ley del más fuerte de Trump
+NOTICIA10|El futuro de Cuba y su dictadura
+DETALLE10|Es inmoral defender la legitimidad de la soberanía cubana, sin considerar la ilegitimidad de sus gobernantes y su violación de los derechos humanos
 FUENTE10|La Nacion
-NOTICIA11|Jordi Rodríguez Virgili: “Deslegitimar al que piensa diferente impide el diálogo”
-DETALLE11|Cuando se odia al otro o se piensa que no busca el bien común se mina la confianza en el sistema democrático, dice el experto español, autor del libro “Nosotros o ellos”
+NOTICIA11|La política exterior de Milei: una alianza segura hoy, una factura incierta mañana
+DETALLE11|
 FUENTE11|La Nacion
-NOTICIA12|FOBO: el miedo a volverse obsoleto
-DETALLE12|
+NOTICIA12|Cuba. ¿Puede haber liberación sin libertad?
+DETALLE12|La dictadura cubana debe terminar, pero no mediante la ley del más fuerte de Trump
 FUENTE12|La Nacion
-NOTICIA13|Infancia y discapacidad
-DETALLE13|
+NOTICIA13|Jordi Rodríguez Virgili: “Deslegitimar al que piensa diferente impide el diálogo”
+DETALLE13|Cuando se odia al otro o se piensa que no busca el bien común se mina la confianza en el sistema democrático, dice el experto español, autor del libro “Nosotros o ellos”
 FUENTE13|La Nacion
-NOTICIA14|La política exterior como algo más que una sucesión de gestos
-DETALLE14|El libro “Argentina y el mundo”, de Felipe de la Balze ofrece claves para reinsertar al país entre las naciones desarrolladas
+NOTICIA14|FOBO: el miedo a volverse obsoleto
+DETALLE14|
 FUENTE14|La Nacion
-NOTICIA15|Si hay alguien leyendo: feliz 2027 de elecciones presidenciales
-DETALLE15|
+NOTICIA15|La política exterior como algo más que una sucesión de gestos
+DETALLE15|El libro “Argentina y el mundo”, de Felipe de la Balze ofrece claves para reinsertar al país entre las naciones desarrolladas
 FUENTE15|La Nacion
-NOTICIA16|Cartas de lectores: Premisas, convivencia, Alberdi
+NOTICIA16|Infancia y discapacidad
 DETALLE16|
 FUENTE16|La Nacion
-NOTICIA17|Las cuatro pasiones de la Argentina
-DETALLE17|En el polo, el fútbol, la carne vacuna y el tango, los argentinos tienen sobrados motivos para justificar su fama de inmodestos
+NOTICIA17|Cartas de lectores: Premisas, convivencia, Alberdi
+DETALLE17|
 FUENTE17|La Nacion
-NOTICIA18|Convirtió el lavadero de su casa en un aula para 64 alumnos de contextos vulnerables: “Los c...
+NOTICIA18|Si hay alguien leyendo: feliz 2027 de elecciones presidenciales
 DETALLE18|
 FUENTE18|La Nacion
-NOTICIA19|"Fue aterrador": un bebé de menos de tres meses quedó inconsciente y la reacción de su padre...
-DETALLE19|El pequeño Cooper tenía menos de tres meses cuando dejó de respirar.Su padre comenzó a realizar maniobras de reanimación mientras esperaba la llegada de los equipos de emergencia.
-FUENTE19|Clarin
-NOTICIA20|“Uno de los principales problemas es no escucharse como padres, y no mirar al chico que tene...
-DETALLE20|Pediatra, divulgadora y madre de dos niñas, Jimena Le Bellot se volvió un fenómeno en redes sociales al compartir anécdotas de su propia vida en familia y herramientas “reales” para la crianza
+NOTICIA19|Las cuatro pasiones de la Argentina
+DETALLE19|En el polo, el fútbol, la carne vacuna y el tango, los argentinos tienen sobrados motivos para justificar su fama de inmodestos
+FUENTE19|La Nacion
+NOTICIA20|Convirtió el lavadero de su casa en un aula para 64 alumnos de contextos vulnerables: “Los c...
+DETALLE20|
 FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
