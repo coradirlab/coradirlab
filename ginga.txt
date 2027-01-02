@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|15.9 C - Llovizna - Viento 17.3 km/h S
-ACTUALIZADO|2027-01-02 08:17:46
+CLIMA|16.3 C - Llovizna - Viento 14.8 km/h S
+ACTUALIZADO|2027-01-02 08:51:45
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Pinamar anticipa una temporada récord y busca consolidarse como una ciudad para todo el año
-DETALLE1|El intendente Juan Ibarguren habló sobre la expectativa de cara a la primera quincena de enero; el crecimiento de la localidad costera y los desafíos a enfrentar
-FUENTE1|La Nacion
-NOTICIA2|Tras separarse de Franco Colapinto, aseguran que Maia Reficco habría iniciado un romance con...
-DETALLE2|La actriz habría estado muy cerca de un tenista argentino durante los festejos de Año Nuevo; en octubre confirmó el final de su relación con el piloto de Alpine
+NOTICIA1|Guerra en Medio Oriente EN VIVO El Ejército de Israel informó que está atacando la central n...
+DETALLE1|Las Fuerzas de Defensa indicaron que llevan adelante un operativo “a gran escala” contra la mayor instalación de enriquecimiento de uranio iraní
+FUENTE1|Infobae Mundo
+NOTICIA2|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán: la respuesta del régimen
+DETALLE2|Se registraron explosiones en varias ciudades, incluida la capital; Trump confirmó que para el ataque se usaron aviones, misiles y drones; Teherán reaccionó y lanzó misiles
 FUENTE2|La Nacion
-NOTICIA3|Guerra en Medio Oriente EN VIVO Israel confirmó que Mojtaba Khamenei fue el objetivo del ata...
-DETALLE3|El portavoz del ejército, Effie Defrin, indicó que sus acciones representaban una amenaza existencial. “Estamos siguiendo los resultados del ataque y comunicaremos cualquier nueva información”, añadió
-FUENTE3|Infobae Mundo
+NOTICIA3|Nicki Nicole confirmó su romance con un joven trapero y compartió las primeras fotos juntos
+DETALLE3|Tras varias semanas de rumores, la artista decidió hacer público su noviazgo; las imágenes que compartió en Instagram
+FUENTE3|La Nacion
 NOTICIA4|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
 DETALLE4|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
 FUENTE4|La Nacion
-NOTICIA5|Efemérides del 2 de enero: ¿qué pasó un día como hoy?
-DETALLE5|Las efemérides de este sábado incluyen el cumpleaños de Maxi Rodríguez, entre otros eventos y aniversarios asociados a la fecha
+NOTICIA5|Tras separarse de Franco Colapinto, aseguran que Maia Reficco habría iniciado un romance con...
+DETALLE5|La actriz habría estado muy cerca de un tenista argentino durante los festejos de Año Nuevo; en octubre confirmó el final de su relación con el piloto de Alpine
 FUENTE5|La Nacion
-NOTICIA6|Súper Niño: hasta mayo habrá tormentas severas, calores extremos e inundaciones
-DETALLE6|Según un informe de la Bolsa de Cereales de Buenos Aires, el fenómeno mantendrá una elevada intensidad durante el verano y el inicio del otoño, con lluvias por encima de la media en el nordeste y el noroeste
+NOTICIA6|Pinamar anticipa una temporada récord y busca consolidarse como una ciudad para todo el año
+DETALLE6|El intendente Juan Ibarguren habló sobre la expectativa de cara a la primera quincena de enero; el crecimiento de la localidad costera y los desafíos a enfrentar
 FUENTE6|La Nacion
-NOTICIA7|Quién es Mojtaba Khamenei, el líder supremo iraní que aseguran que fue blanco de uno de los ...
-DETALLE7|Asumió al mando en marzo de 2026 tras el asesinato de su padre, el ayatollah Alí Khamenei; estaba junto con el jefe del Cuerpo de la Guardia Revolucionaria Islámica en un búnker en Mashhad que fue alcanzado
+NOTICIA7|Efemérides del 2 de enero: ¿qué pasó un día como hoy?
+DETALLE7|Las efemérides de este sábado incluyen el cumpleaños de Maxi Rodríguez, entre otros eventos y aniversarios asociados a la fecha
 FUENTE7|La Nacion
-NOTICIA8|Euro hoy en Venezuela: precio y cotización de la divisa este sábado 2 de enero de 2027
-DETALLE8|Mirá la cotización del euro en Venezuela, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
-FUENTE8|Clarin
-NOTICIA9|Euro hoy en Uruguay: precio y cotización de la divisa este sábado 2 de enero de 2027
-DETALLE9|Mirá la cotización del euro en Uruguay, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
-FUENTE9|Clarin
-NOTICIA10|Euro hoy en Paraguay: precio y cotización de la divisa este sábado 2 de enero de 2027
-DETALLE10|Mirá la cotización del euro en Paraguay, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+NOTICIA8|Súper Niño: hasta mayo habrá tormentas severas, calores extremos e inundaciones
+DETALLE8|Según un informe de la Bolsa de Cereales de Buenos Aires, el fenómeno mantendrá una elevada intensidad durante el verano y el inicio del otoño, con lluvias por encima de la media en el nordeste y el noroeste
+FUENTE8|La Nacion
+NOTICIA9|Quién es Mojtaba Khamenei, el líder supremo iraní que aseguran que fue blanco de uno de los ...
+DETALLE9|Asumió al mando en marzo de 2026 tras el asesinato de su padre, el ayatollah Alí Khamenei; estaba junto con el jefe del Cuerpo de la Guardia Revolucionaria Islámica en un búnker en Mashhad que fue alcanzado
+FUENTE9|La Nacion
+NOTICIA10|Euro hoy en Venezuela: precio y cotización de la divisa este sábado 2 de enero de 2027
+DETALLE10|Mirá la cotización del euro en Venezuela, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE10|Clarin
-NOTICIA11|Euro hoy en Panamá: precio y cotización de la divisa este sábado 2 de enero de 2027
-DETALLE11|Mirá la cotización del euro en Panamá, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+NOTICIA11|Euro hoy en Uruguay: precio y cotización de la divisa este sábado 2 de enero de 2027
+DETALLE11|Mirá la cotización del euro en Uruguay, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE11|Clarin
-NOTICIA12|Euro hoy en Perú: precio y cotización de la divisa este sábado 2 de enero de 2027
-DETALLE12|Mirá la cotización del euro en Perú, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+NOTICIA12|Euro hoy en Paraguay: precio y cotización de la divisa este sábado 2 de enero de 2027
+DETALLE12|Mirá la cotización del euro en Paraguay, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE12|Clarin
-NOTICIA13|Euro hoy en México: precio y cotización de la divisa este sábado 2 de enero de 2027
-DETALLE13|Mirá la cotización del euro en México, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+NOTICIA13|Euro hoy en Panamá: precio y cotización de la divisa este sábado 2 de enero de 2027
+DETALLE13|Mirá la cotización del euro en Panamá, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE13|Clarin
-NOTICIA14|Euro hoy en Nicaragua: precio y cotización de la divisa este sábado 2 de enero de 2027
-DETALLE14|Mirá la cotización del euro en Nicaragua, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+NOTICIA14|Euro hoy en Perú: precio y cotización de la divisa este sábado 2 de enero de 2027
+DETALLE14|Mirá la cotización del euro en Perú, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE14|Clarin
-NOTICIA15|Euro hoy en Honduras: precio y cotización de la divisa este sábado 2 de enero de 2027
-DETALLE15|Mirá la cotización del euro en Honduras, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+NOTICIA15|Euro hoy en México: precio y cotización de la divisa este sábado 2 de enero de 2027
+DETALLE15|Mirá la cotización del euro en México, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE15|Clarin
-NOTICIA16|Euro hoy en Guatemala: precio y cotización de la divisa este sábado 2 de enero de 2027
-DETALLE16|Mirá la cotización del euro en Guatemala, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+NOTICIA16|Euro hoy en Nicaragua: precio y cotización de la divisa este sábado 2 de enero de 2027
+DETALLE16|Mirá la cotización del euro en Nicaragua, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE16|Clarin
-NOTICIA17|Euro hoy en Costa Rica: precio y cotización de la divisa este sábado 2 de enero de 2027
-DETALLE17|Mirá la cotización del euro en Costa Rica, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+NOTICIA17|Euro hoy en Honduras: precio y cotización de la divisa este sábado 2 de enero de 2027
+DETALLE17|Mirá la cotización del euro en Honduras, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
 FUENTE17|Clarin
-NOTICIA18|Playa Chic, el nuevo balneario con aguas frescas y transparentes en el corazón serrano de Có...
-DETALLE18|Está en Almafuerte, a 100 km al sur de la capital provincial y ofrece diversas actividades recreativas y sunsets con músicos invitados
-FUENTE18|La Nacion
-NOTICIA19|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán
-DETALLE19|Se registraron explosiones en varias ciudades, incluida la capital; Trump confirmó que para el ataque se usaron aviones, misiles y drones; Teherán respondió lanzando misiles
-FUENTE19|La Nacion
-NOTICIA20|Estados Unidos e Israel abatieron a dos destacados dirigentes del régimen iraní
-DETALLE20|Se trata de los funcionarios Said Yalili, representante del líder supremo en el Consejo de Seguridad Nacional; y Ali Bageri Kani, ex negociador nuclear
-FUENTE20|Infobae Mundo
+NOTICIA18|Euro hoy en Guatemala: precio y cotización de la divisa este sábado 2 de enero de 2027
+DETALLE18|Mirá la cotización del euro en Guatemala, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+FUENTE18|Clarin
+NOTICIA19|Euro hoy en Costa Rica: precio y cotización de la divisa este sábado 2 de enero de 2027
+DETALLE19|Mirá la cotización del euro en Costa Rica, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
+FUENTE19|Clarin
+NOTICIA20|Playa Chic, el nuevo balneario con aguas frescas y transparentes en el corazón serrano de Có...
+DETALLE20|Está en Almafuerte, a 100 km al sur de la capital provincial y ofrece diversas actividades recreativas y sunsets con músicos invitados
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
