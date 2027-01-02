@@ -1,67 +1,67 @@
 CANAL|CoradirLab TV
-CLIMA|16.2 C - Mayormente despejado - Viento 13 km/h S
-ACTUALIZADO|2027-01-02 09:23:10
+CLIMA|17.2 C - Parcialmente nublado - Viento 17 km/h S
+ACTUALIZADO|2027-01-02 10:01:12
 FUENTES_OK|4
 TOTAL_NOTICIAS|20
-NOTICIA1|Abel Ferreira: el DT más laureado de América del Sur combate el exitismo con la obsesión por...
-DETALLE1|El portugués recibió otra vez el premio de El País como el mejor DT; hace seis años dirige a Palmeiras
+NOTICIA1|Quién es Mojtaba Khamenei, el líder supremo iraní que aseguran que fue blanco de uno de los ...
+DETALLE1|Asumió al mando en marzo de 2026 tras el asesinato de su padre, el ayatollah Alí Khamenei; estaba junto con el jefe del Cuerpo de la Guardia Revolucionaria Islámica en un búnker en Mashhad que fue alcanzado
 FUENTE1|La Nacion
-NOTICIA2|Alvaro Montoro se acerca a River: las señales que lo identifican y un pase que no parece una...
-DETALLE2|El hábil jugador formado en Vélez podría llegar al equipo de Ponzio a cambio de unos 10 millones de dólares
+NOTICIA2|El paso a paso de Jimena Monteverde para preparar una deliciosa pignolata frita
+DETALLE2|Durante una emisión de La cocina rebelde (eltrece), la conductora compartió una de sus recetas familiares; cómo conseguir un buen resultado
 FUENTE2|La Nacion
-NOTICIA3|Guerra en Medio Oriente EN VIVO El Ejército de Israel informó que está atacando la central n...
-DETALLE3|Las Fuerzas de Defensa indicaron que llevan adelante un operativo “a gran escala” contra la mayor instalación de enriquecimiento de uranio iraní
-FUENTE3|Infobae Mundo
-NOTICIA4|Israel atacó la planta de enriquecimiento de uranio de Irán en Natanz
-DETALLE4|Lo confirmaron las Fuerzas de Defensa y también la televisión estatal iraní; la planta había sido dañada el 28 de febrero del 2026 y el régimen la estaba reconstruyendo; otros dos sitios también fueron afectados
-FUENTE4|La Nacion
-NOTICIA5|"159 ubicaciones en 27 provincias": Donald Trump compartió un mapa que mostró la magnitud de...
-DETALLE5|La infografía difundida por el presidente estadounidense señaló puntos alcanzados durante la ofensiva militar y coincidió con reportes de bombardeos de fuerzas de Estados Unidos e Israel contra objetivos iraníes
-FUENTE5|Infobae Mundo
-NOTICIA6|Hay alerta naranja y amarilla por tormentas y vientos fuertes para este sábado 2 de enero: l...
-DETALLE6|El Servicio Meteorológico advirtió por condiciones adversas en distintas regiones; en la Ciudad, la máxima será de 30°C
-FUENTE6|La Nacion
-NOTICIA7|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán: la respuesta del régimen
-DETALLE7|Luego de las explosiones que se reportaron en varias ciudades, Teherán reaccionó y lanzó misiles; dudas sobre los paraderos de los líderes del régimen
+NOTICIA3|Israel atacó la planta de enriquecimiento de uranio de Irán en Natanz
+DETALLE3|Lo confirmaron las Fuerzas de Defensa y también la televisión estatal iraní; la planta había sido dañada el 28 de febrero del 2026 y el régimen la estaba reconstruyendo; otros dos sitios también fueron afectados
+FUENTE3|La Nacion
+NOTICIA4|Guerra en Medio Oriente EN VIVO El Ejército de Israel informó que está atacando la central n...
+DETALLE4|Las Fuerzas de Defensa indicaron que llevan adelante un operativo “a gran escala” contra la mayor instalación de enriquecimiento de uranio iraní
+FUENTE4|Infobae Mundo
+NOTICIA5|EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán: la respuesta del régimen
+DETALLE5|Luego de las explosiones que se reportaron en varias ciudades, Teherán reaccionó y lanzó misiles; dudas sobre los paraderos de los líderes del régimen
+FUENTE5|La Nacion
+NOTICIA6|El operativo de Estados Unidos e Israel contra el régimen de Irán también alcanzó varios pun...
+DETALLE6|Bagdad ordenó el cierre del espacio aéreo nacional durante 24 horas
+FUENTE6|Infobae Mundo
+NOTICIA7|Las mejores fotos del cumpleaños de Lando, el hijo de Maxi López y Daniela Christiansson: “E...
+DETALLE7|El pequeño, nacido el 31 de diciembre de 2025 en Ginebra, cumplió un año y sus padres organizaron un íntimo festejo en su casa
 FUENTE7|La Nacion
-NOTICIA8|Nicki Nicole confirmó su romance con un joven trapero y compartió las primeras fotos juntos
-DETALLE8|Tras varias semanas de rumores, la artista decidió hacer público su noviazgo; las imágenes que compartió en Instagram
+NOTICIA8|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
+DETALLE8|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
 FUENTE8|La Nacion
-NOTICIA9|Una familia fue condenada por tener 84 perros y dos gatos en condiciones deplorables en su casa
-DETALLE9|David, Delphine y Sam Parkes recibieron una prohibición indefinida para tener mascotas, luego de que se constatara que los ejemplares estaban desnutridos, tenían heridas y no recibían atención veterinaria
-FUENTE9|Infobae Mundo
-NOTICIA10|Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y...
-DETALLE10|El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes
-FUENTE10|La Nacion
-NOTICIA11|Rendir y también disfrutar: el plan de Inter Miami para que Lionel Messi vuelva a ser feliz
-DETALLE11|Después de un año en el que le costó volver a disfrutar del fútbol, el argentino se alista para la pretemporada; qué busca cambiar el club para acompañarlo
+NOTICIA9|Caso Cuadernos: la lista de testigos se redujo a la mitad y la acusación final a Cristina Ki...
+DETALLE9|Las partes desistieron de pruebas que habían ofrecido y restaría escuchar 100 declaraciones, la mitad de las que estaban previstas; el juicio se retomará a fines de enero, durante la feria judicial
+FUENTE9|La Nacion
+NOTICIA10|Por qué un solo diente fósil no siempre basta para saber qué comían los animales extintos
+DETALLE10|Investigadores de la Universidad de Utah analizaron el esmalte dental de 807 herbívoros y detectaron variaciones isotópicas mayores de lo previsto entre ejemplares de una misma especie
+FUENTE10|Infobae Mundo
+NOTICIA11|Mundial femenino 2027: el desafío histórico de la Argentina, que se medirá con España, la gr...
+DETALLE11|El seleccionado de Germán Portanova disputará su quinta Copa del Mundo y buscará superar por primera vez la etapa de grupos; Brasil será el anfitrión de una edición inédita en Sudamérica
 FUENTE11|La Nacion
-NOTICIA12|Brighton vs Manchester United, por la Premier League EN VIVO: a qué hora juegan, formaciones...
-DETALLE12|El equipo de Mauricio Pochettino busca su tercera victoria al hilo para despegar del fondo de la tabla. Por ESPN y Disney+.
-FUENTE12|Clarin
-NOTICIA13|Del líder supremo iraní a Ahmad Vahidi, acusado por el atentado a la AMIA: la lista de objet...
-DETALLE13|La ofensiva militar apuntó contra las principales figuras de la estructura de poder de la República Islámica. Quiénes son los seis jerarcas iraníes y qué papel desempeñan dentro del régimen.
-FUENTE13|Clarin
-NOTICIA14|Tras separarse de Franco Colapinto, aseguran que Maia Reficco habría iniciado un romance con...
-DETALLE14|La actriz habría estado muy cerca de un tenista argentino durante los festejos de Año Nuevo; en octubre confirmó el final de su relación con el piloto de Alpine
+NOTICIA12|Empezaron con pocas vacas, ahora tienen más de 5000 y construyeron una potencia
+DETALLE12|En Entre Ríos, Norberto y Mauricio Mohr y sus cinco hijos trabajan juntos en una empresa familiar; desarrollan un ciclo completo ganadero más tambo, cabaña y agricultura
+FUENTE12|La Nacion
+NOTICIA13|El Mundial de básquetbol tendrá el regreso de Argentina y se jugará en Medio Oriente por pri...
+DETALLE13|El certamen se disputará entre el 27 de agosto y el 12 de septiembre en Qatar; la selección albiceleste dirá presente tras ausentarse en 2023
+FUENTE13|La Nacion
+NOTICIA14|Súper Niño: hasta mayo habrá tormentas severas, calores extremos e inundaciones
+DETALLE14|Según un informe de la Bolsa de Cereales de Buenos Aires, el fenómeno mantendrá una elevada intensidad durante el verano y el inicio del otoño, con lluvias por encima de la media en el nordeste y el noroeste
 FUENTE14|La Nacion
-NOTICIA15|Pinamar anticipa una temporada récord y busca consolidarse como una ciudad para todo el año
-DETALLE15|El intendente Juan Ibarguren habló sobre la expectativa de cara a la primera quincena de enero; el crecimiento de la localidad costera y los desafíos a enfrentar
+NOTICIA15|Fernando Zampedri, el goleador de 38 años que se metió entre los diez mejores del mundo y qu...
+DETALLE15|Nacionalizado chileno, convirtió 40 tantos en 48 partidos con Universidad Católica durante 2026; fue el máximo artillero de la liga de Chile por séptima temporada consecutiva y no piensa en el retiro
 FUENTE15|La Nacion
-NOTICIA16|Efemérides del 2 de enero: ¿qué pasó un día como hoy?
-DETALLE16|Las efemérides de este sábado incluyen el cumpleaños de Maxi Rodríguez, entre otros eventos y aniversarios asociados a la fecha
+NOTICIA16|Emprendedor: la fórmula para ser un campeón de los quesos en el mundo
+DETALLE16|Miguel Ángel Nucete siguió el espíritu emprendedor de su padre, fundador de Nucete en 1947, pero eligió otro camino y en 2001 abrió una fábrica de estos lácteos en Vedia; los premios que ya ganó
 FUENTE16|La Nacion
-NOTICIA17|Súper Niño: hasta mayo habrá tormentas severas, calores extremos e inundaciones
-DETALLE17|Según un informe de la Bolsa de Cereales de Buenos Aires, el fenómeno mantendrá una elevada intensidad durante el verano y el inicio del otoño, con lluvias por encima de la media en el nordeste y el noroeste
+NOTICIA17|Abel Ferreira: el DT más laureado de América del Sur combate el exitismo con la obsesión por...
+DETALLE17|El portugués recibió otra vez el premio de El País como el mejor DT; hace seis años dirige a Palmeiras
 FUENTE17|La Nacion
-NOTICIA18|Quién es Mojtaba Khamenei, el líder supremo iraní que aseguran que fue blanco de uno de los ...
-DETALLE18|Asumió al mando en marzo de 2026 tras el asesinato de su padre, el ayatollah Alí Khamenei; estaba junto con el jefe del Cuerpo de la Guardia Revolucionaria Islámica en un búnker en Mashhad que fue alcanzado
+NOTICIA18|Alvaro Montoro se acerca a River: las señales que lo identifican y un pase que no parece una...
+DETALLE18|El hábil jugador formado en Vélez podría llegar al equipo de Ponzio a cambio de unos 10 millones de dólares
 FUENTE18|La Nacion
-NOTICIA19|Euro hoy en Venezuela: precio y cotización de la divisa este sábado 2 de enero de 2027
-DETALLE19|Mirá la cotización del euro en Venezuela, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
-FUENTE19|Clarin
-NOTICIA20|Euro hoy en Uruguay: precio y cotización de la divisa este sábado 2 de enero de 2027
-DETALLE20|Mirá la cotización del euro en Uruguay, su variación y los valores de referencia.Cómo es la tendencia de la moneda europea en lo que va del año.
-FUENTE20|Clarin
+NOTICIA19|"159 ubicaciones en 27 provincias": Donald Trump compartió un mapa que mostró la magnitud de...
+DETALLE19|La infografía difundida por el presidente estadounidense señaló puntos alcanzados durante la ofensiva militar y coincidió con reportes de bombardeos de fuerzas de Estados Unidos e Israel contra objetivos iraníes
+FUENTE19|Infobae Mundo
+NOTICIA20|Hay alerta naranja y amarilla por tormentas y vientos fuertes para este sábado 2 de enero: l...
+DETALLE20|El Servicio Meteorológico advirtió por condiciones adversas en distintas regiones; en la Ciudad, la máxima será de 30°C
+FUENTE20|La Nacion
 AVISO1|Servicio Tecnico PC - Diagnostico y reparacion en el dia
 AVISO2|Publicita tu comercio aqui - Cartelera Digital Local
